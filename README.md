@@ -122,6 +122,11 @@ ruby scripts/select_bccwj.rb --min-rank 41697 --limit 100 --output tmp/bccwj-sou
 ruby scripts/render_batch.rb --sources tmp/bccwj-sources.json --batch 1 --payload tmp/bccwj-batch-01.json
 ```
 
+Once the BCCWJ pool runs out, `scripts/select_jmdict.rb` takes over with the
+same options and candidate rows: every JMdict entry in a fixed learner
+priority order (priority tags, then Warodai coverage, then the rest;
+names, archaic-only words and numerals skipped, specialised words last).
+
 When EDRDG revises a sense, the stored fingerprints for that entry stop
 matching. Re-derive them from the archive on disk rather than copying hashes out
 of a CI log:
@@ -242,6 +247,7 @@ ledgers and PROGRESS.md, and the Kanjium accents.
 
 ```sh
 ruby scripts/author_cycle.rb --tag n10k-500ab --next 500   # or --min-rank N --limit N
+ruby scripts/author_cycle.rb --tag n10k-500ac --source jmdict --next 500
 ```
 
 Each batch is checked in memory before anything is written, with the same

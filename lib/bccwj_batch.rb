@@ -58,6 +58,32 @@ module BccwjBatch
     end
   end
 
+  # Consult-only Warodai cards for a JMdict entry: every written form with the
+  # canonical reading, or for kana-only words the cards without a written form.
+  def warodai_cards(warodai_db, written, reading, entry)
+    written_forms = entry['written_forms'] || entry['kanji'] || []
+    forms = ([written] + written_forms.map { |k| k['text'] }).compact.uniq
+    rows = forms.flat_map do |form|
+      warodai_db.execute(
+        'SELECT c.card_id, c.written_raw, c.kana_raw, c.body FROM forms f ' \
+        'JOIN cards c ON f.card_id = c.card_id WHERE f.written = ? AND f.reading = ?',
+        [form, reading]
+      )
+    end
+
+    if rows.empty? && written !~ /\p{Han}/
+      rows = warodai_db.execute(
+        'SELECT c.card_id, c.written_raw, c.kana_raw, c.body FROM kana_index ki ' \
+        "JOIN cards c ON ki.card_id = c.card_id WHERE ki.reading = ? AND (c.written_raw IS NULL OR c.written_raw = '')",
+        [reading]
+      )
+    end
+
+    rows.uniq { |r| r[0] }.map do |r|
+      { 'card_id' => r[0], 'written_raw' => r[1], 'kana_raw' => r[2], 'body' => r[3] }
+    end
+  end
+
   # Selects unadded BCCWJ frequent words that resolve cleanly to an unadded
   # JMdict entry with English senses and at least one consult-only Warodai card.
   class Selector
@@ -148,27 +174,7 @@ module BccwjBatch
     end
 
     def find_warodai_cards(written, reading, entry)
-      written_forms = entry['written_forms'] || entry['kanji'] || []
-      forms = ([written] + written_forms.map { |k| k['text'] }).compact.uniq
-      rows = forms.flat_map do |form|
-        @warodai_db.execute(
-          'SELECT c.card_id, c.written_raw, c.kana_raw, c.body FROM forms f ' \
-          'JOIN cards c ON f.card_id = c.card_id WHERE f.written = ? AND f.reading = ?',
-          [form, reading]
-        )
-      end
-
-      if rows.empty? && written !~ /\p{Han}/
-        rows = @warodai_db.execute(
-          "SELECT c.card_id, c.written_raw, c.kana_raw, c.body FROM kana_index ki " \
-          "JOIN cards c ON ki.card_id = c.card_id WHERE ki.reading = ? AND (c.written_raw IS NULL OR c.written_raw = '')",
-          [reading]
-        )
-      end
-
-      rows.uniq { |r| r[0] }.map do |r|
-        { 'card_id' => r[0], 'written_raw' => r[1], 'kana_raw' => r[2], 'body' => r[3] }
-      end
+      BccwjBatch.warodai_cards(@warodai_db, written, reading, entry)
     end
 
     def build_candidate(rank:, lemma:, written:, reading:, romaji:, id:, path:, entry:, warodai_cards:,

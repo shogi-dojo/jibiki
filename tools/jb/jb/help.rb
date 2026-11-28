@@ -180,7 +180,8 @@ module JB
           --progress FILE          default PROGRESS.md
           --progress-template FILE the section text; placeholders {name} {date} {set_size}
                                    {batch_size} {batches} {baseline} {done} {remaining} {ledger}
-                                   {batches_done} {examples} {status} {helpers}; its first line
+                                   {batches_done} {examples} {status} {helpers} {selection}
+                                   (the BCCWJ or JMdict source paragraph); its first line
                                    is the heading that identifies the section
           --state FILE             default: the sources path with -sources.json -> -state.json
           --dry-run                print the progress line only, write nothing

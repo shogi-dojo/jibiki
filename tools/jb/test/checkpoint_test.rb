@@ -26,7 +26,7 @@ Dir.mktmpdir do |directory|
 
     rows = %w[a b c d].each_with_index.map do |name, i|
       { 'path' => "entries/#{i}/#{i}-#{name}.org", 'written' => name, 'reading' => name, 'jmdict_id' => i.to_s,
-        'source_name' => 'Src', 'source_order' => (i + 1).to_s, 'source_url' => 'u', 'source_page_sha256' => 's',
+        'source_name' => i < 2 ? 'BCCWJ Top Frequent' : 'JMdict Priority', 'source_order' => (i + 1).to_s, 'source_url' => 'u', 'source_page_sha256' => 's',
         'source_guid' => "g#{i}", 'source_tags' => i.zero? ? "tab\there" : 'T' }
     end
     FileUtils.mkdir_p('tmp')
@@ -53,6 +53,12 @@ Dir.mktmpdir do |directory|
     JB::Check.includes('finished set status', progress, 'All two batches are complete.')
     JB::Check.includes('a running set says where to continue', progress, '**1/2 committed; 1 remain.**')
     JB::Check.includes('running set status', progress, 'Continue with batch 2.')
+    first, second = progress.split('## Second')
+    JB::Check.includes('a BCCWJ set keeps the BCCWJ wording', first,
+                       "\n#{JB::Commands::Checkpoint::SELECTION_BCCWJ}\nEntries remain")
+    JB::Check.includes('a JMdict set says it came from JMdict', second,
+                       "\n#{JB::Commands::Checkpoint::SELECTION_JMDICT}\nEntries remain")
+    JB::Check.equal('the JMdict wording is not in the BCCWJ set', false, first.include?('learner priority order'))
 
     add_entry(rows[3]['path'])
     JB::Check.run(*args)
