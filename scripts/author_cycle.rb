@@ -9,7 +9,10 @@
 #   ruby scripts/author_cycle.rb --tag n10k-500ab --next 500
 #
 # --next N selects N words from the highest BCCWJ rank the ledgers record on;
-# --min-rank/--limit pick the range by hand.
+# --min-rank/--limit pick the range by hand. --source jmdict selects from the
+# whole of JMdict in learner priority order instead (scripts/select_jmdict.rb),
+# for when the BCCWJ pool runs out; --next then continues from the highest
+# JMdict rank in the ledgers.
 #
 # The model defaults to Gemini 4 Hydrogen (high) through Antigravity; pick
 # another with --provider/--model (scripts/acp_models.rb lists them).
@@ -35,14 +38,16 @@ ROOT = File.expand_path('..', __dir__)
 DEFAULT_MODEL = { provider: 'antigravity', model: 'gemini-4-hydrogen', effort: 'high' }.freeze
 options = {
   batch_size: 25, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
-  commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider]
+  commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
 }
+SOURCES = %w[bccwj jmdict].freeze
 OptionParser.new do |cli|
   cli.banner = 'Usage: author_cycle.rb --tag TAG (--next N | --sources FILE | --min-rank N --limit N) [options]'
   cli.on('--tag TAG', 'Work directory name under tmp/') { |v| options[:tag] = v }
+  cli.on('--source NAME', SOURCES, "Selection source: #{SOURCES.join(' | ')} (default: bccwj)") { |v| options[:source] = v }
   cli.on('--next N', Integer, 'Selection: N words, continuing from the last rank in the ledgers') { |v| options[:next] = v }
   cli.on('--sources FILE', 'Use an existing selection instead of selecting') { |v| options[:sources] = v }
-  cli.on('--min-rank N', Integer, 'Selection: minimum BCCWJ rank') { |v| options[:min_rank] = v }
+  cli.on('--min-rank N', Integer, 'Selection: minimum rank in the source order') { |v| options[:min_rank] = v }
   cli.on('--limit N', Integer, 'Selection: number of words') { |v| options[:limit] = v }
   cli.on('--provider NAME', "antigravity | claude | codex (default: #{options[:provider]})") { |v| options[:provider] = v }
   cli.on('--model ID', "Model id as scripts/acp_models.rb lists it (default: #{DEFAULT_MODEL[:model]})") { |v| options[:model] = v }
@@ -66,7 +71,14 @@ end
 
 Dir.chdir(ROOT)
 if options[:next]
-  options[:min_rank] ||= Authoring::SetNames.last_bccwj_rank || abort('No BCCWJ ledger found; use --min-rank.')
+  # BCCWJ ranks tie (one rank, several lemmas), so that resume is inclusive;
+  # JMdict ranks are unique. Selectors skip words that already have entries.
+  options[:min_rank] ||=
+    if options[:source] == 'jmdict'
+      Authoring::SetNames.last_jmdict_rank.to_i + 1
+    else
+      Authoring::SetNames.last_bccwj_rank || abort('No BCCWJ ledger found; use --min-rank.')
+    end
   options[:limit] ||= options[:next]
 end
 work = File.join('tmp', options[:tag])
@@ -92,9 +104,14 @@ baseline_path = File.join(work, 'baseline')
 File.write(baseline_path, `git rev-parse HEAD`) if options[:commit] && !File.exist?(baseline_path)
 unless File.exist?(sources_path)
   abort 'Provide --next, --sources or --min-rank and --limit.' unless options[:min_rank] && options[:limit]
-  run!(RbConfig.ruby, 'scripts/select_bccwj.rb', '--min-rank', options[:min_rank].to_s, '--limit', options[:limit].to_s,
-       '--bccwj', data.(BccwjBatch::DEFAULT_BCCWJ_PATH), '--jmdict-cache', data.(BccwjBatch::DEFAULT_JMDICT_CACHE),
-       '--warodai-cache', data.(BccwjBatch::DEFAULT_WARODAI_CACHE), '--output', sources_path)
+  range = ['--min-rank', options[:min_rank].to_s, '--limit', options[:limit].to_s]
+  caches = ['--jmdict-cache', data.(BccwjBatch::DEFAULT_JMDICT_CACHE), '--warodai-cache', data.(BccwjBatch::DEFAULT_WARODAI_CACHE)]
+  if options[:source] == 'jmdict'
+    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *range, *caches, '--output', sources_path)
+  else
+    run!(RbConfig.ruby, 'scripts/select_bccwj.rb', *range, '--bccwj', data.(BccwjBatch::DEFAULT_BCCWJ_PATH), *caches,
+         '--output', sources_path)
+  end
 end
 sources = JSON.parse(File.read(sources_path, encoding: 'UTF-8'))
 unless options[:commit]

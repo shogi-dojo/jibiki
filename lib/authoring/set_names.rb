@@ -37,14 +37,20 @@ module Authoring
 
     # The highest BCCWJ rank any ledger records: where the next cycle's
     # selection starts (the selector skips words that already have entries).
-    def last_bccwj_rank(root = '.')
+    def last_bccwj_rank(root = '.') = last_rank('BCCWJ', root)
+
+    # The highest rank of BccwjBatch::JmdictSelector's order in the ledgers.
+    def last_jmdict_rank(root = '.') = last_rank('JMdict', root)
+
+    # The highest source_order among ledger rows whose source names source.
+    def last_rank(source_name, root = '.')
       Dir.glob(File.join(root, LEDGER_GLOB)).filter_map do |path|
         lines = File.readlines(path, chomp: true, encoding: 'UTF-8')
         header = lines.shift.to_s.split("\t")
         source, order = header.index('source'), header.index('source_order')
         next unless source && order
 
-        lines.map { |l| l.split("\t") }.select { |f| f[source].to_s.include?('BCCWJ') }.map { |f| f[order].to_i }.max
+        lines.map { |l| l.split("\t") }.select { |f| f[source].to_s.include?(source_name) }.map { |f| f[order].to_i }.max
       end.max
     end
 
