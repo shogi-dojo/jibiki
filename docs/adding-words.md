@@ -32,7 +32,8 @@ yourself**; run the script and review what it reports.
 
    `--next 500` continues from the highest BCCWJ rank in the ledgers. Keep
    the same `--tag` to resume: rerunning the same command picks up where it
-   stopped.
+   stopped. Once the BCCWJ pool is spent, add `--source jmdict` (see
+   [Choosing the source](#choosing-the-source)).
 3. If it stops with words still failing, read
    `tmp/<tag>/failures-NN.json`. Rerun to retry, or fix that word in
    `tmp/<tag>/batch-NN.json` and rerun.
@@ -43,9 +44,48 @@ yourself**; run the script and review what it reports.
    `tools/jb/build/bin/jb check --yanagi --emacs <files>` and commit them
    together as `fix: correct example readings in sets <first>-<last>`.
 5. Run `bundle exec rake test` and compare with `main`.
-6. Open a PR titled `feat: add 500 BCCWJ vocabulary entries (Sets <first>-<last>)`.
+6. Open a PR titled `feat: add 500 BCCWJ vocabulary entries (Sets <first>-<last>)`
+   (`JMdict` instead of `BCCWJ` for a `--source jmdict` cycle).
    Say in a few lines what the cycle took (time, retries, readings fixed),
    from `tmp/<tag>/usage.tsv`.
+
+## Choosing the source
+
+There are two selection sources. Both write the same rows to
+`tmp/<tag>/sources.json`, so the rest of the cycle is the same.
+
+- **`bccwj`** (the default, `scripts/select_bccwj.rb`): BCCWJ frequency-list
+  words, most frequent first, that have a JMdict entry and at least one
+  Warodai card. Use it while it lasts; frequency is the better order.
+- **`jmdict`** (`--source jmdict`, `scripts/select_jmdict.rb`): every JMdict
+  entry not yet in `entries/`, in a fixed order:
+  1. words with a JMdict priority tag (news1, ichi1, spec1/2, gai1), by
+     their nfXX frequency band;
+  2. words with only news2, ichi2 or gai2;
+  3. words with a Warodai card;
+  4. the rest;
+  5. words whose every sense is specialised (a field tag such as comp or med)
+     or rare.
+
+  Ties go by JMdict id (the low ids are the original EDICT core). Names,
+  archaic-only words (every sense arch or obs), numerals, marks and lemmas
+  with digits are skipped. The `source_tags` ledger column records the tier
+  (`JMdict priority`, `JMdict warodai`, …).
+
+**When to switch:** when a BCCWJ cycle selects fewer words than `--next`
+asked for (`select_bccwj.rb` prints `Selected N candidates`, and
+`tmp/<tag>/sources.json` holds N rows), the BCCWJ pool is spent. Finish that
+short cycle as it is, then run every later cycle with `--source jmdict`.
+Until then, do not mix sources in one cycle.
+
+`--source jmdict --next 500` continues from the highest JMdict rank in the
+ledgers (ranks are over the whole of JMdict, added words included, so they do
+not move as the dictionary grows). After a JMdict update the ranks can shift;
+run that cycle once with `--source jmdict --min-rank 1 --limit 500` instead
+(words that already have entries are skipped either way).
+
+Many JMdict words have no Warodai card. The model then works from the
+JMdict English senses alone; the checks are the same.
 
 ## Rules
 
