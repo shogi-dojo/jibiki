@@ -37,7 +37,7 @@ ROOT = File.expand_path('..', __dir__)
 # fastest and among the cheapest runs, and the style the corpus is written in.
 DEFAULT_MODEL = { provider: 'antigravity', model: 'gemini-4-hydrogen', effort: 'high' }.freeze
 options = {
-  batch_size: 25, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
+  batch_size: 25, parallel: 4, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
   commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
 }
 SOURCES = %w[bccwj jmdict].freeze
@@ -55,6 +55,7 @@ OptionParser.new do |cli|
   cli.on('--home DIR', 'Account config dir (CLAUDE_CONFIG_DIR / CODEX_HOME)') { |v| options[:home] = v }
   cli.on('--batch-size N', Integer, "Words per model call (default: #{options[:batch_size]})") { |v| options[:batch_size] = v }
   cli.on('--batches N', Integer, 'Stop after N batches (trial runs)') { |v| options[:batches] = v }
+  cli.on('--parallel N', Integer, "Model calls at once (default: #{options[:parallel]})") { |v| options[:parallel] = v }
   cli.on('--max-retries N', Integer, "Retries for failing words (default: #{options[:max_retries]})") { |v| options[:max_retries] = v }
   cli.on('--timeout SEC', Integer, "Per call (default: #{options[:timeout]})") { |v| options[:timeout] = v }
   cli.on('--replay', 'Reuse saved replies in tmp/<tag>/ instead of calling the model') { options[:replay] = true }
@@ -127,6 +128,7 @@ renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip,
 
 # --- model -----------------------------------------------------------------
 call_log = Hash.new(0)
+CHECKS = Mutex.new
 llm = lambda do |batch|
   lambda do |system:, user:|
     attempt = (call_log[batch] += 1)
@@ -139,7 +141,14 @@ llm = lambda do |batch|
 
     client = AcpClient.new(provider: options[:provider], model: options[:model], effort: options[:effort],
                            home: options[:home], timeout: options[:timeout])
-    client.prompt(system:, user:).tap { |result| File.write("#{stem}.txt", result.text) }
+    # The call is the only part that runs in parallel: the checks around it
+    # share lazily opened indexes, so they take turns under CHECKS.
+    CHECKS.unlock
+    begin
+      client.prompt(system:, user:).tap { |result| File.write("#{stem}.txt", result.text) }
+    ensure
+      CHECKS.lock
+    end
   end
 end
 analyzer = system('which mecab > /dev/null 2>&1') ? Authoring::Reading::Mecab.new : nil
@@ -166,18 +175,18 @@ state_path = File.join(work, 'state.json')
 state = File.exist?(state_path) ? JSON.parse(File.read(state_path)) : { 'done' => [] }
 batches = sources.each_slice(options[:batch_size]).to_a
 
-batches.each_with_index do |rows, idx|
-  batch = idx + 1
-  next if state['done'].include?(batch)
-  break if options[:batches] && batch > options[:batches]
-
+# Authors one batch (in a worker thread) and saves its payload, usage and
+# reading flags as soon as it is done, so a later stop loses no finished call.
+# Returns the words still failing.
+author_batch = lambda do |batch, rows|
   payload_path = File.join(work, format('batch-%02d.json', batch))
   payload = File.exist?(payload_path) ? JSON.parse(File.read(payload_path, encoding: 'UTF-8')) : {}
   wanted = rows.each_with_index.to_h { |row, i| [(i + 1).to_s, row] }.reject { |n, _| payload.key?(n) }
+  next {} if wanted.empty?
 
-  unless wanted.empty?
-    author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer:, max_retries: options[:max_retries], analyzer:)
-    outcome = author.author(wanted)
+  author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer:, max_retries: options[:max_retries], analyzer:)
+  outcome = CHECKS.synchronize { author.author(wanted) }
+  CHECKS.synchronize do
     log_attempts.(batch, outcome.attempts)
     payload = payload.merge(outcome.payload).sort_by { |n, _| n.to_i }.to_h
     File.write(payload_path, JSON.pretty_generate(payload))
@@ -186,13 +195,39 @@ batches.each_with_index do |rows, idx|
     end
     unless outcome.failures.empty?
       File.write(File.join(work, format('failures-%02d.json', batch)), JSON.pretty_generate(outcome.failures))
-      abort "batch #{batch}: #{outcome.failures.size} word(s) still failing after retries " \
-            "(#{outcome.failures.keys.join(', ')}); see #{work}/failures-#{format('%02d', batch)}.json, " \
-            "fix #{payload_path} by hand or rerun to retry"
     end
   end
+  outcome.failures
+end
 
-  paths = rows.each_with_index.map { |row, i| renderer.render_item(row:, data: payload.fetch((i + 1).to_s)) }
+todo = batches.each_with_index.map { |rows, idx| [idx + 1, rows] }
+todo.reject! { |batch, _| state['done'].include?(batch) }
+todo.select! { |batch, _| batch <= options[:batches] } if options[:batches]
+slots = SizedQueue.new([options[:parallel], 1].max)
+workers = todo.to_h do |batch, rows|
+  [batch, Thread.new do
+    slots.push(true)
+    begin
+      author_batch.(batch, rows)
+    ensure
+      slots.pop
+    end
+  end]
+end
+
+# Commits stay in source order: each batch waits for its own call only.
+todo.each do |batch, rows|
+  failures = workers.fetch(batch).value
+  unless failures.empty?
+    abort "batch #{batch}: #{failures.size} word(s) still failing after retries " \
+          "(#{failures.keys.join(', ')}); see #{work}/failures-#{format('%02d', batch)}.json, " \
+          "fix #{work}/batch-#{format('%02d', batch)}.json by hand or rerun to retry"
+  end
+
+  payload = JSON.parse(File.read(File.join(work, format('batch-%02d.json', batch)), encoding: 'UTF-8'))
+  paths = CHECKS.synchronize do
+    rows.each_with_index.map { |row, i| renderer.render_item(row:, data: payload.fetch((i + 1).to_s)) }
+  end
   run!(*jb_command, 'check', '--yanagi', '--emacs', *paths)
   run!(*jb_command, 'commit', *paths) if options[:commit]
   state['done'] << batch
