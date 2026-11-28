@@ -35,16 +35,29 @@ module JB
         Baseline: `{baseline}`. Target: {batches} batches of {batch_size}, with a separate addition commit for each word.
         **{done}/{set_size} committed; {remaining} remain.**
 
-        Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
-        The ledger records the actual source and deck level.
-        Only identities, readings, and level tags are taken from Anki and source corpora.
-        Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+        {selection}
         Entries remain learner-profile drafts pending independent linguistic review.
 
         [Selection and commit ledger]({ledger}).
         Completed {batches_done} batches have {examples} original examples and passed JMdict validation, Org lint,
         and doctor checks. {status}
         Ignored helper files: `{helpers}`; the pre-existing untracked files are preserved.
+      TEXT
+
+      # The selection paragraph for a set, by its rows' source_name: the BCCWJ
+      # wording every earlier section has, or the JMdict selector's
+      # (scripts/select_jmdict.rb), where Warodai cards are optional.
+      SELECTION_BCCWJ = <<~TEXT.chomp
+        Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+        The ledger records the actual source and deck level.
+        Only identities, readings, and level tags are taken from Anki and source corpora.
+        Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+      TEXT
+      SELECTION_JMDICT = <<~TEXT.chomp
+        Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+        The ledger records the actual source and priority tier.
+        Only identities, readings, and priority tags are taken from JMdict.
+        Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
       TEXT
 
       NUMBER_WORDS = %w[zero one two three four five six seven eight nine ten eleven twelve].freeze
@@ -69,7 +82,7 @@ module JB
           set_count.times do |set|
             set_rows = rows[set * opts[:set_size], opts[:set_size]] || []
             File.write(opts[:ledgers][set], ledger(set_rows, commits, opts[:batch_size]))
-            progress = replace_section(progress, section(opts, set, done))
+            progress = replace_section(progress, section(opts, set, done, set_rows))
           end
           File.write(opts[:progress], progress)
           File.write(opts[:state], "#{JSON.pretty_generate(state(rows.length, done, opts[:batch_size]))}\n")
@@ -155,7 +168,12 @@ module JB
         "\"#{text.gsub('"', '""')}\""
       end
 
-      def section(opts, set, done)
+      def selection(rows)
+        jmdict = rows.any? { |row| row['source_name'].to_s.include?('JMdict') }
+        jmdict ? SELECTION_JMDICT : SELECTION_BCCWJ
+      end
+
+      def section(opts, set, done, rows)
         size = opts[:set_size]
         set_done = (done - (set * size)).clamp(0, size)
         batches = (size + opts[:batch_size] - 1) / opts[:batch_size]
@@ -169,7 +187,8 @@ module JB
           'set_size' => size.to_s, 'batch_size' => opts[:batch_size].to_s, 'batches' => batches.to_s,
           'baseline' => opts[:baseline], 'done' => set_done.to_s, 'remaining' => (size - set_done).to_s,
           'ledger' => opts[:ledgers][set], 'batches_done' => (set_done / opts[:batch_size]).to_s,
-          'examples' => (opts[:examples] * set_done).to_s, 'status' => status, 'helpers' => opts[:helpers]
+          'examples' => (opts[:examples] * set_done).to_s, 'status' => status, 'helpers' => opts[:helpers],
+          'selection' => selection(rows)
         }
         opts[:template].gsub(/\{([a-z_]+)\}/) { values.fetch(Regexp.last_match(1), Regexp.last_match(0)) }
       end

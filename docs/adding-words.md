@@ -84,6 +84,12 @@ not move as the dictionary grows). After a JMdict update the ranks can shift;
 run that cycle once with `--source jmdict --min-rank 1 --limit 500` instead
 (words that already have entries are skipped either way).
 
+`jb checkpoint` writes the PROGRESS.md paragraph from each set's
+`source_name`: JMdict sets say they came from JMdict in priority order, not
+from BCCWJ. `author_cycle.rb` runs `tools/jb/build/bin/jb` when it exists, so
+after pulling this change run `rake jb:build` (or delete the binary) before
+the first JMdict cycle; an older binary still writes the BCCWJ paragraph.
+
 Many JMdict words have no Warodai card. The model then works from the
 JMdict English senses alone; the checks are the same.
 
