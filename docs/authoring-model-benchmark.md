@@ -52,6 +52,7 @@ Set B: 無欲 迷宮入り 名句 免許皆伝 元払い 門外不出 焼き豚 
 | Claude Haiku 5.5 | 20 | 1 | 331 | 72.8k | 0.04 | Claude session +1 | ★ |
 | GPT-6.2 Astra | 0 | 0 | 223 | 10.7k | ~0.60 | Codex 5h +10, week +2 | ★★★ |
 | GPT-6.2 Sol | 1 | 0 | 282 | 13.7k | ~0.18 | Codex 5h +3 | ★★½ |
+| GPT-6.2 Sol (low) | 3 | 1 | 276 | 13.2k | ~0.21 | Codex 5h +3, week +0 | ★★½ |
 | GPT-6 Luna | 5 | 0 | 198 | 10.6k | ~0.01 | Codex 5h +0 | ★ |
 
 The per-run table, with input and cached tokens and reading flags, is in
@@ -112,6 +113,11 @@ review checked:
   - a repeated gloss (відсіювати; відсіювати кандидатів);
   - 今回 translated as "this year's";
   - one misreading (だいしだいに).
+- **GPT-6.2 Sol (low).** The same quality and Codex quota as the default
+  effort; low effort saves no output tokens here. One word (焼き豚) kept a
+  Latin c inside a Cyrillic word after both retries. Slips: забриніло (a
+  sound verb) for the first light of 曙光, an adjective and a noun mixed in
+  one gloss of 無欲, and 碼 examples written only as ヤード.
 - **Gemini 4 Hydrogen (low).** Content close to Hydrogen high, with shorter
   notes. On set B it wrote the particle は as わ in 18 readings; the kana check
   caught them all and one retry fixed them. It saves no quota or time over
@@ -164,7 +170,8 @@ Fallbacks, if the Gemini quota runs out:
 - **Claude Sonnet 5.5** (`--provider claude --model sonnet`) is cheap on the
   Claude meter. Review its reading flags.
 - **GPT-6.2 Sol** (`--provider codex --model gpt-6.2-sol`) is the Codex
-  choice.
+  choice. Low effort (`gpt-6.2-sol[low]`) costs the same, so keep the
+  default.
 - **Gemini 3.8 Flash** (`--model gemini-3.8-flash`) uses half of Hydrogen's
   Gemini quota. Its content is correct but plainer, and its speed varies.
 
