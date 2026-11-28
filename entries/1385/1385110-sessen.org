@@ -1,0 +1,190 @@
+#+TITLE: 接線
+#+JMDICT_ID: 1385110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せっせん
+#+ROMAJI: sessen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-28
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1385110-001
+:PROPERTIES:
+:TEXT: 接線
+:END:
+** Written form wf-1385110-002
+:PROPERTIES:
+:TEXT: 切線
+:END:
+** Reading rd-1385110-001
+:PROPERTIES:
+:TEXT: せっせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1385110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 030eaa6a984c46b7fde8a81ea45f9f66a6e898b0ea13c9f333549cbd61587f7c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Fields
+- geom
+** English glosses
+- tangent line
+- tangential line
+** Ukrainian glosses
+*** uk-s-1385110-001-001
+:PROPERTIES:
+:END:
+- text :: дотична
+** Learner notes
+*** note-s-1385110-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін із геометрії та аналізу. Уживається зі словами 引く (провести), 傾き (кутовий коефіцієнт), 接点 (точка дотику).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1385110-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 円に接線を引く。
+- READING :: えんにせっせんをひく。
+- UK :: Проводжу дотичну до кола.
+- FOCUS :: 接線
+*** ex-1385110-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 曲線上のある点における接線の傾きを微分で求める。
+- READING :: きょくせんじょうのあるてんにおけるせっせんのかたむきをびぶんでもとめる。
+- UK :: За допомогою похідної знаходимо кутовий коефіцієнт дотичної в певній точці кривої.
+- FOCUS :: 接線
+*** ex-1385110-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 円の中心と接点を結ぶ半径は、その点を通る接線と必ず直角に交わるという性質がある。
+- READING :: えんのちゅうしんとせってんをむすぶはんけいは、そのてんをとおるせっせんとかならずちょっかくにまじわるというせいしつがある。
+- UK :: Радіус, що з'єднує центр кола з точкою дотику, завжди перетинає дотичну в цій точці під прямим кутом.
+- FOCUS :: 接線
+
+* Sense s-1385110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 001e2840d306b6ceb74bcdf28d8f97d954e9b387b953b0cb9e5d61542325f01c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1385110-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {meetk.} raaklijn
+*** en-s-1385110-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tangente
+** Ukrainian glosses
+
+* Sense s-1385110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 482e846f084aa9a04f53388551381649e2303e60a2d57326fbc032ee4d02929c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1385110-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tangential
+*** en-s-1385110-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tangente
+** Ukrainian glosses
+
+* Sense s-1385110-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 734b752bdcce428046d253609262950ff6b1c9e3fa1dd47a1815d461fdf90391
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1385110-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: érintővonal
+*** en-s-1385110-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tangens irányú
+*** en-s-1385110-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tangens
+** Ukrainian glosses
+
+* Sense s-1385110-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 8e501fc6c9e36a0e30369d5611845bc729f9d1f810ab8985ad12673a01123fd0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1385110-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) касательная, тангенс
+** Ukrainian glosses
