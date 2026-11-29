@@ -1,0 +1,225 @@
+#+TITLE: 帰納法
+#+JMDICT_ID: 1221480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きのうほう
+#+ROMAJI: kinouhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1221480-001
+:PROPERTIES:
+:TEXT: 帰納法
+:END:
+** Reading rd-1221480-001
+:PROPERTIES:
+:TEXT: きのうほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1221480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e6cda93833082208e0b974484cfa0f8a387ddd8c9846b07af5359a0b38f84d27
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- induction
+- inductive method
+** Ukrainian glosses
+*** uk-s-1221480-001-001
+:PROPERTIES:
+:END:
+- text :: індукція; індуктивний метод
+** Learner notes
+*** note-s-1221480-001-001
+:PROPERTIES:
+:END:
+- UK :: Від окремих спостережень переходять до загального висновку, який може змінитися з появою нових даних.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1221480-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは帰納法の例だ。
+- READING :: これはきのうほうのれいだ。
+- UK :: Це приклад індукції.
+- FOCUS :: 帰納法
+*** ex-1221480-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で、身近な例を使って帰納法を学んだ。
+- READING :: じゅぎょうで、みぢかなれいをつかってきのうほうをまなんだ。
+- UK :: На уроці ми вивчали індуктивний метод на прикладах із повсякденного життя.
+- FOCUS :: 帰納法
+*** ex-1221480-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 帰納法で導いた結論は、新しい観察結果が得られるたびに見直す必要がある。
+- READING :: きのうほうでみちびいたけつろんは、あたらしいかんさつけっかがえられるたびにみなおすひつようがある。
+- UK :: Висновок, зроблений індуктивним методом, слід переглядати щоразу, коли з'являються нові результати спостережень.
+- FOCUS :: 帰納法
+
+* Sense s-1221480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: db2ef05399d1d62da24f41f804c236e6669d98ff241a9b977009fc776d4b884f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1221480-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {log.} inductie
+*** en-s-1221480-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inductieve redeneertrant
+*** en-s-1221480-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inductieve methode
+** Ukrainian glosses
+
+* Sense s-1221480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b0b7831c02670c3a8a68b88f3d4129765e8367a3651da1ad4e5a35c5edaa7688
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1221480-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: induktive Methode
+*** en-s-1221480-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Induktion
+*** en-s-1221480-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Epagoge
+** Ukrainian glosses
+
+* Sense s-1221480-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 298aeb099b1f97e5b4d5212f5ab2fe47df5dd48203f97effabe821d8d2c2e66c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1221480-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adatelemzés
+*** en-s-1221480-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áramgerjesztés
+*** en-s-1221480-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: indukció
+*** en-s-1221480-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rávezetés
+** Ukrainian glosses
+
+* Sense s-1221480-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 40e2463cf1f98e1faef14b327e31118ecc982f92ac825046a5ab25c6ff94e27b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1221480-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (лог.) индукция, индуктивный метод
+** Ukrainian glosses
+
+* Sense s-1221480-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 6603ac9eeb1b849c069ae190f0a7e46433c4519b1320029324d1e42ed06baba6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1221480-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: método inductivo
+** Ukrainian glosses
