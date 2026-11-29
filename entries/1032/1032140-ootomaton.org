@@ -1,0 +1,160 @@
+#+TITLE: オートマトン
+#+JMDICT_ID: 1032140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オートマトン
+#+ROMAJI: ootomaton
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1032140-001
+:PROPERTIES:
+:TEXT: オートマトン
+:NO_KANJI: false
+:END:
+
+* Sense s-1032140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dcd554c81db6141289d8180b2e707ab2277e6055f264fedaf44a5748d0eac707
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- automaton
+** Ukrainian glosses
+*** uk-s-1032140-001-001
+:PROPERTIES:
+:END:
+- text :: автомат; обчислювальний автомат
+** Learner notes
+*** note-s-1032140-001-001
+:PROPERTIES:
+:END:
+- UK :: В інформатиці типовий вислів 有限オートマトン. Також уживається щодо механічних фігурок, які рухаються самі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1032140-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 有限オートマトンを作った。
+- READING :: ゆうげんおーとまとんをつくった。
+- UK :: Ми побудували скінченний автомат.
+- FOCUS :: オートマトン
+*** ex-1032140-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で、文字列を判定するオートマトンを図にした。
+- READING :: じゅぎょうで、もじれつをはんていするおーとまとんをずにした。
+- UK :: На занятті ми накреслили схему автомата, який перевіряє рядки символів.
+- FOCUS :: オートマトン
+*** ex-1032140-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 入力の途中でどの状態にいるか分かるように、オートマトンの状態の変化を一つずつ書き出した。
+- READING :: にゅうりょくのとちゅうでどのじょうたいにいるかわかるように、おーとまとんのじょうたいのへんかをひとつずつかきだした。
+- UK :: Щоб знати, у якому стані перебуває автомат під час зчитування вхідних даних, ми послідовно записали всі переходи між станами.
+- FOCUS :: オートマトン
+
+* Sense s-1032140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 71c2aa75a7853de46273701f2e65a10a6de87594ca352329b4dbf8ab52bb7259
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032140-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: automaat
+*** en-s-1032140-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {i.h.b.} verkoopautomaat
+** Ukrainian glosses
+
+* Sense s-1032140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6ae1503446c11ea806d187ada2a3c5f0aaa98837ddeec4adc9a0cd04a5fa3bdb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Automat
+** Ukrainian glosses
+
+* Sense s-1032140-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3513fa269ac83e79b5c009287e544a0234c4dc22bb7e1762c29959ffec4097b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032140-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gépies teremtmény
+*** en-s-1032140-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: robotgép
+** Ukrainian glosses
+
+* Sense s-1032140-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d4d99888bb19907450e9bdc8c546ff818ee0f63766e43594a09595e6491e5e83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032140-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) automaton) автомат
+** Ukrainian glosses
