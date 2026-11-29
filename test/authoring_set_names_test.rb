@@ -43,4 +43,14 @@ class AuthoringSetNamesTest < Minitest::Test
                    Authoring::SetNames.ledger_paths('2026-11-28', 2, root)
     end
   end
+
+  def test_ledgers_go_past_z_on_a_busy_day
+    Dir.mktmpdir do |root|
+      FileUtils.mkdir_p(File.join(root, 'docs'))
+      (('a'..'y').to_a + ['aa']).each { |l| FileUtils.touch(File.join(root, "docs/n10k-next100-2026-11-29#{l}.tsv")) }
+
+      assert_equal %w[docs/n10k-next100-2026-11-29z.tsv docs/n10k-next100-2026-11-29ab.tsv],
+                   Authoring::SetNames.ledger_paths('2026-11-29', 2, root)
+    end
+  end
 end

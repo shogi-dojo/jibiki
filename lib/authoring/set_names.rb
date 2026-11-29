@@ -2,7 +2,7 @@
 
 module Authoring
   # Set names as PROGRESS.md spells them ("One Hundred Eighty-fourth") and
-  # the next free ledger paths (docs/n10k-next100-<date><letter>.tsv).
+  # the next free ledger paths (docs/n10k-next100-<date><letters>.tsv).
   module SetNames
     ONES = %w[Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen
               Sixteen Seventeen Eighteen Nineteen].freeze
@@ -54,10 +54,11 @@ module Authoring
       end.max
     end
 
-    # count ledger paths for date, using letters not yet taken that day.
+    # count ledger paths for date, using suffixes not yet taken that day:
+    # a..z, then aa, ab, ... once a busy day has used all 26 letters.
     def ledger_paths(date, count, root = '.')
-      taken = Dir.glob(File.join(root, "docs/n10k-next100-#{date}?.tsv")).map { |p| p[/(.)\.tsv\z/, 1] }
-      ('a'..'z').reject { |l| taken.include?(l) }.first(count).map { |l| "docs/n10k-next100-#{date}#{l}.tsv" }
+      taken = Dir.glob(File.join(root, "docs/n10k-next100-#{date}*.tsv")).map { |p| p[/#{date}([a-z]+)\.tsv\z/, 1] }
+      ('a'..'zz').reject { |l| taken.include?(l) }.first(count).map { |l| "docs/n10k-next100-#{date}#{l}.tsv" }
     end
   end
 end
