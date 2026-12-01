@@ -15865,3 +15865,195 @@ Entries remain learner-profile drafts pending independent linguistic review.
 Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
 and doctor checks. All four batches are complete.
 Ignored helper files: `tmp/sets-242-261/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-second 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01u.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-third 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01v.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-fourth 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01w.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-fifth 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01x.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-sixth 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01y.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-seventh 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01z.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-eighth 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01aa.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Sixty-ninth 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01ab.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Seventieth 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01ac.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Seventy-first 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01ad.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Seventy-second 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01ae.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
+
+## Two Hundred Seventy-third 100-word vocabulary goal (2026-12-01)
+
+Baseline: `7a373c58d6e0de58bacdecb3fe22c85881981c7a`. Target: 4 batches of 25, with a separate addition commit for each word.
+**25/100 committed; 75 remain.**
+
+Vocabulary selected from the BCCWJ corpus joined with Warodai as requested.
+The ledger records the actual source and deck level.
+Only identities, readings, and level tags are taken from Anki and source corpora.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-01af.tsv).
+Completed 1 batches have 75 original examples and passed JMdict validation, Org lint,
+and doctor checks. Continue with batch 2.
+Ignored helper files: `tmp/sets-262-275/sources.json`; the pre-existing untracked files are preserved.
