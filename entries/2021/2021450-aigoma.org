@@ -1,0 +1,125 @@
+#+TITLE: 合駒
+#+JMDICT_ID: 2021450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいごま
+#+ROMAJI: aigoma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2021450-001
+:PROPERTIES:
+:TEXT: 合駒
+:END:
+** Written form wf-2021450-002
+:PROPERTIES:
+:TEXT: 合い駒
+:END:
+** Written form wf-2021450-003
+:PROPERTIES:
+:TEXT: 間駒
+:END:
+** Reading rd-2021450-001
+:PROPERTIES:
+:TEXT: あいごま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2021450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83e5cc6e254ee67082de7364d311921e13eb654ac4670a7026baa0eed6f2c2ce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Fields
+- shogi
+** English glosses
+- piece placed to block opponent's check
+** Ukrainian glosses
+*** uk-s-2021450-001-001
+:PROPERTIES:
+:END:
+- text :: фігура, якою перекривають шах у сьоґі; перекривати шах фігурою
+** Learner notes
+*** note-s-2021450-001-001
+:PROPERTIES:
+:END:
+- UK :: Її ставлять між королем і фігурою суперника. Для цього можна виставити й раніше захоплену фігуру з руки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2021450-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 合駒がない。
+- READING :: あいごまがない。
+- UK :: Шах нічим перекрити.
+- FOCUS :: 合駒
+*** ex-2021450-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 歩を合駒にして王手を防いだ。
+- READING :: ふをあいごまにしておうてをふせいだ。
+- UK :: Шах перекрили пішаком.
+- FOCUS :: 合駒
+*** ex-2021450-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 飛車の王手に対して銀を合駒にしたが、すぐにその銀を取られて形勢が悪くなった。
+- READING :: ひしゃのおうてにたいしてぎんをあいごまにしたが、すぐにそのぎんをとられてけいせいがわるくなった。
+- UK :: Шах від тури перекрили срібним генералом, але суперник одразу його забрав, і позиція погіршилася.
+- FOCUS :: 合駒
+
+* Sense s-2021450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77eeb165929d2b2a7c9a930f0d43f733980196b759965d4f46a004b70a9e95b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2021450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stein, der so gesetzt wird, dass ein Schach des Gegners verhindert wird
+** Ukrainian glosses
+
+* Sense s-2021450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5bf65f8dd42511be3f0e6c9ba598fd79165557d62ec2d2282f7fc75eaea92872
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2021450-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (шахм.) фигура, служащая для прикрытия другой фигуры
+** Ukrainian glosses
