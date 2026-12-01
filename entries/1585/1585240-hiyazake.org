@@ -1,0 +1,186 @@
+#+TITLE: 冷酒
+#+JMDICT_ID: 1585240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひやざけ
+#+ROMAJI: hiyazake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1585240-001
+:PROPERTIES:
+:TEXT: 冷酒
+:END:
+** Written form wf-1585240-002
+:PROPERTIES:
+:TEXT: 冷や酒
+:END:
+** Reading rd-1585240-001
+:PROPERTIES:
+:TEXT: ひやざけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1585240-002
+:PROPERTIES:
+:TEXT: れいしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 冷酒
+
+* Sense s-1585240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c00f8e45bb2484cad573ec7474e7da95f6fb22c3ceeabcfbc4c59b9cf3dbfce4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cold sake
+** Ukrainian glosses
+*** uk-s-1585240-001-001
+:PROPERTIES:
+:END:
+- text :: холодне саке; непідігріте саке
+** Learner notes
+*** note-s-1585240-001-001
+:PROPERTIES:
+:END:
+- UK :: У традиційному значенні позначає саке кімнатної температури, на відміну від підігрітого (燗酒). У сучасних закладах для охолодженого в холодильнику часто кажуть 冷酒 (れいしゅ).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1585240-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 私は冷酒が好きだ。
+- READING :: わたしはひやざけがすきだ。
+- UK :: Мені подобається непідігріте саке.
+- FOCUS :: 冷酒
+*** ex-1585240-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い冬には熱燗もいいが、料理の味をそのまま楽しみたいときは冷酒を選ぶ。
+- READING :: さむいふゆにはあつかんもいいが、りょうりのあじをそのままたのしみたいときはひやざけをえらぶ。
+- UK :: Узимку добре смакує підігріте саке, але коли хочеться відчути чистий смак страв, я обираю непідігріте.
+- FOCUS :: 冷酒
+*** ex-1585240-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 温めると香りが立ちすぎる銘柄もあるため、店主のすすめに従ってまずは冷酒のまま一口味わってみた。
+- READING :: あたためるとかおりがたちすぎるめいがらもあるため、てんしゅのすすめにしたがってまずはひやざけのままひとくちあじわってみた。
+- UK :: Оскільки в деяких сортів під час нагрівання аромат стає надто різким, я за порадою власника закладу спершу скуштував ковток непідігрітого саке.
+- FOCUS :: 冷酒
+
+* Sense s-1585240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ef8572ef9545a6dedcd9d5f315c0dd91242f861d5bc336ee9ea7a0255b6f5030
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kalter Sake
+** Ukrainian glosses
+
+* Sense s-1585240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 97f9a6892f31b76bf594880146c5f88f3ea36af9469116e5426cebb58a61a241
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585240-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: холодное (неподогретое) сакэ
+*** en-s-1585240-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: холодное сакэ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1585240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1585240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ひやざけ
+** Accent accent-rd-1585240-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1585240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ひやざけ
+** Accent accent-rd-1585240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1585240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: れいしゅ

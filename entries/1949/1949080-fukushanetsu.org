@@ -1,0 +1,135 @@
+#+TITLE: 輻射熱
+#+JMDICT_ID: 1949080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくしゃねつ
+#+ROMAJI: fukushanetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1949080-001
+:PROPERTIES:
+:TEXT: 輻射熱
+:END:
+** Reading rd-1949080-001
+:PROPERTIES:
+:TEXT: ふくしゃねつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1949080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9a090724106d8d435e0fe85b29224d1d9f5def28a202f1da166b5670011cbd0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- radiant heat
+- photothermal
+** Ukrainian glosses
+*** uk-s-1949080-001-001
+:PROPERTIES:
+:END:
+- text :: променеве тепло; радіаційне тепло
+** Learner notes
+*** note-s-1949080-001-001
+:PROPERTIES:
+:END:
+- UK :: Науково-технічний термін для тепла, що передається електромагнітними хвилями без посередництва повітря чи дотику. Характерний для обігрівачів і фізики.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1949080-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ストーブの輻射熱が暖かい。
+- READING :: すとーぶのふくしゃねつがあたたかい。
+- UK :: Променеве тепло від обігрівача приємно гріє.
+- FOCUS :: 輻射熱
+*** ex-1949080-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 真夏のアスファルトから立ち上る輻射熱のせいで、外を歩くだけでも体力を消耗する。
+- READING :: まなつのあすふぁるとからたちのぼるふくしゃねつのせいで、そとをあるくだけでもたいりょくをしょうもうする。
+- UK :: Через теплове випромінювання розпеченого літнього асфальту виснажуєшся навіть від звичайної прогулянки надворі.
+- FOCUS :: 輻射熱
+*** ex-1949080-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 薪ストーブは空気を直接温めるだけでなく、本体から出る輻射熱によって部屋の壁や床までじんわりと暖めてくれる。
+- READING :: まきすとーぶはくうきをちょくせつあたためるだけでなく、ほんたいからでるふくしゃねつによってへやのかべやゆかまでじんわりとあたためてくれる。
+- UK :: Дров'яна піч не лише безпосередньо нагріває повітря, а й завдяки променевому теплу від корпусу поступово прогріває стіни та підлогу кімнати.
+- FOCUS :: 輻射熱
+
+* Sense s-1949080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c1f6f87dd6312bbb5adaeedd1a857c74ab33afafb1aa3d9483d8dbb4f2d07571
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1949080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strahlungswärme
+** Ukrainian glosses
+
+* Sense s-1949080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cab23c922497ef11bf8a6a12856287e2a7043442f699bdd81933641e34649100
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1949080-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (физ.) излучаемое тепло
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1949080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1949080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ふくしゃねつ

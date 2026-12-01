@@ -1,0 +1,196 @@
+#+TITLE: 分極
+#+JMDICT_ID: 1503410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんきょく
+#+ROMAJI: bunkyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1503410-001
+:PROPERTIES:
+:TEXT: 分極
+:END:
+** Reading rd-1503410-001
+:PROPERTIES:
+:TEXT: ぶんきょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1503410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb3bae9d6f674938fef20db3fa4d8cf8e4b431be9a04d136c24e900d46706891
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Fields
+- physics
+- chem
+** English glosses
+- (electric) polarization
+- polarisation
+** Ukrainian glosses
+*** uk-s-1503410-001-001
+:PROPERTIES:
+:END:
+- text :: електрична поляризація; поляризуватися
+** Learner notes
+*** note-s-1503410-001-001
+:PROPERTIES:
+:END:
+- UK :: У фізиці типовий контекст — діелектрик в електричному полі, коли позитивні й негативні заряди трохи зміщуються одні відносно одних.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1503410-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 誘電体が分極する。
+- READING :: ゆうでんたいがぶんきょくする。
+- UK :: Діелектрик поляризується.
+- FOCUS :: 分極
+*** ex-1503410-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で、電場によって分極が起こる仕組みを学んだ。
+- READING :: じゅぎょうで、でんばによってぶんきょくがおこるしくみをまなんだ。
+- UK :: На занятті ми вивчили, як під дією електричного поля виникає поляризація.
+- FOCUS :: 分極
+*** ex-1503410-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 同じ強さの電場をかけても、材料によって分極の大きさは異なる。
+- READING :: おなじつよさのでんばをかけても、ざいりょうによってぶんきょくのおおきさはことなる。
+- UK :: Навіть в електричному полі однакової напруженості величина поляризації залежить від матеріалу.
+- FOCUS :: 分極
+
+* Sense s-1503410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d3cb03e9854529544ad1c756c17e8507ff3ed8957c88723d7fad8675218d3751
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Fields
+- physics
+*** Cross-references
+- 磁気分極
+- 磁化
+** English glosses
+- (magnetic) polarization
+- magnetization
+** Ukrainian glosses
+*** uk-s-1503410-002-001
+:PROPERTIES:
+:END:
+- text :: магнітна поляризація; намагнічування; намагнічуватися
+** Learner notes
+*** note-s-1503410-002-001
+:PROPERTIES:
+:END:
+- UK :: У фізиці матеріалів ідеться про впорядкування магнітних моментів, наприклад під дією зовнішнього поля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1503410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6f1b7f44f2b2519469c6d6c923f044c95c8679e4aecdce3f4160d20e51be963
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1503410-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Polarisation
+** Ukrainian glosses
+
+* Sense s-1503410-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a86712fc8ff2ef713de374310942766f2a6d9582c46957b6f237f2d8606d39b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1503410-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: poláris
+*** en-s-1503410-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: polarizáció
+** Ukrainian glosses
+
+* Sense s-1503410-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4982e0eaf933ebba9f591afb262652ff17d28cf108e570009ebf7ad3530a74eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1503410-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) поляризация
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1503410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1503410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ぶんきょく

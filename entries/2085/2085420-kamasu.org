@@ -1,0 +1,158 @@
+#+TITLE: 叺
+#+JMDICT_ID: 2085420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かます
+#+ROMAJI: kamasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2085420-001
+:PROPERTIES:
+:TEXT: 叺
+:END:
+** Reading rd-2085420-001
+:PROPERTIES:
+:TEXT: かます
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2085420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1c76bb948d39747ad4d2f6addffe08ba322e95c0c37d70867363a1b76d1b6d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- straw bag
+** Ukrainian glosses
+*** uk-s-2085420-001-001
+:PROPERTIES:
+:END:
+- text :: солом'яний мішок
+** Learner notes
+*** note-s-2085420-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційний плетений із соломи виріб для зберігання чи перевезення зерна, вугілля й інших сипких матеріалів; у сучасному побуті вживається рідко.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2085420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 叺に米を入れる。
+- READING :: かますにこめをいれる。
+- UK :: Насипати рису в солом'яний мішок.
+- FOCUS :: 叺
+*** ex-2085420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 倉庫の奥に古い叺が積まれていた。
+- READING :: そうこのおくにふるいかますがつまれていた。
+- UK :: У глибині комори були складені старі солом'яні мішки.
+- FOCUS :: 叺
+*** ex-2085420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔は収穫したばかりの穀物を叺に詰めて、荷車で市場まで運んでいたそうだ。
+- READING :: むかしはしゅうかくしたばかりのこくもつをかますにつめて、にぐるまでいちばまではこんでいたそうだ。
+- UK :: Кажуть, у давнину щойно зібране збіжжя складали в солом'яні мішки й везли на возі на ярмарок.
+- FOCUS :: 叺
+
+* Sense s-2085420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 163a02291fe4f1bbdb2f6aa10e063f14df611f92673957e91a6fee40dce5b744
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2085420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strohsack
+** Ukrainian glosses
+
+* Sense s-2085420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: abc2a59553ce318f0ae63843ea72fd09172fc04159fa325c097a56d50c277ce8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2085420-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) соломенный мешок (для зерна)
+*** en-s-2085420-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) кисет
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2085420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2085420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: かます
+** Accent accent-rd-2085420-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2085420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: かます

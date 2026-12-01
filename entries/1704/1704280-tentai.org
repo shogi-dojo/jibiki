@@ -1,0 +1,158 @@
+#+TITLE: 転貸
+#+JMDICT_ID: 1704280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんたい
+#+ROMAJI: tentai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1704280-001
+:PROPERTIES:
+:TEXT: 転貸
+:END:
+*** Priorities
+- news2
+- nf44
+** Reading rd-1704280-001
+:PROPERTIES:
+:TEXT: てんたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf44
+
+* Sense s-1704280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a01e9d35c7f9996c9d9b58542f379d15d68f636f7f3920fd312e5b99c1c1e79
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- sublease
+- sublet
+** Ukrainian glosses
+*** uk-s-1704280-001-001
+:PROPERTIES:
+:END:
+- text :: суборенда; здавання в суборенду
+** Learner notes
+*** note-s-1704280-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний та діловий термін для передавання орендованого майна третій особі. Часто поєднується з дієсловом する та означенням 無断 (без дозволу).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1704280-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 部屋の転貸は禁止だ。
+- READING :: へやのてんたいはきんしだ。
+- UK :: Здавати кімнату в суборенду заборонено.
+- FOCUS :: 転貸
+*** ex-1704280-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大家の許可なくマンションを転貸してはいけない。
+- READING :: おおやのきょかなくまんしょんをてんたいしてはいけない。
+- UK :: Не можна здавати квартиру в суборенду без дозволу власника.
+- FOCUS :: 転貸
+*** ex-1704280-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 契約書には、借主が第三者へ物件を転貸することを原則として認めないと明記されている。
+- READING :: けいやくしょには、かりぬしがだいさんしゃへぶっけんをてんたいすることをげんそくとしてみとめないとめいきされている。
+- UK :: У договорі чітко зазначено, що орендареві в принципі заборонено передавати об'єкт у суборенду третім особам.
+- FOCUS :: 転貸
+
+* Sense s-1704280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14dd2f92d45dbb60b605b9b12fd9b554dff87b1de04523fbc88e92fd71cfc0c2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1704280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untervermietung
+*** en-s-1704280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weiterverpachtung
+** Ukrainian glosses
+
+* Sense s-1704280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 466cab30086aac606539bfa4e99cd34de22d6049052a84a8e4fa063ab34e591f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1704280-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: субаренда
+*** en-s-1704280-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} сдавать в субаренду (землю, дом и т. п.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1704280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1704280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: てんたい

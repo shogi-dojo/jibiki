@@ -1,0 +1,204 @@
+#+TITLE: 変量
+#+JMDICT_ID: 1511550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんりょう
+#+ROMAJI: henryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1511550-001
+:PROPERTIES:
+:TEXT: 変量
+:END:
+** Reading rd-1511550-001
+:PROPERTIES:
+:TEXT: へんりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1511550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 987132225f51107242422395c05c09988d4251033aa7eed0d38bbc06579ae79a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- stat
+** English glosses
+- variable
+- variate
+** Ukrainian glosses
+*** uk-s-1511550-001-001
+:PROPERTIES:
+:END:
+- text :: випадкова величина; статистична змінна
+** Learner notes
+*** note-s-1511550-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін на позначення параметра, що варіюється в межах вибірки чи досліду. У загальному програмуванні й алгебрі частіше вживають 変数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1511550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 二つの変量を比べる。
+- READING :: ふたつのへんりょうをくらべる。
+- UK :: Порівнювати дві змінні величини.
+- FOCUS :: 変量
+*** ex-1511550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このグラフは年齢と収入という二つの変量の関係を示している。
+- READING :: このぐらふはねんれいとしゅうにゅうというふたつのへんりょうのかんけいをしめしている。
+- UK :: Цей графік показує зв'язок між двома змінними величинами: віком і доходом.
+- FOCUS :: 変量
+*** ex-1511550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 統計分析では、複数の変量が互いにどのように影響し合っているかを数値で捉えることが重要だ。
+- READING :: とうけいぶんせきでは、ふくすうのへんりょうがたがいにどのようにえいきょうしあっているかをすうちでとらえることがじゅうようだ。
+- UK :: У статистичному аналізі важливо кількісно зафіксувати, як кілька змінних величин взаємодіють між собою.
+- FOCUS :: 変量
+
+* Sense s-1511550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c6f28b8168790773ae126c43408d51d0b16a84b5b5f2684a1551977fe756ab4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Variable
+** Ukrainian glosses
+
+* Sense s-1511550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ba3be91e880e23c95e8db4270bc72f69d32bf083b40f052d6af6eeebf4480d00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511550-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: függvényváltozó
+*** en-s-1511550-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ingatag
+*** en-s-1511550-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: módosítható
+*** en-s-1511550-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: változtatható
+*** en-s-1511550-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: variálható
+** Ukrainian glosses
+
+* Sense s-1511550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 05fb0fc72f5bc350247a35a2a389a6da183a2253735f64e6f94b8b308bab4b97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511550-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) переменная [величина]
+** Ukrainian glosses
+
+* Sense s-1511550-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: b670476b07988ad942ef5ef72a9ff4e0875dfc68d93e8a0c41172844aed3ce6f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511550-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: varierbar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1511550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1511550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: へんりょう

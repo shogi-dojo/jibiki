@@ -1,0 +1,167 @@
+#+TITLE: そば切り
+#+JMDICT_ID: 2196880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そばきり
+#+ROMAJI: sobakiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2196880-001
+:PROPERTIES:
+:TEXT: そば切り
+:END:
+** Written form wf-2196880-002
+:PROPERTIES:
+:TEXT: 蕎麦切り
+:END:
+** Written form wf-2196880-003
+:PROPERTIES:
+:TEXT: 蕎麦切
+:END:
+*** Information
+- sK
+** Written form wf-2196880-004
+:PROPERTIES:
+:TEXT: そば切
+:END:
+*** Information
+- sK
+** Written form wf-2196880-005
+:PROPERTIES:
+:TEXT: 蕎麦きり
+:END:
+*** Information
+- sK
+** Reading rd-2196880-001
+:PROPERTIES:
+:TEXT: そばきり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2196880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66605dce5edd43aa94818c36caba87430cdead8af46b1891d446ae9e868b5f35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Cross-references
+- 蕎麦・2
+** English glosses
+- soba
+*** en-s-2196880-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanese buckwheat noodles
+** Ukrainian glosses
+*** uk-s-2196880-001-001
+:PROPERTIES:
+:END:
+- text :: соба; японська гречана локшина
+** Learner notes
+*** note-s-2196880-001-001
+:PROPERTIES:
+:END:
+- UK :: Первісна й дещо книжна назва тонко нарізаних смужок із розкачаного тіста, на відміну від страв без нарізання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2196880-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 冷たいそば切りをすする。
+- READING :: つめたいそばきりをすする。
+- UK :: Сьорбати холодну гречану локшину.
+- FOCUS :: そば切り
+*** ex-2196880-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の本では、私たちがよく知る麺のことをそば切りと書いている。
+- READING :: むかしのほんでは、わたしたちがよくしるめんのことをそばきりとかいている。
+- UK :: У давніх книжках добре відому нам гречану локшину називають «собакірі».
+- FOCUS :: そば切り
+*** ex-2196880-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 職人が包丁で細く均等に切ったそば切りは、のど越しが良くて香りも豊かだ。
+- READING :: しょくにんがほうちょうでほそくきんとうにきったそばきりは、のどごしがよくてかおりもゆたかだ。
+- UK :: Гречана локшина, тонко й рівномірно нарізана ножем майстра, легко ковтається і має насичений аромат.
+- FOCUS :: そば切り
+
+* Sense s-2196880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ff095b6f205a0e50b05603c8baec4c00f1e504f4f3fb01b4cef6dd46cc447e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2196880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buchweizen-Fadennudeln
+** Ukrainian glosses
+
+* Sense s-2196880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1579ab97382cd1a963c4df82e41caad5c04cbb8b9db1a6a80d36e1c63e12f1bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2196880-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) そば【蕎麦】2
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2196880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2196880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: そばきり

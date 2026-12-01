@@ -1,0 +1,182 @@
+#+TITLE: 弱視
+#+JMDICT_ID: 1324770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゃくし
+#+ROMAJI: jakushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1324770-001
+:PROPERTIES:
+:TEXT: 弱視
+:END:
+*** Priorities
+- news2
+- nf37
+** Reading rd-1324770-001
+:PROPERTIES:
+:TEXT: じゃくし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf37
+
+* Sense s-1324770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 86dcf658a7426f7aa002fbef0c288b6e5075e236430216254ccfd4228cfe85b1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- amblyopia
+- weak sight
+** Ukrainian glosses
+*** uk-s-1324770-001-001
+:PROPERTIES:
+:END:
+- text :: слабкий зір; амбліопія
+** Learner notes
+*** note-s-1324770-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичний і побутовий термін. У медицині позначає амбліопію (зниження гостроти зору, що не коригується окулярами), у ширшому вжитку — загальну слабкість зору (ロービジョン).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1324770-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 弱視を治療する。
+- READING :: じゃくしをちりょうする。
+- UK :: Лікувати амбліопію.
+- FOCUS :: 弱視
+*** ex-1324770-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもは早期に弱視を見つけることが大切だ。
+- READING :: こどもはそうきにじゃくしをみつけることがたいせつだ。
+- UK :: Важливо вчасно виявити слабкий зір у дитини.
+- FOCUS :: 弱視
+*** ex-1324770-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 弱視の人でも読みやすいように、文字を大きく印刷した本が図書館に置かれている。
+- READING :: じゃくしのひとでもよみやすいように、もじをおおきくいんさつしたほんがとしょかんにおかれている。
+- UK :: У бібліотеці є книжки з великим шрифтом, щоб їх було зручно читати навіть людям зі слабким зором.
+- FOCUS :: 弱視
+
+* Sense s-1324770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9e1765a318d056897c41db5157026b818ec599c1974e54f1fe9f78f6b3f194da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1324770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwachsichtig
+*** en-s-1324770-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwachsichtigkeit
+*** en-s-1324770-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amblyopie
+** Ukrainian glosses
+
+* Sense s-1324770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e5633d24035ba26859b3c0deb4f26cdf8425ac2808cbef8ef182f1b81638321a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1324770-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: слабое зрение
+*** en-s-1324770-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～の} со слабым зрением
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1324770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1324770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じゃくし
+** Accent accent-rd-1324770-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1324770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じゃくし

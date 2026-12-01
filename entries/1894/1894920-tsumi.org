@@ -1,0 +1,188 @@
+#+TITLE: 詰み
+#+JMDICT_ID: 1894920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つみ
+#+ROMAJI: tsumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1894920-001
+:PROPERTIES:
+:TEXT: 詰み
+:END:
+*** Priorities
+- news2
+- nf42
+** Reading rd-1894920-001
+:PROPERTIES:
+:TEXT: つみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf42
+
+* Sense s-1894920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9e1da64c3d10d41ffbe6c157c752f1eb7c6126ef3dba951d807c16151beb25f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- shogi
+*** Cross-references
+- 詰む・2
+** English glosses
+- checkmate
+- mate
+** Ukrainian glosses
+*** uk-s-1894920-001-001
+:PROPERTIES:
+:END:
+- text :: мат (у шьоґі)
+** Learner notes
+*** note-s-1894920-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін гри шьоґі: безвихідне становище короля, коли він під ударом і не має ходу. Походить від дієслова 詰む; у шахах зазвичай кажуть チェックメイト.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1894920-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: あと一手で詰みだ。
+- READING :: あといってでつみだ。
+- UK :: Ще один хід — і мат.
+- FOCUS :: 詰み
+*** ex-1894920-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 相手の王を追い詰めて詰みにした。
+- READING :: あいてのおうをおいつめてつみにした。
+- UK :: Я загнав короля суперника в кут і поставив мат.
+- FOCUS :: 詰み
+*** ex-1894920-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 終盤で鮮やかな手筋を決めたおかげで、見事な詰みに持ち込むことができた。
+- READING :: しゅうばんであざやかなてすじをきめたおかげで、みごとなつみにもちこむことができた。
+- UK :: Завдяки блискучій комбінації в ендшпілі вдалося довести партію до красивого мату.
+- FOCUS :: 詰み
+
+* Sense s-1894920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 764552825c40ea5d9cbca63b3dcd751d2a2d9765164385fa7551d2fd23fd75fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1894920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Matt
+*** en-s-1894920-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schachmatt
+** Ukrainian glosses
+
+* Sense s-1894920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c0102ba0ef1864a9a077e7292e1abf637464451b4f78bb7d59609dda8fdee62e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1894920-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sakk-matt
+** Ukrainian glosses
+
+* Sense s-1894920-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8ef2ce77c8f6b2cf961f90061be94b95d6c20634c053af0e73d8aaa5b947eb53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1894920-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (шахм.) мат
+** Ukrainian glosses
+
+* Sense s-1894920-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 735f88df22702f32d1deae3a7937bf3538349335a21d1652b748869f404ecd56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1894920-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schacka
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1894920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1894920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: つみ

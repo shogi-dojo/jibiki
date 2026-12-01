@@ -1,0 +1,179 @@
+#+TITLE: 質点
+#+JMDICT_ID: 1320730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しつてん
+#+ROMAJI: shitsuten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1320730-001
+:PROPERTIES:
+:TEXT: 質点
+:END:
+** Reading rd-1320730-001
+:PROPERTIES:
+:TEXT: しつてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1320730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5d36623acc78276ec32540a883a523d6b5d8c830854e205251d12bdb8be62e9e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- physics
+** English glosses
+- point mass
+- particle
+- material point
+** Ukrainian glosses
+*** uk-s-1320730-001-001
+:PROPERTIES:
+:END:
+- text :: матеріальна точка
+** Learner notes
+*** note-s-1320730-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізичний термін механіки для ідеалізованого тіла, розмірами якого можна знехтувати. На відміну від 粒子 (елементарна чи дрібна частинка), підкреслює лише масу й положення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1320730-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 物体を質点とみなす。
+- READING :: ぶったいをしつてんとみなす。
+- UK :: Тіло вважають матеріальною точкою.
+- FOCUS :: 質点
+*** ex-1320730-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 力学では惑星を質点として扱うことが多い。
+- READING :: りきがくではわくせいをしつてんとしてあつかうことがおおい。
+- UK :: У механіці планети часто розглядають як матеріальні точки.
+- FOCUS :: 質点
+*** ex-1320730-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 質点の運動方程式を立てれば、軌道と速度の変化を正確に計算できる。
+- READING :: しつてんのうんどうほうていしきをたてれば、きどうとそくどのへんかをせいかくにけいさんできる。
+- UK :: Якщо скласти рівняння руху матеріальної точки, можна точно обчислити її траєкторію та зміну швидкості.
+- FOCUS :: 質点
+
+* Sense s-1320730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b34efa5d837a5d308ac1474a5ac210847c271e5d26bf2f194e333028c9ab55c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1320730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Partikel
+*** en-s-1320730-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Korn
+*** en-s-1320730-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teilchen
+*** en-s-1320730-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Korpuskel
+** Ukrainian glosses
+
+* Sense s-1320730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 816ce7956aa5d2d8dbc4cd0068cce4b64a323a3a5d8ccf919dd5bb30137cd91a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1320730-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szemcse
+** Ukrainian glosses
+
+* Sense s-1320730-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: cd7a95976ccb2fb672194e8d899cdfbbe4f66fb87a60864db445d4e64fdb9271
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1320730-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (физ.) материальная точка; частица
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1320730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1320730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: しつてん

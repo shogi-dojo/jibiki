@@ -1,0 +1,185 @@
+#+TITLE: 週日
+#+JMDICT_ID: 1699700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅうじつ
+#+ROMAJI: shuujitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1699700-001
+:PROPERTIES:
+:TEXT: 週日
+:END:
+** Reading rd-1699700-001
+:PROPERTIES:
+:TEXT: しゅうじつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1699700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e80e2b11bd78d7c0cec89f7a6d00278779c568af5c3f70fb18d53c6331205c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- weekday
+** Ukrainian glosses
+*** uk-s-1699700-001-001
+:PROPERTIES:
+:END:
+- text :: будній день; робочий день тижня
+** Learner notes
+*** note-s-1699700-001-001
+:PROPERTIES:
+:END:
+- UK :: Дещо книжне або офіційне позначення періоду з понеділка по п'ятницю; у повсякденній мові частіше вживають 平日.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1699700-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 週日は毎日働いています。
+- READING :: しゅうじつはまいにちはたらいています。
+- UK :: У будні я працюю щодня.
+- FOCUS :: 週日
+*** ex-1699700-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 週末は混むので、美術館へは週日に行くことにしています。
+- READING :: しゅうまつはこむので、びじゅつかんへはしゅうじつにいくことにしています。
+- UK :: У вихідні там людно, тож я зазвичай ходжу до художнього музею в будній день.
+- FOCUS :: 週日
+*** ex-1699700-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この図書館は週日なら夜遅くまで開いているため、仕事帰りに立ち寄る利用者が多い。
+- READING :: このとしょかんはしゅうじつならよるおそくまであいているため、しごとがえりにたちよるりようしゃがおおい。
+- UK :: У будні ця бібліотека працює допізна, тому багато відвідувачів заходить сюди дорогою з роботи.
+- FOCUS :: 週日
+
+* Sense s-1699700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fc4b7c9a550ff7f508663d2ed81f52a62eb77e6dc273e6e0aec02ccbf93e2496
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699700-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weekdag
+*** en-s-1699700-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: werkdag
+** Ukrainian glosses
+
+* Sense s-1699700-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2801593d4c50e1c6a3bba5f9b2ffa288a011974184b97f769c84f3ec547c9d13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699700-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wochentag
+** Ukrainian glosses
+
+* Sense s-1699700-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ac55b77d5082acbd4fa98dac3374ed13bb663378ef94ce889bb0403677c7907c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699700-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: будний день; будни
+** Ukrainian glosses
+
+* Sense s-1699700-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: fcde0044d53cea3ba53aa6190f135fd6b65e63283cc899c61ddc65336d538937
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699700-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: söckendag
+*** en-s-1699700-005-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vardag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1699700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1699700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: しゅうじつ

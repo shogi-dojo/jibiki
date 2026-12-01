@@ -1,0 +1,175 @@
+#+TITLE: 掘り込む
+#+JMDICT_ID: 2793340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほりこむ
+#+ROMAJI: horikomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2793340-001
+:PROPERTIES:
+:TEXT: 掘り込む
+:END:
+** Written form wf-2793340-002
+:PROPERTIES:
+:TEXT: 掘りこむ
+:END:
+** Written form wf-2793340-003
+:PROPERTIES:
+:TEXT: 掘込む
+:END:
+** Reading rd-2793340-001
+:PROPERTIES:
+:TEXT: ほりこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2793340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29c9b3cf415d11fa84024b5e4b92d93cf4ccb9e266c5fa78ee3d1dc751f84fb7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vt
+** English glosses
+- to dig into
+** Ukrainian glosses
+*** uk-s-2793340-001-001
+:PROPERTIES:
+:END:
+- text :: викопувати заглиблення; вкопуватися в ґрунт
+** Learner notes
+*** note-s-2793340-001-001
+:PROPERTIES:
+:END:
+- UK :: Підкреслює, що виїмку роблять у самій поверхні, наприклад у схилі чи в землі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2793340-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 地面を深く掘り込む。
+- READING :: じめんをふかくほりこむ。
+- UK :: У землі викопують глибоке заглиблення.
+- FOCUS :: 掘り込む
+*** ex-2793340-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭に池を作るため、地面を掘り込んだ。
+- READING :: にわにいけをつくるため、じめんをほりこんだ。
+- UK :: Для ставка в саду викопали заглиблення в землі.
+- FOCUS :: 掘り込んだ
+*** ex-2793340-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 雨水が道に流れ出ないように、斜面を掘り込んで細い溝を作った。
+- READING :: あまみずがみちにながれでないように、しゃめんをほりこんでほそいみぞをつくった。
+- UK :: Щоб дощова вода не стікала на дорогу, на схилі викопали вузьку канаву.
+- FOCUS :: 掘り込んで
+
+* Sense s-2793340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ac64d0edef1f12858f33b3e53904c2f392455b2d5257c94dae91fe0074e395e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2793340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineingraben
+*** en-s-2793340-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineinschneiden
+*** en-s-2793340-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineinwühlen
+** Ukrainian glosses
+
+* Sense s-2793340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5a3f8b7af45b4cfbf3c8d66d844898f99cec4343b6d1d5c00950812ae885cd34
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2793340-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: зарывать (напр. в землю)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2793340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2793340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ほりこむ
+** Accent accent-rd-2793340-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2793340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ほりこむ

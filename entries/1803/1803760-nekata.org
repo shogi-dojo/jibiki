@@ -1,0 +1,192 @@
+#+TITLE: 根方
+#+JMDICT_ID: 1803760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねかた
+#+ROMAJI: nekata
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1803760-001
+:PROPERTIES:
+:TEXT: 根方
+:END:
+** Reading rd-1803760-001
+:PROPERTIES:
+:TEXT: ねかた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1803760-002
+:PROPERTIES:
+:TEXT: ねがた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1803760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 27257bf002f6c6ae9b3c6eda85fa0746fc8faa814d92654ae222c97296912e5e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- root
+- lower part
+** Ukrainian glosses
+*** uk-s-1803760-001-001
+:PROPERTIES:
+:END:
+- text :: підніжжя; нижня частина; коріння
+** Learner notes
+*** note-s-1803760-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно літературне або діалектне слово для позначення основи дерева чи споруди біля самої землі. У сучасній мові набагато частіше вживається синонім 根元.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1803760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 木の根方に座った。
+- READING :: きのねかたにすわった。
+- UK :: Я сів біля самого коріння дерева.
+- FOCUS :: 根方
+*** ex-1803760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い松の根方に小さな石仏が置かれていた。
+- READING :: ふるいまつのねかたにちいさなせきぶつがおかれていた。
+- UK :: Біля основи старої сосни стояла маленька кам'яна статуетка Будди.
+- FOCUS :: 根方
+*** ex-1803760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 冬の冷たい風を避けるように、野良猫が大きな桜の根方で丸くなって眠っていた。
+- READING :: ふゆのつめたいかぜをさけるように、のらねこがおおきなさくらのねかたでまるくなってねむっていた。
+- UK :: Ніби ховаючись від холодного зимового вітру, бездомний кіт згорнувся клубочком і спав під корінням великої сакури.
+- FOCUS :: 根方
+
+* Sense s-1803760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebc577e7efe54df005bc2f7ad2475a018052d0e820d6eb04396a7b49ba7c4f55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wurzel
+** Ukrainian glosses
+
+* Sense s-1803760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e88cb78827252d62e62230385c1a178ebcda22484fbb8687e411002e205807db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803760-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alapja vminek
+*** en-s-1803760-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ideggyök
+*** en-s-1803760-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tő
+** Ukrainian glosses
+
+* Sense s-1803760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 112107ea31940aa223fdb860b8435bc713e9b9342572d419c20174e820712f78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803760-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ねもと
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1803760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1803760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ねかた
+** Accent accent-rd-1803760-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1803760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ねかた

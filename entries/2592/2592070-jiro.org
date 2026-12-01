@@ -1,0 +1,167 @@
+#+TITLE: 地炉
+#+JMDICT_ID: 2592070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じろ
+#+ROMAJI: jiro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2592070-001
+:PROPERTIES:
+:TEXT: 地炉
+:END:
+** Reading rd-2592070-001
+:PROPERTIES:
+:TEXT: じろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2592070-002
+:PROPERTIES:
+:TEXT: ちろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2592070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8c6d1fe3835aed3b6a9a061bbcdd2d872e23b79d92cca5c35ea180e2d34b2dee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 囲炉裏
+** English glosses
+- fireplace or hearth dug into the ground or floor
+** Ukrainian glosses
+*** uk-s-2592070-001-001
+:PROPERTIES:
+:END:
+- text :: вогнище в підлозі; заглиблене вогнище
+** Learner notes
+*** note-s-2592070-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційна японська конструкція в долівці чи підлозі селянської хати, подібна до «ірорі». Вживається переважно в етнографічних і краєзнавчих текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2592070-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 古民家に地炉がある。
+- READING :: こみんかにじろがある。
+- UK :: У старій селянській хаті є заглиблене вогнище.
+- FOCUS :: 地炉
+*** ex-2592070-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬になると、家族が地炉の周りに集まる。
+- READING :: ふゆになると、かぞくがじろのまわりにあつまる。
+- UK :: З настанням зими родина збирається навколо заглибленого вогнища.
+- FOCUS :: 地炉
+*** ex-2592070-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 山奥の古い家では、今も煮炊きや暖房のために床に掘った地炉が使われている。
+- READING :: やまおくのふるいいえでは、いまもにたきやだんぼうのためにゆかにほったじろがつかわれている。
+- UK :: У старому будинку глибоко в горах і досі використовують викопане в підлозі вогнище для готування їжі та обігріву.
+- FOCUS :: 地炉
+
+* Sense s-2592070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2bc0ec9e4ee63d6c5b81ab57d4c57a6fb38735878f2a5aab19c7d76237d5355a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2592070-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in de vloer
+*** en-s-2592070-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grond verzonken haard
+** Ukrainian glosses
+
+* Sense s-2592070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bdcfc4fbd36a27fbda685b2aa2c43c897937463e7cdc61362a3f90542214b6a5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2592070-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: очаг, сделанный в земле (в полу)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2592070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2592070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じろ
+** Accent accent-rd-2592070-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2592070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちろ

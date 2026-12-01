@@ -1,0 +1,172 @@
+#+TITLE: 換価
+#+JMDICT_ID: 2789990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんか
+#+ROMAJI: kanka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2789990-001
+:PROPERTIES:
+:TEXT: 換価
+:END:
+** Reading rd-2789990-001
+:PROPERTIES:
+:TEXT: かんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2789990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 113efa123e49177041aab8714de72d3c3b199e19a91c18c0bec19daadc55d3f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- appraisal
+- estimation
+- valuation
+- realization
+- conversion (into cash)
+** Ukrainian glosses
+*** uk-s-2789990-001-001
+:PROPERTIES:
+:END:
+- text :: перетворення на гроші; реалізація майна; оцінка вартості
+** Learner notes
+*** note-s-2789990-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний і юридичний термін, часто в контексті продажу активів чи боргового майна. Вживається з дієсловом する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2789990-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 資産を換価した。
+- READING :: しさんをかんかした。
+- UK :: Активи перевели в гроші.
+- FOCUS :: 換価
+*** ex-2789990-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 急に資金が必要になり、所有していた債券を換価した。
+- READING :: きゅうにしきんがひつようになり、しょゆうしていたさいけんをかんかした。
+- UK :: Коли терміново знадобилися кошти, наявні облігації перевели в гроші.
+- FOCUS :: 換価
+*** ex-2789990-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 裁判所の手続きにより、差し押さえられた財産が売却によって換価され、債権者への返済に充てられた。
+- READING :: さいばんしょのてつづきにより、さしおさえられたざいさんがばいきゃくによってかんかされ、さいけんしゃへのへんさいにあてられた。
+- UK :: За рішенням суду арештоване майно реалізували через продаж, а виручені кошти спрямували на виплату боргів кредиторам.
+- FOCUS :: 換価
+
+* Sense s-2789990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: da4a2e412dab550f8099f95f66cfbf1ce81748a7937367976563bb50d02439a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2789990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abschätzung des Preises
+*** en-s-2789990-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schätzung
+** Ukrainian glosses
+
+* Sense s-2789990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9e911002698de81b195177d72694285c912f448630b2346a8193a6267393b0e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2789990-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: обращение в деньги, реализация
+*** en-s-2789990-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} обращать в деньги, реализовать, продавать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2789990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2789990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: かんか
+** Accent accent-rd-2789990-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2789990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: かんか

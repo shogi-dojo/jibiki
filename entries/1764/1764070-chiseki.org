@@ -1,0 +1,133 @@
+#+TITLE: 地籍
+#+JMDICT_ID: 1764070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちせき
+#+ROMAJI: chiseki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1764070-001
+:PROPERTIES:
+:TEXT: 地籍
+:END:
+** Reading rd-1764070-001
+:PROPERTIES:
+:TEXT: ちせき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1764070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4cd832a85d335f3a2fc14f419752d6d1c019d280022143da766c19e3060aa095
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- land register
+** Ukrainian glosses
+*** uk-s-1764070-001-001
+:PROPERTIES:
+:END:
+- text :: земельний кадастр; реєстр земель
+** Learner notes
+*** note-s-1764070-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний та адміністративний термін для офіційного обліку меж, площі, номерів і власників ділянок; уживається в сполуці 地籍調査 (кадастрова зйомка).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1764070-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 地籍を調べる。
+- READING :: ちせきをしらべる。
+- UK :: Перевірити дані земельного кадастру.
+- FOCUS :: 地籍
+*** ex-1764070-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 土地を売買する前に、まず市役所で地籍を確認した。
+- READING :: とちをばいばいするまえに、まずしやくしょでちせきをかくにんした。
+- UK :: Перед купівлею-продажем землі я спершу перевірив кадастрові дані в мерії.
+- FOCUS :: 地籍
+*** ex-1764070-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 災害のあとでは境界線が曖昧になりやすいため、正確な地籍を把握しておくことが重要だ。
+- READING :: さいがいのあとではきょうかいせんがあいまいになりやすいため、せいかくなちせきをはあくしておくことがじゅうようだ。
+- UK :: Після стихійного лиха межі ділянок легко зміщуються, тому важливо мати точні дані земельного реєстру.
+- FOCUS :: 地籍
+
+* Sense s-1764070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f671b7c077f4db3df13c90991d473e4e1e357c63cb45adadc001cb93da772f4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1764070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grundbuch
+** Ukrainian glosses
+
+* Sense s-1764070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 35069d3e2f3d68c762e2ad6588a3d96c2d24b268baa4f4d6d5ebdf1df6f7b760
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1764070-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: учёт (регистрация) земельных участков; поземельный кадастр; земельные документы
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1764070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1764070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちせき

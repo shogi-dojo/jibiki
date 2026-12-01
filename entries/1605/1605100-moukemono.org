@@ -1,0 +1,185 @@
+#+TITLE: 儲けもの
+#+JMDICT_ID: 1605100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もうけもの
+#+ROMAJI: moukemono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1605100-001
+:PROPERTIES:
+:TEXT: 儲けもの
+:END:
+** Written form wf-1605100-002
+:PROPERTIES:
+:TEXT: 儲け物
+:END:
+** Written form wf-1605100-003
+:PROPERTIES:
+:TEXT: もうけ物
+:END:
+*** Information
+- sK
+** Written form wf-1605100-004
+:PROPERTIES:
+:TEXT: 儲物
+:END:
+*** Information
+- sK
+** Reading rd-1605100-001
+:PROPERTIES:
+:TEXT: もうけもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1605100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0429d8940efa8688acda3fbca06fb8159280e12377570fe68915e64f7b3d0cc5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- good bargain
+- (a) find
+- godsend
+- (a) steal
+** Ukrainian glosses
+*** uk-s-1605100-001-001
+:PROPERTIES:
+:END:
+- text :: вигідна покупка; вдала знахідка; несподівана удача
+** Learner notes
+*** note-s-1605100-001-001
+:PROPERTIES:
+:END:
+- UK :: У розмові так оцінюють результат, який перевершив очікування. Слово доречне й тоді, коли гроші взагалі ні до чого.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1605100-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この椅子は儲けものだ。
+- READING :: このいすはもうけものだ。
+- UK :: Цей стілець — вдала покупка.
+- FOCUS :: 儲けもの
+*** ex-1605100-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: こんな値段で新品が買えたのは儲けものだった。
+- READING :: こんなねだんでしんぴんがかえたのはもうけものだった。
+- UK :: Пощастило купити нову річ за таку ціну.
+- FOCUS :: 儲けもの
+*** ex-1605100-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 目当ての店は閉まっていたけれど、帰り道でおいしいパン屋を見つけたから、今日は儲けものだった。
+- READING :: めあてのみせはしまっていたけれど、かえりみちでおいしいぱんやをみつけたから、きょうはもうけものだった。
+- UK :: Крамниця, до якої я йшов, була зачинена, зате дорогою додому я знайшов пекарню зі смачним хлібом. Оце пощастило.
+- FOCUS :: 儲けもの
+
+* Sense s-1605100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cf22d9e66d1e75b31ed7923b73abb0b1613d7583f92f348c77bec10f9139b247
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1605100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unerwarteter Gewinn
+*** en-s-1605100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: guter Kauf
+** Ukrainian glosses
+
+* Sense s-1605100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e744c126dea1e2fc17f04761ce4610bb18c67ed42f0c3b8d3b8d16c51c7c0d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1605100-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) выгодная сделка
+*** en-s-1605100-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) [счастливая] находка, удача
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1605100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1605100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: もうけもの
+** Accent accent-rd-1605100-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1605100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: もうけもの

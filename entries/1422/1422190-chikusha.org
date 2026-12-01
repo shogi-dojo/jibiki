@@ -1,0 +1,177 @@
+#+TITLE: 畜舎
+#+JMDICT_ID: 1422190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちくしゃ
+#+ROMAJI: chikusha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1422190-001
+:PROPERTIES:
+:TEXT: 畜舎
+:END:
+** Reading rd-1422190-001
+:PROPERTIES:
+:TEXT: ちくしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1422190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe6255678286ae8be119d10900c8d06b731a18de608050251150a354e8b54b7b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cattle shed
+- barn
+** Ukrainian glosses
+*** uk-s-1422190-001-001
+:PROPERTIES:
+:END:
+- text :: хлів; тваринницьке приміщення; стайня
+** Learner notes
+*** note-s-1422190-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальна назва споруд для утримання свійської худоби (корів, свиней, коней тощо). Часто трапляється в сільськогосподарських статтях, новинах і документах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1422190-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 朝早く畜舎を掃除する。
+- READING :: あさはやくちくしゃをそうじする。
+- UK :: Рано-вранці прибирати в хліві.
+- FOCUS :: 畜舎
+*** ex-1422190-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい畜舎が完成し、牛たちが広い場所へ移された。
+- READING :: あたらしいちくしゃがかんせいし、うしたちがひろいばしょへうつされた。
+- UK :: Будівництво нового корівника завершилося, і корів перевели до просторішого приміщення.
+- FOCUS :: 畜舎
+*** ex-1422190-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 冬場に備えて、農家の人々は畜舎の断熱材を点検して隙間風を防ぐ作業を行った。
+- READING :: ふゆばにそなえて、のうかのひとびとはちくしゃのだんねつざいをてんけんしてすきまかぜをふせぐさぎょうをおこなった。
+- UK :: Готуючись до зими, фермери перевірили теплоізоляцію в хлівах і усунули щілини, щоб не було протягів.
+- FOCUS :: 畜舎
+
+* Sense s-1422190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 31752c72c5045e7b640b915bf67599e9f1e08ef84f0e0bcb5ae4dee9f6b8cb61
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Viehstall
+*** en-s-1422190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stall
+** Ukrainian glosses
+
+* Sense s-1422190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e1e86f83428daf1b42d6f0ecbe44ac6f86efc5c182bcd3e7c46967665b22a3c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422190-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szénapajta
+** Ukrainian glosses
+
+* Sense s-1422190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9acf47cbe5cf15cc84a339a4788a86e1b762d43b3ac219497f2cb910e974a7e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422190-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: хлев; помещение для скота (всякого)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1422190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1422190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちくしゃ
+** Accent accent-rd-1422190-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1422190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちくしゃ

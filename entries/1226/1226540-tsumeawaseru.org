@@ -1,0 +1,186 @@
+#+TITLE: 詰め合わせる
+#+JMDICT_ID: 1226540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つめあわせる
+#+ROMAJI: tsumeawaseru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1226540-001
+:PROPERTIES:
+:TEXT: 詰め合わせる
+:END:
+** Written form wf-1226540-002
+:PROPERTIES:
+:TEXT: 詰め合せる
+:END:
+*** Information
+- sK
+** Written form wf-1226540-003
+:PROPERTIES:
+:TEXT: 詰合わせる
+:END:
+*** Information
+- sK
+** Written form wf-1226540-004
+:PROPERTIES:
+:TEXT: 詰合せる
+:END:
+*** Information
+- sK
+** Reading rd-1226540-001
+:PROPERTIES:
+:TEXT: つめあわせる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1226540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 459a73b12d486c0af7d3d3677d9a4de4569fe90b9ce518dee98c79c72393d387
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to pack (e.g. an assortment of goods)
+- to put together
+** Ukrainian glosses
+*** uk-s-1226540-001-001
+:PROPERTIES:
+:END:
+- text :: формувати асорті; пакувати набором
+** Learner notes
+*** note-s-1226540-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехідне дієслово, зазвичай уживане щодо подарункових коробок із різними солодощами, фруктами чи закусками. Іменникова форма — «詰め合わせ».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1226540-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: お菓子を箱に詰め合わせる。
+- READING :: おかしをはこにつめあわせる。
+- UK :: Складати різне печиво в коробку.
+- FOCUS :: 詰め合わせる
+*** ex-1226540-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 季節の果物をかごに詰め合わせて贈り物にした。
+- READING :: きせつのくだものをかごにつめあわせておくりものにした。
+- UK :: Я зібрала в кошик сезонні фрукти й зробила подарунковий набір.
+- FOCUS :: 詰め合わせて
+*** ex-1226540-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 店長は客の好みに合わせて、焼き菓子と紅茶をバランスよく詰め合わせた特別なセットを用意した。
+- READING :: てんちょうはきゃくのこのみにあわせて、やきがしとこうちゃをばらんすよくつめあわせたとくべつなせっとをよういした。
+- UK :: Керуючий крамницею підготував особливий набір, вдало поєднавши в ньому випічку й чорний чай за смаком покупця.
+- FOCUS :: 詰め合わせた
+
+* Sense s-1226540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e59578499251ac7ba08243abaaa51b29702771a26eba242d1a404015c42b7558
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1226540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: als Sortiment verpacken
+*** en-s-1226540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusammenpacken
+*** en-s-1226540-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kombinieren
+** Ukrainian glosses
+
+* Sense s-1226540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 42e293637bdf4c58ae12d6d9c891de9b285fe160f985bb70559b482985548b0e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1226540-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: составить комплект (набор)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1226540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1226540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: つめあわせる
+** Accent accent-rd-1226540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1226540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: つめあわせる

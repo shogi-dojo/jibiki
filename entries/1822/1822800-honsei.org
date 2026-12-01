@@ -1,0 +1,141 @@
+#+TITLE: 本姓
+#+JMDICT_ID: 1822800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんせい
+#+ROMAJI: honsei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1822800-001
+:PROPERTIES:
+:TEXT: 本姓
+:END:
+** Reading rd-1822800-001
+:PROPERTIES:
+:TEXT: ほんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1822800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b5e5e5b5d6842a2b8597f6c223e37b1e36c5037d982eb6d681ba91b6a9945577
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- real or original name
+** Ukrainian glosses
+*** uk-s-1822800-001-001
+:PROPERTIES:
+:END:
+- text :: справжнє прізвище; первісне прізвище
+** Learner notes
+*** note-s-1822800-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово на позначення родового імені від народження до шлюбу чи всиновлення або справжнього імені людини, відомої під псевдонімом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1822800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 戸籍で自分の本姓を調べた。
+- READING :: こせきでじぶんのほんせいをしらべた。
+- UK :: Я перевірив своє первісне прізвище в родинному реєстрі.
+- FOCUS :: 本姓
+*** ex-1822800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 結婚後は配偶者の姓を名乗っているが、本姓への思い入れも強い。
+- READING :: けっこんごははいぐうしゃのせいをなのっているが、ほんせいへのおもいいれもつよい。
+- UK :: Після одруження я користуюся прізвищем партнера, проте й первісне прізвище мені дуже дороге.
+- FOCUS :: 本姓
+*** ex-1822800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: その作家は長年ペンネームで活動していたため、死後に公表されるまで本姓を知る人はほとんどいなかった。
+- READING :: そのさっかはながねんぺんねーむでかつどうしていたため、しごにこうひょうされるまでほんせいをしるひとはほとんどいなかった。
+- UK :: Оскільки той письменник багато років працював під псевдонімом, до оприлюднення після його смерті майже ніхто не знав його справжнього прізвища.
+- FOCUS :: 本姓
+
+* Sense s-1822800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4a8963ce9045b28caf12eb63d5b5c77a9c64c767a0d38e833e6748abc8bc2323
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eigentlicher Familienname
+*** en-s-1822800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ursprünglicher Familienname
+** Ukrainian glosses
+
+* Sense s-1822800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a5dc4ae7505a5dd1d3f6fab4bd80f14d13a6cb584407cc23ed7b3f02f682b83a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822800-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: настоящая фамилия; прежняя фамилия (до изменения)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1822800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1822800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ほんせい

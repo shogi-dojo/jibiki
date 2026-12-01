@@ -1,0 +1,183 @@
+#+TITLE: 銃砲
+#+JMDICT_ID: 1337090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅうほう
+#+ROMAJI: juuhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1337090-001
+:PROPERTIES:
+:TEXT: 銃砲
+:END:
+*** Priorities
+- news2
+- nf33
+** Reading rd-1337090-001
+:PROPERTIES:
+:TEXT: じゅうほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf33
+
+* Sense s-1337090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b37175b55e11e24c917baf4dc16955f83d6fb958eae658a03e9cf439600daa90
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- guns
+- firearms
+** Ukrainian glosses
+*** uk-s-1337090-001-001
+:PROPERTIES:
+:END:
+- text :: вогнепальна зброя; рушниці й гармати
+** Learner notes
+*** note-s-1337090-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційний та юридичний термін, що об'єднує ручну вогнепальну зброю та артилерію. Трапляється у назвах законів, зокрема «銃砲刀剣類所持等取締法».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1337090-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 銃砲の所持は禁止されている。
+- READING :: じゅうほうのしょじはきんしされている。
+- UK :: Володіння вогнепальною зброєю заборонене.
+- FOCUS :: 銃砲
+*** ex-1337090-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ここでは銃砲の扱いに厳しい規則がある。
+- READING :: ここではじゅうほうのあつかいにきびしいきそくがある。
+- UK :: Тут діють суворі правила щодо поводження з вогнепальною зброєю.
+- FOCUS :: 銃砲
+*** ex-1337090-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 博物館には百年以上前に使われていた古い銃砲が静かに並んでいる。
+- READING :: はくぶつかんにはひゃくねんいじょうまえにつかわれていたふるいじゅうほうがしずかにならんでいる。
+- UK :: У музеї впорядковано виставлено старовинну вогнепальну зброю, якою користувалися понад сто років тому.
+- FOCUS :: 銃砲
+
+* Sense s-1337090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e6f2c5e1bd760d64fa3ec7e20e43705269656fc1e7589bd882f2823cacf75017
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1337090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuerwaffe
+*** en-s-1337090-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schusswaffe
+** Ukrainian glosses
+
+* Sense s-1337090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 06a012f6f2798e7f0ac4840d3ed6119c52319866b8c99880fff106d2fe6d2e6b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1337090-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: огнестрельное оружие
+** Ukrainian glosses
+
+* Sense s-1337090-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: aa1ab1947f24fca6b282aeeeef35b5fadf3624d72b79012c5479bb236e4d62f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1337090-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pistola
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1337090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1337090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じゅうほう
+** Accent accent-rd-1337090-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1337090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じゅうほう

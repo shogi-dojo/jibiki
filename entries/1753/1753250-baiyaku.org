@@ -1,0 +1,181 @@
+#+TITLE: 売薬
+#+JMDICT_ID: 1753250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばいやく
+#+ROMAJI: baiyaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1753250-001
+:PROPERTIES:
+:TEXT: 売薬
+:END:
+** Written form wf-1753250-002
+:PROPERTIES:
+:TEXT: 売り薬
+:END:
+** Reading rd-1753250-001
+:PROPERTIES:
+:TEXT: ばいやく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 売薬
+** Reading rd-1753250-002
+:PROPERTIES:
+:TEXT: うりぐすり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1753250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af6e61c864ce099fc5ebcf0e39d8c5f3b48dd9eeb846ce7209688d818d4bddec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- patent medicine
+- nonprescription drug
+** Ukrainian glosses
+*** uk-s-1753250-001-001
+:PROPERTIES:
+:END:
+- text :: ліки без рецепта; готові аптечні препарати
+** Learner notes
+*** note-s-1753250-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначає розфасовані медикаменти масового виробництва, що продаються вільно без призначення лікаря; історично також — крам мандрівних аптекарів. У сучасній Японії частіше вживають 市販薬.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1753250-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 風邪をひいたので売薬を買う。
+- READING :: かぜをひいたのでばいやくをかう。
+- UK :: Оскільки я застудився, купую ліки без рецепта.
+- FOCUS :: 売薬
+*** ex-1753250-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 軽い頭痛だったので、病院へは行かず近くの薬局で売薬を手に入れた。
+- READING :: かるいずつうだったので、びょういんへはいかずちかくのやっきょくでばいやくをてにいれた。
+- UK :: Головний біль був легким, тому я не пішов до лікарні, а купив готовий препарат у сусідній аптеці.
+- FOCUS :: 売薬
+*** ex-1753250-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: かつては行商人が各家庭を回って売薬の箱を置き、使った分だけあとから代金を精算する仕組みがあった。
+- READING :: かつてはぎょうしょうにんがかくかていをまわってばいやくのはこをおき、つかったぶんだけあとからだいきんをせいさんするしくみがあった。
+- UK :: Колись мандрівні торговці обходили домівки й залишали скриньки з готовими ліками, а платили за них пізніше — лише за те, що використали.
+- FOCUS :: 売薬
+
+* Sense s-1753250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ef63b500676699bd5fd0c24e5fac6f2f43a8a0f8abdb4ea74703f821c34dd8dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1753250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verkäufliches Medikament
+** Ukrainian glosses
+
+* Sense s-1753250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b5626a5d8b5e23d20878ba4e29a9d2815889046c9a044b72c754188488ae6f3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1753250-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: готовые лекарства
+** Ukrainian glosses
+
+* Sense s-1753250-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b6956fa24430fa746aa17974c2cd21a1d7a02312e7908b3f01127a15f518182e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1753250-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: patentmedicin
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1753250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1753250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ばいやく
+** Accent accent-rd-1753250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1753250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: うりぐすり

@@ -1,0 +1,159 @@
+#+TITLE: 崩ずる
+#+JMDICT_ID: 2268060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうずる
+#+ROMAJI: houzuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2268060-001
+:PROPERTIES:
+:TEXT: 崩ずる
+:END:
+** Reading rd-2268060-001
+:PROPERTIES:
+:TEXT: ほうずる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2268060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02603cddf7aae4342db5b6ab187c8861d32aad05b02371b901776e54cf746a1a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- vz
+- vi
+** English glosses
+- to die (of the emperor, etc.)
+** Ukrainian glosses
+*** uk-s-2268060-001-001
+:PROPERTIES:
+:END:
+- text :: померти (про імператора чи найвищу особу держави); спочити
+** Learner notes
+*** note-s-2268060-001-001
+:PROPERTIES:
+:END:
+- UK :: Високоповажне книжне дієслово про смерть монарха, синонімічне до 崩御する. У сучасних текстах трапляється переважно в історичних працях і хроніках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2268060-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 老いた皇帝が崩ずる。
+- READING :: おいたこうていがほうずる。
+- UK :: Помирає старий імператор.
+- FOCUS :: 崩ずる
+*** ex-2268060-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先代の天皇が崩じたとき、国中が深い悲しみに包まれた。
+- READING :: せんだいのてんのうがほうじたとき、くにじゅうがふかいかなしみにつつまれた。
+- UK :: Коли спочив попередній імператор, усю країну огорнув глибокий сум.
+- FOCUS :: 崩じた
+*** ex-2268060-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長年にわたり国を治めた国王が崩じて間もなく、宮廷で次の王位をめぐる議論が始まった。
+- READING :: ながねんにわたりくにをおさめたこくおうがほうじてまもなく、きゅうていでつぎのおういをめぐるぎろんがはじまった。
+- UK :: Щойно король, який правив країною багато років, спочив, при дворі одразу почалися суперечки щодо наступника престолу.
+- FOCUS :: 崩じて
+
+* Sense s-2268060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20fd4e8ae13e1f7e6ab4439b441f374ac54c4d4cec29290946824a8a6f0f36e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2268060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dahinscheiden
+*** en-s-2268060-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: versterben
+** Ukrainian glosses
+
+* Sense s-2268060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a24b82957e24afc1f608f9055b748613df534674294315dd1c4ac15945d9b2ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2268060-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ほうぎょ【崩御】(～する)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2268060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2268060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ほうずる
+** Accent accent-rd-2268060-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2268060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ほうずる

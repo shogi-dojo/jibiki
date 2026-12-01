@@ -1,0 +1,142 @@
+#+TITLE: 従価税
+#+JMDICT_ID: 1635750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅうかぜい
+#+ROMAJI: juukazei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1635750-001
+:PROPERTIES:
+:TEXT: 従価税
+:END:
+** Reading rd-1635750-001
+:PROPERTIES:
+:TEXT: じゅうかぜい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1635750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 96bf721f7e365834ed6424c257f9c92b16ad9278a365d3e40d1d76def82bd8e4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ad valorem duty
+- ad valorem tax
+** Ukrainian glosses
+*** uk-s-1635750-001-001
+:PROPERTIES:
+:END:
+- text :: адвалорний податок; адвалорне мито
+** Learner notes
+*** note-s-1635750-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний термін для податку чи мита, розмір якого розраховується у відсотках від вартості товару. Протиставляється 従量税 (специфічному миту за вагу чи кількість).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1635750-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この品物には従価税がかかる。
+- READING :: このしなものにはじゅうかぜいがかかる。
+- UK :: На цей товар нараховується адвалорне мито.
+- FOCUS :: 従価税
+*** ex-1635750-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 輸入品の価格が上がると、従価税の額もそれに応じて増える。
+- READING :: ゆにゅうひんのかかくがあがると、じゅうかぜいのがくもそれにおうじてふえる。
+- UK :: Коли ціна імпортного товару зростає, відповідно збільшується й сума адвалорного мита.
+- FOCUS :: 従価税
+*** ex-1635750-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 国際貿易のルールでは、商品の種類や価格変動の大きさを考慮して、従価税と従量税を使い分けることがある。
+- READING :: こくさいぼうえきのるーるでは、しょうひんのしゅるいやかかくへんどうのおおきさをこうりょして、じゅうかぜいとじゅうりょうぜいをつかいわけることがある。
+- UK :: У правилах міжнародної торгівлі залежно від виду товару та коливань цін іноді поєднують чи розмежовують адвалорне й специфічне мито.
+- FOCUS :: 従価税
+
+* Sense s-1635750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3c228e31185c4240cbc7abf571061c501d52aef4d005affbb706a0fed9559767
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1635750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wertzoll
+*** en-s-1635750-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wertsteuer
+** Ukrainian glosses
+
+* Sense s-1635750-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f5d7fb29a72fb8ab1a9ba2509c2678da24a274e6db66ff42bdc1b506124dc4b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1635750-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эк.) адвалёрная пошлина
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1635750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1635750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じゅうかぜい

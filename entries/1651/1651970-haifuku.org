@@ -1,0 +1,153 @@
+#+TITLE: 拝復
+#+JMDICT_ID: 1651970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいふく
+#+ROMAJI: haifuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1651970-001
+:PROPERTIES:
+:TEXT: 拝復
+:END:
+** Reading rd-1651970-001
+:PROPERTIES:
+:TEXT: はいふく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1651970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 975627b86de19f49ee377de433ba4e96447ddb0eb560b6b88f049211f3fc3cad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+- n
+*** Sense information
+- salutation of a formal letter of response
+** English glosses
+- Dear Sir or Madam, in reply to your letter ...
+** Ukrainian glosses
+*** uk-s-1651970-001-001
+:PROPERTIES:
+:END:
+- text :: у відповідь на Ваш лист; шановний добродію (на початку листа-відповіді)
+** Learner notes
+*** note-s-1651970-001-001
+:PROPERTIES:
+:END:
+- UK :: Урочисте епістолярне вітання на початку офіційної чи ввічливої кореспонденції; наприкінці такого тексту зазвичай пишуть 敬具. У сучасному електронному листуванні трапляється рідко.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1651970-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 拝復、お手紙を確かに受け取りました。
+- READING :: はいふく、おてがみをたしかにうけとりました。
+- UK :: У відповідь на Ваш лист повідомляю, що успішно отримав його.
+- FOCUS :: 拝復
+*** ex-1651970-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 取引先への丁寧な返事の冒頭に、「拝復」と書いた。
+- READING :: とりひきさきへのていねいなへんじのぼうとうに、「はいふく」とかいた。
+- UK :: На початку ввічливої відповіді діловому партнерові я написав «у відповідь на Ваш лист».
+- FOCUS :: 拝復
+*** ex-1651970-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 恩師からの手紙に対する返事だったので、礼儀を重んじて「拝復」から書き始めることにした。
+- READING :: おんしからのてがみにたいするへんじだったので、れいぎをおもんじて「はいふく」からかきはじめることにした。
+- UK :: Оскільки це була відповідь на лист від учителя, з поваги до етикету я вирішив почати її з поважної формули «у відповідь на Ваш лист».
+- FOCUS :: 拝復
+
+* Sense s-1651970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a84456633d133dcfb6b9578c98e9d56fc212039b2b45775dd216c6b06445032
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1651970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beantwortung eines Briefes (besch.-höfl.)
+** Ukrainian glosses
+
+* Sense s-1651970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4967af4b0501593dc32ca68a1974fc1d4c93a77c2f04e94b4c51866ebf2e7edc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1651970-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эпист.) в ответ на Ваше письмо
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1651970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1651970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: はいふく
+** Accent accent-rd-1651970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1651970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: はいふく

@@ -1,0 +1,187 @@
+#+TITLE: 分筆
+#+JMDICT_ID: 1622190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんぴつ
+#+ROMAJI: bunpitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1622190-001
+:PROPERTIES:
+:TEXT: 分筆
+:END:
+** Reading rd-1622190-001
+:PROPERTIES:
+:TEXT: ぶんぴつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1622190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e271bcf216f9747aa581e33ec8c4d44681feeb8af0cfc697c06bc6cc0935d2a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- subdivision of a lot
+** Ukrainian glosses
+*** uk-s-1622190-001-001
+:PROPERTIES:
+:END:
+- text :: поділ земельної ділянки
+** Learner notes
+*** note-s-1622190-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний і кадастровий термін для офіційного поділу однієї зареєстрованої ділянки на кілька окремих об'єктів власності. Антонім — 合筆.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1622190-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 広い土地を分筆する。
+- READING :: ひろいとちをぶんぴつする。
+- UK :: Поділити велику земельну ділянку.
+- FOCUS :: 分筆
+*** ex-1622190-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 相続の手続きを進めるために、親から受け継いだ土地をきょうだいで分筆することにした。
+- READING :: そうぞくのてつづきをすすめるために、おやからうけついだとちをきょうだいでぶんぴつすることにした。
+- UK :: Щоб оформити спадщину, ми з братами й сестрами вирішили поділити успадковану від батьків ділянку.
+- FOCUS :: 分筆
+*** ex-1622190-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 敷地の一部を売却する際には、測量を行って法務局で分筆の登記を申請する必要がある。
+- READING :: しきちのいちぶをばいきゃくするさいには、そくりょうをおこなってほうむきょくでぶんぴつのとうきをしんせいするひつようがある。
+- UK :: Під час продажу частини ділянки потрібно провести межування й подати до реєстраційного відомства заяву на реєстрацію її поділу.
+- FOCUS :: 分筆
+
+* Sense s-1622190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e43d8ca51612cf4b5285a7053a4832ea065f09eab62d443cae9d190213e66109
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1622190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterteilung einer Parzelle
+** Ukrainian glosses
+
+* Sense s-1622190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8311a8cb59dc2965824813162ee72ab0cfe3b019d086e333e2c84c1789943c11
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1622190-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alosztály
+*** en-s-1622190-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fülke
+*** en-s-1622190-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parcellázás
+** Ukrainian glosses
+
+* Sense s-1622190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6e67c31d6d617ebb70807367f62bcd3d1b43613adb47fc18423689d5a2bbd7ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1622190-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) раздел участка (земельного)
+** Ukrainian glosses
+
+* Sense s-1622190-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 860b50af7e819989a79d75691fe4de263706f34add56533689a105400e3d96e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1622190-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: underavdelning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1622190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1622190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ぶんぴつ

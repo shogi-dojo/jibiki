@@ -1,0 +1,183 @@
+#+TITLE: 支隊
+#+JMDICT_ID: 1310210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: したい
+#+ROMAJI: shitai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1310210-001
+:PROPERTIES:
+:TEXT: 支隊
+:END:
+** Written form wf-1310210-002
+:PROPERTIES:
+:TEXT: 枝隊
+:END:
+** Reading rd-1310210-001
+:PROPERTIES:
+:TEXT: したい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1310210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7bbf2635f60698904029dabfaf69ddaa4433e1a43375844a0dae010e54e3eccf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 本隊・1
+** English glosses
+- detached force
+- detachment
+** Ukrainian glosses
+*** uk-s-1310210-001-001
+:PROPERTIES:
+:END:
+- text :: окремий загін; виділений підрозділ
+** Learner notes
+*** note-s-1310210-001-001
+:PROPERTIES:
+:END:
+- UK :: Військовий термін: підрозділ, тимчасово виокремлений з основного з'єднання для виконання самостійного завдання (розвідки, прикриття, флангового удару тощо).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1310210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 隊長は山へ偵察の支隊を送った。
+- READING :: たいちょうはやまへていさつのしたいをおくった。
+- UK :: Командир відправив у гори розвідувальний загін.
+- FOCUS :: 支隊
+*** ex-1310210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本隊から離れた支隊が、敵の動きを後ろから監視していた。
+- READING :: ほんたいからはなれたしたいが、てきのうごきをうしろからかんししていた。
+- UK :: Окремий загін, що відійшов від основних сил, стежив із тилу за пересуванням противника.
+- FOCUS :: 支隊
+*** ex-1310210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 悪天候で通信が途絶えるなか、先行していた支隊は予定どおり夜明け前に橋の確保に成功した。
+- READING :: あくてんこうでつうしんがとだえるなか、せんこうしていたしたいはよていどおりよあけまえにはしのかくほにせいこうした。
+- UK :: Попри те що через негоду обірвався зв'язок, передовий загін, як і планувалося, до світанку зумів зайняти міст.
+- FOCUS :: 支隊
+
+* Sense s-1310210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c55b530150aa52f706ca4d16c22e0c87e999265ec6972d867eaa312830620f5a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1310210-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {mil.} detachement
+** Ukrainian glosses
+
+* Sense s-1310210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c45c0dca056b9a34a748ac298efc43bce4ec84028a75546efcc0f43b9a58109d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1310210-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abteilung
+*** en-s-1310210-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Detachement
+** Ukrainian glosses
+
+* Sense s-1310210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7cd79c4a0e8100f1ca3957996b8a76b50cfe37790b40b2a33f5ba25b47a6e9eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1310210-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: [отдельный] отряд
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1310210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1310210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: したい
+** Accent accent-rd-1310210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1310210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: したい

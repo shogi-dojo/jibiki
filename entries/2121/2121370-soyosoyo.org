@@ -1,0 +1,179 @@
+#+TITLE: そよそよ
+#+JMDICT_ID: 2121370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そよそよ
+#+ROMAJI: soyosoyo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2121370-001
+:PROPERTIES:
+:TEXT: そよそよ
+:NO_KANJI: false
+:END:
+** Reading rd-2121370-002
+:PROPERTIES:
+:TEXT: ソヨソヨ
+:NO_KANJI: false
+:END:
+
+* Sense s-2121370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 899fcec134ff0ecc6c085aa47a66e51af5f4c26cf9d9ac9c958229ef74f3c51e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- gently (of the wind)
+- softly
+** Ukrainian glosses
+*** uk-s-2121370-001-001
+:PROPERTIES:
+:END:
+- text :: легенько; тихо; ледь чутно
+** Learner notes
+*** note-s-2121370-001-001
+:PROPERTIES:
+:END:
+- UK :: Ономатопея на позначення лагідного подиху вітру. Часто поєднується з часткою と та дієсловом 吹く («дути»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2121370-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 春風がそよそよ吹く。
+- READING :: はるかぜがそよそよふく。
+- UK :: Весняний вітерець легенько віє.
+- FOCUS :: そよそよ
+*** ex-2121370-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窓を開けると、涼しい風がそよそよと部屋に入ってきた。
+- READING :: まどをあけると、すずしいかぜがそよそよとへやにはいってきた。
+- UK :: Коли я відчинив вікно, до кімнати тихо повіяв прохолодний вітерець.
+- FOCUS :: そよそよ
+*** ex-2121370-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 木陰の椅子に座っていると、枝葉を揺らす風がそよそよと頬をなでて、思わず眠くなってしまった。
+- READING :: こかげのいすにすわっていると、えだはをゆらすかぜがそよそよとほほをなでて、おもわずねむくなってしまった。
+- UK :: Коли я сидів на стільці в затінку дерев, вітерець, що гойдав гілля, лагідно торкався щік, і мене мимоволі хилило на сон.
+- FOCUS :: そよそよ
+
+* Sense s-2121370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f004c8b9a490b74a82518617f21b1762386545bd7c97eae8c35fe9e82495b679
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2121370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sanft (Blasen des Windes od. Bewegung der Bäume im Wind)
+** Ukrainian glosses
+
+* Sense s-2121370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 08c7650c6d328f2c431ff3f6bdf54b8668dd82e61b618e5f3517421b72fb273f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2121370-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ономат.): 風がそよそよ吹く дует лёгкий ветерок
+** Ukrainian glosses
+
+* Sense s-2121370-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 432ebb51033f5dc999247a18c3e59bf4d84856c0882d9b7e69b1772dab66084b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2121370-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: soplar suavemente el viento
+*** en-s-2121370-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: correr una suave brisa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2121370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2121370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: そよそよ
+** Accent accent-rd-2121370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2121370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ソヨソヨ

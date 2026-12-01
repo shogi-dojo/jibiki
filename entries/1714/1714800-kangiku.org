@@ -1,0 +1,167 @@
+#+TITLE: 寒菊
+#+JMDICT_ID: 1714800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんぎく
+#+ROMAJI: kangiku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1714800-001
+:PROPERTIES:
+:TEXT: 寒菊
+:END:
+** Reading rd-1714800-001
+:PROPERTIES:
+:TEXT: かんぎく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1714800-002
+:PROPERTIES:
+:TEXT: カンギク
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1714800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5864529fa211d756a1260ed832b0551ddd5eddbc7d7bc3a0c597b84dd5ed4385
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- winter chrysanthemum (cultivar of Chrysanthemum indicum)
+** Ukrainian glosses
+*** uk-s-1714800-001-001
+:PROPERTIES:
+:END:
+- text :: зимова хризантема
+** Learner notes
+*** note-s-1714800-001-001
+:PROPERTIES:
+:END:
+- UK :: Сорт дрібноквіткових рослин, що цвітуть пізньої осені та взимку. У японській культурі символізує стійкість перед холодами й належить до традиційних зимових слів у поезії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1714800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 庭に寒菊が咲いている。
+- READING :: にわにかんぎくがさいている。
+- UK :: У саду цвіте зимова хризантема.
+- FOCUS :: 寒菊
+*** ex-1714800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い朝に黄色い寒菊を見つけた。
+- READING :: さむいあさにきいろいかんぎくをみつけた。
+- UK :: Холодного ранку я помітив жовту зимову хризантему.
+- FOCUS :: 寒菊
+*** ex-1714800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 霜が降り始めた厳しい冬の庭でも、寒菊だけは鮮やかな花を咲かせて人々の目を楽しませている。
+- READING :: しもがふりはじめたきびしいふゆのにわでも、かんぎくだけはあざやかなはなをさかせてひとびとのめをたのしませている。
+- UK :: Навіть у суворому зимовому саду, де вже впав іній, лише зимові хризантеми розквітають яскравими барвами й тішать око.
+- FOCUS :: 寒菊
+
+* Sense s-1714800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ffe9e23b00a54d309a8fb85a1424025e05ec89e5c92d1e1e624ac8392b48253
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1714800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Winterchrysantheme
+*** en-s-1714800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chrysanthemum indicum var. hibernum
+** Ukrainian glosses
+
+* Sense s-1714800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8e78836168cc12f7a731afb097d5deca0720eabde250b5090de479a31e1f0c12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1714800-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: зимняя хризантема
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1714800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1714800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: かんぎく
+** Accent accent-rd-1714800-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1714800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: かんぎく

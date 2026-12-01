@@ -24,12 +24,15 @@ yourself**; run the script and review what it reports.
 
 1. Branch from `main`: `feat/add-500-words-sets-<first>-<last>`. The first
    set number is the count of `docs/n10k-next100-*.tsv` ledgers plus one.
-2. Run the cycle in the background (about 50 minutes):
+2. Run the cycle in the background:
 
    ```sh
    LANG=en_US.UTF-8 ruby scripts/author_cycle.rb --tag <branch-or-date> --next 500
    ```
 
+   It sends four model calls at once (`--parallel`, default 4) and still
+   commits in source order. One call at a time took about 50 minutes per 500
+   words; parallel calls use the same quota, only sooner.
    `--next 500` continues from the highest BCCWJ rank in the ledgers. Keep
    the same `--tag` to resume: rerunning the same command picks up where it
    stopped. Once the BCCWJ pool is spent, add `--source jmdict` (see
@@ -103,10 +106,12 @@ JMdict English senses alone; the checks are the same.
 
 ## Model and quota
 
-A 500-word cycle uses about 16 points of the Gemini 5-hour window and 5 points
-of the week. To read the meters, open Antigravity → Settings → Models and
-press the refresh button next to "Models & Usage" first. If the Gemini quota is
-out, use a fallback from the benchmark:
+Use the default, Gemini 4 Hydrogen (high): do not pass `--provider` or
+`--model`. A 500-word cycle uses about 16 points of the Gemini 5-hour window
+and 5 points of the week. To read the meters, open Antigravity → Settings →
+Models and press the refresh button next to "Models & Usage" first. Only if the
+Gemini quota is out and the cycle cannot wait for it, use a fallback from the
+benchmark:
 
 ```sh
 … --provider claude --model sonnet                    # Claude Sonnet 5.5

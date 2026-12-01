@@ -1,0 +1,192 @@
+#+TITLE: 束ね
+#+JMDICT_ID: 1404470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たばね
+#+ROMAJI: tabane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1404470-001
+:PROPERTIES:
+:TEXT: 束ね
+:END:
+*** Priorities
+- news2
+- nf40
+** Reading rd-1404470-001
+:PROPERTIES:
+:TEXT: たばね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf40
+
+* Sense s-1404470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7356c9267819dfb1937d431134c3b0652c6c670f3e5506a56b4619b23d93e2fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bundle
+- control
+- management
+** Ukrainian glosses
+*** uk-s-1404470-001-001
+:PROPERTIES:
+:END:
+- text :: в'язка; пучок; керівництво; об'єднання
+** Learner notes
+*** note-s-1404470-001-001
+:PROPERTIES:
+:END:
+- UK :: Іменник від дієслова 束ねる. У значенні керування людьми трапляється переважно в усталеному звороті ～をする (очолювати щось), а в побуті — про зв'язані докупи речі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1404470-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 妹は髪の束ねをほどいた。
+- READING :: いもうとはかみのたばねをほどいた。
+- UK :: Сестра розпустила пучок волосся.
+- FOCUS :: 束ね
+*** ex-1404470-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は昔からクラスの束ねをするのが上手だ。
+- READING :: かれはむかしからくらすのたばねをするのがじょうずだ。
+- UK :: Він іздавна вправно керує всім класом.
+- FOCUS :: 束ね
+*** ex-1404470-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: それぞれの部署から意見を集め、全体の束ねをするのは簡単ではない。
+- READING :: それぞれのぶしょからいけんをあつめ、ぜんたいのたばねをするのはかんたんではない。
+- UK :: Зібрати думки з кожного відділу й узяти на себе загальне керівництво зовсім не просто.
+- FOCUS :: 束ね
+
+* Sense s-1404470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c776bca1b51419023cdae6e37e37e17f92901f5b7fdf6883e05515ef2c3cd3a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bündel
+** Ukrainian glosses
+
+* Sense s-1404470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e5d8e2ef455c0162d98c34ee1a8ccebe4a9073b1be041166bc7b8c9c6568de9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404470-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: köteg
+*** en-s-1404470-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kormányzás
+*** en-s-1404470-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vezetés
+** Ukrainian glosses
+
+* Sense s-1404470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f8a5ece87501d25d538256e84dd69e7e31d6ddc272a736e867ad903f634db55f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404470-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пучок, связка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1404470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1404470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: たばね
+** Accent accent-rd-1404470-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1404470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: たばね

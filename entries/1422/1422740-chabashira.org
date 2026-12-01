@@ -1,0 +1,168 @@
+#+TITLE: 茶柱
+#+JMDICT_ID: 1422740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゃばしら
+#+ROMAJI: chabashira
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1422740-001
+:PROPERTIES:
+:TEXT: 茶柱
+:END:
+** Reading rd-1422740-001
+:PROPERTIES:
+:TEXT: ちゃばしら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1422740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3fc956d9a033b3a367c7726c3b3a7661f376f8a40f60e507cff986403bb520da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- upright-floating tea stalk (considered a lucky omen)
+** Ukrainian glosses
+*** uk-s-1422740-001-001
+:PROPERTIES:
+:END:
+- text :: вертикальна чаїнка (на щастя)
+** Learner notes
+*** note-s-1422740-001-001
+:PROPERTIES:
+:END:
+- UK :: Народна прикмета: вважається, що чайна стеблинка, яка стала стовпчиком у чашці зеленого чаю, віщує удачу. Зазвичай трапляється в сталому звороті 茶柱が立つ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1422740-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: お茶に茶柱が立った。
+- READING :: おちゃにちゃばしらがたった。
+- UK :: У чаї вертикально стала чаїнка.
+- FOCUS :: 茶柱
+*** ex-1422740-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝から茶柱が立って、なんだか良いことがありそうな気がする。
+- READING :: あさからちゃばしらがたって、なんだかよいことがありそうなきがする。
+- UK :: З самого ранку в чашці стала чаїнка, і здається, що має трапитися щось добре.
+- FOCUS :: 茶柱
+*** ex-1422740-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 最近では茶葉を細かく刻む製法が増えたため、急須で淹れても昔ほど茶柱が立つことは珍しくなった。
+- READING :: さいきんではちゃばをこまかくきざむせいほうがふえたため、きゅうすでいれてもむかしほどちゃばしらがたつことはめずらしくなった。
+- UK :: Останнім часом чайне листя дедалі частіше дрібно нарізають, тож навіть у заварнику вертикальна чаїнка тепер трапляється рідше, ніж колись.
+- FOCUS :: 茶柱
+
+* Sense s-1422740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ffe48717ae88a8960bf54262955429adba6eefc9248bdac31dd92d5e7e88b2aa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422740-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het rechtop drijven van een theesteeltje in een kopje thee
+** Ukrainian glosses
+
+* Sense s-1422740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 56f4d96c62d14d3902dd82227a85cbb53a2548310b19f56df5bfc3b9e05e7579
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422740-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufrecht schwimmende Teestiele (Glückssymbol)
+** Ukrainian glosses
+
+* Sense s-1422740-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8672407a148286ff69f914e1f22ccbbb39cb9f96a66e8c9e4a41c08e4f0f104b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422740-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чаинка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1422740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1422740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちゃばしら
+** Accent accent-rd-1422740-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1422740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちゃばしら

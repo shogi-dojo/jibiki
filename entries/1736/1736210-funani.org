@@ -1,0 +1,186 @@
+#+TITLE: 船荷
+#+JMDICT_ID: 1736210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふなに
+#+ROMAJI: funani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1736210-001
+:PROPERTIES:
+:TEXT: 船荷
+:END:
+** Reading rd-1736210-001
+:PROPERTIES:
+:TEXT: ふなに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1736210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 36bd53b0df1486bb2ed696ec528e22efb9e3338e2c3a23bcd311ecd97dbbf28c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (ship) cargo
+- freight
+** Ukrainian glosses
+*** uk-s-1736210-001-001
+:PROPERTIES:
+:END:
+- text :: судновий вантаж; корабельний вантаж
+** Learner notes
+*** note-s-1736210-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначає товари, які перевозять водним транспортом. Часто сполучається з дієсловами 積む (завантажувати) та 降ろす (вивантажувати); у бізнесі ширше вживають 貨物.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1736210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 船荷を港で降ろす。
+- READING :: ふなにをみなとでおろす。
+- UK :: Розвантажити судновий вантаж у порту.
+- FOCUS :: 船荷
+*** ex-1736210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 悪天候のせいで、船荷の積み込みが遅れている。
+- READING :: あくてんこうのせいで、ふなにのつみこみがおくれている。
+- UK :: Через негоду завантаження судна затримується.
+- FOCUS :: 船荷
+*** ex-1736210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 大型貨物船が接岸するとすぐに、作業員たちは慎重に船荷を運び出した。
+- READING :: おおがたかもつせんがせつがんするとすぐに、さぎょういんたちはしんちょうにふなにをはこびだした。
+- UK :: Щойно велике вантажне судно пришвартувалося, робітники обережно вивантажили судновий вантаж.
+- FOCUS :: 船荷
+
+* Sense s-1736210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9011e199092756a3df852a2b0fd17025970ecc4852748bb7f7c84a5e1a72f7f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1736210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schiffsfracht
+** Ukrainian glosses
+
+* Sense s-1736210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7643d1638f4e75ab589fb4e17d17667526c6e7cec2041bbc39244b95687a2647
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1736210-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rakomány
+*** en-s-1736210-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: teherárú
+*** en-s-1736210-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: teheráru
+** Ukrainian glosses
+
+* Sense s-1736210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ee2c12edc8bdf390125a88eef4768fae3c6ae1c7b1505d33fc82411dfe9f7d7b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1736210-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: груз [судна]
+** Ukrainian glosses
+
+* Sense s-1736210-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 3e6615efe24780f2d0cc99b06c17c6c9edbbcd727f9debb579441e45976f5ba7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1736210-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: frakt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1736210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1736210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ふなに

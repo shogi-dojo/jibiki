@@ -1,0 +1,169 @@
+#+TITLE: 豊凶
+#+JMDICT_ID: 1656320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうきょう
+#+ROMAJI: houkyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1656320-001
+:PROPERTIES:
+:TEXT: 豊凶
+:END:
+** Reading rd-1656320-001
+:PROPERTIES:
+:TEXT: ほうきょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1656320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b78fb9b1be360347b1fdcced27bf8554d25fd5c3956be13e25a3ca51a8e89ce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rich or poor harvest
+** Ukrainian glosses
+*** uk-s-1656320-001-001
+:PROPERTIES:
+:END:
+- text :: врожайність; багатий чи бідний урожай
+** Learner notes
+*** note-s-1656320-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, що поєднує антонімічні корені «багатство» й «неврожай»; часто вживається у вислові «хокьо-но са» (коливання врожайності) в аграрних та історичних текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1656320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今年の米の豊凶は天候に左右される。
+- READING :: ことしのこめのほうきょうはてんこうにさゆうされる。
+- UK :: Цьогорічний урожай рису залежить від погоди.
+- FOCUS :: 豊凶
+*** ex-1656320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 農業技術の進歩により、以前ほど気候による豊凶の差は大きくなくなった。
+- READING :: のうぎょうぎじゅつのしんぽにより、いぜんほどきこうによるほうきょうのさはおおきくなくなった。
+- UK :: Завдяки розвитку агротехнологій перепади врожайності через погоду вже не такі різкі, як колись.
+- FOCUS :: 豊凶
+*** ex-1656320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: かつての農村では、作物の豊凶がその年の暮らし向きだけでなく、地域の祭りや経済にも直接影響を与えていた。
+- READING :: かつてののうそんでは、さくもつのほうきょうがそのとしのくらしむきだけでなく、ちいきのまつりやけいざいにもちょくせつえいきょうをあたえていた。
+- UK :: У давніх селах від того, чи вдасться врожай, залежав не лише добробут родин того року, а й проведення місцевих свят та стан усього господарства.
+- FOCUS :: 豊凶
+
+* Sense s-1656320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6c3c252cbe898158793e17fcf23fe16f856a624e09e4ec15715a618adbce165b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1656320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reiche oder schlechte Ernte
+** Ukrainian glosses
+
+* Sense s-1656320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7505940c9d3d17487fbffa2bb21b27a8fe49b8e6a88b22c10b0d08e6901d3cc9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1656320-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gutes oder schlechtes Erntejahr
+** Ukrainian glosses
+
+* Sense s-1656320-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f87f53c6fd9bd00b4c6f35725e3333d63af66d8aa8285ce727faecf89dbc73cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1656320-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: guter oder schlechter Fischfang
+** Ukrainian glosses
+
+* Sense s-1656320-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: fb6a9de9a2b6621e311f581df4f6aec0671c2d85833a97230edd44f16de9ec59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1656320-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) урожайность, [хороший или плохой] урожай
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1656320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1656320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ほうきょう

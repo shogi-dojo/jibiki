@@ -1,0 +1,144 @@
+#+TITLE: しもた屋
+#+JMDICT_ID: 1305390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しもたや
+#+ROMAJI: shimotaya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1305390-001
+:PROPERTIES:
+:TEXT: しもた屋
+:END:
+** Written form wf-1305390-002
+:PROPERTIES:
+:TEXT: 仕舞た屋
+:END:
+** Written form wf-1305390-003
+:PROPERTIES:
+:TEXT: 仕舞屋
+:END:
+*** Information
+- io
+** Reading rd-1305390-001
+:PROPERTIES:
+:TEXT: しもたや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1305390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77d26ea2479cd4cd5d5a71c1c5a29888eec31e98dae7940e4db548bbad878481
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- store that has been gone out of business
+- household that lives without carrying on a business
+** Ukrainian glosses
+*** uk-s-1305390-001-001
+:PROPERTIES:
+:END:
+- text :: колишня крамниця, перетворена на житло; звичайний житловий будинок
+** Learner notes
+*** note-s-1305390-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово зі старої міської лексики для будинку колишнього торговця, який припинив справу, або просто приватної оселі без торгівлі. Назва походить від дієслова 仕舞う (зачиняти справу).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1305390-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 古いしもた屋が残る。
+- READING :: ふるいしもたやがのこる。
+- UK :: Залишається старий житловий будинок.
+- FOCUS :: しもた屋
+*** ex-1305390-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 商店街の奥には、今でも昔ながらのしもた屋が並んでいる。
+- READING :: しょうてんがいのおくには、いまでもむかしながらのしもたやがならんでいる。
+- UK :: У глибині торгової вулиці й досі стоять старосвітські житлові будинки.
+- FOCUS :: しもた屋
+*** ex-1305390-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: かつて賑わっていた通りの店も次々と閉まり、今では静かなしもた屋が増えてしまった。
+- READING :: かつてにぎわっていたとおりのみせもつぎつぎとしまり、いまではしずかなしもたやがふえてしまった。
+- UK :: Крамниці на колись жвавій вулиці одна за одною зачинилися, і тепер там побільшало тихих житлових будинків.
+- FOCUS :: しもた屋
+
+* Sense s-1305390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa48e50210b589ae06729b3ca9ef2252cc0860c0fddf0f16c212b1966bf3eac3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1305390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wohnhaus (insbes. in einem Geschäftsbezirk)
+** Ukrainian glosses
+
+* Sense s-1305390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cdc8e7caeef15ee40f611c329fc48a2a387a59a73cfe7ec5242a2d2c40ccc0fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1305390-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Familie, die ihr früheres Gewerbe aufgegeben hat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1305390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1305390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: しもたや

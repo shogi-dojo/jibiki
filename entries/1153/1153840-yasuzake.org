@@ -1,0 +1,184 @@
+#+TITLE: 安酒
+#+JMDICT_ID: 1153840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やすざけ
+#+ROMAJI: yasuzake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1153840-001
+:PROPERTIES:
+:TEXT: 安酒
+:END:
+** Reading rd-1153840-001
+:PROPERTIES:
+:TEXT: やすざけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1153840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 509d5461bfa452caf44ad337f927435c05c51f22ea1cdf359b9485ccc11d9409
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cheap sake
+** Ukrainian glosses
+*** uk-s-1153840-001-001
+:PROPERTIES:
+:END:
+- text :: дешеве саке; низькосортне спиртне
+** Learner notes
+*** note-s-1153840-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто має зневажливий або розмовний відтінок; може стосуватися не лише саке, а й будь-якого дешевого алкоголю сумнівної якості, від якого болить голова.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1153840-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 安酒を飲んで酔う。
+- READING :: やすざけをのんでよう。
+- UK :: Сп'яніти від дешевого саке.
+- FOCUS :: 安酒
+*** ex-1153840-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 若い頃は給料日前になると、仲間と安酒を酌み交わして語り合ったものだ。
+- READING :: わかいころはきゅうりょうびまえになると、なかまとやすざけをくみかわしてかたりあったものだ。
+- UK :: У молодості перед зарплатою ми з друзями частенько розмовляли до ночі за келихом дешевого саке.
+- FOCUS :: 安酒
+*** ex-1153840-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 安酒をあおって憂さを晴らそうとしても、翌朝に残るのは激しい頭痛と後悔だけだった。
+- READING :: やすざけをあおってうさをはらそうとしても、よくあさにのこるのははげしいずつうとこうかいだけだった。
+- UK :: Хоч як він намагався розвіяти тугу дешевим спиртним, на ранок залишалися лише сильний головний біль і каяття.
+- FOCUS :: 安酒
+
+* Sense s-1153840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f997f202c916174242303dd6eb8bd42f17ef110bacf4c021e036cb21eb6ea5f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: billiger Sake
+*** en-s-1153840-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: billiger Schnaps
+*** en-s-1153840-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fusel
+** Ukrainian glosses
+
+* Sense s-1153840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 65ab43ef8ede187c8e1675d614780fce3523f74dc246534f9f136266805d1969
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153840-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: дешёвое сакэ
+** Ukrainian glosses
+
+* Sense s-1153840-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3789632efc99382e98f5e339e156b8087cdbe5ae144d09b5c2b8fcd3f003fbc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153840-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sake barato
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1153840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1153840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: やすざけ
+** Accent accent-rd-1153840-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1153840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: やすざけ

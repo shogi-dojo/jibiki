@@ -1,0 +1,195 @@
+#+TITLE: 稿料
+#+JMDICT_ID: 1280680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうりょう
+#+ROMAJI: kouryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1280680-001
+:PROPERTIES:
+:TEXT: 稿料
+:END:
+*** Priorities
+- news2
+- nf37
+- spec2
+** Reading rd-1280680-001
+:PROPERTIES:
+:TEXT: こうりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf37
+- spec2
+
+* Sense s-1280680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f456f6ee4e755d989b99262eb76162c4422beaa1d4ba79b3dc40f66bc95a269
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 原稿料
+** English glosses
+- manuscript fee
+- payment for a piece of writing
+** Ukrainian glosses
+*** uk-s-1280680-001-001
+:PROPERTIES:
+:END:
+- text :: авторський гонорар
+** Learner notes
+*** note-s-1280680-001-001
+:PROPERTIES:
+:END:
+- UK :: Оплата за написану статтю, оповідання чи інший текст для газети, журналу або видавництва; скорочення від 原稿料 (げんこうりょう).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1280680-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 稿料を受け取る。
+- READING :: こうりょうをうけとる。
+- UK :: Отримати авторський гонорар.
+- FOCUS :: 稿料
+*** ex-1280680-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雑誌にエッセイを書いて、初めての稿料をもらった。
+- READING :: ざっしにえっせいをかいて、はじめてのこうりょうをもらった。
+- UK :: Я написала есе для журналу й отримала свій перший авторський гонорар.
+- FOCUS :: 稿料
+*** ex-1280680-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 新人作家の頃は稿料だけでは生活できず、アルバイトをしながら小説を書き続けた。
+- READING :: しんじんさっかのころはこうりょうだけではせいかつできず、あるばいとをしながらしょうせつをかきつづけた。
+- UK :: Коли я був письменником-початківцем, на самий гонорар прожити не вдавалося, тож я підробляв і далі писав романи.
+- FOCUS :: 稿料
+
+* Sense s-1280680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e222577c51e22b2620c91d021368a79e5fdaded12016cff38588190d32a414fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1280680-002-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: avance sur manuscrit(?)
+*** en-s-1280680-002-002
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: paiement pour un article
+** Ukrainian glosses
+
+* Sense s-1280680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c8cc545e5d460e92107f75983add0f18fdcad24e89d1cbde207dd628709222c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1280680-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Honorar für ein Manuskript
+*** en-s-1280680-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verfasserhonorar
+** Ukrainian glosses
+
+* Sense s-1280680-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ab5b1b332611685dcf51b19f57df4c258e2891fd53935ad37828fb89977a0c6e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1280680-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: авторский гонорар
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1280680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1280680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: こうりょう
+** Accent accent-rd-1280680-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1280680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: こうりょう

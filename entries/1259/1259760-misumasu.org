@@ -1,0 +1,190 @@
+#+TITLE: 見すます
+#+JMDICT_ID: 1259760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みすます
+#+ROMAJI: misumasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1259760-001
+:PROPERTIES:
+:TEXT: 見すます
+:END:
+** Written form wf-1259760-002
+:PROPERTIES:
+:TEXT: 見澄ます
+:END:
+** Reading rd-1259760-001
+:PROPERTIES:
+:TEXT: みすます
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1259760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 44f11221def33563ab98339959665ec92b74aa0ad732bea635a357f1b2ee422b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+** English glosses
+- to observe carefully
+- to make sure
+** Ukrainian glosses
+*** uk-s-1259760-001-001
+:PROPERTIES:
+:END:
+- text :: пильно спостерігати; придивлятися; упевнюватися
+** Learner notes
+*** note-s-1259760-001-001
+:PROPERTIES:
+:END:
+- UK :: Дієслово описує зосереджене, неквапливе стеження, щоб точно оцінити ситуацію або дочекатися слушного моменту. Часто поєднується з 相手の様子 чи タイミング.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1259760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 相手の様子を見すます。
+- READING :: あいてのようすをみすます。
+- UK :: Пильно стежу за станом суперника.
+- FOCUS :: 見すます
+*** ex-1259760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: タイミングを見すまして声をかけた。
+- READING :: たいみんぐをみすましてこえをかけた。
+- UK :: Я дочекався слушного моменту й заговорив.
+- FOCUS :: 見すまして
+*** ex-1259760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 熟練の職人は、火加減を見すましながら丁寧に仕上げた。
+- READING :: じゅくれんのしょくにんは、ひかげんをみすましながらていねいにしあげた。
+- UK :: Досвідчений майстер дбайливо завершив роботу, пильно стежачи за вогнем.
+- FOCUS :: 見すまし
+
+* Sense s-1259760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c59e35d8694e19d21c622aec1e97d00efeb812e5d223d4f605d5a4ee5a5a8c23
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1259760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufmerksam beobachten
+*** en-s-1259760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gut aufpassen
+** Ukrainian glosses
+
+* Sense s-1259760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 203dd524a6521c2c16c9e51dff8ba44359ba8beb138985e8f2f351861f6ef7df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1259760-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich vergewissern
+*** en-s-1259760-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich versichern
+** Ukrainian glosses
+
+* Sense s-1259760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d09e7c0836272fe6aabf476b1856f34931bc6de3773cd2c166fe2e25a185dc01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1259760-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: внимательно наблюдать; удостоверяться, убеждаться (в чём-л.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1259760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1259760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: みすます
+** Accent accent-rd-1259760-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1259760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: みすます

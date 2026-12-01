@@ -1,0 +1,150 @@
+#+TITLE: 私記
+#+JMDICT_ID: 1768050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しき
+#+ROMAJI: shiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1768050-001
+:PROPERTIES:
+:TEXT: 私記
+:END:
+** Reading rd-1768050-001
+:PROPERTIES:
+:TEXT: しき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1768050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7227ad59f5427979bd6efc932aa94d7cd7271aa2ddb2d3aebf1f2c7551185178
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- private records or documents
+** Ukrainian glosses
+*** uk-s-1768050-001-001
+:PROPERTIES:
+:END:
+- text :: приватні записи; особисті нотатки; приватна хроніка
+** Learner notes
+*** note-s-1768050-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, що позначає неофіційні нотатки, щоденники чи історичні записки приватної особи (на відміну від державних хронік — 正史). Нерідко входить до назв давніх праць.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1768050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 祖父の私記が見つかった。
+- READING :: そふのしきがみつかった。
+- UK :: Знайшлися особисті нотатки дідуся.
+- FOCUS :: 私記
+*** ex-1768050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 当時の暮らしを知るうえで、無名の人々が残した私記は貴重だ。
+- READING :: とうじのくらしをしるうえで、むめいのひとびとがのこしたしきはきちょうだ。
+- UK :: Приватні записи, залишені невідомими людьми, дуже цінні для розуміння тодішнього побуту.
+- FOCUS :: 私記
+*** ex-1768050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い蔵の奥から見つかった昔の商人の私記には、当時の物価や街の様子が細かく書き留められていた。
+- READING :: ふるいくらのおくからみつかったむかしのしょうにんのしきには、とうじのぶっかやまちのようすがこまかくかきとめられていた。
+- UK :: У приватних записах давнього купця, знайдених у глибині старої комори, було докладно занотовано тодішні ціни й життя міста.
+- FOCUS :: 私記
+
+* Sense s-1768050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2694e91446767696813f51b88dca7cc52ad8697f2608ad319af001d0bd4dcf12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1768050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: private Aufzeichnung
+** Ukrainian glosses
+
+* Sense s-1768050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f792cbf96c8e7d06dd8e0564ac637aa604cc546d72e9668fb0c2644cb2ea6acb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1768050-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: личные записи
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1768050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1768050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: しき
+** Accent accent-rd-1768050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1768050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: しき

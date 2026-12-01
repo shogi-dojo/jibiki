@@ -1,0 +1,140 @@
+#+TITLE: 通巻
+#+JMDICT_ID: 1652550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つうかん
+#+ROMAJI: tsuukan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1652550-001
+:PROPERTIES:
+:TEXT: 通巻
+:END:
+*** Priorities
+- news2
+- nf42
+** Reading rd-1652550-001
+:PROPERTIES:
+:TEXT: つうかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf42
+
+* Sense s-1652550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 270d342f7ffa6f3b06b8e1b47bb5bddba949e825f7e766bd78cccaef9db6cf6f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- consecutive number of volumes
+- total number of volumes
+** Ukrainian glosses
+*** uk-s-1652550-001-001
+:PROPERTIES:
+:END:
+- text :: наскрізна нумерація томів; загальна кількість випусків
+** Learner notes
+*** note-s-1652550-001-001
+:PROPERTIES:
+:END:
+- UK :: Видавничий термін для позначення порядкового номера журналу чи серії з моменту заснування. Зазвичай стоїть перед числом на обкладинці або в колофоні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1652550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この雑誌は通巻百号です。
+- READING :: このざっしはつうかんひゃくごうです。
+- UK :: Це сотий випуск журналу за наскрізною нумерацією.
+- FOCUS :: 通巻
+*** ex-1652550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 創刊から数えて、今月号で通巻五十号を迎えた。
+- READING :: そうかんからかぞえて、こんげつごうでつうかんごじゅうごうをむかえた。
+- UK :: Якщо рахувати від заснування, цьогомісячний номер став п'ятдесятим випуском.
+- FOCUS :: 通巻
+*** ex-1652550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長年続いてきたこの季刊誌は、次の秋に出る特別号をもって通巻二百号に達する予定だ。
+- READING :: ながねんつづいてきたこのきかんしは、つぎのあきにでるとくべつごうをもってつうかんにひゃくごうにたっするよていだ。
+- UK :: Цей щоквартальник, що виходить уже багато років, досягне двохсотого випуску зі спеціальним номером наступної осені.
+- FOCUS :: 通巻
+
+* Sense s-1652550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 29c8281c7113854be45e92b657c4576392a99d410f3c7fcf276f63b0c5c45ae8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1652550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fortlaufende Nummer von Zeitschriften
+** Ukrainian glosses
+
+* Sense s-1652550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 37b6d662712735c7e4c1a07a35d068b1c0dd5bdee8ce3d63f09c12fdac593eb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1652550-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) выпуск, том (какого-л. издания)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1652550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1652550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: つうかん

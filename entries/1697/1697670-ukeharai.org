@@ -1,0 +1,137 @@
+#+TITLE: 受け払い
+#+JMDICT_ID: 1697670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うけはらい
+#+ROMAJI: ukeharai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1697670-001
+:PROPERTIES:
+:TEXT: 受け払い
+:END:
+** Written form wf-1697670-002
+:PROPERTIES:
+:TEXT: 受払い
+:END:
+** Reading rd-1697670-001
+:PROPERTIES:
+:TEXT: うけはらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1697670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f4de957cab8ab75e7d00e37ecf406d0ed8a185f65dc16e51fa294cca89de7f98
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- receipts and payments
+** Ukrainian glosses
+*** uk-s-1697670-001-001
+:PROPERTIES:
+:END:
+- text :: приймання та виплата коштів; надходження й витрати
+** Learner notes
+*** note-s-1697670-001-001
+:PROPERTIES:
+:END:
+- UK :: Бухгалтерський і фінансовий термін, що об'єднує прибуткові й видаткові операції. Типове поєднання — 現金の受け払い або 受け払いを記帳する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1697670-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 現金の受け払いを記録する。
+- READING :: げんきんのうけはらいをきろくする。
+- UK :: Записуємо надходження й виплати готівки.
+- FOCUS :: 受け払い
+*** ex-1697670-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 経理担当者は毎日の受け払いに間違いがないか確認している。
+- READING :: けいりたんとうしゃはまいにちのうけはらいにまちがいがないかかくにんしている。
+- UK :: Бухгалтер щодня перевіряє, чи немає помилок у прибутках і видатках.
+- FOCUS :: 受け払い
+*** ex-1697670-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 銀行の窓口では、さまざまな口座の受け払い手続きが迅速に行われている。
+- READING :: ぎんこうのまどぐちでは、さまざまなこうざのうけはらいてつづきがじんそくにおこなわれている。
+- UK :: У банківських віконцях операції з приймання та виплати коштів за різними рахунками проводяться швидко.
+- FOCUS :: 受け払い
+
+* Sense s-1697670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc6ca0a96a0e95587f4b1ec186f785b7117bdd90562bb3b4e8ee00d82872789b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1697670-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einnahmen und Ausgaben
+** Ukrainian glosses
+
+* Sense s-1697670-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5b8071a84f4c5ad210706488e7d9a35b23b30945a24d18f49c8930a398b5ed33
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1697670-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: приём денег и выплата
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1697670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1697670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: うけはらい

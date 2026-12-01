@@ -1,0 +1,157 @@
+#+TITLE: 別院
+#+JMDICT_ID: 1509530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: べついん
+#+ROMAJI: betsuin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1509530-001
+:PROPERTIES:
+:TEXT: 別院
+:END:
+*** Priorities
+- news1
+- nf16
+** Reading rd-1509530-001
+:PROPERTIES:
+:TEXT: べついん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf16
+
+* Sense s-1509530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa5e9091d59d5abc2363e753bcc67ec866392d49d48940b3732342fb407bdf2f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- branch temple
+** Ukrainian glosses
+*** uk-s-1509530-001-001
+:PROPERTIES:
+:END:
+- text :: відділення храму; дочірній храм
+** Learner notes
+*** note-s-1509530-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддійський термін на позначення філії великого головного осередку (本山), розташованої в іншому місті чи районі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1509530-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 駅前に別院がある。
+- READING :: えきまえにべついんがある。
+- UK :: Перед станцією є дочірній храм.
+- FOCUS :: 別院
+*** ex-1509530-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は毎月、近所にある別院へお参りに行く。
+- READING :: そぼはまいつき、きんじょにあるべついんへおまいりにいく。
+- UK :: Щомісяця бабуся ходить молитися до сусіднього дочірнього храму.
+- FOCUS :: 別院
+*** ex-1509530-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この地域の人々が集まりやすいように、百年ほど前に本山から離れた場所に別院が建てられた。
+- READING :: このちいきのひとびとがあつまりやすいように、ひゃくねんほどまえにほんざんからはなれたばしょにべついんがたてられた。
+- UK :: Щоб мешканцям цього краю було зручніше збиратися, близько ста років тому подалі від головного храму збудували його філію.
+- FOCUS :: 別院
+
+* Sense s-1509530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 07e82e03592cf2b264f1d718c75d3ed5d50f694aa4729177087db43487f90694
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1509530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zweigtempel
+** Ukrainian glosses
+
+* Sense s-1509530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3d8da344e93b5a0d28cde10db92d9c01cfec53b2161e926680c0231f9a89caec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1509530-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wohngebäude der Mönche
+** Ukrainian glosses
+
+* Sense s-1509530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 154695030589a053d93f268b491e27ee6dc88f380d4864e82643e256286f31dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1509530-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (буд.) храм-филиал
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1509530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1509530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: べついん

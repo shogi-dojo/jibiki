@@ -1,0 +1,180 @@
+#+TITLE: 字音
+#+JMDICT_ID: 1772130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じおん
+#+ROMAJI: jion
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1772130-001
+:PROPERTIES:
+:TEXT: 字音
+:END:
+** Reading rd-1772130-001
+:PROPERTIES:
+:TEXT: じおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1772130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54e2024733ea7ea1d6f48d565985f4c2dd330d1da240cd010d5603d9c01be50b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 音読み
+- 字訓
+** English glosses
+- Chinese-derived reading of a kanji
+** Ukrainian glosses
+*** uk-s-1772130-001-001
+:PROPERTIES:
+:END:
+- text :: китайське читання ієрогліфа
+** Learner notes
+*** note-s-1772130-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавчий термін для запозиченого з китайської мови звучання канджі (音読み), на противагу питомому японському 字訓.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1772130-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この漢字の字音を調べる。
+- READING :: このかんじのじおんをしらべる。
+- UK :: Перевірити китайське читання цього ієрогліфа.
+- FOCUS :: 字音
+*** ex-1772130-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 同じ部首を持つ漢字は、字音が似ていることが多い。
+- READING :: おなじぶしゅをもつかんじは、じおんがにていることがおおい。
+- UK :: Ієрогліфи зі спільним ключем часто мають схожі китайські читання.
+- FOCUS :: 字音
+*** ex-1772130-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 日本語の歴史を学ぶうえで、時代ごとの字音の変化を理解することは欠かせない。
+- READING :: にほんごのれきしをまなぶうえで、じだいごとのじおんのへんかをりかいすることはかかせない。
+- UK :: Вивчаючи історію японської мови, неможливо обійтися без розуміння змін китайських читань у різні епохи.
+- FOCUS :: 字音
+
+* Sense s-1772130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 35795bd4e6330b0c7eb1c08b2247b122675d9d663e5a4149fbfa436e8727bd4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1772130-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: uitspraak van een karakter
+** Ukrainian glosses
+
+* Sense s-1772130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 793216a1db18d78ae092cfdde74e774a405e81485ead2172d1228f1b65e6ff02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1772130-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: on-lezing van een kanji
+** Ukrainian glosses
+
+* Sense s-1772130-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d3db6077ce5a1a302697509a3121f1971efec75b212bd6223b349b32e92719e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1772130-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sinojapanische Lesung eines Kanji
+*** en-s-1772130-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: On-Lesung
+** Ukrainian glosses
+
+* Sense s-1772130-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 461cee0b0da58516c433e386c40a50ca3ae1af0d4b1fd6d9ad0df7c55f1bf7bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1772130-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: он, японизированное китайское чтение иероглифов
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1772130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1772130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: じおん

@@ -1,0 +1,141 @@
+#+TITLE: 胚珠
+#+JMDICT_ID: 1570820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいしゅ
+#+ROMAJI: haishu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1570820-001
+:PROPERTIES:
+:TEXT: 胚珠
+:END:
+** Written form wf-1570820-002
+:PROPERTIES:
+:TEXT: 胚殊
+:END:
+*** Information
+- sK
+** Reading rd-1570820-001
+:PROPERTIES:
+:TEXT: はいしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1570820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2caec0eb7f50a8270c2e11d21e67ffa12964c8d891b0de5f939c52e4fc59a0b8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- bot
+** English glosses
+- ovule
+** Ukrainian glosses
+*** uk-s-1570820-001-001
+:PROPERTIES:
+:END:
+- text :: насінний зачаток; сім'язачаток
+** Learner notes
+*** note-s-1570820-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботанічний термін на позначення органа насінних рослин, із якого після запліднення розвивається насінина. Уживається в наукових текстах і підручниках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1570820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 花の中に胚珠がある。
+- READING :: はなのなかにはいしゅがある。
+- UK :: У квітці є насінний зачаток.
+- FOCUS :: 胚珠
+*** ex-1570820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受粉すると、胚珠はだんだん種子になる。
+- READING :: じゅふんすると、はいしゅはだんだんしゅしになる。
+- UK :: Після запилення насінний зачаток поступово перетворюється на насінину.
+- FOCUS :: 胚珠
+*** ex-1570820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 被子植物では、胚珠が子房に包まれているため、乾燥や外敵から守られている。
+- READING :: ひししょくぶつでは、はいしゅがしぼうにつつまれているため、かんそうやがいてきからまもられている。
+- UK :: У покритонасінних рослин насінний зачаток оточений зав'яззю, тож він захищений від висихання й шкідників.
+- FOCUS :: 胚珠
+
+* Sense s-1570820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cba7eaa98bd340fe9a1a7aabc8bdece297c0b803689fd96a34c83d23fb67ba57
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1570820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Samenanlage
+** Ukrainian glosses
+
+* Sense s-1570820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c69277424bc7f5b1aaa4823bb17cb4a76b8013daa7e0f19da5636e942a7487a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1570820-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fröämne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1570820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1570820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: はいしゅ

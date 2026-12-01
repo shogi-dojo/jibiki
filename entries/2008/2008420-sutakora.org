@@ -1,0 +1,168 @@
+#+TITLE: すたこら
+#+JMDICT_ID: 2008420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すたこら
+#+ROMAJI: sutakora
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2008420-001
+:PROPERTIES:
+:TEXT: すたこら
+:NO_KANJI: false
+:END:
+** Reading rd-2008420-002
+:PROPERTIES:
+:TEXT: スタコラ
+:NO_KANJI: false
+:END:
+
+* Sense s-2008420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 53b2603d8149c8d5cf9c357a8e6302c5fde8fb17292fa40883536f8b784fde7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+** English glosses
+- hurriedly
+- hurry-scurry
+- helter-skelter
+** Ukrainian glosses
+*** uk-s-2008420-001-001
+:PROPERTIES:
+:END:
+- text :: прожогом; щодуху; стрімголов
+** Learner notes
+*** note-s-2008420-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовний звуконаслідувальний прислівник про поспішну втечу або швидкий біг. Найтиповіше вживається з дієсловами руху на кшталт 逃げる і 帰る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2008420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 犬はすたこら逃げていった。
+- READING :: いぬはすたこらにげていった。
+- UK :: Пес прожогом кинувся навтьоки.
+- FOCUS :: すたこら
+*** ex-2008420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨が降り出したので、みんなすたこら家へ帰った。
+- READING :: あめがふりだしたので、みんなすたこらいえへかえった。
+- UK :: Щойно почався дощ, усі щодуху побігли додому.
+- FOCUS :: すたこら
+*** ex-2008420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 先生に叱られそうになった瞬間、いたずらっ子たちは顔を見合わせてすたこら走り去った。
+- READING :: せんせいにしかられそうになったしゅんかん、いたずらっこたちはかおをみあわせてすたこらはしりさった。
+- UK :: Щойно запахло доганою від учителя, бешкетники перезирнулися й стрімголов дременули геть.
+- FOCUS :: すたこら
+
+* Sense s-2008420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e2e86bafc9b97586bf344392b74587905dde670213493a0958374fee06c32e9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2008420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schnell
+*** en-s-2008420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schnell laufend
+*** en-s-2008420-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eilends
+** Ukrainian glosses
+
+* Sense s-2008420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a5baf8a95faa8246d73353120393dfd7c49eb64ddc11d3becb3458f5d1e643e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2008420-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (прост.) сломя голову
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2008420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2008420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: すたこら
+** Accent accent-rd-2008420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2008420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: スタコラ

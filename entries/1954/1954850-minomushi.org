@@ -1,0 +1,193 @@
+#+TITLE: 蓑虫
+#+JMDICT_ID: 1954850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みのむし
+#+ROMAJI: minomushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1954850-001
+:PROPERTIES:
+:TEXT: 蓑虫
+:END:
+** Written form wf-1954850-002
+:PROPERTIES:
+:TEXT: みの虫
+:END:
+** Written form wf-1954850-003
+:PROPERTIES:
+:TEXT: ミノ虫
+:END:
+*** Information
+- sK
+** Written form wf-1954850-004
+:PROPERTIES:
+:TEXT: 簔虫
+:END:
+*** Information
+- sK
+** Reading rd-1954850-001
+:PROPERTIES:
+:TEXT: みのむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1954850-002
+:PROPERTIES:
+:TEXT: ミノムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1954850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d22621cf51c911b6f66403746e45309b49285b4c6e8d6295d91f8496cab3c91e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- bagworm
+- bagworm moth
+** Ukrainian glosses
+*** uk-s-1954850-001-001
+:PROPERTIES:
+:END:
+- text :: мішечниця; гусениця мішечниці
+** Learner notes
+*** note-s-1954850-001-001
+:PROPERTIES:
+:END:
+- UK :: У побуті часто мають на увазі личинку в чохлику зі шматочків листя й гілочок, який можна побачити на дереві.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1954850-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 枝に蓑虫がいる。
+- READING :: えだにみのむしがいる。
+- UK :: На гілці сидить гусениця мішечниці.
+- FOCUS :: 蓑虫
+*** ex-1954850-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の木に蓑虫がぶら下がっていた。
+- READING :: にわのきにみのむしがぶらさがっていた。
+- UK :: На дереві в саду висіла гусениця мішечниці.
+- FOCUS :: 蓑虫
+*** ex-1954850-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 枯れ葉が枝に引っかかっていると思ったが、近づいてよく見ると蓑虫だった。
+- READING :: かれはがえだにひっかかっているとおもったが、ちかづいてよくみるとみのむしだった。
+- UK :: Я подумав, що за гілку зачепився сухий листок, але підійшов ближче, придивився й побачив гусеницю мішечниці.
+- FOCUS :: 蓑虫
+
+* Sense s-1954850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1504f338e90a7f47cbf99ccc542faef37f3768bd51bee3151220ad6adb7145ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954850-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zakdrager
+*** en-s-1954850-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zakjesdrager
+*** en-s-1954850-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zakrups
+** Ukrainian glosses
+
+* Sense s-1954850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 20907cca6332ffbc66f973b359fbab43909060d85b7abcf1f814f30ae0c04d86
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kleiner Sackspinner
+** Ukrainian glosses
+
+* Sense s-1954850-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0fb4f54c37288e2eed471fd9f64ecb0d4bfdef2ab72e8afb46de4e1848e1b52e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954850-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: мешочницы, Psychidae (бабочки)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1954850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1954850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: みのむし

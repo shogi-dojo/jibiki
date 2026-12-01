@@ -1,0 +1,208 @@
+#+TITLE: 火の気
+#+JMDICT_ID: 1193620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひのけ
+#+ROMAJI: hinoke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1193620-001
+:PROPERTIES:
+:TEXT: 火の気
+:END:
+*** Priorities
+- news2
+- nf29
+** Reading rd-1193620-001
+:PROPERTIES:
+:TEXT: ひのけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf29
+** Reading rd-1193620-002
+:PROPERTIES:
+:TEXT: ほのけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ok
+
+* Sense s-1193620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bf8f23ec16a4d8552b29a3eb1e656639d45f0d45876e82bba1b55b307ae15694
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- source of fire
+- sign of fire
+** Ukrainian glosses
+*** uk-s-1193620-001-001
+:PROPERTIES:
+:END:
+- text :: джерело вогню; ознака полум'я
+** Learner notes
+*** note-s-1193620-001-001
+:PROPERTIES:
+:END:
+- UK :: Стосується відкритого полум'я, жаринок або небезпеки займання. Типові сполучення: 火の気のない場所 (місце без джерел вогню), 火の気に注意する (стерегтися вогню).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1193620-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここは火の気がない。
+- READING :: ここはひのけがない。
+- UK :: Тут немає джерел вогню.
+- FOCUS :: 火の気
+*** ex-1193620-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ガス缶は火の気のない場所に保管してください。
+- READING :: がすかんはひのけのないばしょにほかんしてください。
+- UK :: Зберігайте газові балончики в місці без відкритого вогню.
+- FOCUS :: 火の気
+*** ex-1193620-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 深夜の空き家で火の気が見えたので、近所の人がすぐに通報した。
+- READING :: しんやのあきやでひのけがみえたので、きんじょのひとがすぐにつうほうした。
+- UK :: Посеред ночі в покинутому будинку помітили ознаки вогню, тож сусіди одразу повідомили рятувальників.
+- FOCUS :: 火の気
+
+* Sense s-1193620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 196a0df28f3eb29aff2f070f852b925e81b8808d6b005846bb31fb2e1ddd71a1
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- warmth of fire
+- heat
+** Ukrainian glosses
+*** uk-s-1193620-002-001
+:PROPERTIES:
+:END:
+- text :: тепло від вогню; пічне тепло
+** Learner notes
+*** note-s-1193620-002-001
+:PROPERTIES:
+:END:
+- UK :: Позначає відчутне тепло від печі, каміна чи вогнища в приміщенні. Вживається переважно в запереченні 火の気がない про холодну, нетоплену кімнату.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1193620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fdad68324082e88d8c2b0321520d7b4ed5abe70f6fa643195cee9e06bae7f48b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193620-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hitze eines Feuers
+** Ukrainian glosses
+
+* Sense s-1193620-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 202beb8a34811909a107eef03003d721c1d31bda48ade6e7455fc88371bec441
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193620-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuer
+** Ukrainian glosses
+
+* Sense s-1193620-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: a1522c8b861391b0dfdf4aa8fd00339c4abaeff1221047c730b9b23082ada1af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193620-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: тепло [от огня]
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1193620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1193620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ひのけ
+** Accent accent-rd-1193620-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1193620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ひのけ

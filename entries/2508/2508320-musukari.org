@@ -1,0 +1,134 @@
+#+TITLE: ムスカリ
+#+JMDICT_ID: 2508320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ムスカリ
+#+ROMAJI: musukari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2508320-001
+:PROPERTIES:
+:TEXT: ムスカリ
+:NO_KANJI: false
+:END:
+
+* Sense s-2508320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5bd739caf56d10a51f95eff7579b78f145a87b91f83f8d84f564b18d5e3d932c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2508320-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text :: muscari
+** English glosses
+- grape hyacinth (esp. the starch grape hyacinth, Muscari neglectum)
+** Ukrainian glosses
+*** uk-s-2508320-001-001
+:PROPERTIES:
+:END:
+- text :: мускарі; гадюча цибулька
+** Learner notes
+*** note-s-2508320-001-001
+:PROPERTIES:
+:END:
+- UK :: Невисока весняна цибулинна квітка з гроном дрібних синьо-фіолетових квіточок; її часто висаджують уздовж садових доріжок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2508320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 庭にムスカリが咲く。
+- READING :: にわにむすかりがさく。
+- UK :: У саду цвітуть мускарі.
+- FOCUS :: ムスカリ
+*** ex-2508320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になると青いムスカリが花壇を鮮やかに彩る。
+- READING :: はるになるとあおいむすかりがかだんをあざやかにいろどる。
+- UK :: Навесні сині мускарі яскраво прикрашають клумбу.
+- FOCUS :: ムスカリ
+*** ex-2508320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 秋のうちに球根を植えておいたおかげで、雪解けのころには可愛らしいムスカリが芽を出した。
+- READING :: あきのうちにきゅうこんをうえておいたおかげで、ゆきどけのころにはかわいらしいむすかりがめをだした。
+- UK :: Завдяки висадженим ще восени цибулинам, щойно зійшов сніг, проклюнулися милі паростки мускарі.
+- FOCUS :: ムスカリ
+
+* Sense s-2508320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 51f51f15b6e210fd0e66f38d527919d26a730a0033ab7cd8a422c211ef5eb08e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2508320-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) muscari) (бот.) мускари, гадючий лук
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2508320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2508320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ムスカリ
+** Accent accent-rd-2508320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2508320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ムスカリ

@@ -1,0 +1,134 @@
+#+TITLE: 地温
+#+JMDICT_ID: 1763850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちおん
+#+ROMAJI: chion
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1763850-001
+:PROPERTIES:
+:TEXT: 地温
+:END:
+** Reading rd-1763850-001
+:PROPERTIES:
+:TEXT: ちおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1763850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 17f3cc12f2b8ae9ed038f3d5ed71544115a6d3c649d202864de32376d497c1fc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ground temperature
+- soil temperature
+** Ukrainian glosses
+*** uk-s-1763850-001-001
+:PROPERTIES:
+:END:
+- text :: температура ґрунту; температура землі
+** Learner notes
+*** note-s-1763850-001-001
+:PROPERTIES:
+:END:
+- UK :: Агрономічний і метеорологічний термін, важливий для визначення часу сівби та спостереження за ростом рослин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1763850-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 地温が上がる。
+- READING :: ちおんがあがる。
+- UK :: Температура ґрунту підвищується.
+- FOCUS :: 地温
+*** ex-1763850-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になって地温が十分に上がってから、野菜の種をまく。
+- READING :: はるになってちおんがじゅうぶんにあがってから、やさいのたねをまく。
+- UK :: Навесні насіння овочів висівають після того, як ґрунт достатньо прогріється.
+- FOCUS :: 地温
+*** ex-1763850-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 温室内の地温を一定に保つため、農家では朝晩の温度管理に気を配っている。
+- READING :: おんしつないのちおんをいっていにたもつため、のうかではあさばんのおんどかんりにきをくばっている。
+- UK :: Щоб підтримувати сталу температуру ґрунту в теплиці, фермери ретельно стежать за показниками вранці й увечері.
+- FOCUS :: 地温
+
+* Sense s-1763850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f5a0204a8d8ba6ab6374d9fff12e720bfa844040e3883a10970d31195f660a13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1763850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bodentemperatur
+** Ukrainian glosses
+
+* Sense s-1763850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c8726909e459dc428bf332e340ce9131fc31b76eb0e36978ee66bde7ab5e8eca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1763850-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: подземная температура
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1763850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1763850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ちおん

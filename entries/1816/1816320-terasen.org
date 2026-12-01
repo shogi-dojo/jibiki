@@ -1,0 +1,156 @@
+#+TITLE: テラ銭
+#+JMDICT_ID: 1816320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てらせん
+#+ROMAJI: terasen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1816320-001
+:PROPERTIES:
+:TEXT: テラ銭
+:END:
+** Written form wf-1816320-002
+:PROPERTIES:
+:TEXT: 寺銭
+:END:
+** Reading rd-1816320-001
+:PROPERTIES:
+:TEXT: てらせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1816320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2cde9a55d7eff62d37aabb29859e7a0c16c0451fd907d1eb3038b0b7b7fef653
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fee charged by a gambling house
+- house cut
+- banker's fee
+** Ukrainian glosses
+*** uk-s-1816320-001-001
+:PROPERTIES:
+:END:
+- text :: частка грального дому; відсоток банкомета
+** Learner notes
+*** note-s-1816320-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін азартних ігор: комісія, яку власник грального дому забирає зі ставок чи виграшу. Походить від 寺 (храм), адже колись ігри часто влаштовували при храмах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1816320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 胴元がテラ銭を取る。
+- READING :: どうもとがてらせんをとる。
+- UK :: Банкомет бере свою частку.
+- FOCUS :: テラ銭
+*** ex-1816320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この賭けではテラ銭がかなり高い。
+- READING :: このかけではてらせんがかなりたかい。
+- UK :: У цій грі відсоток грального дому доволі високий.
+- FOCUS :: テラ銭
+*** ex-1816320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: いくら大勝ちしても、高額のテラ銭を引かれると手元に残るお金は意外と少ない。
+- READING :: いくらおおがちしても、こうがくのてらせんをひかれるとてもとにのこるおかねはいがいとすくない。
+- UK :: Хоч скільки б виграв по-крупному, після вирахування високої комісії грального дому на руках залишається напрочуд мало грошей.
+- FOCUS :: テラ銭
+
+* Sense s-1816320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6b459549890e1fcefa07c3718193ec59c52ca05b17fb0954d126868df838b48
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1816320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spieltischmiete (für Glücksspiele)
+** Ukrainian glosses
+
+* Sense s-1816320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a8fc848709a7f22b5982a0e5fa7cd5b792260bb05398b2651b797e060bdd7468
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1816320-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: часть ставок, идущая в пользу игорного дома (банкомёта)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1816320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1816320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: てらせん
+** Accent accent-rd-1816320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1816320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: てらせん

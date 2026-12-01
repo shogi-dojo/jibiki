@@ -1,0 +1,179 @@
+#+TITLE: 衾
+#+JMDICT_ID: 1585960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふすま
+#+ROMAJI: fusuma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-11-29
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1585960-001
+:PROPERTIES:
+:TEXT: 衾
+:END:
+** Reading rd-1585960-001
+:PROPERTIES:
+:TEXT: ふすま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1585960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9eade59fcdc2a4c6aa5150c22810ccf5d1cec7c7a875d77c4302bdc6f6ab10f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- quilt
+- bedding
+** Ukrainian glosses
+*** uk-s-1585960-001-001
+:PROPERTIES:
+:END:
+- text :: ковдра; постіль
+** Learner notes
+*** note-s-1585960-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле літературне слово, що трапляється в класичній поезії та історичних творах. Позначає теплу стьобану ковдру або покривало для сну, на відміну від сучасного 布団 (футон).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1585960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 寒い夜に衾を掛ける。
+- READING :: さむいよるにふすまをかける。
+- UK :: У холодну ніч укритися ковдрою.
+- FOCUS :: 衾
+*** ex-1585960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い物語の中で、旅人は薄い衾にくるまって眠りについた。
+- READING :: ふるいものがたりのなかで、たびびとはうすいふすまにくるまってねむりについた。
+- UK :: У давній оповіді мандрівник заснув, загорнувшись у тонку ковдру.
+- FOCUS :: 衾
+*** ex-1585960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古典の授業で「衾」という言葉を習い、昔の冬の寝具がどのようなものだったのか興味を持った。
+- READING :: こてんのじゅぎょうで「ふすま」ということばをならい、むかしのふゆのしんぐがどのようなものだったのかきょうみをもった。
+- UK :: На уроці класичної літератури я вивчив слово «фусума» і зацікавився, якою була зимова постіль у давнину.
+- FOCUS :: 衾
+
+* Sense s-1585960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5d7102fff2124abe1b3f456d4d1b3d44edef33f2fd06e4fe4cb8a16f6bda9bbc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leicht gefütterte Schlafdecke (in der Heian-Zeit)
+** Ukrainian glosses
+
+* Sense s-1585960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1ca8e60731f9b1380f23dc8bc625e025b898685c547cec33338f42a1d2ae883a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585960-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: paplan
+*** en-s-1585960-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vattapaplan
+** Ukrainian glosses
+
+* Sense s-1585960-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4a874f805fb302596d76e9c137de061691298e507b217ea132f55676c7c42da1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585960-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: одеяло
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1585960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1585960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ふすま
+** Accent accent-rd-1585960-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1585960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-11-29
+:END:
+- reading :: ふすま
