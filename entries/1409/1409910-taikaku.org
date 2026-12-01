@@ -1,0 +1,189 @@
+#+TITLE: 対角
+#+JMDICT_ID: 1409910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいかく
+#+ROMAJI: taikaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1409910-001
+:PROPERTIES:
+:TEXT: 対角
+:END:
+** Reading rd-1409910-001
+:PROPERTIES:
+:TEXT: たいかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1409910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1abf61220ed009c5430eee24dda84ba5d865542563e6daa6a455aaac851b7d7e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- diagonal
+** Ukrainian glosses
+*** uk-s-1409910-001-001
+:PROPERTIES:
+:END:
+- text :: діагональ; діагональний
+** Learner notes
+*** note-s-1409910-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається переважно в технічних описах екранів і зображень для позначення розміру по лінії між протилежними кутами; у геометрії частіше кажуть 対角線.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1409910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 493e30aea0cff442013e7816d1cad7ac7c61900138aa51023c13a0296e03e5d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- opposite angle
+** Ukrainian glosses
+*** uk-s-1409910-002-001
+:PROPERTIES:
+:END:
+- text :: протилежний кут
+** Learner notes
+*** note-s-1409910-002-001
+:PROPERTIES:
+:END:
+- UK :: Геометричний термін для елементів многокутника, що розташовані один навпроти одного, наприклад у паралелограмі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1409910-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 図形の対角を比べる。
+- READING :: ずけいのたいかくをくらべる。
+- UK :: Порівняти протилежні кути фігури.
+- FOCUS :: 対角
+*** ex-1409910-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平行四辺形の二つの対角は、いつも大きさが等しい。
+- READING :: へいこうしへんけいのふたつのたいかくは、いつもおおきさがひとしい。
+- UK :: Протилежні кути паралелограма завжди рівні за величиною.
+- FOCUS :: 対角
+*** ex-1409910-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この図形の性質を証明するには、まず二つの対角が同じ角度であることを示す必要がある。
+- READING :: このずけいのせいしつをしょうめいするには、まずふたつのたいかくがおなじかくどであることをしめすひつようがある。
+- UK :: Щоб довести властивість цієї фігури, спершу потрібно показати, що два протилежні кути мають однакову градусну міру.
+- FOCUS :: 対角
+
+* Sense s-1409910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 322f10ed274864f9fcd728d4682ad9fede323e461019f487eefe149f0506918b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1409910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gegenwinkel
+*** en-s-1409910-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gegenüberliegender Winkel
+** Ukrainian glosses
+
+* Sense s-1409910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f34d99b65987b7f7695b3cdaf14ecde5cd200a4c71a7b4e1a262b6ad8eb71947
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1409910-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: átlós
+*** en-s-1409910-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rézsútos
+** Ukrainian glosses
+
+* Sense s-1409910-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 00fb0c933803a0c663394eca782ed82a0246e9efe7e3872f57e67e33b64e2f0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1409910-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: противоположные углы
+** Ukrainian glosses
+
+* Sense s-1409910-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 2cb4fbba3c3591c04b20cfd7e75aee72636eef9f742b92d08cafd21a8df1e48c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1409910-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diagonal
+** Ukrainian glosses
