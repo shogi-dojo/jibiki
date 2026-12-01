@@ -1,0 +1,142 @@
+#+TITLE: 不変性
+#+JMDICT_ID: 1494850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふへんせい
+#+ROMAJI: fuhensei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1494850-001
+:PROPERTIES:
+:TEXT: 不変性
+:END:
+** Reading rd-1494850-001
+:PROPERTIES:
+:TEXT: ふへんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1494850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7950d49915a897ebc179fbba185a86418453023f5a47ae1ff7dd0f24d00439c2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- invariance
+** Ukrainian glosses
+*** uk-s-1494850-001-001
+:PROPERTIES:
+:END:
+- text :: інваріантність
+** Learner notes
+*** note-s-1494850-001-001
+:PROPERTIES:
+:END:
+- UK :: Перетворення, щодо якого розглядають властивість, часто вказують конструкцією ～に対する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1494850-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 不変性を確かめた。
+- READING :: ふへんせいをたしかめた。
+- UK :: Ми перевірили інваріантність.
+- FOCUS :: 不変性
+*** ex-1494850-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この図形は、九十度の回転に対して不変性を持つ。
+- READING :: このずけいは、きゅうじゅうどのかいてんにたいしてふへんせいをもつ。
+- UK :: Ця фігура інваріантна щодо повороту на 90 градусів.
+- FOCUS :: 不変性
+*** ex-1494850-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 座標軸を回転させても二点間の距離は変わらないので、この不変性を利用して計算しやすい座標を選んだ。
+- READING :: ざひょうじくをかいてんさせてもにてんかんのきょりはかわらないので、このふへんせいをりようしてけいさんしやすいざひょうをえらんだ。
+- UK :: Відстань між двома точками не змінюється при повороті координатних осей, тож ми скористалися цією інваріантністю й обрали зручні для обчислень координати.
+- FOCUS :: 不変性
+
+* Sense s-1494850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d8a79e4f143513c22bad6319a5eb1edc1633dd83e45d75e5f39c7ff0454484a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1494850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unveränderlichkeit
+*** en-s-1494850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konstanz
+** Ukrainian glosses
+
+* Sense s-1494850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9e4a74cdebcf2996bda1e4ea1ebd3d7ce35b461fdd78a70758956eba4f4c85dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1494850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Invarianz
+** Ukrainian glosses
+
+* Sense s-1494850-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8231388ee82b1bc139be3daa30ca4b1cf73c5a3e77e8b003cce5dd484c99727c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1494850-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～の} неизменный, постоянный
+** Ukrainian glosses
