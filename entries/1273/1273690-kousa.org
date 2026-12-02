@@ -1,0 +1,369 @@
+#+TITLE: 公差
+#+JMDICT_ID: 1273690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうさ
+#+ROMAJI: kousa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-02
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1273690-001
+:PROPERTIES:
+:TEXT: 公差
+:END:
+** Reading rd-1273690-001
+:PROPERTIES:
+:TEXT: こうさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1273690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 062c3277bfee23f13584ce2338d135bb8ecbe0330cea9eab490c767898c2a00c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- common difference
+** Ukrainian glosses
+*** uk-s-1273690-001-001
+:PROPERTIES:
+:END:
+- text :: різниця арифметичної прогресії
+** Learner notes
+*** note-s-1273690-001-001
+:PROPERTIES:
+:END:
+- UK :: Її знаходять, віднімаючи попередній член від наступного. Вона може бути від'ємною або дорівнювати нулю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1273690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 928fb5af6972f696fe1df12199e4c5902d0b9d7ae4653fdf6595bd12d8eb4905
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tolerance (in engineering, manufacturing, etc.)
+- allowance
+- allowable error
+** Ukrainian glosses
+*** uk-s-1273690-002-001
+:PROPERTIES:
+:END:
+- text :: допуск; допустиме відхилення
+** Learner notes
+*** note-s-1273690-002-001
+:PROPERTIES:
+:END:
+- UK :: У кресленнях часто задають верхню й нижню межі розміру. 公差内 означає, що виміряний розмір вкладається в установлені межі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1273690-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 寸法は公差内だ。
+- READING :: すんぽうはこうさないだ。
+- UK :: Розмір у межах допуску.
+- FOCUS :: 公差
+*** ex-1273690-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部品の公差は図面で確認できます。
+- READING :: ぶひんのこうさはずめんでかくにんできます。
+- UK :: Допуск для деталі можна перевірити за кресленням.
+- FOCUS :: 公差
+*** ex-1273690-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 測定した寸法が一つでも公差を外れていれば、その部品は組み立てに使えない。
+- READING :: そくていしたすんぽうがひとつでもこうさをはずれていれば、そのぶひんはくみたてにつかえない。
+- UK :: Якщо хоча б один виміряний розмір виходить за межі допуску, деталь не можна використовувати для складання.
+- FOCUS :: 公差
+
+* Sense s-1273690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b51d8578d3a7255a958ee5cccec275e369e1c98e95d3b0db638ff83144b0bd78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1273690-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (gesetzlich) zulässige Abweichung
+*** en-s-1273690-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Toleranz
+** Ukrainian glosses
+
+* Sense s-1273690-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a8c6a5158f8c47b78e4fba6bc39d9301ff56e416956d802121c8c50483d5c132
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1273690-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: konstante Differenz (zweier aufeinanderfolgender Terme einer arithmetischen Folge)
+** Ukrainian glosses
+
+* Sense s-1273690-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 7c18c61c3a3308212ae2dee57ca551633334dae463ca673a3e6e49f430ede0b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1273690-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tűrés
+*** en-s-1273690-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: árengedmény
+*** en-s-1273690-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: engedélyezett összeg
+*** en-s-1273690-005-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: juttatás
+*** en-s-1273690-005-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kedvezmény
+*** en-s-1273690-005-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: levonás
+*** en-s-1273690-005-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ráhagyás
+*** en-s-1273690-005-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: térítés
+*** en-s-1273690-005-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tűrés
+*** en-s-1273690-005-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: árkülönbözet
+*** en-s-1273690-005-011
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eltérés
+*** en-s-1273690-005-012
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fehér szél
+*** en-s-1273690-005-013
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: határ
+*** en-s-1273690-005-014
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: különbözet
+*** en-s-1273690-005-015
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lapszél
+*** en-s-1273690-005-016
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: margó
+*** en-s-1273690-005-017
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mozgástér
+*** en-s-1273690-005-018
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: óvadék
+*** en-s-1273690-005-019
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: perem
+*** en-s-1273690-005-020
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szegély
+*** en-s-1273690-005-021
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szél
+*** en-s-1273690-005-022
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tolerancia
+*** en-s-1273690-005-023
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: türelem
+** Ukrainian glosses
+
+* Sense s-1273690-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: d01693d8e9ad0dd78c6be1fc02b0e3234c60e2c4900ce3d6c29d4d929a5d8392
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1273690-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) допуск, припуск; допустимая разница
+*** en-s-1273690-006-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (мат.) разность арифметической прогрессии
+** Ukrainian glosses
