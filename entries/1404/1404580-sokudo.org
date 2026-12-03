@@ -1,0 +1,178 @@
+#+TITLE: 測度
+#+JMDICT_ID: 1404580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そくど
+#+ROMAJI: sokudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1404580-001
+:PROPERTIES:
+:TEXT: 測度
+:END:
+** Reading rd-1404580-001
+:PROPERTIES:
+:TEXT: そくど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1404580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ff872bc8c860cdefcaf7b7bab0d1ad8375684d97d5fa37a92e8b394acdb8a0f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- measure
+** Ukrainian glosses
+*** uk-s-1404580-001-001
+:PROPERTIES:
+:END:
+- text :: міра
+** Learner notes
+*** note-s-1404580-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін теорії міри й теорії ймовірностей. Типові сполуки 単位区間の測度 та 確率測度.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1404580-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 空集合の測度はゼロだ。
+- READING :: くうしゅうごうのそくどはぜろだ。
+- UK :: Міра порожньої множини дорівнює нулю.
+- FOCUS :: 測度
+*** ex-1404580-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業でルベーグ測度の例を習った。
+- READING :: じゅぎょうでるべえぐそくどのれいをならった。
+- UK :: На занятті ми розібрали приклад міри Лебега.
+- FOCUS :: 測度
+*** ex-1404580-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 実数全体の中で、有理数の集合は稠密であるにもかかわらず、ルベーグ測度はゼロである。
+- READING :: じっすうぜんたいのなかで、ゆうりすうのしゅうごうはちゅうみつであるにもかかわらず、るべえぐそくどはぜろである。
+- UK :: Множина раціональних чисел щільна в множині дійсних чисел, хоча її міра Лебега дорівнює нулю.
+- FOCUS :: 測度
+
+* Sense s-1404580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 79233243e4903433d856d81f4cd3e049402d2c6aa0a2f2dad578fd6f5077127f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Messung
+** Ukrainian glosses
+
+* Sense s-1404580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7606e5490e413b64dd126447cf005258c3285d202dd570b452e063f3a1edfc43
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Maß
+** Ukrainian glosses
+
+* Sense s-1404580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9354c909958491f90310e3eab7bf1c8e01145f8ab88b7bda5632fd81f89b63af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404580-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mérés
+** Ukrainian glosses
+
+* Sense s-1404580-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 3d29d31345ace77c82b522e6288a688e902c1ae783a35a34ff0d1aa3f3c6306a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404580-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: измерение
+*** en-s-1404580-005-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} измерять, мерить
+** Ukrainian glosses
+
+* Sense s-1404580-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 5020cbd0a0c6a33201814489f832f39cc7dd877c822238c57f7b3a625d0ed570
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404580-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medición
+** Ukrainian glosses
