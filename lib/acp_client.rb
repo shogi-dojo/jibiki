@@ -17,18 +17,46 @@ class AcpClient
                       keyword_init: true)
 
   # command: argv; home_env: the variable that selects an account's config
-  # dir; auth: the authenticate methodId sent after initialize, if any.
+  # dir; home_extra_env: set alongside it when an account dir is given;
+  # auth: the authenticate methodId sent after initialize, if any.
   # Gemini models are reached through Antigravity's ACP server: gemini-cli's
-  # own login no longer serves individual accounts.
+  # own login no longer serves individual accounts. The server resolves its
+  # state dir from GEMINI_HOME (the ~/.gemini equivalent), but keeps its token
+  # in one fixed Keychain item whatever the dir, so an account dir also turns
+  # on file storage (<dir>/antigravity-acp/acp_token.json). Without a dir it
+  # uses ~/.gemini and the Keychain, as before.
   PROFILES = {
     'claude' => { command: %w[claude-agent-acp], home_env: 'CLAUDE_CONFIG_DIR' },
     'codex' => { command: %w[codex-acp], home_env: 'CODEX_HOME' },
     'antigravity' => {
       command: [File.expand_path(ENV.fetch('AGY_ACP_SERVER', '~/.local/share/agy-acp-server/agy_acp_server.par'))],
-      home_env: 'GEMINI_CLI_HOME', auth: 'oauth-personal'
+      home_env: 'GEMINI_HOME', home_extra_env: { 'AGY_ACP_FORCE_FILE_STORAGE' => '1' },
+      auth: 'oauth-personal'
     },
     'gemini' => { command: %w[gemini --acp], home_env: 'GEMINI_CLI_HOME', auth: 'oauth-personal' }
   }.freeze
+
+  # Named Antigravity accounts: 'main' is the server's default (~/.gemini,
+  # Keychain); any other NAME lives in ~/.gemini-acp-NAME with a file token.
+  ANTIGRAVITY_MAIN = 'main'
+  ANTIGRAVITY_HOME_PREFIX = '~/.gemini-acp-'
+
+  def self.account_home(provider, name)
+    raise Error, "--account is for antigravity; use --home for #{provider}" unless provider == 'antigravity'
+    raise Error, "bad account name #{name.inspect}" unless name.match?(/\A[A-Za-z0-9_-]+\z/)
+
+    name == ANTIGRAVITY_MAIN ? nil : "#{ANTIGRAVITY_HOME_PREFIX}#{name}"
+  end
+
+  # [name, home, signed_in] for main and every ~/.gemini-acp-* dir. main's
+  # token is in the Keychain, so its sign-in is reported as nil (unknown).
+  def self.antigravity_accounts
+    prefix = File.expand_path(ANTIGRAVITY_HOME_PREFIX)
+    others = Dir.glob("#{prefix}*").select { |d| File.directory?(d) }.sort.map do |dir|
+      [dir.delete_prefix(prefix), dir, File.exist?(File.join(dir, 'antigravity-acp', 'acp_token.json'))]
+    end
+    [[ANTIGRAVITY_MAIN, File.expand_path('~/.gemini'), nil], *others]
+  end
 
   attr_reader :session_info
 
@@ -39,7 +67,10 @@ class AcpClient
     @command = command || profile[:command]
     @auth = profile[:auth]
     @env = env.dup
-    @env[profile[:home_env]] = File.expand_path(home) if home
+    if home
+      @env[profile[:home_env]] = File.expand_path(home)
+      @env.merge!(profile.fetch(:home_extra_env, {}))
+    end
     @model = model
     @effort = effort
     @timeout = timeout

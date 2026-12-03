@@ -36,6 +36,7 @@ OptionParser.new do |cli|
   cli.on('--model ID') { |v| options[:model] = v }
   cli.on('--effort LEVEL') { |v| options[:effort] = v }
   cli.on('--home DIR') { |v| options[:home] = v }
+  cli.on('--account NAME', 'Antigravity account (see author_cycle.rb)') { |v| options[:account] = v }
   cli.on('--data-root DIR', 'Checkout holding sources/ and tmp/ caches') { |v| options[:data_root] = File.expand_path(v) }
 end.parse!
 
@@ -107,7 +108,7 @@ when 'run'
   tag = slug('bench', options[:set], options[:provider], options[:model] || 'default', options[:effort])
   args = ['--tag', tag, '--sources', set_path(options[:set]), '--no-commit', '--batch-size', options[:size].to_s,
           '--provider', options[:provider], '--data-root', options[:data_root]]
-  { model: '--model', effort: '--effort', home: '--home' }.each { |k, flag| args += [flag, options[k]] if options[k] }
+  { model: '--model', effort: '--effort', home: '--home', account: '--account' }.each { |k, flag| args += [flag, options[k]] if options[k] }
   exec(RbConfig.ruby, 'scripts/author_cycle.rb', *args)
 
 when 'report'

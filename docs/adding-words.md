@@ -16,7 +16,10 @@ yourself**; run the script and review what it reports.
   `--data-root <main checkout>`.
 - The default model is Gemini 4 Hydrogen (high) through the Antigravity ACP
   server (`~/.local/share/agy-acp-server/agy_acp_server.par` or
-  `AGY_ACP_SERVER`); the Antigravity app must be signed in.
+  `AGY_ACP_SERVER`). The server has its own Google sign-in, separate from the
+  Antigravity app's; the first run opens it in the browser. `--account NAME`
+  runs another Google account (`ruby scripts/acp_models.rb --accounts` lists
+  them; see the README).
 - MeCab (`brew install mecab mecab-ipadic`) cross-checks example readings.
 - Run Ruby with `LANG=en_US.UTF-8`.
 

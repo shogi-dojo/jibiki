@@ -32,7 +32,9 @@ $stdin.each_line do |line|
   if message['method'].nil? && message['id'] == 'perm-1'
     state[:permission] = message['result']
     update({ sessionUpdate: 'tool_call', toolCallId: 't1', title: 'ls', status: 'pending' })
-    report = state.merge(host_env: ENV.keys.grep(/\ACLAUDE/), account: ENV['CODEX_HOME'])
+    report = state.merge(host_env: ENV.keys.grep(/\ACLAUDE/), account: ENV['CODEX_HOME'],
+                         gemini_home: ENV.fetch('GEMINI_HOME', nil),
+                         file_storage: ENV.fetch('AGY_ACP_FORCE_FILE_STORAGE', nil))
     text = report.to_json
     update({ sessionUpdate: 'agent_message_chunk', content: { type: 'text', text: text[0, 10] } })
     update({ sessionUpdate: 'agent_message_chunk', content: { type: 'text', text: text[10..] } })

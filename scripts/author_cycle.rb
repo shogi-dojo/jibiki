@@ -52,7 +52,8 @@ OptionParser.new do |cli|
   cli.on('--provider NAME', "antigravity | claude | codex (default: #{options[:provider]})") { |v| options[:provider] = v }
   cli.on('--model ID', "Model id as scripts/acp_models.rb lists it (default: #{DEFAULT_MODEL[:model]})") { |v| options[:model] = v }
   cli.on('--effort LEVEL', 'Reasoning effort (thought_level option)') { |v| options[:effort] = v }
-  cli.on('--home DIR', 'Account config dir (CLAUDE_CONFIG_DIR / CODEX_HOME)') { |v| options[:home] = v }
+  cli.on('--home DIR', 'Account config dir (CLAUDE_CONFIG_DIR / CODEX_HOME / GEMINI_HOME)') { |v| options[:home] = v }
+  cli.on('--account NAME', 'Antigravity account: main or NAME for ~/.gemini-acp-NAME') { |v| options[:account] = v }
   cli.on('--batch-size N', Integer, "Words per model call (default: #{options[:batch_size]})") { |v| options[:batch_size] = v }
   cli.on('--batches N', Integer, 'Stop after N batches (trial runs)') { |v| options[:batches] = v }
   cli.on('--parallel N', Integer, "Model calls at once (default: #{options[:parallel]})") { |v| options[:parallel] = v }
@@ -65,6 +66,14 @@ OptionParser.new do |cli|
   cli.on('--data-root DIR', 'Checkout holding sources/ and tmp/ caches (default: this repo)') { |v| options[:data_root] = File.expand_path(v) }
 end.parse!
 abort 'Provide --tag.' unless options[:tag]
+if options[:account]
+  abort 'Use --account or --home, not both.' if options[:home]
+  begin
+    options[:home] = AcpClient.account_home(options[:provider], options[:account])
+  rescue AcpClient::Error => e
+    abort e.message
+  end
+end
 if options[:provider] == DEFAULT_MODEL[:provider] && options[:model].nil?
   options[:model] = DEFAULT_MODEL[:model]
   options[:effort] ||= DEFAULT_MODEL[:effort]
