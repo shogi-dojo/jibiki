@@ -263,11 +263,13 @@ class AcpClient
     @stdin&.close unless @stdin&.closed?
     return unless @wait
 
-    begin
-      Timeout.timeout(3) { @wait.value }
-    rescue Timeout::Error
+    # Thread#join with a limit waits on the existing waiter thread; unlike
+    # Timeout.timeout it starts no thread of its own, so shutdown still works
+    # when the process is out of threads.
+    unless @wait.join(3)
       Process.kill('TERM', @wait.pid)
-      @wait.value
+      Process.kill('KILL', @wait.pid) unless @wait.join(3)
+      @wait.join
     end
     @stderr_thread&.join(1)
   rescue Errno::ESRCH
