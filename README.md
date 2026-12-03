@@ -5,6 +5,9 @@ entry identity and structured Japanese/English metadata; Ukrainian glosses,
 notes, and examples are authored independently. Ruby scripts make source
 lookup, extraction, fingerprinting, validation, and Org linting reproducible.
 
+**Use it online:** the dictionary is live at <https://jibiki.japan-dojo.com/>,
+where you can search entries right away without installing anything.
+
 This dictionary uses the JMdict dictionary file, copyright James William Breen
 and The [Electronic Dictionary Research and Development Group](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project),
 used under CC BY-SA 4.0. Tokyo pitch accents come from
