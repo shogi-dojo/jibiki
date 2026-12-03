@@ -61,6 +61,13 @@ class AcpClientTest < Minitest::Test
     ENV.delete('CLAUDE_TEST_LEAK')
   end
 
+  def test_shutdown_releases_the_stderr_reader_when_a_grandchild_holds_stderr
+    before = Thread.list.size
+    3.times { client(env: { 'FAKE_STDERR_HOLDER' => '1' }).prompt(system: nil, user: 'hi') }
+
+    assert_operator Thread.list.size, :<=, before
+  end
+
   def test_agent_exit_raises
     err = assert_raises(AcpClient::Error) do
       client(env: { 'FAKE_EXIT_ON_PROMPT' => '1' }).prompt(system: nil, user: 'x')

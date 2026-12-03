@@ -242,6 +242,11 @@ class AcpClient
   rescue Errno::ESRCH
     nil
   ensure
+    # A grandchild can keep stderr open after the adapter exits, which
+    # would leave the reader thread (and the pipes) alive for the rest of
+    # a long cycle until Ruby can't allocate threads any more.
+    @stderr_thread&.kill
+    [@stdout, @stderr].each { |io| io&.close unless io&.closed? }
     @system_applied = false
   end
 end
