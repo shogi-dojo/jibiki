@@ -261,7 +261,9 @@ fix by hand; rerun the same command to resume. MeCab, when installed
 `tmp/<tag>/` keeps every prompt and reply, the payloads, and `usage.tsv` (one
 row per model call: time, tokens, cost). `--no-commit` renders into
 `tmp/<tag>/entries` and only checks; `--replay` reruns from the saved replies
-without calling the model.
+and calls the model only for a reply that is missing, so replies written
+elsewhere (say, by hand in the Antigravity app) can be dropped in as
+`reply-NN-1.txt`.
 
 The model is called through ACP (`lib/acp_client.rb`) with the agent's own
 system prompt and tools turned off where the agent allows it. The default is
