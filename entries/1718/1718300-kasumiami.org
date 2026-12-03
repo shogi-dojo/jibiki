@@ -1,0 +1,166 @@
+#+TITLE: かすみ網
+#+JMDICT_ID: 1718300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かすみあみ
+#+ROMAJI: kasumiami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1718300-001
+:PROPERTIES:
+:TEXT: かすみ網
+:END:
+** Written form wf-1718300-002
+:PROPERTIES:
+:TEXT: カスミ網
+:END:
+** Written form wf-1718300-003
+:PROPERTIES:
+:TEXT: 霞網
+:END:
+** Reading rd-1718300-001
+:PROPERTIES:
+:TEXT: かすみあみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- かすみ網
+- 霞網
+** Reading rd-1718300-002
+:PROPERTIES:
+:TEXT: カスミあみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- カスミ網
+
+* Sense s-1718300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01cffcab3cfb40bfd4231347e9de2cff8a782539b8b50822e31fa250328ddb79
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mist net (fine mesh for capturing small birds)
+** Ukrainian glosses
+*** uk-s-1718300-001-001
+:PROPERTIES:
+:END:
+- text :: павутинна сітка (для лову птахів)
+** Learner notes
+*** note-s-1718300-001-001
+:PROPERTIES:
+:END:
+- UK :: Знаряддя з дуже тонких ниток, майже непомітне на тлі природи. У Японії її використання для полювання заборонене законом, крім наукового кільцювання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1718300-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: かすみ網の使用は違法だ。
+- READING :: かすみあみのしようはいほうだ。
+- UK :: Використання павутинної сітки незаконне.
+- FOCUS :: かすみ網
+*** ex-1718300-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 調査員はかすみ網を使って小鳥を捕獲し、足環をつけた。
+- READING :: ちょうさいんはかすみあみをつかってことりをほかくし、あしわをつけた。
+- UK :: Дослідники спіймали дрібних птахів павутинною сіткою та закільцювали їх.
+- FOCUS :: かすみ網
+*** ex-1718300-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 森の中で違法に張られたかすみ網が見つかり、警察と自然保護団体が警戒を強めている。
+- READING :: もりのなかでいほうにはられたかすみあみがみつかり、けいさつとしぜんほごだんたいがけいかいをつよめている。
+- UK :: У лісі виявили незаконно розтягнуту павутинну сітку, тож поліція та природоохоронні організації посилили контроль.
+- FOCUS :: かすみ網
+
+* Sense s-1718300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f64c1d959708f0be7799ad637109d4a8b92933f0baf13210c953d29c6918490e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1718300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (kleinmaschiges und daher kaum sichtbares)Vogelnetz
+** Ukrainian glosses
+
+* Sense s-1718300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 21c018b635aa6abb854c2308341804f701e38febee24ddc796e4b3db8e22562b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1718300-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: сеть для ловли птиц
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1718300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1718300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: かすみあみ
+** Accent accent-rd-1718300-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1718300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: かすみあみ

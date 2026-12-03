@@ -1,0 +1,163 @@
+#+TITLE: 元利
+#+JMDICT_ID: 1578390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がんり
+#+ROMAJI: ganri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1578390-001
+:PROPERTIES:
+:TEXT: 元利
+:END:
+*** Priorities
+- news2
+- nf26
+** Reading rd-1578390-001
+:PROPERTIES:
+:TEXT: がんり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf26
+** Reading rd-1578390-002
+:PROPERTIES:
+:TEXT: げんり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1578390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e17d028039ab009eaf739034045a9500894b5c9311370f5d05702627daf7c71
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- principal and interest
+** Ukrainian glosses
+*** uk-s-1578390-001-001
+:PROPERTIES:
+:END:
+- text :: основна сума боргу й відсотки
+** Learner notes
+*** note-s-1578390-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансовий термін, що об'єднує початкову суму позики чи вкладу (元金) та нараховані відсотки (利息). Часто вживається у виразі 元利均等返済 (ануїтетні платежі).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1578390-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 毎月、元利を少しずつ返済する。
+- READING :: まいつき、がんりをすこしずつへんさいする。
+- UK :: Щомісяця я поступово повертаю основний борг і відсотки.
+- FOCUS :: 元利
+*** ex-1578390-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 借りたお金は、元利を合わせて来年の春までに返す予定だ。
+- READING :: かりたおかねは、がんりをあわせてらいねんのはるまでにかえすよていだ。
+- UK :: Позичені гроші — і основну суму, і відсотки — я планую повернути до весни наступного року.
+- FOCUS :: 元利
+*** ex-1578390-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 銀行から住宅資金を借り入れる際は、元利の返済総額が将来どれくらいになるのか事前に確認しておきたい。
+- READING :: ぎんこうからじゅうたくしきんをかりいれるさいは、がんりのへんさいそうがくがしょうらいどれくらいになるのかじぜんにかくにんしておきたい。
+- UK :: Коли береш іпотечну позику в банку, варто заздалегідь перевірити, якою зрештою буде загальна сума виплат основного боргу й відсотків.
+- FOCUS :: 元利
+
+* Sense s-1578390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b58ee703b583a4b2239f5e1f9239863ac93b584d19c0da50e33d9a62ddfe6e75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kapital und Zinsen
+** Ukrainian glosses
+
+* Sense s-1578390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 12fd8edd09b755335ef241bff14bafbbc9d1cda1d5d492bef1ec7a361e0b7bde
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578390-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: капитал и проценты
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1578390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1578390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: がんり
+** Accent accent-rd-1578390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1578390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: げんり

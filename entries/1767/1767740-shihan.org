@@ -1,0 +1,167 @@
+#+TITLE: 死斑
+#+JMDICT_ID: 1767740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しはん
+#+ROMAJI: shihan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1767740-001
+:PROPERTIES:
+:TEXT: 死斑
+:END:
+** Written form wf-1767740-002
+:PROPERTIES:
+:TEXT: 屍斑
+:END:
+*** Information
+- rK
+** Reading rd-1767740-001
+:PROPERTIES:
+:TEXT: しはん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1767740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cc0c2e9ef3d5217c70076c44e8784f46bdbf422e21590a8dc87aed921a4544ff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- med
+** English glosses
+- postmortem lividity
+- livor mortis
+- death spot
+** Ukrainian glosses
+*** uk-s-1767740-001-001
+:PROPERTIES:
+:END:
+- text :: трупна пляма; посмертна пляма
+** Learner notes
+*** note-s-1767740-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичний і судово-експертний термін: синювато-багряне забарвлення шкіри після зупинки кровообігу. Часто фігурує в криміналістиці й детективних романах під час визначення часу смерті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1767740-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 死斑が現れる。
+- READING :: しはんがあらわれる。
+- UK :: З'являються трупні плями.
+- FOCUS :: 死斑
+*** ex-1767740-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医師は遺体の死斑を確認して、死亡時刻を推定した。
+- READING :: いしはいたいのしはんをかくにんして、しぼうじこくをすいていした。
+- UK :: Лікар оглянув трупні плями на тілі й визначив приблизний час смерті.
+- FOCUS :: 死斑
+*** ex-1767740-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 検視官は、背中にできた死斑の広がり方から、遺体が後から動かされたのではないかと疑った。
+- READING :: けんしかんは、せなかにできたしはんのひろがりかたから、いたいがあとからうごかされたのではないかとうたがった。
+- UK :: Судовий медик, звернувши увагу на розташування трупних плям на спині, запідозрив, що тіло перемістили вже після смерті.
+- FOCUS :: 死斑
+
+* Sense s-1767740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 97bc246a70771bd7ea3b2d02cb72847262f4d3f2d8197681f7f1a13ef2ce61cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1767740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Totenfleck
+*** en-s-1767740-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leichenfleck
+*** en-s-1767740-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Livores
+*** en-s-1767740-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Livor mortis
+** Ukrainian glosses
+
+* Sense s-1767740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 58c50b80a019ab4e11d2be73c1d7b37d362783e18780599b958255abf70e084a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1767740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мед.) трупные пятна
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1767740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1767740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: しはん

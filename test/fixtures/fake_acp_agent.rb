@@ -7,10 +7,12 @@
 #
 # FAKE_PROMPT_MODE: override | append | none (sessionCapabilities.systemPrompt)
 # FAKE_EXIT_ON_PROMPT: exit without answering session/prompt
+# FAKE_STDERR_HOLDER: leave a grandchild that keeps stderr open after exit
 
 require 'json'
 
 $stdout.sync = true
+Process.detach(spawn('sleep', '30', out: File::NULL, err: $stderr)) if ENV['FAKE_STDERR_HOLDER']
 state = { model: 'base', effort: 'medium' }
 @pending_permission = nil
 

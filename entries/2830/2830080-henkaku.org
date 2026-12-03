@@ -1,0 +1,166 @@
+#+TITLE: 偏角
+#+JMDICT_ID: 2830080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんかく
+#+ROMAJI: henkaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2830080-001
+:PROPERTIES:
+:TEXT: 偏角
+:END:
+** Reading rd-2830080-001
+:PROPERTIES:
+:TEXT: へんかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2830080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5630a83380acd968693f4402fe557f3af501494cdb832eed204a97c387a43634
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- declination
+- angle of deviation
+** Ukrainian glosses
+*** uk-s-2830080-001-001
+:PROPERTIES:
+:END:
+- text :: кут відхилення; магнітне схилення
+** Learner notes
+*** note-s-2830080-001-001
+:PROPERTIES:
+:END:
+- UK :: У навігації 磁気偏角 вимірюють між напрямками на географічну й магнітну північ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2830080-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 偏角を測った。
+- READING :: へんかくをはかった。
+- UK :: Виміряли кут відхилення.
+- FOCUS :: 偏角
+*** ex-2830080-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地図の端に、この地域の偏角が書いてある。
+- READING :: ちずのはしに、このちいきのへんかくがかいてある。
+- UK :: На краю карти вказано магнітне схилення для цієї місцевості.
+- FOCUS :: 偏角
+*** ex-2830080-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い地図に記された偏角は現在の値と異なることがあるので、方位を確認する前に最新の値を調べた。
+- READING :: ふるいちずにしるされたへんかくはげんざいのあたいとことなることがあるので、ほういをかくにんするまえにさいしんのあたいをしらべた。
+- UK :: Магнітне схилення на старій карті може відрізнятися від теперішнього, тож перед звірянням напрямку я перевірив актуальне значення.
+- FOCUS :: 偏角
+
+* Sense s-2830080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 684ac80c6c0b8d1b558f49c37c98bc2cbc12f3417b5b41b20d120b683c1dff0c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- argument (of complex number)
+** Ukrainian glosses
+*** uk-s-2830080-002-001
+:PROPERTIES:
+:END:
+- text :: аргумент комплексного числа
+** Learner notes
+*** note-s-2830080-002-001
+:PROPERTIES:
+:END:
+- UK :: Відлічують від додатного напряму дійсної осі. Для ненульового числа можливі значення відрізняються на цілі кратні 2π.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2830080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cce61fd186f9a4fcbe820a5ac6779bfe42f2e5985071244b2cab247feda9f088
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2830080-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Deklination
+*** en-s-2830080-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abweichungswinkel
+** Ukrainian glosses
+
+* Sense s-2830080-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 721681db1b425a5538ffed5c75a4c0ed628e1b53cb9d2a4b003f3d10d3e28369
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2830080-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Argument (einer komplexen Zahl)
+** Ukrainian glosses
+
+* Sense s-2830080-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9dfc9e2b0ade56b0f1bfc961fc60ddba9900af4fe41c92a705404c16382bd1b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2830080-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (геол.) уклонение; падение; (физ.) отклонение, деклинация
+** Ukrainian glosses

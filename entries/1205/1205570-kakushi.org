@@ -1,0 +1,154 @@
+#+TITLE: 核子
+#+JMDICT_ID: 1205570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくし
+#+ROMAJI: kakushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1205570-001
+:PROPERTIES:
+:TEXT: 核子
+:END:
+** Reading rd-1205570-001
+:PROPERTIES:
+:TEXT: かくし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1205570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c3ac23b80083d91838ffb1cfc88ea9c6e8e0fef0448ac2c6e311828501917fbb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- physics
+- chem
+** English glosses
+- nucleon
+** Ukrainian glosses
+*** uk-s-1205570-001-001
+:PROPERTIES:
+:END:
+- text :: нуклон
+** Learner notes
+*** note-s-1205570-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізичний термін для позначення протона або нейтрона у складі атомного ядра; не плутати зі словом 種子 (насінина).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1205570-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 原子核は核子から成る。
+- READING :: げんしかくはかくしからなる。
+- UK :: Атомне ядро складається з нуклонів.
+- FOCUS :: 核子
+*** ex-1205570-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 物理学の講義で核子の性質について習った。
+- READING :: ぶつりがくのこうぎでかくしのせいしつについてならった。
+- UK :: На лекції з фізики ми вивчали властивості нуклонів.
+- FOCUS :: 核子
+*** ex-1205570-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 原子核の中で核子同士を結びつけている強い力は、非常に短い距離でしか働かないことが知られている。
+- READING :: げんしかくのなかでかくしどうしをむすびつけているつよいちからは、ひじょうにみじかいきょりでしかはたらかないことがしられている。
+- UK :: Відомо, що сильна взаємодія, яка утримує нуклони разом усередині атомного ядра, діє лише на надзвичайно малих відстанях.
+- FOCUS :: 核子
+
+* Sense s-1205570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4be92068f732adb509d29cc5da32f4c069675555eb19980e0f07e35e425d577
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1205570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nukleon
+** Ukrainian glosses
+
+* Sense s-1205570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: df74f3a2417c110c2805f66f09c64d065df61e99ae00219986d92df2b29ba692
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1205570-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: косточка, ядро (плода)
+** Ukrainian glosses
+
+* Sense s-1205570-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 59fc9cb4c0a892e7421537d529081ca065f9bedee6959ed03e34cde039ab7e37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1205570-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nukleon
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1205570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1205570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: かくし

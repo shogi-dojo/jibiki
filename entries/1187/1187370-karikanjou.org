@@ -1,0 +1,149 @@
+#+TITLE: 仮勘定
+#+JMDICT_ID: 1187370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かりかんじょう
+#+ROMAJI: karikanjou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1187370-001
+:PROPERTIES:
+:TEXT: 仮勘定
+:END:
+** Reading rd-1187370-001
+:PROPERTIES:
+:TEXT: かりかんじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1187370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6cd0436e40a6dc57446cb3cd0869c1b17074bd2df84fbba5a4c96b8d10cea20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- suspense account
+** Ukrainian glosses
+*** uk-s-1187370-001-001
+:PROPERTIES:
+:END:
+- text :: тимчасовий рахунок; проміжний рахунок
+** Learner notes
+*** note-s-1187370-001-001
+:PROPERTIES:
+:END:
+- UK :: Бухгалтерський рахунок для обліку сум, точне призначення або остаточний розмір яких ще не з'ясовано. Згодом такі записи переносять на постійні рахунки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1187370-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 未確認の支出を仮勘定に入れる。
+- READING :: みかくにんのししゅつをかりかんじょうにいれる。
+- UK :: Непідтверджені витрати вносять на тимчасовий рахунок.
+- FOCUS :: 仮勘定
+*** ex-1187370-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 領収書が届くまで、この費用は仮勘定として処理しておこう。
+- READING :: りょうしゅうしょがとどくまで、このひようはかりかんじょうとしてしょりしておこう。
+- UK :: Доки не надійде квитанція, облікуймо ці витрати на проміжному рахунку.
+- FOCUS :: 仮勘定
+*** ex-1187370-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 年度末の決算作業では、仮勘定に残っていた金額を正しい勘定科目へ振り替える必要がある。
+- READING :: ねんどまつのけっさんさぎょうでは、かりかんじょうにのこっていたきんがくをただしいかんじょうかもくへふりかえるひつようがある。
+- UK :: Під час річного закриття звітності суми, що залишилися на тимчасовому рахунку, потрібно перенести на відповідні рахунки обліку.
+- FOCUS :: 仮勘定
+
+* Sense s-1187370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: deebf0872b7cc4d1fcc920ee3c3651bdbedcbe7538bd7150721583c414853df7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1187370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Interimskonto
+*** en-s-1187370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zwischenkonto
+*** en-s-1187370-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übergangskonto
+** Ukrainian glosses
+
+* Sense s-1187370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9690916a09526cdca36aaa78a07b565cd5856f44a9f7e2273415460a795d9521
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1187370-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (фин.) счёт переходящих сумм
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1187370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1187370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: かりかんじょう

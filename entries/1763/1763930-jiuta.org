@@ -1,0 +1,159 @@
+#+TITLE: 地唄
+#+JMDICT_ID: 1763930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じうた
+#+ROMAJI: jiuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1763930-001
+:PROPERTIES:
+:TEXT: 地唄
+:END:
+*** Priorities
+- news2
+- nf35
+** Written form wf-1763930-002
+:PROPERTIES:
+:TEXT: 地歌
+:END:
+** Reading rd-1763930-001
+:PROPERTIES:
+:TEXT: じうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf35
+
+* Sense s-1763930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c0f31735a87d332b22e4ded093dafe871d438e85f88605e80cbe069bf2d59e58
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (style of) folk song
+** Ukrainian glosses
+*** uk-s-1763930-001-001
+:PROPERTIES:
+:END:
+- text :: джіута (традиційна пісня під акомпанемент сямісена); місцева народна пісня
+** Learner notes
+*** note-s-1763930-001-001
+:PROPERTIES:
+:END:
+- UK :: Жанр камерної музики під сямісен (рідше кото), що сформувався на заході країни, або ж просто пісня певного краю на противагу столичним зразкам.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1763930-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 祖母は昔から地唄を習っている。
+- READING :: そぼはむかしからじうたをならっている。
+- UK :: Бабуся здавна вчиться співати джіуту.
+- FOCUS :: 地唄
+*** ex-1763930-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夕暮れの座敷から、しっとりとした地唄の音色が聞こえてきた。
+- READING :: ゆうぐれのざしきから、しっとりとしたじうたのねいろがきこえてきた。
+- UK :: Зі світлиці надвечір долинула спокійна, ніжна мелодія джіути.
+- FOCUS :: 地唄
+*** ex-1763930-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 伝統芸能を保存する会では、若い世代にも地唄の魅力を知ってもらうため体験教室を開いている。
+- READING :: でんとうげいのうをほぞんするかいでは、わかいせだいにもじうたのみりょくをしってもらうためたいけんきょうしつをひらいている。
+- UK :: Товариство збереження традиційних мистецтв проводить пробні заняття, щоб зацікавити молодь чарівністю джіути.
+- FOCUS :: 地唄
+
+* Sense s-1763930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 37d2f193cf8602d77ce5ecba02b04ba40e6c294e6f282ef49d4dee56f6842f0d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1763930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Volkslied
+*** en-s-1763930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ballade (nur in einer bestimmten Gegend gesungen)
+** Ukrainian glosses
+
+* Sense s-1763930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6ffaaab9ebfcf3b8b9a4c7d4ad117ba340a1f2b72dc510b42521dbd4aa3157c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1763930-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) местная песня
+*** en-s-1763930-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) народная песенка (один из видов)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1763930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1763930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: じうた

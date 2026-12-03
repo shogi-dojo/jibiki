@@ -1,0 +1,174 @@
+#+TITLE: 認否
+#+JMDICT_ID: 1467600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にんぴ
+#+ROMAJI: ninpi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1467600-001
+:PROPERTIES:
+:TEXT: 認否
+:END:
+*** Priorities
+- news2
+- nf25
+** Reading rd-1467600-001
+:PROPERTIES:
+:TEXT: にんぴ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf25
+
+* Sense s-1467600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f4d57c3c840a930c3d8172a6326a89c4fbcbc82013cbad7a9124ada7c554013
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- approval or disapproval
+- admission or denial
+** Ukrainian glosses
+*** uk-s-1467600-001-001
+:PROPERTIES:
+:END:
+- text :: схвалення чи несхвалення; визнання чи заперечення
+** Learner notes
+*** note-s-1467600-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне й юридичне слово, що часто трапляється в новинах про судові процеси (認否を問う — спитати, чи підсудний погоджується з обвинуваченням).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1467600-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 容疑の認否を問う。
+- READING :: ようぎのにんぴをとう。
+- UK :: Запитати про визнання чи заперечення підозри.
+- FOCUS :: 認否
+*** ex-1467600-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 法廷で被告人は起訴事実に対する認否を保留した。
+- READING :: ほうていでひこくにんはきそじじつにたいするにんぴをほりゅうした。
+- UK :: У суді підсудний утримався від визнання чи заперечення фактів, викладених в обвинуваченні.
+- FOCUS :: 認否
+*** ex-1467600-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 委員会は提出された申請の認否をめぐって、夜遅くまで議論を続けた。
+- READING :: いいんかいはていしゅつされたしんせいのにんぴをめぐって、よるおそくまでぎろんをつづけた。
+- UK :: Комітет до пізньої ночі продовжував дискусію щодо схвалення чи відхилення поданої заявки.
+- FOCUS :: 認否
+
+* Sense s-1467600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2e8cd6dc401556fe240ccac6655b93edd64b1d5ec2b63cdbc8951f7ef7e7fb97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1467600-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {jur.} erkenning of niet-erkenning
+*** en-s-1467600-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bekentenis of ontkenning
+** Ukrainian glosses
+
+* Sense s-1467600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a61cb51e95f7f8392905e46c848dbf3a0c04c18c100b405e6f6f0739f1eaa54c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1467600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anerkenntnis oder Nichtanerkenntnis
+*** en-s-1467600-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einräumen oder Nichteinräumen (einer Schuld)
+** Ukrainian glosses
+
+* Sense s-1467600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0f08b350edbd95425347ecd152086266dedc33eb1e41c9becc6e720019170285
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1467600-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) признание [или непризнание]
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1467600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1467600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: にんぴ

@@ -1,0 +1,115 @@
+#+TITLE: 敵影
+#+JMDICT_ID: 1735220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てきえい
+#+ROMAJI: tekiei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1735220-001
+:PROPERTIES:
+:TEXT: 敵影
+:END:
+** Reading rd-1735220-001
+:PROPERTIES:
+:TEXT: てきえい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1735220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a93f04d19fb7e2a01ef2e6178ec63b5e8dc5d79983322093a6c4e5ee23d994d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- signs of the enemy
+** Ukrainian glosses
+*** uk-s-1735220-001-001
+:PROPERTIES:
+:END:
+- text :: сліди ворога; ознаки присутності противника
+** Learner notes
+*** note-s-1735220-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, часто вживається у військових зведеннях або історичних текстах у зворотах на кшталт «敵影を見ない» (не помічати ворога).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1735220-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 敵影は見えない。
+- READING :: てきえいはみえない。
+- UK :: Ворога не видно.
+- FOCUS :: 敵影
+*** ex-1735220-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 霧の中で敵影を探した。
+- READING :: きりのなかでてきえいをさがした。
+- UK :: У тумані шукали сліди ворога.
+- FOCUS :: 敵影
+*** ex-1735220-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長い偵察の末、ようやく山の向こうに敵影を確認することができた。
+- READING :: ながいていさつのすえ、ようやくやまのむこうにてきえいをかくにんすることができた。
+- UK :: Після тривалої розвідки нарешті вдалося зафіксувати присутність ворога за горою.
+- FOCUS :: 敵影
+
+* Sense s-1735220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cfad4ac76cf9f1a036737e0baf477398f94ebc70b08a7c199cb77fb96913abf4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1735220-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн. связ.:) 敵影を認めず, 敵影無し нет никаких признаков противника
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1735220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1735220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: てきえい

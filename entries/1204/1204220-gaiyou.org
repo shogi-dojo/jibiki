@@ -1,0 +1,150 @@
+#+TITLE: 外用
+#+JMDICT_ID: 1204220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいよう
+#+ROMAJI: gaiyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1204220-001
+:PROPERTIES:
+:TEXT: 外用
+:END:
+*** Priorities
+- news2
+- nf41
+** Reading rd-1204220-001
+:PROPERTIES:
+:TEXT: がいよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf41
+
+* Sense s-1204220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7378e2016b38754d6dbc3fa4f38740de46d1b6e8e4c8e1036b2634dbdfcfe57c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- adj-no
+** English glosses
+- external use
+** Ukrainian glosses
+*** uk-s-1204220-001-001
+:PROPERTIES:
+:END:
+- text :: зовнішнє застосування
+** Learner notes
+*** note-s-1204220-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичний термін про ліки, які наносять на шкіру чи слизові оболонки (мазі, краплі), а не ковтають. Антонім — 内服 (внутрішній прийом).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1204220-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは外用の軟膏です。
+- READING :: これはがいようのなんこうです。
+- UK :: Це мазь для зовнішнього застосування.
+- FOCUS :: 外用
+*** ex-1204220-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この薬は外用専用なので、絶対に飲まないでください。
+- READING :: このくすりはがいようせんようなので、ぜったいにのまないでください。
+- UK :: Ці ліки призначені лише для зовнішнього застосування, тож у жодному разі не пийте їх.
+- FOCUS :: 外用
+*** ex-1204220-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 医師の指示に従い、同じ成分でも内服薬ではなく外用として処方された塗り薬を毎日使っている。
+- READING :: いしのしじにしたがい、おなじせいぶんでもないふくやくではなくがいようとしてしょほうされたぬりぐすりをまいにちつかっている。
+- UK :: За вказівкою лікаря я щодня користуюся маззю, призначеною для зовнішнього застосування, а не таблетками з тим самим складником.
+- FOCUS :: 外用
+
+* Sense s-1204220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02c271b8faf7e63460d2324956d26fb81087e5685094d72af17b94eefc908899
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1204220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: äußerliche Anwendung
+** Ukrainian glosses
+
+* Sense s-1204220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cd25c73ac041435f214c1dd6fe53ab7ab0f9f445530a5dc1100ec72a6a3f32ee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1204220-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: для наружного употребления
+*** en-s-1204220-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} употреблять в качестве наружного средства
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1204220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1204220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: がいよう

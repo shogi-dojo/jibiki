@@ -58,7 +58,7 @@ OptionParser.new do |cli|
   cli.on('--parallel N', Integer, "Model calls at once (default: #{options[:parallel]})") { |v| options[:parallel] = v }
   cli.on('--max-retries N', Integer, "Retries for failing words (default: #{options[:max_retries]})") { |v| options[:max_retries] = v }
   cli.on('--timeout SEC', Integer, "Per call (default: #{options[:timeout]})") { |v| options[:timeout] = v }
-  cli.on('--replay', 'Reuse saved replies in tmp/<tag>/ instead of calling the model') { options[:replay] = true }
+  cli.on('--replay', 'Reuse saved replies in tmp/<tag>/; call the model only where none is saved') { options[:replay] = true }
   cli.on('--no-commit', 'Render into tmp/<tag>/entries and check only; no commits') { options[:commit] = false }
   cli.on('--no-checkpoint', 'Skip ledgers, PROGRESS.md and accents at the end') { options[:checkpoint] = false }
   cli.on('--date YYYY-MM-DD', 'CREATED_AT and ledger date (default: today)') { |v| options[:date] = v }
@@ -134,8 +134,9 @@ llm = lambda do |batch|
     attempt = (call_log[batch] += 1)
     stem = File.join(work, format('reply-%02d-%d', batch, attempt))
     File.write("#{stem}.prompt.txt", "#{system}\n---\n#{user}")
-    if options[:replay]
-      abort "no saved reply #{stem}.txt to replay" unless File.exist?("#{stem}.txt")
+    # A reply written elsewhere (another session, the Antigravity app) is
+    # used as is; a retry it did not answer goes to the model.
+    if options[:replay] && File.exist?("#{stem}.txt")
       next AcpClient::Result.new(text: File.read("#{stem}.txt", encoding: 'UTF-8'), seconds: 0)
     end
 

@@ -1,0 +1,181 @@
+#+TITLE: 痰壺
+#+JMDICT_ID: 1804890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんつぼ
+#+ROMAJI: tantsubo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1804890-001
+:PROPERTIES:
+:TEXT: 痰壺
+:END:
+** Written form wf-1804890-002
+:PROPERTIES:
+:TEXT: 痰壷
+:END:
+** Reading rd-1804890-001
+:PROPERTIES:
+:TEXT: たんつぼ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1804890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ddbad8d4116dc2cbfaa86198086ace9a1d00cebe2a99b571a0ab779d1ce73921
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- spittoon
+- cuspidor
+** Ukrainian glosses
+*** uk-s-1804890-001-001
+:PROPERTIES:
+:END:
+- text :: плювальниця
+** Learner notes
+*** note-s-1804890-001-001
+:PROPERTIES:
+:END:
+- UK :: Посудина, яку раніше ставили в лікарнях, поїздах або громадських місцях для дотримання гігієни. Сьогодні в побуті майже не трапляється й сприймається як застарілий предмет.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1804890-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 部屋の隅に痰壺がある。
+- READING :: へやのすみにたんつぼがある。
+- UK :: У кутку кімнати стоїть плювальниця.
+- FOCUS :: 痰壺
+*** ex-1804890-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い病院の写真を見ると、廊下に痰壺が置かれている。
+- READING :: ふるいびょういんのしゃしんをみると、ろうかにたんつぼがおかれている。
+- UK :: Якщо подивитися на старі фотографії лікарні, у коридорі видно поставлені плювальниці.
+- FOCUS :: 痰壺
+*** ex-1804890-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 衛生環境が大きく改善された現代では、かつて駅や待合室で見かけた痰壺はほとんど姿を消した。
+- READING :: えいせいかんきょうがおおきくかいぜんされたげんだいでは、かつてえきやまちあいしつでみかけたたんつぼはほとんどすがたをけした。
+- UK :: У наш час, коли санітарні умови суттєво поліпшилися, плювальниці, які колись стояли на вокзалах і в залах очікування, майже зникли.
+- FOCUS :: 痰壺
+
+* Sense s-1804890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 593f10cfde37291a643c999ad74a66b60c37be2ff62c0bdfdd1e43c59001e093
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spucknapf
+** Ukrainian glosses
+
+* Sense s-1804890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9d9e6a2c7e745d3ffa8c97a42b26b2ad40b9347c94408a74f8ed9c525c6b9abe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804890-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: köpőcsésze
+*** en-s-1804890-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: köpőláda
+** Ukrainian glosses
+
+* Sense s-1804890-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2bfe63ba1b6812d530547445395961fd03d495470870becbb31027c3c6f65c43
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804890-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: плевательница
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1804890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1804890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: たんつぼ
+** Accent accent-rd-1804890-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1804890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: たんつぼ

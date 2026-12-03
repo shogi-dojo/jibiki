@@ -1,0 +1,155 @@
+#+TITLE: 正数
+#+JMDICT_ID: 1377440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいすう
+#+ROMAJI: seisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1377440-001
+:PROPERTIES:
+:TEXT: 正数
+:END:
+** Reading rd-1377440-001
+:PROPERTIES:
+:TEXT: せいすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1377440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cc7dfa81ce0b64d86022e394efa7436eb70658aa2382a49ec475dc28b31330d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+*** Cross-references
+- 負数
+** English glosses
+- positive number
+** Ukrainian glosses
+*** uk-s-1377440-001-001
+:PROPERTIES:
+:END:
+- text :: додатне число
+** Learner notes
+*** note-s-1377440-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін для дійсного числа, більшого за нуль. Протиставляється від'ємному числу — 負数 (ふすう) або 負の数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1377440-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 二と五はどちらも正数だ。
+- READING :: にとごはどちらもせいすうだ。
+- UK :: І два, і п'ять — це додатні числа.
+- FOCUS :: 正数
+*** ex-1377440-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 数学の問題で、答えが正数になることを確認した。
+- READING :: すうがくのもんだいで、こたえがせいすうになることをかくにんした。
+- UK :: У математичній задачі я перевірив, що відповідь є додатним числом.
+- FOCUS :: 正数
+*** ex-1377440-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 温度や収支を表すときには、基準より大きい値を正数、小さい値を負数として区別する。
+- READING :: おんどやしゅうしをあらわすときには、きじゅんよりおおきいあたいをせいすう、ちいさいあたいをふすうとしてくべつする。
+- UK :: Позначаючи температуру чи баланс, значення вище нуля записують як додатні числа, а нижче — як від'ємні.
+- FOCUS :: 正数
+
+* Sense s-1377440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad189e428f0e9200e080f53cbdf78888ffdf1e253a2ad212b46503a452e6ca38
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: positive Zahl
+** Ukrainian glosses
+
+* Sense s-1377440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3ba7cbe41547524b3e33a89bf6ac67ed1e6b307043c7cad3124a9d1ee902748d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pozitív szám
+** Ukrainian glosses
+
+* Sense s-1377440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 20285b1debd7b9f90d1781d5b9dc3e37dced00fd0eb31a52b6b556a59bae5077
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377440-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: положительное число
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1377440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1377440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: せいすう

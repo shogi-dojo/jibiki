@@ -1,0 +1,141 @@
+#+TITLE: 水平動
+#+JMDICT_ID: 1736870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すいへいどう
+#+ROMAJI: suiheidou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1736870-001
+:PROPERTIES:
+:TEXT: 水平動
+:END:
+** Reading rd-1736870-001
+:PROPERTIES:
+:TEXT: すいへいどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1736870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f4c254d6a50f0b24ed91428b3a6a57dda01172ec710e1d8d43602cfda7534c26
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- horizontal movement
+** Ukrainian glosses
+*** uk-s-1736870-001-001
+:PROPERTIES:
+:END:
+- text :: горизонтальний рух; горизонтальне коливання
+** Learner notes
+*** note-s-1736870-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізичний і сейсмологічний термін для зміщення ґрунту або тіла вздовж горизонту (на відміну від вертикального поштовху — 垂直動).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1736870-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 地震の水平動が観測された。
+- READING :: じしんのすいへいどうがかんそくされた。
+- UK :: Зафіксовано горизонтальне коливання землетрусу.
+- FOCUS :: 水平動
+*** ex-1736870-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 建物は縦揺れよりも大きな水平動に耐える設計になっている。
+- READING :: たてものはたてゆれよりもおおきなすいへいどうにたえるせっけいになっている。
+- UK :: Будівлю спроєктовано так, щоб витримувати сильні горизонтальні коливання більше, ніж вертикальні поштовхи.
+- FOCUS :: 水平動
+*** ex-1736870-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 高層ビルの上層階では、遠くの地震によるゆっくりとした水平動が長く続くことがある。
+- READING :: こうそうびるのじょうそうかいでは、とおくのじしんによるゆっくりとしたすいへいどうがながくつづくことがある。
+- UK :: На верхніх поверхах хмарочосів повільні горизонтальні коливання від далекого землетрусу можуть тривати довго.
+- FOCUS :: 水平動
+
+* Sense s-1736870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f1e2ae873e2802218cb3f2542c27cfe8faba7198b18259914e1ee2644cf59a70
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1736870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: horizontale Bewegung
+** Ukrainian glosses
+
+* Sense s-1736870-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6695391b34df151884163611cc01a909993eb4c75c3493f5682bf99bf884a03d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1736870-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: горизонтальное распространение движения
+*** en-s-1736870-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～である} распространяться горизонтально
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1736870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1736870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: すいへいどう

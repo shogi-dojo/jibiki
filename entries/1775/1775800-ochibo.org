@@ -1,0 +1,181 @@
+#+TITLE: 落穂
+#+JMDICT_ID: 1775800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おちぼ
+#+ROMAJI: ochibo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1775800-001
+:PROPERTIES:
+:TEXT: 落穂
+:END:
+** Written form wf-1775800-002
+:PROPERTIES:
+:TEXT: 落ち穂
+:END:
+** Reading rd-1775800-001
+:PROPERTIES:
+:TEXT: おちぼ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1775800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1c277cbbe1842f65ae9ec712d8b6f6ce28fc4273900d9b7fcf2c46e91da31a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fallen ears (of grain)
+- gleanings
+** Ukrainian glosses
+*** uk-s-1775800-001-001
+:PROPERTIES:
+:END:
+- text :: опале колосся; колоски після жнив
+** Learner notes
+*** note-s-1775800-001-001
+:PROPERTIES:
+:END:
+- UK :: Окремі стебла, що залишилися на скошеному полі після збирання врожаю. Слово несе книжний чи біблійний відтінок; у переносному сенсі означає дрібні уривки чи знахідки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1775800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 畑で落穂を拾う。
+- READING :: はたけでおちぼをひろう。
+- UK :: Збираю опале колосся в полі.
+- FOCUS :: 落穂
+*** ex-1775800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 刈り入れの終わった田んぼに落穂が残っています。
+- READING :: かりいれのおわったたんぼにおちぼがのこっています。
+- UK :: На рисовому полі після жнив лишаються опалі колоски.
+- FOCUS :: 落穂
+*** ex-1775800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 稲刈りの後の広い畑で、雀たちが地面に散らばったわずかな落穂を熱心についばんでいた。
+- READING :: いねかりのあとのひろいはたけで、すずめたちがじめんにちらばったわずかなおちぼをねっしんについばんでいた。
+- UK :: На широкому полі після жнив горобці старанно дзьобали поодинокі опалі колоски, розсипані по землі.
+- FOCUS :: 落穂
+
+* Sense s-1775800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e100b319c9de4456f56d3648a2a26b88092f0b6566dc01212300f3c790ac1578
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1775800-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: op de grond gevallen aren
+** Ukrainian glosses
+
+* Sense s-1775800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3276b5f3f1fb239bfd6c295a325de34e39b261d10228deb7a4a2a9bf3d1b0046
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1775800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: liegengebliebene Ähren
+*** en-s-1775800-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: abgefallene Ähren
+** Ukrainian glosses
+
+* Sense s-1775800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 67cf4b864d0cd887b26c9572b656e7de2d54ed8490b734fe6d41c85ae0ffb1ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1775800-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: опавшие (упавшие) колосья
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1775800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1775800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: おちぼ
+** Accent accent-rd-1775800-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1775800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: おちぼ

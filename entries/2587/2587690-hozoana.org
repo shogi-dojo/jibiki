@@ -1,0 +1,138 @@
+#+TITLE: ホゾ穴
+#+JMDICT_ID: 2587690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほぞあな
+#+ROMAJI: hozoana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2587690-001
+:PROPERTIES:
+:TEXT: ホゾ穴
+:END:
+** Written form wf-2587690-002
+:PROPERTIES:
+:TEXT: ほぞ穴
+:END:
+** Written form wf-2587690-003
+:PROPERTIES:
+:TEXT: 枘穴
+:END:
+*** Information
+- rK
+** Reading rd-2587690-001
+:PROPERTIES:
+:TEXT: ほぞあな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2587690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 47f127dd5e90d9bc2c8148a0d2ce082d55d5f76b9b204ba9a27b66c11ba0d8ab
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- archit
+*** Cross-references
+- 枘
+** English glosses
+- mortice
+- mortise
+** Ukrainian glosses
+*** uk-s-2587690-001-001
+:PROPERTIES:
+:END:
+- text :: гніздо для шипа; паз у деревині
+** Learner notes
+*** note-s-2587690-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівельний і столярний термін для заглиблення, куди вставляють виступ (ほぞ), з'єднуючи бруси та балки без цвяхів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2587690-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 木材にホゾ穴を掘る。
+- READING :: もくざいにほぞあなをほる。
+- UK :: У деревині видовбують паз для шипа.
+- FOCUS :: ホゾ穴
+*** ex-2587690-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大工はノミを使って柱に正確なホゾ穴を開けた。
+- READING :: だいくはのみをつかってはしらにせいかくなほぞあなをあけた。
+- UK :: Столяр вибив долотом у стовпі точне гніздо для шипа.
+- FOCUS :: ホゾ穴
+*** ex-2587690-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 伝統的な木造建築では、釘を使わずにホゾ穴と突起を噛み合わせて丈夫な骨組みを作る。
+- READING :: でんとうてきなもくぞうけんちくでは、くぎをつかわずにほぞあなととっきをかみあわせてじょうぶなほねぐみをつくる。
+- UK :: У традиційному дерев'яному будівництві без цвяхів поєднують виступи з пазами, створюючи міцний каркас.
+- FOCUS :: ホゾ穴
+
+* Sense s-2587690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c8cf25a2f7226dfe5a92e055ee5dfdbe50a91381edb937395c9f45b878b30a69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zapfenloch
+*** en-s-2587690-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dübelloch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2587690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2587690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: ほぞあな

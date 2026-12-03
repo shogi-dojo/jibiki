@@ -1,0 +1,173 @@
+#+TITLE: 定本
+#+JMDICT_ID: 1435770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていほん
+#+ROMAJI: teihon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1435770-001
+:PROPERTIES:
+:TEXT: 定本
+:END:
+*** Priorities
+- news2
+- nf45
+** Reading rd-1435770-001
+:PROPERTIES:
+:TEXT: ていほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf45
+
+* Sense s-1435770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 23da374a96f492700249ddf7f92aff210019cafc0989cc4256d27b4976d5b4fc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- revised edition (of a book or manuscript)
+- authoritative edition
+- standard edition
+** Ukrainian glosses
+*** uk-s-1435770-001-001
+:PROPERTIES:
+:END:
+- text :: канонічне видання; авторитетний текст; зразкове видання
+** Learner notes
+*** note-s-1435770-001-001
+:PROPERTIES:
+:END:
+- UK :: Літературознавчий і видавничий термін на позначення видання, звіреного за різними списками чи варіантами й визнаного еталонним.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1435770-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 全集の定本を読む。
+- READING :: ぜんしゅうのていほんをよむ。
+- UK :: Читати канонічне видання повного зібрання творів.
+- FOCUS :: 定本
+*** ex-1435770-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 研究者は複数の写本を比べ、この作品の定本を作った。
+- READING :: けんきゅうしゃはふくすうのしゃほんをくらべ、このさくひんのていほんをつくった。
+- UK :: Дослідник порівняв кілька рукописних копій і підготував канонічне видання цього твору.
+- FOCUS :: 定本
+*** ex-1435770-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 誤植の多かった初版を徹底的に校訂したうえで、ようやく信頼できる定本が出版された。
+- READING :: ごしょくのおおかったしょはんをてっていてきにこうていしたうえで、ようやくしんらいできるていほんがしゅっぱんされた。
+- UK :: Після ретельної звірки першого видання, де було багато друкарських помилок, нарешті вийшов друком надійний канонічний текст.
+- FOCUS :: 定本
+
+* Sense s-1435770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cfa840ab73c7fc1d1e3a8ca7d1e49d9478076c2e8ee77df2a305f81f9e8703db
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- final version of a book as edited by the author
+- revised edition of a book as edited by the author
+** Ukrainian glosses
+*** uk-s-1435770-002-001
+:PROPERTIES:
+:END:
+- text :: остаточна авторська редакція; вивірене автором видання
+** Learner notes
+*** note-s-1435770-002-001
+:PROPERTIES:
+:END:
+- UK :: Вужче значення: остаточний варіант твору, який сам письменник переглянув і затвердив як завершений.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1435770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f901174cfba6ea5e29618cca937b6632b047c75a558a8b1c0da514b5e35b13fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435770-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: authentischer Text
+*** en-s-1435770-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Standardtext
+** Ukrainian glosses
+
+* Sense s-1435770-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 16df0d7ec359401321a75e4ff9fa4c76e173006853accaaf90bd49cb84541b84
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435770-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (лит.) основной (установленный) текст
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1435770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1435770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: ていほん

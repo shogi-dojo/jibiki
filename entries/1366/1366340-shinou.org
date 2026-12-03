@@ -1,0 +1,180 @@
+#+TITLE: 震央
+#+JMDICT_ID: 1366340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんおう
+#+ROMAJI: shinou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1366340-001
+:PROPERTIES:
+:TEXT: 震央
+:END:
+** Reading rd-1366340-001
+:PROPERTIES:
+:TEXT: しんおう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1366340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3673ab9fd8e712d2eb315ba7b2dac3a67f43983bfd3f3f8b48830e3ee30e8ffc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 震源
+** English glosses
+- epicentre (of an earthquake)
+- epicenter
+** Ukrainian glosses
+*** uk-s-1366340-001-001
+:PROPERTIES:
+:END:
+- text :: епіцентр землетрусу
+** Learner notes
+*** note-s-1366340-001-001
+:PROPERTIES:
+:END:
+- UK :: Геофізичний і медійний термін для точки на поверхні Землі безпосередньо над осередком землетрусу (震源 — гіпоцентром). У новинах частіше кажуть 震源地.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1366340-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 地震の震央を特定する。
+- READING :: じしんのしんおうをとくていする。
+- UK :: Визначити епіцентр землетрусу.
+- FOCUS :: 震央
+*** ex-1366340-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 観測データの分析により、震央は沖合の海底付近と分かった。
+- READING :: かんそくでーたのぶんせきにより、しんおうはおきあいのかいていふきんとわかった。
+- UK :: Аналіз даних спостережень показав, що епіцентр розташований біля морського дна неподалік узбережжя.
+- FOCUS :: 震央
+*** ex-1366340-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 複数の観測点に届いた揺れの時間差を計算すれば、正確な震央の位置を導き出せる。
+- READING :: ふくすうのかんそくてんにとどいたゆれのじかんさをけいさんすれば、せいかくなしんおうのいちをみちびきだせる。
+- UK :: Обчисливши різницю в часі приходу поштовхів на кілька станцій, можна точно визначити координати епіцентра.
+- FOCUS :: 震央
+
+* Sense s-1366340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 162341ac22321fa1078f55adfebddca5632aadc4ad04c5c06df26d8c72086c20
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366340-002-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: épicentre (tremblement de terre)
+** Ukrainian glosses
+
+* Sense s-1366340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 31c1a0cd78960171a44a0c167c952fa38901567441dfa47f86b1c5cd88f1732e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366340-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erdbebenzentrum
+*** en-s-1366340-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Epizentrum
+** Ukrainian glosses
+
+* Sense s-1366340-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ae33866f34a72a06b21e97bde36dbb540e6b3cb7d99d36d2afa53977d68c1b79
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366340-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: эпицентр землетрясения
+** Ukrainian glosses
+
+* Sense s-1366340-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 354cb36b1cd49e670c7146221e6acedf63c32e212c1e8ef0d691f30f343b1ade
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366340-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: epicentro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1366340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1366340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: しんおう

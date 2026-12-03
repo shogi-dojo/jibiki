@@ -1,0 +1,150 @@
+#+TITLE: 本代
+#+JMDICT_ID: 1822680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんだい
+#+ROMAJI: hondai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1822680-001
+:PROPERTIES:
+:TEXT: 本代
+:END:
+** Reading rd-1822680-001
+:PROPERTIES:
+:TEXT: ほんだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1822680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd9d1f53617ae55660dc7373b135f9cd7ca95e195128fec34ea093d42f8f718c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- money for books
+** Ukrainian glosses
+*** uk-s-1822680-001-001
+:PROPERTIES:
+:END:
+- text :: гроші на книжки; кошти на літературу
+** Learner notes
+*** note-s-1822680-001-001
+:PROPERTIES:
+:END:
+- UK :: Утворюється приєднанням суфікса 代 («плата, витрати») до 本. Вживається в розмовному й сімейному побуті, коли йдеться про купівлю підручників або читання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1822680-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 毎月の本代が高い。
+- READING :: まいつきのほんだいがたかい。
+- UK :: Щомісячні витрати на книжки великі.
+- FOCUS :: 本代
+*** ex-1822680-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アルバイトで稼いだお金の半分は本代に消えてしまう。
+- READING :: あるばいとでかせいだおかねのはんぶんはほんだいにきえてしまう。
+- UK :: Половина грошей, зароблених на підробітку, іде на книжки.
+- FOCUS :: 本代
+*** ex-1822680-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 大学に入学してから専門書を揃える必要があり、親に本代の援助をお願いした。
+- READING :: だいがくににゅうがくしてからせんもんしょをそろえるひつようがあり、おやにほんだいのえんじょをおねがいした。
+- UK :: Після вступу до університету довелося купувати фахову літературу, тож я попросив у батьків допомоги на книжки.
+- FOCUS :: 本代
+
+* Sense s-1822680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c1493e54c84ebe5ca725e92918c90d630b03ed394a542263b917e067a98b79bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kosten für Bücher
+** Ukrainian glosses
+
+* Sense s-1822680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e6f6adb78124d9e712c7d63354c1554a0a78136469e2ae23ec14957e81e3cee2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822680-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: плата за книги
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1822680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1822680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: ほんだい
+** Accent accent-rd-1822680-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1822680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: ほんだい

@@ -1,0 +1,125 @@
+#+TITLE: 熊鷹
+#+JMDICT_ID: 2587630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くまたか
+#+ROMAJI: kumataka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2587630-001
+:PROPERTIES:
+:TEXT: 熊鷹
+:END:
+** Reading rd-2587630-001
+:PROPERTIES:
+:TEXT: くまたか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2587630-002
+:PROPERTIES:
+:TEXT: クマタカ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2587630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ea6c83a4c9af27af09d8bb1a86f46be10fb379b0e8b323c3309a93ca0c115f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Hodgson's hawk eagle (Nisaetus nipalensis)
+- mountain hawk-eagle
+** Ukrainian glosses
+*** uk-s-2587630-001-001
+:PROPERTIES:
+:END:
+- text :: гірський чубатий орел; східний орел-чубань
+** Learner notes
+*** note-s-2587630-001-001
+:PROPERTIES:
+:END:
+- UK :: Великий лісовий хижий птах із чубчиком на голові, що мешкає в горах Східної Азії. На письмі зазвичай передається катаканою як «クマタカ».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2587630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 山の上をクマタカが飛んでいる。
+- READING :: やまのうえをくまたかがとんでいる。
+- UK :: Над горою літає гірський чубатий орел.
+- FOCUS :: クマタカ
+*** ex-2587630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 森の奥で、枝に止まって獲物を狙うクマタカの姿を見た。
+- READING :: もりのおくで、えだにとまってえものをねらうくまたかのすがたをみた。
+- UK :: У глибині лісу я бачив східного орла-чубаня, що сидів на гілці й виглядав здобич.
+- FOCUS :: クマタカ
+*** ex-2587630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 開発によってすみかが減ったため、絶滅が心配されているクマタカを保護する取り組みが続いている。
+- READING :: かいはつによってすみかがへったため、ぜつめつがしんぱいされているくまたかをほごするとりくみがつづいている。
+- UK :: Оскільки через забудову середовище його існування скоротилося, тривають заходи з охорони гірського чубатого орла, якому загрожує зникнення.
+- FOCUS :: クマタカ
+
+* Sense s-2587630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6fd85f3de979c4e032253256737c9e5e99b526c37b49f1f0f5a1871998ef780b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587630-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: японский хохлатый орёл, Spizaëtus nipalensis orientalis (Temm. et Schl.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2587630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2587630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: くまたか

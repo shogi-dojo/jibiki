@@ -1,0 +1,180 @@
+#+TITLE: 物別れ
+#+JMDICT_ID: 1722520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ものわかれ
+#+ROMAJI: monowakare
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1722520-001
+:PROPERTIES:
+:TEXT: 物別れ
+:END:
+*** Priorities
+- news1
+- nf18
+** Reading rd-1722520-001
+:PROPERTIES:
+:TEXT: ものわかれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf18
+
+* Sense s-1722520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b851271def3f208565b71c5eb3973a1ad8376e46fd9d3833b26cbdc49344b765
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- failure to reach agreement
+** Ukrainian glosses
+*** uk-s-1722520-001-001
+:PROPERTIES:
+:END:
+- text :: зрив переговорів; розходження без згоди
+** Learner notes
+*** note-s-1722520-001-001
+:PROPERTIES:
+:END:
+- UK :: Означає ситуацію, коли сторони так і не дійшли спільного рішення. Найчастіше вживається у звороті 物別れに終わる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1722520-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 話し合いは物別れに終わった。
+- READING :: はなしあいはものわかれにおわった。
+- UK :: Розмова закінчилася без згоди.
+- FOCUS :: 物別れ
+*** ex-1722520-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 条件が合わず、今夜の会議は物別れとなってしまった。
+- READING :: じょうけんがあわず、こんやのかいぎはものわかれとなってしまった。
+- UK :: Умови не зійшлися, тож сьогоднішня зустріч завершилася безрезультатно.
+- FOCUS :: 物別れ
+*** ex-1722520-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 双方とも一歩も譲らなかったため、数時間に及んだ交渉は結局物別れに終わり、次回へ持ち越された。
+- READING :: そうほうともいっぽもゆずらなかったため、すうじかんにおよんだこうしょうはけっきょくものわかれにおわり、じかいへもちこされた。
+- UK :: Жодна сторона не поступилася ні на крок, тому багатогодинні переговори зрештою зірвалися й були перенесені на наступний раз.
+- FOCUS :: 物別れ
+
+* Sense s-1722520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c02287525c362d8468f041258d3af64b6bff4f0c43e0792ab0316e40ac93a52a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1722520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Scheitern von Verhandlungen
+*** en-s-1722520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nichtzustandekommen eines Kompromisses
+*** en-s-1722520-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fehlschlagen einer Einigung
+** Ukrainian glosses
+
+* Sense s-1722520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 27659ef231faafe372fa20e48668c8062714d64d50ebf38579e7296549d4e85f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1722520-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: расхождение (во взглядах); разрыв
+*** en-s-1722520-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～になる} разойтись не договорившись; быть прерванным (о переговорах и т. п.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1722520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1722520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: ものわかれ
+** Accent accent-rd-1722520-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1722520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: ものわかれ

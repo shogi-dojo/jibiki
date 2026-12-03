@@ -1,0 +1,134 @@
+#+TITLE: 這い込む
+#+JMDICT_ID: 2677900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいこむ
+#+ROMAJI: haikomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2677900-001
+:PROPERTIES:
+:TEXT: 這い込む
+:END:
+** Reading rd-2677900-001
+:PROPERTIES:
+:TEXT: はいこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2677900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 98969802a079510de8c2855b62446e3bea6fe57fbea36cf81001e27849db1527
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vi
+** English glosses
+- to crawl into
+- to work oneself into
+** Ukrainian glosses
+*** uk-s-2677900-001-001
+:PROPERTIES:
+:END:
+- text :: заповзати; проникати потай
+** Learner notes
+*** note-s-2677900-001-001
+:PROPERTIES:
+:END:
+- UK :: Вживається як у прямому значенні (про комах чи дітей, що залазять під щось), так і в переносному — про непомітне потрапляння в якусь сферу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2677900-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 猫が布団に這い込む。
+- READING :: ねこがふとんにはいこむ。
+- UK :: Кіт заповзає під ковдру.
+- FOCUS :: 這い込む
+*** ex-2677900-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒さに震えた子犬が、暖かい毛布の下にそっと這い込んだ。
+- READING :: さむさにふるえたこいぬが、あたたかいもうふのしたにそっとはいこんだ。
+- UK :: Тремтяче від холоду цуценя тихенько заповзло під теплу ковдру.
+- FOCUS :: 這い込んだ
+*** ex-2677900-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: どんなに厳重に窓を閉めても、夏の夜には小さな虫が隙間から部屋へ這い込んでくることがある。
+- READING :: どんなにげんじゅうにまどをしめても、なつのよるにはちいさなむしがすきまからへやへはいこんでくることがある。
+- UK :: Хоч би як щільно зачиняли вікна, літніми ночами дрібні комахи іноді заповзають до кімнати крізь щілини.
+- FOCUS :: 這い込んで
+
+* Sense s-2677900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1dafbe514071ca35adca4c5bc3073a0029cc4ec621030a7d5d5c68108e6ed92e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2677900-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вползать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2677900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2677900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: はいこむ
+** Accent accent-rd-2677900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2677900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: はいこむ

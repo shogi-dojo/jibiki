@@ -1,0 +1,186 @@
+#+TITLE: 胸膜
+#+JMDICT_ID: 1238010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょうまく
+#+ROMAJI: kyoumaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1238010-001
+:PROPERTIES:
+:TEXT: 胸膜
+:END:
+** Reading rd-1238010-001
+:PROPERTIES:
+:TEXT: きょうまく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1238010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a1563b23575ab7a840aea73fe67ebfe1b1d7e69aaa7b94edaf467d3811b9c9b9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- anat
+** English glosses
+- pleura
+** Ukrainian glosses
+*** uk-s-1238010-001-001
+:PROPERTIES:
+:END:
+- text :: плевра
+** Learner notes
+*** note-s-1238010-001-001
+:PROPERTIES:
+:END:
+- UK :: Анатомічний термін: тонка серозна оболонка, що вкриває легені та внутрішню стінку грудної клітки. Часто входить до медичних термінів, як-от «胸膜炎» (плеврит).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1238010-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 胸膜に炎症が起きた。
+- READING :: きょうまくにえんしょうがおきた。
+- UK :: Виникло запалення плеври.
+- FOCUS :: 胸膜
+*** ex-1238010-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検査の結果、肺ではなく胸膜の周辺に異常が見つかった。
+- READING :: けんさのけっか、はいではなくきょうまくのしゅうへんにいじょうがみつかった。
+- UK :: За результатами обстеження відхилення виявили не в легенях, а навколо плеври.
+- FOCUS :: 胸膜
+*** ex-1238010-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 胸膜の間に水がたまる状態が続くと、息苦しさや胸の痛みが強くなることがある。
+- READING :: きょうまくのあいだにみずがたまるじょうたいがつづくと、いきぐるしさやむねのいたみがつよくなることがある。
+- UK :: Якщо між листками плеври й далі накопичується рідина, задишка та біль у грудях можуть посилюватися.
+- FOCUS :: 胸膜
+
+* Sense s-1238010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14ac563e326247dc2babcd4259e187219c442687099620154249482b5c8a2337
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1238010-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {anat.} borstvlies
+*** en-s-1238010-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pleura
+** Ukrainian glosses
+
+* Sense s-1238010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 95c4d96e58e661a255acb1393508633ef2999b2056fb02bed2e94a37bff63584
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1238010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brustfell
+*** en-s-1238010-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pleura
+** Ukrainian glosses
+
+* Sense s-1238010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fa87b4c622eea767e156fdefbe29f71e84e510b6e2013e41df4f210f5b71edcc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1238010-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: плевра
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1238010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1238010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: きょうまく
+** Accent accent-rd-1238010-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1238010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: きょうまく

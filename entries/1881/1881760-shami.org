@@ -1,0 +1,157 @@
+#+TITLE: 沙弥
+#+JMDICT_ID: 1881760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃみ
+#+ROMAJI: shami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1881760-001
+:PROPERTIES:
+:TEXT: 沙弥
+:END:
+** Reading rd-1881760-001
+:PROPERTIES:
+:TEXT: しゃみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1881760-002
+:PROPERTIES:
+:TEXT: さみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1881760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2da7fba2fb4e787cef3540a733b1308c27a0a9d13618f618355c6f4e1b17272f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- male Buddhist novice
+** Ukrainian glosses
+*** uk-s-1881760-001-001
+:PROPERTIES:
+:END:
+- text :: буддійський послушник
+** Learner notes
+*** note-s-1881760-001-001
+:PROPERTIES:
+:END:
+- UK :: Походить із санскриту й означає хлопця чи юнака, який прийняв перші обітниці та готується стати ченцем; жіночий відповідник — 沙弥尼.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1881760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 若い沙弥が掃除をしている。
+- READING :: わかいしゃみがそうじをしている。
+- UK :: Молодий послушник прибирає.
+- FOCUS :: 沙弥
+*** ex-1881760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寺に入ったばかりの沙弥は毎朝早く起きてお経を学ぶ。
+- READING :: てらにはいったばかりのしゃみはまいあさはやくおきておきょうをまなぶ。
+- UK :: Послушник, який щойно прийшов до храму, щоранку встає вдосвіта й вивчає сутри.
+- FOCUS :: 沙弥
+*** ex-1881760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長い修行を積んだ沙弥も、やがて正式な戒律を受けて僧侶としての道を歩み始める。
+- READING :: ながいしゅぎょうをつんだしゃみも、やがてせいしきなかいりつをうけてそうりょとしてのみちをあゆみはじめる。
+- UK :: Пройшовши тривале навчання, послушник зрештою приймає повні обітниці й стає на шлях ченця.
+- FOCUS :: 沙弥
+
+* Sense s-1881760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8378b4cc7b5d74727b75d693efe5beab7b50934232463eae7ae172820283f0de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1881760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: buddhistischer Novize (im Alter von 7-20 Jahren)
+** Ukrainian glosses
+
+* Sense s-1881760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 886b1ec49dfcb6dbc918e146b998278c4cd72a2c2cfe80d415bac86c68931eb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1881760-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (буд.) послушник ((санскр.) sramanera)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1881760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1881760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: しゃみ
+** Accent accent-rd-1881760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1881760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: さみ

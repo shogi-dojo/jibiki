@@ -1,0 +1,196 @@
+#+TITLE: 黒斑
+#+JMDICT_ID: 1579050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こくはん
+#+ROMAJI: kokuhan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1579050-001
+:PROPERTIES:
+:TEXT: 黒斑
+:END:
+** Written form wf-1579050-002
+:PROPERTIES:
+:TEXT: 黒駁
+:END:
+** Written form wf-1579050-003
+:PROPERTIES:
+:TEXT: 黒ぶち
+:END:
+** Reading rd-1579050-001
+:PROPERTIES:
+:TEXT: こくはん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 黒斑
+** Reading rd-1579050-002
+:PROPERTIES:
+:TEXT: くろぶち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1579050-003
+:PROPERTIES:
+:TEXT: くろふ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 黒斑
+** Reading rd-1579050-004
+:PROPERTIES:
+:TEXT: くろまだら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 黒斑
+
+* Sense s-1579050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dfb44ed87987f6ad3c5438aeaa354d15363f3d4aeb6a54f2e284965140ec3e33
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- black spot
+- black speck
+** Ukrainian glosses
+*** uk-s-1579050-001-001
+:PROPERTIES:
+:END:
+- text :: чорна пляма; чорна цятка
+** Learner notes
+*** note-s-1579050-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживають у біології, медицині та мистецтвознавстві для опису темних утворень на шкірі, листі чи поверхні об'єктів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1579050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 葉に黒斑がある。
+- READING :: はにこくはんがある。
+- UK :: На листку є чорна цятка.
+- FOCUS :: 黒斑
+*** ex-1579050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この魚の背中には小さな黒斑が並んでいる。
+- READING :: このさかなのせなかにはちいさなこくはんがならんでいる。
+- UK :: На спині цієї риби вишикувалися маленькі чорні цятки.
+- FOCUS :: 黒斑
+*** ex-1579050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: りんごの皮に黒斑が広がっていたため、傷んだ部分を切り落としてから食べた。
+- READING :: りんごのかわにこくはんがひろがっていたため、いたんだぶぶんをきりおとしてからたべた。
+- UK :: Оскільки на шкірці яблука поширилися чорні плями, я зрізав зіпсовану частину перед тим, як його з'їсти.
+- FOCUS :: 黒斑
+
+* Sense s-1579050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 416e7eb8fe7c3099a4064f63c9327d14545ee979f46a9097d85cae966af6b43d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1579050-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) くろぶち【黒斑】
+*** en-s-1579050-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чёрное пятнышко
+*** en-s-1579050-002-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чёрное пятно
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1579050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1579050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: こくはん
+** Accent accent-rd-1579050-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1579050-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: くろぶち
+** Accent accent-rd-1579050-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1579050-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: くろふ

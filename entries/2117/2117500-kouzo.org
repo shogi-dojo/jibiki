@@ -1,0 +1,183 @@
+#+TITLE: 楮
+#+JMDICT_ID: 2117500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうぞ
+#+ROMAJI: kouzo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2117500-001
+:PROPERTIES:
+:TEXT: 楮
+:END:
+** Reading rd-2117500-001
+:PROPERTIES:
+:TEXT: こうぞ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2117500-002
+:PROPERTIES:
+:TEXT: かぞ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2117500-003
+:PROPERTIES:
+:TEXT: コウゾ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2117500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a5f6ea7dba87fa6e1754d3c6a8f94a9beb38f3fa487e666195744cc413843db3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- kozo (Broussonetia kazinoki x papyrifera)
+- Japanese paper mulberry tree
+** Ukrainian glosses
+*** uk-s-2117500-001-001
+:PROPERTIES:
+:END:
+- text :: паперова шовковиця; кодзо
+** Learner notes
+*** note-s-2117500-001-001
+:PROPERTIES:
+:END:
+- UK :: Листяний кущ або дерево, з кори якого традиційно виготовляють міцний японський папір ваші. На письмі часто передається каною як こうぞ або コウゾ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2117500-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 和紙は楮から作る。
+- READING :: わしはこうぞからつくる。
+- UK :: Папір ваші виготовляють із кори паперової шовковиці.
+- FOCUS :: 楮
+*** ex-2117500-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地方では昔から良質な楮が育てられてきた。
+- READING :: このちほうではむかしからりょうしつなこうぞがそだてられてきた。
+- UK :: У цій місцевості здавна вирощували якісну паперову шовковицю.
+- FOCUS :: 楮
+*** ex-2117500-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 冬の冷たい川の水でさらされた楮の繊維は白く輝き、丈夫で美しい手漉き和紙へと生まれ変わる。
+- READING :: ふゆのつめたいかわのみずでさらされたこうぞのせんいはしろくかがやき、じょうぶでうつくしいてすきわしへとうまれかわる。
+- UK :: Волокна паперової шовковиці, промиті в холодній зимовій річковій воді, біліють на світлі й перетворюються на міцний та гарний папір ваші ручної роботи.
+- FOCUS :: 楮
+
+* Sense s-2117500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 08e7fa1c5c32bd8abf9c3d1b7c57bd5b881f4a137d065db3b106ffd930deb563
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2117500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kōzo
+*** en-s-2117500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Papier-Maulbeerbaum
+*** en-s-2117500-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Broussonetia kazinoki
+** Ukrainian glosses
+
+* Sense s-2117500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8ae08132d70cda88b0439b0d2beb871011a3e43c93254477460488693a0f1c1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2117500-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: бумажное дерево, Broussonetia Kazinoki (Siebold.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2117500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2117500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: こうぞ
+** Accent accent-rd-2117500-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2117500-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: かぞ

@@ -1,0 +1,178 @@
+#+TITLE: 言付かる
+#+JMDICT_ID: 1848250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ことづかる
+#+ROMAJI: kotozukaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1848250-001
+:PROPERTIES:
+:TEXT: 言付かる
+:END:
+** Written form wf-1848250-002
+:PROPERTIES:
+:TEXT: 託かる
+:END:
+** Written form wf-1848250-003
+:PROPERTIES:
+:TEXT: 託る
+:END:
+*** Information
+- io
+** Written form wf-1848250-004
+:PROPERTIES:
+:TEXT: 言づかる
+:END:
+*** Information
+- sK
+** Reading rd-1848250-001
+:PROPERTIES:
+:TEXT: ことづかる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1848250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cc9c56b4d555566e0cb0fa7c5620f0f040ad8d9d03c08fa8df4ade461aaa449d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+** English glosses
+- to be asked to give someone (a message, parcel, etc.)
+- to be asked to tell someone (that)
+- to be entrusted with
+** Ukrainian glosses
+*** uk-s-1848250-001-001
+:PROPERTIES:
+:END:
+- text :: дістати доручення передати щось; узятися переказати
+** Learner notes
+*** note-s-1848250-001-001
+:PROPERTIES:
+:END:
+- UK :: Скромне й дещо книжне дієслово для ситуації, коли вас попросили вручити комусь річ або передати усне повідомлення. Не плутати з 言付ける («просити передати»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1848250-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 友人から手紙を言付かる。
+- READING :: ゆうじんからてがみをことづかる。
+- UK :: Узятися передати листа від друга.
+- FOCUS :: 言付かる
+*** ex-1848250-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部長からあなたへの伝言を言付かってまいりました。
+- READING :: ぶちょうからあなたへのでんごんをことづかってまいりました。
+- UK :: Керівник доручив мені переказати вам повідомлення.
+- FOCUS :: 言付かって
+*** ex-1848250-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 先方へ出向く予定があったため、上司から大切な書類を届けるよう言付かった。
+- READING :: せんぽうへでむくよていがあったため、じょうしからたいせつなしょるいをとどけるようことづかった。
+- UK :: Оскільки я мав їхати до партнерів, керівник доручив мені передати важливі документи.
+- FOCUS :: 言付かった
+
+* Sense s-1848250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74dc0ec371e48005cdc3cfcd38b9df8cb7d47cff53eb029969b1a50d7a37c54b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1848250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beauftragt sein
+*** en-s-1848250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anvertraut bekommen
+** Ukrainian glosses
+
+* Sense s-1848250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e9a63fcdb09f6d3d9177f889bd90fa177942312dca13001d2d06aa777785b7f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1848250-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beauftragt sein, mitzuteilen
+** Ukrainian glosses
+
+* Sense s-1848250-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: eefc8ef98810a6ee6127b3c24ab92ec8bca8077a9ca9746139ce85167f40efab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1848250-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beauftragt sein, abzugeben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1848250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1848250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ことづかる

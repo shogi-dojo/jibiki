@@ -1,0 +1,171 @@
+#+TITLE: 双曲線
+#+JMDICT_ID: 1398730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうきょくせん
+#+ROMAJI: soukyokusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1398730-001
+:PROPERTIES:
+:TEXT: 双曲線
+:END:
+** Reading rd-1398730-001
+:PROPERTIES:
+:TEXT: そうきょくせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1398730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8f8e4982574d3b2a29e1a499d32c33e8ec37dae51c18c295706ecf42d1d577c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- hyperbola
+- hyperbolic curve
+** Ukrainian glosses
+*** uk-s-1398730-001-001
+:PROPERTIES:
+:END:
+- text :: гіпербола
+** Learner notes
+*** note-s-1398730-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін із геометрії, що позначає криву з двома симетричними гілками. Трапляється також у назвах відповідних функцій чи траєкторій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1398730-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 双曲線を描く。
+- READING :: そうきょくせんをえがく。
+- UK :: Накреслити гіперболу.
+- FOCUS :: 双曲線
+*** ex-1398730-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 数学の授業で双曲線のグラフを学んだ。
+- READING :: すうがくのじゅぎょうでそうきょくせんのぐらふをまなんだ。
+- UK :: На уроці математики ми вивчали графік гіперболи.
+- FOCUS :: 双曲線
+*** ex-1398730-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 太陽の重力を振り切って飛び去る彗星は、放物線ではなく双曲線に近い軌道を描くことがある。
+- READING :: たいようのじゅうりょくをふりきってとびさるすいせいは、ほうぶつせんではなくそうきょくせんにちかいきどうをえがくことがある。
+- UK :: Комета, що долає тяжіння Сонця й відлітає геть, іноді рухається траєкторією, близькою не до параболи, а до гіперболи.
+- FOCUS :: 双曲線
+
+* Sense s-1398730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ddffa83d9b5eaeb6a937e4474c1d161fd1c9e06ddfa693f35df7f2db5c17c039
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1398730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hyperbel
+** Ukrainian glosses
+
+* Sense s-1398730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e4cda205de4923bcfb3d1608a11cc6dd61500db7326734a10395643472c181dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1398730-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hiperbola
+** Ukrainian glosses
+
+* Sense s-1398730-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c08a67cab31a1358e2e2c83528dfe62f78607068fa0110198a7e3089bf4ba9ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1398730-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) гипербола
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1398730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1398730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: そうきょくせん
+** Accent accent-rd-1398730-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1398730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: そうきょくせん

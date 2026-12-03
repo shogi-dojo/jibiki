@@ -1,0 +1,186 @@
+#+TITLE: 変光星
+#+JMDICT_ID: 1511030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんこうせい
+#+ROMAJI: henkousei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-01
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1511030-001
+:PROPERTIES:
+:TEXT: 変光星
+:END:
+** Reading rd-1511030-001
+:PROPERTIES:
+:TEXT: へんこうせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1511030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 530453f05232db891d50bd8c3c43318236a34bec99bfa044bee1ba5ccd6bd29f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- astron
+** English glosses
+- variable star
+** Ukrainian glosses
+*** uk-s-1511030-001-001
+:PROPERTIES:
+:END:
+- text :: змінна зоря
+** Learner notes
+*** note-s-1511030-001-001
+:PROPERTIES:
+:END:
+- UK :: Астрономічний термін для світил, чий видимий блиск коливається з часом через внутрішні процеси або затемнення супутником. Поширена складна форма — 脈動変光星 (пульсуючий тип).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1511030-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 望遠鏡で変光星を見た。
+- READING :: ぼうえんきょうでへんこうせいをみた。
+- UK :: Я побачив у телескоп змінну зорю.
+- FOCUS :: 変光星
+*** ex-1511030-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この星座には有名な変光星がある。
+- READING :: このせいざにはゆうめいなへんこうせいがある。
+- UK :: У цьому сузір'ї є відома змінна зоря.
+- FOCUS :: 変光星
+*** ex-1511030-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 毎晩同じ時間に空を観測することで、変光星の明るさが周期的に変化する様子を記録できる。
+- READING :: まいばんおなじじかんにそらをかんそくすることで、へんこうせいのあかるさがしゅうきてきにへんかするようすをきろくできる。
+- UK :: Спостерігаючи за небом щовечора в один і той самий час, можна зафіксувати періодичну зміну яскравості змінної зорі.
+- FOCUS :: 変光星
+
+* Sense s-1511030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c29f5f17b5453c3310095f3c25fa2e94ae5eb49da536e6489f83cd9d10979cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511030-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {astron.} veranderlijke ster
+*** en-s-1511030-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: variabele ster
+** Ukrainian glosses
+
+* Sense s-1511030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0c0373b0a76ae8460ce3e2c6d9fdd12997fc8da48a6d464ac11011d18073ad9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511030-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Veränderlicher
+*** en-s-1511030-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: veränderlicher Stern (Fixstern, der seine Helligkeit ändert)
+** Ukrainian glosses
+
+* Sense s-1511030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: cb6b854fec530cce8bc629549b994acb965f3f03f1fce69efb78ac6ae68c3370
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1511030-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (астр.) звезда с переменной яркостью
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1511030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1511030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: へんこうせい
+** Accent accent-rd-1511030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1511030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-01
+:END:
+- reading :: へんこうせい

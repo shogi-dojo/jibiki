@@ -1,0 +1,167 @@
+#+TITLE: 底意
+#+JMDICT_ID: 1759050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そこい
+#+ROMAJI: sokoi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1759050-001
+:PROPERTIES:
+:TEXT: 底意
+:END:
+** Reading rd-1759050-001
+:PROPERTIES:
+:TEXT: そこい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1759050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bfa8f67769340a5c9d1b9cc6b67fdee400d6b26046a5767d01eaeb7f2614ab2a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- true intention
+- underlying motive
+** Ukrainian glosses
+*** uk-s-1759050-001-001
+:PROPERTIES:
+:END:
+- text :: прихований намір; затаєний мотив
+** Learner notes
+*** note-s-1759050-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово на позначення справжніх, часто не надто щирих або корисливих думок, які людина ховає за ввічливими словами. Типова сполука — 底意を探る («вивідувати справжні наміри»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1759050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 相手の底意を探る。
+- READING :: あいてのそこいをさぐる。
+- UK :: Намагатися розгадати приховані наміри співрозмовника.
+- FOCUS :: 底意
+*** ex-1759050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 急に親切にされると、何か底意があるのではないかと疑ってしまう。
+- READING :: きゅうにしんせつにされると、なにかそこいがあるのではないかとうたがってしまう。
+- UK :: Коли хтось раптом стає надто люб'язним, мимоволі підозрюєш, чи немає тут прихованого наміру.
+- FOCUS :: 底意
+*** ex-1759050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 別に悪い底意があって言ったわけではないのに、誤解されてしまい困っている。
+- READING :: べつにわるいそこいがあっていったわけではないのに、ごかいされてしまいこまっている。
+- UK :: Я сказав це без жодного злого умислу, проте мене неправильно зрозуміли, і це ставить у незручне становище.
+- FOCUS :: 底意
+
+* Sense s-1759050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c6dc2c04a8a5a594e5d374cdd7906e8313874ac4ba0c4236898f2653e843f71b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hintergedanke
+*** en-s-1759050-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wahre Absicht
+** Ukrainian glosses
+
+* Sense s-1759050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 50db89faed4846e5008d222faa98b06eaafcbf08502870c2cdb1dc7a36a39669
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759050-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) действительные мотивы; затаённое желание; тайная мысль
+*** en-s-1759050-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (бирж.) основное настроение (рынка)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1759050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1759050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: そこい
+** Accent accent-rd-1759050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1759050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: そこい
