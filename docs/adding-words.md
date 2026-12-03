@@ -45,7 +45,15 @@ yourself**; run the script and review what it reports.
    `tmp/<tag>/batch-NN.json` and rerun.
 4. Review `tmp/<tag>/reading-flags.jsonl`, where MeCab's reading of an
    example disagrees with the model's. Most flags are MeCab's own errors
-   (日本 as にっぽん, 間 as ま, 一本 as いちほん, 二人 as ににん). Fix only real model
+   (日本 as にっぽん, 間 as ま, 一本 as いちほん, 二人 as ににん);
+   `scripts/review_reading_flags.rb` drops the known ones and prints the rest
+   as batch/item, model span, MeCab span and sentence:
+
+   ```sh
+   LANG=en_US.UTF-8 ruby scripts/review_reading_flags.rb tmp/<tag>/reading-flags.jsonl
+   ```
+
+   Add `--batches 18,23-40` to look at only some batches. Fix only real model
    misreadings, in the entry's `READING` line, then run
    `tools/jb/build/bin/jb check --yanagi --emacs <files>` and commit them
    together as `fix: correct example readings in sets <first>-<last>`.
