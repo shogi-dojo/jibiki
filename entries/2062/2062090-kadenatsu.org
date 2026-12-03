@@ -1,0 +1,141 @@
+#+TITLE: 過電圧
+#+JMDICT_ID: 2062090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かでんあつ
+#+ROMAJI: kadenatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2062090-001
+:PROPERTIES:
+:TEXT: 過電圧
+:END:
+** Reading rd-2062090-001
+:PROPERTIES:
+:TEXT: かでんあつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2062090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45bff157caedde8bbbec253b0e8deb320470bb3911041d65dd13c5b42ff8be2a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- overpotential
+- over-voltage
+** Ukrainian glosses
+*** uk-s-2062090-001-001
+:PROPERTIES:
+:END:
+- text :: перенапруга; перевищення напруги
+** Learner notes
+*** note-s-2062090-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехнічний і хімічний термін для позначення напруги вище номінальної або рівноважної. Вживається у фізиці, енергетиці та електрохімії (наприклад, 過電圧保護 — захист від перенапруги).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2062090-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 過電圧が発生した。
+- READING :: かでんあつがはっせいした。
+- UK :: Виникла перенапруга.
+- FOCUS :: 過電圧
+*** ex-2062090-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この装置は過電圧を防ぐ機能がある。
+- READING :: このそうちはかでんあつをふせぐきのうがある。
+- UK :: Цей пристрій має функцію захисту від перенапруги.
+- FOCUS :: 過電圧
+*** ex-2062090-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 落雷による過電圧から精密機器を守るため、専用の保護装置を取り付けた。
+- READING :: らくらいによるかでんあつからせいみつききをまもるため、せんようのほごそうちをとりつけた。
+- UK :: Щоб захистити точне обладнання від перенапруги внаслідок удару блискавки, встановили спеціальний захисний пристрій.
+- FOCUS :: 過電圧
+
+* Sense s-2062090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ab2a64f599f9cc2e9db5580b07635171da8144e26c67deefaecea44de6b49ee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2062090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überspannung
+*** en-s-2062090-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überpotential
+** Ukrainian glosses
+
+* Sense s-2062090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c6e54387048a00a78013f319275e7bcef51d77faae005bfd7f564ca447f0f255
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2062090-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: túlfeszültség
+** Ukrainian glosses
+
+* Sense s-2062090-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: cd3925aaf0935f34518c8c120e1fe5e882c8829ddd64b7aa8293d49dd3ea4f8d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2062090-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) перенапряжение
+** Ukrainian glosses
