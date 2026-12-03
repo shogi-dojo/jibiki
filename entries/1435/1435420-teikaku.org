@@ -1,0 +1,256 @@
+#+TITLE: 定格
+#+JMDICT_ID: 1435420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていかく
+#+ROMAJI: teikaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1435420-001
+:PROPERTIES:
+:TEXT: 定格
+:END:
+** Reading rd-1435420-001
+:PROPERTIES:
+:TEXT: ていかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1435420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b58710a1c9256982405e8fadbf9d299a6e6009cfe3b4422bc8612fe6a7d82f3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- engr
+** English glosses
+- rated value
+** Ukrainian glosses
+*** uk-s-1435420-001-001
+:PROPERTIES:
+:END:
+- text :: номінальне значення; номінальний параметр
+** Learner notes
+*** note-s-1435420-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних характеристиках стоїть перед назвою величини, як-от 定格電圧 або 定格出力.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1435420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 定格を確認した。
+- READING :: ていかくをかくにんした。
+- UK :: Я перевірив номінал.
+- FOCUS :: 定格
+*** ex-1435420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電源をつなぐ前に、機器の定格を確認してください。
+- READING :: でんげんをつなぐまえに、ききのていかくをかくにんしてください。
+- UK :: Перед підключенням живлення перевірте номінальні параметри пристрою.
+- FOCUS :: 定格
+*** ex-1435420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い部品を交換するときは、形が同じでも、定格が元の部品と合っているか確かめたほうがいい。
+- READING :: ふるいぶひんをこうかんするときは、かたちがおなじでも、ていかくがもとのぶひんとあっているかたしかめたほうがいい。
+- UK :: Замінюючи стару деталь, варто перевірити, чи збігаються її номінальні параметри з параметрами нової, навіть якщо деталі однакові за формою.
+- FOCUS :: 定格
+
+* Sense s-1435420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1acc2e2708187a5fac889b77e6731a77f3c69aeb4a7278996864ef9e8a409f89
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} rating
+** Ukrainian glosses
+
+* Sense s-1435420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7299e778ff8541c770d5d2f80575e89aa86ffc855f752d842ca2ff936daf3dbd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vaste rang
+*** en-s-1435420-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: status
+** Ukrainian glosses
+
+* Sense s-1435420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 60f78d5a63f6fda12da7f70dc51bc1d3976bdbf2346794b74ebbb5fbbceefc0e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: festgelegte Formalität
+*** en-s-1435420-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: festgelegter Standard
+** Ukrainian glosses
+
+* Sense s-1435420-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d2b9124567b6e1f71cf56b480fb3b96b6316d4e4138942f8aeb72e6f46d613e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verwendungseinschränkung (eines Gerätes)
+** Ukrainian glosses
+
+* Sense s-1435420-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: ed12459a372e091fd58ac3153930b83c4eef0d83e59b3b4666ae0bf14dde7025
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höchstbelastung
+*** en-s-1435420-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Belastungsgrenze (eines Gerätes)
+** Ukrainian glosses
+
+* Sense s-1435420-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: c4e2a6bcd5c0020737f40c2c0847053230c2899d90ea2e7a033d62e124e52904
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-007-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nenn…
+** Ukrainian glosses
+
+* Sense s-1435420-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 0394900fff865a7136a7c5b136a9114f67cc7d9c84686b424a1b622bd7698ce6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-008-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: névleges érték
+** Ukrainian glosses
+
+* Sense s-1435420-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: 1b07023044c2e950ef4092e396476f6873bdc918dedc5f33d8e747eaa408eaca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435420-009-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) определение разряда (категории (и т. п.))
+*** en-s-1435420-009-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) технические данные, мощность; производительность
+** Ukrainian glosses
