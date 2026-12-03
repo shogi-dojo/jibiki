@@ -2,7 +2,9 @@
 
 require 'json'
 require 'minitest/autorun'
+require 'fileutils'
 require 'rbconfig'
+require 'tmpdir'
 require_relative '../lib/acp_client'
 
 class AcpClientTest < Minitest::Test
@@ -59,6 +61,53 @@ class AcpClientTest < Minitest::Test
     assert_equal '/tmp/codex-acct', seen['account']
   ensure
     ENV.delete('CLAUDE_TEST_LEAK')
+  end
+
+  def test_antigravity_account_gets_its_own_gemini_home_and_file_token
+    seen = report(client(provider: 'antigravity', home: '/tmp/agy-acct').prompt(system: nil, user: 'x'))
+
+    assert_equal '/tmp/agy-acct', seen['gemini_home']
+    assert_equal '1', seen['file_storage']
+  end
+
+  def test_antigravity_default_account_keeps_gemini_and_keychain
+    seen = report(client(provider: 'antigravity').prompt(system: nil, user: 'x'))
+
+    assert_nil seen['gemini_home']
+    assert_nil seen['file_storage']
+  end
+
+  def test_other_providers_do_not_get_the_antigravity_token_switch
+    seen = report(client(home: '/tmp/codex-acct').prompt(system: nil, user: 'x'))
+
+    assert_nil seen['file_storage']
+  end
+
+  def test_antigravity_account_names_map_to_homes
+    assert_nil AcpClient.account_home('antigravity', 'main')
+    assert_equal '~/.gemini-acp-2', AcpClient.account_home('antigravity', '2')
+    assert_raises(AcpClient::Error) { AcpClient.account_home('antigravity', '../x') }
+    assert_raises(AcpClient::Error) { AcpClient.account_home('codex', '2') }
+  end
+
+  def test_antigravity_accounts_lists_main_and_named_homes_with_sign_in
+    Dir.mktmpdir do |home|
+      FileUtils.mkdir_p(File.join(home, '.gemini-acp-2/antigravity-acp'))
+      File.write(File.join(home, '.gemini-acp-2/antigravity-acp/acp_token.json'), '{}')
+      FileUtils.mkdir_p(File.join(home, '.gemini-acp-work'))
+      with_home(home) do
+        assert_equal [['main', "#{home}/.gemini", nil], ['2', "#{home}/.gemini-acp-2", true],
+                      ['work', "#{home}/.gemini-acp-work", false]], AcpClient.antigravity_accounts
+      end
+    end
+  end
+
+  def with_home(home)
+    old = ENV.fetch('HOME', nil)
+    ENV['HOME'] = home
+    yield
+  ensure
+    ENV['HOME'] = old
   end
 
   def test_shutdown_releases_the_stderr_reader_when_a_grandchild_holds_stderr

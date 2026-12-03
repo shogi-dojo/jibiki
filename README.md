@@ -275,6 +275,20 @@ Claude (`npm i -g @agentclientprotocol/claude-agent-acp`) and Codex
 ```sh
 ruby scripts/acp_models.rb codex --home ~/.codex-multi-2   # list models and options
 ruby scripts/author_cycle.rb --tag … --provider claude --model sonnet --home ~/.claude-2
+ruby scripts/author_cycle.rb --tag … --account 2   # another Google account
+```
+
+`--home DIR` picks the account for every provider. Antigravity accounts also
+have names: `--account main` (the default, `~/.gemini`, token in the
+Keychain) or `--account NAME` (`~/.gemini-acp-NAME`). A named account runs
+the server with `GEMINI_HOME` set to its dir and `AGY_ACP_FORCE_FILE_STORAGE=1`,
+so its sign-in is kept in `antigravity-acp/acp_token.json` there; without that,
+every account would share the server's one Keychain item. The server's sign-in
+is its own, separate from the Antigravity app's.
+
+```sh
+ruby scripts/acp_models.rb --accounts                 # list accounts, sign-in state
+ruby scripts/acp_models.rb --account 2 antigravity    # create/sign in account 2
 ```
 
 `docs/authoring-model-benchmark.md` compares the models;
