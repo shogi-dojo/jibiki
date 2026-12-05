@@ -1,0 +1,117 @@
+#+TITLE: パース
+#+JMDICT_ID: 2846867
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パース
+#+ROMAJI: paasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2846867-001
+:PROPERTIES:
+:TEXT: パース
+:NO_KANJI: false
+:END:
+** Reading rd-2846867-002
+:PROPERTIES:
+:TEXT: パーズ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2846867-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b6c7bd74c68fb0d003ed328bcd0ca6f58e3b09cda97e5e127f48995cd499ee8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- comp
+** English glosses
+- parsing
+** Ukrainian glosses
+*** uk-s-2846867-001-001
+:PROPERTIES:
+:END:
+- text :: синтаксичний розбір; синтаксично розбирати
+** Learner notes
+*** note-s-2846867-001-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні стосується структури вхідних даних. Дієслівна конструкція має форму ～をパースする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2846867-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 入力をパースする。
+- READING :: にゅうりょくをぱーすする。
+- UK :: Виконуємо синтаксичний розбір вхідних даних.
+- FOCUS :: パース
+*** ex-2846867-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 設定ファイルをパースして、必要な値を取り出す。
+- READING :: せっていふぁいるをぱーすして、ひつようなあたいをとりだす。
+- UK :: Розбираємо файл налаштувань і дістаємо з нього потрібні значення.
+- FOCUS :: パース
+*** ex-2846867-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 受け取ったデータをパースできなかった場合は、処理を中断して利用者に知らせる。
+- READING :: うけとったでーたをぱーすできなかったばあいは、しょりをちゅうだんしてりようしゃにしらせる。
+- UK :: Якщо синтаксичний розбір отриманих даних не вдається, програма перериває обробку й повідомляє користувача.
+- FOCUS :: パース
+
+* Sense s-2846867-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b12bf2fa036df42feb9d7fb47513f00d25c3af19b8402387a75ba0890a83ef1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2846867-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Parsing
+*** en-s-2846867-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Syntaxanalyse
+*** en-s-2846867-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parsen
+** Ukrainian glosses
