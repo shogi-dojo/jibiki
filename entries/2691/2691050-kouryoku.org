@@ -1,0 +1,185 @@
+#+TITLE: 抗力
+#+JMDICT_ID: 2691050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうりょく
+#+ROMAJI: kouryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2691050-001
+:PROPERTIES:
+:TEXT: 抗力
+:END:
+** Reading rd-2691050-001
+:PROPERTIES:
+:TEXT: こうりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2691050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 76bc973ef29e8ce91e52625a2e8468eaee884d492b3230a40e111964e6172479
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- physics
+** English glosses
+- drag
+- fluid resistance
+** Ukrainian glosses
+*** uk-s-2691050-001-001
+:PROPERTIES:
+:END:
+- text :: сила опору середовища; лобовий опір
+** Learner notes
+*** note-s-2691050-001-001
+:PROPERTIES:
+:END:
+- UK :: У задачах з аеродинаміки й гідродинаміки ця складова сили спрямована проти руху тіла відносно середовища. Типова сполука — 抗力係数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2691050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 抗力が小さくなった。
+- READING :: こうりょくがちいさくなった。
+- UK :: Сила опору зменшилася.
+- FOCUS :: 抗力
+*** ex-2691050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 自転車で前かがみになると、空気による抗力が小さくなる。
+- READING :: じてんしゃでまえかがみになると、くうきによるこうりょくがちいさくなる。
+- UK :: Якщо на велосипеді нахилитися вперед, опір повітря зменшиться.
+- FOCUS :: 抗力
+*** ex-2691050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 同じ速さでも車体の形によって抗力が変わるため、風洞で複数の模型を比べた。
+- READING :: おなじはやさでもしゃたいのかたちによってこうりょくがかわるため、ふうどうでふくすうのもけいをくらべた。
+- UK :: Оскільки за однакової швидкості сила опору залежить від форми кузова, в аеродинамічній трубі порівняли кілька моделей.
+- FOCUS :: 抗力
+
+* Sense s-2691050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e10606af58010ae0b49cf7844d070dba8e252b2a610ac79b0050c19b2ef53f6e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- physics
+** English glosses
+- (surface) reaction force (i.e. normal force and frictional force)
+** Ukrainian glosses
+*** uk-s-2691050-002-001
+:PROPERTIES:
+:END:
+- text :: сила реакції опори; контактна реакція опори
+** Learner notes
+*** note-s-2691050-002-001
+:PROPERTIES:
+:END:
+- UK :: У механіці контакту може охоплювати нормальну й дотичну складові. 垂直抗力 позначає лише нормальну складову.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2691050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 26a988beb4bbc6ca93cefca9b7194167f5ad7d9044ad37cb65b452bf2aecf799
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691050-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Widerstand
+*** en-s-2691050-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rückwirkung
+*** en-s-2691050-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reaktion
+*** en-s-2691050-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Resistenz
+** Ukrainian glosses
+
+* Sense s-2691050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3f02aab6171e360089274907b73cafe0eee31eace27c8cc295097ccee59aeea3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691050-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: сила сопротивления; торможение; (ав.) лобовое сопротивление
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2691050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2691050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: こうりょく

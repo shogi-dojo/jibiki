@@ -1,0 +1,115 @@
+#+TITLE: 句意
+#+JMDICT_ID: 1243960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くい
+#+ROMAJI: kui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1243960-001
+:PROPERTIES:
+:TEXT: 句意
+:END:
+** Reading rd-1243960-001
+:PROPERTIES:
+:TEXT: くい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1243960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f1a7020786620ec84310a5ab000be0649bc3e2f40d4810fb5794dd1e7df007a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- meaning of phrase
+** Ukrainian glosses
+*** uk-s-1243960-001-001
+:PROPERTIES:
+:END:
+- text :: зміст фрази; смисл вислову
+** Learner notes
+*** note-s-1243960-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, поширене в коментарях до поезії. Може стосуватися окремого віршового рядка або цілого хайку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1243960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この句意は明快だ。
+- READING :: このくいはめいかいだ。
+- UK :: Зміст цього рядка зрозумілий.
+- FOCUS :: 句意
+*** ex-1243960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生は例を挙げて句意を説明した。
+- READING :: せんせいはれいをあげてくいをせつめいした。
+- UK :: Учитель пояснив зміст вислову на прикладі.
+- FOCUS :: 句意
+*** ex-1243960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 作者がこの句を詠んだ時代の暮らしを知ると、句意がいっそうよく分かる。
+- READING :: さくしゃがこのくをよんだじだいのくらしをしると、くいがいっそうよくわかる。
+- UK :: Коли дізнаєшся, як жили люди в часи, коли автор написав цей вірш, краще розумієш його зміст.
+- FOCUS :: 句意
+
+* Sense s-1243960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aada97ed09b94ef71c0508768b0f1d183b8763324592400730de30cbcf5db801
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1243960-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) значение (смысл) фразы (стиха, стихотворения)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1243960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1243960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くい

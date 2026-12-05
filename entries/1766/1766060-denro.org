@@ -1,0 +1,133 @@
+#+TITLE: 電路
+#+JMDICT_ID: 1766060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんろ
+#+ROMAJI: denro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1766060-001
+:PROPERTIES:
+:TEXT: 電路
+:END:
+** Reading rd-1766060-001
+:PROPERTIES:
+:TEXT: でんろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1766060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a333a34e874b61e1749f06b004a78b24f6465e3dbc61976c72c26815c2b06a03
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- electrical circuit
+** Ukrainian glosses
+*** uk-s-1766060-001-001
+:PROPERTIES:
+:END:
+- text :: електричне коло
+** Learner notes
+*** note-s-1766060-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін, поширений в описах електроустановок. Сполука 電路を開く означає розімкнути коло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1766060-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 電路を閉じた。
+- READING :: でんろをとじた。
+- UK :: Я замкнув електричне коло.
+- FOCUS :: 電路
+*** ex-1766060-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スイッチを切ると、電路が開いて電流が止まる。
+- READING :: すいっちをきると、でんろがひらいてでんりゅうがとまる。
+- UK :: Коли вимикаєш вимикач, коло розмикається і струм перестає текти.
+- FOCUS :: 電路
+*** ex-1766060-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 実験では、電路の途中に電流計をつないで、豆電球に流れる電流の強さを測った。
+- READING :: じっけんでは、でんろのとちゅうにでんりゅうけいをつないで、まめでんきゅうにながれるでんりゅうのつよさをはかった。
+- UK :: Під час досліду ми під'єднали до кола амперметр і виміряли силу струму, що проходив через лампочку.
+- FOCUS :: 電路
+
+* Sense s-1766060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02beb3ac9fa33a324efa1acfc96112543af7a9fb1b07f880b2fea15952f45519
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrischer Stromkreis
+** Ukrainian glosses
+
+* Sense s-1766060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a69fa7c0570c1cebbcb8a006a9e68708ea7ff4e2243ee693d7b498348e6dc508
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766060-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((сокр.) 電気回路) [электрическая] цепь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1766060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1766060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: でんろ

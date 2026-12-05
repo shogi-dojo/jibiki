@@ -1,0 +1,165 @@
+#+TITLE: 外信
+#+JMDICT_ID: 1203840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいしん
+#+ROMAJI: gaishin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1203840-001
+:PROPERTIES:
+:TEXT: 外信
+:END:
+*** Priorities
+- news1
+- nf10
+** Reading rd-1203840-001
+:PROPERTIES:
+:TEXT: がいしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf10
+
+* Sense s-1203840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 243f35cf47038e2630396f83718de1b290a28e8e2087f25f9607b375ec95ea6d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- external communication
+** Ukrainian glosses
+*** uk-s-1203840-001-001
+:PROPERTIES:
+:END:
+- text :: повідомлення з-за кордону; закордонна кореспонденція
+** Learner notes
+*** note-s-1203840-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається переважно в журналістиці. 外信部 називають відділ редакції, який опрацьовує такі матеріали.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1203840-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 外信が届いた。
+- READING :: がいしんがとどいた。
+- UK :: Надійшло повідомлення з-за кордону.
+- FOCUS :: 外信
+*** ex-1203840-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝刊の外信でその事故を知った。
+- READING :: ちょうかんのがいしんでそのじこをしった。
+- UK :: Я дізнався про ту аварію із закордонної кореспонденції в ранковій газеті.
+- FOCUS :: 外信
+*** ex-1203840-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 締め切りの直前に届いた外信をもとに、編集部は翌朝の紙面に載せる記事を書き直した。
+- READING :: しめきりのちょくぜんにとどいたがいしんをもとに、へんしゅうぶはよくあさのしめんにのせるきじをかきなおした。
+- UK :: Редакція переписала статтю для ранкового випуску, врахувавши повідомлення з-за кордону, яке надійшло в останню мить.
+- FOCUS :: 外信
+
+* Sense s-1203840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dcd646f9266066e310e34f7bf44fbe763fbfd39303d75be31265c4e89563b259
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachrichten aus dem Ausland
+*** en-s-1203840-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Informationen aus dem Ausland
+** Ukrainian glosses
+
+* Sense s-1203840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 162bbc06cbcc8ab8e61f09e6c54c5c1de4e53641e8adb675c0faa36579e253f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203840-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) がいほう【外報】
+** Ukrainian glosses
+
+* Sense s-1203840-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6fcb7582c88bc73d1180a44ac2c7f0ea65d728259734f5ee27ac71232ff555c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203840-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: comunicación externa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1203840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1203840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: がいしん

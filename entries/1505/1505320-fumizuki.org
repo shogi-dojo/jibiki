@@ -1,0 +1,183 @@
+#+TITLE: 文月
+#+JMDICT_ID: 1505320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふみづき
+#+ROMAJI: fumizuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1505320-001
+:PROPERTIES:
+:TEXT: 文月
+:END:
+** Reading rd-1505320-001
+:PROPERTIES:
+:TEXT: ふみづき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1505320-002
+:PROPERTIES:
+:TEXT: ふづき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1505320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c318004ff4e4594453c4300ac891a6e7b9823ccfff1f696c4fc04770565b147
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- obs
+** English glosses
+- seventh month of the lunar calendar
+** Ukrainian glosses
+*** uk-s-1505320-001-001
+:PROPERTIES:
+:END:
+- text :: сьомий місяць за старим місячно-сонячним календарем
+** Learner notes
+*** note-s-1505320-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційна назва, яку досі можна побачити як поетичне позначення липня в календарях і сезонних привітаннях.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1505320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 昔の暦では、七月を文月と呼んだ。
+- READING :: むかしのこよみでは、しちがつをふみづきとよんだ。
+- UK :: У старому календарі сьомий місяць називали фумідзукі.
+- FOCUS :: 文月
+*** ex-1505320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い手紙に「文月」とあったので、旧暦の月の名前を調べてみた。
+- READING :: ふるいてがみに「ふみづき」とあったので、きゅうれきのつきのなまえをしらべてみた。
+- UK :: У старому листі мені трапилося слово «фумідзукі», тож я пошукав, як називалися місяці за старим календарем.
+- FOCUS :: 文月
+*** ex-1505320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い日記に出てくる文月を今の七月だと思って読むと、季節の描写が実際の時期とずれることがある。
+- READING :: ふるいにっきにでてくるふみづきをいまのしちがつだとおもってよむと、きせつのびょうしゃがじっさいのじきとずれることがある。
+- UK :: Якщо в старому щоденнику сприймати фумідзукі як сучасний липень, можна помилитися щодо того, на яку пору припадають описані події.
+- FOCUS :: 文月
+
+* Sense s-1505320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4a9242dda5543db36e56cd252c628b2a50878f9d0a3fe0056a25c35549938d2d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1505320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sommermonat
+*** en-s-1505320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heumond
+*** en-s-1505320-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: der siebte Monat (nach dem Mondkalender)
+** Ukrainian glosses
+
+* Sense s-1505320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8f18dfc9df2ad7481d86929f579c6eaebcac1843dfec38bb47d33ac3787c3c9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1505320-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ふみづき【文月】
+*** en-s-1505320-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: седьмой месяц по лунному календарю
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1505320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1505320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ふみづき
+** Accent accent-rd-1505320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1505320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ふづき

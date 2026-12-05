@@ -1,0 +1,165 @@
+#+TITLE: 踊り字
+#+JMDICT_ID: 1589290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おどりじ
+#+ROMAJI: odoriji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1589290-001
+:PROPERTIES:
+:TEXT: 踊り字
+:END:
+** Written form wf-1589290-002
+:PROPERTIES:
+:TEXT: 踊字
+:END:
+*** Information
+- io
+** Written form wf-1589290-003
+:PROPERTIES:
+:TEXT: 躍り字
+:END:
+** Written form wf-1589290-004
+:PROPERTIES:
+:TEXT: 躍字
+:END:
+** Reading rd-1589290-001
+:PROPERTIES:
+:TEXT: おどりじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1589290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a75ef499917163b50c415d3efc4d671bef54249069e78ec4af8f68e263d4f2d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- iteration mark (used to represent repetition of the previous character)
+- ditto mark
+** Ukrainian glosses
+*** uk-s-1589290-001-001
+:PROPERTIES:
+:END:
+- text :: знак повторення
+** Learner notes
+*** note-s-1589290-001-001
+:PROPERTIES:
+:END:
+- UK :: Найпоширеніший приклад — 々 у словах на зразок 人々. Повторений знак може читатися зі зміною, як びと у ひとびと.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1589290-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは踊り字です。
+- READING :: これはおどりじです。
+- UK :: Це знак повторення.
+- FOCUS :: 踊り字
+*** ex-1589290-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生が黒板に踊り字を書いた。
+- READING :: せんせいがこくばんにおどりじをかいた。
+- UK :: Учитель написав на дошці знак повторення.
+- FOCUS :: 踊り字
+*** ex-1589290-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い手紙を読んでいたら、今ではあまり見かけない踊り字が何度も出てきた。
+- READING :: ふるいてがみをよんでいたら、いまではあまりみかけないおどりじがなんどもでてきた。
+- UK :: У старому листі мені раз у раз траплялися знаки повторення, яких тепер майже не побачиш.
+- FOCUS :: 踊り字
+
+* Sense s-1589290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8f9eee675da7042e66f88a2f68569ac4c51f35fcb4e70e52265b6122c906985f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1589290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wiederholungszeichen für Kanji und Kana
+** Ukrainian glosses
+
+* Sense s-1589290-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ece8e48763cbe5aefee2319678f4c055da4873ad3f9847c5fd8d7d8f1e32e4a4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1589290-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: знак повторения (иероглифа, знака каны)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1589290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1589290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おどりじ
+** Accent accent-rd-1589290-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1589290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おどりじ

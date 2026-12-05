@@ -1,0 +1,177 @@
+#+TITLE: かき玉
+#+JMDICT_ID: 2076800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かきたま
+#+ROMAJI: kakitama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2076800-001
+:PROPERTIES:
+:TEXT: かき玉
+:END:
+** Written form wf-2076800-002
+:PROPERTIES:
+:TEXT: かき卵
+:END:
+** Written form wf-2076800-003
+:PROPERTIES:
+:TEXT: 掻き玉
+:END:
+*** Information
+- rK
+** Written form wf-2076800-004
+:PROPERTIES:
+:TEXT: 掻き卵
+:END:
+*** Information
+- rK
+** Written form wf-2076800-005
+:PROPERTIES:
+:TEXT: 掻玉
+:END:
+*** Information
+- sK
+** Written form wf-2076800-006
+:PROPERTIES:
+:TEXT: 掻卵
+:END:
+*** Information
+- sK
+** Written form wf-2076800-007
+:PROPERTIES:
+:TEXT: 搔き玉
+:END:
+*** Information
+- sK
+** Written form wf-2076800-008
+:PROPERTIES:
+:TEXT: 搔き卵
+:END:
+*** Information
+- sK
+** Reading rd-2076800-001
+:PROPERTIES:
+:TEXT: かきたま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2076800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f52f87e41d307cd1b57803e0770a8e1b36208488eeb9308fa176b41f05cfa162
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Miscellaneous and register
+- uk
+** English glosses
+- egg soup
+** Ukrainian glosses
+*** uk-s-2076800-001-001
+:PROPERTIES:
+:END:
+- text :: суп із яєчними пластівцями; суп зі збитим яйцем
+** Learner notes
+*** note-s-2076800-001-001
+:PROPERTIES:
+:END:
+- UK :: Яйце вливають у гарячий бульйон тонкою цівкою. Повна назва страви часто має вигляд かき玉汁.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2076800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: かき玉ができたよ。
+- READING :: かきたまができたよ。
+- UK :: Суп із яєчними пластівцями готовий!
+- FOCUS :: かき玉
+*** ex-2076800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今夜は豆腐を入れたかき玉汁を作った。
+- READING :: こんやはとうふをいれたかきたまじるをつくった。
+- UK :: Сьогодні на вечерю я приготував суп із яєчними пластівцями й тофу.
+- FOCUS :: かき玉
+*** ex-2076800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: かき玉汁を作るときは、だしが沸いてから溶き卵を細く流し入れる。
+- READING :: かきたまじるをつくるときは、だしがわいてからときたまごをほそくながしいれる。
+- UK :: Коли готуєш суп із яєчними пластівцями, вливай збите яйце тонкою цівкою, щойно закипить бульйон.
+- FOCUS :: かき玉
+
+* Sense s-2076800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20a4c5a4920957ca2d6c80b262e00c02c1461520f7492078e94385b6b6500d27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2076800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eiersuppe
+** Ukrainian glosses
+
+* Sense s-2076800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6dec51258c7d022192f361dc0d747474a1a52900d53c378901d4d69a15797ee7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2076800-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: суп с яйцом
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2076800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2076800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かきたま

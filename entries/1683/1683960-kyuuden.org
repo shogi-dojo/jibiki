@@ -1,0 +1,136 @@
+#+TITLE: 給電
+#+JMDICT_ID: 1683960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きゅうでん
+#+ROMAJI: kyuuden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1683960-001
+:PROPERTIES:
+:TEXT: 給電
+:END:
+** Reading rd-1683960-001
+:PROPERTIES:
+:TEXT: きゅうでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1683960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 484fc13573dbf75d16ea068800488d82efc7132c1a6ccffd1ab3c0ad3da286b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+** English glosses
+- supplying electricity
+** Ukrainian glosses
+*** uk-s-1683960-001-001
+:PROPERTIES:
+:END:
+- text :: подача електроенергії; електроживлення; електропостачання
+** Learner notes
+*** note-s-1683960-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних описах джерело позначають через ～から, а пристрій чи мережу, що отримує живлення, через ～に або ～への.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1683960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 給電が止まった。
+- READING :: きゅうでんがとまった。
+- UK :: Електроживлення припинилося.
+- FOCUS :: 給電
+*** ex-1683960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このケーブルで機器に給電できる。
+- READING :: このけーぶるでききにきゅうでんできる。
+- UK :: Цим кабелем можна подати живлення на пристрій.
+- FOCUS :: 給電
+*** ex-1683960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 停電が長引いたため、非常用発電機から冷蔵庫や照明に給電して、店の営業を続けた。
+- READING :: ていでんがながびいたため、ひじょうようはつでんきかられいぞうこやしょうめいにきゅうでんして、みせのえいぎょうをつづけた。
+- UK :: Оскільки відключення затягнулося, ми заживили холодильник і освітлення від аварійного генератора й продовжили роботу магазину.
+- FOCUS :: 給電して
+
+* Sense s-1683960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a61bfe04b4a478e0af76e20acf48de9d441b9ff353322ff7fb3a8c2129fbaf8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1683960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stromversorgung
+** Ukrainian glosses
+
+* Sense s-1683960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0a134269664c0cd04dd5a9cf03fc3d7e502df90f50ce28b7378d3bef47571106
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1683960-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: снабжение электроэнергией, электроснабжение, подача электроэнергии (тока)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1683960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1683960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: きゅうでん

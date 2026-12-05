@@ -1,0 +1,159 @@
+#+TITLE: 抵当流れ
+#+JMDICT_ID: 1759080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていとうながれ
+#+ROMAJI: teitounagare
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1759080-001
+:PROPERTIES:
+:TEXT: 抵当流れ
+:END:
+** Reading rd-1759080-001
+:PROPERTIES:
+:TEXT: ていとうながれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1759080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c55ed05ef46af31d48baa760e1028cb0412ff504bb58405dd27da9e78687934
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- foreclosure
+** Ukrainian glosses
+*** uk-s-1759080-001-001
+:PROPERTIES:
+:END:
+- text :: втрата заставленого майна; звернення стягнення на заставлене майно
+** Learner notes
+*** note-s-1759080-001-001
+:PROPERTIES:
+:END:
+- UK :: Причиною є непогашений борг. У конструкції 抵当流れになる підметом може бути саме майно, наприклад будинок або ділянка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1759080-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 家が抵当流れになった。
+- READING :: いえがていとうながれになった。
+- UK :: Будинок забрали за борги.
+- FOCUS :: 抵当流れ
+*** ex-1759080-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 返済が間に合わず、土地が抵当流れになった。
+- READING :: へんさいがまにあわず、とちがていとうながれになった。
+- UK :: Борг не погасили вчасно, і заставлену ділянку забрали.
+- FOCUS :: 抵当流れ
+*** ex-1759080-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 父は店が抵当流れになるのを防ぐため、返済の期限を延ばしてもらえないかと貸し手に相談した。
+- READING :: ちちはみせがていとうながれになるのをふせぐため、へんさいのきげんをのばしてもらえないかとかしてにそうだんした。
+- UK :: Щоб не втратити заставлену крамницю, батько звернувся до позикодавця з проханням продовжити строк погашення боргу.
+- FOCUS :: 抵当流れ
+
+* Sense s-1759080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 36d0a27e1cdcaf377010f021705cfa384c9509603c5a028fbfb12076d6bd8ab1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fälligkeit eines Pfands
+** Ukrainian glosses
+
+* Sense s-1759080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f5de1b4f768a2da79ad96fba4c63e3599ac4bf977e15cb03b9ab0ae39a2b0e86
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759080-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ingatlanárverés
+** Ukrainian glosses
+
+* Sense s-1759080-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3a53dc4cff159b8e8da906b4ee8a7706a2bd4f3ccb882efd15b9c944eb01dc0c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759080-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: невыкупленная вещь (напр. из ломбарда); пропавший залог
+*** en-s-1759080-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～にする} отказать в праве выкупа залога (заклада)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1759080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1759080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ていとうながれ

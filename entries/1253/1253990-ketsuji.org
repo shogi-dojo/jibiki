@@ -1,0 +1,182 @@
+#+TITLE: 欠字
+#+JMDICT_ID: 1253990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けつじ
+#+ROMAJI: ketsuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1253990-001
+:PROPERTIES:
+:TEXT: 欠字
+:END:
+** Written form wf-1253990-002
+:PROPERTIES:
+:TEXT: 闕字
+:END:
+** Reading rd-1253990-001
+:PROPERTIES:
+:TEXT: けつじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1253990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f4eab108122d7b307f260e025b0f4612eb7ed5f0386f60f8f3249d2f92cd752
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 脱字
+** English glosses
+- omission of a character
+- omitted character
+- blank type
+** Ukrainian glosses
+*** uk-s-1253990-001-001
+:PROPERTIES:
+:END:
+- text :: пропуск знака; пропущений знак; пробільна літера
+** Learner notes
+*** note-s-1253990-001-001
+:PROPERTIES:
+:END:
+- UK :: У текстології стосується окремого знака в тексті, а в друкарстві може називати літеру без друкувального знака.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1253990-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここに欠字がある。
+- READING :: ここにけつじがある。
+- UK :: Тут пропущено знак.
+- FOCUS :: 欠字
+*** ex-1253990-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 原文と見比べたら、この行に欠字が見つかった。
+- READING :: げんぶんとみくらべたら、このぎょうにけつじがみつかった。
+- UK :: Звіривши текст з оригіналом, я помітив у цьому рядку пропущений знак.
+- FOCUS :: 欠字
+*** ex-1253990-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 写本に欠字があって意味が通らなかったため、別の写本で前後の文を確かめた。
+- READING :: しゃほんにけつじがあっていみがとおらなかったため、べつのしゃほんでぜんごのぶんをたしかめた。
+- UK :: Через пропущений знак у рукописній копії зміст був неясний, тож я звірив сусідні речення з іншою копією.
+- FOCUS :: 欠字
+
+* Sense s-1253990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cf6e410e2eb1614249157943b565487ffa2d4948a6d7dd55b723e3578ca39b83
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- insertion of blank spaces before and after the names of dignitaries (as a sign of respect)
+** Ukrainian glosses
+*** uk-s-1253990-002-001
+:PROPERTIES:
+:END:
+- text :: шанобливий пробіл перед і після імені високопосадовця
+** Learner notes
+*** note-s-1253990-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичний писемний звичай, за яким порожнє місце слугувало знаком пошани.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1253990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d3823a9e8733bb2de295761e59f4f57c2532db86ea3a91eeac0cba6388f67b63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1253990-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fehlendes Wort
+*** en-s-1253990-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auslassung
+*** en-s-1253990-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lücke
+** Ukrainian glosses
+
+* Sense s-1253990-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4a247dc0ced102e304bb5f3f4dd691b6665f3dba387407ee654e13e99a3ced6e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1253990-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пропущенное слово; пропущенная буква; пропуск, пробел
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1253990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1253990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: けつじ

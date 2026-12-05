@@ -1,0 +1,173 @@
+#+TITLE: 引け値
+#+JMDICT_ID: 1169300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひけね
+#+ROMAJI: hikene
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1169300-001
+:PROPERTIES:
+:TEXT: 引け値
+:END:
+*** Priorities
+- news2
+- nf28
+** Reading rd-1169300-001
+:PROPERTIES:
+:TEXT: ひけね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf28
+
+* Sense s-1169300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9393d4b733d6a45e05570302386abcdba33e2b06e5039c96ef00ac2d0d81cd25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- closing quotations
+** Ukrainian glosses
+*** uk-s-1169300-001-001
+:PROPERTIES:
+:END:
+- text :: ціна закриття; котирування на момент закриття торгів
+** Learner notes
+*** note-s-1169300-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржовий термін. У зведеннях його часто вживають, порівнюючи підсумки двох торгових сесій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1169300-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 引け値を確認した。
+- READING :: ひけねをかくにんした。
+- UK :: Я перевірив ціну закриття.
+- FOCUS :: 引け値
+*** ex-1169300-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日の引け値は昨日より高かった。
+- READING :: きょうのひけねはきのうよりたかかった。
+- UK :: Сьогодні ціна закриття була вищою за вчорашню.
+- FOCUS :: 引け値
+*** ex-1169300-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 朝方は大きく値を下げたが、午後に買いが入り、引け値は前日を上回った。
+- READING :: あさがたはおおきくねをさげたが、ごごにかいがはいり、ひけねはぜんじつをうわまわった。
+- UK :: Зранку ціна різко впала, але після обіду почали активно купувати, і торги закрилися вище за попередній день.
+- FOCUS :: 引け値
+
+* Sense s-1169300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea6351de311a63a0c49029d516a4d0857d3598f2197b1c966132b69494a82b62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1169300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlussnotierung
+*** en-s-1169300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlusskurs
+** Ukrainian glosses
+
+* Sense s-1169300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3e7cf729733f5643725121b17f45b40a44bd5fc477ffd542d96178accb791726
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1169300-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) сниженная цена
+*** en-s-1169300-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (бирж.) цена перед закрытием биржи
+** Ukrainian glosses
+
+* Sense s-1169300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d1060ea13348ff224e9ce3f0ab16da051a92986f9752f577d8b948ac5ad25aad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1169300-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: presupuesto de cierre (traducción dudosa)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1169300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1169300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ひけね

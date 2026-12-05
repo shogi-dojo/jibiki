@@ -1,0 +1,156 @@
+#+TITLE: お会式
+#+JMDICT_ID: 2645610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おえしき
+#+ROMAJI: oeshiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2645610-001
+:PROPERTIES:
+:TEXT: お会式
+:END:
+** Written form wf-2645610-002
+:PROPERTIES:
+:TEXT: 御会式
+:END:
+** Reading rd-2645610-001
+:PROPERTIES:
+:TEXT: おえしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2645610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3de81b628c213dd870f8e1c3c9f70d6baf17d00ca4cf053e7e76bdc14b2d1f48
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 会式・2
+** English glosses
+- memorial service for Nichiren (13th day of the 10th month; in Nichiren Buddhism)
+** Ukrainian glosses
+*** uk-s-2645610-001-001
+:PROPERTIES:
+:END:
+- text :: поминальна служба на честь Нічірена
+** Learner notes
+*** note-s-2645610-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва обряду в буддійській традиції Нічірена. Традиційна дата — 13-й день десятого місяця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2645610-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日はお会式です。
+- READING :: きょうはおえしきです。
+- UK :: Сьогодні відбувається поминальна служба на честь Нічірена.
+- FOCUS :: お会式
+*** ex-2645610-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近所のお寺のお会式に家族で出かけた。
+- READING :: きんじょのおてらのおえしきにかぞくででかけた。
+- UK :: Ми всією родиною пішли до сусіднього храму на поминальну службу на честь Нічірена.
+- FOCUS :: お会式
+*** ex-2645610-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: お会式の夜、寺に向かう人たちが通る道には、明かりがともっていた。
+- READING :: おえしきのよる、てらにむかうひとたちがとおるみちには、あかりがともっていた。
+- UK :: Увечері, коли відбувалася поминальна служба на честь Нічірена, уздовж дороги до храму горіли вогні.
+- FOCUS :: お会式
+
+* Sense s-2645610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0d76d5e3e58f6dc696bbcbfa89e93511539b94c813c7f3b19e9bed916ce883f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2645610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedenkfest (insbes. zum Gedächtnis des Todestages Nichirens)
+** Ukrainian glosses
+
+* Sense s-2645610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3c211b0af646413bdec182699bf23c91b6e030c69c832d379570f68ff3f84215
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2645610-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (буд.) служба в день кончины Нитирэн'а (13 октября)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2645610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2645610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: おえしき
+** Accent accent-rd-2645610-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2645610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: おえしき

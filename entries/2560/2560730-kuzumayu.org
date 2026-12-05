@@ -1,0 +1,152 @@
+#+TITLE: 屑繭
+#+JMDICT_ID: 2560730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くずまゆ
+#+ROMAJI: kuzumayu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2560730-001
+:PROPERTIES:
+:TEXT: 屑繭
+:END:
+** Reading rd-2560730-001
+:PROPERTIES:
+:TEXT: くずまゆ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2560730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c113bb1359ba2767b2f8edbf847e74b98c6c2ffbe7b7575b7e79a534580285d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- waste cocoon (silk)
+- bad cocoon
+- damaged cocoon
+** Ukrainian glosses
+*** uk-s-2560730-001-001
+:PROPERTIES:
+:END:
+- text :: бракований кокон шовкопряда; пошкоджений кокон шовкопряда
+** Learner notes
+*** note-s-2560730-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін шовківництва. Такі кокони відсортовують, бо з них важко змотати рівну неперервну нитку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2560730-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 屑繭を取り除いた。
+- READING :: くずまゆをとりのぞいた。
+- UK :: Ми відібрали браковані кокони.
+- FOCUS :: 屑繭
+*** ex-2560730-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 穴の開いた繭は屑繭として別の箱に入れた。
+- READING :: あなのあいたまゆはくずまゆとしてべつのはこにいれた。
+- UK :: Кокони з дірочками поклали в окрему коробку для браку.
+- FOCUS :: 屑繭
+*** ex-2560730-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この工房では、糸を繰り取るのに向かない屑繭も、綿のようにほぐして再利用している。
+- READING :: このこうぼうでは、いとをくりとるのにむかないくずまゆも、わたのようにほぐしてさいりようしている。
+- UK :: У цій майстерні використовують і браковані кокони, з яких важко змотати нитку. Їх розпушують, доки волокно не стане схожим на вату.
+- FOCUS :: 屑繭
+
+* Sense s-2560730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9bdeba1ea14a70b2940c46e73aa30a49b8927c97a1e241ebe4a8b2f4fc182bc3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2560730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: minderwertiger Seidenkokon
+** Ukrainian glosses
+
+* Sense s-2560730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e99568a1fb37be243864c28f2be28e567e0227a9efa82bdfd7fc8f1a2ad89bcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2560730-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: повреждённый кокон (шелковичного червя)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2560730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2560730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くずまゆ
+** Accent accent-rd-2560730-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2560730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くずまゆ

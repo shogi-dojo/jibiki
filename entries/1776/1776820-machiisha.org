@@ -1,0 +1,202 @@
+#+TITLE: 町医者
+#+JMDICT_ID: 1776820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まちいしゃ
+#+ROMAJI: machiisha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1776820-001
+:PROPERTIES:
+:TEXT: 町医者
+:END:
+** Reading rd-1776820-001
+:PROPERTIES:
+:TEXT: まちいしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1776820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83dc27891aba294dec4d1605b32ddcd94237f16adf255b2691269fd66859a8c2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- physician in private practice
+** Ukrainian glosses
+*** uk-s-1776820-001-001
+:PROPERTIES:
+:END:
+- text :: лікар із приватною практикою
+** Learner notes
+*** note-s-1776820-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто так по-сусідському називають лікаря, який приймає в невеликій місцевій клініці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1776820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 父は町医者だ。
+- READING :: ちちはまちいしゃだ。
+- UK :: Мій батько має приватну лікарську практику.
+- FOCUS :: 町医者
+*** ex-1776820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 咳が続いたので、近所の町医者に診てもらった。
+- READING :: せきがつづいたので、きんじょのまちいしゃにみてもらった。
+- UK :: Кашель довго не минав, тож я звернулася до приватного лікаря по сусідству.
+- FOCUS :: 町医者
+*** ex-1776820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖父は町医者として小さな診療所を営み、通院できない患者の家にも足を運んでいた。
+- READING :: そふはまちいしゃとしてちいさなしんりょうじょをいとなみ、つういんできないかんじゃのいえにもあしをはこんでいた。
+- UK :: Дідусь тримав невелику приватну клініку й навідував удома пацієнтів, які не могли прийти на прийом.
+- FOCUS :: 町医者
+
+* Sense s-1776820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0790af7151d353c432ecad623fee4a7519b5d0ec97661e293b6e4ecf90e358d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- town doctor
+- doctor who served the townspeople (as opposed to the emperor, a daimyo, etc.)
+** Ukrainian glosses
+*** uk-s-1776820-002-001
+:PROPERTIES:
+:END:
+- text :: лікар містян
+** Learner notes
+*** note-s-1776820-002-001
+:PROPERTIES:
+:END:
+- UK :: В історичних текстах слово підкреслює, кого обслуговував лікар. Лікаря при дворі могли називати 御典医.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1776820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e7881d95f4185e2a26e88bf3493f9f0439eb82c93f44e92821454373b0e5aceb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1776820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niedergelassener Arzt
+*** en-s-1776820-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: praktischer Arzt
+** Ukrainian glosses
+
+* Sense s-1776820-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b8bc71f6b7efbbb3323d8c4b42bffe54bc2b287edd481bec44b0acf06c887bb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1776820-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arzt für die einfachen Leute (Edo-Zeit)
+** Ukrainian glosses
+
+* Sense s-1776820-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: a90ba02e35ec47351a7f3606b6ef6e72e38db98beac18b0ac3634d3388c55a4c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1776820-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) городской врач
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1776820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1776820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まちいしゃ
+** Accent accent-rd-1776820-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1776820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まちいしゃ

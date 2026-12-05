@@ -1,0 +1,134 @@
+#+TITLE: 売り玉
+#+JMDICT_ID: 1860680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うりぎょく
+#+ROMAJI: urigyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1860680-001
+:PROPERTIES:
+:TEXT: 売り玉
+:END:
+** Reading rd-1860680-001
+:PROPERTIES:
+:TEXT: うりぎょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1860680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6a8a2fe75bf2d1c5120e6b001600b92855ec0d51f5a15de08f544c7f621c2ffd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- short interest
+- short account
+** Ukrainian glosses
+*** uk-s-1860680-001-001
+:PROPERTIES:
+:END:
+- text :: коротка позиція; обсяг відкритих коротких позицій
+** Learner notes
+*** note-s-1860680-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржовий термін. У сполуці 売り玉を買い戻す ідеться про зворотну купівлю для закриття позиції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1860680-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 売り玉を減らした。
+- READING :: うりぎょくをへらした。
+- UK :: Я скоротив коротку позицію.
+- FOCUS :: 売り玉
+*** ex-1860680-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 株価が上がり始めたので、売り玉を買い戻した。
+- READING :: かぶかがあがりはじめたので、うりぎょくをかいもどした。
+- UK :: Ціна акцій почала зростати, тож я викупив їх, щоб закрити коротку позицію.
+- FOCUS :: 売り玉
+*** ex-1860680-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 決算発表の直後に株価が急に上がったため、損失が広がる前に売り玉の一部を買い戻した。
+- READING :: けっさんはっぴょうのちょくごにかぶかがきゅうにあがったため、そんしつがひろがるまえにうりぎょくのいちぶをかいもどした。
+- UK :: Одразу після публікації фінансових результатів акції різко подорожчали, тож я викупив частину акцій, щоб скоротити коротку позицію, поки збитки не зросли.
+- FOCUS :: 売り玉
+
+* Sense s-1860680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c28dee70d8ff52f54a683bfd0b666df87709f2b21743367731ea7002fd80613b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1860680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aktie aus einem Leerverkauf
+** Ukrainian glosses
+
+* Sense s-1860680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a92b3af3f9a511c1a28b84f3caba7e4aab988572aa0c616995d4d68814348f93
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1860680-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: проценты по краткосрочным займам; доход от краткосрочной сделки
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1860680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1860680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: うりぎょく

@@ -1,0 +1,153 @@
+#+TITLE: ランセット
+#+JMDICT_ID: 2075220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ランセット
+#+ROMAJI: ransetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2075220-001
+:PROPERTIES:
+:TEXT: ランセット
+:NO_KANJI: false
+:END:
+
+* Sense s-2075220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7b45287b4ba8ec88f02e268466a611ef3cc5e4ee9d0b84cc6c9a8d4968bfc574
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2075220-001-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- lancet
+** Ukrainian glosses
+*** uk-s-2075220-001-001
+:PROPERTIES:
+:END:
+- text :: ланцет
+** Learner notes
+*** note-s-2075220-001-001
+:PROPERTIES:
+:END:
+- UK :: У сучасній медичній практиці часто йдеться про одноразовий інструмент для проколу шкіри під час забору краплі крові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2075220-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 新しいランセットを用意した。
+- READING :: あたらしいらんせっとをよういした。
+- UK :: Я підготував новий ланцет.
+- FOCUS :: ランセット
+*** ex-2075220-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 看護師はランセットで指先から血を採った。
+- READING :: かんごしはらんせっとでゆびさきからちをとった。
+- UK :: Медсестра взяла кров із кінчика пальця за допомогою ланцета.
+- FOCUS :: ランセット
+*** ex-2075220-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 検査が終わると、看護師は使い終えたランセットを専用の容器に入れた。
+- READING :: けんさがおわると、かんごしはつかいおえたらんせっとをせんようのようきにいれた。
+- UK :: Після аналізу медсестра поклала використаний ланцет у спеціальний контейнер.
+- FOCUS :: ランセット
+
+* Sense s-2075220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8c2bfe3d5154bb10928051bfdb08f7d57d9d2bf46d7b78b6a718fe8089ea58d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2075220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lanzette (kleines zweischneidiges Operationsmmesser)
+** Ukrainian glosses
+
+* Sense s-2075220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c9b4557f62578892636c76eb408a2c00917ea78718ba5598c87f6c3611965a62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2075220-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szike
+** Ukrainian glosses
+
+* Sense s-2075220-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2856e827a202007f832020ad9aa39d01c6f2115a2743cba99926fa832a8d7200
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2075220-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) lancet) ланцет
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2075220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2075220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ランセット

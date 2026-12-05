@@ -1,0 +1,175 @@
+#+TITLE: 海霧
+#+JMDICT_ID: 1773200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいむ
+#+ROMAJI: kaimu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1773200-001
+:PROPERTIES:
+:TEXT: 海霧
+:END:
+** Reading rd-1773200-001
+:PROPERTIES:
+:TEXT: かいむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1773200-002
+:PROPERTIES:
+:TEXT: うみぎり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1773200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 97426d27bacd67c72d6a5e418c89831fb58fd7bac7794f6594cafc7774df4885
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sea fog
+** Ukrainian glosses
+*** uk-s-1773200-001-001
+:PROPERTIES:
+:END:
+- text :: морський туман
+** Learner notes
+*** note-s-1773200-001-001
+:PROPERTIES:
+:END:
+- UK :: З читанням かいむ слово вживають у метеозведеннях. Типові сполуки 海霧が発生する й 海霧が晴れる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1773200-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 海霧が出た。
+- READING :: かいむがでた。
+- UK :: З'явився морський туман.
+- FOCUS :: 海霧
+*** ex-1773200-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今朝は海霧で向こう岸が見えない。
+- READING :: けさはかいむでむこうぎしがみえない。
+- UK :: Сьогодні вранці через морський туман не видно протилежного берега.
+- FOCUS :: 海霧
+*** ex-1773200-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 沖で発生した海霧が港まで流れ込んだため、フェリーの出港が遅れた。
+- READING :: おきではっせいしたかいむがみなとまでながれこんだため、ふぇりーのしゅっこうがおくれた。
+- UK :: Морський туман, що утворився у відкритому морі, дійшов до гавані, тож пором вийшов із запізненням.
+- FOCUS :: 海霧
+
+* Sense s-1773200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0af69e996d4fd0de6bd557150a3dd932d4022f2e2dd040786154106871ba0611
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1773200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seenebel
+** Ukrainian glosses
+
+* Sense s-1773200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 06978afb0ff6e0f026b2dc5ad8c09a5fc78853ee5cbc0ecf695deb5476d24d1c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1773200-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: туман на море, морской туман
+** Ukrainian glosses
+
+* Sense s-1773200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 742815651288218e18c95888f3b1523a9ff270aff13063014fb122e9fd4f129f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1773200-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bruma marina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1773200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1773200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: かいむ
+** Accent accent-rd-1773200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1773200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: うみぎり

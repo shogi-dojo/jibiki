@@ -1,0 +1,154 @@
+#+TITLE: 綸子
+#+JMDICT_ID: 1738630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんず
+#+ROMAJI: rinzu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1738630-001
+:PROPERTIES:
+:TEXT: 綸子
+:END:
+** Written form wf-1738630-002
+:PROPERTIES:
+:TEXT: 綾子
+:END:
+** Reading rd-1738630-001
+:PROPERTIES:
+:TEXT: りんず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1738630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee08f8cfada8b9f652fea00c1c5fbf3452ab0b7a1b5d524a85e0561edd6c1e96
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- figured satin
+** Ukrainian glosses
+*** uk-s-1738630-001-001
+:PROPERTIES:
+:END:
+- text :: візерунчастий шовковий атлас; шовковий атлас із тканим візерунком
+** Learner notes
+*** note-s-1738630-001-001
+:PROPERTIES:
+:END:
+- UK :: Візерунок утворюється завдяки переплетенню ниток і по-різному відбиває світло. Тканину використовують для кімоно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1738630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは綸子の着物です。
+- READING :: これはりんずのきものです。
+- UK :: Це кімоно з візерунчастого шовкового атласу.
+- FOCUS :: 綸子
+*** ex-1738630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母から綸子の着物を譲ってもらった。
+- READING :: そぼからりんずのきものをゆずってもらった。
+- UK :: Бабуся передала мені своє кімоно з візерунчастого шовкового атласу.
+- FOCUS :: 綸子
+*** ex-1738630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 綸子の着物を窓辺に広げると、光の当たり方によって織り模様の見え方が変わった。
+- READING :: りんずのきものをまどべにひろげると、ひかりのあたりかたによっておりもようのみえかたがかわった。
+- UK :: Коли я розгорнула біля вікна кімоно з шовкового атласу, тканий візерунок виглядав по-різному залежно від того, як падало світло.
+- FOCUS :: 綸子
+
+* Sense s-1738630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b59afa973ab691b8bb3e61d834caf86303f78d37d0f384eac366e9be77eaa29a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1738630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemusterter Satin
+** Ukrainian glosses
+
+* Sense s-1738630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0f9d3122042053df1ef1a1f1426b0c8b7035101c382301cb38a82fc8c839b20c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1738630-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: узорчатый шёлк
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1738630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1738630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: りんず
+** Accent accent-rd-1738630-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1738630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: りんず

@@ -1,0 +1,160 @@
+#+TITLE: 置碁
+#+JMDICT_ID: 2060500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おきご
+#+ROMAJI: okigo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2060500-001
+:PROPERTIES:
+:TEXT: 置碁
+:END:
+** Written form wf-2060500-002
+:PROPERTIES:
+:TEXT: 置き碁
+:END:
+** Reading rd-2060500-001
+:PROPERTIES:
+:TEXT: おきご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2060500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9e0384a65644783530a27d7ebb0f4e7fdd7ff332627251e08ccc95070719120
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- go
+*** Cross-references
+- 置き石・3
+** English glosses
+- handicap go
+- game of go played with a handicap
+** Ukrainian glosses
+*** uk-s-2060500-001-001
+:PROPERTIES:
+:END:
+- text :: партія в ґо з форою; гра в ґо з форою
+** Learner notes
+*** note-s-2060500-001-001
+:PROPERTIES:
+:END:
+- UK :: Слабший гравець грає чорними й зазвичай ще до першого ходу білих виставляє на дошці кілька каменів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2060500-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日は置碁を打つ。
+- READING :: きょうはおきごをうつ。
+- UK :: Сьогодні зіграємо партію в ґо з форою.
+- FOCUS :: 置碁
+*** ex-2060500-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 囲碁を始めたばかりなので、先生とは置碁で打っている。
+- READING :: いごをはじめたばかりなので、せんせいとはおきごでうっている。
+- UK :: Я тільки почав грати в ґо, тому з учителем граю з форою.
+- FOCUS :: 置碁
+*** ex-2060500-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 最初は置碁で五つの石を置かせてもらっていたが、今では三つでも勝てることがある。
+- READING :: さいしょはおきごでいつつのいしをおかせてもらっていたが、いまではみっつでもかてることがある。
+- UK :: Спочатку в партіях із форою мені дозволяли виставляти п'ять каменів, а тепер я іноді виграю навіть із трьома.
+- FOCUS :: 置碁
+
+* Sense s-2060500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 16e9a1ed7ca81a252204517bae94fa4f87617593e9ed1f219714c5fbdabe8f00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060500-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {go-jargon} partijtje go met handicap
+** Ukrainian glosses
+
+* Sense s-2060500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9799539affa076fdb55d7ff904aff817d9697a286423761d5974ea037f818645
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060500-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Go-Spiel zweier ungleicher Partner, bei dem der Schwächere schon vorher Steine setzen darf
+** Ukrainian glosses
+
+* Sense s-2060500-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8cc93e8058eea3f2754ea50e3beded328e7d384df77f80669ebcce056d8e10b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060500-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: гандикап в игре го
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2060500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2060500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おきご

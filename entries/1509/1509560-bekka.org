@@ -1,0 +1,159 @@
+#+TITLE: 別科
+#+JMDICT_ID: 1509560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: べっか
+#+ROMAJI: bekka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1509560-001
+:PROPERTIES:
+:TEXT: 別科
+:END:
+** Reading rd-1509560-001
+:PROPERTIES:
+:TEXT: べっか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1509560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7d0786aa853345ea1ac5dfaa31c15c841b5419007ffd37925b50d6d6f7f92156
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- special course
+- another course
+** Ukrainian glosses
+*** uk-s-1509560-001-001
+:PROPERTIES:
+:END:
+- text :: окрема навчальна програма; спеціальний курс
+** Learner notes
+*** note-s-1509560-001-001
+:PROPERTIES:
+:END:
+- UK :: Такі програми при закладах освіти часто розраховані на певну групу слухачів, як-от іноземні студенти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1509560-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 別科で日本語を学んでいる。
+- READING :: べっかでにほんごをまなんでいる。
+- UK :: Я вивчаю японську на спеціальному курсі.
+- FOCUS :: 別科
+*** ex-1509560-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この大学には留学生向けの別科がある。
+- READING :: このだいがくにはりゅうがくせいむけのべっかがある。
+- UK :: У цьому університеті є окрема програма для іноземних студентів.
+- FOCUS :: 別科
+*** ex-1509560-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 大学院に進む前に、留学生向けの別科で一年間、日本語で論文を読む練習をした。
+- READING :: だいがくいんにすすむまえに、りゅうがくせいむけのべっかでいちねんかん、にほんごでろんぶんをよむれんしゅうをした。
+- UK :: Перед вступом до магістратури я цілий рік учився читати наукові статті японською на окремій програмі для іноземних студентів.
+- FOCUS :: 別科
+
+* Sense s-1509560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f784f4307c09d1a9efd70e0c2f21a8a92d6af3a5fca55c5f8317f9ad362e69c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1509560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sonderkursus
+*** en-s-1509560-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spezialkurs
+** Ukrainian glosses
+
+* Sense s-1509560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 207bbc0fc9a23c626ed5f6f2b127b96c626a185301fa8e963f31912cee5141b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1509560-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: специальный курс (науки)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1509560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1509560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: べっか
+** Accent accent-rd-1509560-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1509560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: べっか

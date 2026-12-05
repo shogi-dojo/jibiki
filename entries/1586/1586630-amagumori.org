@@ -1,0 +1,172 @@
+#+TITLE: 雨曇
+#+JMDICT_ID: 1586630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまぐもり
+#+ROMAJI: amagumori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1586630-001
+:PROPERTIES:
+:TEXT: 雨曇
+:END:
+** Written form wf-1586630-002
+:PROPERTIES:
+:TEXT: 雨曇り
+:END:
+** Reading rd-1586630-001
+:PROPERTIES:
+:TEXT: あまぐもり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1586630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c69c6dca3ffd016c66d5387a126482ea10fa79e3fe651b38e439f279edd438b5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- overcast weather
+** Ukrainian glosses
+*** uk-s-1586630-001-001
+:PROPERTIES:
+:END:
+- text :: похмура погода; хмарне небо
+** Learner notes
+*** note-s-1586630-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово часто передає враження, що невдовзі може піти дощ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1586630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日は雨曇だ。
+- READING :: きょうはあまぐもりだ。
+- UK :: Сьогодні похмуро.
+- FOCUS :: 雨曇
+*** ex-1586630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨曇の空を見て、傘を持って出た。
+- READING :: あまぐもりのそらをみて、かさをもってでた。
+- UK :: Я глянув на похмуре небо й узяв із собою парасольку.
+- FOCUS :: 雨曇
+*** ex-1586630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 朝から雨曇だったので洗濯物を部屋に干したが、夕方まで雨は降らなかった。
+- READING :: あさからあまぐもりだったのでせんたくものをへやにほしたが、ゆうがたまであめはふらなかった。
+- UK :: Зранку було похмуро, тож я розвісив білизну в кімнаті, але до вечора дощ так і не пішов.
+- FOCUS :: 雨曇
+
+* Sense s-1586630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ec9034100c6438db2c61c907c5e2a6fd1fbdfc45409d871a50fc26fd9d55509
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1586630-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regenbewolking
+** Ukrainian glosses
+
+* Sense s-1586630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3e04c9b621dbaf6afbb133fca4c9b823554645ee060be9db38b6a1c73be9d58d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1586630-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regnerische Bewölkung
+** Ukrainian glosses
+
+* Sense s-1586630-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ee01e6e3c519ec2de93152c4075d1886b1813a4acbcb529578939b675a89bb30
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1586630-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пасмурная погода; пасмурное небо; облачность
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1586630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1586630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: あまぐもり
+** Accent accent-rd-1586630-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1586630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: あまぐもり

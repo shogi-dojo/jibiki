@@ -1,0 +1,155 @@
+#+TITLE: 座付き
+#+JMDICT_ID: 1842690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざつき
+#+ROMAJI: zatsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1842690-001
+:PROPERTIES:
+:TEXT: 座付き
+:END:
+** Written form wf-1842690-002
+:PROPERTIES:
+:TEXT: 座付
+:END:
+** Reading rd-1842690-001
+:PROPERTIES:
+:TEXT: ざつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1842690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d59c99d9be221c91fb60453c09f09ee4516f74b6ee64e5196017e034e3c6a7ff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- working in the theater (theatre)
+- attached to a particular theater
+** Ukrainian glosses
+*** uk-s-1842690-001-001
+:PROPERTIES:
+:END:
+- text :: закріплений за театром або трупою; штатний у театрі
+** Learner notes
+*** note-s-1842690-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай стоїть перед назвою професії, як у 座付き作家. Вказує на сталу співпрацю з певним колективом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1842690-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 彼女は座付きの作家だ。
+- READING :: かのじょはざつきのさっかだ。
+- UK :: Вона пише п'єси для трупи, у якій працює.
+- FOCUS :: 座付き
+*** ex-1842690-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新作の台本は座付きの作家が書いた。
+- READING :: しんさくのだいほんはざつきのさっかがかいた。
+- UK :: Сценарій нової вистави написав штатний драматург трупи.
+- FOCUS :: 座付き
+*** ex-1842690-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 座付きの作家は稽古を見ながら、役者の持ち味が生きるようにせりふを書き直した。
+- READING :: ざつきのさっかはけいこをみながら、やくしゃのもちあじがいきるようにせりふをかきなおした。
+- UK :: Дивлячись репетицію, штатний драматург переписував репліки так, щоб актори могли краще виявити свої сильні сторони.
+- FOCUS :: 座付き
+
+* Sense s-1842690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0644a4dd63c02f4484ecfbc186e193acce50c3f142816184ff4031716ce5d827
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1842690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: festes Engagement bei einer Theatergruppe
+** Ukrainian glosses
+
+* Sense s-1842690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e19b0eeb8e5e18945ba693be602a37a15c6510ed96fed304f22ab1c93241276b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1842690-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～の} работающий в (таком-то) театре; из (такой-то) труппы
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1842690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1842690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ざつき
+** Accent accent-rd-1842690-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1842690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ざつき

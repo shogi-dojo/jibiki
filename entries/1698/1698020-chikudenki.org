@@ -1,0 +1,154 @@
+#+TITLE: 蓄電器
+#+JMDICT_ID: 1698020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちくでんき
+#+ROMAJI: chikudenki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1698020-001
+:PROPERTIES:
+:TEXT: 蓄電器
+:END:
+** Reading rd-1698020-001
+:PROPERTIES:
+:TEXT: ちくでんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1698020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3ad4084242a13e6ee6bb43074280295b9a4cadfbefbdd7e5ef8739c1cb6a2dd1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- コンデンサー
+** English glosses
+- capacitor
+- condenser
+** Ukrainian glosses
+*** uk-s-1698020-001-001
+:PROPERTIES:
+:END:
+- text :: електричний конденсатор
+** Learner notes
+*** note-s-1698020-001-001
+:PROPERTIES:
+:END:
+- UK :: Цю назву можна зустріти в давніших технічних текстах. У сучасній електроніці звичайна назва コンデンサー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1698020-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 蓄電器を交換した。
+- READING :: ちくでんきをこうかんした。
+- UK :: Я замінив конденсатор.
+- FOCUS :: 蓄電器
+*** ex-1698020-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古いラジオの説明書に蓄電器の図があった。
+- READING :: ふるいらじおのせつめいしょにちくでんきのずがあった。
+- UK :: В інструкції до старого радіоприймача був малюнок конденсатора.
+- FOCUS :: 蓄電器
+*** ex-1698020-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖父の工作ノートに蓄電器と書いてあったので、当時の回路図を見ながらどの部品か確かめた。
+- READING :: そふのこうさくのーとにちくでんきとかいてあったので、とうじのかいろずをみながらどのぶひんかたしかめた。
+- UK :: У дідусевому зошиті з нотатками про саморобні прилади я побачив слово «конденсатор» і за тодішньою схемою з'ясував, про яку деталь ішлося.
+- FOCUS :: 蓄電器
+
+* Sense s-1698020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: afc58a12ebc26cd660e6d0b7fe4112a0e4172b10f74e60421185c14af081f8df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1698020-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} condensator
+** Ukrainian glosses
+
+* Sense s-1698020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6975a6c3f9d824122195110986c8db55d933ce06a9d9fb6370cb68766d4ed057
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1698020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kondensator
+** Ukrainian glosses
+
+* Sense s-1698020-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7dfadbe322ad230c9efb3e83bbd89dc1b3401ee97eac0ee7c4e992c383fe9191
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1698020-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) конденсатор
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1698020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1698020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ちくでんき

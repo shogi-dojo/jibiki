@@ -1,0 +1,183 @@
+#+TITLE: 混声
+#+JMDICT_ID: 1290440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こんせい
+#+ROMAJI: konsei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1290440-001
+:PROPERTIES:
+:TEXT: 混声
+:END:
+*** Priorities
+- news2
+- nf35
+** Reading rd-1290440-001
+:PROPERTIES:
+:TEXT: こんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf35
+
+* Sense s-1290440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 396593d66c60c1313e6b0c37f512bab66b8f6d8a051f3863c27f9c7712a6255e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mixed voices
+** Ukrainian glosses
+*** uk-s-1290440-001-001
+:PROPERTIES:
+:END:
+- text :: мішані голоси
+** Learner notes
+*** note-s-1290440-001-001
+:PROPERTIES:
+:END:
+- UK :: У хоровій музиці 混声合唱 означає спів мішаного складу, зазвичай із жіночими й чоловічими партіями.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1290440-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 混声合唱を聴いた。
+- READING :: こんせいがっしょうをきいた。
+- UK :: Я послухав спів мішаного хору.
+- FOCUS :: 混声
+*** ex-1290440-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この曲には、混声三部の楽譜もある。
+- READING :: このきょくには、こんせいさんぶのがくふもある。
+- UK :: Для цієї пісні є також ноти для мішаного хору на три голоси.
+- FOCUS :: 混声
+*** ex-1290440-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 混声合唱の練習では、ほかのパートの音を聴きながら、自分の声の大きさを調整した。
+- READING :: こんせいがっしょうのれんしゅうでは、ほかのぱーとのおとをききながら、じぶんのこえのおおきさをちょうせいした。
+- UK :: На репетиції мішаного хору я прислухався до інших партій і відповідно регулював гучність свого голосу.
+- FOCUS :: 混声
+
+* Sense s-1290440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ae4101fdfe1d454afc3666acb357eb4fdf83fa2d8b30c06f22cd426086da5ec7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290440-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {muz.} gemengde stemmen
+** Ukrainian glosses
+
+* Sense s-1290440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c85ca7fd77852ab285af8c085589aa7eda2ddbadfdffa1320632bd3bd373726f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290440-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemischte Stimmen
+*** en-s-1290440-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mehrstimmigkeit
+** Ukrainian glosses
+
+* Sense s-1290440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9acf0fb7f9534c9800beda7dfb4cb556383a9f60d7c4340c7ce420c89f676f4f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290440-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemischter Chor
+** Ukrainian glosses
+
+* Sense s-1290440-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: a87982ebbccae83bd7c1facfb9d96358237dfc1bf61f21ef5276cded936097ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290440-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (муз.) смешанные голоса
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1290440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1290440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こんせい

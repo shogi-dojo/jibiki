@@ -1,0 +1,175 @@
+#+TITLE: 有り無し
+#+JMDICT_ID: 1541615
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ありなし
+#+ROMAJI: arinashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1541615-001
+:PROPERTIES:
+:TEXT: 有り無し
+:END:
+** Reading rd-1541615-001
+:PROPERTIES:
+:TEXT: ありなし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1541615-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6fd5418797d63fd5febf7d267ca5f0590938413d01dc5e0d63dd060f848f3c08
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- existence or nonexistence
+- presence or absence
+** Ukrainian glosses
+*** uk-s-1541615-001-001
+:PROPERTIES:
+:END:
+- text :: наявність чи відсутність
+** Learner notes
+*** note-s-1541615-001-001
+:PROPERTIES:
+:END:
+- UK :: У повсякденному мовленні вживається зі словами 確認する та 聞く. У формулярах частіше трапляється 有無.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1541615-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 在庫の有り無しを聞いた。
+- READING :: ざいこのありなしをきいた。
+- UK :: Я запитав, чи є товар у наявності.
+- FOCUS :: 有り無し
+*** ex-1541615-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 申し込む前に、空きの有り無しを電話で確認した。
+- READING :: もうしこむまえに、あきのありなしをでんわでかくにんした。
+- UK :: Перш ніж подати заявку, я зателефонував і уточнив, чи є вільні місця.
+- FOCUS :: 有り無し
+*** ex-1541615-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 引っ越し先を決める前に、駐車場の有り無しや駅までの距離を調べておいた。
+- READING :: ひっこしさきをきめるまえに、ちゅうしゃじょうのありなしやえきまでのきょりをしらべておいた。
+- UK :: Перш ніж вибрати, куди переїхати, я перевірив, чи є стоянка і як далеко до станції.
+- FOCUS :: 有り無し
+
+* Sense s-1541615-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a5153e8de63104edf261e0bf24efd9aaae826b9a2d24f1cfdff2aad90a38e1e0
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- consent or refusal
+- yes or no
+** Ukrainian glosses
+*** uk-s-1541615-002-001
+:PROPERTIES:
+:END:
+- text :: згода чи відмова; так чи ні
+** Learner notes
+*** note-s-1541615-002-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні йдеться про відповідь на пропозицію або прохання, коли потрібно визначитися між двома варіантами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1541615-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0c14fd79d4b5443ad7df32bd8fb13d994d73b8c07753a0999fcbef9776b27412
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1541615-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sachen, die es gibt und die es nicht gibt
+** Ukrainian glosses
+
+* Sense s-1541615-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8027de15d8ba1abe8abda1ce8465df1f46833f86fa57d97952da01cb0253d763
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1541615-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) うむ【有無】
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1541615-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1541615-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ありなし
+** Accent accent-rd-1541615-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1541615-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ありなし

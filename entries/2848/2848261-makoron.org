@@ -1,0 +1,221 @@
+#+TITLE: マコロン
+#+JMDICT_ID: 2848261
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マコロン
+#+ROMAJI: makoron
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2848261-001
+:PROPERTIES:
+:TEXT: マコロン
+:NO_KANJI: false
+:END:
+** Reading rd-2848261-002
+:PROPERTIES:
+:TEXT: まころん
+:NO_KANJI: false
+:END:
+
+* Sense s-2848261-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5436df939e4066ccac801a9fe54397d4a1244ecf247662cef8eab27f3495d79e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Language sources
+**** Language source ls-s-2848261-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: macaron
+** English glosses
+- Japanese peanut-based biscuit similar to an amaretti
+** Ukrainian glosses
+*** uk-s-2848261-001-001
+:PROPERTIES:
+:END:
+- text :: японське арахісове печиво
+** Learner notes
+*** note-s-2848261-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай це невеликі хрусткі кружальця, які подають до чаю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2848261-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: マコロンを食べた。
+- READING :: まころんをたべた。
+- UK :: Я з'їв арахісове печиво.
+- FOCUS :: マコロン
+*** ex-2848261-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お茶のお供に、落花生のマコロンを買った。
+- READING :: おちゃのおともに、らっかせいのまころんをかった。
+- UK :: До чаю я купила арахісове печиво.
+- FOCUS :: マコロン
+*** ex-2848261-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖母が出してくれたマコロンは、ひと口かじると落花生の香ばしさが口いっぱいに広がった。
+- READING :: そぼがだしてくれたまころんは、ひとくちかじるとらっかせいのこうばしさがくちいっぱいにひろがった。
+- UK :: Варто було відкусити шматочок печива, яким пригостила бабуся, як одразу відчувся насичений смак смаженого арахісу.
+- FOCUS :: マコロン
+
+* Sense s-2848261-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad90f401c7e0f16064f5fe62c95afa046dc99827fb684a5636eee75108614626
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Cross-references
+- マカロン
+** English glosses
+- macaron (meringue-based sandwich cookie)
+- French macaroon
+** Ukrainian glosses
+*** uk-s-2848261-002-001
+:PROPERTIES:
+:END:
+- text :: макарон
+** Learner notes
+*** note-s-2848261-002-001
+:PROPERTIES:
+:END:
+- UK :: У сучасній японській назву французького десерту частіше пишуть マカロン. Начинка часто буває з ганашу або крему.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2848261-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d4cf34bed2fb20268a2548b1de0ce29e62c603402d0a2d47123a806afc47fbb5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2848261-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Makrone (Mandelgebäck)
+** Ukrainian glosses
+
+* Sense s-2848261-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b95d260922aaa823e8e4e55f4604ceee11e380c657712c5420757fc680c53435
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2848261-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) macaroon) миндальное печенье
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2848261-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2848261-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: マコロン
+** Accent accent-rd-2848261-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2848261-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: マコロン
+** Accent accent-rd-2848261-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2848261-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まころん
+** Accent accent-rd-2848261-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2848261-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まころん

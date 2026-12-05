@@ -1,0 +1,187 @@
+#+TITLE: 緘する
+#+JMDICT_ID: 2087200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんする
+#+ROMAJI: kansuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2087200-001
+:PROPERTIES:
+:TEXT: 緘する
+:END:
+** Written form wf-2087200-002
+:PROPERTIES:
+:TEXT: 箝する
+:END:
+** Written form wf-2087200-003
+:PROPERTIES:
+:TEXT: 鉗する
+:END:
+** Reading rd-2087200-001
+:PROPERTIES:
+:TEXT: かんする
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2087200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 699c64a79ce045be6eef0998fe3703821cbfe3b0f43069c436d7e1013167a076
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-s
+- vt
+** English glosses
+- to seal
+- to shut
+- to close
+** Ukrainian glosses
+*** uk-s-2087200-001-001
+:PROPERTIES:
+:END:
+- text :: запечатувати; зачиняти; закривати
+** Learner notes
+*** note-s-2087200-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне дієслово. У вислові 口を緘する образом стулених уст передають рішення мовчати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2087200-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 封筒を緘した。
+- READING :: ふうとうをかんした。
+- UK :: Я запечатав конверт.
+- FOCUS :: 緘した
+*** ex-2087200-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 手紙を入れてから、封筒を緘した。
+- READING :: てがみをいれてから、ふうとうをかんした。
+- UK :: Я вклав листа й запечатав конверт.
+- FOCUS :: 緘した
+*** ex-2087200-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 書類が途中で抜き取られないように、係員は封筒を緘し、継ぎ目に印を押した。
+- READING :: しょるいがとちゅうでぬきとられないように、かかりいんはふうとうをかんし、つぎめにいんをおした。
+- UK :: Щоб документи не витягли дорогою, працівник запечатав конверт і поставив печатку на місці склеювання.
+- FOCUS :: 緘し
+
+* Sense s-2087200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f9d399cf22ae3981eeddf40c0811d9f47fb3d4a26bbaa4d949e7f8cfdc56fda5
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-s
+- vt
+** English glosses
+- to silence
+- to gag
+- to hush
+- to muzzle
+** Ukrainian glosses
+*** uk-s-2087200-002-001
+:PROPERTIES:
+:END:
+- text :: змушувати замовкнути; затуляти рота; позбавляти голосу
+** Learner notes
+*** note-s-2087200-002-001
+:PROPERTIES:
+:END:
+- UK :: Переносне книжне вживання, зокрема з 言論, коли йдеться про придушення публічних висловлювань.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2087200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e691be00f96adece9a792b9bd4379fd321ca90ad69952cf521c1cfb9a6959eba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2087200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: versiegeln
+*** en-s-2087200-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schließen
+*** en-s-2087200-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zumachen
+** Ukrainian glosses
+
+* Sense s-2087200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 168215bd0f68c327660a176c9ede1304aab2dc9f3aa5b0f9fe503762b0f378cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2087200-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: закрывать, замыкать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2087200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2087200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: かんする

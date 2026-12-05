@@ -1,0 +1,143 @@
+#+TITLE: 転貸借
+#+JMDICT_ID: 1953980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんたいしゃく
+#+ROMAJI: tentaishaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1953980-001
+:PROPERTIES:
+:TEXT: 転貸借
+:END:
+** Reading rd-1953980-001
+:PROPERTIES:
+:TEXT: てんたいしゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1953980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3cab310bb1920c1ac98dc8bb58eba9da439b6d593168c47d618c6e8bf8c2032c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- subletting and subleasing
+** Ukrainian glosses
+*** uk-s-1953980-001-001
+:PROPERTIES:
+:END:
+- text :: суборенда; передавання в суборенду
+** Learner notes
+*** note-s-1953980-001-001
+:PROPERTIES:
+:END:
+- UK :: Договірний термін. Первісний орендар надає третій особі в користування майно, яке сам орендує.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1953980-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 転貸借は禁止です。
+- READING :: てんたいしゃくはきんしです。
+- UK :: Суборенду заборонено.
+- FOCUS :: 転貸借
+*** ex-1953980-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 転貸借ができるか、契約書を確認した。
+- READING :: てんたいしゃくができるか、けいやくしょをかくにんした。
+- UK :: Я перевірив у договорі, чи можна передати майно в суборенду.
+- FOCUS :: 転貸借
+*** ex-1953980-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 事務所の一部を別の会社に貸すことになり、転貸借についてビルの所有者に相談した。
+- READING :: じむしょのいちぶをべつのかいしゃにかすことになり、てんたいしゃくについてびるのしょゆうしゃにそうだんした。
+- UK :: Ми вирішили здати частину офісу іншій компанії й обговорили суборенду з власником будівлі.
+- FOCUS :: 転貸借
+
+* Sense s-1953980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0565da30a572a2effa26bb1276ba550bd7ca47f7d1017ba963640c1c26338c2f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untervermietung
+*** en-s-1953980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untermiete
+** Ukrainian glosses
+
+* Sense s-1953980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8be8ae97124ecccc594bf1c883066308696d7fb04b4603b3ab9761ad1c4583ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: субаренда
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1953980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1953980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: てんたいしゃく

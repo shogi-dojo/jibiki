@@ -1,0 +1,173 @@
+#+TITLE: 春蚕
+#+JMDICT_ID: 1902690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はるご
+#+ROMAJI: harugo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1902690-001
+:PROPERTIES:
+:TEXT: 春蚕
+:END:
+** Reading rd-1902690-001
+:PROPERTIES:
+:TEXT: はるご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1902690-002
+:PROPERTIES:
+:TEXT: しゅんさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1902690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a38000c6801cd04861dfc19c78b32ddd055b15c100aad899e550f7fdee36accb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- spring breed of silkworm
+** Ukrainian glosses
+*** uk-s-1902690-001-001
+:PROPERTIES:
+:END:
+- text :: шовкопряд весняного вигодовування
+** Learner notes
+*** note-s-1902690-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін шовківництва. Відповідні назви для літнього й осіннього вигодовування — 夏蚕 і 秋蚕.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1902690-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 春蚕を育てる。
+- READING :: はるごをそだてる。
+- UK :: Навесні вирощують шовкопрядів.
+- FOCUS :: 春蚕
+*** ex-1902690-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は春蚕に桑の葉をやっていた。
+- READING :: そぼははるごにくわのはをやっていた。
+- UK :: Бабуся годувала весняних шовкопрядів листям шовковиці.
+- FOCUS :: 春蚕
+*** ex-1902690-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 春蚕を育てる時期になると、家族で分担して桑の葉を摘み、蚕室の温度もこまめに確かめた。
+- READING :: はるごをそだてるじきになると、かぞくでぶんたんしてくわのはをつみ、さんしつのおんどもこまめにたしかめた。
+- UK :: Коли наставала пора вирощувати весняних шовкопрядів, родина разом збирала листя шовковиці й регулярно перевіряла температуру в приміщенні для гусені.
+- FOCUS :: 春蚕
+
+* Sense s-1902690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebaa04b06ee56df88c49255f40251523b21f21cec7e50fe9887dfa6406e060ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1902690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: im Frühjahr gezogener Seidenwurm
+*** en-s-1902690-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seidenraupen-Frühjahrsbrut
+** Ukrainian glosses
+
+* Sense s-1902690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3c6d71e897e2b5afffc0723cb74afe13341d92343bed8ee3ceb45cb51eed87ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1902690-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: весенний шелкопряд; шелковичный червь, выведенный весной
+*** en-s-1902690-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: весеннее поколение шелковичных червей
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1902690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1902690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: はるご
+** Accent accent-rd-1902690-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1902690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: はるご

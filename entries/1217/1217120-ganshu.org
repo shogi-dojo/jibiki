@@ -1,0 +1,174 @@
+#+TITLE: 癌腫
+#+JMDICT_ID: 1217120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がんしゅ
+#+ROMAJI: ganshu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1217120-001
+:PROPERTIES:
+:TEXT: 癌腫
+:END:
+** Written form wf-1217120-002
+:PROPERTIES:
+:TEXT: がん腫
+:END:
+*** Information
+- sK
+** Reading rd-1217120-001
+:PROPERTIES:
+:TEXT: がんしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1217120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c28ed3dc351fd63bf885ac3eeea62821707a41f15fa247d42e24173dd6e78063
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- carcinoma
+** Ukrainian glosses
+*** uk-s-1217120-001-001
+:PROPERTIES:
+:END:
+- text :: карцинома; злоякісна пухлина епітелію
+** Learner notes
+*** note-s-1217120-001-001
+:PROPERTIES:
+:END:
+- UK :: Фаховий термін, що трапляється, зокрема, в патогістологічних висновках. У повсякденній мові частіше звучить ширше слово がん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1217120-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 癌腫が見つかった。
+- READING :: がんしゅがみつかった。
+- UK :: Виявили карциному.
+- FOCUS :: 癌腫
+*** ex-1217120-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検査の結果、癌腫だと分かった。
+- READING :: けんさのけっか、がんしゅだとわかった。
+- UK :: Обстеження показало, що це карцинома.
+- FOCUS :: 癌腫
+*** ex-1217120-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 医師は、採取した組織を顕微鏡で調べた結果、癌腫と診断したことを説明した。
+- READING :: いしは、さいしゅしたそしきをけんびきょうでしらべたけっか、がんしゅとしんだんしたことをせつめいした。
+- UK :: Лікар пояснив, що встановив діагноз карциноми після дослідження зразка тканини під мікроскопом.
+- FOCUS :: 癌腫
+
+* Sense s-1217120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8b94ec2d3be96348ded083eb5f325a555738596e00ab1b52ffa23c6acfbad4fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1217120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Karzinom
+** Ukrainian glosses
+
+* Sense s-1217120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 495d578a9d7f6b2afcf5ca49bd0836c539c02bc268e266c63737f74e15e39f7e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1217120-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: раковая (злокачественная) опухоль
+** Ukrainian glosses
+
+* Sense s-1217120-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0ddd92bc02a2f99976807838fa720a347bd49f0b376374a7b35d0cd05ed8b557
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1217120-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: carcinoma
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1217120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1217120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: がんしゅ
+** Accent accent-rd-1217120-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1217120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: がんしゅ

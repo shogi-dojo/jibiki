@@ -1,0 +1,186 @@
+#+TITLE: 唐音
+#+JMDICT_ID: 1446650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうおん
+#+ROMAJI: touon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1446650-001
+:PROPERTIES:
+:TEXT: 唐音
+:END:
+** Reading rd-1446650-001
+:PROPERTIES:
+:TEXT: とうおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1446650-002
+:PROPERTIES:
+:TEXT: とういん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1446650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3aec2b3aca13b7d57b22281a06dce4b9d1f5659bb0b193c3efc730da629daa83
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 呉音・ごおん
+- 漢音・かんおん
+- 唐・とう・1
+** English glosses
+- tō-on
+- Tang reading
+*** en-s-1446650-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: on reading of a kanji based on Song dynasty and later Chinese
+** Ukrainian glosses
+*** uk-s-1446650-001-001
+:PROPERTIES:
+:END:
+- text :: читання тоон; онне читання канджі, запозичене з китайської доби Сун і пізніших часів
+** Learner notes
+*** note-s-1446650-001-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється в окремих словах, пов'язаних із дзеном і торгівлею. Наприклад, у 椅子（いす） читання す для 子 належить до цього шару.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1446650-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この読みは唐音だ。
+- READING :: このよみはとうおんだ。
+- UK :: Це читання належить до тоон.
+- FOCUS :: 唐音
+*** ex-1446650-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢和辞典で、この字に唐音があるか調べた。
+- READING :: かんわじてんで、このじにとうおんがあるかしらべた。
+- UK :: Я зазирнула до словника канджі, щоб перевірити, чи має цей ієрогліф читання тоон.
+- FOCUS :: 唐音
+*** ex-1446650-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 授業では、禅に関わる言葉を例に、唐音がどのように日本へ伝わったのかを学んだ。
+- READING :: じゅぎょうでは、ぜんにかかわることばをれいに、とうおんがどのようににほんへつたわったのかをまなんだ。
+- UK :: На занятті ми на прикладі лексики дзену вивчали, як читання тоон потрапило до Японії.
+- FOCUS :: 唐音
+
+* Sense s-1446650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a93756efffb3e232442146824928898368c312a2da1613fffc61b0f8b309d36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tang-Lesung (eines Kanji; nach dem 12. Jhd.)
+*** en-s-1446650-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tang-Lesung (eines Kanji)
+** Ukrainian glosses
+
+* Sense s-1446650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 120ed7bdd401b60edda856554cf96bc9503cdaf8e27d2f22a86a89e2c817dc5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446650-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: тоин (исторически третье яп. чтение иероглифов, XIVXV вв.)
+*** en-s-1446650-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) とういん【唐音】
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1446650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1446650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: とうおん
+** Accent accent-rd-1446650-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1446650-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: とういん

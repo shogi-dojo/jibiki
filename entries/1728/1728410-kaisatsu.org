@@ -1,0 +1,134 @@
+#+TITLE: 開札
+#+JMDICT_ID: 1728410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいさつ
+#+ROMAJI: kaisatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1728410-001
+:PROPERTIES:
+:TEXT: 開札
+:END:
+** Reading rd-1728410-001
+:PROPERTIES:
+:TEXT: かいさつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1728410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7423c8948d2411277fcd220fe377a24c61d25f4170ed4a0203c56a8bb9d770d7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- opening or unsealing of bids
+** Ukrainian glosses
+*** uk-s-1728410-001-001
+:PROPERTIES:
+:END:
+- text :: розкриття тендерних пропозицій; розкривати тендерні пропозиції
+** Learner notes
+*** note-s-1728410-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційний термін закупівель. Його вживають і щодо електронних торгів, а дату й час процедури позначають сполукою 開札日時.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1728410-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 開札は明日です。
+- READING :: かいさつはあしたです。
+- UK :: Тендерні пропозиції розкриють завтра.
+- FOCUS :: 開札
+*** ex-1728410-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 担当者が開札の結果を知らせてくれた。
+- READING :: たんとうしゃがかいさつのけっかをしらせてくれた。
+- UK :: Відповідальна особа повідомила нам результати розкриття тендерних пропозицій.
+- FOCUS :: 開札
+*** ex-1728410-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 提出期限までに届いた入札書は、関係者の立ち会いのもとで開札された。
+- READING :: ていしゅつきげんまでにとどいたにゅうさつしょは、かんけいしゃのたちあいのもとでかいさつされた。
+- UK :: Тендерні пропозиції, що надійшли вчасно, розкрили в присутності зацікавлених сторін.
+- FOCUS :: 開札された
+
+* Sense s-1728410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 50f6eeb0bcaa94520494052739c59a44f7cd7bad149341c7cd5a56789caa61ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Öffnen und Auswertung der Schachtel od. der Umschläge mit Antworten auf eine Ausschreibung
+** Ukrainian glosses
+
+* Sense s-1728410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cd71144d842ce237334ea2c7a24ab549d36544490c41e2995b72d7aaca3889a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728410-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вскрытие конвертов (при конкурсе на подряд и т. п.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1728410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1728410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: かいさつ

@@ -30,6 +30,7 @@ require_relative '../lib/acp_client'
 require_relative '../lib/bccwj_batch'
 require_relative '../lib/dictionary_sources/jmdict'
 require_relative '../lib/authoring/batch_author'
+require_relative '../lib/authoring/ordered_pool'
 require_relative '../lib/authoring/set_names'
 
 ROOT = File.expand_path('..', __dir__)
@@ -213,21 +214,9 @@ end
 todo = batches.each_with_index.map { |rows, idx| [idx + 1, rows] }
 todo.reject! { |batch, _| state['done'].include?(batch) }
 todo.select! { |batch, _| batch <= options[:batches] } if options[:batches]
-slots = SizedQueue.new([options[:parallel], 1].max)
-workers = todo.to_h do |batch, rows|
-  [batch, Thread.new do
-    slots.push(true)
-    begin
-      author_batch.(batch, rows)
-    ensure
-      slots.pop
-    end
-  end]
-end
-
 # Commits stay in source order: each batch waits for its own call only.
-todo.each do |batch, rows|
-  failures = workers.fetch(batch).value
+author_job = ->(job) { author_batch.(*job) }
+Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do |(batch, rows), failures|
   unless failures.empty?
     abort "batch #{batch}: #{failures.size} word(s) still failing after retries " \
           "(#{failures.keys.join(', ')}); see #{work}/failures-#{format('%02d', batch)}.json, " \

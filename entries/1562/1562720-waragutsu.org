@@ -1,0 +1,170 @@
+#+TITLE: わら靴
+#+JMDICT_ID: 1562720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わらぐつ
+#+ROMAJI: waragutsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1562720-001
+:PROPERTIES:
+:TEXT: わら靴
+:END:
+** Written form wf-1562720-002
+:PROPERTIES:
+:TEXT: 藁沓
+:END:
+** Written form wf-1562720-003
+:PROPERTIES:
+:TEXT: 藁靴
+:END:
+** Written form wf-1562720-004
+:PROPERTIES:
+:TEXT: 藁履
+:END:
+** Written form wf-1562720-005
+:PROPERTIES:
+:TEXT: 藁ぐつ
+:END:
+** Written form wf-1562720-006
+:PROPERTIES:
+:TEXT: わら沓
+:END:
+** Reading rd-1562720-001
+:PROPERTIES:
+:TEXT: わらぐつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1562720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4d81a6fec480fd5b866b1d3c577245d26f69538f78295936c1404236b0a64475
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- straw boots
+** Ukrainian glosses
+*** uk-s-1562720-001-001
+:PROPERTIES:
+:END:
+- text :: солом'яні чоботи; плетені чоботи із соломи
+** Learner notes
+*** note-s-1562720-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційне взуття, яке носили взимку, зокрема в сніжних місцевостях.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1562720-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: わら靴を履いた。
+- READING :: わらぐつをはいた。
+- UK :: Я взув солом'яні чоботи.
+- FOCUS :: わら靴
+*** ex-1562720-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 資料館で昔のわら靴を見た。
+- READING :: しりょうかんでむかしのわらぐつをみた。
+- UK :: У краєзнавчому музеї я побачив старовинні солом'яні чоботи.
+- FOCUS :: わら靴
+*** ex-1562720-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 雪の多い地域では、冬が来る前に稲わらを編んで、家族が雪道で履くわら靴を作った。
+- READING :: ゆきのおおいちいきでは、ふゆがくるまえにいなわらをあんで、かぞくがゆきみちではくわらぐつをつくった。
+- UK :: У сніжних краях до зими плели з рисової соломи чоботи, щоб рідні могли ходити засніженими дорогами.
+- FOCUS :: わら靴
+
+* Sense s-1562720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8e0859108a229d16949b0e1ba308855776a231508ed5f72d31d7faaa6a96ec0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strohstiefel
+** Ukrainian glosses
+
+* Sense s-1562720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5ef9e01ac0d2d9a94a235e379df4cd812a6b0bcda2a7d2cca101d1f31a0da188
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562720-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: соломенные низенькие сапожки
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1562720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1562720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: わらぐつ
+** Accent accent-rd-1562720-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1562720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: わらぐつ

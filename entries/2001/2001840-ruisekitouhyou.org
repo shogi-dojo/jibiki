@@ -1,0 +1,133 @@
+#+TITLE: 累積投票
+#+JMDICT_ID: 2001840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: るいせきとうひょう
+#+ROMAJI: ruisekitouhyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2001840-001
+:PROPERTIES:
+:TEXT: 累積投票
+:END:
+** Reading rd-2001840-001
+:PROPERTIES:
+:TEXT: るいせきとうひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2001840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8e2e7dd4c32d4ed9e30086f6e7bcfba01a2fa1bd1d5e14aa00ecf2d576151aba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cumulative voting
+** Ukrainian glosses
+*** uk-s-2001840-001-001
+:PROPERTIES:
+:END:
+- text :: кумулятивне голосування
+** Learner notes
+*** note-s-2001840-001-001
+:PROPERTIES:
+:END:
+- UK :: Виборець може віддати кілька голосів одному кандидатові або розподілити їх між кандидатами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2001840-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 累積投票で選んだ。
+- READING :: るいせきとうひょうでえらんだ。
+- UK :: Обрали шляхом кумулятивного голосування.
+- FOCUS :: 累積投票
+*** ex-2001840-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 株主総会では、取締役を累積投票で選んだ。
+- READING :: かぶぬしそうかいでは、とりしまりやくをるいせきとうひょうでえらんだ。
+- UK :: На загальних зборах акціонерів членів ради директорів обрали кумулятивним голосуванням.
+- FOCUS :: 累積投票
+*** ex-2001840-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 累積投票では、一人の候補に票をまとめて入れられるため、持ち株の少ない株主も候補者の当選を後押しできる。
+- READING :: るいせきとうひょうでは、ひとりのこうほにひょうをまとめていれられるため、もちかぶのすくないかぶぬしもこうほしゃのとうせんをあとおしできる。
+- UK :: За кумулятивного голосування голоси можна віддати одному кандидатові, тож навіть власники невеликих пакетів акцій можуть посприяти його обранню.
+- FOCUS :: 累積投票
+
+* Sense s-2001840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b9beec6107503bbc5bee37e439e4088e755b1a4acd9a98ea8f66c3af5b04db15
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2001840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kumulative Wahl
+** Ukrainian glosses
+
+* Sense s-2001840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 701b1ec993ebe7def8c9f5189b4cfc3295d6d3926c74210ad8c89f1a7377a19c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2001840-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: кумулятивное голосование (система выборов члена правления акционерного общества, при которой каждый акционер имеет столько голосов, сколько выставлено кандидатов, и может отдать все голоса одному кандидату или распределить их по своему желанию)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2001840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2001840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: るいせきとうひょう

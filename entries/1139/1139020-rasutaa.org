@@ -1,0 +1,235 @@
+#+TITLE: ラスター
+#+JMDICT_ID: 1139020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ラスター
+#+ROMAJI: rasutaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1139020-001
+:PROPERTIES:
+:TEXT: ラスター
+:NO_KANJI: false
+:END:
+** Reading rd-1139020-002
+:PROPERTIES:
+:TEXT: ラスタ
+:NO_KANJI: false
+:END:
+
+* Sense s-1139020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d603c1919d908a25f0a0506ca2bb89a010ccdb86ae226d3bff6723d86d9449b5
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- raster (scanning pattern)
+** Ukrainian glosses
+*** uk-s-1139020-001-001
+:PROPERTIES:
+:END:
+- text :: растр розгортки; сітка рядків розгортки
+** Learner notes
+*** note-s-1139020-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних описах, зокрема кінескопів, ідеться про рядки, які послідовно проходить електронний промінь.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1139020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 346fb7095ca06bc19106a0a63165cbd67259558c77a0003d52e17960528157ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- raster (graphics)
+** Ukrainian glosses
+*** uk-s-1139020-002-001
+:PROPERTIES:
+:END:
+- text :: растр; растрове зображення
+** Learner notes
+*** note-s-1139020-002-001
+:PROPERTIES:
+:END:
+- UK :: У графіці та картографії протиставляється ベクター. Під час збільшення можуть стати помітними окремі пікселі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1139020-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 画像をラスターに変換した。
+- READING :: がぞうをらすたーにへんかんした。
+- UK :: Зображення перетворили на растрове.
+- FOCUS :: ラスター
+*** ex-1139020-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地図はラスターなので、拡大すると文字がぼやける。
+- READING :: このちずはらすたーなので、かくだいするともじがぼやける。
+- UK :: Ця карта растрова, тому зі збільшенням літери розмиваються.
+- FOCUS :: ラスター
+*** ex-1139020-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 図をラスターで書き出すときは、印刷しても細かい文字が読めるように解像度を高めに設定する。
+- READING :: ずをらすたーでかきだすときは、いんさつしてもこまかいもじがよめるようにかいぞうどをたかめにせっていする。
+- UK :: Експортуючи схему в растровому форматі, встановлюють вищу роздільну здатність, щоб дрібний текст можна було прочитати й після друку.
+- FOCUS :: ラスター
+
+* Sense s-1139020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c9955d0f582301f8e6f5b2d243a97ff9ee50cd334490dd630d5b048264fbafcc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1139020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glanz
+*** en-s-1139020-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glätte
+*** en-s-1139020-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Politur
+** Ukrainian glosses
+
+* Sense s-1139020-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 839cb1c60e2cae8cd620ffc518f6aee77ccdd238775d841e1961a5ba5853b536
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1139020-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glanzmittel
+** Ukrainian glosses
+
+* Sense s-1139020-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c03e14ef4da47ce21a93f276517fa8cd1608f5a7aa6015fcbedbb2cadb12d067
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1139020-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Poliertuch
+*** en-s-1139020-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Raster
+** Ukrainian glosses
+
+* Sense s-1139020-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 4a2862e08b68e963e3e8c0efec99b5e2e729ef7196e3b97858c1db5bcbebdaa8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1139020-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: névsor
+** Ukrainian glosses
+
+* Sense s-1139020-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 8c8b9f43924b81b8fa30c3e0f4c944e4ed979582ca4a5d6f85aa2384e3a8d4a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1139020-007-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) raster) телевизионная испытательная таблица
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1139020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1139020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ラスター

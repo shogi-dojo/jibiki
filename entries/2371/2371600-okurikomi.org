@@ -1,0 +1,117 @@
+#+TITLE: 送り込み
+#+JMDICT_ID: 2371600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おくりこみ
+#+ROMAJI: okurikomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2371600-001
+:PROPERTIES:
+:TEXT: 送り込み
+:END:
+** Reading rd-2371600-001
+:PROPERTIES:
+:TEXT: おくりこみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2371600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b4e726537ff1220daac780bd4f24182c0932d74d5e8668bf2bfead0394646a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- feed
+** Ukrainian glosses
+*** uk-s-2371600-001-001
+:PROPERTIES:
+:END:
+- text :: подавання
+** Learner notes
+*** note-s-2371600-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних описах конструкція ～の送り込み вказує, що саме подається, наприклад папір у принтер або дані в модуль обробки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2371600-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 紙の送り込みが止まった。
+- READING :: かみのおくりこみがとまった。
+- UK :: Папір перестав подаватися.
+- FOCUS :: 送り込み
+*** ex-2371600-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: プリンターが紙の送り込みを始めた。
+- READING :: ぷりんたーがかみのおくりこみをはじめた。
+- UK :: Принтер почав подавати папір.
+- FOCUS :: 送り込み
+*** ex-2371600-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 処理が追いつかなくなったため、解析プログラムへのデータの送り込みを一時停止した。
+- READING :: しょりがおいつかなくなったため、かいせきぷろぐらむへのでーたのおくりこみをいちじていしした。
+- UK :: Програма аналізу перестала встигати обробляти дані, тож їх подавання тимчасово призупинили.
+- FOCUS :: 送り込み
+
+* Sense s-2371600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc1943d92892eed8605dad8ab2c842b9828fb2f94fcd9eab76eaaedb9684fa98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2371600-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (тех.) подача, питание
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2371600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2371600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おくりこみ

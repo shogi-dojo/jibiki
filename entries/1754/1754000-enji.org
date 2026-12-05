@@ -1,0 +1,160 @@
+#+TITLE: 衍字
+#+JMDICT_ID: 1754000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんじ
+#+ROMAJI: enji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1754000-001
+:PROPERTIES:
+:TEXT: 衍字
+:END:
+** Reading rd-1754000-001
+:PROPERTIES:
+:TEXT: えんじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1754000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d335189660a92dd44de0fc4df3b721fe1c534efd0aed0ca6a409ef23a8f8d77b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- superfluous character
+- character added by mistake
+** Ukrainian glosses
+*** uk-s-1754000-001-001
+:PROPERTIES:
+:END:
+- text :: зайвий знак у тексті; помилково вставлений знак
+** Learner notes
+*** note-s-1754000-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається в текстології та коректурі, наприклад коли під час переписування той самий знак випадково подвоїли.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1754000-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 衍字を削った。
+- READING :: えんじをけずった。
+- UK :: Зайвий знак вилучили.
+- FOCUS :: 衍字
+*** ex-1754000-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 同じ字が続いていたので、後ろの字を衍字と判断した。
+- READING :: おなじじがつづいていたので、うしろのじをえんじとはんだんした。
+- UK :: Оскільки той самий знак стояв двічі поспіль, другий визнали зайвим.
+- FOCUS :: 衍字
+*** ex-1754000-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 複数の写本を比べた結果、その一字は書き写す際に紛れ込んだ衍字だと分かった。
+- READING :: ふくすうのしゃほんをくらべたけっか、そのいちじはかきうつすさいにまぎれこんだえんじだとわかった。
+- UK :: Зіставивши кілька рукописів, з'ясували, що цей зайвий знак з'явився під час переписування.
+- FOCUS :: 衍字
+
+* Sense s-1754000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c5574cbe0d6dfc1ac58b71751340a84c3ecebb2b567a722be677380c6199e01a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1754000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fälschlicherweise eingefügtes Zeichen
+*** en-s-1754000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: überflüssiges Zeichen
+** Ukrainian glosses
+
+* Sense s-1754000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ee52c27f20ea738b89f79a0498bc1ec7a98b4527486e0917cbbd0e8580c7e3f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1754000-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) лишнее слово, лишние слова (фразы)
+** Ukrainian glosses
+
+* Sense s-1754000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d76d1b6e57ac7d13054c30bd64b2b0df1a0a8cc46237fa9e191818ae82778981
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1754000-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (accidental) inserción de un carácter en un texto
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1754000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1754000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: えんじ

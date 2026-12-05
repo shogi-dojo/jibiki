@@ -1,0 +1,151 @@
+#+TITLE: 反射角
+#+JMDICT_ID: 1945470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんしゃかく
+#+ROMAJI: hanshakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1945470-001
+:PROPERTIES:
+:TEXT: 反射角
+:END:
+** Reading rd-1945470-001
+:PROPERTIES:
+:TEXT: はんしゃかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1945470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 71cab71b8d95fab8cc8b8dde2635881b36831305be73db0b965217038a458ef2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- angle of reflection
+** Ukrainian glosses
+*** uk-s-1945470-001-001
+:PROPERTIES:
+:END:
+- text :: кут відбиття
+** Learner notes
+*** note-s-1945470-001-001
+:PROPERTIES:
+:END:
+- UK :: Його відлічують від перпендикуляра до поверхні в точці падіння променя.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1945470-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 反射角を測る。
+- READING :: はんしゃかくをはかる。
+- UK :: Вимірюємо кут відбиття.
+- FOCUS :: 反射角
+*** ex-1945470-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鏡に光を当てて、分度器で反射角を測った。
+- READING :: かがみにひかりをあてて、ぶんどきではんしゃかくをはかった。
+- UK :: Ми спрямували промінь на дзеркало й виміряли кут відбиття транспортиром.
+- FOCUS :: 反射角
+*** ex-1945470-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 鏡に当たる光の向きを変えるたびに、反射角が入射角と等しくなることを確かめた。
+- READING :: かがみにあたるひかりのむきをかえるたびに、はんしゃかくがにゅうしゃかくとひとしくなることをたしかめた。
+- UK :: Щоразу, коли ми змінювали напрямок променя, спрямованого на дзеркало, ми перевіряли, чи дорівнює кут відбиття куту падіння.
+- FOCUS :: 反射角
+
+* Sense s-1945470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 72df54e7755deba141177e6940b20f70c5e03084b3e171d6b2cce535a6410e83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1945470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reflexionswinkel
+** Ukrainian glosses
+
+* Sense s-1945470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1cd3986bef6d1a8351c1c165aaf44fd95feec8c5eb69aa9e1c46c50349c59113
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1945470-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: visszaverődési szög
+** Ukrainian glosses
+
+* Sense s-1945470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 05d713e78e862ec56947ca50b2abc99b69b6e4a89411de87f79b09f075164fb6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1945470-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (физ.) угол отражения
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1945470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1945470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: はんしゃかく

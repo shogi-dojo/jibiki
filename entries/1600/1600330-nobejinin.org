@@ -1,0 +1,168 @@
+#+TITLE: 延べ人員
+#+JMDICT_ID: 1600330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: のべじんいん
+#+ROMAJI: nobejinin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1600330-001
+:PROPERTIES:
+:TEXT: 延べ人員
+:END:
+** Written form wf-1600330-002
+:PROPERTIES:
+:TEXT: 延人員
+:END:
+** Reading rd-1600330-001
+:PROPERTIES:
+:TEXT: のべじんいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1600330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95ed8b53c2e2c13a79dedeac3921e726208e90a570b2b1223ef59bacdc4cbe81
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- total number of man-days
+** Ukrainian glosses
+*** uk-s-1600330-001-001
+:PROPERTIES:
+:END:
+- text :: загальна кількість людино-днів
+** Learner notes
+*** note-s-1600330-001-001
+:PROPERTIES:
+:END:
+- UK :: У звітах про виконані роботи показник підсумовує внесок працівників за днями. Троє працівників за два дні дають шість людино-днів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1600330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa05667c492c0f0b2129bfc82721aa01cae6d44e337d1b9973b0615d016b9378
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- total number of people (personnel, passengers, etc.)
+** Ukrainian glosses
+*** uk-s-1600330-002-001
+:PROPERTIES:
+:END:
+- text :: сумарна кількість людей за всіма випадками обліку
+** Learner notes
+*** note-s-1600330-002-001
+:PROPERTIES:
+:END:
+- UK :: У статистиці відвідувань чи перевезень та сама людина може потрапити до підсумку кілька разів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1600330-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 延べ人員は百人だった。
+- READING :: のべじんいんはひゃくにんだった。
+- UK :: Сумарно нарахували сто людей.
+- FOCUS :: 延べ人員
+*** ex-1600330-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受付で毎日の来場者数を記録し、延べ人員を出した。
+- READING :: うけつけでまいにちのらいじょうしゃすうをきろくし、のべじんいんをだした。
+- UK :: На вході щодня записували кількість відвідувачів і потім підбили підсумок.
+- FOCUS :: 延べ人員
+*** ex-1600330-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 同じ人が何度も利用しているので、延べ人員は登録者数を大きく上回った。
+- READING :: おなじひとがなんどもりようしているので、のべじんいんはとうろくしゃすうをおおきくうわまわった。
+- UK :: Деякі люди користувалися послугою по кілька разів, тож сумарна кількість відвідувань значно перевищила кількість зареєстрованих користувачів.
+- FOCUS :: 延べ人員
+
+* Sense s-1600330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 78658eebb0526dc37ff8f17412cbce7a6517f6cd798439f26bf9e7fefdcc9737
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1600330-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gesamte Personenzahl
+** Ukrainian glosses
+
+* Sense s-1600330-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fefe44d7993dcf8ffb0639408153623492b318def40832f34f5c79e4e03e2096
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1600330-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) общее количество людей (рабочих, пассажиров и т. п.)
+*** en-s-1600330-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) человеко-день
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1600330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1600330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: のべじんいん

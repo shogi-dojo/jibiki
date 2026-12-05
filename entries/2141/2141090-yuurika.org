@@ -1,0 +1,151 @@
+#+TITLE: 有理化
+#+JMDICT_ID: 2141090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうりか
+#+ROMAJI: yuurika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2141090-001
+:PROPERTIES:
+:TEXT: 有理化
+:END:
+** Written form wf-2141090-002
+:PROPERTIES:
+:TEXT: 有利化
+:END:
+*** Information
+- iK
+** Reading rd-2141090-001
+:PROPERTIES:
+:TEXT: ゆうりか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2141090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d292939388815641195d90c8aa5cec633fd33b54dd94807c23038073d0d8241a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- math
+** English glosses
+- (root) rationalization
+** Ukrainian glosses
+*** uk-s-2141090-001-001
+:PROPERTIES:
+:END:
+- text :: раціоналізація знаменника; усунення кореня зі знаменника
+** Learner notes
+*** note-s-2141090-001-001
+:PROPERTIES:
+:END:
+- UK :: Для цього чисельник і знаменник множать на той самий ненульовий вираз.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2141090-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 分母を有理化する。
+- READING :: ぶんぼをゆうりかする。
+- UK :: Позбудемося кореня в знаменнику.
+- FOCUS :: 有理化する
+*** ex-2141090-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宿題では、答えを書く前に分母を有理化した。
+- READING :: しゅくだいでは、こたえをかくまえにぶんぼをゆうりかした。
+- UK :: У домашній роботі я позбувся кореня в знаменнику, перш ніж записати відповідь.
+- FOCUS :: 有理化した
+*** ex-2141090-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 分母に平方根が残っている場合は、有理化してから答えを簡単な形にまとめよう。
+- READING :: ぶんぼにへいほうこんがのこっているばあいは、ゆうりかしてからこたえをかんたんなかたちにまとめよう。
+- UK :: Якщо в знаменнику залишився квадратний корінь, спершу позбудьмося його, а тоді спростімо вираз.
+- FOCUS :: 有理化して
+
+* Sense s-2141090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8997101905e56d5bacad7eece6bb6adf62722ade0d72e9482f597e82070b766
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2141090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rationalisieren (eine Zahl oder eine Gleichung)
+*** en-s-2141090-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rationalisierung (einer Zahl oder einer Gleichung)
+** Ukrainian glosses
+
+* Sense s-2141090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 43b35aa8b54e89edc343f93fa754d9e479c45de2fc08975cc80498b71afd6287
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2141090-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～する} обернуться в (чью-л.) пользу
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2141090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2141090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ゆうりか

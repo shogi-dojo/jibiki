@@ -1,0 +1,141 @@
+#+TITLE: 進行波
+#+JMDICT_ID: 2233130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんこうは
+#+ROMAJI: shinkouha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2233130-001
+:PROPERTIES:
+:TEXT: 進行波
+:END:
+** Reading rd-2233130-001
+:PROPERTIES:
+:TEXT: しんこうは
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2233130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d63c7976b682d839f1e6e630e252ac698fecbd850e6f99545ebc5298c8bc05e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- traveling wave (travelling)
+** Ukrainian glosses
+*** uk-s-2233130-001-001
+:PROPERTIES:
+:END:
+- text :: біжна хвиля
+** Learner notes
+*** note-s-2233130-001-001
+:PROPERTIES:
+:END:
+- UK :: У фізиці її протиставляють стоячій хвилі, для якої характерні нерухомі вузли.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2233130-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 進行波が右に進む。
+- READING :: しんこうはがみぎにすすむ。
+- UK :: Біжна хвиля поширюється праворуч.
+- FOCUS :: 進行波
+*** ex-2233130-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ひもの端を振ると、進行波が生じる。
+- READING :: ひものはしをふると、しんこうはがしょうじる。
+- UK :: Якщо коливати кінець мотузки, виникає біжна хвиля.
+- FOCUS :: 進行波
+*** ex-2233130-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ひもの端で波が反射する前に、進行波がどのくらいの速さで伝わるかを測った。
+- READING :: ひものはしでなみがはんしゃするまえに、しんこうはがどのくらいのはやさでつたわるかをはかった。
+- UK :: Перш ніж хвиля відбилася від кінця мотузки, ми виміряли швидкість поширення біжної хвилі.
+- FOCUS :: 進行波
+
+* Sense s-2233130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 92ec68ee03a4f6bf8c5355b31bf656b9ace3299054e147be71ebf4f6077ab3d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2233130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wanderwelle
+*** en-s-2233130-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fortschreitende Welle
+** Ukrainian glosses
+
+* Sense s-2233130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 763421b93ee26b1169d9fe7510d59d67ff7b1582fe4fb8bb366f1151dcb67a05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2233130-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (метеор.) распространяющаяся волна
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2233130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2233130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しんこうは

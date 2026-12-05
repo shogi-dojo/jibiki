@@ -1,0 +1,176 @@
+#+TITLE: 思惑買い
+#+JMDICT_ID: 1309640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おもわくがい
+#+ROMAJI: omowakugai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1309640-001
+:PROPERTIES:
+:TEXT: 思惑買い
+:END:
+** Written form wf-1309640-002
+:PROPERTIES:
+:TEXT: 思惑買
+:END:
+** Written form wf-1309640-003
+:PROPERTIES:
+:TEXT: 思わく買い
+:END:
+** Reading rd-1309640-001
+:PROPERTIES:
+:TEXT: おもわくがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1309640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29c1f3f1dabb786e2ef661d7d30a6e545d5c83b18b7ea5f8566fda88c863cf8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- speculative buying
+- buying long
+- buying on margin
+** Ukrainian glosses
+*** uk-s-1309640-001-001
+:PROPERTIES:
+:END:
+- text :: спекулятивна купівля; купівля в розрахунку на зростання ціни
+** Learner notes
+*** note-s-1309640-001-001
+:PROPERTIES:
+:END:
+- UK :: У біржових новинах часто описує реакцію на чутки або очікувані події. Типовий зворот — 思惑買いが入る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1309640-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 思惑買いで株価が上がった。
+- READING :: おもわくがいでかぶかがあがった。
+- UK :: Через спекулятивні купівлі акції подорожчали.
+- FOCUS :: 思惑買い
+*** ex-1309640-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 合併のうわさが広がり、その会社の株に思惑買いが入った。
+- READING :: がっぺいのうわさがひろがり、そのかいしゃのかぶにおもわくがいがはいった。
+- UK :: Поширилися чутки про злиття, і акції цієї компанії почали купувати в розрахунку на подорожчання.
+- FOCUS :: 思惑買い
+*** ex-1309640-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 新製品への期待から思惑買いが膨らんだが、発売の延期が発表されると株価は一気に下がった。
+- READING :: しんせいひんへのきたいからおもわくがいがふくらんだが、はつばいのえんきがはっぴょうされるとかぶかはいっきにさがった。
+- UK :: На тлі очікувань щодо нового продукту обсяг спекулятивних купівель зріс, але щойно оголосили про перенесення початку продажів, акції різко подешевшали.
+- FOCUS :: 思惑買い
+
+* Sense s-1309640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 89b85192cdd639657a16734789a9482ce64b31c159cfe0e1bd951c690167403a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1309640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spekulationskauf
+*** en-s-1309640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: spekulatives Kaufen
+** Ukrainian glosses
+
+* Sense s-1309640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 648b4e3e22921c6f8b40331def690ca182901fa51536c59de5c489918e6c781d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1309640-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: спекулятивная закупка
+*** en-s-1309640-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～をする} покупать со спекулятивной целью
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1309640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1309640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おもわくがい
+** Accent accent-rd-1309640-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1309640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おもわくがい

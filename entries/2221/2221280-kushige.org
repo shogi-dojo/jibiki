@@ -1,0 +1,156 @@
+#+TITLE: 櫛笥
+#+JMDICT_ID: 2221280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くしげ
+#+ROMAJI: kushige
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2221280-001
+:PROPERTIES:
+:TEXT: 櫛笥
+:END:
+** Written form wf-2221280-002
+:PROPERTIES:
+:TEXT: 匣
+:END:
+** Reading rd-2221280-001
+:PROPERTIES:
+:TEXT: くしげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2221280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: da848e3c9f7deec7866a7784492c772143dd877ac8c6da99df531dcc1321f36b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- toiletries case
+** Ukrainian glosses
+*** uk-s-2221280-001-001
+:PROPERTIES:
+:END:
+- text :: скринька для гребінців і туалетного приладдя
+** Learner notes
+*** note-s-2221280-001-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчна назва, яку можна побачити в музейних каталогах та історичних описах. Такі скриньки часто оздоблювали лаком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2221280-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 櫛笥のふたを開けた。
+- READING :: くしげのふたをあけた。
+- UK :: Я відкрив кришку скриньки для гребінців.
+- FOCUS :: 櫛笥
+*** ex-2221280-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館で花の模様がある櫛笥を見た。
+- READING :: はくぶつかんではなのもようがあるくしげをみた。
+- UK :: У музеї я побачив скриньку для гребінців із квітковим візерунком.
+- FOCUS :: 櫛笥
+*** ex-2221280-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 展示ケースには、黒い漆で仕上げた櫛笥と、その中に収められていた小さな櫛が並んでいた。
+- READING :: てんじけえすには、くろいうるしでしあげたくしげと、そのなかにおさめられていたちいさなくしがならんでいた。
+- UK :: У вітрині поруч стояли вкрита чорним лаком скринька й маленькі гребінці, які в ній зберігалися.
+- FOCUS :: 櫛笥
+
+* Sense s-2221280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 70f4b3b99a79e54a6d8f3d65f94957cd0012b6fe08cdaf2e012b0828b71c33b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2221280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schminkkästchen
+** Ukrainian glosses
+
+* Sense s-2221280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2b11962d57e8899ebfe22c8d764b89d70bfc8bc196c29a5682948a186df32811
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2221280-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: лакированная шкатулка для гребней
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2221280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2221280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くしげ
+** Accent accent-rd-2221280-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2221280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くしげ

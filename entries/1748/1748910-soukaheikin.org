@@ -1,0 +1,189 @@
+#+TITLE: 相加平均
+#+JMDICT_ID: 1748910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうかへいきん
+#+ROMAJI: soukaheikin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1748910-001
+:PROPERTIES:
+:TEXT: 相加平均
+:END:
+** Reading rd-1748910-001
+:PROPERTIES:
+:TEXT: そうかへいきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1748910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7e24bdd561a43309d0b4484edd638904d77ce8296298361c68660808797b6c23
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+*** Cross-references
+- 算術平均
+** English glosses
+- arithmetic mean
+** Ukrainian glosses
+*** uk-s-1748910-001-001
+:PROPERTIES:
+:END:
+- text :: середнє арифметичне
+** Learner notes
+*** note-s-1748910-001-001
+:PROPERTIES:
+:END:
+- UK :: У повсякденному мовленні зазвичай кажуть 平均. Повний термін часто вживають у парі з 相乗平均.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1748910-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 四と六の相加平均は五です。
+- READING :: よんとろくのそうかへいきんはごです。
+- UK :: Середнє арифметичне чисел чотири й шість дорівнює п'яти.
+- FOCUS :: 相加平均
+*** ex-1748910-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 表にある三つの値の相加平均を求めた。
+- READING :: ひょうにあるみっつのあたいのそうかへいきんをもとめた。
+- UK :: Я обчислив середнє арифметичне трьох значень із таблиці.
+- FOCUS :: 相加平均
+*** ex-1748910-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 外れ値が一つあるだけで相加平均が大きく変わることがあるので、中央値も確認した。
+- READING :: はずれちがひとつあるだけでそうかへいきんがおおきくかわることがあるので、ちゅうおうちもかくにんした。
+- UK :: Оскільки навіть одне аномальне значення може істотно змінити середнє арифметичне, ми перевірили й медіану.
+- FOCUS :: 相加平均
+
+* Sense s-1748910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47fb77ead9390c380b92f5042b0dcc168838b926ebbbcd70aeb04fffeeda48d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1748910-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {wisk.} rekenkundig gemiddelde
+** Ukrainian glosses
+
+* Sense s-1748910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c9b3dc5c78ff034a4cb9acb39db662af96e29146593ed9b84562f5ab1ff389c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1748910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arithmetisches Mittel
+*** en-s-1748910-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arithmetischer Mittelwert
+** Ukrainian glosses
+
+* Sense s-1748910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d4f81eeee1b6b43fcc5b7de9f3e666596bedaaca98fbafe879f6c306b2318fc3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1748910-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: számtani közép
+*** en-s-1748910-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aszámtani középarányos
+** Ukrainian glosses
+
+* Sense s-1748910-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 47623748b5d975c63394b31bf2ab9772d42bcf22f17eaadf4a9df566d78c1454
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1748910-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) среднее арифметическое
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1748910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1748910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: そうかへいきん

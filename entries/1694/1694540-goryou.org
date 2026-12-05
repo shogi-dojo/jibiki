@@ -1,0 +1,158 @@
+#+TITLE: 御料
+#+JMDICT_ID: 1694540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごりょう
+#+ROMAJI: goryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1694540-001
+:PROPERTIES:
+:TEXT: 御料
+:END:
+** Reading rd-1694540-001
+:PROPERTIES:
+:TEXT: ごりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1694540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3707838be03eb4ce96f82669324e6db0a090a6e3e91ba06d0929aef3f631ff02
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- imperial property
+** Ukrainian glosses
+*** uk-s-1694540-001-001
+:PROPERTIES:
+:END:
+- text :: імператорське майно; імператорські володіння
+** Learner notes
+*** note-s-1694540-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається переважно в історичних текстах. У назвах 御料林 і 御料地 йдеться відповідно про ліси й землі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1694540-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この森はかつて御料だった。
+- READING :: このもりはかつてごりょうだった。
+- UK :: Колись цей ліс належав імператорові.
+- FOCUS :: 御料
+*** ex-1694540-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い地図には、この山一帯が御料と記されている。
+- READING :: ふるいちずには、このやまいったいがごりょうとしるされている。
+- UK :: На старій карті всю місцевість довкола цієї гори позначено як імператорські володіння.
+- FOCUS :: 御料
+*** ex-1694540-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 郷土資料館で、かつて御料だった土地が、後に町の公園として整備されたことを知った。
+- READING :: きょうどしりょうかんで、かつてごりょうだったとちが、のちにまちのこうえんとしてせいびされたことをしった。
+- UK :: У краєзнавчому музеї я дізнався, що на землях, які колись належали імператорові, згодом облаштували міський парк.
+- FOCUS :: 御料
+
+* Sense s-1694540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 42cdb2fb2775cd5d25284d2b8036ec0729f2aaa1a08cd4bc7452f2d0fc055d03
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1694540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserliche Besitzung
+*** en-s-1694540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eigentum der kaiserlichen Familie
+** Ukrainian glosses
+
+* Sense s-1694540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 71e1c32ec3473f0afb60d2bb660a6ea334cc7868b6060bd4aad770728a71e16a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1694540-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～の} принадлежащий императору, императорский
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1694540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1694540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ごりょう
+** Accent accent-rd-1694540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1694540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ごりょう

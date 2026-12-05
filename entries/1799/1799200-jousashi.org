@@ -1,0 +1,168 @@
+#+TITLE: 状差し
+#+JMDICT_ID: 1799200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうさし
+#+ROMAJI: jousashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1799200-001
+:PROPERTIES:
+:TEXT: 状差し
+:END:
+** Reading rd-1799200-001
+:PROPERTIES:
+:TEXT: じょうさし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1799200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: adf2ea41a1db1998469bddaea0ad0c673b557982800e7ec1d35e9696afd727f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- letter rack
+** Ukrainian glosses
+*** uk-s-1799200-001-001
+:PROPERTIES:
+:END:
+- text :: підставка для листів; тримач для кореспонденції
+** Learner notes
+*** note-s-1799200-001-001
+:PROPERTIES:
+:END:
+- UK :: Може стояти на столі або висіти на стіні. Із цим словом природна конструкція ～に手紙を入れる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1799200-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 状差しに手紙がある。
+- READING :: じょうさしにてがみがある。
+- UK :: У підставці для листів є лист.
+- FOCUS :: 状差し
+*** ex-1799200-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 届いた封筒は玄関の状差しに入れておいた。
+- READING :: とどいたふうとうはげんかんのじょうさしにいれておいた。
+- UK :: Конверт, який надійшов, я поклав у підставку для листів у передпокої.
+- FOCUS :: 状差し
+*** ex-1799200-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 返事が必要な手紙は、ほかの郵便物に紛れないように、机の上の状差しに入れている。
+- READING :: へんじがひつようなてがみは、ほかのゆうびんぶつにまぎれないように、つくえのうえのじょうさしにいれている。
+- UK :: Листи, на які треба відповісти, я кладу в підставку на столі, щоб вони не загубилися серед решти пошти.
+- FOCUS :: 状差し
+
+* Sense s-1799200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6aec91b65d699ab8be318f3210aa2ecf953caa78f68113635459a4d938b614a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1799200-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brievenrek
+** Ukrainian glosses
+
+* Sense s-1799200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4bfd0cec5d9f8f91b6f69d30626bef3c5c8a57f9d7368ce24c6de85c231ca5e7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1799200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Briefbehälter (an einem Pfeiler od. an der Wand)
+** Ukrainian glosses
+
+* Sense s-1799200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8da201b1bfec05a1643e386f529a83146fdfbd329a0fd04bf685712c393e1dcd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1799200-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: регистратор, папка для хранения бумаг
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1799200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1799200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: じょうさし
+** Accent accent-rd-1799200-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1799200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: じょうさし

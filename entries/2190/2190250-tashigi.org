@@ -1,0 +1,171 @@
+#+TITLE: 田鷸
+#+JMDICT_ID: 2190250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たしぎ
+#+ROMAJI: tashigi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2190250-001
+:PROPERTIES:
+:TEXT: 田鷸
+:END:
+** Written form wf-2190250-002
+:PROPERTIES:
+:TEXT: 田鴫
+:END:
+** Reading rd-2190250-001
+:PROPERTIES:
+:TEXT: たしぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2190250-002
+:PROPERTIES:
+:TEXT: タシギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2190250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ab449bb6fb80c835e328986039a9ad8622273d06976429bdcff821aaff5dc7e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common snipe (Gallinago gallinago)
+** Ukrainian glosses
+*** uk-s-2190250-001-001
+:PROPERTIES:
+:END:
+- text :: бекас звичайний; бекас
+** Learner notes
+*** note-s-2190250-001-001
+:PROPERTIES:
+:END:
+- UK :: Назву птаха зазвичай пишуть タシギ. Його можна побачити на заболочених луках і рисових полях.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2190250-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: タシギが飛び立った。
+- READING :: たしぎがとびたった。
+- UK :: Бекас злетів.
+- FOCUS :: タシギ
+*** ex-2190250-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝、田んぼでタシギを見かけた。
+- READING :: あさ、たんぼでたしぎをみかけた。
+- UK :: Уранці я помітив бекаса на рисовому полі.
+- FOCUS :: タシギ
+*** ex-2190250-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 双眼鏡で見ると、タシギが長いくちばしを泥に差し込んで餌を探していた。
+- READING :: そうがんきょうでみると、たしぎがながいくちばしをどろにさしこんでえさをさがしていた。
+- UK :: У бінокль було видно, як бекас шукає поживу, занурюючи довгий дзьоб у мул.
+- FOCUS :: タシギ
+
+* Sense s-2190250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: abb47ae2f74e70c618d89150bfea40a33d6b4d9a7a0bf635cb7ba2f256945b3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2190250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bekassine (eine Sumpfschnepfe)
+*** en-s-2190250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallinago gallinago
+** Ukrainian glosses
+
+* Sense s-2190250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: acd7f187711696ee1a1d2b373636779f38e572c7b764c1a0ee8320f4c31cfa3f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2190250-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: материковый бекас, Capella gallinago gallinago (L.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2190250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2190250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: たしぎ
+** Accent accent-rd-2190250-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2190250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: たしぎ

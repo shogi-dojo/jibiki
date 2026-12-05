@@ -1,0 +1,181 @@
+#+TITLE: アーマチュア
+#+JMDICT_ID: 2465450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アーマチュア
+#+ROMAJI: aamachua
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2465450-001
+:PROPERTIES:
+:TEXT: アーマチュア
+:NO_KANJI: false
+:END:
+** Reading rd-2465450-002
+:PROPERTIES:
+:TEXT: アーマチャー
+:NO_KANJI: false
+:END:
+** Reading rd-2465450-003
+:PROPERTIES:
+:TEXT: アーマチャ
+:NO_KANJI: false
+:END:
+
+* Sense s-2465450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c0dc8ca8800eed15f0b21d817877820ca5bc95170e442c0ff3262c7443706b52
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- armature
+** Ukrainian glosses
+*** uk-s-2465450-001-001
+:PROPERTIES:
+:END:
+- text :: якір електричної машини; каркас скульптури чи ляльки
+** Learner notes
+*** note-s-2465450-001-001
+:PROPERTIES:
+:END:
+- UK :: В електротехніці типове сполучення アーマチュア巻線, тобто «обмотка якоря».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2465450-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: アーマチュアが回る。
+- READING :: あーまちゅあがまわる。
+- UK :: Якір обертається.
+- FOCUS :: アーマチュア
+*** ex-2465450-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古いモーターのアーマチュアを取り外した。
+- READING :: ふるいもーたーのあーまちゅあをとりはずした。
+- UK :: Я зняв якір старого двигуна.
+- FOCUS :: アーマチュア
+*** ex-2465450-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: モーターが動かなくなったので分解してみると、アーマチュアの巻線が焼けていた。
+- READING :: もーたーがうごかなくなったのでぶんかいしてみると、あーまちゅあのまきせんがやけていた。
+- UK :: Двигун перестав працювати. Коли я його розібрав, то побачив, що обмотка якоря згоріла.
+- FOCUS :: アーマチュア
+
+* Sense s-2465450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ee5539621010e99f87cf4cd432e354d02d53eb68ba17127040c69a679eec3c83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2465450-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} anker
+*** en-s-2465450-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {veroud.} armatuur
+** Ukrainian glosses
+
+* Sense s-2465450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6ff07ee85dee31d97c9812c72f8bc6a3650b9cdcef9f28d72455f29145232f40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2465450-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Armatur
+** Ukrainian glosses
+
+* Sense s-2465450-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 991c99323dcb754421e099965b9c278e9b99b94bb3c40d3c5dd4caa761f39933
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2465450-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anker
+** Ukrainian glosses
+
+* Sense s-2465450-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4eb81ce0ae9fa35db0396572d6bb3f6725e0a928cd39ef740dc1bde02d3704dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2465450-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) armature) (тех.) арматура
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2465450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2465450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: アーマチュア

@@ -1,0 +1,188 @@
+#+TITLE: 目くそ
+#+JMDICT_ID: 1808310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めくそ
+#+ROMAJI: mekuso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1808310-001
+:PROPERTIES:
+:TEXT: 目くそ
+:END:
+** Written form wf-1808310-002
+:PROPERTIES:
+:TEXT: 目糞
+:END:
+** Written form wf-1808310-003
+:PROPERTIES:
+:TEXT: 目屎
+:END:
+*** Information
+- rK
+** Reading rd-1808310-001
+:PROPERTIES:
+:TEXT: めくそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1808310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54032e9a1a269b3f51022b8cf229cb03ed70473ae3f40cd004dd0ef50c4f1b4c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- eye discharge
+- eye mucus
+- sleep
+** Ukrainian glosses
+*** uk-s-1808310-001-001
+:PROPERTIES:
+:END:
+- text :: виділення з очей; засохлі виділення в кутиках очей
+** Learner notes
+*** note-s-1808310-001-001
+:PROPERTIES:
+:END:
+- UK :: Грубувате розмовне слово. У нейтральній розмові зазвичай кажуть 目やに.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1808310-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 目くそがついてるよ。
+- READING :: めくそがついてるよ。
+- UK :: У тебе щось засохло в кутику ока.
+- FOCUS :: 目くそ
+*** ex-1808310-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝起きたら、目くそがいっぱいついていた。
+- READING :: あさおきたら、めくそがいっぱいついていた。
+- UK :: Коли я вранці прокинувся, очі були заліплені засохлими виділеннями.
+- FOCUS :: 目くそ
+*** ex-1808310-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 顔を洗ったつもりで家を出たけれど、駅で鏡を見たら、まだ目くそがついていた。
+- READING :: かおをあらったつもりでいえをでたけれど、えきでかがみをみたら、まだめくそがついていた。
+- UK :: Я вийшов із дому, певний, що добре вмився, але на станції глянув у дзеркало й побачив, що в кутику ока ще щось засохло.
+- FOCUS :: 目くそ
+
+* Sense s-1808310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2da5d7467a7d8a9e10b9aaa9753b5f1ece8390fd2ecb3a5f091fe1a860f9032d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1808310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Augenschleim
+*** en-s-1808310-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlafsand
+** Ukrainian glosses
+
+* Sense s-1808310-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: aebe337b60e26651c797d66a8ff1561a12f9aa92b015d10baeb79c0c21584b8f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1808310-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (прост. см.) めやに
+** Ukrainian glosses
+
+* Sense s-1808310-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 13db61176c04106db0c2ef8d1b0269f518365dac026156c9224e964873ad6a54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1808310-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: legaña
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1808310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1808310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: めくそ
+** Accent accent-rd-1808310-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1808310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: めくそ

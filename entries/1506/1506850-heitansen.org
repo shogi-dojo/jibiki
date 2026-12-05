@@ -1,0 +1,150 @@
+#+TITLE: 兵站線
+#+JMDICT_ID: 1506850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいたんせん
+#+ROMAJI: heitansen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1506850-001
+:PROPERTIES:
+:TEXT: 兵站線
+:END:
+** Reading rd-1506850-001
+:PROPERTIES:
+:TEXT: へいたんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1506850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e10aaf30b27dceedd957ca87dda8a89cc9e78e1904c09176e0f3ae18c9a6cf7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- supply line
+- line of communications
+** Ukrainian glosses
+*** uk-s-1506850-001-001
+:PROPERTIES:
+:END:
+- text :: лінія постачання; шлях військового постачання; військова комунікація
+** Learner notes
+*** note-s-1506850-001-001
+:PROPERTIES:
+:END:
+- UK :: Типові сполучення в історичних описах і військових зведеннях — 兵站線を維持する та 兵站線が途絶える.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1506850-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 兵站線が途絶えた。
+- READING :: へいたんせんがとだえた。
+- UK :: Лінія постачання обірвалася.
+- FOCUS :: 兵站線
+*** ex-1506850-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その地図には、前線に続く兵站線が描かれている。
+- READING :: そのちずには、ぜんせんにつづくへいたんせんがえがかれている。
+- UK :: На тій карті позначено лінію постачання до фронту.
+- FOCUS :: 兵站線
+*** ex-1506850-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 部隊が前進するにつれて兵站線は長くなり、前線に食料や燃料が届くまでに時間がかかるようになった。
+- READING :: ぶたいがぜんしんするにつれてへいたんせんはながくなり、ぜんせんにしょくりょうやねんりょうがとどくまでにじかんがかかるようになった。
+- UK :: Що далі просувалися підрозділи, то довшою ставала лінія постачання, і доставляти харчі й пальне на передову доводилося дедалі довше.
+- FOCUS :: 兵站線
+
+* Sense s-1506850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4222cd895a0b73ca6ac0fbc53de54f353323bb18adf35f80f991853222cd2f61
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1506850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Etappenlinie
+*** en-s-1506850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachschublinie
+*** en-s-1506850-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachschubweg
+** Ukrainian glosses
+
+* Sense s-1506850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: aa7cdc327f282b7a367b6ff3ee25bf0d2f1d3f64f774e52862d7a6c3f02e5aa0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1506850-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (воен.) этапная линия; этапные пути
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1506850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1506850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: へいたんせん

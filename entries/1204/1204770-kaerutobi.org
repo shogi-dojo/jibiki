@@ -1,0 +1,208 @@
+#+TITLE: 蛙飛び
+#+JMDICT_ID: 1204770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かえるとび
+#+ROMAJI: kaerutobi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1204770-001
+:PROPERTIES:
+:TEXT: 蛙飛び
+:END:
+** Written form wf-1204770-002
+:PROPERTIES:
+:TEXT: 蛙跳び
+:END:
+** Written form wf-1204770-003
+:PROPERTIES:
+:TEXT: 蛙とび
+:END:
+*** Information
+- sK
+** Written form wf-1204770-004
+:PROPERTIES:
+:TEXT: かえる跳び
+:END:
+*** Information
+- sK
+** Written form wf-1204770-005
+:PROPERTIES:
+:TEXT: 蛙飛
+:END:
+*** Information
+- sK
+** Written form wf-1204770-006
+:PROPERTIES:
+:TEXT: かえる飛び
+:END:
+*** Information
+- sK
+** Written form wf-1204770-007
+:PROPERTIES:
+:TEXT: 蛙跳
+:END:
+*** Information
+- sK
+** Reading rd-1204770-001
+:PROPERTIES:
+:TEXT: かえるとび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1204770-002
+:PROPERTIES:
+:TEXT: かわずとび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1204770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 93a59c9e5a400eaf7f98ce04109455298bf2c71f100288c7a607dfed4c80e1d5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (game of) leapfrog
+- leapfrogging
+** Ukrainian glosses
+*** uk-s-1204770-001-001
+:PROPERTIES:
+:END:
+- text :: чехарда; стрибки через спину в чехарді
+** Learner notes
+*** note-s-1204770-001-001
+:PROPERTIES:
+:END:
+- UK :: Один учасник нахиляється, а інший перестрибує через нього, спираючись руками на спину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1204770-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 庭で蛙飛びをした。
+- READING :: にわでかえるとびをした。
+- UK :: Ми гралися в чехарду у дворі.
+- FOCUS :: 蛙飛び
+*** ex-1204770-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもたちが公園で蛙飛びをして遊んでいた。
+- READING :: こどもたちがこうえんでかえるとびをしてあそんでいた。
+- UK :: Діти гралися в чехарду в парку.
+- FOCUS :: 蛙飛び
+*** ex-1204770-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 休み時間になると、子どもたちは校庭に集まり、順番に背中を飛び越えながら蛙飛びを楽しんだ。
+- READING :: やすみじかんになると、こどもたちはこうていにあつまり、じゅんばんにせなかをとびこえながらかえるとびをたのしんだ。
+- UK :: На перерві діти зібралися на шкільному подвір'ї й гралися в чехарду, по черзі перестрибуючи одне через одного.
+- FOCUS :: 蛙飛び
+
+* Sense s-1204770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 29a558257fb685eede772b3bd7e2f99fa7a0164e8c3df003a43551b280e40dbc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1204770-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bakugrás
+** Ukrainian glosses
+
+* Sense s-1204770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6d796bbf555adf40b95a2db8bc9c74ba2d00b099b67ac9eda9f5ef6a97443d75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1204770-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чехарда
+*** en-s-1204770-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чехарда, игра в чехарду
+*** en-s-1204770-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～をする} играть в чехарду
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1204770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1204770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かえるとび
+** Accent accent-rd-1204770-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1204770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かえるとび

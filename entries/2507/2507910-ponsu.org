@@ -1,0 +1,178 @@
+#+TITLE: ポンス
+#+JMDICT_ID: 2507910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポンス
+#+ROMAJI: ponsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2507910-001
+:PROPERTIES:
+:TEXT: ポンス
+:NO_KANJI: false
+:END:
+
+* Sense s-2507910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49da1039acbad9252b632407c4c7c807344c81c10dc33939eff87d39a3ad1e1b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ポン酢・ポンず・1
+*** Language sources
+**** Language source ls-s-2507910-001-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: full
+:WASEI: false
+:END:
+- text :: pons
+** English glosses
+- juice pressed from a bitter orange
+** Ukrainian glosses
+*** uk-s-2507910-001-001
+:PROPERTIES:
+:END:
+- text :: вичавлений сік гіркого апельсина; сік померанця
+** Learner notes
+*** note-s-2507910-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідковживане запозичення. Трапляється в поясненнях походження слова ポン酢.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2507910-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ポンスは酸っぱい。
+- READING :: ぽんすはすっぱい。
+- UK :: Сік померанця кислий.
+- FOCUS :: ポンス
+*** ex-2507910-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 焼き魚にポンスを少しかけた。
+- READING :: やきざかなにぽんすをすこしかけた。
+- UK :: Я злегка полив запечену рибу соком померанця.
+- FOCUS :: ポンス
+*** ex-2507910-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔の料理を紹介する本にポンスが出てきたので、ダイダイを搾って、その酸っぱい汁を味見してみた。
+- READING :: むかしのりょうりをしょうかいするほんにぽんすがでてきたので、だいだいをしぼって、そのすっぱいしるをあじみしてみた。
+- UK :: У книжці про старовинні страви мені трапилася згадка про сік померанця, тож я вичавив плід і скуштував кислий сік.
+- FOCUS :: ポンス
+
+* Sense s-2507910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b4823e1077019133e5fae3fc92540ccdcbefe9cdf0af2a8645ed4c61102d98e8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ポンチ・1
+** English glosses
+- punch (drink)
+** Ukrainian glosses
+*** uk-s-2507910-002-001
+:PROPERTIES:
+:END:
+- text :: пунш
+** Learner notes
+*** note-s-2507910-002-001
+:PROPERTIES:
+:END:
+- UK :: Історична назва напою. У сучасних рецептах і меню зазвичай пишуть パンチ або フルーツパンチ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2507910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d72174fc357abde20a8d002a341a6a46914d159a763a709f10e45c856a417c03
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2507910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Saft von bitteren Orangen
+** Ukrainian glosses
+
+* Sense s-2507910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8e3c154548e78cc48434980154f550f7294b597167a954aeb11e14f909447091
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2507910-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((голл.) pons)
+*** en-s-2507910-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) апельсиновый сок
+*** en-s-2507910-004-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) пунш
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2507910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2507910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ポンス

@@ -1,0 +1,187 @@
+#+TITLE: 赤蛙
+#+JMDICT_ID: 1829240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかがえる
+#+ROMAJI: akagaeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1829240-001
+:PROPERTIES:
+:TEXT: 赤蛙
+:END:
+** Written form wf-1829240-002
+:PROPERTIES:
+:TEXT: 赤ガエル
+:END:
+** Written form wf-1829240-003
+:PROPERTIES:
+:TEXT: 赤がえる
+:END:
+*** Information
+- sK
+** Reading rd-1829240-001
+:PROPERTIES:
+:TEXT: あかがえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1829240-002
+:PROPERTIES:
+:TEXT: アカガエル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1829240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6be455f9d9d78e7110dc188d213be9035bddf21ce8ba43aeec591dfd6217bf21
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- any brown or reddish-brown frog of the family Ranidae
+** Ukrainian glosses
+*** uk-s-1829240-001-001
+:PROPERTIES:
+:END:
+- text :: бура або рудувато-бура жаба з родини справжніх жаб
+** Learner notes
+*** note-s-1829240-001-001
+:PROPERTIES:
+:END:
+- UK :: Збірне вживання. У визначниках назви окремих видів часто мають уточнення перед アカガエル.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1829240-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 赤蛙が跳ねた。
+- READING :: あかがえるがはねた。
+- UK :: Бура жаба стрибнула.
+- FOCUS :: 赤蛙
+*** ex-1829240-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田んぼの脇で小さな赤蛙を見つけた。
+- READING :: たんぼのわきでちいさなあかがえるをみつけた。
+- UK :: Біля рисового поля я помітив маленьку буру жабу.
+- FOCUS :: 赤蛙
+*** ex-1829240-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 落ち葉の間から飛び出した赤蛙を写真に撮ったが、詳しい種類までは分からなかった。
+- READING :: おちばのあいだからとびだしたあかがえるをしゃしんにとったが、くわしいしゅるいまではわからなかった。
+- UK :: Я сфотографував буру жабу, що вистрибнула з-поміж опалого листя, але визначити її вид не вдалося.
+- FOCUS :: 赤蛙
+
+* Sense s-1829240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 86d5a3ef6ffaa6e874135aa08b863b9cff253226be1132c4d1e7439bd5c19b6c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- ニホンアカガエル
+** English glosses
+- Japanese brown frog (Rana japonica)
+** Ukrainian glosses
+*** uk-s-1829240-002-001
+:PROPERTIES:
+:END:
+- text :: японська бура жаба (Rana japonica)
+** Learner notes
+*** note-s-1829240-002-001
+:PROPERTIES:
+:END:
+- UK :: Для однозначного позначення цього виду вживають також ニホンアカガエル.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1829240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c3163e094e94f80258d706f29cbbb43671920a7a3ec9e19ddbd95356150b3d79
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1829240-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brauner Frosch
+*** en-s-1829240-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ranidae
+** Ukrainian glosses
+
+* Sense s-1829240-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7daf27996b01fcd3ab71a80831c11b7bde1b3a3c9d5fca26f2296c14110fe180
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1829240-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: японская травяная лягушка (съедобная), Rana japonica (Günther.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1829240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1829240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: あかがえる

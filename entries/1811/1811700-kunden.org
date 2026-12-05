@@ -1,0 +1,143 @@
+#+TITLE: 訓電
+#+JMDICT_ID: 1811700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くんでん
+#+ROMAJI: kunden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1811700-001
+:PROPERTIES:
+:TEXT: 訓電
+:END:
+** Reading rd-1811700-001
+:PROPERTIES:
+:TEXT: くんでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1811700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7fa97fbf292a19350fe4b5766767b38277c34230d2ee5c0b8a70f75b6eb9f82e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- telegraphed instructions
+** Ukrainian glosses
+*** uk-s-1811700-001-001
+:PROPERTIES:
+:END:
+- text :: телеграма з розпорядженнями; телеграфні вказівки
+** Learner notes
+*** note-s-1811700-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін трапляється в історичних документах про зв'язок відомства зі своїми представниками. Поєднується з 打つ і 受ける.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1811700-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 本省から訓電が届いた。
+- READING :: ほんしょうからくんでんがとどいた。
+- UK :: З міністерства надійшла телеграма з розпорядженнями.
+- FOCUS :: 訓電
+*** ex-1811700-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大使は訓電を読み、翌日の予定を変えた。
+- READING :: たいしはくんでんをよみ、よくじつのよていをかえた。
+- UK :: Посол прочитав телеграму з вказівками й змінив плани на завтра.
+- FOCUS :: 訓電
+*** ex-1811700-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 大使館に残っていた訓電を読むと、本省が交渉の延期を指示していたことが分かる。
+- READING :: たいしかんにのこっていたくんでんをよむと、ほんしょうがこうしょうのえんきをしじしていたことがわかる。
+- UK :: З телеграми, що збереглася в посольстві, видно, що міністерство наказало відкласти переговори.
+- FOCUS :: 訓電
+
+* Sense s-1811700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a6f853c9cfa01b9f0c70d2d90f15f9bc21284616c030d1f7cc5c5c1f95f3c753
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1811700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: telegrafische Instruktion
+** Ukrainian glosses
+
+* Sense s-1811700-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d5fbb7078503ba810cd901f650ee414ea4d2f0e13f60c8f523c231a2407aea08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1811700-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: инструкция (указания) по телеграфу
+*** en-s-1811700-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} посылать инструкции по телеграфу
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1811700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1811700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くんでん

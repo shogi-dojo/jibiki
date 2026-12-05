@@ -1,0 +1,181 @@
+#+TITLE: 死に後れる
+#+JMDICT_ID: 1849070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しにおくれる
+#+ROMAJI: shiniokureru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1849070-001
+:PROPERTIES:
+:TEXT: 死に後れる
+:END:
+** Written form wf-1849070-002
+:PROPERTIES:
+:TEXT: 死に遅れる
+:END:
+** Reading rd-1849070-001
+:PROPERTIES:
+:TEXT: しにおくれる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1849070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e40f6d1f1222c8819b3e06a004f4aa6ed55e9e7b662765cfb5311fec12f3373f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+** English glosses
+- to outlive
+** Ukrainian glosses
+*** uk-s-1849070-001-001
+:PROPERTIES:
+:END:
+- text :: пережити когось
+** Learner notes
+*** note-s-1849070-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне книжне дієслово, часто із сумним відтінком. Того, хто помер раніше, позначає частка に.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1849070-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 彼は妻に死に後れた。
+- READING :: かれはつまにしにおくれた。
+- UK :: Він пережив дружину.
+- FOCUS :: 死に後れた
+*** ex-1849070-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は祖父に死に後れ、十年ほど一人で暮らした。
+- READING :: そぼはそふにしにおくれ、じゅうねんほどひとりでくらした。
+- UK :: Бабуся пережила дідуся й ще років десять жила сама.
+- FOCUS :: 死に後れ
+*** ex-1849070-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 彼女は長年連れ添った夫に死に後れたが、二人で始めた小さな店を閉めずに守り続けた。
+- READING :: かのじょはながねんつれそったおっとにしにおくれたが、ふたりではじめたちいさなみせをしめずにまもりつづけた。
+- UK :: Вона пережила чоловіка, з яким прожила багато років, і далі тримала відкритою крамничку, яку вони заснували разом.
+- FOCUS :: 死に後れた
+
+* Sense s-1849070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20294c77b89271d31c687d54b4e8d30e196d8b989e535f8bff09dfd4e29e8677
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1849070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jmdn. überleben
+** Ukrainian glosses
+
+* Sense s-1849070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 40c5aef3d4a61cf8cc1af7f684e590cab3f30534a3b84efd3ec55ce1ae3d51c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1849070-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: túlél
+** Ukrainian glosses
+
+* Sense s-1849070-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f3d443d026c61a2e763173cc7ccc01c8a67f4629ca8a443f086b612bc978acae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1849070-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) пережить (кого-л.; свою славу и т. п.)
+*** en-s-1849070-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) выжить
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1849070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1849070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しにおくれる
+** Accent accent-rd-1849070-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1849070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しにおくれる

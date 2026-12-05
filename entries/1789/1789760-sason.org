@@ -1,0 +1,183 @@
+#+TITLE: 差損
+#+JMDICT_ID: 1789760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さそん
+#+ROMAJI: sason
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1789760-001
+:PROPERTIES:
+:TEXT: 差損
+:END:
+** Reading rd-1789760-001
+:PROPERTIES:
+:TEXT: さそん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1789760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62d956e6725d73d467f7e19719fa7a4b8c7809cf73be5b82fbf74898e82f1be0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (profit sheet) loss
+** Ukrainian glosses
+*** uk-s-1789760-001-001
+:PROPERTIES:
+:END:
+- text :: збиток від різниці в курсах або цінах
+** Learner notes
+*** note-s-1789760-001-001
+:PROPERTIES:
+:END:
+- UK :: У фінансовій звітності 為替差損 стосується валютних операцій. Протилежний термін — 差益.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1789760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 差損が出た。
+- READING :: さそんがでた。
+- UK :: Виник збиток від курсової різниці.
+- FOCUS :: 差損
+*** ex-1789760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 外貨を円に戻したら、差損が出た。
+- READING :: がいかをえんにもどしたら、さそんがでた。
+- UK :: Коли я обміняв іноземну валюту назад на єни, то втратив гроші через різницю в курсах.
+- FOCUS :: 差損
+*** ex-1789760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 代金を受け取るまでに為替相場が動いたため、会社は決算で差損を計上した。
+- READING :: だいきんをうけとるまでにかわせそうばがうごいたため、かいしゃはけっさんでさそんをけいじょうした。
+- UK :: До отримання оплати валютний курс змінився, тому компанія відобразила у фінансовій звітності збиток від курсової різниці.
+- FOCUS :: 差損
+
+* Sense s-1789760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e78cd164b83f527e8749a9fb8530169296ba686d3eb8c47232403442f6a008a4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kursverlust
+*** en-s-1789760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verlust durch Kauf und Verkauf
+** Ukrainian glosses
+
+* Sense s-1789760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bed89b1d61e3a87f53372c77cfbc2fbf816b1b36514db3c176795cf938888a56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789760-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elkallódás
+*** en-s-1789760-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elveszés
+*** en-s-1789760-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kár
+*** en-s-1789760-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: veszteség
+** Ukrainian glosses
+
+* Sense s-1789760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c17f33fe0216aaf0756a2aba1aaf6fa29b933e2c80671d3b4f08c0d2b2f082ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789760-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: убыток из-за разницы курсов
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1789760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1789760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: さそん

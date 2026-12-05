@@ -1,0 +1,152 @@
+#+TITLE: 田租
+#+JMDICT_ID: 1623890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんそ
+#+ROMAJI: denso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1623890-001
+:PROPERTIES:
+:TEXT: 田租
+:END:
+** Reading rd-1623890-001
+:PROPERTIES:
+:TEXT: でんそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1623890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7bb1f0e1c4981aef9f660b7f55fe2120df18bbf5a86f74c5e4672384e9a21a4c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- farm tariff
+- rice field tax
+** Ukrainian glosses
+*** uk-s-1623890-001-001
+:PROPERTIES:
+:END:
+- text :: податок з орної землі; податок із рисових полів
+** Learner notes
+*** note-s-1623890-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін. Залежно від доби та місцевості його могли сплачувати частиною врожаю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1623890-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 農民は田租を納めた。
+- READING :: のうみんはでんそをおさめた。
+- UK :: Селяни сплатили земельний податок.
+- FOCUS :: 田租
+*** ex-1623890-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この村では田租を米で納めていた。
+- READING :: このむらではでんそをこめでおさめていた。
+- UK :: У цьому селі податок із полів сплачували рисом.
+- FOCUS :: 田租
+*** ex-1623890-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 洪水で収穫が減った年には、村の代表が田租の減免を願い出た。
+- READING :: こうずいでしゅうかくがへったとしには、むらのだいひょうがでんそのげんめんをねがいでた。
+- UK :: Того року повінь зменшила врожай, тож представник села подав прохання знизити або скасувати податок із полів.
+- FOCUS :: 田租
+
+* Sense s-1623890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b4a95bd9fbbbfda4268cd4389f0fc8f030aff1fddeec3dc43a7d2fb0445081f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1623890-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rijstveldbelasting
+** Ukrainian glosses
+
+* Sense s-1623890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f54dc7f3f92ecc7dab85e6fb7406f8407b1d17b0cdc6f172436869d332668d80
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1623890-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steuer auf ein Feld (nach dem Ritsuryō-System)
+** Ukrainian glosses
+
+* Sense s-1623890-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: faa194276210d14dfb04d5b71e90f2960201eecc43bd48d9a6d758e7d8d7aee4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1623890-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: налог на рисовые поля
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1623890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1623890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: でんそ

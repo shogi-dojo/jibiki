@@ -1,0 +1,182 @@
+#+TITLE: 行き交い
+#+JMDICT_ID: 2600110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆきかい
+#+ROMAJI: yukikai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2600110-001
+:PROPERTIES:
+:TEXT: 行き交い
+:END:
+** Written form wf-2600110-002
+:PROPERTIES:
+:TEXT: 行交い
+:END:
+** Written form wf-2600110-003
+:PROPERTIES:
+:TEXT: 往き交い
+:END:
+** Reading rd-2600110-001
+:PROPERTIES:
+:TEXT: ゆきかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2600110-002
+:PROPERTIES:
+:TEXT: いきかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2600110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 161adc23a642db7afbc35985271882747a78d8cebb9dbd947aef973c84ab83fb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- coming and going
+- traffic
+** Ukrainian glosses
+*** uk-s-2600110-001-001
+:PROPERTIES:
+:END:
+- text :: рух перехожих; рух транспорту; ходіння туди-сюди
+** Learner notes
+*** note-s-2600110-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай описує людей або транспорт, що рухаються в різних напрямках. Типова сполука — 人の行き交い.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2600110-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 駅前は人の行き交いが多い。
+- READING :: えきまえはひとのゆきかいがおおい。
+- UK :: Перед станцією багато перехожих.
+- FOCUS :: 行き交い
+*** ex-2600110-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝はこの通りで車の行き交いが激しくなる。
+- READING :: あさはこのとおりでくるまのゆきかいがはげしくなる。
+- UK :: Уранці рух машин на цій вулиці пожвавлюється.
+- FOCUS :: 行き交い
+*** ex-2600110-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 新しい橋ができてから、朝の時間帯はこの辺りでも人や車の行き交いが目立つようになった。
+- READING :: あたらしいはしができてから、あさのじかんたいはこのあたりでもひとやくるまのゆきかいがめだつようになった。
+- UK :: Відколи збудували новий міст, уранці й тут стало помітно більше перехожих і машин.
+- FOCUS :: 行き交い
+
+* Sense s-2600110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d517f46e72dfa7ef5d1aedffe31fe0980cd78ee445423d11004d83c150b825de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2600110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verkehr
+*** en-s-2600110-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kommen und Gehen
+** Ukrainian glosses
+
+* Sense s-2600110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0cb9c5d58ecb70b1981a60a655e285d6493a575d18fe7d94cf2a0d5946ac9572
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2600110-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) хождение взад и вперёд; уличное движение
+*** en-s-2600110-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) связь, общение
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2600110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2600110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ゆきかい
+** Accent accent-rd-2600110-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2600110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ゆきかい

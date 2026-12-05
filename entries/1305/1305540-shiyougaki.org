@@ -1,0 +1,176 @@
+#+TITLE: 仕様書き
+#+JMDICT_ID: 1305540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しようがき
+#+ROMAJI: shiyougaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1305540-001
+:PROPERTIES:
+:TEXT: 仕様書き
+:END:
+** Reading rd-1305540-001
+:PROPERTIES:
+:TEXT: しようがき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1305540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af5bc1353332bc1f1d6b607cb36965cf665fd001786ceac69b6e07ebcd4afd39
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+*** Cross-references
+- 仕様書・1
+** English glosses
+- manual
+- instructions
+- guide
+** Ukrainian glosses
+*** uk-s-1305540-001-001
+:PROPERTIES:
+:END:
+- text :: інструкція; настанова; посібник
+** Learner notes
+*** note-s-1305540-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісна назва доданого до виробу тексту, з якого дізнаються, як ним користуватися. Звичніше казати 取扱説明書.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1305540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 303fc536de99e96990c3950b725a45f6b80fa76463de8e3acf90d68c932e03b4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+*** Cross-references
+- 仕様書・2
+** English glosses
+- specification document
+- specifications
+- blueprint
+** Ukrainian glosses
+*** uk-s-1305540-002-001
+:PROPERTIES:
+:END:
+- text :: технічна специфікація; технічні вимоги; робоче креслення
+** Learner notes
+*** note-s-1305540-002-001
+:PROPERTIES:
+:END:
+- UK :: У виробничому контексті 仕様書きどおりに означає, що роботу виконують за заданими параметрами. Звичніша форма 仕様書.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1305540-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 仕様書きを確認した。
+- READING :: しようがきをかくにんした。
+- UK :: Я перевірив технічну специфікацію.
+- FOCUS :: 仕様書き
+*** ex-1305540-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 棚の寸法は仕様書きに載っています。
+- READING :: たなのすんぽうはしようがきにのっています。
+- UK :: Розміри полиці зазначено в технічній специфікації.
+- FOCUS :: 仕様書き
+*** ex-1305540-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 試作品を作る前に、仕様書きに記された寸法と材料で問題がないか、工場の担当者に確かめた。
+- READING :: しさくひんをつくるまえに、しようがきにしるされたすんぽうとざいりょうでもんだいがないか、こうじょうのたんとうしゃにたしかめた。
+- UK :: Перш ніж виготовляти дослідний зразок, я уточнив у відповідального працівника заводу, чи підходять зазначені в специфікації розміри й матеріали.
+- FOCUS :: 仕様書き
+
+* Sense s-1305540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f1b698c1d353985404f7b67892cb7067cc358cac20e99bd96423263c4a1191cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1305540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spezifikation
+*** en-s-1305540-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dokument über die Spezifikationen
+** Ukrainian glosses
+
+* Sense s-1305540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9d9f4616ce9a07291e8716a031d0aa954ecc8774bb043cd3ebece5b5ec3f017a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1305540-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: спецификация
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1305540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1305540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しようがき

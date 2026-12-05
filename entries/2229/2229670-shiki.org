@@ -1,0 +1,152 @@
+#+TITLE: 鋪
+#+JMDICT_ID: 2229670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しき
+#+ROMAJI: shiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2229670-001
+:PROPERTIES:
+:TEXT: 鋪
+:END:
+** Reading rd-2229670-001
+:PROPERTIES:
+:TEXT: しき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2229670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e77d105cf37a5fbe66de7082f28d7fa5998a3ef0ea71d824f3db566fdc1cb613
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mine tunnel
+- mine shaft
+- mineshaft
+** Ukrainian glosses
+*** uk-s-2229670-001-001
+:PROPERTIES:
+:END:
+- text :: шахтна виробка; шахтний хід
+** Learner notes
+*** note-s-2229670-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне гірниче слово, яке трапляється, зокрема, у старих документах. У сучасних текстах горизонтальну виробку зазвичай називають 坑道.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2229670-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 古い鋪が残っている。
+- READING :: ふるいしきがのこっている。
+- UK :: Збереглася стара шахтна виробка.
+- FOCUS :: 鋪
+*** ex-2229670-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い地図に鋪の入り口が載っていた。
+- READING :: ふるいちずにしきのいりぐちがのっていた。
+- UK :: На старій карті був позначений вхід до шахтної виробки.
+- FOCUS :: 鋪
+*** ex-2229670-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 鉱山の古い記録を調べると、鉱石を運び出すために山の斜面に鋪が掘られていたことが分かった。
+- READING :: こうざんのふるいきろくをしらべると、こうせきをはこびだすためにやまのしゃめんにしきがほられていたことがわかった。
+- UK :: Старі записи копальні показали, що в схилі гори проклали шахтну виробку, якою вивозили руду.
+- FOCUS :: 鋪
+
+* Sense s-2229670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2a75d93c1562e268c458038b65fb849f136f486245f1deca043d018827aaf547
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229670-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abschnitt eines Bergwerkes
+** Ukrainian glosses
+
+* Sense s-2229670-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f96fbb5430805d7385ac625c3770f74222af5ae02d62785bce794350c84a6c96
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229670-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: участок шахты (рудника)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2229670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2229670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しき
+** Accent accent-rd-2229670-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2229670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しき

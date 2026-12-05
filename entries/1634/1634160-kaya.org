@@ -1,0 +1,212 @@
+#+TITLE: 榧
+#+JMDICT_ID: 1634160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かや
+#+ROMAJI: kaya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1634160-001
+:PROPERTIES:
+:TEXT: 榧
+:END:
+** Reading rd-1634160-001
+:PROPERTIES:
+:TEXT: かや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1634160-002
+:PROPERTIES:
+:TEXT: かえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ok
+** Reading rd-1634160-003
+:PROPERTIES:
+:TEXT: カヤ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1634160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f2200d5f3fa6fe77c1ce406324f4d7520676e1023d289ad2ccff04e8bd0ba73
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- kaya (Torreya nucifera)
+- Japanese nutmeg tree
+** Ukrainian glosses
+*** uk-s-1634160-001-001
+:PROPERTIES:
+:END:
+- text :: торея горіхоносна
+** Learner notes
+*** note-s-1634160-001-001
+:PROPERTIES:
+:END:
+- UK :: Вічнозелене хвойне дерево. Його деревину традиційно цінують для виготовлення дощок для ґо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1634160-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 庭に榧がある。
+- READING :: にわにかやがある。
+- UK :: У саду росте торея.
+- FOCUS :: 榧
+*** ex-1634160-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寺の裏に大きな榧の木が立っている。
+- READING :: てらのうらにおおきなかやのきがたっている。
+- UK :: За храмом росте велика торея.
+- FOCUS :: 榧
+*** ex-1634160-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖父が使っていた碁盤は榧の木で作られていて、今も家に残っている。
+- READING :: そふがつかっていたごばんはかやのきでつくられていて、いまもいえにのこっている。
+- UK :: Дошку для ґо, якою користувався дідусь, зробили з деревини тореї, і вона досі зберігається в нас удома.
+- FOCUS :: 榧
+
+* Sense s-1634160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4fee730521ab7c17c2a5014623df17d8fc04c68589338145b24d39012a4be97e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1634160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Nusseibe
+*** en-s-1634160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Torreya nucifera
+** Ukrainian glosses
+
+* Sense s-1634160-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b76b8e46c148d97e5073aa43f8a649bae2259cf238245aabb48c225df5774c3e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1634160-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: торрейя, Torreya nucigera (Sieb. et Zucc. (хвойное вечнозелёное дерево)
+** Ukrainian glosses
+
+* Sense s-1634160-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: df366bca93f002139470a842249ad6c1f88af90837049b952bebabaeecc570a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1634160-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nogal de torreya
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1634160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1634160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かや
+** Accent accent-rd-1634160-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1634160-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かえ
+** Accent accent-rd-1634160-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1634160-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: カヤ

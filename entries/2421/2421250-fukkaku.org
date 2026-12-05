@@ -1,0 +1,175 @@
+#+TITLE: 伏角
+#+JMDICT_ID: 2421250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふっかく
+#+ROMAJI: fukkaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2421250-001
+:PROPERTIES:
+:TEXT: 伏角
+:END:
+** Reading rd-2421250-001
+:PROPERTIES:
+:TEXT: ふっかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2421250-002
+:PROPERTIES:
+:TEXT: ふくかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2421250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eb20d1e34c4ee33c9c8405cd0eb5d52b1cb115754e0e848fe5a43483e3bdbea1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dip (angle that the direction of a compass needle makes with the horizon)
+** Ukrainian glosses
+*** uk-s-2421250-001-001
+:PROPERTIES:
+:END:
+- text :: магнітний нахил; кут магнітного нахилу
+** Learner notes
+*** note-s-2421250-001-001
+:PROPERTIES:
+:END:
+- UK :: Під час вимірювання магнітна стрілка має вільно повертатися у вертикальній площині.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2421250-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここで伏角を測った。
+- READING :: ここでふっかくをはかった。
+- UK :: Тут виміряли магнітний нахил.
+- FOCUS :: 伏角
+*** ex-2421250-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 理科の授業で、磁針の伏角を測った。
+- READING :: りかのじゅぎょうで、じしんのふっかくをはかった。
+- UK :: На уроці природознавства ми виміряли кут нахилу магнітної стрілки.
+- FOCUS :: 伏角
+*** ex-2421250-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 同じ磁針を使って各地で伏角を測ると、場所によって値が違うことが分かった。
+- READING :: おなじじしんをつかってかくちでふっかくをはかると、ばしょによってあたいがちがうことがわかった。
+- UK :: Коли ми виміряли магнітний нахил у різних місцях тією самою стрілкою, виявилося, що значення різняться.
+- FOCUS :: 伏角
+
+* Sense s-2421250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7957b1de7796220c5094948bf11460cb5afb0e4aff94264324b618c41da778e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2421250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inklination
+** Ukrainian glosses
+
+* Sense s-2421250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9ee1e14fefc8caa9d14d8a1f24bbf44bc88b956ea3c59c93bc2e708d9712c2a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2421250-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Deklinationswinkel
+** Ukrainian glosses
+
+* Sense s-2421250-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1a375f26a45fdcf2f139c1d27b8633796d35cc131d01b6adbed2b35adebd85ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2421250-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: угол склонения (магнитной стрелки)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2421250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2421250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ふっかく
+** Accent accent-rd-2421250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2421250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ふくかく

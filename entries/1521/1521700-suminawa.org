@@ -1,0 +1,154 @@
+#+TITLE: 墨繩
+#+JMDICT_ID: 1521700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すみなわ
+#+ROMAJI: suminawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1521700-001
+:PROPERTIES:
+:TEXT: 墨繩
+:END:
+** Written form wf-1521700-002
+:PROPERTIES:
+:TEXT: 墨縄
+:END:
+** Reading rd-1521700-001
+:PROPERTIES:
+:TEXT: すみなわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1521700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f7cff2746d4a982498bc95ad54ea51ac01a4f07984e124c103589656904f743
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inked marking string
+** Ukrainian glosses
+*** uk-s-1521700-001-001
+:PROPERTIES:
+:END:
+- text :: розмічальний шнур із тушшю; відбивний шнур із тушшю
+** Learner notes
+*** note-s-1521700-001-001
+:PROPERTIES:
+:END:
+- UK :: Тесляр натягує шнур, а тоді відпускає його, щоб відбити пряму лінію. У сучасному записі також уживають 墨縄.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1521700-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 墨繩を張った。
+- READING :: すみなわをはった。
+- UK :: Я натягнув розмічальний шнур із тушшю.
+- FOCUS :: 墨繩
+*** ex-1521700-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大工は板に墨繩で線を引いた。
+- READING :: だいくはいたにすみなわでせんをひいた。
+- UK :: Тесля відбив на дошці лінію шнуром із тушшю.
+- FOCUS :: 墨繩
+*** ex-1521700-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長い板をまっすぐ切れるように、大工は両端の印に合わせて墨繩で線を引いた。
+- READING :: ながいいたをまっすぐきれるように、だいくはりょうたんのしるしにあわせてすみなわでせんをひいた。
+- UK :: Щоб рівно розпиляти довгу дошку, тесля відбив шнуром із тушшю лінію між позначками на її кінцях.
+- FOCUS :: 墨繩
+
+* Sense s-1521700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1ef9774078f04ab45b1280cafb9f8491b6c76057635e044102081560eb7972a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1521700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eingefärbte Schnur der Zimmerleute zum Anzeichnen und als Lot
+** Ukrainian glosses
+
+* Sense s-1521700-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2cd2917217897e1c917ea643c9704883f31f6a4d64bdc20d23d8e6231a753625
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1521700-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) すみ【墨】2
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1521700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1521700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: すみなわ
+** Accent accent-rd-1521700-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1521700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: すみなわ

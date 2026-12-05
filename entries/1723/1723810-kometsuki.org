@@ -1,0 +1,180 @@
+#+TITLE: 米搗き
+#+JMDICT_ID: 1723810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こめつき
+#+ROMAJI: kometsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1723810-001
+:PROPERTIES:
+:TEXT: 米搗き
+:END:
+** Written form wf-1723810-002
+:PROPERTIES:
+:TEXT: 米つき
+:END:
+** Reading rd-1723810-001
+:PROPERTIES:
+:TEXT: こめつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1723810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 580061a642fbb530ae8c4c8b4db1f54a9a49704ffbb7555797ce717a126ea679
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rice polishing
+** Ukrainian glosses
+*** uk-s-1723810-001-001
+:PROPERTIES:
+:END:
+- text :: шліфування рису
+** Learner notes
+*** note-s-1723810-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово часто трапляється в описах традиційної обробки зерна в ступі. Сучасна загальна назва цієї операції — 精米.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1723810-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 祖父が米搗きをした。
+- READING :: そふがこめつきをした。
+- UK :: Дідусь відшліфував рис.
+- FOCUS :: 米搗き
+*** ex-1723810-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 体験教室で、子どもたちが臼を使って米搗きをした。
+- READING :: たいけんきょうしつで、こどもたちがうすをつかってこめつきをした。
+- UK :: На практичному занятті діти шліфували рис у ступі.
+- FOCUS :: 米搗き
+*** ex-1723810-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔の暮らしを紹介する催しで米搗きを体験し、玄米が少しずつ白くなる様子を観察した。
+- READING :: むかしのくらしをしょうかいするもよおしでこめつきをたいけんし、げんまいがすこしずつしろくなるようすをかんさつした。
+- UK :: На заході про давній побут ми спробували шліфувати рис і побачили, як нешліфовані зерна поступово біліють.
+- FOCUS :: 米搗き
+
+* Sense s-1723810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3a8e578bdec4e209b479d78ab538a341ac06607f3b722404c01e937ac7ce9236
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1723810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reispolieren
+** Ukrainian glosses
+
+* Sense s-1723810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 146d197906b8e455803d125c1e215aa1fdadd7437a4e0b501b46ed17a141df74
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1723810-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reispolierer
+** Ukrainian glosses
+
+* Sense s-1723810-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0cfc7715df11214efd5ec2ebbd93f0ec4a9f8cfb4e316a33f1b25c09df52dc73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1723810-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) шелушение (обдирка) риса
+*** en-s-1723810-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) обдирщик риса
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1723810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1723810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こめつき
+** Accent accent-rd-1723810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1723810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こめつき

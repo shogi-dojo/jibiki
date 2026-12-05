@@ -1,0 +1,196 @@
+#+TITLE: 正弦
+#+JMDICT_ID: 1377050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいげん
+#+ROMAJI: seigen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1377050-001
+:PROPERTIES:
+:TEXT: 正弦
+:END:
+** Reading rd-1377050-001
+:PROPERTIES:
+:TEXT: せいげん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1377050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 67600932f5cab711ba633cc6fa711c621ee2a79960c6e7d0a898abb59b17889d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- sine
+** Ukrainian glosses
+*** uk-s-1377050-001-001
+:PROPERTIES:
+:END:
+- text :: синус
+** Learner notes
+*** note-s-1377050-001-001
+:PROPERTIES:
+:END:
+- UK :: У формулах позначається sin. Часто трапляється у сполуках 正弦波 й 正弦定理.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1377050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この角の正弦を求めよう。
+- READING :: このかくのせいげんをもとめよう。
+- UK :: Знайдімо синус цього кута.
+- FOCUS :: 正弦
+*** ex-1377050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で、角度と正弦の値の関係をグラフにした。
+- READING :: じゅぎょうで、かくどとせいげんのあたいのかんけいをぐらふにした。
+- UK :: На уроці ми побудували графік залежності синуса від кута.
+- FOCUS :: 正弦
+*** ex-1377050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 直角三角形では、ある鋭角の正弦は、その角の向かいにある辺の長さを斜辺の長さで割れば求められる。
+- READING :: ちょっかくさんかくけいでは、あるえいかくのせいげんは、そのかくのむかいにあるへんのながさをしゃへんのながさでわればもとめられる。
+- UK :: У прямокутному трикутнику синус гострого кута можна знайти, поділивши довжину протилежного катета на довжину гіпотенузи.
+- FOCUS :: 正弦
+
+* Sense s-1377050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 69e81ff70f8b552996286145859c358a42fc0eee13f91f42b381cfe32639e397
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sinus
+** Ukrainian glosses
+
+* Sense s-1377050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6cd088b6aedcfbff0b2036e8a62cb733ff40a9cb432d32496c88e2cee038c925
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377050-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nélkül
+*** en-s-1377050-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szinusz
+** Ukrainian glosses
+
+* Sense s-1377050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 50133d9a87d4e32e55982b70bd811ebcffb9a8d9b642641031c0ca0a7ddba075
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377050-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) синус
+** Ukrainian glosses
+
+* Sense s-1377050-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: efbceb99c7f18ffe90d729ac9e030706d5acfe42fead8c4fa3c65220b7e911ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377050-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: seno (matemáticas)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1377050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1377050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: せいげん
+** Accent accent-rd-1377050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1377050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: せいげん

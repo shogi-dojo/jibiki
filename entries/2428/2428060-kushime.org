@@ -1,0 +1,159 @@
+#+TITLE: 櫛目
+#+JMDICT_ID: 2428060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くしめ
+#+ROMAJI: kushime
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2428060-001
+:PROPERTIES:
+:TEXT: 櫛目
+:END:
+** Written form wf-2428060-002
+:PROPERTIES:
+:TEXT: くし目
+:END:
+** Written form wf-2428060-003
+:PROPERTIES:
+:TEXT: クシ目
+:END:
+** Reading rd-2428060-001
+:PROPERTIES:
+:TEXT: くしめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2428060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a831cdb4df06f423ace4dc664c12f3be225cb02f1c91b68093011106cdeb1a1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (sign of) combing
+- comb pattern (esp. pottery)
+** Ukrainian glosses
+*** uk-s-2428060-001-001
+:PROPERTIES:
+:END:
+- text :: сліди від гребінця; гребінчастий візерунок
+** Learner notes
+*** note-s-2428060-001-001
+:PROPERTIES:
+:END:
+- UK :: У кераміці так називають паралельні борозенки, які залишає зубчастий інструмент на вологій глині.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2428060-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 器に櫛目がある。
+- READING :: うつわにくしめがある。
+- UK :: На посудині є гребінчастий візерунок.
+- FOCUS :: 櫛目
+*** ex-2428060-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 粘土が柔らかいうちに櫛目をつけた。
+- READING :: ねんどがやわらかいうちにくしめをつけた。
+- UK :: Я наніс гребінчастий візерунок, поки глина була м'якою.
+- FOCUS :: 櫛目
+*** ex-2428060-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 壺をよく見ると、肩のあたりに細かな櫛目が波のように連なっている。
+- READING :: つぼをよくみると、かたのあたりにこまかなくしめがなみのようにつらなっている。
+- UK :: Якщо придивитися до глека, біля плічок видно дрібні борозенки від гребінця, що тягнуться хвилею.
+- FOCUS :: 櫛目
+
+* Sense s-2428060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fde91c3dade630e758264f41371de88c711f8df2988f9399227b663588309336
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2428060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: die Spur der Kammzinken im Haar
+** Ukrainian glosses
+
+* Sense s-2428060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 803b9d4ddbea2053ec59f641e2fd7fbad9386c07c4b5512bbb6ca7dc16db469f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2428060-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: след от гребня (в волосах)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2428060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2428060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くしめ
+** Accent accent-rd-2428060-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2428060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くしめ

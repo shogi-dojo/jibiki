@@ -1,0 +1,171 @@
+#+TITLE: かすみ目
+#+JMDICT_ID: 1822570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かすみめ
+#+ROMAJI: kasumime
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1822570-001
+:PROPERTIES:
+:TEXT: かすみ目
+:END:
+** Written form wf-1822570-002
+:PROPERTIES:
+:TEXT: 翳目
+:END:
+** Written form wf-1822570-003
+:PROPERTIES:
+:TEXT: 翳み目
+:END:
+** Written form wf-1822570-004
+:PROPERTIES:
+:TEXT: 霞目
+:END:
+** Reading rd-1822570-001
+:PROPERTIES:
+:TEXT: かすみめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1822570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e8e9f351246ffb418d8c87a232b21f76bdabd677ef7db6c31c4a56c743ddbeaf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- partial blindness
+- dim eyesight
+** Ukrainian glosses
+*** uk-s-1822570-001-001
+:PROPERTIES:
+:END:
+- text :: затуманений зір; нечіткий зір
+** Learner notes
+*** note-s-1822570-001-001
+:PROPERTIES:
+:END:
+- UK :: Звична назва симптому, коли предмети чи літери видно наче крізь імлу. Може йтися про тимчасове відчуття.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1822570-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: かすみ目が気になる。
+- READING :: かすみめがきになる。
+- UK :: Мене турбує затуманений зір.
+- FOCUS :: かすみ目
+*** ex-1822570-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夕方になるとかすみ目で文字が読みにくい。
+- READING :: ゆうがたになるとかすみめでもじがよみにくい。
+- UK :: Надвечір зір затуманюється, і мені важко читати.
+- FOCUS :: かすみ目
+*** ex-1822570-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 休憩を取ってもかすみ目が続いたので、仕事の帰りに眼科を受診した。
+- READING :: きゅうけいをとってもかすみめがつづいたので、しごとのかえりにがんかをじゅしんした。
+- UK :: Зір залишався нечітким навіть після перерви, тож дорогою з роботи я зайшов до офтальмолога.
+- FOCUS :: かすみ目
+
+* Sense s-1822570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c0ab7df72919c53eeea94921c3710ecf9e86c4af7cc3b60db9e79c484f6daa7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurzsichtige Augen
+*** en-s-1822570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: halbblinde Augen
+** Ukrainian glosses
+
+* Sense s-1822570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a65daade1a10162379404151d78c2121ac69d9c0a4cbfda3bae2b307c98aac1c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822570-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: подслеповатые (слабые) глаза
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1822570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1822570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かすみめ
+** Accent accent-rd-1822570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1822570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かすみめ

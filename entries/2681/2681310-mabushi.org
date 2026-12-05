@@ -1,0 +1,149 @@
+#+TITLE: 蔟
+#+JMDICT_ID: 2681310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まぶし
+#+ROMAJI: mabushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2681310-001
+:PROPERTIES:
+:TEXT: 蔟
+:END:
+** Written form wf-2681310-002
+:PROPERTIES:
+:TEXT: 蚕簿
+:END:
+** Written form wf-2681310-003
+:PROPERTIES:
+:TEXT: 簇
+:END:
+** Reading rd-2681310-001
+:PROPERTIES:
+:TEXT: まぶし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 蔟
+- 蚕簿
+** Reading rd-2681310-002
+:PROPERTIES:
+:TEXT: ぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 蔟
+- 簇
+
+* Sense s-2681310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24aed6fe55ecde62d2aac17dade18f16baf54877e0f740e090a277c61580b45f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cocoon holders
+** Ukrainian glosses
+*** uk-s-2681310-001-001
+:PROPERTIES:
+:END:
+- text :: коконник для шовкопрядів
+** Learner notes
+*** note-s-2681310-001-001
+:PROPERTIES:
+:END:
+- UK :: Гусінь пересаджують у комірки, коли вона готова прясти. Так кокони виростають окремо один від одного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2681310-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 蔟を並べた。
+- READING :: まぶしをならべた。
+- UK :: Розставили коконники.
+- FOCUS :: 蔟
+*** ex-2681310-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 蚕を一匹ずつ蔟に移した。
+- READING :: かいこをいっぴきずつまぶしにうつした。
+- UK :: Гусінь шовкопряда по одній пересадили в коконник.
+- FOCUS :: 蔟
+*** ex-2681310-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 蔟の中で蚕が繭を作り終えるまで、なるべく触らないようにした。
+- READING :: まぶしのなかでかいこがまゆをつくりおえるまで、なるべくさわらないようにした。
+- UK :: Поки шовкопряди плели кокони, ми намагалися зайвий раз їх не чіпати.
+- FOCUS :: 蔟
+
+* Sense s-2681310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8a2e4301c2c94150c5d9791938967d92fe7b1d7a048b6fc729836d4dbb478565
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2681310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seidenraupengestell (Gestell aus Stroh, auf dem sich Seidenraupen leicht verpuppen können)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2681310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2681310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: まぶし
+** Accent accent-rd-2681310-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2681310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: まぶし

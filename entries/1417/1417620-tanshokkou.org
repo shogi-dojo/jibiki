@@ -1,0 +1,157 @@
+#+TITLE: 単色光
+#+JMDICT_ID: 1417620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんしょっこう
+#+ROMAJI: tanshokkou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1417620-001
+:PROPERTIES:
+:TEXT: 単色光
+:END:
+** Reading rd-1417620-001
+:PROPERTIES:
+:TEXT: たんしょっこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1417620-002
+:PROPERTIES:
+:TEXT: たんしょくこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1417620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 642d94f2f766518c615ff949381b3842cd0284a9e92825ec6fe40bbb2f867679
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- monochromatic light
+** Ukrainian glosses
+*** uk-s-1417620-001-001
+:PROPERTIES:
+:END:
+- text :: монохроматичне світло
+** Learner notes
+*** note-s-1417620-001-001
+:PROPERTIES:
+:END:
+- UK :: У фізиці мають на увазі одну довжину хвилі. У дослідах так називають і світло з дуже вузьким спектром.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1417620-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 単色光を当てる。
+- READING :: たんしょっこうをあてる。
+- UK :: Спрямовуємо монохроматичне світло на зразок.
+- FOCUS :: 単色光
+*** ex-1417620-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日の実験では赤い単色光を使った。
+- READING :: きょうのじっけんではあかいたんしょっこうをつかった。
+- UK :: У сьогоднішньому досліді ми використали червоне монохроматичне світло.
+- FOCUS :: 単色光
+*** ex-1417620-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 白い光と単色光をそれぞれプリズムに通し、出てきた光の違いを観察した。
+- READING :: しろいひかりとたんしょっこうをそれぞれぷりずむにとおし、でてきたひかりのちがいをかんさつした。
+- UK :: Ми пропустили крізь призму окремо біле й монохроматичне світло та порівняли, що вийшло.
+- FOCUS :: 単色光
+
+* Sense s-1417620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d6ed8b2da776153f43eec7a9a769f8b6809e8dfe66b06d7b5c5c8a43167760ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1417620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: monochromatisches Licht
+** Ukrainian glosses
+
+* Sense s-1417620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3d023c2e4693a7eddc311a6e3193815a872874aa32b350e934b9209f1f1ebe97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1417620-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: монохроматический свет
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1417620-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1417620-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: たんしょくこう
+** Accent accent-rd-1417620-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1417620-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: たんしょくこう

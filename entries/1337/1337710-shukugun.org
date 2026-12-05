@@ -1,0 +1,139 @@
+#+TITLE: 粛軍
+#+JMDICT_ID: 1337710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅくぐん
+#+ROMAJI: shukugun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1337710-001
+:PROPERTIES:
+:TEXT: 粛軍
+:END:
+*** Priorities
+- news2
+- nf47
+** Reading rd-1337710-001
+:PROPERTIES:
+:TEXT: しゅくぐん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf47
+
+* Sense s-1337710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd801f04fb1296f036d0438e2fbc89e096ef21698372d664933a9c098d22b744
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- army purge
+** Ukrainian glosses
+*** uk-s-1337710-001-001
+:PROPERTIES:
+:END:
+- text :: чистка в армії
+** Learner notes
+*** note-s-1337710-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово з політичного й історичного контексту. Часто стосується усунення з посад офіцерів, яких влада вважає нелояльними.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1337710-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 粛軍が始まった。
+- READING :: しゅくぐんがはじまった。
+- UK :: В армії почалася чистка.
+- FOCUS :: 粛軍
+*** ex-1337710-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新聞は、粛軍で将校が相次いで解任されたと伝えた。
+- READING :: しんぶんは、しゅくぐんでしょうこうがあいついでかいにんされたとつたえた。
+- UK :: Газета повідомила, що під час армійської чистки офіцерів одного за одним усували з посад.
+- FOCUS :: 粛軍
+*** ex-1337710-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 政権交代の直後に行われた粛軍によって、軍の指揮系統は大きく変わった。
+- READING :: せいけんこうたいのちょくごにおこなわれたしゅくぐんによって、ぐんのしきけいとうはおおきくかわった。
+- UK :: Через чистку, проведену відразу після зміни влади, структура армійського командування істотно змінилася.
+- FOCUS :: 粛軍
+
+* Sense s-1337710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 50fb31bb6f2099caeddf6c6ccc7df4bb74150ce113b44e63db33dbfd7483a25a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1337710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Säuberungsaktion in der Armee
+** Ukrainian glosses
+
+* Sense s-1337710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 25de57858d2898517fb86df21355bffe08edc12e90eb86439553be1fcf984c1f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1337710-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) чистка [в] армии
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1337710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1337710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しゅくぐん

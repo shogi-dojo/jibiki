@@ -1,0 +1,116 @@
+#+TITLE: 上荷
+#+JMDICT_ID: 1352750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うわに
+#+ROMAJI: uwani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1352750-001
+:PROPERTIES:
+:TEXT: 上荷
+:END:
+** Reading rd-1352750-001
+:PROPERTIES:
+:TEXT: うわに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1352750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7c001cba0f057747a4d193202bb85c4a9c518682f2bd8ac7dda384aec71bba69
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- top cargo
+- top of the load
+** Ukrainian glosses
+*** uk-s-1352750-001-001
+:PROPERTIES:
+:END:
+- text :: верхній вантаж; верхня частина вантажу
+** Learner notes
+*** note-s-1352750-001-001
+:PROPERTIES:
+:END:
+- UK :: У транспортному контексті йдеться про те, що лежить поверх решти поклажі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1352750-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 上荷を先に下ろす。
+- READING :: うわにをさきにおろす。
+- UK :: Спочатку знімаємо верхній вантаж.
+- FOCUS :: 上荷
+*** ex-1352750-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 上荷がずれないように、ベルトで固定した。
+- READING :: うわにがずれないように、べるとでこていした。
+- UK :: Верхній вантаж закріпили ременем, щоб він не зсунувся.
+- FOCUS :: 上荷
+*** ex-1352750-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 倉庫に着いたら、上荷から順に下ろして、箱に傷がないか確かめてください。
+- READING :: そうこについたら、うわにからじゅんにおろして、はこにきずがないかたしかめてください。
+- UK :: Коли приїдете на склад, розвантажуйте, починаючи з верхнього вантажу, і перевіряйте, чи цілі коробки.
+- FOCUS :: 上荷
+
+* Sense s-1352750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 432ab0dca402390c033ad4688e80497405da5ec4019357c387bd20c80d929659
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1352750-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: палубный груз
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1352750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1352750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: うわに

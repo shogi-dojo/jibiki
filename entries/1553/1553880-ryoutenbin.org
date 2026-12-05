@@ -1,0 +1,164 @@
+#+TITLE: 両天秤
+#+JMDICT_ID: 1553880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうてんびん
+#+ROMAJI: ryoutenbin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1553880-001
+:PROPERTIES:
+:TEXT: 両天秤
+:END:
+** Written form wf-1553880-002
+:PROPERTIES:
+:TEXT: 両てんびん
+:END:
+*** Information
+- sK
+** Reading rd-1553880-001
+:PROPERTIES:
+:TEXT: りょうてんびん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1553880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f27af64d183855c34c84ca44255727153d117c43c231ddd4caf2a51c93edf63
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- two alternatives
+** Ukrainian glosses
+*** uk-s-1553880-001-001
+:PROPERTIES:
+:END:
+- text :: два варіанти; дві можливості
+** Learner notes
+*** note-s-1553880-001-001
+:PROPERTIES:
+:END:
+- UK :: У вислові 両天秤にかける часто йдеться про те, що людина лишає собі обидві можливості, щоб визначитися згодом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1553880-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 両天秤にかけている。
+- READING :: りょうてんびんにかけている。
+- UK :: Я поки тримаю відкритими обидва варіанти.
+- FOCUS :: 両天秤
+*** ex-1553880-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 就職と進学を両天秤にかけている。
+- READING :: しゅうしょくとしんがくをりょうてんびんにかけている。
+- UK :: Я поки розглядаю обидва варіанти: піти працювати або продовжити навчання.
+- FOCUS :: 両天秤
+*** ex-1553880-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 彼は二つの会社を両天秤にかけ、どちらの条件が自分に合うか見極めてから返事をするつもりだ。
+- READING :: かれはふたつのかいしゃをりょうてんびんにかけ、どちらのじょうけんがじぶんにあうかみきわめてからへんじをするつもりだ。
+- UK :: Він поки не відмовляється від жодної з двох компаній і планує відповісти, коли з'ясує, чиї умови йому більше підходять.
+- FOCUS :: 両天秤
+
+* Sense s-1553880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ecd7a54eb22f3708a41045c2d5f0849aa380749f91ddcf0e6f6d58a24ae4c45
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1553880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zwei Alternativen
+*** en-s-1553880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zwei Eisen im Feuer
+** Ukrainian glosses
+
+* Sense s-1553880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b8c2d593204d189b8a559b67857582017af9b32ed04d76da9db84b99d94ba43a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1553880-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (связ.:)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1553880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1553880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: りょうてんびん
+** Accent accent-rd-1553880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1553880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: りょうてんびん

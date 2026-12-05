@@ -1,0 +1,183 @@
+#+TITLE: 電送
+#+JMDICT_ID: 1443590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんそう
+#+ROMAJI: densou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1443590-001
+:PROPERTIES:
+:TEXT: 電送
+:END:
+*** Priorities
+- news2
+- nf41
+** Reading rd-1443590-001
+:PROPERTIES:
+:TEXT: でんそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf41
+
+* Sense s-1443590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b65409e8427d251c50f974debc2e9362ead6e536fa6bf67937c960b2d243a251
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- electronic transmission (of data)
+** Ukrainian glosses
+*** uk-s-1443590-001-001
+:PROPERTIES:
+:END:
+- text :: передавання даних електронними засобами; передавати дані електронними засобами
+** Learner notes
+*** note-s-1443590-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних і службових текстах об'єкт позначають часткою を, як у 画像を電送する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1443590-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 画像を電送した。
+- READING :: がぞうをでんそうした。
+- UK :: Зображення передали електронними засобами.
+- FOCUS :: 電送した
+*** ex-1443590-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 記入した申込書を本部に電送した。
+- READING :: きにゅうしたもうしこみしょをほんぶにでんそうした。
+- UK :: Заповнену заяву надіслали до головного офісу в електронному вигляді.
+- FOCUS :: 電送した
+*** ex-1443590-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 現場で撮影した写真を編集部に電送し、担当者に内容を確認してもらった。
+- READING :: げんばでさつえいしたしゃしんをへんしゅうぶにでんそうし、たんとうしゃにないようをかくにんしてもらった。
+- UK :: Знімки з місця подій передали до редакції електронними засобами й попросили відповідального працівника їх переглянути.
+- FOCUS :: 電送し
+
+* Sense s-1443590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 13cee8dd1d19b0c9d136b6eb57f9f5c977c8de6669284ac39bb827225a565d4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: drahtlos übermitteln
+*** en-s-1443590-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektronische Übermittlung
+*** en-s-1443590-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: drahtlose Übermittlung
+** Ukrainian glosses
+
+* Sense s-1443590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3df309dc44df872a166edeb2cc2c9095fbf97b412098d3f5c25608d97e9b22b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443590-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) передача (по проводам или беспроволочная)
+*** en-s-1443590-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} телеграфировать, передавать по телеграфу (радиотелеграфу)
+** Ukrainian glosses
+
+* Sense s-1443590-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9fdf5ea3b1507551271fa6bc57a47b3927aae3d22fcc4d9307e6286f2078a618
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443590-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: telefaksimil
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1443590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1443590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: でんそう

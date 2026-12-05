@@ -1,0 +1,196 @@
+#+TITLE: 太刀持ち
+#+JMDICT_ID: 1787270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たちもち
+#+ROMAJI: tachimochi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1787270-001
+:PROPERTIES:
+:TEXT: 太刀持ち
+:END:
+** Written form wf-1787270-002
+:PROPERTIES:
+:TEXT: 太刀持
+:END:
+** Reading rd-1787270-001
+:PROPERTIES:
+:TEXT: たちもち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1787270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 34f0b74c80ea86a3db405e1cf0be91e970d7acbf6111542fa8f2879f33e4b5d9
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sword-bearer (subordinate whose job it is to hold their master's sword)
+** Ukrainian glosses
+*** uk-s-1787270-001-001
+:PROPERTIES:
+:END:
+- text :: мечоносець; слуга, що носить меч пана
+** Learner notes
+*** note-s-1787270-001-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні слово трапляється переважно в історичних описах і художніх творах про минуле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1787270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5950fb94a0385d6887bbc6a80666fcdf13d66ae00bba8f7a821dcd479566a358
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- sumo
+** English glosses
+- rikishi carrying a sword who follows the yokozuna to the ring during his ring-entering ceremony
+** Ukrainian glosses
+*** uk-s-1787270-002-001
+:PROPERTIES:
+:END:
+- text :: борець сумо з мечем у почті йокодзуни
+** Learner notes
+*** note-s-1787270-002-001
+:PROPERTIES:
+:END:
+- UK :: Назва ролі в церемонії 土俵入り. Інший борець у почті, 露払い, іде перед йокодзуною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1787270-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 彼は太刀持ちを務めた。
+- READING :: かれはたちもちをつとめた。
+- UK :: На церемонії він ніс меч йокодзуни.
+- FOCUS :: 太刀持ち
+*** ex-1787270-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 横綱の後ろを太刀持ちが歩いていた。
+- READING :: よこづなのうしろをたちもちがあるいていた。
+- UK :: За йокодзуною йшов борець із мечем.
+- FOCUS :: 太刀持ち
+*** ex-1787270-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖父は横綱の土俵入りを見るたびに、その日の太刀持ちが誰かを教えてくれる。
+- READING :: そふはよこづなのどひょういりをみるたびに、そのひのたちもちがだれかをおしえてくれる。
+- UK :: Щоразу, коли ми дивимося церемонію виходу йокодзуни на поміст, дідусь каже мені, хто того дня несе меч.
+- FOCUS :: 太刀持ち
+
+* Sense s-1787270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 33989c49a5467a75d926c736c84d2a5a10c810c1292c49e5a95c16e6894e35cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1787270-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwertträger
+** Ukrainian glosses
+
+* Sense s-1787270-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 28c6531c2df203bce54f9e42c94063a3160411e9ddb0f08b586156fd3194c0f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1787270-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) меченосец, оруженосец
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1787270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1787270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: たちもち
+** Accent accent-rd-1787270-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1787270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: たちもち
+** Accent accent-rd-1787270-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1787270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: たちもち

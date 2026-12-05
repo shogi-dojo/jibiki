@@ -1,0 +1,294 @@
+#+TITLE: 二乗
+#+JMDICT_ID: 1462370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にじょう
+#+ROMAJI: nijou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1462370-001
+:PROPERTIES:
+:TEXT: 二乗
+:END:
+** Written form wf-1462370-002
+:PROPERTIES:
+:TEXT: ２乗
+:END:
+** Written form wf-1462370-003
+:PROPERTIES:
+:TEXT: 自乗
+:END:
+** Reading rd-1462370-001
+:PROPERTIES:
+:TEXT: にじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 二乗
+- ２乗
+** Reading rd-1462370-002
+:PROPERTIES:
+:TEXT: じじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1462370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 74f3741472ff94ea470c65e515a29ffc882877fb412e1419ec3bedb2a8c92faa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- math
+** English glosses
+- square (of a number)
+- multiplying (a number) by itself
+- second power
+** Ukrainian glosses
+*** uk-s-1462370-001-001
+:PROPERTIES:
+:END:
+- text :: квадрат числа; другий степінь; піднесення до квадрата
+** Learner notes
+*** note-s-1462370-001-001
+:PROPERTIES:
+:END:
+- UK :: У вислові 数を二乗する число є прямим додатком із часткою を.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1462370-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 三の二乗は九だ。
+- READING :: さんのにじょうはきゅうだ。
+- UK :: Три в квадраті дорівнює дев'яти.
+- FOCUS :: 二乗
+*** ex-1462370-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この数を二乗すると、百になります。
+- READING :: このかずをにじょうすると、ひゃくになります。
+- UK :: Якщо піднести це число до квадрата, вийде сто.
+- FOCUS :: 二乗
+*** ex-1462370-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 負の数を二乗しても正の数になるので、答えが正だからといって、元の数が正とは限らない。
+- READING :: ふのかずをにじょうしてもせいのかずになるので、こたえがせいだからといって、もとのかずがせいとはかぎらない。
+- UK :: Квадрат від'ємного числа теж додатний, тож за додатним результатом іще не можна визначити знак початкового числа.
+- FOCUS :: 二乗
+
+* Sense s-1462370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fbde42add68a33cf147a0a8f81dec8c23d3aaec5cc9ad17deea489fb3ba56d08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1462370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: quadrieren
+*** en-s-1462370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ins Quadrat setzen
+*** en-s-1462370-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Quadrat
+*** en-s-1462370-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hoch zwei
+*** en-s-1462370-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: quadrieren
+*** en-s-1462370-002-006
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in die zweite Potenz erheben
+*** en-s-1462370-002-007
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Quadrat
+*** en-s-1462370-002-008
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hoch zwei
+*** en-s-1462370-002-009
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ²
+** Ukrainian glosses
+
+* Sense s-1462370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7d82ae5afdfb7cc0ffa3077afb91ca183d71651ccaab6a1f3748caa6558a51ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1462370-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) квадрат (числа)
+*** en-s-1462370-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} возводить в квадрат
+*** en-s-1462370-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) вторая степень, квадрат
+*** en-s-1462370-003-004
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} возводить в квадрат
+** Ukrainian glosses
+
+* Sense s-1462370-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5bf02e3b2984d88338eb9c1b700ead6d449e69a5d179f1b519dad6879dc8d44c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1462370-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cuadrado (matemáticas)
+*** en-s-1462370-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elevado al cuadrado
+*** en-s-1462370-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: segunda potencia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1462370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1462370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: にじょう
+** Accent accent-rd-1462370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1462370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: じじょう

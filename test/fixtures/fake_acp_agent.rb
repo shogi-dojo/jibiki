@@ -8,6 +8,7 @@
 # FAKE_PROMPT_MODE: override | append | none (sessionCapabilities.systemPrompt)
 # FAKE_EXIT_ON_PROMPT: exit without answering session/prompt
 # FAKE_STDERR_HOLDER: leave a grandchild that keeps stderr open after exit
+# FAKE_LINGER: keep running after stdin closes, until terminated
 
 require 'json'
 
@@ -83,3 +84,4 @@ $stdin.each_line do |line|
     end
   send_message({ jsonrpc: '2.0', id:, result: })
 end
+sleep 30 if ENV['FAKE_LINGER']

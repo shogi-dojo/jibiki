@@ -1,0 +1,207 @@
+#+TITLE: 閏月
+#+JMDICT_ID: 1576480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うるうづき
+#+ROMAJI: uruuzuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1576480-001
+:PROPERTIES:
+:TEXT: 閏月
+:END:
+** Written form wf-1576480-002
+:PROPERTIES:
+:TEXT: うるう月
+:END:
+*** Information
+- sK
+** Reading rd-1576480-001
+:PROPERTIES:
+:TEXT: うるうづき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1576480-002
+:PROPERTIES:
+:TEXT: じゅんげつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1576480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85173e90686201ed749d0c80e4049d71300f1121cfdf4eeed470a6f855ee0f12
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- intercalary month (lunar calendar)
+- leap month
+** Ukrainian glosses
+*** uk-s-1576480-001-001
+:PROPERTIES:
+:END:
+- text :: вставний місяць місячно-сонячного календаря
+** Learner notes
+*** note-s-1576480-001-001
+:PROPERTIES:
+:END:
+- UK :: У старих японських календарях 閏 ставили перед номером місяця, як у 閏四月.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1576480-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: その年には閏月があった。
+- READING :: そのとしにはうるうづきがあった。
+- UK :: Того року був вставний місяць.
+- FOCUS :: 閏月
+*** ex-1576480-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 展示で、閏月のある昔の暦を見た。
+- READING :: てんじで、うるうづきのあるむかしのこよみをみた。
+- UK :: На виставці я побачив старовинний календар зі вставним місяцем.
+- FOCUS :: 閏月
+*** ex-1576480-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔の暦では、季節とのずれが大きくならないように、ときどき閏月を入れていた。
+- READING :: むかしのこよみでは、きせつとのずれがおおきくならないように、ときどきうるうづきをいれていた。
+- UK :: У давній календар час від часу додавали вставний місяць, щоб календарні дати не надто зміщувалися відносно пір року.
+- FOCUS :: 閏月
+
+* Sense s-1576480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4b56676e87b777b46f0c15ee64ad1ee028c84d83be1da745d91fdae395f9949
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1576480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schaltmonat
+** Ukrainian glosses
+
+* Sense s-1576480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c8451d7f17e049f9e27aaa0dc990d13659de0226bcb080320ae32b51ddae0144
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1576480-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: повторный месяц (по лунному календарю)
+*** en-s-1576480-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: [добавочный] тринадцатый месяц (по лунному календарю)
+** Ukrainian glosses
+
+* Sense s-1576480-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5cf1abd22da89c9f71e0d6269009cf9a986dcf8e4842a08646e03e5545c93ea7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1576480-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: skottmånad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1576480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1576480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: うるうづき
+** Accent accent-rd-1576480-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1576480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: じゅんげつ
+** Accent accent-rd-1576480-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1576480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: じゅんげつ

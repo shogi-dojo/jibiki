@@ -1,0 +1,165 @@
+#+TITLE: 静座
+#+JMDICT_ID: 1645780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいざ
+#+ROMAJI: seiza
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1645780-001
+:PROPERTIES:
+:TEXT: 静座
+:END:
+** Written form wf-1645780-002
+:PROPERTIES:
+:TEXT: 静坐
+:END:
+** Reading rd-1645780-001
+:PROPERTIES:
+:TEXT: せいざ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1645780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe459ec48e5ee2ed9d5d74f3de4f42161c3508a6904e3db761a00b7ccd063368
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- sitting calmly and quietly (i.e. in order to meditate)
+** Ukrainian glosses
+*** uk-s-1645780-001-001
+:PROPERTIES:
+:END:
+- text :: тихе сидіння в спокої; сидіти тихо й нерухомо
+** Learner notes
+*** note-s-1645780-001-001
+:PROPERTIES:
+:END:
+- UK :: В описах медитативних практик часто поєднується зі словами про дихання. У 正座, яке звучить так само, основне значення має поза.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1645780-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 朝に静座する。
+- READING :: あさにせいざする。
+- UK :: Уранці я сиджу в тиші.
+- FOCUS :: 静座
+*** ex-1645780-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寝る前に静座して、呼吸を整えた。
+- READING :: ねるまえにせいざして、こきゅうをととのえた。
+- UK :: Перед сном я посидів у тиші й вирівняв дихання.
+- FOCUS :: 静座して
+*** ex-1645780-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 一日の出来事で頭がいっぱいだったので、明かりを落としてしばらく静座した。
+- READING :: いちにちのできごとであたまがいっぱいだったので、あかりをおとしてしばらくせいざした。
+- UK :: Голова була повна думок про події дня, тож я приглушив світло й трохи посидів у тиші.
+- FOCUS :: 静座した
+
+* Sense s-1645780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a9ede96b484b41e0a87c6f8a850492fe58237fc8850aa77f31828be8c82cc2c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1645780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unbewegtes und innerlich ruhiges Sitzen
+*** en-s-1645780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ruhig sitzen
+** Ukrainian glosses
+
+* Sense s-1645780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d4ab47e02ed4a70017d48270f80e30b1598449d2f0423de40bdb9bbf5e0d6f7f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1645780-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elmélkedés
+** Ukrainian glosses
+
+* Sense s-1645780-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0b69175bf41dc5e01684945ba1406242eb077f6a04b7c14a36e046dd583888fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1645780-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～する} сидеть неподвижно; заниматься медитацией (созерцанием)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1645780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1645780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: せいざ

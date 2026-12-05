@@ -1,0 +1,141 @@
+#+TITLE: 真河豚
+#+JMDICT_ID: 2254460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まふぐ
+#+ROMAJI: mafugu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2254460-001
+:PROPERTIES:
+:TEXT: 真河豚
+:END:
+** Reading rd-2254460-001
+:PROPERTIES:
+:TEXT: まふぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2254460-002
+:PROPERTIES:
+:TEXT: マフグ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2254460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37c8600c98958b8cd08835e2f6de207e4513175df94bf40d168936bce2c70c15
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- purple puffer (Takifugu porphyreus)
+** Ukrainian glosses
+*** uk-s-2254460-001-001
+:PROPERTIES:
+:END:
+- text :: пурпуровий іглобрюх
+** Learner notes
+*** note-s-2254460-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва окремого виду риб фуґу. На ринках і в меню часто пишеться マフグ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2254460-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 真河豚が釣れた。
+- READING :: まふぐがつれた。
+- UK :: Упіймався пурпуровий іглобрюх.
+- FOCUS :: 真河豚
+*** ex-2254460-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 市場で真河豚が並んでいるのを見た。
+- READING :: いちばでまふぐがならんでいるのをみた。
+- UK :: Я побачила на ринку пурпурових іглобрюхів, викладених на прилавку.
+- FOCUS :: 真河豚
+*** ex-2254460-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 店の人に、この鍋にはどんなふぐが入っているかと聞くと、真河豚だと教えてくれた。
+- READING :: みせのひとに、このなべにはどんなふぐがはいっているかときくと、まふぐだとおしえてくれた。
+- UK :: Я спитав у працівника ресторану, яку саме рибу фуґу поклали в цю страву, і він сказав, що це пурпуровий іглобрюх.
+- FOCUS :: 真河豚
+
+* Sense s-2254460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e9bb6c7b0a8c3396739f83ff8bc26a85e8469142182851cc8c478ee067f85ecf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2254460-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ихт.) собака-рыба, фахак, иглобрюх, Spheroides porphyreus (Temm. et Schl.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2254460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2254460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まふぐ
+** Accent accent-rd-2254460-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2254460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まふぐ

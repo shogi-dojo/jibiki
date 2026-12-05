@@ -1,0 +1,142 @@
+#+TITLE: 科
+#+JMDICT_ID: 2836179
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しな
+#+ROMAJI: shina
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2836179-001
+:PROPERTIES:
+:TEXT: 科
+:END:
+** Reading rd-2836179-001
+:PROPERTIES:
+:TEXT: しな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2836179-002
+:PROPERTIES:
+:TEXT: シナ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2836179-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 27419f44a532323023cc3d1092260b299e0e3019be836e1392f172c1e68844ef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 科の木・しなのき
+** English glosses
+- Japanese linden (Tilia japonica)
+** Ukrainian glosses
+*** uk-s-2836179-001-001
+:PROPERTIES:
+:END:
+- text :: липа японська
+** Learner notes
+*** note-s-2836179-001-001
+:PROPERTIES:
+:END:
+- UK :: Назву дерева зазвичай пишуть катаканою シナ. Також трапляється повніша назва シナノキ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2836179-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: シナの花が咲いた。
+- READING :: しなのはながさいた。
+- UK :: Японська липа зацвіла.
+- FOCUS :: シナ
+*** ex-2836179-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 散歩の途中で、大きなシナの木を見つけた。
+- READING :: さんぽのとちゅうで、おおきなしなのきをみつけた。
+- UK :: На прогулянці я побачила велику японську липу.
+- FOCUS :: シナ
+*** ex-2836179-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 案内板によると、この森では昔、シナの樹皮の繊維を取って布を織っていたそうだ。
+- READING :: あんないばんによると、このもりではむかし、しなのじゅひのせんいをとってぬのをおっていたそうだ。
+- UK :: Як написано на інформаційній табличці, колись із кори японських лип у цьому лісі добували волокно й ткали з нього полотно.
+- FOCUS :: シナ
+
+* Pronunciation
+** Accent accent-rd-2836179-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2836179-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しな
+** Accent accent-rd-2836179-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2836179-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しな
+** Accent accent-rd-2836179-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2836179-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: シナ

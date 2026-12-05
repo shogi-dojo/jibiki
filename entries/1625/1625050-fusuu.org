@@ -1,0 +1,155 @@
+#+TITLE: 負数
+#+JMDICT_ID: 1625050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふすう
+#+ROMAJI: fusuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1625050-001
+:PROPERTIES:
+:TEXT: 負数
+:END:
+** Reading rd-1625050-001
+:PROPERTIES:
+:TEXT: ふすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1625050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f3d1ed3c828a245bc53afb63d650760d15d3a7d1a7533307b0e150943cb2fb3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+*** Cross-references
+- 正数
+** English glosses
+- negative number
+** Ukrainian glosses
+*** uk-s-1625050-001-001
+:PROPERTIES:
+:END:
+- text :: від'ємне число
+** Learner notes
+*** note-s-1625050-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається в математиці. У шкільних поясненнях часто трапляється форма 負の数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1625050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 負数はゼロより小さい。
+- READING :: ふすうはぜろよりちいさい。
+- UK :: Від'ємні числа менші за нуль.
+- FOCUS :: 負数
+*** ex-1625050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生は黒板に負数の例を書いた。
+- READING :: せんせいはこくばんにふすうのれいをかいた。
+- UK :: Учитель написав на дошці приклад від'ємного числа.
+- FOCUS :: 負数
+*** ex-1625050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 数直線に正数と負数を書き込むと、どちらが大きいかが一目で分かる。
+- READING :: すうちょくせんにせいすうとふすうをかきこむと、どちらがおおきいかがひとめでわかる。
+- UK :: Якщо позначити додатні й від'ємні числа на числовій прямій, одразу видно, яке з порівнюваних чисел більше.
+- FOCUS :: 負数
+
+* Sense s-1625050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ee9a43e81cddfccfa1bde4e6da6ff2e4672ecb87ecc285b05c99e5d204aa854
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1625050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: negative Zahl
+** Ukrainian glosses
+
+* Sense s-1625050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c5843b8cdcdb9f9211e16ffe5e0bca24aed5fc5abeabf29c2abdd7efc8664127
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1625050-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: negatív szám
+** Ukrainian glosses
+
+* Sense s-1625050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 96d24027044b8f5b41eca9072c52ae07b29044cc5404eae6aaaa593c577283ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1625050-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) отрицательное число
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1625050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1625050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ふすう

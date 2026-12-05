@@ -1,0 +1,150 @@
+#+TITLE: 翻訳権
+#+JMDICT_ID: 1523420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんやくけん
+#+ROMAJI: honyakuken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1523420-001
+:PROPERTIES:
+:TEXT: 翻訳権
+:END:
+** Reading rd-1523420-001
+:PROPERTIES:
+:TEXT: ほんやくけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1523420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a70ae3867ba1932f21eb8756749b3ba86cd68bb55851ca8e29b42ef69d4b873
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- translation rights (to a book)
+** Ukrainian glosses
+*** uk-s-1523420-001-001
+:PROPERTIES:
+:END:
+- text :: право на переклад; права на переклад
+** Learner notes
+*** note-s-1523420-001-001
+:PROPERTIES:
+:END:
+- UK :: У видавничій справі часто уточнюють мову перекладу. Типові сполуки — 翻訳権を取得する та 翻訳権を持つ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1523420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 出版社が翻訳権を取った。
+- READING :: しゅっぱんしゃがほんやくけんをとった。
+- UK :: Видавництво отримало право на переклад.
+- FOCUS :: 翻訳権
+*** ex-1523420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その小説の翻訳権は、もう別の出版社が持っているそうだ。
+- READING :: そのしょうせつのほんやくけんは、もうべつのしゅっぱんしゃがもっているそうだ。
+- UK :: Кажуть, права на переклад цього роману вже має інше видавництво.
+- FOCUS :: 翻訳権
+*** ex-1523420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 契約を結ぶ前に、どの言語の翻訳権を取得できるのか、著者の代理人に確認した。
+- READING :: けいやくをむすぶまえに、どのげんごのほんやくけんをしゅとくできるのか、ちょしゃのだいりにんにかくにんした。
+- UK :: Перш ніж укласти договір, ми уточнили в представника автора, якими мовами можемо отримати право перекласти книжку.
+- FOCUS :: 翻訳権
+
+* Sense s-1523420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 37bd04e54ca32fae28fb12b68ba13d555845f07f3c21f7c57de7e878a33fbe9d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1523420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übersetzungsrecht
+** Ukrainian glosses
+
+* Sense s-1523420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3697541b3fa60cfdb3affac8002ab140d398141d2ce3df99ff694be47035df7c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1523420-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: право (разрешение) на перевод
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1523420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1523420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ほんやくけん
+** Accent accent-rd-1523420-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1523420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ほんやくけん

@@ -1,0 +1,192 @@
+#+TITLE: 種牛
+#+JMDICT_ID: 1686520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たねうし
+#+ROMAJI: taneushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1686520-001
+:PROPERTIES:
+:TEXT: 種牛
+:END:
+** Reading rd-1686520-001
+:PROPERTIES:
+:TEXT: たねうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1686520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2d9590dd8579b95495f0150096fcb8d9a928763292a4ffdec11df22eb2daa56
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (breeding) bull
+** Ukrainian glosses
+*** uk-s-1686520-001-001
+:PROPERTIES:
+:END:
+- text :: племінний бик; бик-плідник
+** Learner notes
+*** note-s-1686520-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін тваринництва. Уживається, зокрема, у сполученні 種牛を選ぶ, коли йдеться про добір за спадковими ознаками.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1686520-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この牛は種牛だ。
+- READING :: このうしはたねうしだ。
+- UK :: Це племінний бик.
+- FOCUS :: 種牛
+*** ex-1686520-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 牧場に新しい種牛が来た。
+- READING :: ぼくじょうにあたらしいたねうしがきた。
+- UK :: На ферму привезли нового племінного бика.
+- FOCUS :: 種牛
+*** ex-1686520-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 種牛を選ぶときは、体格や健康状態に加えて、血統も確かめる。
+- READING :: たねうしをえらぶときは、たいかくやけんこうじょうたいにくわえて、けっとうもたしかめる。
+- UK :: Добираючи племінного бика, зважають на його статуру й стан здоров'я, а також перевіряють родовід.
+- FOCUS :: 種牛
+
+* Sense s-1686520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 73d77b3de91a757f968d9d93f8ef55d88f34aad36fcdda238a6f22a3ac54b167
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1686520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zuchtbulle
+*** en-s-1686520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zuchtstier
+*** en-s-1686520-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Deckbulle
+** Ukrainian glosses
+
+* Sense s-1686520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6763528e27575c3d42c82a83d83d5e1be4ddc905f817df3c80db0dec257a830d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1686520-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bika
+*** en-s-1686520-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bulla
+** Ukrainian glosses
+
+* Sense s-1686520-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: de773cd138f9f9efe938156455e6e1881afff86d02cbc6f8ba63417a2b542ed4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1686520-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: бык-производитель, племенной бык
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1686520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1686520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: たねうし
+** Accent accent-rd-1686520-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1686520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: たねうし

@@ -1,0 +1,185 @@
+#+TITLE: 鳧
+#+JMDICT_ID: 2089600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けり
+#+ROMAJI: keri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2089600-001
+:PROPERTIES:
+:TEXT: 鳧
+:END:
+*** Information
+- rK
+** Written form wf-2089600-002
+:PROPERTIES:
+:TEXT: 計里
+:END:
+*** Information
+- rK
+** Reading rd-2089600-001
+:PROPERTIES:
+:TEXT: けり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2089600-002
+:PROPERTIES:
+:TEXT: ケリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2089600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec226c3fca5176af9b8ba7d0d1e1803b9ace740a22660d8b7534eaa2efe53c58
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- gray-headed lapwing (Microsarcops cinereus)
+- grey-headed lapwing
+** Ukrainian glosses
+*** uk-s-2089600-001-001
+:PROPERTIES:
+:END:
+- text :: чайка сіроголова
+** Learner notes
+*** note-s-2089600-001-001
+:PROPERTIES:
+:END:
+- UK :: Цей довгоногий птах часто трапляється на рисових полях. У назвах птахів зазвичай пишуть ケリ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2089600-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 鳧が鳴いた。
+- READING :: けりがないた。
+- UK :: Сіроголова чайка подала голос.
+- FOCUS :: 鳧
+*** ex-2089600-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田んぼのあぜに鳧が立っていた。
+- READING :: たんぼのあぜにけりがたっていた。
+- UK :: На межі рисового поля стояла сіроголова чайка.
+- FOCUS :: 鳧
+*** ex-2089600-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 田んぼのそばを歩いていると、草の間にいた鳧が鋭い声で鳴きながら飛び立った。
+- READING :: たんぼのそばをあるいていると、くさのあいだにいたけりがするどいこえでなきながらとびたった。
+- UK :: Коли я йшов повз рисове поле, з трави з різким криком злетіла сіроголова чайка.
+- FOCUS :: 鳧
+
+* Sense s-2089600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 553815c401fa53aa3a24280228fd349bebe06cf8bb2616a5b846a4bbcd22edf5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089600-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} grijskopkievit
+*** en-s-2089600-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vanellus cinereus
+** Ukrainian glosses
+
+* Sense s-2089600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8681155675548f2f5a29b6f495b40fa16bcc116fbed2147cc656c195c16b7d0d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Graukopfkiebitz
+*** en-s-2089600-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Microsarcops cinereus
+** Ukrainian glosses
+
+* Sense s-2089600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 966d2b5b1f7385d26b7455a403e907519c6f5482adfddfe06ed0cf5e1fbf191a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089600-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: сероголовый чибис, Microsarcops cinereus (Blyth.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2089600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2089600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: けり

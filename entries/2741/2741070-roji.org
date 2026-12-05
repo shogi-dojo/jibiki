@@ -1,0 +1,197 @@
+#+TITLE: 路次
+#+JMDICT_ID: 2741070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろじ
+#+ROMAJI: roji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2741070-001
+:PROPERTIES:
+:TEXT: 路次
+:END:
+** Reading rd-2741070-001
+:PROPERTIES:
+:TEXT: ろじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2741070-002
+:PROPERTIES:
+:TEXT: ろし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2741070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee3259b12e524dfd02cff5f1a5f9825c58673e14cfac4001df79d8ead450d1c0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 途次
+** English glosses
+- way
+- path
+- route
+- along the way
+- along the road
+** Ukrainian glosses
+*** uk-s-2741070-001-001
+:PROPERTIES:
+:END:
+- text :: шлях; дорога; дорогою
+** Learner notes
+*** note-s-2741070-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, яке трапляється в описах подорожей. З часткою で указує, що подія сталася десь на шляху.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2741070-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 路次を急いだ。
+- READING :: ろじをいそいだ。
+- UK :: Я поспішив далі.
+- FOCUS :: 路次
+*** ex-2741070-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 旅の路次で、古い道しるべを見つけた。
+- READING :: たびのろじで、ふるいみちしるべをみつけた。
+- UK :: Під час подорожі я натрапив на старий дорожній вказівник.
+- FOCUS :: 路次
+*** ex-2741070-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 宿へ向かう路次で雨が降り出し、軒下を借りてしばらく雨宿りをした。
+- READING :: やどへむかうろじであめがふりだし、のきしたをかりてしばらくあまやどりをした。
+- UK :: Дорогою до заїзду почався дощ, і я на якийсь час сховався під чиїмось дахом.
+- FOCUS :: 路次
+
+* Sense s-2741070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59aa0528696d95c1759fd4225de80a594913ce706bd9c7d4a3045584ebf8822f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2741070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Route
+*** en-s-2741070-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weg
+** Ukrainian glosses
+
+* Sense s-2741070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9f3020bd942bbf5312dacb3e39e4c94ee4a352d80be767ebd9ae154672e3a0bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2741070-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unterwegs
+*** en-s-2741070-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: auf dem Wege
+** Ukrainian glosses
+
+* Sense s-2741070-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5d9da51b9a1d55972bd1cbe1ed4e95dab966e505bed2f27fc4b65653539b4698
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2741070-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: линия дороги, дорога
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2741070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2741070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ろじ
+** Accent accent-rd-2741070-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2741070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ろし

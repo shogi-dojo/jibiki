@@ -1,0 +1,164 @@
+#+TITLE: 請じる
+#+JMDICT_ID: 2577860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうじる
+#+ROMAJI: shoujiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2577860-001
+:PROPERTIES:
+:TEXT: 請じる
+:END:
+** Written form wf-2577860-002
+:PROPERTIES:
+:TEXT: 招じる
+:END:
+** Reading rd-2577860-001
+:PROPERTIES:
+:TEXT: しょうじる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2577860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 65bbc700c91402d1cf411c4ac4143ab0bdd9a2183b89e126b305cbc2295a9842
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to invite
+- to show (someone) in
+** Ukrainian glosses
+*** uk-s-2577860-001-001
+:PROPERTIES:
+:END:
+- text :: запрошувати; просити зайти
+** Learner notes
+*** note-s-2577860-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, характерне для сцен прийому гостей. Місце, куди запрошують, позначають часткою に або へ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2577860-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 客を中へ請じる。
+- READING :: きゃくをなかへしょうじる。
+- UK :: Запрошую гостя зайти.
+- FOCUS :: 請じる
+*** ex-2577860-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は玄関に来た客を居間へ請じた。
+- READING :: はははげんかんにきたきゃくをいまへしょうじた。
+- UK :: Мати запросила гостя з порога до вітальні.
+- FOCUS :: 請じた
+*** ex-2577860-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 主人は雨の中を訪ねてきた客を奥の部屋に請じ、温かい茶を出した。
+- READING :: しゅじんはあめのなかをたずねてきたきゃくをおくのへやにしょうじ、あたたかいちゃをだした。
+- UK :: Господар запросив гостя, який прийшов під дощем, до дальньої кімнати й подав йому гарячого чаю.
+- FOCUS :: 請じ
+
+* Sense s-2577860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0cf99bfe6637d9ccfcbc292c9364515f369672be639afe881be3cda8c3826564
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2577860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bitten
+*** en-s-2577860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einladen
+** Ukrainian glosses
+
+* Sense s-2577860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8062e4b8c7a0c95669f755f0303feb9ce1739d96ed260de676cdc26246e818f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2577860-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) приглашать войти
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2577860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2577860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しょうじる
+** Accent accent-rd-2577860-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2577860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しょうじる

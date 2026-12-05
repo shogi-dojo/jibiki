@@ -1,0 +1,182 @@
+#+TITLE: 逆捩じ
+#+JMDICT_ID: 1693540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さかねじ
+#+ROMAJI: sakaneji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1693540-001
+:PROPERTIES:
+:TEXT: 逆捩じ
+:END:
+** Written form wf-1693540-002
+:PROPERTIES:
+:TEXT: 逆ねじ
+:END:
+** Written form wf-1693540-003
+:PROPERTIES:
+:TEXT: 逆捻
+:END:
+*** Information
+- io
+** Reading rd-1693540-001
+:PROPERTIES:
+:TEXT: さかねじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1693540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3cb60b77c1488bc626a283938f955649940f5751908202c608e5317849dbaafc
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- turning an object in the wrong direction
+** Ukrainian glosses
+*** uk-s-1693540-001-001
+:PROPERTIES:
+:END:
+- text :: поворот у неправильний бік; обертання у зворотному напрямку
+** Learner notes
+*** note-s-1693540-001-001
+:PROPERTIES:
+:END:
+- UK :: Буквальне значення, пов'язане з предметами, які повертають або закручують.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1693540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0af6bc38d1c919a80e2ccf41d406aa12694f730ab9bdf53190e49307e8154c0e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- retort
+** Ukrainian glosses
+*** uk-s-1693540-002-001
+:PROPERTIES:
+:END:
+- text :: різка відповідь; словесна відсіч
+** Learner notes
+*** note-s-1693540-002-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай у звороті 逆捩じを食う. Так кажуть, коли у відповідь на зауваження людина сама дістає докір.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1693540-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 注意したら逆捩じを食った。
+- READING :: ちゅういしたらさかねじをくった。
+- UK :: Я зробив зауваження й дістав різку відсіч.
+- FOCUS :: 逆捩じ
+*** ex-1693540-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 片付けてほしいと言ったら、「そっちこそ」と逆捩じを食った。
+- READING :: かたづけてほしいといったら、「そっちこそ」とさかねじをくった。
+- UK :: Я попросив прибрати й у відповідь почув різке «Сам прибери».
+- FOCUS :: 逆捩じ
+*** ex-1693540-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 約束の時間に遅れた理由を尋ねただけなのに、連絡が遅いのはこっちだと逆捩じを食った。
+- READING :: やくそくのじかんにおくれたりゆうをたずねただけなのに、れんらくがおそいのはこっちだとさかねじをくった。
+- UK :: Я лише спитав, чому він запізнився, а він різко дорікнув мені, що це я запізно вийшов на зв'язок.
+- FOCUS :: 逆捩じ
+
+* Sense s-1693540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4e94b572aff6a79dc239836cebf4fcc6763776a5508bb3d646d2a9765a4e33e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1693540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erwiderung einer Kritik
+*** en-s-1693540-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Retourkutsche
+** Ukrainian glosses
+
+* Sense s-1693540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1c996b08b4421850b6009acabbada64da6178d9332c25baaa20328be12ae9408
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1693540-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) завинчивание в обратную сторону (против часовой стрелки)
+*** en-s-1693540-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) отпор, возражение
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1693540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1693540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: さかねじ

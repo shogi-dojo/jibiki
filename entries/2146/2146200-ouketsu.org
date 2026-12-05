@@ -1,0 +1,169 @@
+#+TITLE: 甌穴
+#+JMDICT_ID: 2146200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おうけつ
+#+ROMAJI: ouketsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2146200-001
+:PROPERTIES:
+:TEXT: 甌穴
+:END:
+** Reading rd-2146200-001
+:PROPERTIES:
+:TEXT: おうけつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2146200-002
+:PROPERTIES:
+:TEXT: かめあな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2146200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e6bbddc4b0134d79b8a8d6700dba851165f5501150825554c5a1cc9bbd13b993
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- geol
+** English glosses
+- giant's kettle
+- giant's cauldron
+- pothole
+** Ukrainian glosses
+*** uk-s-2146200-001-001
+:PROPERTIES:
+:END:
+- text :: ерозійний котел; округла вимоїна в скелі
+** Learner notes
+*** note-s-2146200-001-001
+:PROPERTIES:
+:END:
+- UK :: Таке заглиблення часто виникає в руслі, коли вир довго крутить камінці й вони виточують породу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2146200-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 川底に甌穴がある。
+- READING :: かわぞこにおうけつがある。
+- UK :: На дні річки є ерозійний котел.
+- FOCUS :: 甌穴
+*** ex-2146200-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水が引くと、岩にできた甌穴がよく見えた。
+- READING :: みずがひくと、いわにできたおうけつがよくみえた。
+- UK :: Коли вода спала, у скелі стало добре видно округлу вимоїну.
+- FOCUS :: 甌穴
+*** ex-2146200-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 案内板を読むと、甌穴は水の流れで小石が回り、長い時間をかけて岩を削ってできるそうだ。
+- READING :: あんないばんをよむと、おうけつはみずのながれでこいしがまわり、ながいじかんをかけていわをけずってできるそうだ。
+- UK :: На інформаційному щиті написано, що ерозійні котли виникають, коли течія крутить камінці й ті з часом виточують породу.
+- FOCUS :: 甌穴
+
+* Sense s-2146200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3dfcf8a4b44d9052cce9dc07ad81694b4ecbe216776ab4a7786cd51e4bf031a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2146200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kolk
+*** en-s-2146200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strudelloch
+** Ukrainian glosses
+
+* Sense s-2146200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 72992637c7989ca0f8d87758bd23c950be8c9eeb85a6ffd5551832270e2e4a84
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2146200-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (геол.) выбоина, мульда, котловина
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2146200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2146200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おうけつ
+** Accent accent-rd-2146200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2146200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かめあな

@@ -1,0 +1,175 @@
+#+TITLE: 琴柱
+#+JMDICT_ID: 1681900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ことじ
+#+ROMAJI: kotoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1681900-001
+:PROPERTIES:
+:TEXT: 琴柱
+:END:
+** Written form wf-1681900-002
+:PROPERTIES:
+:TEXT: 箏柱
+:END:
+** Written form wf-1681900-003
+:PROPERTIES:
+:TEXT: 筝柱
+:END:
+** Reading rd-1681900-001
+:PROPERTIES:
+:TEXT: ことじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1681900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d750fae9155cb3e8e36a0002e571cbadb976ffc451cd63c89440293ce33a1623
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bridge of a koto
+** Ukrainian glosses
+*** uk-s-1681900-001-001
+:PROPERTIES:
+:END:
+- text :: підставка під струну кото
+** Learner notes
+*** note-s-1681900-001-001
+:PROPERTIES:
+:END:
+- UK :: Кожна струна має окрему рухому опору. Її пересувають, щоб змінити висоту звуку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1681900-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 琴柱を立てる。
+- READING :: ことじをたてる。
+- UK :: Ставлю підставку під струну кото.
+- FOCUS :: 琴柱
+*** ex-1681900-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 練習の前に、先生が琴柱の位置を直してくれた。
+- READING :: れんしゅうのまえに、せんせいがことじのいちをなおしてくれた。
+- UK :: Перед заняттям викладач поправив мені підставку під струною кото.
+- FOCUS :: 琴柱
+*** ex-1681900-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 曲に合った音の高さになるように、弦を鳴らしながら琴柱を少しずつ動かした。
+- READING :: きょくにあったおとのたかさになるように、げんをならしながらことじをすこしずつうごかした。
+- UK :: Я перебирав струну й потроху пересував підставку, доки не дістав потрібну для мелодії висоту звуку.
+- FOCUS :: 琴柱
+
+* Sense s-1681900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6bea88d769341164ef61a862db3966a0b70e95f063e4311440f1a5eb4da8eb62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1681900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steg eines Koto
+** Ukrainian glosses
+
+* Sense s-1681900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2ec96a7df761a6af30f0fbf7c6db120bc2259403d82e39c3b8a84397aacd2f62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1681900-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: кобылка (муз. инструмента)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1681900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1681900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ことじ
+** Accent accent-rd-1681900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1681900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ことじ
+** Accent accent-rd-1681900-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1681900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ことじ

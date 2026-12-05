@@ -1,0 +1,166 @@
+#+TITLE: 轂
+#+JMDICT_ID: 2398590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こしき
+#+ROMAJI: koshiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2398590-001
+:PROPERTIES:
+:TEXT: 轂
+:END:
+** Reading rd-2398590-001
+:PROPERTIES:
+:TEXT: こしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2398590-002
+:PROPERTIES:
+:TEXT: こく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2398590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6881af12d291b8054913da37c0c1d966010b6f956b1780f99751a6f52617f14f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hub (of a wheel)
+- nave
+** Ukrainian glosses
+*** uk-s-2398590-001-001
+:PROPERTIES:
+:END:
+- text :: маточина колеса
+** Learner notes
+*** note-s-2398590-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово трапляється в описах традиційних коліс. У сучасній технічній мові часто вживають ハブ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2398590-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 轂にひびが入った。
+- READING :: こしきにひびがはいった。
+- UK :: Маточина тріснула.
+- FOCUS :: 轂
+*** ex-2398590-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 職人は車輪の轂を作り直した。
+- READING :: しょくにんはしゃりんのこしきをつくりなおした。
+- UK :: Майстер заново виготовив маточину колеса.
+- FOCUS :: 轂
+*** ex-2398590-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い荷車を修理するため、職人は轂の穴の大きさを測り、車軸が合うかどうかを確かめた。
+- READING :: ふるいにぐるまをしゅうりするため、しょくにんはこしきのあなのおおきさをはかり、しゃじくがあうかどうかをたしかめた。
+- UK :: Ремонтуючи старого воза, майстер виміряв отвір у маточині й перевірив, чи підходить вісь.
+- FOCUS :: 轂
+
+* Sense s-2398590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4583f76ffb781b9f533121cbd0def172b3491fcd1feb1804f657365733398aec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2398590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Radnabe
+** Ukrainian glosses
+
+* Sense s-2398590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1a8de393fcf279a72b1c4865cae85af39738a9556fa94b42419854691b24dd33
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2398590-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ступица [колеса]
+*** en-s-2398590-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ступица колеса
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2398590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2398590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こしき
+** Accent accent-rd-2398590-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2398590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こしき

@@ -1,0 +1,210 @@
+#+TITLE: 大鋸
+#+JMDICT_ID: 2118100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おが
+#+ROMAJI: oga
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2118100-001
+:PROPERTIES:
+:TEXT: 大鋸
+:END:
+** Reading rd-2118100-001
+:PROPERTIES:
+:TEXT: おが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2118100-002
+:PROPERTIES:
+:TEXT: おおが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2118100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ebdbb0c8ae4bb6a02eb1959ee314231c0bee0ea7ec0c3ca35131207f7873dfde
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- large saw
+- framed pit saw
+** Ukrainian glosses
+*** uk-s-2118100-001-001
+:PROPERTIES:
+:END:
+- text :: велика пилка для колод; рамна пилка для поздовжнього розпилювання
+** Learner notes
+*** note-s-2118100-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва традиційного знаряддя лісопильників. Ним розпускали колоди вздовж, щоб отримати дошки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2118100-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは昔の大鋸だ。
+- READING :: これはむかしのおがだ。
+- UK :: Це старовинна пилка для колод.
+- FOCUS :: 大鋸
+*** ex-2118100-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 資料館で、丸太を切る大鋸を見た。
+- READING :: しりょうかんで、まるたをきるおがをみた。
+- UK :: У музеї я побачив велику пилку, якою розпилювали колоди.
+- FOCUS :: 大鋸
+*** ex-2118100-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い絵には、二人の職人が大鋸を使って一本の丸太を板にひく様子が描かれている。
+- READING :: ふるいえには、ふたりのしょくにんがおがをつかっていっぽんのまるたをいたにひくようすがえがかれている。
+- UK :: На старовинному малюнку зображено двох майстрів, які великою пилкою розпускають колоду на дошки.
+- FOCUS :: 大鋸
+
+* Sense s-2118100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e5a9a47871030c3c900f02533b51839ffbf3f194018872c82d3fd7e0992df881
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2118100-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grote zaag
+** Ukrainian glosses
+
+* Sense s-2118100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1c5aa7649c8965bebe0a00f7dab93ac0551e49af1e949e3d6d41e0e41571043e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2118100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: große Säge (in der Muromachi-Zeit eine Art Zugsäge für zwei Personen zum Sägen von Brettern; seit der Edo-Zeit für eine Person)
+** Ukrainian glosses
+
+* Sense s-2118100-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7c28e42c75945cd2f930c7b9802a3475252f780bdf784ee4d73056a4455f195e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2118100-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: большая пила
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2118100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2118100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おが
+** Accent accent-rd-2118100-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2118100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おが
+** Accent accent-rd-2118100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2118100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おおが
+** Accent accent-rd-2118100-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2118100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: おおが

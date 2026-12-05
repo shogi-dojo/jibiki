@@ -1,0 +1,178 @@
+#+TITLE: 釣り餌
+#+JMDICT_ID: 2785710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つりえ
+#+ROMAJI: tsurie
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2785710-001
+:PROPERTIES:
+:TEXT: 釣り餌
+:END:
+** Written form wf-2785710-002
+:PROPERTIES:
+:TEXT: 釣餌
+:END:
+** Reading rd-2785710-001
+:PROPERTIES:
+:TEXT: つりえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2785710-002
+:PROPERTIES:
+:TEXT: つりえさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2785710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 32ef6fec18d88537d53b33cce999fc017a18e69176f1d5e10befe3a51c251357
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bait (for fishing)
+** Ukrainian glosses
+*** uk-s-2785710-001-001
+:PROPERTIES:
+:END:
+- text :: рибальська наживка; принада для риби
+** Learner notes
+*** note-s-2785710-001-001
+:PROPERTIES:
+:END:
+- UK :: Поширене також читання つりえさ. Про штучну приманку часто кажуть ルアー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2785710-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 釣り餌を買った。
+- READING :: つりえをかった。
+- UK :: Я купив наживку.
+- FOCUS :: 釣り餌
+*** ex-2785710-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 釣り餌を忘れたので、駅前の店に寄った。
+- READING :: つりえをわすれたので、えきまえのみせによった。
+- UK :: Я забув наживку, тож зайшов до крамниці біля станції.
+- FOCUS :: 釣り餌
+*** ex-2785710-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 魚がなかなか食いつかないので、釣り餌をミミズに替えて、岸辺の浅いところに糸を垂らした。
+- READING :: さかながなかなかくいつかないので、つりえをみみずにかえて、きしべのあさいところにいとをたらした。
+- UK :: Риба ніяк не клювала, тож я змінив наживку на черв'яка й опустив волосінь у воду на мілководді біля берега.
+- FOCUS :: 釣り餌
+
+* Sense s-2785710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dcbd89fec611083a6c3761bd702e74a34667c59a037cef0158eeccc6b48ec355
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2785710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Angelköder
+** Ukrainian glosses
+
+* Sense s-2785710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4ee7f59d9b6bba4c58847489423c3abc42d09b4906414698c705a96d181b5512
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2785710-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: насадка, наживка (при ужении рыбы)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2785710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2785710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: つりえ
+** Accent accent-rd-2785710-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2785710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: つりえさ
+** Accent accent-rd-2785710-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2785710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: つりえさ

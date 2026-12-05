@@ -1,0 +1,157 @@
+#+TITLE: 中塗り
+#+JMDICT_ID: 1425020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なかぬり
+#+ROMAJI: nakanuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1425020-001
+:PROPERTIES:
+:TEXT: 中塗り
+:END:
+** Written form wf-1425020-002
+:PROPERTIES:
+:TEXT: 中塗
+:END:
+** Reading rd-1425020-001
+:PROPERTIES:
+:TEXT: なかぬり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1425020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 489db412094b4b337551069573f202f60dc188697155bc1440a588579086fc9e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- intermediate coat of paint or lacquer
+- second coat
+** Ukrainian glosses
+*** uk-s-1425020-001-001
+:PROPERTIES:
+:END:
+- text :: проміжний шар фарби чи лаку; нанесення проміжного шару
+** Learner notes
+*** note-s-1425020-001-001
+:PROPERTIES:
+:END:
+- UK :: Малярський термін. Цей етап іде після 下塗り й перед 上塗り.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1425020-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 中塗りが乾いた。
+- READING :: なかぬりがかわいた。
+- UK :: Проміжний шар висох.
+- FOCUS :: 中塗り
+*** ex-1425020-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日は壁の中塗りまで終わった。
+- READING :: きょうはかべのなかぬりまでおわった。
+- UK :: Сьогодні ми встигли нанести на стіну й проміжний шар.
+- FOCUS :: 中塗り
+*** ex-1425020-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 中塗りが十分に乾かないうちに上塗りをすると、表面にむらが出ることがある。
+- READING :: なかぬりがじゅうぶんにかわかないうちにうわぬりをすると、ひょうめんにむらがでることがある。
+- UK :: Якщо нанести фінішний шар до того, як проміжний добре висохне, поверхня може вийти нерівномірною.
+- FOCUS :: 中塗り
+
+* Sense s-1425020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 116e5676ebfa74e413e0adf3434ff93db8cd43183f800e6331d7c4b3c9549f17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1425020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zweiter Anstrich
+** Ukrainian glosses
+
+* Sense s-1425020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 20d5c739af1f754e8a2b35fb558aac3db4a89b2c56b65f15da46c8215142ef56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1425020-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вторая обмазка (штукатурка); вторая покраска
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1425020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1425020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: なかぬり
+** Accent accent-rd-1425020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1425020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: なかぬり

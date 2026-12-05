@@ -1,0 +1,141 @@
+#+TITLE: 五目寿司
+#+JMDICT_ID: 1268660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごもくずし
+#+ROMAJI: gomokuzushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1268660-001
+:PROPERTIES:
+:TEXT: 五目寿司
+:END:
+** Written form wf-1268660-002
+:PROPERTIES:
+:TEXT: 五目ずし
+:END:
+** Written form wf-1268660-003
+:PROPERTIES:
+:TEXT: 五目鮨
+:END:
+** Reading rd-1268660-001
+:PROPERTIES:
+:TEXT: ごもくずし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1268660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 593461063327ac72e76e1d4e31c85071f3aba737a462e85218cfbc8316603752
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sushi rice mixed with various ingredients (vegetables, fish, etc.)
+** Ukrainian glosses
+*** uk-s-1268660-001-001
+:PROPERTIES:
+:END:
+- text :: суші з рису, змішаного з різними додатками
+** Learner notes
+*** note-s-1268660-001-001
+:PROPERTIES:
+:END:
+- UK :: До рису, заправленого оцтом, часто домішують моркву, гриби шіїтаке чи корінь лотоса. Страву зазвичай подають розсипом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1268660-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 五目寿司を作ります。
+- READING :: ごもくずしをつくります。
+- UK :: Приготую суші з рису з різними додатками.
+- FOCUS :: 五目寿司
+*** ex-1268660-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母の五目寿司には、しいたけとれんこんが入っています。
+- READING :: ははのごもくずしには、しいたけとれんこんがはいっています。
+- UK :: До рису для суші мама додає шіїтаке й корінь лотоса.
+- FOCUS :: 五目寿司
+*** ex-1268660-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖母は、煮ておいた具を酢飯に混ぜて五目寿司を作り、上に細く切った卵焼きを散らしました。
+- READING :: そぼは、にておいたぐをすめしにまぜてごもくずしをつくり、うえにほそくきったたまごやきをちらしました。
+- UK :: Бабуся змішала відварені додатки з рисом, заправленим оцтом, і посипала готові суші тонкими смужками омлету.
+- FOCUS :: 五目寿司
+
+* Sense s-1268660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 98ad23ff05c1cfda05d68a176b2450abee46a6fcb818286d47f464cc47d2f27d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1268660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gomoku-zushi (Sushi-Reis belegt mit verschiedenem Gemüse und Fisch)
+** Ukrainian glosses
+
+* Sense s-1268660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ccb2860921c0ff03c14ace6203b3b4cc3303678213e0f4b873e0d0501d843aae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1268660-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: суси, приправленные уксусом
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1268660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1268660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ごもくずし

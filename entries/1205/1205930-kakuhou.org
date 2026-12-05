@@ -1,0 +1,156 @@
+#+TITLE: 確報
+#+JMDICT_ID: 1205930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくほう
+#+ROMAJI: kakuhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1205930-001
+:PROPERTIES:
+:TEXT: 確報
+:END:
+*** Priorities
+- news2
+- nf42
+** Reading rd-1205930-001
+:PROPERTIES:
+:TEXT: かくほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf42
+
+* Sense s-1205930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d3b715f5cddc020ab2935af33056ddeebbe57cf151e377c86765213953440b0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- definite report
+- confirmed data
+** Ukrainian glosses
+*** uk-s-1205930-001-001
+:PROPERTIES:
+:END:
+- text :: підтверджене повідомлення; перевірені відомості
+** Learner notes
+*** note-s-1205930-001-001
+:PROPERTIES:
+:END:
+- UK :: У новинах може з'являтися після попереднього повідомлення 速報, коли дані вже звірили.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1205930-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 確報を待つ。
+- READING :: かくほうをまつ。
+- UK :: Чекаю на підтверджене повідомлення.
+- FOCUS :: 確報
+*** ex-1205930-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 選挙結果の確報はまだ出ていない。
+- READING :: せんきょけっかのかくほうはまだでていない。
+- UK :: Підтверджених результатів виборів ще не оприлюднили.
+- FOCUS :: 確報
+*** ex-1205930-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 速報では二人の票がほぼ同じだったので、記者たちは確報が出るまで当選者の名前を記事に入れなかった。
+- READING :: そくほうではふたりのひょうがほぼおなじだったので、きしゃたちはかくほうがでるまでとうせんしゃのなまえをきじにいれなかった。
+- UK :: За попередніми даними, обидва кандидати набрали майже однакову кількість голосів, тому журналісти дочекалися підтверджених результатів, перш ніж назвати в статті переможця.
+- FOCUS :: 確報
+
+* Sense s-1205930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9e5c3d0dc3382859bc66177852038c6e442c3b9dcd0dc6fdfffb7ec8bb2e12e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1205930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zuverlässige Nachricht
+*** en-s-1205930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sichere Nachricht
+** Ukrainian glosses
+
+* Sense s-1205930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 852cd6be83472e9355e87f70c926c65acc57a7f1faddc103a25aaf427aa3b883
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1205930-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: достоверное сообщение, точные сведения, точная информация
+*** en-s-1205930-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} давать точные сведения (точную информацию)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1205930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1205930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かくほう

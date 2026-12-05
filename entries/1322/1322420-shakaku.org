@@ -1,0 +1,181 @@
+#+TITLE: 斜角
+#+JMDICT_ID: 1322420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃかく
+#+ROMAJI: shakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1322420-001
+:PROPERTIES:
+:TEXT: 斜角
+:END:
+** Reading rd-1322420-001
+:PROPERTIES:
+:TEXT: しゃかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1322420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e28914621ae7d6e2f3911d21c7b8ab79b6a693e2542dadce4dc4bcf8f66ddcde
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- geom
+** English glosses
+- oblique angle
+- bevel
+- sloping edge
+** Ukrainian glosses
+*** uk-s-1322420-001-001
+:PROPERTIES:
+:END:
+- text :: непрямий кут; скіс; скошений край
+** Learner notes
+*** note-s-1322420-001-001
+:PROPERTIES:
+:END:
+- UK :: У геометрії йдеться про кут, відмінний від прямого. На технічних кресленнях слово може позначати скошену ділянку деталі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1322420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 斜角を測った。
+- READING :: しゃかくをはかった。
+- UK :: Ми виміряли кут скосу.
+- FOCUS :: 斜角
+*** ex-1322420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 棚の板を取り付ける前に、端の斜角を確かめた。
+- READING :: たなのいたをとりつけるまえに、はしのしゃかくをたしかめた。
+- UK :: Перед тим як прикріпити полицю, я перевірив скіс на її краю.
+- FOCUS :: 斜角
+*** ex-1322420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 二枚の板を隙間なく合わせるため、職人は図面に示された斜角に合わせて片方の端を削った。
+- READING :: にまいのいたをすきまなくあわせるため、しょくにんはずめんにしめされたしゃかくにあわせてかたほうのはしをけずった。
+- UK :: Щоб з'єднати дві дошки без щілини, майстер стесав край однієї з них під кутом, указаним на кресленні.
+- FOCUS :: 斜角
+
+* Sense s-1322420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9181b860f9a8002b0fb8f8cc3bf00461e078e2c1a6e480b2ff5a4dc4004c468
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1322420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schiefer Winkel
+** Ukrainian glosses
+
+* Sense s-1322420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 48abd10a72cd412d2d1affa9694816e803f2691adaa63c126b3c7a23cae4d984
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1322420-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szögben elhajlás
+*** en-s-1322420-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szögmérő
+** Ukrainian glosses
+
+* Sense s-1322420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: cb9dc8acb4473413226591238fd5834090990258ae1e94ecb4d8b4fb073b3df2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1322420-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) косой угол
+** Ukrainian glosses
+
+* Sense s-1322420-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4b2c284f33450a07ea881ee4cae1aed837703431d95f446390039a53ff12969e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1322420-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: smygvinkel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1322420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1322420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: しゃかく

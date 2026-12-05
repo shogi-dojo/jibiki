@@ -1,0 +1,149 @@
+#+TITLE: 割り注
+#+JMDICT_ID: 1606900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わりちゅう
+#+ROMAJI: warichuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1606900-001
+:PROPERTIES:
+:TEXT: 割り注
+:END:
+** Written form wf-1606900-002
+:PROPERTIES:
+:TEXT: 割注
+:END:
+** Reading rd-1606900-001
+:PROPERTIES:
+:TEXT: わりちゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1606900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8abfc4e72c8998a063b59fa7868b28c5a3821c14621d35d9b5f10a9522d18d26
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- print
+** English glosses
+- warichū
+- explanatory notes inserted between lines
+- interlinear notes
+*** en-s-1606900-001-004
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: typesetting of parenthetical comments into two half-sized columns of text
+** Ukrainian glosses
+*** uk-s-1606900-001-001
+:PROPERTIES:
+:END:
+- text :: варічю; дворядкова примітка дрібним шрифтом усередині рядка
+** Learner notes
+*** note-s-1606900-001-001
+:PROPERTIES:
+:END:
+- UK :: Два дрібні рядки або стовпчики займають місце одного звичайного. Такий набір трапляється в японських виданнях із вертикальним письмом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1606900-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 割り注が入っている。
+- READING :: わりちゅうがはいっている。
+- UK :: Тут вставлено примітку варічю.
+- FOCUS :: 割り注
+*** ex-1606900-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い本では、語句の説明が割り注で入っていることがある。
+- READING :: ふるいほんでは、ごくのせつめいがわりちゅうではいっていることがある。
+- UK :: У старих книжках пояснення до слів часом подають як примітки варічю.
+- FOCUS :: 割り注
+*** ex-1606900-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 編集者は、読み手が本文を追いながら意味を確かめられるように、短い説明を割り注にした。
+- READING :: へんしゅうしゃは、よみてがほんぶんをおいながらいみをたしかめられるように、みじかいせつめいをわりちゅうにした。
+- UK :: Редактор оформив короткі пояснення як примітки варічю, щоб читачі могли уточнювати значення прямо під час читання основного тексту.
+- FOCUS :: 割り注
+
+* Sense s-1606900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a882b431afc7de00c9ec772707a66a353ac89718feafab44f95671333fe1219d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1606900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zwischenanmerkung
+** Ukrainian glosses
+
+* Sense s-1606900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b68f9893a3372ada4c3bb3134a5b02b8df2f2e049f91835d48955cb28699f7e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1606900-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) わりがき 2
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1606900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1606900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: わりちゅう

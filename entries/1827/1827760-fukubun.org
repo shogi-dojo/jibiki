@@ -1,0 +1,187 @@
+#+TITLE: 複文
+#+JMDICT_ID: 1827760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくぶん
+#+ROMAJI: fukubun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1827760-001
+:PROPERTIES:
+:TEXT: 複文
+:END:
+** Reading rd-1827760-001
+:PROPERTIES:
+:TEXT: ふくぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1827760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4eb59f5cff62bc05f291aee121c8c4bdf606f9e30bb8eeabe6e32c14d0ad93f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- gramm
+** English glosses
+- complex sentence
+*** en-s-1827760-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sentence with an independent clause and at least one dependent clause
+** Ukrainian glosses
+*** uk-s-1827760-001-001
+:PROPERTIES:
+:END:
+- text :: складнопідрядне речення
+** Learner notes
+*** note-s-1827760-001-001
+:PROPERTIES:
+:END:
+- UK :: У підручниках уживається поряд із 単文 і 重文. Підрядна частина може позначати умову, причину або характеризувати іменник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1827760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは複文です。
+- READING :: これはふくぶんです。
+- UK :: Це складнопідрядне речення.
+- FOCUS :: 複文
+*** ex-1827760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宿題で、理由を表す複文を一つ書いた。
+- READING :: しゅくだいで、りゆうをあらわすふくぶんをひとつかいた。
+- UK :: На домашнє завдання я написав одне складнопідрядне речення з підрядною частиною причини.
+- FOCUS :: 複文
+*** ex-1827760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 先生は黒板に複文を書き、条件を表す部分が文のどこまで続くかを生徒に尋ねた。
+- READING :: せんせいはこくばんにふくぶんをかき、じょうけんをあらわすぶぶんがぶんのどこまでつづくかをせいとにたずねた。
+- UK :: Учитель написав на дошці складнопідрядне речення й запитав учнів, де закінчується підрядна частина умови.
+- FOCUS :: 複文
+
+* Sense s-1827760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 55ee4edd0eb8d7c04204d27a5b710241997e86258cf78c0672519621b6ea163a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1827760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Satzgefüge
+*** en-s-1827760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusammengesetzter Satz
+** Ukrainian glosses
+
+* Sense s-1827760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bf0d8cb28fcfab24421522acb33086af700e66ee59d381db77540d53e58ddacf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1827760-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összetett mondat
+** Ukrainian glosses
+
+* Sense s-1827760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8992765789dbfee1ce5d4cb513bc19c8ab15fa033ba9dba1157237df9b4bf0fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1827760-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (грам.) сложное предложение
+** Ukrainian glosses
+
+* Sense s-1827760-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4945f0e25783d3e26e3b20cc1d15f51be21da154910f6b3d7035b73e21b48f81
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1827760-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: satsfogning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1827760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1827760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: ふくぶん

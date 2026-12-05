@@ -1,0 +1,179 @@
+#+TITLE: 薬方
+#+JMDICT_ID: 1796550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくほう
+#+ROMAJI: yakuhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796550-001
+:PROPERTIES:
+:TEXT: 薬方
+:END:
+** Reading rd-1796550-001
+:PROPERTIES:
+:TEXT: やくほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 075eae76b0f213b29988ee523fa733f1325cbb529e0a8ed8c69c8253a3cfc478
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- prescription
+- formula (for the preparation of a medicine)
+- recipe
+** Ukrainian glosses
+*** uk-s-1796550-001-001
+:PROPERTIES:
+:END:
+- text :: лікарський рецепт; пропис для виготовлення ліків
+** Learner notes
+*** note-s-1796550-001-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється в текстах про традиційну медицину, де наводять перелік складників і їхні пропорції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 古い薬方が見つかった。
+- READING :: ふるいやくほうがみつかった。
+- UK :: Знайшовся старовинний рецепт ліків.
+- FOCUS :: 薬方
+*** ex-1796550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この薬方には、三種類の生薬が使われている。
+- READING :: このやくほうには、さんしゅるいのしょうやくがつかわれている。
+- UK :: Ліки за цим рецептом готують із трьох видів лікарської сировини.
+- FOCUS :: 薬方
+*** ex-1796550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 二つの写本を比べると、同じ薬方でも材料の分量が少し違っていた。
+- READING :: ふたつのしゃほんをくらべると、おなじやくほうでもざいりょうのぶんりょうがすこしちがっていた。
+- UK :: Порівняння двох рукописів показало, що в тому самому рецепті кількість складників дещо різниться.
+- FOCUS :: 薬方
+
+* Sense s-1796550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e3753d522093f45c6c5bdc90d701bcabea46b5f1b0bebf47a9397604aaba8fb5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rezept
+** Ukrainian glosses
+
+* Sense s-1796550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f530a74e012c3160099e3f6cd546c3106db780912546b4c72979660b685c5304
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796550-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orvosi recept
+** Ukrainian glosses
+
+* Sense s-1796550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c7e5f6b93bdde92194ac4c75d7e55b21676a66021e281937aa2b5cb07125c708
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796550-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мед.) рецепт
+** Ukrainian glosses
+
+* Sense s-1796550-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 247f38c2c543adaeaeb67cc3e0fbda7f46a37acb919b1b26530c4428b0a49385
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796550-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ordination
+*** en-s-1796550-005-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: recept
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: やくほう

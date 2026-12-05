@@ -1,0 +1,386 @@
+#+TITLE: 整流
+#+JMDICT_ID: 1376280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいりゅう
+#+ROMAJI: seiryuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1376280-001
+:PROPERTIES:
+:TEXT: 整流
+:END:
+** Reading rd-1376280-001
+:PROPERTIES:
+:TEXT: せいりゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1376280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83cc6d6ee532f1c2145cfe5815c4a20b687eb0f3300d898ba4dd639a502dc87a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- elec
+** English glosses
+- rectification
+- commutation
+** Ukrainian glosses
+*** uk-s-1376280-001-001
+:PROPERTIES:
+:END:
+- text :: випрямлення струму; комутація струму
+** Learner notes
+*** note-s-1376280-001-001
+:PROPERTIES:
+:END:
+- UK :: У схемах живлення типова сполука 交流を整流する. У текстах про машини постійного струму слово також стосується перемикання струму в обмотках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1376280-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ダイオードで交流を整流する。
+- READING :: だいおーどでこうりゅうをせいりゅうする。
+- UK :: Змінний струм випрямляють діодом.
+- FOCUS :: 整流
+*** ex-1376280-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この電源には、交流を整流する回路が入っている。
+- READING :: このでんげんには、こうりゅうをせいりゅうするかいろがはいっている。
+- UK :: У цьому блоці живлення є схема для випрямлення змінного струму.
+- FOCUS :: 整流
+*** ex-1376280-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 授業では、交流を整流した直後の波形と、平滑化したあとの波形を見比べた。
+- READING :: じゅぎょうでは、こうりゅうをせいりゅうしたちょくごのはけいと、へいかつかしたあとのはけいをみくらべた。
+- UK :: На занятті ми порівняли форму сигналу одразу після випрямлення змінного струму й після згладжування.
+- FOCUS :: 整流した
+
+* Sense s-1376280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb6d532157b9c321c8cecfc38dbe546a27ba966d8f38c9b7be1bd8688ba74233
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- flow straightening
+- flow rectification
+** Ukrainian glosses
+*** uk-s-1376280-002-001
+:PROPERTIES:
+:END:
+- text :: вирівнювання потоку; випрямлення потоку
+** Learner notes
+*** note-s-1376280-002-001
+:PROPERTIES:
+:END:
+- UK :: У гідро- й аеродинаміці вживається щодо води або повітря, зокрема в сполуках з 整流板.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1376280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6fd0054eff304f79b53839afca3de22f6a3bab69f2dfbef0e7b67132d6f28b74
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1376280-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} gelijkrichten
+*** en-s-1376280-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: commuteren
+*** en-s-1376280-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ompolen
+*** en-s-1376280-003-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: demoduleren
+*** en-s-1376280-003-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} gelijkrichting
+*** en-s-1376280-003-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: commutatie
+*** en-s-1376280-003-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stroomwisseling
+*** en-s-1376280-003-008
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: demodulatie
+** Ukrainian glosses
+
+* Sense s-1376280-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 86bf0a4f20fa3876e8e80d05a362ea46874a20f480b5bd43d637d42bcb23d8ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1376280-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gleichrichten
+*** en-s-1376280-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gleichrichtung
+** Ukrainian glosses
+
+* Sense s-1376280-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c243415cf6a33df8805f5ac8b5be569548a05a490ce7481df79bf6156ca09a14
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1376280-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: demodulálás
+*** en-s-1376280-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: detektálás
+*** en-s-1376280-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: egyenirányítás
+*** en-s-1376280-005-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: görbe felület kifejtése
+*** en-s-1376280-005-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: görbe vonal kifejtése
+*** en-s-1376280-005-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: helyesbítés
+*** en-s-1376280-005-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ívhosszmérés
+*** en-s-1376280-005-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: képtranszformálás
+*** en-s-1376280-005-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kiigazítás
+*** en-s-1376280-005-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rektifikáció
+*** en-s-1376280-005-011
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rektifikálás
+*** en-s-1376280-005-012
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rektifikáló lepárlás
+** Ukrainian glosses
+
+* Sense s-1376280-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 5cd4f61076a60ccb5a2d361ff4114d55489f81e70024e097bb2198b14f376bc4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1376280-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) выпрямление тока; преобразование (переключение) тока
+*** en-s-1376280-006-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} выпрямлять ток; преобразовать (переключать) ток
+** Ukrainian glosses
+
+* Sense s-1376280-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: e80320f8206c083094870556f862fa22636460d0272a4ced2c50bb6696384beb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1376280-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: likriktning
+*** en-s-1376280-007-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rektifikation
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1376280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1376280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: せいりゅう

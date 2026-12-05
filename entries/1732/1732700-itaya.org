@@ -1,0 +1,169 @@
+#+TITLE: 板屋
+#+JMDICT_ID: 1732700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いたや
+#+ROMAJI: itaya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1732700-001
+:PROPERTIES:
+:TEXT: 板屋
+:END:
+** Reading rd-1732700-001
+:PROPERTIES:
+:TEXT: いたや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1732700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f23e6381bfa6d93e89c2f1ed8a4b751708637fe8e4c63a38fe2987607368c789
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- shingle roof
+- house with a shingle roof
+** Ukrainian glosses
+*** uk-s-1732700-001-001
+:PROPERTIES:
+:END:
+- text :: ґонтовий дах; будинок під ґонтом
+** Learner notes
+*** note-s-1732700-001-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється в описах традиційних будівель. Дерев'яні дощечки на такому даху кладуть рядами внапусток.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1732700-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 古い板屋が残っている。
+- READING :: ふるいいたやがのこっている。
+- UK :: Зберігся старий будинок під ґонтом.
+- FOCUS :: 板屋
+*** ex-1732700-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は子どものころ、この板屋に住んでいた。
+- READING :: そふはこどものころ、このいたやにすんでいた。
+- UK :: У дитинстві дідусь жив у цьому будинку під ґонтом.
+- FOCUS :: 板屋
+*** ex-1732700-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 集落に一軒だけ残った板屋は、屋根の板を一枚ずつ取り替えながら大切に使われている。
+- READING :: しゅうらくにいっけんだけのこったいたやは、やねのいたをいちまいずつとりかえながらたいせつにつかわれている。
+- UK :: У селищі лишився тільки один будинок під ґонтом. Ним досі користуються й дбайливо лагодять дах, замінюючи дощечки по одній.
+- FOCUS :: 板屋
+
+* Sense s-1732700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9bdf08e0b4b42b9f16ae8d1572951a9e02047eea7422536863c086b3d27d8d7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1732700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schindeldach
+** Ukrainian glosses
+
+* Sense s-1732700-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 51de3eb24d6f90696e07b6d863345b96545f821eb1bff9b77844cf08268f72cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1732700-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit Schindeln gedecktes Haus
+** Ukrainian glosses
+
+* Sense s-1732700-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 21313897f269eea40df1640cab0ab3a17c9e298319990f2931c2e594d7d6b11f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1732700-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: дом, крытый тёсом
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1732700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1732700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: いたや
+** Accent accent-rd-1732700-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1732700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: いたや

@@ -1,0 +1,157 @@
+#+TITLE: 棋院
+#+JMDICT_ID: 1614460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きいん
+#+ROMAJI: kiin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1614460-001
+:PROPERTIES:
+:TEXT: 棋院
+:END:
+*** Priorities
+- news1
+- nf13
+** Reading rd-1614460-001
+:PROPERTIES:
+:TEXT: きいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf13
+
+* Sense s-1614460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d212cb4939e09f9a90855c253e23462dea3fb37ed58a8f0a5d3713f2e412fddb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- go institution
+- go club
+- go hall
+** Ukrainian glosses
+*** uk-s-1614460-001-001
+:PROPERTIES:
+:END:
+- text :: асоціація ґо; клуб ґо; зал для гри в ґо
+** Learner notes
+*** note-s-1614460-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто входить до власних назв установ, які проводять турніри, навчають гри або об'єднують професійних гравців.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1614460-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 棋院に通っている。
+- READING :: きいんにかよっている。
+- UK :: Я ходжу до клубу ґо.
+- FOCUS :: 棋院
+*** ex-1614460-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近くの棋院で、子ども向けの囲碁教室が始まった。
+- READING :: ちかくのきいんで、こどもむけのいごきょうしつがはじまった。
+- UK :: У сусідньому клубі ґо почалися заняття для дітей.
+- FOCUS :: 棋院
+*** ex-1614460-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 父は退職してから棋院に通い始め、今ではそこで知り合った仲間と毎週対局している。
+- READING :: ちちはたいしょくしてからきいんにかよいはじめ、いまではそこでしりあったなかまとまいしゅうたいきょくしている。
+- UK :: Вийшовши на пенсію, батько почав ходити до клубу ґо й тепер щотижня грає з друзями, з якими там познайомився.
+- FOCUS :: 棋院
+
+* Sense s-1614460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e1138864b55dbac95c3295b6c173704c53065d2c93610bc117e91ed594fff14
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1614460-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: go-vereniging
+*** en-s-1614460-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: go-instituut
+*** en-s-1614460-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: go-club
+** Ukrainian glosses
+
+* Sense s-1614460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fd124cd1da48d64fa54304a082e40b28862cab083d2428ecf139ebb695eac4e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1614460-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ассоциация (клуб) игроков в го
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1614460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1614460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きいん

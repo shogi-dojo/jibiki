@@ -1,0 +1,175 @@
+#+TITLE: 五倍子
+#+JMDICT_ID: 1578600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふし
+#+ROMAJI: fushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1578600-001
+:PROPERTIES:
+:TEXT: 五倍子
+:END:
+** Written form wf-1578600-002
+:PROPERTIES:
+:TEXT: 付子
+:END:
+** Written form wf-1578600-003
+:PROPERTIES:
+:TEXT: 附子
+:END:
+** Reading rd-1578600-001
+:PROPERTIES:
+:TEXT: ふし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1578600-002
+:PROPERTIES:
+:TEXT: ごばいし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 五倍子
+
+* Sense s-1578600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b2625fb04488797e17d9456ba46f6a69c85b8151e5a7d231569cb18c9550b1fb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- ふし is a gikun reading of 五倍子
+** English glosses
+- sumac gallnut
+** Ukrainian glosses
+*** uk-s-1578600-001-001
+:PROPERTIES:
+:END:
+- text :: гал сумаху; чорнильний горішок сумаху
+** Learner notes
+*** note-s-1578600-001-001
+:PROPERTIES:
+:END:
+- UK :: Це наріст, що утворюється на рослині під дією попелиць. Трапляється в описах традиційних барвників.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1578600-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 五倍子を砕く。
+- READING :: ふしをくだく。
+- UK :: Подрібнюємо гали сумаху.
+- FOCUS :: 五倍子
+*** ex-1578600-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 展示室で乾燥した五倍子を見た。
+- READING :: てんじしつでかんそうしたふしをみた。
+- UK :: У виставковій залі я побачив висушені гали сумаху.
+- FOCUS :: 五倍子
+*** ex-1578600-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔の染め方を再現するため、乾燥させた五倍子を煮出し、その液に布を浸した。
+- READING :: むかしのそめかたをさいげんするため、かんそうさせたふしをにだし、そのえきにぬのをひたした。
+- UK :: Щоб відтворити давній спосіб фарбування, висушені гали сумаху відварили й занурили тканину у відвар.
+- FOCUS :: 五倍子
+
+* Sense s-1578600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e2b15ced084bdacfc03caccf2fbdd4c35d02ac57bcd66937f560f9428106bdfe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallapfel
+** Ukrainian glosses
+
+* Sense s-1578600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6a07b3d5cdb9a5d6e616d20ac2ca00ed4ba0d01a9537d0fb9e54038bbf0160d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578600-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: галл, чернильный (дубильный) орешек
+*** en-s-1578600-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (бот. см.) ごばいし
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1578600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1578600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ふし
+** Accent accent-rd-1578600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1578600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ごばいし

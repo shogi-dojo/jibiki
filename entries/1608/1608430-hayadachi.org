@@ -1,0 +1,172 @@
+#+TITLE: 早立ち
+#+JMDICT_ID: 1608430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はやだち
+#+ROMAJI: hayadachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1608430-001
+:PROPERTIES:
+:TEXT: 早立ち
+:END:
+** Written form wf-1608430-002
+:PROPERTIES:
+:TEXT: 早発ち
+:END:
+** Reading rd-1608430-001
+:PROPERTIES:
+:TEXT: はやだち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1608430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 38b4f704cb869fd2a6a2d5c35dbf830a0920a745d21c930cb8b437d1960ec559
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- early-morning departure
+** Ukrainian glosses
+*** uk-s-1608430-001-001
+:PROPERTIES:
+:END:
+- text :: вирушання вдосвіта; ранній виїзд
+** Learner notes
+*** note-s-1608430-001-001
+:PROPERTIES:
+:END:
+- UK :: Зі する утворює дієслово. Часто йдеться про початок подорожі або вихід на маршрут.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1608430-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 明日は早立ちだ。
+- READING :: あしたははやだちだ。
+- UK :: Завтра вирушаємо вдосвіта.
+- FOCUS :: 早立ち
+*** ex-1608430-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 早立ちのために、今夜は早く寝よう。
+- READING :: はやだちのために、こんやははやくねよう。
+- UK :: Лягаймо сьогодні раніше, бо завтра вирушати вдосвіта.
+- FOCUS :: 早立ち
+*** ex-1608430-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昼までに峠を越えたかったので、山小屋の仲間と相談して早立ちすることにした。
+- READING :: ひるまでにとうげをこえたかったので、やまごやのなかまとそうだんしてはやだちすることにした。
+- UK :: Ми хотіли подолати перевал до полудня, тож порадилися з товаришами в гірському притулку й вирішили вирушити вдосвіта.
+- FOCUS :: 早立ち
+
+* Sense s-1608430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5413cab0ddbccb3e67dc377483bdd1dc9b0ce311144f6df9a3181a81c4bce230
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufbruch am frühen Morgen
+*** en-s-1608430-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reiseantritt am frühen Morgen
+*** en-s-1608430-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: am frühen Morgen (zu einer Reise) aufbrechen
+** Ukrainian glosses
+
+* Sense s-1608430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b3a5ad7b522fdf8074ea972d8601733c0e6cc0f0b3fe94746143f0bb6cf7f37e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608430-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: раннее отправление (выступление) (в путь)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1608430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1608430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: はやだち
+** Accent accent-rd-1608430-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1608430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: はやだち

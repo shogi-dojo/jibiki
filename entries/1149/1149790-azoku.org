@@ -1,0 +1,169 @@
+#+TITLE: 亜属
+#+JMDICT_ID: 1149790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あぞく
+#+ROMAJI: azoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1149790-001
+:PROPERTIES:
+:TEXT: 亜属
+:END:
+** Reading rd-1149790-001
+:PROPERTIES:
+:TEXT: あぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1149790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 94556c6cde0ce2e6664fe2060472d5ee0bca592c14b7b8621e2de2b62e4355ae
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- biol
+** English glosses
+- subgenus
+** Ukrainian glosses
+*** uk-s-1149790-001-001
+:PROPERTIES:
+:END:
+- text :: підрід
+** Learner notes
+*** note-s-1149790-001-001
+:PROPERTIES:
+:END:
+- UK :: Таксономічний ранг між родом 属 і видом 種. У науковій назві його можуть подавати в дужках після назви роду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1149790-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この属には亜属がある。
+- READING :: このぞくにはあぞくがある。
+- UK :: У цьому роді виділяють підроди.
+- FOCUS :: 亜属
+*** ex-1149790-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図鑑では、この二種は同じ亜属にまとめられている。
+- READING :: ずかんでは、このにしゅはおなじあぞくにまとめられている。
+- UK :: У визначнику ці два види віднесено до одного підроду.
+- FOCUS :: 亜属
+*** ex-1149790-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 研究チームは、標本の形態と遺伝子のデータを比較し、この種がどの亜属に属するかを検討した。
+- READING :: けんきゅうちーむは、ひょうほんのけいたいといでんしのでーたをひかくし、このしゅがどのあぞくにぞくするかをけんとうした。
+- UK :: Дослідницька група зіставила морфологічні ознаки зразків із генетичними даними, щоб з'ясувати, до якого підроду належить цей вид.
+- FOCUS :: 亜属
+
+* Sense s-1149790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 884056eb922ba2a60d4155e6b6e7f08e1c75f7150c4f8e59a3363e2a41e2eea2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untergattung
+*** en-s-1149790-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterart
+** Ukrainian glosses
+
+* Sense s-1149790-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: de05fcb89b19f4499e8297a5075ca7edc5c2ecbe5f9e50f93adb072ece783250
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149790-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alcsoport
+** Ukrainian glosses
+
+* Sense s-1149790-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d3932c14db0594b914152e423ed84709e92c50fc60f7b88723eaed1a3bc31ce6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149790-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: subgénero
+*** en-s-1149790-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: subgrupo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1149790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1149790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: あぞく

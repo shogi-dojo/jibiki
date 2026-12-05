@@ -1,0 +1,225 @@
+#+TITLE: 汽缶
+#+JMDICT_ID: 1791420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きかん
+#+ROMAJI: kikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1791420-001
+:PROPERTIES:
+:TEXT: 汽缶
+:END:
+** Written form wf-1791420-002
+:PROPERTIES:
+:TEXT: 汽罐
+:END:
+*** Information
+- oK
+** Written form wf-1791420-003
+:PROPERTIES:
+:TEXT: 汽鑵
+:END:
+*** Information
+- oK
+** Reading rd-1791420-001
+:PROPERTIES:
+:TEXT: きかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1791420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2f4c5ef8f1043febaf593d9787c976476f27ef809bd6a938c30c4cd422c216b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ボイラー
+** English glosses
+- boiler
+** Ukrainian glosses
+*** uk-s-1791420-001-001
+:PROPERTIES:
+:END:
+- text :: паровий котел
+** Learner notes
+*** note-s-1791420-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін трапляється в старих технічних описах. У сучасних текстах частіше пишуть ボイラー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1791420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 汽缶を点検した。
+- READING :: きかんをてんけんした。
+- UK :: Паровий котел оглянули.
+- FOCUS :: 汽缶
+*** ex-1791420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い工場には、今も汽缶が残っている。
+- READING :: ふるいこうじょうには、いまもきかんがのこっている。
+- UK :: На старому заводі досі зберігся паровий котел.
+- FOCUS :: 汽缶
+*** ex-1791420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 案内板には、この汽缶で作った蒸気が工場の機械を動かしていたと書いてある。
+- READING :: あんないばんには、このきかんでつくったじょうきがこうじょうのきかいをうごかしていたとかいてある。
+- UK :: На інформаційній табличці написано, що пара з цього котла приводила в рух заводські машини.
+- FOCUS :: 汽缶
+
+* Sense s-1791420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc4f3395252ea2b8cca3ffe62fadefb46f279b3e85a1c2643ed33e843b874867
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dampfkessel
+*** en-s-1791420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lokomotivkessel
+** Ukrainian glosses
+
+* Sense s-1791420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5f8c8f8f9fc05528e25d37349b92b8432ace4796ffb0fd43011d691de8ffd893
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791420-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kazán
+** Ukrainian glosses
+
+* Sense s-1791420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 83122ca9ac6a87cb4bd4502f0907bb7ae908980f2330dd4a9157fd22fef73e4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791420-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: паровой котёл
+** Ukrainian glosses
+
+* Sense s-1791420-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 50740e23bce121538b1f4d97e436435b7e659cccc23b1142437283e0cb4c594e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791420-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: värmepanna
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1791420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1791420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きかん
+** Accent accent-rd-1791420-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1791420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きかん
+** Accent accent-rd-1791420-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1791420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きかん

@@ -1,0 +1,170 @@
+#+TITLE: 葛餡
+#+JMDICT_ID: 1778830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くずあん
+#+ROMAJI: kuzuan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1778830-001
+:PROPERTIES:
+:TEXT: 葛餡
+:END:
+** Written form wf-1778830-002
+:PROPERTIES:
+:TEXT: 葛あん
+:END:
+** Reading rd-1778830-001
+:PROPERTIES:
+:TEXT: くずあん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1778830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 67f3f9be3f3cfe2df350402e166f7543258fdb52b248d541f4030dbe4e2a652b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kudzu sauce
+** Ukrainian glosses
+*** uk-s-1778830-001-001
+:PROPERTIES:
+:END:
+- text :: густий соус із крохмалю кудзу
+** Learner notes
+*** note-s-1778830-001-001
+:PROPERTIES:
+:END:
+- UK :: У японській кухні ним часто поливають овочі або тофу. Залежно від страви основою можуть бути бульйон чи цукровий сироп.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1778830-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 豆腐に葛餡をかけた。
+- READING :: とうふにくずあんをかけた。
+- UK :: Я полив тофу соусом із крохмалю кудзу.
+- FOCUS :: 葛餡
+*** ex-1778830-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 温かい葛餡を蒸した野菜にかけて食べた。
+- READING :: あたたかいくずあんをむしたやさいにかけてたべた。
+- UK :: Ми полили овочі, приготовані на парі, теплим соусом із крохмалю кудзу й з'їли їх.
+- FOCUS :: 葛餡
+*** ex-1778830-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: だしに溶いた葛粉を加え、透明感が出るまで混ぜながら加熱して葛餡を作った。
+- READING :: だしにといたくずこをくわえ、とうめいかんがでるまでまぜながらかねつしてくずあんをつくった。
+- UK :: Щоб приготувати соус, я додав до бульйону розведений крохмаль кудзу й нагрівав, помішуючи, доки суміш не стала напівпрозорою.
+- FOCUS :: 葛餡
+
+* Sense s-1778830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a2710742758f182219d8a3abfeea91c1c7e75eed8971250d6b3c7a32f6f3aaf3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1778830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kuzuan
+*** en-s-1778830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: An-Masse auf Kuzubasis
+*** en-s-1778830-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: An aus Pfeilwurzel
+** Ukrainian glosses
+
+* Sense s-1778830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8c0bec9da0e774870423c40b0bf6c96b9a619b7d6631fc49a1f9553f8e9089e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1778830-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: паста из аррорута (съедобная)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1778830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1778830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くずあん
+** Accent accent-rd-1778830-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1778830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くずあん

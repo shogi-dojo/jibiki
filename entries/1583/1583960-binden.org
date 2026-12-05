@@ -1,0 +1,165 @@
+#+TITLE: 便殿
+#+JMDICT_ID: 1583960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: びんでん
+#+ROMAJI: binden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1583960-001
+:PROPERTIES:
+:TEXT: 便殿
+:END:
+** Reading rd-1583960-001
+:PROPERTIES:
+:TEXT: びんでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1583960-002
+:PROPERTIES:
+:TEXT: べんでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1583960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b201a9b28db0d4cd74f8a6604add935c51aa5d9fdc8a17548c5c729f9678dff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- emperor's temporary place of sojourn
+** Ukrainian glosses
+*** uk-s-1583960-001-001
+:PROPERTIES:
+:END:
+- text :: тимчасова резиденція імператора
+** Learner notes
+*** note-s-1583960-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін, який трапляється в описах придворного побуту й імператорських поїздок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1583960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここが便殿だった。
+- READING :: ここがびんでんだった。
+- UK :: Тут була тимчасова резиденція імператора.
+- FOCUS :: 便殿
+*** ex-1583960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この屋敷はかつて便殿として使われた。
+- READING :: このやしきはかつてびんでんとしてつかわれた。
+- UK :: Колись цей маєток слугував тимчасовою резиденцією імператора.
+- FOCUS :: 便殿
+*** ex-1583960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い記録によると、天皇は行幸の途中、この建物を便殿として使ったという。
+- READING :: ふるいきろくによると、てんのうはぎょうこうのとちゅう、このたてものをびんでんとしてつかったという。
+- UK :: За давніми записами, під час поїздки імператор зупинявся в цій будівлі, яка слугувала йому тимчасовою резиденцією.
+- FOCUS :: 便殿
+
+* Sense s-1583960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eabb1a66a725a43cd853330b297e17bc74c415f0a7da74b91bca5ab82e7738ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1583960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erholungsraum für ein Mitglied der kaiserlichen Familie (z.B. bei einem Ausflug)
+** Ukrainian glosses
+
+* Sense s-1583960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 79639b472d6e078339885573895058577f11c8ead5f30d3591b9861dd9e18c5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1583960-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) べんでん
+*** en-s-1583960-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) [дворцовые] покои для отдыха
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1583960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1583960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: びんでん
+** Accent accent-rd-1583960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1583960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: べんでん

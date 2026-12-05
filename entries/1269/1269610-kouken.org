@@ -1,0 +1,189 @@
+#+TITLE: 後件
+#+JMDICT_ID: 1269610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうけん
+#+ROMAJI: kouken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1269610-001
+:PROPERTIES:
+:TEXT: 後件
+:END:
+** Reading rd-1269610-001
+:PROPERTIES:
+:TEXT: こうけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1269610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 779c3faeeaa668220d86699b2b28d6393279dbad4ffc7701ccb4c7e41acc646c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 前件・1
+** English glosses
+- (the) latter
+- following matter
+** Ukrainian glosses
+*** uk-s-1269610-001-001
+:PROPERTIES:
+:END:
+- text :: друге з двох питань; наступне питання
+** Learner notes
+*** note-s-1269610-001-001
+:PROPERTIES:
+:END:
+- UK :: Формальне слово для послідовно викладених справ або пунктів. У парі з ним уживають 前件.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1269610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e2709fec2a1e0277e13529a7fcf5597efc9482aa64539dc73beb8528c4712bc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- logic
+*** Cross-references
+- 前件・2
+** English glosses
+- consequent
+** Ukrainian glosses
+*** uk-s-1269610-002-001
+:PROPERTIES:
+:END:
+- text :: консеквент; висновкова частина імплікації
+** Learner notes
+*** note-s-1269610-002-001
+:PROPERTIES:
+:END:
+- UK :: У записі P→Q це Q. Початкову частину P називають 前件.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1269610-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 後件に線を引こう。
+- READING :: こうけんにせんをひこう。
+- UK :: Підкреслімо консеквент.
+- FOCUS :: 後件
+*** ex-1269610-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「雨が降れば、試合は中止だ」では、「試合は中止だ」が後件です。
+- READING :: 「あめがふれば、しあいはちゅうしだ」では、「しあいはちゅうしだ」がこうけんです。
+- UK :: У вислові «Якщо піде дощ, матч скасують» частина «матч скасують» є консеквентом.
+- FOCUS :: 後件
+*** ex-1269610-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 含意の後件が真だと分かっても、それだけで前件も真だとは言えない。
+- READING :: がんいのこうけんがしんだとわかっても、それだけでぜんけんもしんだとはいえない。
+- UK :: Навіть якщо відомо, що консеквент імплікації істинний, цього замало, щоб вважати істинним і антецедент.
+- FOCUS :: 後件
+
+* Sense s-1269610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 59005c244aaf1ee9681a60c8e051c12ba9f91573c3026d441747fc534a63bc79
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1269610-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konsequenz
+** Ukrainian glosses
+
+* Sense s-1269610-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 808195d4901fb6ef748b45874b1a0c55f3f1a321758035221e0a84ac9fdc8437
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1269610-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: következetes
+*** en-s-1269610-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vmiből következő
+** Ukrainian glosses
+
+* Sense s-1269610-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 6750ea806dc63a3c9dbbd5df51709bf7b24c8e05b56395bc57f7760b28f00831
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1269610-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: последующий случай, последующее дело (обстоятельство)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1269610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1269610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こうけん

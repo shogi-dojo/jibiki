@@ -1,0 +1,198 @@
+#+TITLE: 家鳩
+#+JMDICT_ID: 2232040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いえばと
+#+ROMAJI: iebato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2232040-001
+:PROPERTIES:
+:TEXT: 家鳩
+:END:
+** Written form wf-2232040-002
+:PROPERTIES:
+:TEXT: 家バト
+:END:
+*** Information
+- sK
+** Reading rd-2232040-001
+:PROPERTIES:
+:TEXT: いえばと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2232040-002
+:PROPERTIES:
+:TEXT: イエバト
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2232040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 149be4126ed46cd17d93914114695a9462e1a6db82a75429d7631c0acd38ab0c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ドバト
+** English glosses
+- domestic pigeon
+** Ukrainian glosses
+*** uk-s-2232040-001-001
+:PROPERTIES:
+:END:
+- text :: свійський голуб; домашній голуб
+** Learner notes
+*** note-s-2232040-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва охоплює різні породи, зокрема поштових і декоративних голубів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2232040-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 家鳩が小屋に戻った。
+- READING :: いえばとがこやにもどった。
+- UK :: Свійський голуб повернувся до голубника.
+- FOCUS :: 家鳩
+*** ex-2232040-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近所の人が庭で家鳩を数羽飼っている。
+- READING :: きんじょのひとがにわでいえばとをすうわかっている。
+- UK :: У сусідів у дворі живе кілька свійських голубів.
+- FOCUS :: 家鳩
+*** ex-2232040-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖父は家鳩を飼っていて、子どものころは、空に放した鳩が夕方には小屋に戻ってくるのをよく眺めていた。
+- READING :: そふはいえばとをかっていて、こどものころは、そらにはなしたはとがゆうがたにはこやにもどってくるのをよくながめていた。
+- UK :: Дід тримав голубів, і в дитинстві я часто спостерігав, як випущені на волю птахи надвечір повертаються до голубника.
+- FOCUS :: 家鳩
+
+* Sense s-2232040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4f6b81948e15873bff7e336564c1d787dee951388687cef03e593eab9c6e0426
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2232040-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: huisduif
+*** en-s-2232040-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tamme duif
+*** en-s-2232040-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hokduif
+*** en-s-2232040-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Columba livia var. domestica
+** Ukrainian glosses
+
+* Sense s-2232040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9cdcb560590b64938b8c04003fd9140be7ede8961158b4fe53168df228b9ec76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2232040-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haustaube
+*** en-s-2232040-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Columba livia var. domestica
+** Ukrainian glosses
+
+* Sense s-2232040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 20455ee9e6a20d114c9cb1580658ab8fd03e345fe573557229a52a91aa0aef44
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2232040-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: домашний голубь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2232040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2232040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: いえばと

@@ -1,0 +1,151 @@
+#+TITLE: 鉄漿
+#+JMDICT_ID: 2858957
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かね
+#+ROMAJI: kane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2858957-001
+:PROPERTIES:
+:TEXT: 鉄漿
+:END:
+** Reading rd-2858957-001
+:PROPERTIES:
+:TEXT: かね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- gikun
+** Reading rd-2858957-002
+:PROPERTIES:
+:TEXT: てっしょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2858957-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b7b45145576a0c41f9f9a93c6066f5436bfd3f7ca0dfd93ee221268aca7acac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- tooth-blackening dye
+** Ukrainian glosses
+*** uk-s-2858957-001-001
+:PROPERTIES:
+:END:
+- text :: барвник для чорніння зубів
+** Learner notes
+*** note-s-2858957-001-001
+:PROPERTIES:
+:END:
+- UK :: Історична назва засобу, пов'язаного зі звичаєм お歯黒. У цьому значенні ієрогліфи читаються かね.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2858957-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 歯に鉄漿をつけた。
+- READING :: はにかねをつけた。
+- UK :: Вона нанесла на зуби чорний барвник.
+- FOCUS :: 鉄漿
+*** ex-2858957-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 資料館で鉄漿の作り方を紹介していた。
+- READING :: しりょうかんでかねのつくりかたをしょうかいしていた。
+- UK :: У музеї показували, як готували барвник для чорніння зубів.
+- FOCUS :: 鉄漿
+*** ex-2858957-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 展示の説明を読んで、昔は鉄漿を歯に塗り、その黒さを保つために何度も塗り直したと知った。
+- READING :: てんじのせつめいをよんで、むかしはかねをはにぬり、そのくろさをたもつためになんどもぬりなおしたとしった。
+- UK :: З пояснення до експозиції я дізнався, що колись зуби вкривали чорним барвником і раз у раз наносили його знову, щоб зберегти колір.
+- FOCUS :: 鉄漿
+
+* Sense s-2858957-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c631ed8adf8da02bf1583bd7b469e932caee3e8fc65f53f8bec87a0104c0cd54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2858957-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн. см.) おはぐろ
+*** en-s-2858957-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) краска для зубов (чёрная)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2858957-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2858957-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かね
+** Accent accent-rd-2858957-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2858957-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: てっしょう

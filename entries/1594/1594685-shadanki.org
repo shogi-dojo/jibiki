@@ -1,0 +1,181 @@
+#+TITLE: 遮断器
+#+JMDICT_ID: 1594685
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃだんき
+#+ROMAJI: shadanki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1594685-001
+:PROPERTIES:
+:TEXT: 遮断器
+:END:
+*** Priorities
+- ichi1
+- news1
+- nf22
+** Reading rd-1594685-001
+:PROPERTIES:
+:TEXT: しゃだんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- ichi1
+- news1
+- nf22
+
+* Sense s-1594685-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9be373a577fc898686114a6072fdc3dc0a683ebbd0970d264c016b00de4e541d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- circuit breaker
+** Ukrainian glosses
+*** uk-s-1594685-001-001
+:PROPERTIES:
+:END:
+- text :: автоматичний вимикач
+** Learner notes
+*** note-s-1594685-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається в електротехніці. Типове сполучення 遮断器が作動する означає, що пристрій спрацював.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1594685-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 遮断器が作動した。
+- READING :: しゃだんきがさどうした。
+- UK :: Спрацював автоматичний вимикач.
+- FOCUS :: 遮断器
+*** ex-1594685-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 暖房と電子レンジを同時に使ったら、遮断器が作動した。
+- READING :: だんぼうとでんしれんじをどうじにつかったら、しゃだんきがさどうした。
+- UK :: Коли ми одночасно ввімкнули обігрівач і мікрохвильовку, спрацював автоматичний вимикач.
+- FOCUS :: 遮断器
+*** ex-1594685-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 点検の結果、遮断器が作動した原因は配線の異常だと分かった。
+- READING :: てんけんのけっか、しゃだんきがさどうしたげんいんははいせんのいじょうだとわかった。
+- UK :: Перевірка показала, що автоматичний вимикач спрацював через несправність проводки.
+- FOCUS :: 遮断器
+
+* Sense s-1594685-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1b68bc212ca436ba96593fe875192ccb0025843c7aaa7504f06bd61b4193aa01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594685-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leistungsschutzschalter
+*** en-s-1594685-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: LS-Schalter
+*** en-s-1594685-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leistungsschalter
+*** en-s-1594685-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schalter
+*** en-s-1594685-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (ugs.)Sicherungsautomat
+** Ukrainian glosses
+
+* Sense s-1594685-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 092178cd418682753225981a54f461da860e65137aec7655de799458a6e930af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594685-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) (эл.) прерыватель тока; рубильник
+*** en-s-1594685-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) шлагбаум
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1594685-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1594685-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しゃだんき

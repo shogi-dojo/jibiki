@@ -1,0 +1,165 @@
+#+TITLE: 島陰
+#+JMDICT_ID: 1446780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しまかげ
+#+ROMAJI: shimakage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1446780-001
+:PROPERTIES:
+:TEXT: 島陰
+:END:
+** Written form wf-1446780-002
+:PROPERTIES:
+:TEXT: 島蔭
+:END:
+*** Information
+- sK
+** Reading rd-1446780-001
+:PROPERTIES:
+:TEXT: しまかげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1446780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b373a9522bcf09a7fefa8e693147b40556a108a1c0f0053ccd31275745434a54
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lee of an island
+- area hidden by an island
+** Ukrainian glosses
+*** uk-s-1446780-001-001
+:PROPERTIES:
+:END:
+- text :: підвітряний бік острова; місце за островом
+** Learner notes
+*** note-s-1446780-001-001
+:PROPERTIES:
+:END:
+- UK :: Точка відліку залежить від контексту. Для моряка важливий захист від вітру й хвиль, а для спостерігача — те, що острів затуляє огляд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1446780-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 船は島陰に入った。
+- READING :: ふねはしまかげにはいった。
+- UK :: Судно зайшло під прикриття острова.
+- FOCUS :: 島陰
+*** ex-1446780-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風が強くなったので、島陰で昼ご飯を食べた。
+- READING :: かぜがつよくなったので、しまかげでひるごはんをたべた。
+- UK :: Вітер посилився, тож ми пообідали з підвітряного боку острова.
+- FOCUS :: 島陰
+*** ex-1446780-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 沖では波が高かったが、小舟が島陰に入ると揺れが収まり、ようやく安心して荷物を積み直せた。
+- READING :: おきではなみがたかかったが、こぶねがしまかげにはいるとゆれがおさまり、ようやくあんしんしてにもつをつみなおせた。
+- UK :: У відкритому морі здіймалися високі хвилі, та щойно човен зайшов під прикриття острова, хитавиця вщухла, і ми нарешті змогли спокійно перекласти вантаж.
+- FOCUS :: 島陰
+
+* Sense s-1446780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 828cf428a398f04acfd6e42fce6f9c6a1e1a41d9da2f827971c8b1eba0a4e560
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schutz einer Insel
+*** en-s-1446780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lee einer Insel
+** Ukrainian glosses
+
+* Sense s-1446780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b3be65d9802339be2819016efb214a9e21930205d03f56d9b59799d51f3afc5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446780-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～に} в тени острова, у самого острова
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1446780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1446780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しまかげ
+** Accent accent-rd-1446780-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1446780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: しまかげ

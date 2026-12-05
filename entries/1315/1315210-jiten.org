@@ -1,0 +1,197 @@
+#+TITLE: 字典
+#+JMDICT_ID: 1315210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じてん
+#+ROMAJI: jiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1315210-001
+:PROPERTIES:
+:TEXT: 字典
+:END:
+** Written form wf-1315210-002
+:PROPERTIES:
+:TEXT: 文字典
+:END:
+** Reading rd-1315210-001
+:PROPERTIES:
+:TEXT: じてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 字典
+** Reading rd-1315210-002
+:PROPERTIES:
+:TEXT: もじてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1315210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a2bac4bd8045bf40f210881cf2fe44e1fb2061900d063d10538667d7c2e04fb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dictionary of Chinese characters
+- kanji dictionary
+** Ukrainian glosses
+*** uk-s-1315210-001-001
+:PROPERTIES:
+:END:
+- text :: словник ієрогліфів; словник канджі
+** Learner notes
+*** note-s-1315210-001-001
+:PROPERTIES:
+:END:
+- UK :: Статті укладають за окремими знаками. Шукати знак часто можна за його ключем або кількістю рисок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1315210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 字典を引く。
+- READING :: じてんをひく。
+- UK :: Дивлюся у словник ієрогліфів.
+- FOCUS :: 字典
+*** ex-1315210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 読めない漢字を字典で調べた。
+- READING :: よめないかんじをじてんでしらべた。
+- UK :: Я знайшов у словнику ієрогліф, якого не міг прочитати.
+- FOCUS :: 字典
+*** ex-1315210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い手紙に見慣れない字があったので、字典で部首を手がかりに探した。
+- READING :: ふるいてがみにみなれないじがあったので、じてんでぶしゅをてがかりにさがした。
+- UK :: У старому листі трапився незнайомий знак, тож я пошукав його в словнику за ключем.
+- FOCUS :: 字典
+
+* Sense s-1315210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 903258fca7fdbc609e2926863ef0ef7a05062e6b0e51ab663a3f563157fdc1f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1315210-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: karakterwoordenboek
+*** en-s-1315210-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kanjiwoordenboek
+** Ukrainian glosses
+
+* Sense s-1315210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9fba0fcfe6308784b18ef59c2a81dcbe51ffa980e943abd505daac57655b541c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1315210-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeichenwörterbuch
+*** en-s-1315210-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kanji-Lexikon
+** Ukrainian glosses
+
+* Sense s-1315210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3211a0068a1daa303ff0fe76c4803fff62823d6a56f2062b6948e5234c65e06e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1315210-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: иероглифический словарь; (ср.) じしょ【辞書】
+** Ukrainian glosses
+
+* Sense s-1315210-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 38c5d9c7f967a85b3580a19f4054cc742d20bff659bb074a0a2c79a25a10eebf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1315210-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diccionario de caracteres
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1315210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1315210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: じてん

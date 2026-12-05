@@ -1,0 +1,187 @@
+#+TITLE: 共同海損
+#+JMDICT_ID: 2432050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょうどうかいそん
+#+ROMAJI: kyoudoukaison
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2432050-001
+:PROPERTIES:
+:TEXT: 共同海損
+:END:
+** Reading rd-2432050-001
+:PROPERTIES:
+:TEXT: きょうどうかいそん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2432050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b0438d5d9b6b7e1231658e120ac6672ceb06c41e2b65ff5e19451825570efb2e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- general average loss
+- general average
+- gross average
+** Ukrainian glosses
+*** uk-s-2432050-001-001
+:PROPERTIES:
+:END:
+- text :: загальна аварія в морському праві; збитки від загальної аварії
+** Learner notes
+*** note-s-2432050-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін із морських перевезень і страхування. Стосується розподілу збитків і витрат, пов'язаних із порятунком судна та вантажу від спільної небезпеки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2432050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 共同海損が宣言された。
+- READING :: きょうどうかいそんがせんげんされた。
+- UK :: Оголосили загальну аварію.
+- FOCUS :: 共同海損
+*** ex-2432050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船会社から共同海損に関する通知が届いた。
+- READING :: ふながいしゃからきょうどうかいそんにかんするつうちがとどいた。
+- UK :: Від судноплавної компанії надійшло повідомлення про загальну аварію.
+- FOCUS :: 共同海損
+*** ex-2432050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 船を救うために貨物の一部が海に投棄され、その損失は共同海損として扱われた。
+- READING :: ふねをすくうためにかもつのいちぶがうみにとうきされ、そのそんしつはきょうどうかいそんとしてあつかわれた。
+- UK :: Щоб урятувати судно, частину вантажу викинули за борт, а завдані цим збитки віднесли до загальної аварії.
+- FOCUS :: 共同海損
+
+* Sense s-2432050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a236c3cd88a101372da43787371bc555d06b0c0be2578f395717bd5722f0ddc1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432050-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: averij-grosse
+*** en-s-2432050-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemene averij
+** Ukrainian glosses
+
+* Sense s-2432050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1d7492df077e1d59a379c33e487b6e5711e38db80c45be096cea4fe97e4deae5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432050-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: große Haverei
+*** en-s-2432050-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: große Havarie (eines Schiffes)
+** Ukrainian glosses
+
+* Sense s-2432050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4d6987ac581e2885d9c63d6667ca250d9f6aec2771ca1912c6aaf65608b70848
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432050-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ком.) общая авария ((на море; ант.) たんどくかいそん【単独海損】)
+** Ukrainian glosses
+
+* Sense s-2432050-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ef50525060f5e01ba5ce45c727de1913a4b3065720d4857ea092415ef104b150
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432050-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: avería a la gruesa (mercantil)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2432050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2432050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きょうどうかいそん

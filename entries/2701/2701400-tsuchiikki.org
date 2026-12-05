@@ -1,0 +1,149 @@
+#+TITLE: 土一揆
+#+JMDICT_ID: 2701400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つちいっき
+#+ROMAJI: tsuchiikki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2701400-001
+:PROPERTIES:
+:TEXT: 土一揆
+:END:
+** Reading rd-2701400-001
+:PROPERTIES:
+:TEXT: つちいっき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2701400-002
+:PROPERTIES:
+:TEXT: どいっき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2701400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d5379d9a691da719d89a5ae49c2c67b04133f8dfae7140a601f9938d6d4b3157
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- peasant uprising (Muromachi period)
+** Ukrainian glosses
+*** uk-s-2701400-001-001
+:PROPERTIES:
+:END:
+- text :: селянське повстання доби Муроматі
+** Learner notes
+*** note-s-2701400-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін. Серед поширених вимог таких виступів було скасування боргів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2701400-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 各地で土一揆が起きた。
+- READING :: かくちでつちいっきがおきた。
+- UK :: У різних місцевостях спалахнули селянські повстання.
+- FOCUS :: 土一揆
+*** ex-2701400-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日の歴史の授業では、土一揆について習った。
+- READING :: きょうのれきしのじゅぎょうでは、つちいっきについてならった。
+- UK :: Сьогодні на уроці історії ми вивчали селянські повстання доби Муроматі.
+- FOCUS :: 土一揆
+*** ex-2701400-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 教科書では、土一揆に加わった人々が借金の帳消しを求めた理由が、当時の暮らしと結びつけて説明されている。
+- READING :: きょうかしょでは、つちいっきにくわわったひとびとがしゃっきんのちょうけしをもとめたりゆうが、とうじのくらしとむすびつけてせつめいされている。
+- UK :: Підручник пояснює, як тодішні умови життя спонукали учасників селянських повстань вимагати списання боргів.
+- FOCUS :: 土一揆
+
+* Sense s-2701400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 536a723e0aa097ba64313b47ebced825f584f5a414e3d8ead925e0588841c7dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701400-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ист.) крестьянское восстание
+*** en-s-2701400-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ист.) крестьянский бунт (в XIV  XV вв.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2701400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2701400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: つちいっき
+** Accent accent-rd-2701400-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2701400-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: どいっき

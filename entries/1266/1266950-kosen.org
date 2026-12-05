@@ -1,0 +1,187 @@
+#+TITLE: 弧線
+#+JMDICT_ID: 1266950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こせん
+#+ROMAJI: kosen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1266950-001
+:PROPERTIES:
+:TEXT: 弧線
+:END:
+** Reading rd-1266950-001
+:PROPERTIES:
+:TEXT: こせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1266950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1bc6e983e8acd5684ee68f6af844f1f2db7b02b1859ecd4494f5b313031ae2f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- arc (of a circle)
+** Ukrainian glosses
+*** uk-s-1266950-001-001
+:PROPERTIES:
+:END:
+- text :: дуга кола; дуга
+** Learner notes
+*** note-s-1266950-001-001
+:PROPERTIES:
+:END:
+- UK :: У кресленнях і геометрії позначає криву ділянку між двома точками кола. Типова сполука 弧線を描く.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1266950-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 弧線を一本描く。
+- READING :: こせんをいっぽんかく。
+- UK :: Креслю одну дугу.
+- FOCUS :: 弧線
+*** ex-1266950-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コンパスを使って、二つの点を通る弧線を描いた。
+- READING :: こんぱすをつかって、ふたつのてんをとおるこせんをかいた。
+- UK :: Я накреслив циркулем дугу, що проходить через дві точки.
+- FOCUS :: 弧線
+*** ex-1266950-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 中心を動かさずにコンパスの開きを変えると、半径の異なる弧線が描ける。
+- READING :: ちゅうしんをうごかさずにこんぱすのひらきをかえると、はんけいのことなるこせんがかける。
+- UK :: Якщо змінити розхил циркуля, залишивши центр на місці, можна накреслити дугу іншого радіуса.
+- FOCUS :: 弧線
+
+* Sense s-1266950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2dd450101ffa9b0ab0787936534356cba0e5bb0003171b0fb257a5d84b90e2f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1266950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bogenlinie
+** Ukrainian glosses
+
+* Sense s-1266950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f917cb28849572b7f7d4e684f6b4e16b419d374e75fd87be0a72baa3ea4ef279
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1266950-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: égitestek látszólagos ívpályája
+** Ukrainian glosses
+
+* Sense s-1266950-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4e9df2fecbc070eb21289131bb1f07755853420d8cc8ac6d6bc09bc046fd37c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1266950-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: дуга
+** Ukrainian glosses
+
+* Sense s-1266950-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 8b69259fe097bbaa49532161fa867c3f5aae9baf361706325818e2cf6297cfb5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1266950-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arco (de un círculo)
+** Ukrainian glosses
+
+* Sense s-1266950-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 2b7aee3ca83d739877f3eb6ccd2f3e27f2deabab6afb32c83be4fc138e480a65
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1266950-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cirkelbåge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1266950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1266950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: こせん

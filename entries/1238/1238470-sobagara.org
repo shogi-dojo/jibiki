@@ -1,0 +1,139 @@
+#+TITLE: 蕎麦殻
+#+JMDICT_ID: 1238470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そばがら
+#+ROMAJI: sobagara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1238470-001
+:PROPERTIES:
+:TEXT: 蕎麦殻
+:END:
+** Written form wf-1238470-002
+:PROPERTIES:
+:TEXT: そば殻
+:END:
+** Reading rd-1238470-001
+:PROPERTIES:
+:TEXT: そばがら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1238470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b580c59dee2cf1d064775c7509f37a83066992d9411f83177adb31a0a55596c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- buckwheat chaff
+** Ukrainian glosses
+*** uk-s-1238470-001-001
+:PROPERTIES:
+:END:
+- text :: гречане лушпиння
+** Learner notes
+*** note-s-1238470-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто пишеться そばがら. У вислові そばがらの枕 ідеться про матеріал наповнювача.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1238470-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 蕎麦殻の枕です。
+- READING :: そばがらのまくらです。
+- UK :: Ця подушка наповнена гречаним лушпинням.
+- FOCUS :: 蕎麦殻
+*** ex-1238470-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この枕に蕎麦殻を少し足しました。
+- READING :: このまくらにそばがらをすこしたしました。
+- UK :: Я додав трохи гречаного лушпиння в цю подушку.
+- FOCUS :: 蕎麦殻
+*** ex-1238470-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 枕が高すぎて首が疲れるので、中の蕎麦殻を少し抜いて高さを調整しました。
+- READING :: まくらがたかすぎてくびがつかれるので、なかのそばがらをすこしぬいてたかさをちょうせいしました。
+- UK :: Подушка була зависока й від неї втомлювалася шия, тож я висипав трохи гречаного лушпиння, щоб зробити її нижчою.
+- FOCUS :: 蕎麦殻
+
+* Sense s-1238470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b4761af3da409cae7167e5d4fb35dfe2a0e95e51a89abd3c60bf86a3e93bba74
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1238470-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boekweitkaf
+** Ukrainian glosses
+
+* Sense s-1238470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 40f25ca0173002cb7f4f5ec16957cbddb378da0471a721bad206463e0b6ce90d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1238470-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buchweizenspreu
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1238470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1238470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: そばがら

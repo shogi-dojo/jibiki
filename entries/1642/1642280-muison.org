@@ -1,0 +1,166 @@
+#+TITLE: 無医村
+#+JMDICT_ID: 1642280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むいそん
+#+ROMAJI: muison
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1642280-001
+:PROPERTIES:
+:TEXT: 無医村
+:END:
+*** Priorities
+- news2
+- nf45
+** Reading rd-1642280-001
+:PROPERTIES:
+:TEXT: むいそん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf45
+
+* Sense s-1642280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 25e2d9365496851ac6cacd60d5c0ec4ec6e8f3b18ac20b1da137cd9777192e07
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- village lacking a doctor
+- doctorless village
+** Ukrainian glosses
+*** uk-s-1642280-001-001
+:PROPERTIES:
+:END:
+- text :: село без лікаря
+** Learner notes
+*** note-s-1642280-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін уживають, говорячи про доступність медичної допомоги. Він охоплює й села, де прийом ведуть лише приїжджі лікарі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1642280-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここは無医村だ。
+- READING :: ここはむいそんだ。
+- UK :: У цьому селі немає лікаря.
+- FOCUS :: 無医村
+*** ex-1642280-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医師が引退し、村は無医村になった。
+- READING :: いしがいんたいし、むらはむいそんになった。
+- UK :: Лікар вийшов на пенсію, і село залишилося без лікаря.
+- FOCUS :: 無医村
+*** ex-1642280-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 無医村では、定期的に訪れる巡回診療車が住民の健康を支えている。
+- READING :: むいそんでは、ていきてきにおとずれるじゅんかいしんりょうしゃがじゅうみんのけんこうをささえている。
+- UK :: У селі без лікаря мешканці отримують медичну допомогу завдяки пересувній амбулаторії, яка регулярно сюди приїздить.
+- FOCUS :: 無医村
+
+* Sense s-1642280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7a4f58f57d888e37e2281cdd2aa774db53fd643ef2da3109492bfbaa8d0164d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1642280-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dorp zonder arts
+*** en-s-1642280-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dokterloos dorp
+** Ukrainian glosses
+
+* Sense s-1642280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 826c90c88b1047526140f104b9268826076ea676d0592fd89cb26c938259948c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1642280-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dorf, in dem es keinen Arzt gibt
+** Ukrainian glosses
+
+* Sense s-1642280-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 17d87d85f786598ea61ce44a8cefc16d8df544c6e19f9807b144993e0e382080
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1642280-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: деревня, лишённая врачебной помощи
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1642280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1642280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: むいそん

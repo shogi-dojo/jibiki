@@ -1,0 +1,180 @@
+#+TITLE: 練塀
+#+JMDICT_ID: 1781470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねりべい
+#+ROMAJI: neribei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1781470-001
+:PROPERTIES:
+:TEXT: 練塀
+:END:
+** Written form wf-1781470-002
+:PROPERTIES:
+:TEXT: 練り塀
+:END:
+** Written form wf-1781470-003
+:PROPERTIES:
+:TEXT: 煉り塀
+:END:
+** Written form wf-1781470-004
+:PROPERTIES:
+:TEXT: 煉屏
+:END:
+** Reading rd-1781470-001
+:PROPERTIES:
+:TEXT: ねりべい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1781470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3d46696a8c9257127eaa4ec5272be183f485bdba279d8c7ec02e2132f1cfbce9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mud and tile wall topped with tiles
+** Ukrainian glosses
+*** uk-s-1781470-001-001
+:PROPERTIES:
+:END:
+- text :: мур із глини й черепиці під черепичним накриттям
+** Learner notes
+*** note-s-1781470-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва традиційного типу огорожі, яку можна побачити біля старих садиб і храмів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1781470-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 庭に練塀がある。
+- READING :: にわにねりべいがある。
+- UK :: У саду є мур із глини й черепиці.
+- FOCUS :: 練塀
+*** ex-1781470-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い練塀に沿って歩いた。
+- READING :: ふるいねりべいにそってあるいた。
+- UK :: Я пройшов уздовж старого муру з глини й черепиці.
+- FOCUS :: 練塀
+*** ex-1781470-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 通りに面した練塀が崩れかけていたので、持ち主は職人に修理を頼んだ。
+- READING :: とおりにめんしたねりべいがくずれかけていたので、もちぬしはしょくにんにしゅうりをたのんだ。
+- UK :: Мур із глини й черепиці з боку вулиці почав обвалюватися, тож власник попросив майстра його полагодити.
+- FOCUS :: 練塀
+
+* Sense s-1781470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a72333fb570aeda324bacec396fc8ee40d71e90186961de9c9b8108eb07e9c4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781470-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lemen muur met pannendak
+** Ukrainian glosses
+
+* Sense s-1781470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: db0bb507865a4e3bb6a950770b3c5ddad35be0e239a9135447f6c971b051fc7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781470-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lehmmauer (mit Ziegeldach)
+** Ukrainian glosses
+
+* Sense s-1781470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b671f05e079618b4d485cf50184c604a11be443fd795e3c7a184b13509e433d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781470-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: глинобитная ограда
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1781470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1781470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ねりべい
+** Accent accent-rd-1781470-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1781470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ねりべい

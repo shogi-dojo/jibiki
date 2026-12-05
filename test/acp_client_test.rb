@@ -117,6 +117,26 @@ class AcpClientTest < Minitest::Test
     assert_operator Thread.list.size, :<=, before
   end
 
+  # The 2000-word cycle once died here: Timeout.timeout needs a thread, and
+  # the process could not allocate one.
+  def test_shutdown_terminates_a_lingering_agent_without_new_threads
+    acp = client(env: { 'FAKE_LINGER' => '1' })
+    acp.send(:spawn_agent, Dir.tmpdir, nil)
+    wait = acp.instance_variable_get(:@wait)
+    without_new_threads { acp.send(:shutdown) }
+
+    refute_predicate wait, :alive?
+  end
+
+  def without_new_threads
+    no_thread = proc { |*| raise ThreadError, "can't alloc thread" }
+    saved = [[Thread, :new], [Timeout, :timeout]].map { |mod, name| [mod, name, mod.method(name)] }
+    saved.each { |mod, name, _| mod.define_singleton_method(name, &no_thread) }
+    yield
+  ensure
+    saved.each { |mod, name, original| mod.define_singleton_method(name, original) }
+  end
+
   def test_agent_exit_raises
     err = assert_raises(AcpClient::Error) do
       client(env: { 'FAKE_EXIT_ON_PROMPT' => '1' }).prompt(system: nil, user: 'x')

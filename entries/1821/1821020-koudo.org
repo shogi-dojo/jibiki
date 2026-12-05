@@ -1,0 +1,141 @@
+#+TITLE: 耕土
+#+JMDICT_ID: 1821020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうど
+#+ROMAJI: koudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1821020-001
+:PROPERTIES:
+:TEXT: 耕土
+:END:
+** Reading rd-1821020-001
+:PROPERTIES:
+:TEXT: こうど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1821020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 397fd5d57800655eb24453515aca41fc168fdd52a277efc3b9c84316df97a4bd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- arable soil
+** Ukrainian glosses
+*** uk-s-1821020-001-001
+:PROPERTIES:
+:END:
+- text :: орний ґрунт; орний шар ґрунту
+** Learner notes
+*** note-s-1821020-001-001
+:PROPERTIES:
+:END:
+- UK :: В агрономії слово часто позначає верхній шар, який обробляють під час оранки. Його товщину описують сполукою 耕土の厚さ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1821020-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここの耕土は浅い。
+- READING :: ここのこうどはあさい。
+- UK :: Тут орний шар неглибокий.
+- FOCUS :: 耕土
+*** ex-1821020-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大雨で畑の耕土が流された。
+- READING :: おおあめではたけのこうどがながされた。
+- UK :: Злива змила орний шар ґрунту з поля.
+- FOCUS :: 耕土
+*** ex-1821020-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 耕土が流出しやすい斜面では、作物を収穫した後も草で地面を覆い、土を守る。
+- READING :: こうどがりゅうしゅつしやすいしゃめんでは、さくもつをしゅうかくしたあともくさでじめんをおおい、つちをまもる。
+- UK :: На схилах, де орний шар легко змивається, ґрунт і після збирання врожаю захищають трав'яним покривом.
+- FOCUS :: 耕土
+
+* Sense s-1821020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ef1491c78527a1cedd2f489a4bce4d612c812ac85b8ff95aa4da81fdd83f445
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1821020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ackerland
+*** en-s-1821020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fruchtbarer Erdboden
+** Ukrainian glosses
+
+* Sense s-1821020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dc36b172e113a453b8136954f4028548441c2220e2ae054ed41bd3be18acd2f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1821020-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) пашня; пахотная земля
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1821020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1821020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: こうど

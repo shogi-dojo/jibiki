@@ -1,0 +1,160 @@
+#+TITLE: 差し許す
+#+JMDICT_ID: 1850050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さしゆるす
+#+ROMAJI: sashiyurusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1850050-001
+:PROPERTIES:
+:TEXT: 差し許す
+:END:
+** Reading rd-1850050-001
+:PROPERTIES:
+:TEXT: さしゆるす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1850050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f006bac2e9ec7e859f1f160c8554a1eef8f014d0be78fe75c83c3830cce37fc3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+** English glosses
+- to allow
+- to forgive
+** Ukrainian glosses
+*** uk-s-1850050-001-001
+:PROPERTIES:
+:END:
+- text :: дозволяти; пробачати
+** Learner notes
+*** note-s-1850050-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне й дещо старомодне. Часто передає рішення того, хто має владу або право дати згоду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1850050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 外出を差し許す。
+- READING :: がいしゅつをさしゆるす。
+- UK :: Дозволяю вийти.
+- FOCUS :: 差し許す
+*** ex-1850050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父は息子が旅に出ることを差し許した。
+- READING :: ちちはむすこがたびにでることをさしゆるした。
+- UK :: Батько дозволив синові вирушити в подорож.
+- FOCUS :: 差し許した
+*** ex-1850050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 館の主人は、夜が明けるまで待つという条件で、旅人が中に入ることを差し許した。
+- READING :: やかたのしゅじんは、よがあけるまでまつというじょうけんで、たびびとがなかにはいることをさしゆるした。
+- UK :: Господар дому дозволив подорожньому зайти за умови, що той залишиться до світанку.
+- FOCUS :: 差し許した
+
+* Sense s-1850050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7909c7cf7c6d666bc64e56faa98718636d28626b1d97ecd3ec4a50de1fc4d67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1850050-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: enged
+*** en-s-1850050-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megbocsát
+** Ukrainian glosses
+
+* Sense s-1850050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 93594b890aececd029d4683ea0a96cc3f4d5a44a33d3d6335f12d9f0d047517c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1850050-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ゆるす
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1850050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1850050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: さしゆるす
+** Accent accent-rd-1850050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1850050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: さしゆるす

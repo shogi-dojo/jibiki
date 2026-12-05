@@ -1,0 +1,151 @@
+#+TITLE: 低度
+#+JMDICT_ID: 1434640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていど
+#+ROMAJI: teido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1434640-001
+:PROPERTIES:
+:TEXT: 低度
+:END:
+** Reading rd-1434640-001
+:PROPERTIES:
+:TEXT: ていど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1434640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 983b37235f606f34794e24cada60c72654b9668c0c94391806dcfb87d7ddfd14
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- low degree
+- low grade
+- low class
+** Ukrainian glosses
+*** uk-s-1434640-001-001
+:PROPERTIES:
+:END:
+- text :: низький ступінь; низький рівень; низький ґатунок
+** Learner notes
+*** note-s-1434640-001-001
+:PROPERTIES:
+:END:
+- UK :: У фаховому або оцінному письмі часто стоїть перед іменником із часткою の. У медичних описах може позначати категорію за класифікацією.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1434640-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 低度の異形成が見つかった。
+- READING :: ていどのいけいせいがみつかった。
+- UK :: Виявили дисплазію низького ступеня.
+- FOCUS :: 低度
+*** ex-1434640-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検査結果には、低度の炎症があると書いてあった。
+- READING :: けんさけっかには、ていどのえんしょうがあるとかいてあった。
+- UK :: У висновку обстеження зазначили, що є слабке запалення.
+- FOCUS :: 低度
+*** ex-1434640-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 報告書では、細胞の変化が低度にとどまった例と、高度に進んだ例を分けて集計した。
+- READING :: ほうこくしょでは、さいぼうのへんかがていどにとどまったれいと、こうどにすすんだれいをわけてしゅうけいした。
+- UK :: У звіті окремо підрахували випадки, у яких зміни клітин залишилися слабко вираженими, і випадки, у яких вони досягли високого ступеня.
+- FOCUS :: 低度
+
+* Sense s-1434640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 51632c52f7509154e40aed6f2a6ec4182041620013d6d2375a24d32231e3a54e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niedriges Niveau
+*** en-s-1434640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niedriger Grad
+** Ukrainian glosses
+
+* Sense s-1434640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 80d88d500e0a575cc841059b152d587ad5c04a085fb6b5b0b307abc12f9548fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434640-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: слабая степень, низкий уровень
+*** en-s-1434640-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～の} слабый
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1434640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1434640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: ていど

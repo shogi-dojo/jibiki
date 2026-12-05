@@ -1,0 +1,197 @@
+#+TITLE: 開閉器
+#+JMDICT_ID: 1728530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいへいき
+#+ROMAJI: kaiheiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1728530-001
+:PROPERTIES:
+:TEXT: 開閉器
+:END:
+** Reading rd-1728530-001
+:PROPERTIES:
+:TEXT: かいへいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1728530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0ce3d95ce5f42886b23a49f73366f451cec19dd8c1211bd4eacd215f281634ec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- elec
+*** Cross-references
+- スイッチ・1
+** English glosses
+- switch
+** Ukrainian glosses
+*** uk-s-1728530-001-001
+:PROPERTIES:
+:END:
+- text :: електричний вимикач; комутаційний апарат
+** Learner notes
+*** note-s-1728530-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін, поширений у документації до електроустановок і розподільних щитів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1728530-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 開閉器を交換した。
+- READING :: かいへいきをこうかんした。
+- UK :: Електричний вимикач замінили.
+- FOCUS :: 開閉器
+*** ex-1728530-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 点検の前に、作業員が開閉器で電源を切った。
+- READING :: てんけんのまえに、さぎょういんがかいへいきででんげんをきった。
+- UK :: Перед оглядом працівник вимкнув живлення за допомогою вимикача.
+- FOCUS :: 開閉器
+*** ex-1728530-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 工場では、古い開閉器を交換するために、休日に設備を止めることにした。
+- READING :: こうじょうでは、ふるいかいへいきをこうかんするために、きゅうじつにせつびをとめることにした。
+- UK :: На заводі вирішили зупинити обладнання у вихідний, щоб замінити старий комутаційний апарат.
+- FOCUS :: 開閉器
+
+* Sense s-1728530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6f38926cc03fb7a75e0200ac4993a7d37bfabe7945c369801d8cc5f2061c9b37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728530-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schakelaar
+** Ukrainian glosses
+
+* Sense s-1728530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6668b75dc3e6f295d58b78cb8b50e7853a85362151b9a59f3b0bd65777b969d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728530-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schalter
+*** en-s-1728530-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ein- und Ausschalter
+** Ukrainian glosses
+
+* Sense s-1728530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5e7299725d99ba6ebd7ab54aeeb4b0a447ca63ff5b49a8d232e5978b513724f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728530-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) (эл.) выключатель; рубильник
+*** en-s-1728530-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) затвор (в фотоаппарате)
+*** en-s-1728530-004-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 3) коммутатор
+** Ukrainian glosses
+
+* Sense s-1728530-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2cdfe103220df972d0fc267c0297570c37e2130f968458320150cc23e114d64d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728530-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: strömbrytare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1728530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1728530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かいへいき

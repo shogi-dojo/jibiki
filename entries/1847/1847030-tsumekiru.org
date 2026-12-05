@@ -1,0 +1,166 @@
+#+TITLE: 詰め切る
+#+JMDICT_ID: 1847030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つめきる
+#+ROMAJI: tsumekiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1847030-001
+:PROPERTIES:
+:TEXT: 詰め切る
+:END:
+** Written form wf-1847030-002
+:PROPERTIES:
+:TEXT: 詰切る
+:END:
+** Written form wf-1847030-003
+:PROPERTIES:
+:TEXT: 詰めきる
+:END:
+** Reading rd-1847030-001
+:PROPERTIES:
+:TEXT: つめきる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1847030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4c77c473c653e1d6c83f01571a9e14627c81aa9165be05bc6ccd2188d4d1ca86
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+** English glosses
+- to be or remain always on hand
+** Ukrainian glosses
+*** uk-s-1847030-001-001
+:PROPERTIES:
+:END:
+- text :: невідлучно перебувати; весь час бути на місці; постійно бути поруч
+** Learner notes
+*** note-s-1847030-001-001
+:PROPERTIES:
+:END:
+- UK :: Про людину, яка довго залишається десь через догляд або службові обов'язки. Місце позначають часткою に.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1847030-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 母は病室に詰め切っていた。
+- READING :: はははびょうしつにつめきっていた。
+- UK :: Мама невідлучно була в палаті.
+- FOCUS :: 詰め切っていた
+*** ex-1847030-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父が入院してから、姉は病院に詰め切っている。
+- READING :: ちちがにゅういんしてから、あねはびょういんにつめきっている。
+- UK :: Відколи тато потрапив до лікарні, старша сестра весь час там.
+- FOCUS :: 詰め切っている
+*** ex-1847030-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 交代の職員が来られなくなり、彼は夜が明けるまで事務所に詰め切っていた。
+- READING :: こうたいのしょくいんがこられなくなり、かれはよがあけるまでじむしょにつめきっていた。
+- UK :: Працівник, який мав його змінити, не зміг прийти, тож він залишався в офісі до світанку.
+- FOCUS :: 詰め切っていた
+
+* Sense s-1847030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 56d5382cc93f26ba3dd86e1b4adeba4f1a29a2642873b60925ebee17360a8c54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1847030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: seinen Posten nicht verlassen
+*** en-s-1847030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: immer zugegen sein
+** Ukrainian glosses
+
+* Sense s-1847030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 05f251050deb2b5658bcb4e626976a50abf80c80ad769eb03892b61cd5ff4dbd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1847030-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: находиться постоянно (неотлучно) (при ком-л., где-л.); не отходить (напр. от больного)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1847030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1847030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: つめきる
+** Accent accent-rd-1847030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1847030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: つめきる

@@ -1,0 +1,164 @@
+#+TITLE: 差引勘定
+#+JMDICT_ID: 1789530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さしひきかんじょう
+#+ROMAJI: sashihikikanjou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1789530-001
+:PROPERTIES:
+:TEXT: 差引勘定
+:END:
+** Written form wf-1789530-002
+:PROPERTIES:
+:TEXT: 差し引き勘定
+:END:
+** Reading rd-1789530-001
+:PROPERTIES:
+:TEXT: さしひきかんじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1789530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49939951535da8076dfce0a8494c4f3da2a651d84f860e3ab99dd3fb2b1dbb9a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- balance (of an account)
+- striking a balance
+** Ukrainian glosses
+*** uk-s-1789530-001-001
+:PROPERTIES:
+:END:
+- text :: сальдо рахунку; виведення сальдо
+** Learner notes
+*** note-s-1789530-001-001
+:PROPERTIES:
+:END:
+- UK :: Бухгалтерський термін. Залежно від контексту може позначати сам розрахунок або отриману суму.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1789530-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 差引勘定をした。
+- READING :: さしひきかんじょうをした。
+- UK :: Ми вивели сальдо.
+- FOCUS :: 差引勘定
+*** ex-1789530-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 店を閉めてから、今日の分の差引勘定をした。
+- READING :: みせをしめてから、きょうのぶんのさしひきかんじょうをした。
+- UK :: Зачинивши крамницю, ми підбили підсумок надходжень і витрат за день.
+- FOCUS :: 差引勘定
+*** ex-1789530-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 月末に差引勘定をしたところ、帳簿の残高と手元の現金が合わなかった。
+- READING :: げつまつにさしひきかんじょうをしたところ、ちょうぼのざんだかとてもとのげんきんがあわなかった。
+- UK :: Наприкінці місяця ми вивели сальдо й виявили, що залишок за обліком не збігається із сумою готівки на руках.
+- FOCUS :: 差引勘定
+
+* Sense s-1789530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dd3afe4e2940c9433add25c231b4c87be73929e9d34e07d5240e8f2fe85e4060
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bilanz
+** Ukrainian glosses
+
+* Sense s-1789530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3cfdc7e617e127c745ea174f8f7fd5cdce5cdb935c3b394f81fbedc84b6786b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789530-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: баланс; подведение баланса
+*** en-s-1789530-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～をする} подводить баланс
+** Ukrainian glosses
+
+* Sense s-1789530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f47b371e4de6d2f2d31a087cadde23aaacc34489cd7c8a05769c255aa01cf4a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789530-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: balanskonto
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1789530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1789530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: さしひきかんじょう

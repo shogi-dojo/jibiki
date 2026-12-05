@@ -1,0 +1,177 @@
+#+TITLE: 汲み込む
+#+JMDICT_ID: 1683450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くみこむ
+#+ROMAJI: kumikomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1683450-001
+:PROPERTIES:
+:TEXT: 汲み込む
+:END:
+** Written form wf-1683450-002
+:PROPERTIES:
+:TEXT: 汲みこむ
+:END:
+*** Information
+- sK
+** Written form wf-1683450-003
+:PROPERTIES:
+:TEXT: くみ込む
+:END:
+** Reading rd-1683450-001
+:PROPERTIES:
+:TEXT: くみこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1683450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e016de9bbd8d87ab54066ad3ffb70229da567569a450c096fe4958a16d3b76c2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vt
+** English glosses
+- to fill (a container) with (water)
+** Ukrainian glosses
+*** uk-s-1683450-001-001
+:PROPERTIES:
+:END:
+- text :: набирати воду в посудину; наповнювати водою
+** Learner notes
+*** note-s-1683450-001-001
+:PROPERTIES:
+:END:
+- UK :: Частку に ставлять після назви посудини. Дієслово може описувати дію, яку повторюють кілька разів, зачерпуючи воду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1683450-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 桶に水を汲み込んだ。
+- READING :: おけにみずをくみこんだ。
+- UK :: Я набрав води в цебро.
+- FOCUS :: 汲み込んだ
+*** ex-1683450-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭に水をまくため、井戸からバケツに水を汲み込んだ。
+- READING :: にわにみずをまくため、いどからばけつにみずをくみこんだ。
+- UK :: Щоб полити сад, я набрав у відро води з криниці.
+- FOCUS :: 汲み込んだ
+*** ex-1683450-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 水道が使えなかったので、みんなで井戸から大きなタンクに水を汲み込んだ。
+- READING :: すいどうがつかえなかったので、みんなでいどからおおきなたんくにみずをくみこんだ。
+- UK :: Водогін не працював, тож ми гуртом наповнили великий бак водою з криниці.
+- FOCUS :: 汲み込んだ
+
+* Sense s-1683450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ed10f3ce2217589c5136baf524445eaea5a395c29af86c3207d0ddf1f2eab4ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1683450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einfüllen
+*** en-s-1683450-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineingießen
+*** en-s-1683450-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineinschütten (Wasser usw.)
+** Ukrainian glosses
+
+* Sense s-1683450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ccebb8513ab7011756b82259b85571bcd8d4f3532379df022ff5e7ae74ea4456
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1683450-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: наливать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1683450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1683450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くみこむ
+** Accent accent-rd-1683450-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1683450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くみこむ

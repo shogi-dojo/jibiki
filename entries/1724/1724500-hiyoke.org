@@ -1,0 +1,156 @@
+#+TITLE: 火除け
+#+JMDICT_ID: 1724500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひよけ
+#+ROMAJI: hiyoke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1724500-001
+:PROPERTIES:
+:TEXT: 火除け
+:END:
+** Written form wf-1724500-002
+:PROPERTIES:
+:TEXT: 火よけ
+:END:
+*** Information
+- sK
+** Reading rd-1724500-001
+:PROPERTIES:
+:TEXT: ひよけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1724500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8f73e94fcb70267149a5711a624555362fe69fe942dd04b61496552b89fed8b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- protection against fire
+** Ukrainian glosses
+*** uk-s-1724500-001-001
+:PROPERTIES:
+:END:
+- text :: захист від пожежі; захист від вогню
+** Learner notes
+*** note-s-1724500-001-001
+:PROPERTIES:
+:END:
+- UK :: У сполуках 火除けのお札 та 火除けのお守り йдеться про обереги, покликані вберегти оселю від пожежі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1724500-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 火除けのお札を貼った。
+- READING :: ひよけのおふだをはった。
+- UK :: Я прикріпив оберіг від пожежі.
+- FOCUS :: 火除け
+*** ex-1724500-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 台所の壁に火除けのお札が貼ってある。
+- READING :: だいどころのかべにひよけのおふだがはってある。
+- UK :: На стіні кухні прикріплено оберіг від пожежі.
+- FOCUS :: 火除け
+*** ex-1724500-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖母は新しい家に引っ越すたびに、火除けのお札を台所の目につくところに貼っていた。
+- READING :: そぼはあたらしいいえにひっこすたびに、ひよけのおふだをだいどころのめにつくところにはっていた。
+- UK :: Щоразу, коли бабуся переїжджала до нового дому, вона прикріплювала на видному місці в кухні оберіг від пожежі.
+- FOCUS :: 火除け
+
+* Sense s-1724500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ce068f287b083b39f50b0f403e3a26820ee9c4435704a5d373ff71cbefca46ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1724500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuerschutz
+** Ukrainian glosses
+
+* Sense s-1724500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: de8a418c98f488435b566fa4a76755f4c6585c49224db87b80a4dbc26df1726b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1724500-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: защита от огня
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1724500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1724500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: ひよけ
+** Accent accent-rd-1724500-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1724500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: ひよけ

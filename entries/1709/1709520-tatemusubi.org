@@ -1,0 +1,141 @@
+#+TITLE: 縦結び
+#+JMDICT_ID: 1709520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たてむすび
+#+ROMAJI: tatemusubi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1709520-001
+:PROPERTIES:
+:TEXT: 縦結び
+:END:
+** Reading rd-1709520-001
+:PROPERTIES:
+:TEXT: たてむすび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1709520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68e5a746458b1c41649d5ed5fc79832628556bc0ca30f8d614510208294c10c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- granny knot
+** Ukrainian glosses
+*** uk-s-1709520-001-001
+:PROPERTIES:
+:END:
+- text :: бабин вузол
+** Learner notes
+*** note-s-1709520-001-001
+:PROPERTIES:
+:END:
+- UK :: На відміну від прямого вузла, обидва напіввузли тут зав'язано в одному напрямку. У випадку банта це часто видно з того, як лежать петлі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1709520-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 縦結びになった。
+- READING :: たてむすびになった。
+- UK :: Вийшов бабин вузол.
+- FOCUS :: 縦結び
+*** ex-1709520-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ひもが縦結びになっていたので、結び直した。
+- READING :: ひもがたてむすびになっていたので、むすびなおした。
+- UK :: Мотузка була зав'язана бабиним вузлом, тож я перев'язав її.
+- FOCUS :: 縦結び
+*** ex-1709520-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ひもの両端を二回とも同じ向きに交差させると、縦結びになってほどけやすくなる。
+- READING :: ひものりょうたんをにかいともおなじむきにこうささせると、たてむすびになってほどけやすくなる。
+- UK :: Якщо обидва рази перехрестити кінці мотузки в одному напрямку, вийде бабин вузол, який легко розв'язується.
+- FOCUS :: 縦結び
+
+* Sense s-1709520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7828cf20459c8861e363b1f20e4adaeff7c4ca775945a28923020db6a1db48f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1709520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Altweiberknoten
+*** en-s-1709520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: falsch gebundener Knoten
+** Ukrainian glosses
+
+* Sense s-1709520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4b00c98423cc356730e3f0a027e703919a31395d4d88812bc7fbeec07d116793
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1709520-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: продольный бант (узел)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1709520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1709520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: たてむすび

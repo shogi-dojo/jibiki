@@ -1,0 +1,131 @@
+#+TITLE: 釜揚げうどん
+#+JMDICT_ID: 2425550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かまあげうどん
+#+ROMAJI: kamaageudon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2425550-001
+:PROPERTIES:
+:TEXT: 釜揚げうどん
+:END:
+** Written form wf-2425550-002
+:PROPERTIES:
+:TEXT: 釜揚げ饂飩
+:END:
+** Reading rd-2425550-001
+:PROPERTIES:
+:TEXT: かまあげうどん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2425550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 832fe6d78d9642c0b264d4f6c81e94da48202bb7ea926c0b164defde98b68e76
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Cross-references
+- うどん
+** English glosses
+- straight-from-the-pot udon
+*** en-s-2425550-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: udon noodles pulled straight from the pot and served in the hot water used for boiling (traditionally without being soaked in cold water), eaten by dipping in sauce
+** Ukrainian glosses
+*** uk-s-2425550-001-001
+:PROPERTIES:
+:END:
+- text :: удон камааґе
+** Learner notes
+*** note-s-2425550-001-001
+:PROPERTIES:
+:END:
+- UK :: Локшину подають у воді, у якій вона варилася. Кожну порцію вмочують в окремо поданий соус.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2425550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 釜揚げうどんを食べた。
+- READING :: かまあげうどんをたべた。
+- UK :: Я з'їв удон камааґе.
+- FOCUS :: 釜揚げうどん
+*** ex-2425550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日は寒いから、釜揚げうどんにしよう。
+- READING :: きょうはさむいから、かまあげうどんにしよう。
+- UK :: Сьогодні холодно, тож візьмімо удон камааґе.
+- FOCUS :: 釜揚げうどん
+*** ex-2425550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 釜揚げうどんが運ばれてくると、母はつけ汁にねぎを入れ、麺を少しずつ取って食べ始めた。
+- READING :: かまあげうどんがはこばれてくると、はははつけじるにねぎをいれ、めんをすこしずつとってたべはじめた。
+- UK :: Коли принесли удон камааґе, мама додала до соусу зеленої цибулі й почала їсти, беручи локшину потроху.
+- FOCUS :: 釜揚げうどん
+
+* Sense s-2425550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f6034f2a14b5745ba6ec9373f3372d3f1bc7e1cca2436105bb5c233cdf328915
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2425550-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: камаагэ (лапша в горячей воде)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2425550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2425550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かまあげうどん

@@ -1,0 +1,155 @@
+#+TITLE: ガロン
+#+JMDICT_ID: 1040550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガロン
+#+ROMAJI: garon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1040550-001
+:PROPERTIES:
+:TEXT: ガロン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1040550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06ef15811e63ea64731896972c37f6690a6258dcad3001505f029a8df8258423
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gallon
+** Ukrainian glosses
+*** uk-s-1040550-001-001
+:PROPERTIES:
+:END:
+- text :: галон
+** Learner notes
+*** note-s-1040550-001-001
+:PROPERTIES:
+:END:
+- UK :: Одиниця об'єму. Під час перерахунку в літри слід зважати на те, чи йдеться про американський рідинний, чи про британський галон.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1040550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 水を一ガロン買った。
+- READING :: みずをいちがろんかった。
+- UK :: Купив галон води.
+- FOCUS :: ガロン
+*** ex-1040550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この容器には水が二ガロン入る。
+- READING :: このようきにはみずがにがろんはいる。
+- UK :: У цю ємність уміщується два галони води.
+- FOCUS :: ガロン
+*** ex-1040550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 燃料の量がガロンで表示されていたので、リットルに換算してから必要な量を計算した。
+- READING :: ねんりょうのりょうががろんでひょうじされていたので、りっとるにかんさんしてからひつようなりょうをけいさんした。
+- UK :: Кількість пального була вказана в галонах, тож я перевів її в літри й тоді розрахував, скільки мені потрібно.
+- FOCUS :: ガロン
+
+* Sense s-1040550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdf2ef180b75022bc23146202c07434d78db20d271dd0ec59c1a364d87d313a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallone
+** Ukrainian glosses
+
+* Sense s-1040550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7744b20d8c704548211e2792b087afe849b3bf85057463f7a9534b529529e5ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040550-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 3,78 l us
+*** en-s-1040550-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 4,54 l gb
+** Ukrainian glosses
+
+* Sense s-1040550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 88e1ecc5816cdf5f6a40e3c0f97e1b19da8b4fc25f3dd632d3eea63f984881c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040550-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) gallon) галлон
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1040550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1040550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ガロン

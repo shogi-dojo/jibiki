@@ -1,0 +1,189 @@
+#+TITLE: 蛇籠
+#+JMDICT_ID: 1952150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゃかご
+#+ROMAJI: jakago
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1952150-001
+:PROPERTIES:
+:TEXT: 蛇籠
+:END:
+** Written form wf-1952150-002
+:PROPERTIES:
+:TEXT: 蛇篭
+:END:
+** Reading rd-1952150-001
+:PROPERTIES:
+:TEXT: じゃかご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1952150-002
+:PROPERTIES:
+:TEXT: じゃこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1952150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c07308410119f4560fb1845f6a41c7d1d9de2382721145170b19d3c49f092526
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ふとんかご
+** English glosses
+- gabion
+- cage filled with stones
+** Ukrainian glosses
+*** uk-s-1952150-001-001
+:PROPERTIES:
+:END:
+- text :: габіон; сітчастий кошик із камінням
+** Learner notes
+*** note-s-1952150-001-001
+:PROPERTIES:
+:END:
+- UK :: У будівництві слово часто трапляється в описах укріплення берегів і схилів. Традиційні конструкції могли бути плетеними.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1952150-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 川岸に蛇籠がある。
+- READING :: かわぎしにじゃかごがある。
+- UK :: На березі річки є габіони.
+- FOCUS :: 蛇籠
+*** ex-1952150-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 散歩道の脇に、新しい蛇籠が並んでいた。
+- READING :: さんぽみちのわきに、あたらしいじゃかごがならんでいた。
+- UK :: Обабіч прогулянкової стежки стояли нові габіони.
+- FOCUS :: 蛇籠
+*** ex-1952150-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 大雨で土が流れた場所に蛇籠を設置し、川岸がこれ以上崩れないようにした。
+- READING :: おおあめでつちがながれたばしょにじゃかごをせっちし、かわぎしがこれいじょうくずれないようにした。
+- UK :: Там, де злива змила ґрунт, установили габіони, щоб берег річки далі не руйнувався.
+- FOCUS :: 蛇籠
+
+* Sense s-1952150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f609458a0ea5ad2c75aeb05c1408e273bfbf1e6b536ef16751dbc2aab289cbe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1952150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schanzkorb
+*** en-s-1952150-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit Steinen und Erde gefülltes Korbgeflecht (zur Verstärkung des Fundaments verwendet)
+** Ukrainian glosses
+
+* Sense s-1952150-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ed2f23bad202b31701b37176337410354e7ab4103dd69c5eb598f7e10de923b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1952150-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: корзина с камнями (для укрепления берега и т. п.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1952150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1952150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: じゃかご
+** Accent accent-rd-1952150-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1952150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: じゃかご
+** Accent accent-rd-1952150-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1952150-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: じゃこ

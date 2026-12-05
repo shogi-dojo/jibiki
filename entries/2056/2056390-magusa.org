@@ -1,0 +1,192 @@
+#+TITLE: 楣
+#+JMDICT_ID: 2056390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まぐさ
+#+ROMAJI: magusa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2056390-001
+:PROPERTIES:
+:TEXT: 楣
+:END:
+** Written form wf-2056390-002
+:PROPERTIES:
+:TEXT: 目草
+:END:
+** Reading rd-2056390-001
+:PROPERTIES:
+:TEXT: まぐさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2056390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 048432ee133152efc4c63b97ab2b8fa335e1066a3e6df4a2d09e406d6ea84a7f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- archit
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 蹴放し
+** English glosses
+- lintel (lacking the grooves needed for a sliding door)
+** Ukrainian glosses
+*** uk-s-2056390-001-001
+:PROPERTIES:
+:END:
+- text :: перемичка над прорізом
+** Learner notes
+*** note-s-2056390-001-001
+:PROPERTIES:
+:END:
+- UK :: У традиційній столярній термінології 鴨居 має пази для розсувних стулок, а 楣 їх не має.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2056390-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 楣にひびがある。
+- READING :: まぐさにひびがある。
+- UK :: У перемичці є тріщина.
+- FOCUS :: 楣
+*** ex-2056390-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 玄関の楣を大工さんに取り替えてもらった。
+- READING :: げんかんのまぐさをだいくさんにとりかえてもらった。
+- UK :: Тесля замінив нам перемичку над входом.
+- FOCUS :: 楣
+*** ex-2056390-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い窓を外すと、開口部の上にある楣の端が腐っていることが分かった。
+- READING :: ふるいまどをはずすと、かいこうぶのうえにあるまぐさのはしがくさっていることがわかった。
+- UK :: Коли зняли старе вікно, виявилося, що край перемички над прорізом прогнив.
+- FOCUS :: 楣
+
+* Sense s-2056390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7bef0d7b3aa5fa879432093a577ee861afd80eb28d594ba3551afdb1d8b6425b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2056390-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áthidaló gerenda
+*** en-s-2056390-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áthidaló
+*** en-s-2056390-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: felső küszöbfa
+*** en-s-2056390-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keresztvas
+*** en-s-2056390-002-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyíláshidalás
+** Ukrainian glosses
+
+* Sense s-2056390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 15b9fdc36eb8d5872533838ded4f1d2c7ee0fa4336b32b5a5864a0c4ed34c4e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2056390-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: перемычка (оконная, дверная); поперечная балка (над воротами)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2056390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2056390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まぐさ
+** Accent accent-rd-2056390-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2056390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: まぐさ

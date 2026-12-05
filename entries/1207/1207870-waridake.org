@@ -1,0 +1,186 @@
+#+TITLE: 割竹
+#+JMDICT_ID: 1207870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わりだけ
+#+ROMAJI: waridake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1207870-001
+:PROPERTIES:
+:TEXT: 割竹
+:END:
+** Written form wf-1207870-002
+:PROPERTIES:
+:TEXT: 割り竹
+:END:
+** Reading rd-1207870-001
+:PROPERTIES:
+:TEXT: わりだけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1207870-002
+:PROPERTIES:
+:TEXT: わりたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1207870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e0dd38fd6573e14cfda0cbe50bec83d4d63a4d7c17ca712db60263350274d678
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- split bamboo
+- bamboo slat
+- bamboo split
+** Ukrainian glosses
+*** uk-s-1207870-001-001
+:PROPERTIES:
+:END:
+- text :: розщеплений бамбук; бамбукова планка
+** Learner notes
+*** note-s-1207870-001-001
+:PROPERTIES:
+:END:
+- UK :: Типовий матеріал для плетіння кошиків або виготовлення легких огорож.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1207870-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 割竹で籠を編んだ。
+- READING :: わりだけでかごをあんだ。
+- UK :: Я сплів кошик із бамбукових планок.
+- FOCUS :: 割竹
+*** ex-1207870-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の隅に割竹で低い柵を作った。
+- READING :: にわのすみにわりだけでひくいさくをつくった。
+- UK :: У кутку саду я зробив низеньку огорожу з бамбукових планок.
+- FOCUS :: 割竹
+*** ex-1207870-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 職人は割竹の幅を一本ずつそろえてから、籠の底を丁寧に編み始めた。
+- READING :: しょくにんはわりだけのはばをいっぽんずつそろえてから、かごのそこをていねいにあみはじめた。
+- UK :: Майстер підігнав усі бамбукові планки під одну ширину й узявся старанно виплітати дно кошика.
+- FOCUS :: 割竹
+
+* Sense s-1207870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 209e4b24e7ff68b970111edc06936ef4573f3b5b98db315ee6b65fbb568701fa
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- noisy bamboo baton used by night watchmen (Edo period)
+** Ukrainian glosses
+*** uk-s-1207870-002-001
+:PROPERTIES:
+:END:
+- text :: бамбукове калатало нічного сторожа
+** Learner notes
+*** note-s-1207870-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичне значення, пов'язане з нічними обходами в добу Едо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1207870-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 511dec46f2b79a853d4952fb4c66d735eae084984df0bcd335449f50cbfdad0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1207870-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gespaltener Bambus
+** Ukrainian glosses
+
+* Sense s-1207870-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 719c44a05461988336f6c6ad4f16dc689598aa8054da28556c1ece760e7aaf12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1207870-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: расщеплённый бамбук
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1207870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1207870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: わりだけ
+** Accent accent-rd-1207870-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1207870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: わりだけ

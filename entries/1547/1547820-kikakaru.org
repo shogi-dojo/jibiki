@@ -1,0 +1,154 @@
+#+TITLE: 来掛かる
+#+JMDICT_ID: 1547820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きかかる
+#+ROMAJI: kikakaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1547820-001
+:PROPERTIES:
+:TEXT: 来掛かる
+:END:
+** Written form wf-1547820-002
+:PROPERTIES:
+:TEXT: 来かかる
+:END:
+** Reading rd-1547820-001
+:PROPERTIES:
+:TEXT: きかかる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1547820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4986a8bfca9311146f29d0f9a5d8cd440358aaa6f26edb60a7c98394c72a3d09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+** English glosses
+- to happen to come
+** Ukrainian glosses
+*** uk-s-1547820-001-001
+:PROPERTIES:
+:END:
+- text :: випадково опинитися поблизу; нагодитися
+** Learner notes
+*** note-s-1547820-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто описує, як хтось проходив повз саме тоді, коли щось сталося. Місце можна позначити часткою を.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1547820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 誰かがそこへ来掛かった。
+- READING :: だれかがそこへきかかった。
+- UK :: Хтось нагодився саме туди.
+- FOCUS :: 来掛かった
+*** ex-1547820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 店の前に来掛かった人に道を聞いた。
+- READING :: みせのまえにきかかったひとにみちをきいた。
+- UK :: Я запитав дорогу в людини, яка саме проходила повз крамницю.
+- FOCUS :: 来掛かった
+*** ex-1547820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 自転車が壊れて困っていたとき、たまたまそこへ来掛かった人が修理を手伝ってくれた。
+- READING :: じてんしゃがこわれてこまっていたとき、たまたまそこへきかかったひとがしゅうりをてつだってくれた。
+- UK :: Коли в мене зламався велосипед і я не знав, що робити, мені допомогла його полагодити людина, яка саме проходила повз.
+- FOCUS :: 来掛かった
+
+* Sense s-1547820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 78c570505df5240f04b3c4bf8949dd7fcbd27e52d8697844fecb8f50c6a0d577
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1547820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorbeikommen
+** Ukrainian glosses
+
+* Sense s-1547820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 492f9f95edb4319a77c9c87d37850fd357aa3c4db1c7a945e9677e90b2995392
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1547820-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: проходить мимо, случайно оказаться около (чего-л.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1547820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1547820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きかかる
+** Accent accent-rd-1547820-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1547820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きかかる

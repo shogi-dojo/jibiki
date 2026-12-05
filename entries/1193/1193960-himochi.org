@@ -1,0 +1,164 @@
+#+TITLE: 火持ち
+#+JMDICT_ID: 1193960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひもち
+#+ROMAJI: himochi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1193960-001
+:PROPERTIES:
+:TEXT: 火持ち
+:END:
+** Written form wf-1193960-002
+:PROPERTIES:
+:TEXT: 火保ち
+:END:
+*** Information
+- rK
+** Written form wf-1193960-003
+:PROPERTIES:
+:TEXT: 火もち
+:END:
+*** Information
+- sK
+** Reading rd-1193960-001
+:PROPERTIES:
+:TEXT: ひもち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1193960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2fe9fc9101037833e2d5b839f8211c1a38d4274a625763fb72b57902f74b0387
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- burning duration (e.g. of charcoal)
+- capability of burning for a long time
+- fire-holding qualities
+** Ukrainian glosses
+*** uk-s-1193960-001-001
+:PROPERTIES:
+:END:
+- text :: тривалість горіння; здатність довго горіти
+** Learner notes
+*** note-s-1193960-001-001
+:PROPERTIES:
+:END:
+- UK :: Порівнюючи види палива, часто вживають сполучення 火持ちがいい та 火持ちが悪い.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1193960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この炭は火持ちがいい。
+- READING :: このすみはひもちがいい。
+- UK :: Це вугілля довго горить.
+- FOCUS :: 火持ち
+*** ex-1193960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 火持ちのいいまきを選んだ。
+- READING :: ひもちのいいまきをえらんだ。
+- UK :: Я вибрала дрова, які довго горять.
+- FOCUS :: 火持ち
+*** ex-1193960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 夜まで囲炉裏を使う予定だったので、火持ちを考えて太めのまきを何本か用意した。
+- READING :: よるまでいろりをつかうよていだったので、ひもちをかんがえてふとめのまきをなんぼんかよういした。
+- UK :: Ми збиралися користуватися вогнищем до ночі, тож я підготувала кілька товстіших полін, щоб вогонь довше тримався.
+- FOCUS :: 火持ち
+
+* Sense s-1193960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f7fe237286739c81c27503152695f8331d49d740599978a03c4f3ff8a4b2d93a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorhalten eines Feuers
+** Ukrainian glosses
+
+* Sense s-1193960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4b06cd1bee839ac5368c237a1a9cfd075bedf8ab3bb53a29b039613a3a84afed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193960-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (связ.:)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1193960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1193960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ひもち
+** Accent accent-rd-1193960-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1193960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ひもち

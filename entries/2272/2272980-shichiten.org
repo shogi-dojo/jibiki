@@ -1,0 +1,168 @@
+#+TITLE: 質店
+#+JMDICT_ID: 2272980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しちてん
+#+ROMAJI: shichiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2272980-001
+:PROPERTIES:
+:TEXT: 質店
+:END:
+** Reading rd-2272980-001
+:PROPERTIES:
+:TEXT: しちてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2272980-002
+:PROPERTIES:
+:TEXT: しちみせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2272980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bc10e988ffffef62bad0f1c3e48b04cf4f8eb187a8c3ed5387ed30a7b91a9af8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 質屋
+** English glosses
+- pawnshop
+** Ukrainian glosses
+*** uk-s-2272980-001-001
+:PROPERTIES:
+:END:
+- text :: ломбард
+** Learner notes
+*** note-s-2272980-001-001
+:PROPERTIES:
+:END:
+- UK :: Ця назва часто трапляється на вивісках і в назвах закладів. У розмові поширене слово 質屋.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2272980-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 駅前に質店がある。
+- READING :: えきまえにしちてんがある。
+- UK :: Біля станції є ломбард.
+- FOCUS :: 質店
+*** ex-2272980-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 急にお金が必要になって、時計を質店に持っていった。
+- READING :: きゅうにおかねがひつようになって、とけいをしちてんにもっていった。
+- UK :: Мені терміново знадобилися гроші, тож я відніс годинник до ломбарду.
+- FOCUS :: 質店
+*** ex-2272980-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 商店街の古い質店では、品物を預ける前に、いくら借りられるかと、いつまでに返せばよいかを教えてくれた。
+- READING :: しょうてんがいのふるいしちてんでは、しなものをあずけるまえに、いくらかりられるかと、いつまでにかえせばよいかをおしえてくれた。
+- UK :: У старому ломбарді на торговій вулиці мені ще до застави сказали, скільки грошей можна позичити й до якого дня їх треба повернути.
+- FOCUS :: 質店
+
+* Sense s-2272980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b3c51b509f2f1ab674a803b12facf90ab092ea4f3c3621a95c5da929862abd5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2272980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfandhaus
+** Ukrainian glosses
+
+* Sense s-2272980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f90a330032f51e19764e3de40b781a820cd19fc775381c9006767eb60b0ebf1a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2272980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) しちや【質屋】 1
+*** en-s-2272980-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) しちや【質屋】1
+** Ukrainian glosses
+
+* Sense s-2272980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: de4a7b33ea0940697b82e206044e8939b5327f613e30cebcedb44d2e4915bdcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2272980-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: casa de empeño
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2272980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2272980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: しちてん

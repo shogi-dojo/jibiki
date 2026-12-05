@@ -1,0 +1,149 @@
+#+TITLE: 特進
+#+JMDICT_ID: 1789230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とくしん
+#+ROMAJI: tokushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1789230-001
+:PROPERTIES:
+:TEXT: 特進
+:END:
+*** Priorities
+- news2
+- nf44
+** Reading rd-1789230-001
+:PROPERTIES:
+:TEXT: とくしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf44
+
+* Sense s-1789230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 157c2dda09fbf6cba70e9b25f7a6f160213800ab1b5683d9c3b5242582ab75a7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- special promotion (in rank or grade)
+** Ukrainian glosses
+*** uk-s-1789230-001-001
+:PROPERTIES:
+:END:
+- text :: позачергове підвищення у званні; дострокове присвоєння вищого рангу
+** Learner notes
+*** note-s-1789230-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто трапляється в офіційних повідомленнях про відзначення за заслуги, зокрема посмертне. Кількість ступенів указують, наприклад, у сполуці 一階級特進.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1789230-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 彼は特進した。
+- READING :: かれはとくしんした。
+- UK :: Його позачергово підвищили у званні.
+- FOCUS :: 特進した
+*** ex-1789230-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その警察官は功績を認められ、一階級特進した。
+- READING :: そのけいさつかんはこうせきをみとめられ、いっかいきゅうとくしんした。
+- UK :: Того поліцейського за заслуги позачергово підвищили на одне звання.
+- FOCUS :: 特進した
+*** ex-1789230-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 殉職した消防士の特進が発表され、式では同僚たちが彼の長年の働きを振り返った。
+- READING :: じゅんしょくしたしょうぼうしのとくしんがはっぴょうされ、しきではどうりょうたちがかれのながねんのはたらきをふりかえった。
+- UK :: Пожежникові, який загинув під час виконання службових обов'язків, посмертно присвоїли вище звання, а на церемонії колеги згадали його багаторічну службу.
+- FOCUS :: 特進
+
+* Sense s-1789230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d666425d22c9cecc5a8c227e0c55296a4efc487cb60700388385c3eefda5b639
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sonderbeförderung
+*** en-s-1789230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besonders befördert werden
+** Ukrainian glosses
+
+* Sense s-1789230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 95a5a5454f51679fad2316f8f3281a8fea9ea0a8651a088ed446b0fd9e6e7007
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1789230-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: внеочередное повышение в звании (производство в чин)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1789230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1789230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: とくしん

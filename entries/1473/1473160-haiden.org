@@ -1,0 +1,158 @@
+#+TITLE: 配電
+#+JMDICT_ID: 1473160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいでん
+#+ROMAJI: haiden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1473160-001
+:PROPERTIES:
+:TEXT: 配電
+:END:
+*** Priorities
+- news1
+- nf24
+** Reading rd-1473160-001
+:PROPERTIES:
+:TEXT: はいでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf24
+
+* Sense s-1473160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3312cb0c9eff1747e6ca7ab94ea7ec2c202b06ea10ca0204d55396cc7d333d14
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+** English glosses
+- distribution of electricity
+** Ukrainian glosses
+*** uk-s-1473160-001-001
+:PROPERTIES:
+:END:
+- text :: розподіл електроенергії; подавання електроенергії споживачам
+** Learner notes
+*** note-s-1473160-001-001
+:PROPERTIES:
+:END:
+- UK :: В електроенергетиці 送電 називає передавання електроенергії на відстань, а 配電 стосується місцевої мережі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1473160-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 配電が止まった。
+- READING :: はいでんがとまった。
+- UK :: Подавання електроенергії припинилося.
+- FOCUS :: 配電
+*** ex-1473160-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この設備は近くの住宅に配電している。
+- READING :: このせつびはちかくのじゅうたくにはいでんしている。
+- UK :: Це обладнання подає електроенергію до сусідніх будинків.
+- FOCUS :: 配電して
+*** ex-1473160-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 変電所の設備を更新したことで、電力の需要が増える夏でも安定して配電できるようになった。
+- READING :: へんでんしょのせつびをこうしんしたことで、でんりょくのじゅようがふえるなつでもあんていしてはいでんできるようになった。
+- UK :: Після оновлення обладнання підстанція забезпечує стабільне електропостачання навіть улітку, коли попит на електроенергію зростає.
+- FOCUS :: 配電
+
+* Sense s-1473160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b294bb4f25ecac4bcb4283f3ce1cf768641a1d3ff94934035c7bf58c4a96de33
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1473160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stromverteilung
+*** en-s-1473160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit Strom versorgen
+** Ukrainian glosses
+
+* Sense s-1473160-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b7d444f00bf4442373b2e9b77feab30f29e270150fbba9ddb3651e8ba85130bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1473160-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: распределение (подача) электроэнергии; электроснабжение
+*** en-s-1473160-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} распределять (подавать) электроэнергию; снабжать электроэнергией
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1473160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1473160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: はいでん

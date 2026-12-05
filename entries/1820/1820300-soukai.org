@@ -1,0 +1,140 @@
+#+TITLE: 滄海
+#+JMDICT_ID: 1820300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうかい
+#+ROMAJI: soukai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1820300-001
+:PROPERTIES:
+:TEXT: 滄海
+:END:
+** Written form wf-1820300-002
+:PROPERTIES:
+:TEXT: 蒼海
+:END:
+** Reading rd-1820300-001
+:PROPERTIES:
+:TEXT: そうかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1820300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 451d284ca8a8fcda58e6bc91b54c213c32a667e691642846bb3d2829c35136a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- form
+** English glosses
+- the blue sea
+- blue waters
+** Ukrainian glosses
+*** uk-s-1820300-001-001
+:PROPERTIES:
+:END:
+- text :: синє море; сині морські води
+** Learner notes
+*** note-s-1820300-001-001
+:PROPERTIES:
+:END:
+- UK :: Урочисте слово з поетичним відтінком. Входить до вислову 滄海の一粟 про щось мізерне на тлі величезного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1820300-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 滄海が広がる。
+- READING :: そうかいがひろがる。
+- UK :: Розкинулося синє море.
+- FOCUS :: 滄海
+*** ex-1820300-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 岬の展望台から滄海を見渡した。
+- READING :: みさきのてんぼうだいからそうかいをみわたした。
+- UK :: З оглядового майданчика на мисі я оглянув синє море.
+- FOCUS :: 滄海
+*** ex-1820300-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長い坂道を登りきると、眼下に滄海が広がり、遠くを行く船が白い航跡を残していた。
+- READING :: ながいさかみちをのぼりきると、がんかにそうかいがひろがり、とおくをいくふねがしろいこうせきをのこしていた。
+- UK :: Коли ми піднялися довгим схилом, унизу перед нами розкинулося синє море, а далеке судно залишало по собі білий слід.
+- FOCUS :: 滄海
+
+* Sense s-1820300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f7b2e4236dc4e2aaaa7fa959ef54043edf1e3a57ac509b1fb15e597b419f9c48
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blaues Meer
+** Ukrainian glosses
+
+* Sense s-1820300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 03e9d84bd3f4e73d3e1b4c4fb64e0fcffedbc6d9fb871fb6a67c1bff8154d92b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820300-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) синее море
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1820300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1820300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: そうかい

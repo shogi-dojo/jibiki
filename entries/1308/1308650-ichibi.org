@@ -1,0 +1,133 @@
+#+TITLE: 市日
+#+JMDICT_ID: 1308650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いちび
+#+ROMAJI: ichibi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1308650-001
+:PROPERTIES:
+:TEXT: 市日
+:END:
+** Reading rd-1308650-001
+:PROPERTIES:
+:TEXT: いちび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1308650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8c54421127fbb81f34198aebe8577c16b0787476724f5be744481a9dec34675a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- market day
+** Ukrainian glosses
+*** uk-s-1308650-001-001
+:PROPERTIES:
+:END:
+- text :: базарний день; ярмарковий день
+** Learner notes
+*** note-s-1308650-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається про регулярний торг, який відбувається за певним розкладом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1308650-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日は市日だ。
+- READING :: きょうはいちびだ。
+- UK :: Сьогодні базарний день.
+- FOCUS :: 市日
+*** ex-1308650-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 市日には広場で野菜が買える。
+- READING :: いちびにはひろばでやさいがかえる。
+- UK :: У базарний день на площі можна купити овочі.
+- FOCUS :: 市日
+*** ex-1308650-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔は市日になると、近くの村からも人が集まり、広場は夕方までにぎわった。
+- READING :: むかしはいちびになると、ちかくのむらからもひとがあつまり、ひろばはゆうがたまでにぎわった。
+- UK :: Колись у базарний день люди сходилися навіть із сусідніх сіл, і на площі до вечора вирувало життя.
+- FOCUS :: 市日
+
+* Sense s-1308650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8925a81f95b42876b58e74a85658d5f981cfd87644b0256ac717ad393f072359
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1308650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Markttag (für regelmäßig abgehaltene Märkte)
+** Ukrainian glosses
+
+* Sense s-1308650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 701f32cf45d072560412f458eac2ff4de4f207f7ec62065dc545fa6316137dcc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1308650-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: базарный день
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1308650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1308650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: いちび

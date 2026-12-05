@@ -1,0 +1,133 @@
+#+TITLE: 現員
+#+JMDICT_ID: 1716180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんいん
+#+ROMAJI: genin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1716180-001
+:PROPERTIES:
+:TEXT: 現員
+:END:
+** Reading rd-1716180-001
+:PROPERTIES:
+:TEXT: げんいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1716180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7467ab8bcd09bac14e1ec0c4af117daa9234e2f9ceab3bfe34c8fda45119d49
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- present members
+** Ukrainian glosses
+*** uk-s-1716180-001-001
+:PROPERTIES:
+:END:
+- text :: фактична чисельність; наявний склад
+** Learner notes
+*** note-s-1716180-001-001
+:PROPERTIES:
+:END:
+- UK :: В офіційних звітах зазвичай подається числом на певну дату. Часто зіставляється з 定員, установленою кількістю місць або штатних одиниць.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1716180-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 現員は八人です。
+- READING :: げんいんははちにんです。
+- UK :: Нині у складі вісім осіб.
+- FOCUS :: 現員
+*** ex-1716180-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 委員会の現員を名簿で確認した。
+- READING :: いいんかいのげんいんをめいぼでかくにんした。
+- UK :: Я звірив зі списком фактичну чисельність комітету.
+- FOCUS :: 現員
+*** ex-1716180-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 年度末に職員の現員が定員を下回ったため、来年度は新たに職員を募集することになった。
+- READING :: ねんどまつにしょくいんのげんいんがていいんをしたまわったため、らいねんどはあらたにしょくいんをぼしゅうすることになった。
+- UK :: Наприкінці року працівників виявилося менше, ніж передбачено штатним розписом, тож наступного року вирішили оголосити набір.
+- FOCUS :: 現員
+
+* Sense s-1716180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b87fd981c2e8724df10e995e24c5128c455d35e1c2b1c554dd329e28a591abad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: derzeitige Besetzung
+** Ukrainian glosses
+
+* Sense s-1716180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e02dde51b22a6bbd0e20d8d714b1cd889aac179019fa187b1cdb3ee36db3c36d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716180-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: членский состав [в настоящее время]; наличный состав сотрудников (команды (и т. п.))
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1716180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1716180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: げんいん

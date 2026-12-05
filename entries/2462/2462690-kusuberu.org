@@ -1,0 +1,184 @@
+#+TITLE: 燻べる
+#+JMDICT_ID: 2462690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くすべる
+#+ROMAJI: kusuberu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2462690-001
+:PROPERTIES:
+:TEXT: 燻べる
+:END:
+** Reading rd-2462690-001
+:PROPERTIES:
+:TEXT: くすべる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2462690-002
+:PROPERTIES:
+:TEXT: ふすべる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2462690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 47f46529760d09401421c56b01e6cf172559c05ac87f3ad47601cfbe7b3f48d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to smoke
+- to fumigate
+** Ukrainian glosses
+*** uk-s-2462690-001-001
+:PROPERTIES:
+:END:
+- text :: обкурювати; коптити
+** Learner notes
+*** note-s-2462690-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехідне дієслово. Залежно від контексту з を вказують матеріал, що тліє, або те, що обробляють димом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2462690-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: わらを燻べる。
+- READING :: わらをくすべる。
+- UK :: Пускаю дим із соломи.
+- FOCUS :: 燻べる
+*** ex-2462690-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は庭で湿った落ち葉を燻べた。
+- READING :: そふはにわでしめったおちばをくすべた。
+- UK :: Дідусь пустив дим із вологого опалого листя в саду.
+- FOCUS :: 燻べた
+*** ex-2462690-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔は、虫を追い払うために、夕方になると軒下でよもぎを燻べることがあった。
+- READING :: むかしは、むしをおいはらうために、ゆうがたになるとのきしたでよもぎをくすべることがあった。
+- UK :: Колись, щоб відігнати комах, надвечір під стріхою часом підпалювали полин, щоб він тлів.
+- FOCUS :: 燻べる
+
+* Sense s-2462690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8a6ad0c350c7412ec1ab854a62883ea12495f78e12cb7e1248f887410d7c093e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2462690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unter Rauchentwicklung verbrennen, ohne eine Flamme entstehen zu lassen
+** Ukrainian glosses
+
+* Sense s-2462690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e65e3286ebdaf1a941b88c55b3ac4168892b1bd6c9a898d9436ef242b2ddc17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2462690-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: окуривать
+*** en-s-2462690-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) くすべる
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2462690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2462690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くすべる
+** Accent accent-rd-2462690-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2462690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: くすべる
+** Accent accent-rd-2462690-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2462690-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ふすべる

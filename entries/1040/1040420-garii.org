@@ -1,0 +1,117 @@
+#+TITLE: ガリー
+#+JMDICT_ID: 1040420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガリー
+#+ROMAJI: garii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1040420-001
+:PROPERTIES:
+:TEXT: ガリー
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai2
+** Reading rd-1040420-002
+:PROPERTIES:
+:TEXT: ガリ
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai2
+
+* Sense s-1040420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a9ebd137353f2048a50b5c77e37d9cadcc77098538cc2ce203425ec9f6bc5e1b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gully
+** Ukrainian glosses
+*** uk-s-1040420-001-001
+:PROPERTIES:
+:END:
+- text :: яр; ерозійна промоїна
+** Learner notes
+*** note-s-1040420-001-001
+:PROPERTIES:
+:END:
+- UK :: У геоморфології так називають заглиблення, яке утворюють зливові або талі води, розмиваючи ґрунт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1040420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 斜面にガリーがある。
+- READING :: しゃめんにがりーがある。
+- UK :: На схилі є промоїна.
+- FOCUS :: ガリー
+*** ex-1040420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大雨のあと、畑の脇にガリーができた。
+- READING :: おおあめのあと、はたけのわきにがりーができた。
+- UK :: Після зливи край поля утворилася промоїна.
+- FOCUS :: ガリー
+*** ex-1040420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 斜面の草が減って雨水が一か所に集まるようになり、ガリーは年々深くなった。
+- READING :: しゃめんのくさがへってあまみずがいっかしょにあつまるようになり、がりーはねんねんふかくなった。
+- UK :: На схилі поменшало трави, дощова вода почала стікати в одне місце, і промоїна рік у рік глибшала.
+- FOCUS :: ガリー
+
+* Pronunciation
+** Accent accent-rd-1040420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1040420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ガリー
+** Accent accent-rd-1040420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1040420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ガリ

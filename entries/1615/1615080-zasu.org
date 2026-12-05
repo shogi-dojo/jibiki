@@ -1,0 +1,152 @@
+#+TITLE: 座州
+#+JMDICT_ID: 1615080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざす
+#+ROMAJI: zasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1615080-001
+:PROPERTIES:
+:TEXT: 座州
+:END:
+** Written form wf-1615080-002
+:PROPERTIES:
+:TEXT: 座洲
+:END:
+** Written form wf-1615080-003
+:PROPERTIES:
+:TEXT: 坐洲
+:END:
+** Reading rd-1615080-001
+:PROPERTIES:
+:TEXT: ざす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1615080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c4476bc56da2d26820dcebcdc869e6581ec26f4b9eff8ed443cc9bb5664d8b35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- stranding
+- running aground
+** Ukrainian glosses
+*** uk-s-1615080-001-001
+:PROPERTIES:
+:END:
+- text :: посадка на мілину; сісти на мілину; опинитися на мілині
+** Learner notes
+*** note-s-1615080-001-001
+:PROPERTIES:
+:END:
+- UK :: Морський термін. Із する в ролі підмета виступає судно. Також пишеться 座洲.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1615080-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 船が座州した。
+- READING :: ふねがざすした。
+- UK :: Судно сіло на мілину.
+- FOCUS :: 座州した
+*** ex-1615080-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小さな漁船が港の入り口で座州した。
+- READING :: ちいさなぎょせんがみなとのいりぐちでざすした。
+- UK :: Невелике рибальське судно сіло на мілину біля входу в порт.
+- FOCUS :: 座州した
+*** ex-1615080-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 干潮で水深が浅くなっていたため、貨物船は港を出る途中で座州した。
+- READING :: かんちょうですいしんがあさくなっていたため、かもつせんはみなとをでるとちゅうでざすした。
+- UK :: Через відплив глибина зменшилася, і вантажне судно сіло на мілину під час виходу з порту.
+- FOCUS :: 座州した
+
+* Sense s-1615080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 151aba9658d24ba3b4738ac8ed431823d715f7bb87c1d0bc3acd2c196b98c556
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1615080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stranden
+*** en-s-1615080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auf-Grund-Laufen
+** Ukrainian glosses
+
+* Sense s-1615080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bcf75a6c15c43fab93fd485b5944d631ed72617efe40e7ea6ae0530efcf899a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1615080-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～する} сесть на мель; выброситься (быть выброшенным) на берег
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1615080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1615080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: ざす

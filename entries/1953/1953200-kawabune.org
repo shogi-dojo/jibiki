@@ -1,0 +1,201 @@
+#+TITLE: 川舟
+#+JMDICT_ID: 1953200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かわぶね
+#+ROMAJI: kawabune
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1953200-001
+:PROPERTIES:
+:TEXT: 川舟
+:END:
+** Written form wf-1953200-002
+:PROPERTIES:
+:TEXT: 川船
+:END:
+** Written form wf-1953200-003
+:PROPERTIES:
+:TEXT: 河船
+:END:
+** Reading rd-1953200-001
+:PROPERTIES:
+:TEXT: かわぶね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1953200-002
+:PROPERTIES:
+:TEXT: かせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 河船
+
+* Sense s-1953200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d87d2e736ebabdbd48aefb8827721775eb4c5e2c40f1f4db8eb6b80aa1c5cd2a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- riverboat
+- rivercraft
+** Ukrainian glosses
+*** uk-s-1953200-001-001
+:PROPERTIES:
+:END:
+- text :: річковий човен; річкове судно
+** Learner notes
+*** note-s-1953200-001-001
+:PROPERTIES:
+:END:
+- UK :: Написання 舟 часто асоціюється з невеликим традиційним судном, наприклад дерев'яним човном для переправи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1953200-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 川舟に乗った。
+- READING :: かわぶねにのった。
+- UK :: Я сів у річковий човен.
+- FOCUS :: 川舟
+*** ex-1953200-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 橋の下を小さな川舟が通り過ぎた。
+- READING :: はしのしたをちいさなかわぶねがとおりすぎた。
+- UK :: Під мостом проплив невеликий річковий човен.
+- FOCUS :: 川舟
+*** ex-1953200-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: まだ橋がなかったころ、この辺りの人たちは川舟で対岸に渡り、野菜や米を市場へ運んでいた。
+- READING :: まだはしがなかったころ、このあたりのひとたちはかわぶねでたいがんにわたり、やさいやこめをいちばへはこんでいた。
+- UK :: Коли мосту ще не було, місцеві переправлялися човнами на протилежний берег і везли на ринок овочі та рис.
+- FOCUS :: 川舟
+
+* Sense s-1953200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1a2f1b3593314c9f388a467798b07b04ec75b435cff0a7b2effd9cb93af113f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flussboot
+** Ukrainian glosses
+
+* Sense s-1953200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ac9726bfad1ab5cc88428b6b30974f75ac3574cab0c6ee8ca534891ac4d86fcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953200-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: речное судно, барка, плоскодонная лодка; паром
+** Ukrainian glosses
+
+* Sense s-1953200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 58edccba2e3b5ddbcc3beae6402340364475e774849c391688c8502439319984
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953200-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: barco fluvial
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1953200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1953200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かわぶね
+** Accent accent-rd-1953200-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1953200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かわぶね
+** Accent accent-rd-1953200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1953200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: かせん

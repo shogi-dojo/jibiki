@@ -1,0 +1,152 @@
+#+TITLE: 俳味
+#+JMDICT_ID: 1471960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいみ
+#+ROMAJI: haimi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1471960-001
+:PROPERTIES:
+:TEXT: 俳味
+:END:
+** Reading rd-1471960-001
+:PROPERTIES:
+:TEXT: はいみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1471960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba565fd5aa506ceede618a70f68b73ade0f5e2c111204663330bc3f7d0413c83
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- subdued taste
+- refined taste
+- haiku (poetic) flavor (flavour)
+** Ukrainian glosses
+*** uk-s-1471960-001-001
+:PROPERTIES:
+:END:
+- text :: стримана вишуканість; поетична витонченість у дусі хайку
+** Learner notes
+*** note-s-1471960-001-001
+:PROPERTIES:
+:END:
+- UK :: Літературознавче слово. Ним можуть описати вірш, у якому звичайна деталь викликає тонке відчуття або усмішку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1471960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この句には俳味がある。
+- READING :: このくにははいみがある。
+- UK :: У цьому вірші відчувається тонка поетика хайку.
+- FOCUS :: 俳味
+*** ex-1471960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭先の猫を詠んだ句に、ほんのりと俳味が漂う。
+- READING :: にわさきのねこをよんだくに、ほんのりとはいみがただよう。
+- UK :: У вірші про кота біля дому відчувається легка витонченість хайку.
+- FOCUS :: 俳味
+*** ex-1471960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 雨上がりの軒先を描いたこの句は、わずかな言葉で季節の気配を伝えるところに俳味がある。
+- READING :: あめあがりののきさきをえがいたこのくは、わずかなことばできせつのけはいをつたえるところにはいみがある。
+- UK :: Витонченість цього вірша про стріху після дощу в тому, що кілька слів передають подих пори року.
+- FOCUS :: 俳味
+
+* Sense s-1471960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a74b2271a49af46dc4bd0d2b2eb623a8cd216b66c464990b0e575bb2c1e392bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stimmung einer Haiku-Dichtung
+** Ukrainian glosses
+
+* Sense s-1471960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d313f9b6729e5120ee33da2d1e24ab63116a090717b5c40c08017336b27dc24
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471960-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) はいかいみ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1471960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1471960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: はいみ
+** Accent accent-rd-1471960-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1471960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: はいみ

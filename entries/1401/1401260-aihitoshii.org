@@ -1,0 +1,168 @@
+#+TITLE: 相等しい
+#+JMDICT_ID: 1401260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいひとしい
+#+ROMAJI: aihitoshii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1401260-001
+:PROPERTIES:
+:TEXT: 相等しい
+:END:
+** Reading rd-1401260-001
+:PROPERTIES:
+:TEXT: あいひとしい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1401260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e0c1c966c605304e20d6996d2a52f958c624daed7e6887da639b5cf9b54ad38f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-i
+** English glosses
+- equal to each other
+** Ukrainian glosses
+*** uk-s-1401260-001-001
+:PROPERTIES:
+:END:
+- text :: однаковий; рівний між собою
+** Learner notes
+*** note-s-1401260-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто вживається в математичних поясненнях про величини, відрізки й кути.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1401260-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 辺の長さは相等しい。
+- READING :: へんのながさはあいひとしい。
+- UK :: Довжини сторін однакові.
+- FOCUS :: 相等しい
+*** ex-1401260-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 定規で測ると、二本の線分の長さが相等しいことがわかる。
+- READING :: じょうぎではかると、にほんのせんぶんのながさがあいひとしいことがわかる。
+- UK :: Якщо виміряти обидва відрізки лінійкою, видно, що вони однакової довжини.
+- FOCUS :: 相等しい
+*** ex-1401260-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 三角形の二つの辺の長さが相等しいなら、その二辺に向かい合う角の大きさも同じです。
+- READING :: さんかくけいのふたつのへんのながさがあいひとしいなら、そのにへんにむかいあうかくのおおきさもおなじです。
+- UK :: Якщо дві сторони трикутника мають однакову довжину, то й протилежні їм кути рівні.
+- FOCUS :: 相等しい
+
+* Sense s-1401260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 26749b192cf1142504e1d90bb54237bfe312d880c17fa046e5c3824e414db05a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1401260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gleich sein
+** Ukrainian glosses
+
+* Sense s-1401260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0ab92fa5bd9ac1bafba7777fba15a9de20be3454810357f158592faee6b158fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1401260-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ひとしい
+** Ukrainian glosses
+
+* Sense s-1401260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 50f38795e52b13a9ba5bfd3fdf84d816f29333188e1d553c97898b967112c31c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1401260-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ser igual (?)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1401260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1401260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: あいひとしい
+** Accent accent-rd-1401260-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1401260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: あいひとしい

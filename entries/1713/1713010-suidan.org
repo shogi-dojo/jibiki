@@ -1,0 +1,203 @@
+#+TITLE: 推断
+#+JMDICT_ID: 1713010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すいだん
+#+ROMAJI: suidan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1713010-001
+:PROPERTIES:
+:TEXT: 推断
+:END:
+** Reading rd-1713010-001
+:PROPERTIES:
+:TEXT: すいだん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1713010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ca4244cc9940dc6c4b77327fe411cc7594f85128fe3179c1eb503fce78d6b81
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- adj-no
+** English glosses
+- inference
+- deduction
+** Ukrainian glosses
+*** uk-s-1713010-001-001
+:PROPERTIES:
+:END:
+- text :: умовивід; висновок; робити висновок
+** Learner notes
+*** note-s-1713010-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово. У конструкції ～から推断する частка から вводить факти або ознаки, на які спираються.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1713010-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 足跡から人数を推断した。
+- READING :: あしあとからにんずうをすいだんした。
+- UK :: За слідами визначили, скільки там було людей.
+- FOCUS :: 推断
+*** ex-1713010-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 担当者は故障の原因を記録から推断した。
+- READING :: たんとうしゃはこしょうのげんいんをきろくからすいだんした。
+- UK :: Відповідальний працівник за записами визначив імовірну причину несправності.
+- FOCUS :: 推断
+*** ex-1713010-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 研究者は、残された手紙の日付と内容を照らし合わせて、二人が出会った時期を推断した。
+- READING :: けんきゅうしゃは、のこされたてがみのひづけとないようをてらしあわせて、ふたりがであったじきをすいだんした。
+- UK :: Зіставивши дати й зміст збережених листів, дослідник дійшов висновку, коли ці двоє познайомилися.
+- FOCUS :: 推断
+
+* Sense s-1713010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 037227e115a1673ce5d0a432766bf24455e23084f5e0c5a91df6b2f017f884d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schließen
+*** en-s-1713010-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: folgern
+*** en-s-1713010-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ableiten
+*** en-s-1713010-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlussfolgerung
+*** en-s-1713010-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ableitung
+** Ukrainian glosses
+
+* Sense s-1713010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9d78814feb5ed35e5d2435c01d7b9de7aae1a6ba57c5ceeb9a852bbfa007f477
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713010-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: következtetés
+*** en-s-1713010-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: levezetés
+** Ukrainian glosses
+
+* Sense s-1713010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 76c5ff60357fc6fb34d0da5afb2b28ca7e46deed3c2bfb37314213215e39d171
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713010-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вывод, заключение; предположение
+*** en-s-1713010-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} делать вывод, заключать; предполагать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1713010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1713010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: すいだん

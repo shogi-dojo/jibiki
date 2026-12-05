@@ -1,0 +1,125 @@
+#+TITLE: 海鵜
+#+JMDICT_ID: 2229600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うみう
+#+ROMAJI: umiu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2229600-001
+:PROPERTIES:
+:TEXT: 海鵜
+:END:
+** Reading rd-2229600-001
+:PROPERTIES:
+:TEXT: うみう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2229600-002
+:PROPERTIES:
+:TEXT: ウミウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2229600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d07a2d79acd686dc57da594dbf4265067ff22df0201df80c3ee56d0076ea5429
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese cormorant (Phalacrocorax capillatus)
+- Temminck's cormorant
+** Ukrainian glosses
+*** uk-s-2229600-001-001
+:PROPERTIES:
+:END:
+- text :: японський баклан; баклан Теммінка
+** Learner notes
+*** note-s-2229600-001-001
+:PROPERTIES:
+:END:
+- UK :: У визначниках птахів назву зазвичай пишуть катаканою ウミウ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2229600-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 海鵜が海に潜った。
+- READING :: うみうがうみにもぐった。
+- UK :: Японський баклан пірнув у море.
+- FOCUS :: 海鵜
+*** ex-2229600-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 岩の上で海鵜が翼を広げていた。
+- READING :: いわのうえでうみうがつばさをひろげていた。
+- UK :: На скелі японський баклан розправив крила.
+- FOCUS :: 海鵜
+*** ex-2229600-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 遊歩道から沖を眺めていると、海鵜が水面に浮かんでは潜るのが見えた。
+- READING :: ゆうほどうからおきをながめていると、うみうがすいめんにうかんではもぐるのがみえた。
+- UK :: З прогулянкової стежки я дивився у відкрите море й бачив, як японський баклан раз у раз виринав і знову пірнав.
+- FOCUS :: 海鵜
+
+* Sense s-2229600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 62a967e7587940660febe988ac0b4f28dd76bbfd868f4106cf99a63c4478ca64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229600-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (орнит.) уссурийский баклан, Phalacrocorax capillatus (Temm. et Schl.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2229600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2229600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: うみう

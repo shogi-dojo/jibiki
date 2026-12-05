@@ -1,0 +1,160 @@
+#+TITLE: 低血圧症
+#+JMDICT_ID: 1758850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていけつあつしょう
+#+ROMAJI: teiketsuatsushou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1758850-001
+:PROPERTIES:
+:TEXT: 低血圧症
+:END:
+** Reading rd-1758850-001
+:PROPERTIES:
+:TEXT: ていけつあつしょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1758850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b617871c03105c05d5ae3e020b7c39f9eaeebc53e7d0a32c9890b1a0854c4839
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- med
+** English glosses
+- hypotension
+** Ukrainian glosses
+*** uk-s-1758850-001-001
+:PROPERTIES:
+:END:
+- text :: артеріальна гіпотензія
+** Learner notes
+*** note-s-1758850-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін трапляється в медичних висновках і в сполуці 低血圧症と診断される. У побуті частіше кажуть 低血圧.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1758850-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 低血圧症と診断された。
+- READING :: ていけつあつしょうとしんだんされた。
+- UK :: У мене діагностували артеріальну гіпотензію.
+- FOCUS :: 低血圧症
+*** ex-1758850-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 問診票の持病の欄に、低血圧症と書いた。
+- READING :: もんしんひょうのじびょうのらんに、ていけつあつしょうとかいた。
+- UK :: В анкеті для лікаря в графі про хронічні захворювання я зазначив артеріальну гіпотензію.
+- FOCUS :: 低血圧症
+*** ex-1758850-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 立ち上がるたびにめまいがするので受診したところ、医師から低血圧症の可能性があると告げられた。
+- READING :: たちあがるたびにめまいがするのでじゅしんしたところ、いしからていけつあつしょうのかのうせいがあるとつげられた。
+- UK :: Мені паморочилося в голові щоразу, коли я вставав, тож я звернувся до лікаря. Він припустив, що в мене артеріальна гіпотензія.
+- FOCUS :: 低血圧症
+
+* Sense s-1758850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f13b730ecf140b4ef3542a406a84701998c3c3b74f4ab37725359f2ef5c08461
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1758850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hypotonie
+*** en-s-1758850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zu niedriger Blutdruck
+** Ukrainian glosses
+
+* Sense s-1758850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f9cb7bf3751f32421afca7d30564e1b0800cfa345eb6d65a348a50381bcfb27a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1758850-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мед.) гипотония
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1758850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1758850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ていけつあつしょう
+** Accent accent-rd-1758850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1758850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: ていけつあつしょう

@@ -1,0 +1,170 @@
+#+TITLE: 御辺
+#+JMDICT_ID: 2217210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごへん
+#+ROMAJI: gohen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2217210-001
+:PROPERTIES:
+:TEXT: 御辺
+:END:
+** Reading rd-2217210-001
+:PROPERTIES:
+:TEXT: ごへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2217210-002
+:PROPERTIES:
+:TEXT: おんあたり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2217210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33d3deb992079aac8d89b33a91f8b2e848528cf0ab0c680a615db61f757412ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Miscellaneous and register
+- arch
+- pol
+*** Sense information
+- usu. used by samurai to their equals or people of slightly higher standing
+** English glosses
+- you
+** Ukrainian glosses
+*** uk-s-2217210-001-001
+:PROPERTIES:
+:END:
+- text :: ви
+** Learner notes
+*** note-s-2217210-001-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчне шанобливе звертання до одного співрозмовника. Тепер трапляється переважно в історичних творах і стилізованих діалогах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2217210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 御辺はどなたですか。
+- READING :: ごへんはどなたですか。
+- UK :: Хто ви?
+- FOCUS :: 御辺
+*** ex-2217210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 御辺もこの宿にお泊まりですか。
+- READING :: ごへんもこのやどにおとまりですか。
+- UK :: Ви теж зупинилися в цьому заїзді?
+- FOCUS :: 御辺
+*** ex-2217210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 「御辺が橋のたもとで待っていてくださるなら、私は先に宿へ参ります」と旅人は言った。
+- READING :: 「ごへんがはしのたもとでまっていてくださるなら、わたしはさきにやどへまいります」とたびびとはいった。
+- UK :: «Якщо ви зачекаєте біля мосту, я піду до заїзду першим», — сказав подорожній.
+- FOCUS :: 御辺
+
+* Sense s-2217210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b36cbd546a906885337f0bfa6f226e02b618f6b51fe408961e5843e9053f21c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2217210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: du
+*** en-s-2217210-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sie (Personalpron. 2. Pers. Sg.; Bez. gegenüber gleich- oder höhergestellten Kriegern)
+** Ukrainian glosses
+
+* Sense s-2217210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b9913fafdaecc2e327eaf38ec5db64f6117a6d523301c8a2d06fc021e1df3bb6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2217210-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) вы
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2217210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2217210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ごへん
+** Accent accent-rd-2217210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2217210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: ごへん

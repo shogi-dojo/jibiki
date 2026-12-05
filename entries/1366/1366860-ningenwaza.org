@@ -1,0 +1,168 @@
+#+TITLE: 人間業
+#+JMDICT_ID: 1366860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にんげんわざ
+#+ROMAJI: ningenwaza
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1366860-001
+:PROPERTIES:
+:TEXT: 人間業
+:END:
+** Written form wf-1366860-002
+:PROPERTIES:
+:TEXT: 人間技
+:END:
+*** Information
+- iK
+** Reading rd-1366860-001
+:PROPERTIES:
+:TEXT: にんげんわざ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1366860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 10ac802fd01c15b35e583f92e223e04bb3200cb1ecf48cc0fb19688b259c43e0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- usu. with neg. verb
+** English glosses
+- the work of man
+- human feat
+- something humanly possible
+** Ukrainian glosses
+*** uk-s-1366860-001-001
+:PROPERTIES:
+:END:
+- text :: те, що під силу людині; людське звершення
+** Learner notes
+*** note-s-1366860-001-001
+:PROPERTIES:
+:END:
+- UK :: Вигук 人間業じゃない передає захват або недовіру до того, що хтось таке зумів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1366860-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは人間業じゃない。
+- READING :: これはにんげんわざじゃない。
+- UK :: Людині таке не під силу!
+- FOCUS :: 人間業
+*** ex-1366860-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの速さで全部弾くなんて、人間業とは思えない。
+- READING :: あのはやさでぜんぶひくなんて、にんげんわざとはおもえない。
+- UK :: Не віриться, що людині під силу зіграти все в такому темпі.
+- FOCUS :: 人間業
+*** ex-1366860-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 映像を何度見返しても、あの高さから飛び降りて平然と着地するなんて人間業とは思えない。
+- READING :: えいぞうをなんどみかえしても、あのたかさからとびおりてへいぜんとちゃくちするなんてにんげんわざとはおもえない。
+- UK :: Скільки не переглядаю запис, усе одно не вірю, що людині під силу стрибнути з такої висоти й так спокійно приземлитися.
+- FOCUS :: 人間業
+
+* Sense s-1366860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 490e1fa744c938ceb179b51dfde144117a85564a208065f031c1a149c8559461
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Menschenwerk
+*** en-s-1366860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: menschliche Tat (meist mit Verneinung im Sinne von übermenschlicher Tat)
+** Ukrainian glosses
+
+* Sense s-1366860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c5524181ce9933fe57ddf0e082abde6718aecb04f89fa3e95aee2c8f67d7f176
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366860-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: дело человеческих рук
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1366860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1366860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: にんげんわざ
+** Accent accent-rd-1366860-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1366860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: にんげんわざ

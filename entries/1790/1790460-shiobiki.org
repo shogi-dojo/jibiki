@@ -1,0 +1,163 @@
+#+TITLE: 塩引き
+#+JMDICT_ID: 1790460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しおびき
+#+ROMAJI: shiobiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790460-001
+:PROPERTIES:
+:TEXT: 塩引き
+:END:
+** Written form wf-1790460-002
+:PROPERTIES:
+:TEXT: 塩引
+:END:
+** Reading rd-1790460-001
+:PROPERTIES:
+:TEXT: しおびき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a7289314a0b99bd9db13998c89d0258a6593053c781ad8370e7999c0cc39f49
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- salted fish (esp. salmon)
+** Ukrainian glosses
+*** uk-s-1790460-001-001
+:PROPERTIES:
+:END:
+- text :: солона риба; засолений лосось
+** Learner notes
+*** note-s-1790460-001-001
+:PROPERTIES:
+:END:
+- UK :: У сполуці 塩引き鮭 ідеться про традиційний продукт, який після засолювання зазвичай підсушують.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790460-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 塩引きを焼いた。
+- READING :: しおびきをやいた。
+- UK :: Підсмажили солону рибу.
+- FOCUS :: 塩引き
+*** ex-1790460-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝ご飯に塩引きと白いご飯を食べた。
+- READING :: あさごはんにしおびきとしろいごはんをたべた。
+- UK :: На сніданок я їв солону рибу з білим рисом.
+- FOCUS :: 塩引き
+*** ex-1790460-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖母は残った塩引きをほぐして、翌朝のおにぎりの具にした。
+- READING :: そぼはのこったしおびきをほぐして、よくあさのおにぎりのぐにした。
+- UK :: Бабуся розібрала решту солоної риби на шматочки й наступного ранку поклала її в оніґірі.
+- FOCUS :: 塩引き
+
+* Sense s-1790460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03af3c6ef2598bde6acf280f885ad5fa2053c01364714396ff009b5b3b3c31bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Behandlung mit Salz
+** Ukrainian glosses
+
+* Sense s-1790460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bb37f08a2f78126c2fc5ba6d743d96d6103b98be5758eb5312623c92ddc5e09b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790460-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1): {～の} солёный, засоленный
+*** en-s-1790460-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) солёная рыба (гл. обр. лососёвые); солёная кета
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しおびき
+** Accent accent-rd-1790460-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1790460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: しおびき

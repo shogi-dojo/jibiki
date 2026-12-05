@@ -1,0 +1,205 @@
+#+TITLE: 巴布
+#+JMDICT_ID: 1101900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パップ
+#+ROMAJI: pappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-05
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1101900-001
+:PROPERTIES:
+:TEXT: 巴布
+:END:
+*** Information
+- ateji
+- rK
+** Reading rd-1101900-001
+:PROPERTIES:
+:TEXT: パップ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1101900-002
+:PROPERTIES:
+:TEXT: ハップ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1101900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bb6deded6b16b9fb173eb2a4651a986644eecc98fa66582a227110d698d42a43
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- パップ剤
+*** Language sources
+**** Language source ls-s-1101900-001-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: full
+:WASEI: false
+:END:
+- text :: pap
+** English glosses
+- poultice
+** Ukrainian glosses
+*** uk-s-1101900-001-001
+:PROPERTIES:
+:END:
+- text :: припарка
+** Learner notes
+*** note-s-1101900-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться катаканою パップ. У медичній лексиці трапляється також у складі パップ剤, назви засобу для зовнішнього застосування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1101900-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 巴布を当てた。
+- READING :: ぱっぷをあてた。
+- UK :: Приклали припарку.
+- FOCUS :: 巴布
+*** ex-1101900-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は痛む膝に巴布を当てた。
+- READING :: そぼはいたむひざにぱっぷをあてた。
+- UK :: Бабуся приклала припарку до коліна, яке боліло.
+- FOCUS :: 巴布
+*** ex-1101900-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い日記には、足を痛めた人のために家族が巴布を用意したと書いてあった。
+- READING :: ふるいにっきには、あしをいためたひとのためにかぞくがぱっぷをよういしたとかいてあった。
+- UK :: У старому щоденнику було записано, що рідні приготували припарку для людини, яка травмувала ногу.
+- FOCUS :: 巴布
+
+* Sense s-1101900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: be7f85ae24f8cdd283011b3550b554ac9fa8188f7ac98f7e0dffa83451c39e1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1101900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kataplasma
+*** en-s-1101900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heißer Breiumschlag
+** Ukrainian glosses
+
+* Sense s-1101900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 89343f9b1981f3d34fffff60f19342cbe781be29115fba540230a547c97ff878
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1101900-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((голл.) pap)
+*** en-s-1101900-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) припарка
+*** en-s-1101900-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～をする} сделать припарку
+*** en-s-1101900-003-004
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) ((тк.) パップ) жидкая кашица
+** Ukrainian glosses
+
+* Sense s-1101900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 923a3167bd6cc4962ef69398b97f0e35cdfffc528cde02b53b198740b815862a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1101900-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: barnvälling
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1101900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1101900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-05
+:END:
+- reading :: パップ

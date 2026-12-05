@@ -1,0 +1,157 @@
+#+TITLE: 夜光虫
+#+JMDICT_ID: 1536720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やこうちゅう
+#+ROMAJI: yakouchuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1536720-001
+:PROPERTIES:
+:TEXT: 夜光虫
+:END:
+** Reading rd-1536720-001
+:PROPERTIES:
+:TEXT: やこうちゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1536720-002
+:PROPERTIES:
+:TEXT: ヤコウチュウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1536720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 392d100feb5c0492ee5a91d3f7f3dffbc6b9d9f1eb47318f7f0e083eea5b16df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Noctiluca scintillans (luminescent species of dinoflagellate)
+** Ukrainian glosses
+*** uk-s-1536720-001-001
+:PROPERTIES:
+:END:
+- text :: ноктилука; морська нічосвітка
+** Learner notes
+*** note-s-1536720-001-001
+:PROPERTIES:
+:END:
+- UK :: Це одноклітинний морський організм. Уночі його спалахи добре помітні там, де хвилі збурюють воду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1536720-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 夜光虫が光っている。
+- READING :: やこうちゅうがひかっている。
+- UK :: Нічосвітки світяться.
+- FOCUS :: 夜光虫
+*** ex-1536720-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の浜辺で、夜光虫が波に合わせて光るのを見た。
+- READING :: よるのはまべで、やこうちゅうがなみにあわせてひかるのをみた。
+- UK :: Уночі на березі я бачив, як нічосвітки спалахували в такт хвилям.
+- FOCUS :: 夜光虫
+*** ex-1536720-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 波が岸に打ち寄せるたびに夜光虫が青く光り、暗い浜辺に波の形が浮かび上がった。
+- READING :: なみがきしにうちよせるたびにやこうちゅうがあおくひかり、くらいはまべになみのかたちがうかびあがった。
+- UK :: Щоразу, коли хвиля набігала на берег, нічосвітки спалахували блакитним, і в темряві проступав її контур.
+- FOCUS :: 夜光虫
+
+* Sense s-1536720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e30f531399e7035092c9bd7e37dda6125c7c7d22527cd6005781be7db7fe305
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1536720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Noctiluca (phosphoreszierende Mikroorganismen)
+** Ukrainian glosses
+
+* Sense s-1536720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a45ccf9be2b8abad6536ab02985465e55845d1fb07edb55d2ca5419040be784e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1536720-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: фосфоресцирующее насекомое
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1536720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1536720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: やこうちゅう
+** Accent accent-rd-1536720-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1536720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: やこうちゅう

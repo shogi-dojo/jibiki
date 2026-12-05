@@ -1,0 +1,187 @@
+#+TITLE: 圧電気
+#+JMDICT_ID: 1153240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あつでんき
+#+ROMAJI: atsudenki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1153240-001
+:PROPERTIES:
+:TEXT: 圧電気
+:END:
+** Reading rd-1153240-001
+:PROPERTIES:
+:TEXT: あつでんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1153240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a89b1e28885774c14ade7e681b10290364fac6c55a444ad0ca9e7b7a8f551ce8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- piezoelectricity
+** Ukrainian glosses
+*** uk-s-1153240-001-001
+:PROPERTIES:
+:END:
+- text :: п'єзоелектрика
+** Learner notes
+*** note-s-1153240-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних текстах появу електричного заряду внаслідок деформації матеріалу часто називають 圧電効果.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1153240-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 圧電気が発生した。
+- READING :: あつでんきがはっせいした。
+- UK :: Виник п'єзоелектричний заряд.
+- FOCUS :: 圧電気
+*** ex-1153240-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水晶に力を加えると、圧電気が生じる。
+- READING :: すいしょうにちからをくわえると、あつでんきがしょうじる。
+- UK :: Якщо стиснути кристал кварцу, виникне п'єзоелектричний заряд.
+- FOCUS :: 圧電気
+*** ex-1153240-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この装置は、床を踏んだときに生じる圧電気を利用して、小さなランプを光らせる。
+- READING :: このそうちは、ゆかをふんだときにしょうじるあつでんきをりようして、ちいさならんぷをひからせる。
+- UK :: Коли хтось наступає на підлогу, пристрій використовує утворений п'єзоелектричний заряд, щоб засвітити маленьку лампочку.
+- FOCUS :: 圧電気
+
+* Sense s-1153240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f3de590d8a9808194fa3e000031d47c7f1602302249917cba6641ef5c82717f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153240-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: piëzo-elektriciteit
+** Ukrainian glosses
+
+* Sense s-1153240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fd50008846acfd7ff10ad8df17f5110a71c689301b92570f193f73ea3b564895
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153240-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Piezoelektrizität (durch Druck entstandene Elektrizität bei manchen Kristallen)
+** Ukrainian glosses
+
+* Sense s-1153240-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5a313273fdf4a60b012985d525214be01187e54ab876187db61d07a795f56289
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153240-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: piezoelektromosság
+** Ukrainian glosses
+
+* Sense s-1153240-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 8b4eddc75cc9d20953da2074c0ef0a7f5e4a4905ace0979504a982a7e233073c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153240-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пьезоэлектричество
+** Ukrainian glosses
+
+* Sense s-1153240-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: d591c1beaac07ba2967f3701b927b10116768de267a6e599767c0ea3667b6719
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1153240-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: piezoelectricidad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1153240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1153240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: あつでんき

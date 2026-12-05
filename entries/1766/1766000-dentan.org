@@ -1,0 +1,163 @@
+#+TITLE: 電探
+#+JMDICT_ID: 1766000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんたん
+#+ROMAJI: dentan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-03
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1766000-001
+:PROPERTIES:
+:TEXT: 電探
+:END:
+** Reading rd-1766000-001
+:PROPERTIES:
+:TEXT: でんたん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1766000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80113fb057996c75eff6620c414ccff41dcddf9efbba9a3ade4a82547a6dded5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 電波探知機
+** English glosses
+- radar
+** Ukrainian glosses
+*** uk-s-1766000-001-001
+:PROPERTIES:
+:END:
+- text :: радар; радіолокатор
+** Learner notes
+*** note-s-1766000-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 電波探知機, характерне для історичних військово-морських текстів. У сучасній мові звичніше レーダー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1766000-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 船に電探がある。
+- READING :: ふねにでんたんがある。
+- UK :: На судні є радар.
+- FOCUS :: 電探
+*** ex-1766000-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 展示室で昔の電探を見た。
+- READING :: てんじしつでむかしのでんたんをみた。
+- UK :: У виставковій залі я побачив старий радар.
+- FOCUS :: 電探
+*** ex-1766000-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 資料には、この船に電探が取り付けられた時期と、その後の改修の経緯が記されていた。
+- READING :: しりょうには、このふねにでんたんがとりつけられたじきと、そのごのかいしゅうのけいいがしるされていた。
+- UK :: У документах було зазначено, коли на судні встановили радар і як його згодом модернізували.
+- FOCUS :: 電探
+
+* Sense s-1766000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 37c027e746a8f2f47f11cdab9207312d062da7e5aaa8fa874e00a55e013fb3b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Radar
+** Ukrainian glosses
+
+* Sense s-1766000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c53cae6a47d5f43362abd995e6db72ccba84049bc6f6fe4563eaca477810698f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766000-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lokátor
+*** en-s-1766000-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: radar
+** Ukrainian glosses
+
+* Sense s-1766000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 23fc7c06b50773d9353eda4625089ba254689ecd90ac8eddb7e5051a17684581
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766000-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (сокр. см.) でんぱたんちき, でんぱたんちほう
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1766000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1766000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-03
+:END:
+- reading :: でんたん

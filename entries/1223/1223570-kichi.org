@@ -1,0 +1,168 @@
+#+TITLE: 貴地
+#+JMDICT_ID: 1223570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きち
+#+ROMAJI: kichi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1223570-001
+:PROPERTIES:
+:TEXT: 貴地
+:END:
+** Reading rd-1223570-001
+:PROPERTIES:
+:TEXT: きち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1223570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b4d1c30a73db2cb75158ecb8d6f0bbdbf2e5871b89c16e77a100d8582c418703
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+** English glosses
+- your place
+** Ukrainian glosses
+*** uk-s-1223570-001-001
+:PROPERTIES:
+:END:
+- text :: ваша місцевість; ваше місто; у вас
+** Learner notes
+*** note-s-1223570-001-001
+:PROPERTIES:
+:END:
+- UK :: Шаноблива форма для офіційного листування. Може стосуватися місця проживання адресата або регіону, де працює його установа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1223570-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 貴地はいかがですか。
+- READING :: きちはいかがですか。
+- UK :: Як там у вас?
+- FOCUS :: 貴地
+*** ex-1223570-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 来月、仕事で貴地を訪れる予定です。
+- READING :: らいげつ、しごとできちをおとずれるよていです。
+- UK :: Наступного місяця планую приїхати до вашого міста у справах.
+- FOCUS :: 貴地
+*** ex-1223570-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 秋には貴地で展示会が開かれると伺いましたので、その折にご挨拶に伺えれば幸いです。
+- READING :: あきにはきちでてんじかいがひらかれるとうかがいましたので、そのおりにごあいさつにうかがえればさいわいです。
+- UK :: Мені сказали, що восени у вашому місті відбудеться виставка. Буду радий за цієї нагоди завітати до вас.
+- FOCUS :: 貴地
+
+* Sense s-1223570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2369a28fb8e7105ebecb721d876caa87284989b34d2912bd9952874601ca947
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1223570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dort
+*** en-s-1223570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bei Ihnen (höflich für den Ort, an dem sich der Gesprächspartner befindet)
+** Ukrainian glosses
+
+* Sense s-1223570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c4dfb27f035c5205a0b30af04653bea9a59f505c10ddc8bfac7b8b9c8ba6e222
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1223570-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эпист.) Ваш город, Ваше местожительство (и т. п.)
+*** en-s-1223570-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～に} у Вас (там, где адресат живёт)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1223570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1223570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きち
+** Accent accent-rd-1223570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1223570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: きち

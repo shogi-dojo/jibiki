@@ -1,0 +1,177 @@
+#+TITLE: 取り切る
+#+JMDICT_ID: 2455220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とりきる
+#+ROMAJI: torikiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-04
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2455220-001
+:PROPERTIES:
+:TEXT: 取り切る
+:END:
+** Written form wf-2455220-002
+:PROPERTIES:
+:TEXT: 取切る
+:END:
+** Reading rd-2455220-001
+:PROPERTIES:
+:TEXT: とりきる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2455220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3498eed91626ad13ea53456401cf95b8693062af624d90386d10e9617dc948b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+** English glosses
+- to take completely
+- to deplete
+** Ukrainian glosses
+*** uk-s-2455220-001-001
+:PROPERTIES:
+:END:
+- text :: забрати все; вибрати до кінця; видалити без залишку
+** Learner notes
+*** note-s-2455220-001-001
+:PROPERTIES:
+:END:
+- UK :: Компонент 切る підкреслює повноту дії. Часто вживається в заперечній формі 取り切れない.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2455220-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 汚れを取り切った。
+- READING :: よごれをとりきった。
+- UK :: Я повністю видалив бруд.
+- FOCUS :: 取り切った
+*** ex-2455220-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 掃除機だけでは、じゅうたんに絡んだ犬の毛を取り切れない。
+- READING :: そうじきだけでは、じゅうたんにからんだいぬのけをとりきれない。
+- UK :: Самим пилососом не вичистиш усієї собачої шерсті, що заплуталася у ворсі килима.
+- FOCUS :: 取り切れない
+*** ex-2455220-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 何度か水を替えて布をすすいだが、繊維の奥に入り込んだ細かい砂までは取り切れなかった。
+- READING :: なんどかみずをかえてぬのをすすいだが、せんいのおくにはいりこんだこまかいすなまではとりきれなかった。
+- UK :: Я кілька разів міняв воду й полоскав тканину, та так і не зміг вимити всі дрібні піщинки, що забилися між волокнами.
+- FOCUS :: 取り切れなかった
+
+* Sense s-2455220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ab88ee6461b00eda3c781c93c705b06b83ba0cf16ff07080202a353f8c94017
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+** English glosses
+- to block off
+- to isolate
+** Ukrainian glosses
+*** uk-s-2455220-002-001
+:PROPERTIES:
+:END:
+- text :: перекрити; відгородити; ізолювати
+** Learner notes
+*** note-s-2455220-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне вживання. Ідеться про відокремлення чогось шляхом перекриття доступу або сполучення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2455220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c4297adbe4da31aeaecf47be0f9203f01fe5e360f05e208dbc4258f13a21a7db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2455220-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) брать (забирать) всё (целиком)
+*** en-s-2455220-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) действовать одному (самому)
+*** en-s-2455220-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 3) прерывать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2455220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2455220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: とりきる
+** Accent accent-rd-2455220-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2455220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-04
+:END:
+- reading :: とりきる
