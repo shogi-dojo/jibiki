@@ -187,6 +187,12 @@ module EntryValidator
         errors << "Line #{line_num} has trailing whitespace"
       end
 
+      # U+FFFD stands in for bytes a decoder could not read: the text it sits
+      # in is corrupted (a model reply once carried two into a READING).
+      if line.include?("\u{FFFD}")
+        errors << "Line #{line_num} contains U+FFFD replacement characters (corrupted text)"
+      end
+
       if line.match?(/^- (?:JA|READING|FOCUS) :: /) && UnicodeScripts::CYRILLIC.match?(line)
         errors << "Line #{line_num} contains Cyrillic text in a Japanese field"
       end

@@ -55,6 +55,15 @@ class AuthoringItemCheckTest < Minitest::Test
     assert_includes messages, 'reading has spaces: 信号が青に変わったので渡った。'
   end
 
+  def test_corrupted_reading_fails_the_item_so_it_is_retried
+    data = good_data
+    data['examples'][1][1] = "しんごうがあおにかわったのでわ\u{FFFD}\u{FFFD}た。"
+
+    failures = Authoring::ItemCheck.run(@renderer, { '1' => [@row, data] })
+
+    assert(failures.fetch('1').any? { |m| m.include?('U+FFFD') }, failures.inspect)
+  end
+
   def test_yanagi_findings_fail_the_item
     finding = Yanagi::Audit::Finding.new(token: 'Сіндзюку', canonical: 'Шінджюку', tier: 1, approved: true)
     scanner = Object.new
