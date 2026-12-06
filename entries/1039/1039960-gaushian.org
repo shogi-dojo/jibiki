@@ -1,0 +1,75 @@
+#+TITLE: ガウシアン
+#+JMDICT_ID: 1039960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガウシアン
+#+ROMAJI: gaushian
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1039960-001
+:PROPERTIES:
+:TEXT: ガウシアン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1039960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4b41e3e645bd10fe255e8550dec2a253267d312df770424e16d6157687568643
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Gaussian
+** Ukrainian glosses
+*** uk-s-1039960-001-001
+:PROPERTIES:
+:END:
+- text :: гауссовий; гауссіан
+** Learner notes
+*** note-s-1039960-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний і технічний термін (від прізвища Гаусса). Трапляється в обробці зображень та статистиці, наприклад ガウシアンフィルタ (фільтр Гаусса).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1039960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 画像にガウシアンフィルタをかける。
+- READING :: がぞうにがうしあんふぃるたをかける。
+- UK :: Застосовуємо фільтр Гаусса до зображення.
+- FOCUS :: ガウシアン
+*** ex-1039960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 写真の背景を自然にぼかすために、ソフトのガウシアン機能を使った。
+- READING :: しゃしんのはいけいをしぜんにぼかすために、そふとのがうしあんきのうをつかった。
+- UK :: Щоб природно розмити фон на фотографії, я скористався функцією гауссового розмиття в програмі.
+- FOCUS :: ガウシアン
+*** ex-1039960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 観測データに含まれるノイズを取り除く際、ガウシアンに基づく平滑化がよく利用される。
+- READING :: かんそくでーたにふくまれるのいずをとりのぞくさい、がうしあんにもとづくへいかつかがよくりようされる。
+- UK :: Для усунення шумів у даних спостережень часто застосовують згладжування на основі гауссової моделі.
+- FOCUS :: ガウシアン
+
