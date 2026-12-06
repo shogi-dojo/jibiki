@@ -179,12 +179,15 @@ def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, cr
   lines.join("\n").gsub(/\n{3,}/, "\n\n").sub(/\n+\z/, "\n")
 end
 
-# A sense with no glosses at all, or with at least one `eng` gloss, is a
-# real semantic sense for a Ukrainian learner. A sense whose glosses are
-# entirely non-English is JMdict's way of encoding an alternate-language
-# gloss set as its own numbered sense, not new lexical content.
+# A sense with at least one `eng` gloss is a real semantic sense for a
+# Ukrainian learner. A sense whose glosses are entirely non-English is
+# JMdict's way of encoding an alternate-language gloss set as its own
+# numbered sense, not new lexical content; a sense with no glosses at all
+# (no tags either, as in アスベスト's sense 5) has nothing to translate.
+# This matches Authoring::Prompt.english_senses and EntryDoctor, so the
+# renderer expects exactly the senses the model was shown.
 def english_sense?(sense)
-  sense[:glosses].empty? || sense[:glosses].any? { |gloss| gloss[:lang] == 'eng' }
+  sense[:glosses].any? { |gloss| gloss[:lang] == 'eng' }
 end
 
 def list_subsection(name, items)

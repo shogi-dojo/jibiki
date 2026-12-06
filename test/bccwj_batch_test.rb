@@ -9,6 +9,7 @@ require 'stringio'
 require 'tmpdir'
 require_relative '../lib/bccwj_batch'
 require_relative '../lib/entry_validator'
+require_relative '../lib/authoring/prompt'
 
 class BccwjBatchTest < Minitest::Test
   SELECT_SCRIPT = File.expand_path('../scripts/select_bccwj.rb', __dir__)
@@ -156,6 +157,26 @@ class BccwjBatchTest < Minitest::Test
       )
     end
     assert_match(/Focus '青' absent/, err2.message)
+  end
+
+  def test_renderer_skips_senses_without_glosses_like_the_prompt
+    entry = sample_jmdict_entry
+    entry['senses'] << entry['senses'].last.merge('index' => 3, 'source_fingerprint' => 'fp-3',
+                                                   'parts_of_speech' => [], 'glosses' => [])
+    row = { 'written' => '青', 'reading' => 'あお', 'romaji' => 'ao', 'jmdict_id' => '1381380',
+            'path' => 'entries/1381/1381380-ao.org', 'entry' => entry }
+    assert_equal 2, Authoring::Prompt.english_senses(row).size
+
+    renderer = BccwjBatch::Renderer.new(sources: [row], sha256: EntryValidator::KNOWN_JMDICT_SHA256S.first,
+                                        created_at: '2026-11-15')
+    content = renderer.render_text(row:, data: {
+      'focus' => '青',
+      'senses' => [%w[синій нотатка], ['зелене світло', 'нотатка']],
+      'examples' => [['青です。', 'あおです。', 'Синій.'], ['空が青い。', 'そらがあおい。', 'Небо синє.'],
+                     ['青に変わった。', 'あおにかわった。', 'Змінилося на зелене.']]
+    })
+    assert_includes content, ':SOURCE_SENSE_INDEX: 3'
+    refute_includes content, 'uk-s-1381380-003'
   end
 
   def test_cli_scripts_end_to_end_and_error_handling
