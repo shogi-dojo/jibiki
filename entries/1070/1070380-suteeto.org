@@ -1,0 +1,287 @@
+#+TITLE: ステート
+#+JMDICT_ID: 1070380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ステート
+#+ROMAJI: suteeto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1070380-001
+:PROPERTIES:
+:TEXT: ステート
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1070380-002
+:PROPERTIES:
+:TEXT: ステイト
+:NO_KANJI: false
+:END:
+
+* Sense s-1070380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b138803e4cecba5d397ff05e5362e18351cdfd06dad85a980f756fe8c4c91a80
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- state
+** Ukrainian glosses
+*** uk-s-1070380-001-001
+:PROPERTIES:
+:END:
+- text :: стан; штат; держава
+** Learner notes
+*** note-s-1070380-001-001
+:PROPERTIES:
+:END:
+- UK :: В інформатиці й фізиці означає поточні дані чи режим системи; у назвах і публіцистиці — адміністративну одиницю США.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1070380-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 画面のステートを更新する。
+- READING :: がめんのすてーとをこうしんする。
+- UK :: Оновити стан екрана.
+- FOCUS :: ステート
+*** ex-1070380-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ボタンを押すたびに、アプリケーション内部のステートが切り替わる仕組みだ。
+- READING :: ぼたんをおすたびに、あぷりけーしょんないぶのすてーとがきりかわるしくみだ。
+- UK :: Щоразу після натискання кнопки змінюється внутрішній стан застосунку.
+- FOCUS :: ステート
+*** ex-1070380-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 複雑な画面遷移をバグなく管理するためには、各部品が持つステートの設計を最初から整理しておく必要がある。
+- READING :: ふくざつながめんせんいをばぐなくかんりするためには、かくぶひんがもつすてーとのせっけいをさいしょからせいりしておくひつようがある。
+- UK :: Щоб безпомилково керувати складними переходами між екранами, потрібно від початку впорядкувати структуру стану кожного компонента.
+- FOCUS :: ステート
+
+* Sense s-1070380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 75f46a542338d92a5a83162165af478a82840bee8c0202b0e850cc2e294ad716
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: staat
+*** en-s-1070380-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: natie
+*** en-s-1070380-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rijk
+** Ukrainian glosses
+
+* Sense s-1070380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: aa062eb964cbe723c0309d427edbad7543af610e032e211d275bb1b89d82324b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: deelstaat
+** Ukrainian glosses
+
+* Sense s-1070380-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c7c00966eed0be65c1e21c1ed58dc82e729b557f8b4b15761a103d3d8b0e2336
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: toestand
+*** en-s-1070380-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: staat
+** Ukrainian glosses
+
+* Sense s-1070380-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 788abad2f6bb0a47f7a66483f48348b196da77719ac1fe8043a579333243a24a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stand
+*** en-s-1070380-005-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rang
+** Ukrainian glosses
+
+* Sense s-1070380-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: ff305cf491f18108532ee7f53a27b1d1450139d2259f2adc41ce3ca710770b2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Staat
+*** en-s-1070380-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Land
+** Ukrainian glosses
+
+* Sense s-1070380-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: caf461b12f71a48d2b82747e57dce646a2293f25236a96a05619ed7fc3e168c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-007-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bundesstaat (USA, Australien etc.)
+** Ukrainian glosses
+
+* Sense s-1070380-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: cf128bc1288fb0e9525a000a784e85e2e574505a565343a21ed45fd6b30d1770
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-008-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: állam-
+*** en-s-1070380-008-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: állami
+*** en-s-1070380-008-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fény
+*** en-s-1070380-008-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: státusz
+** Ukrainian glosses
+
+* Sense s-1070380-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: 988668ab5a088fd57cdb96b4a44a0d8ff06d92c205c6d96876587c3ff10721ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070380-009-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stat
+** Ukrainian glosses
