@@ -1,0 +1,164 @@
+#+TITLE: 終値
+#+JMDICT_ID: 1332930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おわりね
+#+ROMAJI: owarine
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1332930-001
+:PROPERTIES:
+:TEXT: 終値
+:END:
+*** Priorities
+- news1
+- nf04
+** Written form wf-1332930-002
+:PROPERTIES:
+:TEXT: 終わり値
+:END:
+** Written form wf-1332930-003
+:PROPERTIES:
+:TEXT: 終り値
+:END:
+** Reading rd-1332930-001
+:PROPERTIES:
+:TEXT: おわりね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf04
+
+* Sense s-1332930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 484daf15f7cf11ac379b4c151d199eda4b911c479c8cb7673a8ae8a62e4394b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- finc
+*** Cross-references
+- 始値
+** English glosses
+- closing price
+** Ukrainian glosses
+*** uk-s-1332930-001-001
+:PROPERTIES:
+:END:
+- text :: ціна закриття
+** Learner notes
+*** note-s-1332930-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансовий термін на позначення останньої ціни активу чи індексу на момент завершення біржових торгів; антонім до «хаджімене» (ціна відкриття).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1332930-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 本日の終値は千円だった。
+- READING :: ほんじつのおわりねはせんえんだった。
+- UK :: Сьогоднішня ціна закриття становила тисячу єн.
+- FOCUS :: 終値
+*** ex-1332930-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昨日の終値と比べて株価が少し上がった。
+- READING :: きのうのおわりねとくらべてかぶかがすこしあがった。
+- UK :: Порівняно зі вчорашньою ціною закриття курс акцій трохи зріс.
+- FOCUS :: 終値
+*** ex-1332930-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 円相場が急落した影響で、国内株式市場の平均株価は終値で大幅に下落した。
+- READING :: えんそうばがきゅうらくしたえいきょうで、こくないかぶしきしじょうのへいきんかぶかはおわりねでおおはばにげらくした。
+- UK :: Через різке падіння курсу єни середній показник внутрішнього фондового ринку на ціні закриття суттєво знизився.
+- FOCUS :: 終値
+
+* Sense s-1332930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 415e57cd2bfa0560621fa92520a5a731a9b03d6e1d2c40a43196f72bc5868921
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1332930-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {beurst.} eindnotering
+*** en-s-1332930-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: slotkoers
+*** en-s-1332930-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: slotnotering
+** Ukrainian glosses
+
+* Sense s-1332930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6f4c6546a786643ef65150c900bc2cac189dc8ae46b986449456ccb8aceaa627
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1332930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlusskurs
+*** en-s-1332930-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlussnotierung
+*** en-s-1332930-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlusspreis (vor dem Schließen des Marktes)
+** Ukrainian glosses
