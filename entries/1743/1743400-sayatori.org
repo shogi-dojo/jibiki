@@ -1,0 +1,303 @@
+#+TITLE: サヤ取り
+#+JMDICT_ID: 1743400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さやとり
+#+ROMAJI: sayatori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1743400-001
+:PROPERTIES:
+:TEXT: サヤ取り
+:END:
+** Written form wf-1743400-002
+:PROPERTIES:
+:TEXT: 鞘取り
+:END:
+** Written form wf-1743400-003
+:PROPERTIES:
+:TEXT: さや取り
+:END:
+*** Information
+- sK
+** Written form wf-1743400-004
+:PROPERTIES:
+:TEXT: 鞘取
+:END:
+*** Information
+- sK
+** Written form wf-1743400-005
+:PROPERTIES:
+:TEXT: 鞘とり
+:END:
+*** Information
+- sK
+** Reading rd-1743400-001
+:PROPERTIES:
+:TEXT: さやとり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1743400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d53bbfc07fbc19882b8793c00e40cd8fa07be573f6757a47b9c99d2277c6a2d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- finc
+*** Cross-references
+- アービトラージ
+** English glosses
+- arbitrage
+- long-short trade
+- pairs trade
+- spread trade
+** Ukrainian glosses
+*** uk-s-1743400-001-001
+:PROPERTIES:
+:END:
+- text :: ціновий арбітраж; парна торгівля; торгівля на спреді
+** Learner notes
+*** note-s-1743400-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово サヤ позначає різницю між цінами. Стратегія може спиратися на очікування, що ця різниця зменшиться.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1743400-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: サヤ取りを試した。
+- READING :: さやとりをためした。
+- UK :: Я спробував заробити на різниці цін.
+- FOCUS :: サヤ取り
+*** ex-1743400-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は二つの取引所の価格差を見て、サヤ取りの機会を探している。
+- READING :: かれはふたつのとりひきじょのかかくさをみて、さやとりのきかいをさがしている。
+- UK :: Він стежить за різницею цін на двох біржах, щоб знайти нагоду для арбітражу.
+- FOCUS :: サヤ取り
+*** ex-1743400-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 二つの銘柄の価格差が広がったのでサヤ取りを検討したが、手数料を引くと利益はほとんど残らなかった。
+- READING :: ふたつのめいがらのかかくさがひろがったのでさやとりをけんとうしたが、てすうりょうをひくとりえきはほとんどのこらなかった。
+- UK :: Різниця в ціні між двома цінними паперами зросла, тож я розглянув можливість парної угоди, але після вирахування комісій прибутку майже не лишалося.
+- FOCUS :: サヤ取り
+
+* Sense s-1743400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 395d4e67760ca104563ca56da650e7a5d41693f4ff5cbe2c0429ebfa4af8fcd2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- finc
+** English glosses
+- brokerage
+- brokering
+** Ukrainian glosses
+*** uk-s-1743400-002-001
+:PROPERTIES:
+:END:
+- text :: брокерське посередництво
+** Learner notes
+*** note-s-1743400-002-001
+:PROPERTIES:
+:END:
+- UK :: Ідеться про роль посередника між сторонами угоди. Його заробіток може складатися з різниці між цінами купівлі й продажу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1743400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f3e3c309a914bab30857840e68972e60869917b37d6928f98f7b0e837f8ba9f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1743400-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Makler
+*** en-s-1743400-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kommisionär
+** Ukrainian glosses
+
+* Sense s-1743400-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b2a73d77c32dba4e0401df8c5ebfeaec590869e9c6e970286e07dcc42e33653e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1743400-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Maklergebühr
+*** en-s-1743400-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arbitrage
+*** en-s-1743400-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Provosionsgewinn
+** Ukrainian glosses
+
+* Sense s-1743400-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 583b57a9f1c1b70795442cc8bb0bd63a8f691244baaf67d8ef0c601bc1a08192
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1743400-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alkuszdíj
+*** en-s-1743400-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alkuszság
+*** en-s-1743400-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: közvetítői jutalék
+*** en-s-1743400-005-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: közvetítői munka
+*** en-s-1743400-005-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ügynöki jutalék
+*** en-s-1743400-005-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ügynöki munka
+** Ukrainian glosses
+
+* Sense s-1743400-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 27a2939386b76e04e270837d8789c68f440afe63a0dd0b171e1c69f0c09b10df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1743400-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (фин.) арбитраж
+** Ukrainian glosses
+
+* Sense s-1743400-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 7ea951a7f6683092a490617ba6c5d4f2238b947ccf08b926e8a7f71a885b5b82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1743400-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: courtage
+*** en-s-1743400-007-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurtage
+*** en-s-1743400-007-003
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mäklararvode
+** Ukrainian glosses
