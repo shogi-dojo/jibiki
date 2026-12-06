@@ -1,0 +1,415 @@
+#+TITLE: アーキテクチャ
+#+JMDICT_ID: 1013420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アーキテクチャ
+#+ROMAJI: aakitekucha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1013420-001
+:PROPERTIES:
+:TEXT: アーキテクチャ
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1013420-002
+:PROPERTIES:
+:TEXT: アーキテクチャー
+:NO_KANJI: false
+:END:
+** Reading rd-1013420-003
+:PROPERTIES:
+:TEXT: アーキテクチュア
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1013420-004
+:PROPERTIES:
+:TEXT: アキテクチャ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1013420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 05cee25672884533be663a3723ebbb92702f3123b7f8a1c176060c8788ec2c82
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- architecture
+** Ukrainian glosses
+*** uk-s-1013420-001-001
+:PROPERTIES:
+:END:
+- text :: архітектура; структура (системи)
+** Learner notes
+*** note-s-1013420-001-001
+:PROPERTIES:
+:END:
+- UK :: В ІТ позначає загальну будову програмної чи апаратної системи; для будівництва частіше вживають 建築.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1013420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 新しいアーキテクチャを学ぶ。
+- READING :: あたらしいあーきてくちゃをまなぶ。
+- UK :: Я вивчаю нову архітектуру.
+- FOCUS :: アーキテクチャ
+*** ex-1013420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このアプリは古いアーキテクチャで作られている。
+- READING :: このあぷりはふるいあーきてくちゃでつくられている。
+- UK :: Цей застосунок побудований на застарілій архітектурі.
+- FOCUS :: アーキテクチャ
+*** ex-1013420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 将来の拡張を見据えて、開発チームはシステムのアーキテクチャを一から見直すことにした。
+- READING :: しょうらいのかくちょうをみすえて、かいはつちーむはしすてむのあーきてくちゃをいちからみなおすことにした。
+- UK :: З огляду на майбутнє розширення команда розробників вирішила переглянути архітектуру системи з нуля.
+- FOCUS :: アーキテクチャ
+
+* Sense s-1013420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3fffb60b78624d2464c7fcf19ceb8947ab62f8e9ed42883a40d4f38c5dc7c3ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: architectuur
+*** en-s-1013420-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwkunde
+*** en-s-1013420-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwkunst
+*** en-s-1013420-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwstijl
+*** en-s-1013420-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: opbouw
+*** en-s-1013420-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: constructie
+*** en-s-1013420-002-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: architectuur
+*** en-s-1013420-002-008
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwstijl
+*** en-s-1013420-002-009
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: opbouw
+*** en-s-1013420-002-010
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: constructie
+** Ukrainian glosses
+
+* Sense s-1013420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d952d40addbe3d62abe414afda98ad705cc55c19d4c7be95f8adb860943aaa6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} architectuur
+*** en-s-1013420-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: conceptuele structuur
+*** en-s-1013420-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: architectuur
+*** en-s-1013420-003-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwkunde
+*** en-s-1013420-003-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwkunst
+*** en-s-1013420-003-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bouwstijl
+*** en-s-1013420-003-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: opbouw
+*** en-s-1013420-003-008
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: constructie
+** Ukrainian glosses
+
+* Sense s-1013420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: beae6ac6ae9b0ad99a47ed0ce56003e12d36671cb43bb652bd8cbc02a088f939
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Architektur
+** Ukrainian glosses
+
+* Sense s-1013420-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: fa8321d3dcb38268075923cb5df8298e408596c06b5db709fdca6bfaeca28d75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Struktur
+** Ukrainian glosses
+
+* Sense s-1013420-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 251ee5efc24add6e23069d9f95458887af61d6ed151f4ce3b05b4258ac0b8842
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Computer-Architektur
+** Ukrainian glosses
+
+* Sense s-1013420-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 9d288221c2e0568e1408e6d988c462f83a1b5c6271a188845e99fbdeed8489e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: építészet
+*** en-s-1013420-007-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: építőművészet
+** Ukrainian glosses
+
+* Sense s-1013420-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 9f2fc78a5c0d26d54bdc6b93487beef802744bed91566e5b016cff677c0ca2cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-008-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: архитектура
+*** en-s-1013420-008-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) architecture)
+*** en-s-1013420-008-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) архитектура (наука, искусство, постройки);)
+*** en-s-1013420-008-004
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (вчт.) архитектура конструирования компьютерных систем
+** Ukrainian glosses
+
+* Sense s-1013420-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: 46ed780d135bdee81e9878348f3273e8bab307630e45be11746069e015df3dcc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-009-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arquitectura (eng: architecture)
+** Ukrainian glosses
+
+* Sense s-1013420-010
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 10
+:SOURCE_FINGERPRINT: ceffa736edc05e4fae083f6ac55d0e24d307077f3cf8bca430af2864deb06e9d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1013420-010-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: byggnadskonst
+** Ukrainian glosses
