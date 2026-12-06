@@ -1,0 +1,248 @@
+#+TITLE: 外角
+#+JMDICT_ID: 1203430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいかく
+#+ROMAJI: gaikaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1203430-001
+:PROPERTIES:
+:TEXT: 外角
+:END:
+*** Priorities
+- news1
+- nf11
+** Reading rd-1203430-001
+:PROPERTIES:
+:TEXT: がいかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news1
+- nf11
+
+* Sense s-1203430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fdd95fb0598715c4c4769ed7bb5177a4c66e21ada1e29531fb99fd4fe15ab765
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+*** Cross-references
+- 内角・1
+** English glosses
+- external angle
+- exterior angle
+** Ukrainian glosses
+*** uk-s-1203430-001-001
+:PROPERTIES:
+:END:
+- text :: зовнішній кут
+** Learner notes
+*** note-s-1203430-001-001
+:PROPERTIES:
+:END:
+- UK :: Геометричний термін для кута, суміжного з внутрішнім кутом многокутника. Уживається зі словами 求める «знаходити», 和 «сума».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1203430-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 多角形の外角の和は変わらない。
+- READING :: たかくけいのがいかくのわはかわらない。
+- UK :: Сума зовнішніх кутів многокутника незмінна.
+- FOCUS :: 外角
+*** ex-1203430-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で内角と外角の関係を習いました。
+- READING :: じゅぎょうでないかくとがいかくのかんけいをならいました。
+- UK :: На уроці ми вивчили співвідношення між внутрішнім і зовнішнім кутами.
+- FOCUS :: 外角
+*** ex-1203430-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 補助線を一本引くことで、この図形の外角の大きさが簡単に計算できるようになる。
+- READING :: ほじょせんをいっぽんひくことで、このずけいのがいかくのおおきさがかんたんにけいさんできるようになる。
+- UK :: Якщо провести одну допоміжну лінію, величину зовнішнього кута цієї фігури стане легко обчислити.
+- FOCUS :: 外角
+
+* Sense s-1203430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df8842335396985a09e45fcffe67fe2f4811924908c05f8cc43c844a3ecab7b8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- baseb
+*** Cross-references
+- 内角・2
+** English glosses
+- outside corner
+** Ukrainian glosses
+*** uk-s-1203430-002-001
+:PROPERTIES:
+:END:
+- text :: зовнішній край зони страйку
+** Learner notes
+*** note-s-1203430-002-001
+:PROPERTIES:
+:END:
+- UK :: Бейсбольний термін: край домашньої бази, віддалений від відбивача. Часто трапляється у виразі 外角低め «низько по зовнішньому краю».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1203430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 911ed5862dff0f84656127fb7a0380208cd98b3ae07fb3e2231a4154806f4d12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203430-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hoek aan de buitenkant
+*** en-s-1203430-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: uitspringende hoek
+** Ukrainian glosses
+
+* Sense s-1203430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f1231321cde4b21b044ac165bdc79abfb1d828501974f3f641264cff380141b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203430-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {wisk.
+*** en-s-1203430-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: meetk.} buitenhoek
+** Ukrainian glosses
+
+* Sense s-1203430-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2c4b7dc7bbc08082874d18efb0007ac8198c86ddcab7e2a0501378f6c97689e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203430-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {honkb.} buitenhoek
+*** en-s-1203430-005-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: outside corner
+** Ukrainian glosses
+
+* Sense s-1203430-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: a7989de7368d453b4f4177a9455a7551da6efba8e10fb35b612b7c26af217cb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203430-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Außenwinkel
+** Ukrainian glosses
+
+* Sense s-1203430-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 20ccc80c79b3aa93472a61b2bf5f36fe17c64e9eda77a9b87597a4c108379dbb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203430-007-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Outside
+** Ukrainian glosses
+
+* Sense s-1203430-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 3462c7008498b07cdf85d32a7b2c19c4ca9d4a6b3438c09551b3804bc8b0fcf6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203430-008-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: внешний угол
+** Ukrainian glosses
