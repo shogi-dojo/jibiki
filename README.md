@@ -399,10 +399,12 @@ be copied, translated, or published as part of this project.
 
 ## Subject glossaries
 
-`glossaries/shogi.json` holds the 1,080 shogi terms of the Japan Dojo glossary,
-each linked to its JMdict entry and shogi senses where JMdict has them. It is
-generated from the main site's copy with `rake glossaries:import[...]` and
-checked by `rake glossaries:check`; see [docs/glossaries.md](docs/glossaries.md).
+`glossaries/` holds the Japan Dojo glossaries of the club's games: 1,080 shogi
+terms (`shogi.json`), 430 go terms (`go.json`) and 489 riichi mahjong terms
+(`mahjong.json`), each linked to its JMdict entry and the senses of its subject
+where JMdict has them. They are generated from the copies the apps edit with
+`rake glossaries:import[...]` and checked by `rake glossaries:check`; see
+[docs/glossaries.md](docs/glossaries.md).
 
 ## Kanji records
 
