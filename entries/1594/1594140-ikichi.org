@@ -1,0 +1,225 @@
+#+TITLE: 閾値
+#+JMDICT_ID: 1594140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いきち
+#+ROMAJI: ikichi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1594140-001
+:PROPERTIES:
+:TEXT: 閾値
+:END:
+*** Priorities
+- spec1
+** Written form wf-1594140-002
+:PROPERTIES:
+:TEXT: しきい値
+:END:
+*** Priorities
+- spec1
+** Written form wf-1594140-003
+:PROPERTIES:
+:TEXT: いき値
+:END:
+** Reading rd-1594140-001
+:PROPERTIES:
+:TEXT: いきち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 閾値
+- いき値
+*** Priorities
+- spec1
+** Reading rd-1594140-002
+:PROPERTIES:
+:TEXT: しきいち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 閾値
+- しきい値
+*** Priorities
+- spec1
+
+* Sense s-1594140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90eab3ef7868f20a2cc3660b277846e05b85605b9c8c7301c167f4d692789481
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- threshold (amount, dose, etc.)
+** Ukrainian glosses
+*** uk-s-1594140-001-001
+:PROPERTIES:
+:END:
+- text :: поріг; порогове значення
+** Learner notes
+*** note-s-1594140-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних текстах часто трапляється 閾値を超える. Інший варіант читання цього слова — しきいち.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1594140-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 値が閾値を超えた。
+- READING :: あたいがいきちをこえた。
+- UK :: Значення перевищило поріг.
+- FOCUS :: 閾値
+*** ex-1594140-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 温度が閾値を超えると、警報が鳴る。
+- READING :: おんどがいきちをこえると、けいほうがなる。
+- UK :: Коли температура перевищує порогове значення, лунає сигнал тривоги.
+- FOCUS :: 閾値
+*** ex-1594140-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 小さな振動で警報が鳴らないように、センサーの閾値を少し高く設定した。
+- READING :: ちいさなしんどうでけいほうがならないように、せんさーのいきちをすこしたかくせっていした。
+- UK :: Щоб сигнал тривоги не спрацьовував від слабких вібрацій, поріг спрацьовування датчика трохи підвищили.
+- FOCUS :: 閾値
+
+* Sense s-1594140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4360d5b5be56f4705d7f629eb514c4c16d28bef31182c3350ba42a13c37b13bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwellwert
+*** en-s-1594140-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grenzwert
+** Ukrainian glosses
+
+* Sense s-1594140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 66a90a72558337067b7ac28bf9047da568e15de32477c9e9226a2133f124116a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reizschwelle
+*** en-s-1594140-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwellwert
+*** en-s-1594140-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grenzwert
+** Ukrainian glosses
+
+* Sense s-1594140-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 62876069d26fcb2b0676a82a5558476111d55dace96fce46c648c971ae5cbd3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594140-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: küszöb
+*** en-s-1594140-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: küszöbérték
+** Ukrainian glosses
+
+* Sense s-1594140-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d22676fafbc140e7302d58ad1dd6d7be5fe62faecea1e379b2877e9bc489bf95
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594140-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: umbral (valor mínimo, necesario)
+** Ukrainian glosses
+
+* Sense s-1594140-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: ad4d0a1ab44e13ce1c4128386ee941b82b98d9fbb1c3272db63f60c7a9f63593
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594140-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tröskel
+** Ukrainian glosses
