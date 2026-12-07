@@ -1,0 +1,141 @@
+#+TITLE: テストケース
+#+JMDICT_ID: 1079780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: テストケース
+#+ROMAJI: tesutokeesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1079780-001
+:PROPERTIES:
+:TEXT: テストケース
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1079780-002
+:PROPERTIES:
+:TEXT: テスト・ケース
+:NO_KANJI: false
+:END:
+
+* Sense s-1079780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 622141a8e6b4a786d9e8740c87c6d06d1714bf77f2884442724051fd15d657d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- test case
+** Ukrainian glosses
+*** uk-s-1079780-001-001
+:PROPERTIES:
+:END:
+- text :: тестовий випадок; сценарій перевірки
+** Learner notes
+*** note-s-1079780-001-001
+:PROPERTIES:
+:END:
+- UK :: У тестуванні ПЗ зазвичай описує умови, дії та очікуваний результат. Поза ІТ може означати приклад, на якому випробовують підхід.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1079780-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: テストケースを追加した。
+- READING :: てすとけーすをついかした。
+- UK :: Я додав тестовий випадок.
+- FOCUS :: テストケース
+*** ex-1079780-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パスワードを忘れた場合のテストケースも書いた。
+- READING :: ぱすわーどをわすれたばあいのてすとけーすもかいた。
+- UK :: Я також описав сценарій перевірки для випадку, коли користувач забув пароль.
+- FOCUS :: テストケース
+*** ex-1079780-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 同じ不具合が再発したときに検出できるように、空欄のまま送信するテストケースを追加した。
+- READING :: おなじふぐあいがさいはつしたときにけんしゅつできるように、くうらんのままそうしんするてすとけーすをついかした。
+- UK :: Щоб виявити ту саму помилку, якщо вона повториться, я додав тестовий випадок, у якому форму надсилають із порожнім полем.
+- FOCUS :: テストケース
+
+* Sense s-1079780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a8ef0ef51c4d599aefdb581ab62ad3ae975924ea578c9ccb24312d0edf6f251c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1079780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Probefall
+*** en-s-1079780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Testfall
+** Ukrainian glosses
+
+* Sense s-1079780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9a34595c971b82a238de7bad0819e6a51c23203b0f3aff347cbac76b5351510a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1079780-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: próbaper
+** Ukrainian glosses
+
+* Sense s-1079780-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: daa7f5b4d38a1fad6662a2ff4aa56409e83dd8f7b72c5b8d326003174755cf9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1079780-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) test case) (юр.) судебное дело, которое может служить прецедентом
+** Ukrainian glosses
