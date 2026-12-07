@@ -1,0 +1,75 @@
+#+TITLE: ミニバッファ
+#+JMDICT_ID: 1131430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミニバッファ
+#+ROMAJI: minibaffa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1131430-001
+:PROPERTIES:
+:TEXT: ミニバッファ
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1131430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28d15488ff8d333820185868c22a70dbda5996ca02ec40831b1b64272311e37b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- minibuffer
+** Ukrainian glosses
+*** uk-s-1131430-001-001
+:PROPERTIES:
+:END:
+- text :: мінібуфер
+** Learner notes
+*** note-s-1131430-001-001
+:PROPERTIES:
+:END:
+- UK :: В Emacs це поле внизу вікна, де вводять аргументи команд, наприклад назви файлів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1131430-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ミニバッファに入力する。
+- READING :: みにばっふぁににゅうりょくする。
+- UK :: Я вводжу текст у мінібуфер.
+- FOCUS :: ミニバッファ
+*** ex-1131430-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ファイル名は下のミニバッファに入力してください。
+- READING :: ふぁいるめいはしたのみにばっふぁににゅうりょくしてください。
+- UK :: Введіть назву файлу в мінібуфер унизу.
+- FOCUS :: ミニバッファ
+*** ex-1131430-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ミニバッファに長いパスを入力するのが面倒だったので、途中まで打って補完機能を使った。
+- READING :: みにばっふぁにながいぱすをにゅうりょくするのがめんどうだったので、とちゅうまでうってほかんきのうをつかった。
+- UK :: Мені не хотілося вводити в мінібуфер увесь довгий шлях, тож я набрав його початок і скористався автодоповненням.
+- FOCUS :: ミニバッファ
+
