@@ -137,3 +137,12 @@ r20260714, see `sources/kanji/MANIFEST.json`).
 - Use in repository: Consulted together with JMdict for semantic attestation when authoring
   original Ukrainian draft translations for KANJIDIC2 English source-gap kanji in
   `drafts/kanji/batch-036..042.tsv`; raw Unihan text is not redistributed.
+
+## Shogi glossary (`glossaries/shogi.json`)
+
+The shogi terms were gathered from Japanese Wikipedia's 将棋用語一覧 and the
+Japanese Wiktionary shogi category (both CC BY-SA 4.0, by their contributors:
+https://ja.wikipedia.org/wiki/将棋用語一覧,
+https://ja.wiktionary.org/wiki/カテゴリ:将棋), JMdict's `shogi` field (above),
+and the Japan Dojo club's own glossary. The Ukrainian and English texts are the
+club's own, shared under CC BY-SA 4.0.

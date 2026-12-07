@@ -1,0 +1,61 @@
+# Subject glossaries
+
+`glossaries/` holds the terms of one subject, kept beside the entries rather
+than as entries. There is one so far: `glossaries/shogi.json`, the 1,080 shogi
+terms of the Japan Dojo glossary.
+
+## Why not entries
+
+An entry is one JMdict entry. Of the shogi terms, about half have no JMdict
+entry at all (most castles, tactics, slang and judgement phrases), and most of
+the rest are everyday words (切れる, 大変, 交換) whose shogi meaning is no JMdict
+sense, so there is no sense to hang a Ukrainian gloss on. A glossary term
+therefore carries its own Ukrainian and English text, and only *points* at the
+entry, and at the shogi senses, it belongs to when JMdict has them. A shogi
+word never becomes a second entry.
+
+## The file
+
+```json
+{"ja":"穴熊","kana":"あなぐま","romaji":"anaguma","category":"castles",
+ "uk":"Анаґума…","note":"…","en":"Anaguma…",
+ "jmdict_id":1254550,"senses":["s-1254550-003"]}
+```
+
+| Field | |
+|---|---|
+| `ja` | the headword, unique in the glossary; the term's address on the site (`/shogi/穴熊`) |
+| `kana`, `romaji` | reading, and its romaji as the club writes it |
+| `category` | one of `pieces rules moves openings castles tactics endgame problems judgement game world variants slang` |
+| `uk`, `note` | Ukrainian meaning and an optional longer note |
+| `en` | English meaning, shown as secondary text |
+| `jmdict_id` | the JMdict entry with this spelling and reading, when there is exactly one (or exactly one with a shogi sense) |
+| `senses` | that entry's senses with JMdict's `shogi` field that apply to this spelling and reading |
+
+Links are resolved against JMdict, not against `entries/`: a term may point at
+an entry the dictionary has not authored yet. The site shows the link once the
+entry exists.
+
+## Where it is edited
+
+The editing copy is the main site's
+`japan_dojo_games/apps/main/src/content/shogi/vocabulary.json`. This file is
+generated from it:
+
+```sh
+rake "glossaries:import[../japan_dojo_games/apps/main/src/content/shogi/vocabulary.json]"
+rake glossaries:check
+```
+
+The import resolves the links in one pass over the JMdict archive (a few
+seconds) and writes one term per line. `glossaries:check` (part of `rake` and
+CI) checks the shape, the Ukrainian against the house transliteration (yanagi
+tier 1, when `rake translit:lexicon` has built the lexicon), and every link
+against JMdict.
+
+## On the site
+
+The jibiki backend's content builder reads every glossary into its
+`glossary_terms` table: matching terms are shown above word results, `#shogi`
+lists them all, a word page shows the shogi meaning of a linked entry, and each
+term has a page at `/shogi/<ja>`.
