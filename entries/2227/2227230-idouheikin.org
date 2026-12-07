@@ -1,0 +1,128 @@
+#+TITLE: 移動平均
+#+JMDICT_ID: 2227230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いどうへいきん
+#+ROMAJI: idouheikin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2227230-001
+:PROPERTIES:
+:TEXT: 移動平均
+:END:
+*** Priorities
+- spec1
+** Reading rd-2227230-001
+:PROPERTIES:
+:TEXT: いどうへいきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- spec1
+
+* Sense s-2227230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6b0779cfe97e004dc4b3fba90bf8fadfb41e357a31f219b31e03000e6ad8da4e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- stat
+** English glosses
+- moving average
+** Ukrainian glosses
+*** uk-s-2227230-001-001
+:PROPERTIES:
+:END:
+- text :: ковзне середнє
+** Learner notes
+*** note-s-2227230-001-001
+:PROPERTIES:
+:END:
+- UK :: Його перераховують, зсуваючи вікно спостережень, щоб згладити короткочасні коливання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2227230-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 移動平均を求めます。
+- READING :: いどうへいきんをもとめます。
+- UK :: Обчислимо ковзне середнє.
+- FOCUS :: 移動平均
+*** ex-2227230-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎日の売上を七日間の移動平均で見ています。
+- READING :: まいにちのうりあげをなのかかんのいどうへいきんでみています。
+- UK :: Ми відстежуємо щоденний виторг за семиденним ковзним середнім.
+- FOCUS :: 移動平均
+*** ex-2227230-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 曜日によるばらつきが大きいので、グラフに移動平均を加えて全体の傾向を確かめました。
+- READING :: ようびによるばらつきがおおきいので、ぐらふにいどうへいきんをくわえてぜんたいのけいこうをたしかめました。
+- UK :: Показники сильно коливаються залежно від дня тижня, тому ми додали до графіка ковзне середнє, щоб побачити загальну тенденцію.
+- FOCUS :: 移動平均
+
+* Sense s-2227230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 578ce64b9354dad339adc9eb195007fed61dee11c6a61d69f5742816eda87924
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2227230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gleitendes Mittel
+*** en-s-2227230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bewegliches Mittel
+** Ukrainian glosses
+
+* Sense s-2227230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3ef37f855084c85323e6a14a3602c4cfd5e966cec6c3b21c3a48d654ea3df0c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2227230-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: promedio movible
+** Ukrainian glosses
