@@ -1,0 +1,249 @@
+#+TITLE: ネスト
+#+JMDICT_ID: 1092920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ネスト
+#+ROMAJI: nesuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1092920-001
+:PROPERTIES:
+:TEXT: ネスト
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1092920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33dae868165be6473622583d9ac3cc00f2b247ce459fd501412f73dc04c3f4db
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nest
+- hive
+- rookery
+** Ukrainian glosses
+*** uk-s-1092920-001-001
+:PROPERTIES:
+:END:
+- text :: гніздо; вулик; гніздова колонія
+** Learner notes
+*** note-s-1092920-001-001
+:PROPERTIES:
+:END:
+- UK :: Запозичення часто трапляється в назвах. У звичайному описі пташиного гнізда природніше 巣.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1092920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b458cb2711af0bfe7954111ec46f869c43b945f550facc6744a1be7ba9ed982
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hideout
+- refuge
+- retreat
+** Ukrainian glosses
+*** uk-s-1092920-002-001
+:PROPERTIES:
+:END:
+- text :: схованка; лігво; прихисток
+** Learner notes
+*** note-s-1092920-002-001
+:PROPERTIES:
+:END:
+- UK :: Може мати образний відтінок лігва, зокрема в художніх текстах та іграх.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1092920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e692cad09f1092482d53462d811ca410e19dbf3df9041fef5b751f3375da6cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Fields
+- comp
+** English glosses
+- nesting (software, data structures)
+** Ukrainian glosses
+*** uk-s-1092920-003-001
+:PROPERTIES:
+:END:
+- text :: вкладеність; вкладати
+** Learner notes
+*** note-s-1092920-003-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні типовими є сполуки ネストが深い та ネストする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1092920-003-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ネストが深い。
+- READING :: ねすとがふかい。
+- UK :: Тут багато рівнів вкладеності.
+- FOCUS :: ネスト
+*** ex-1092920-003-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このコードはネストが多くて読みにくい。
+- READING :: このこーどはねすとがおおくてよみにくい。
+- UK :: Цей код важко читати через численні вкладені блоки.
+- FOCUS :: ネスト
+*** ex-1092920-003-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 条件を一つずつ確認して早めに処理を終えるようにしたら、ネストが浅くなって読みやすくなった。
+- READING :: じょうけんをひとつずつかくにんしてはやめにしょりをおえるようにしたら、ねすとがあさくなってよみやすくなった。
+- UK :: Коли я почав перевіряти умови по черзі й завершувати обробку раніше, рівнів вкладеності поменшало й код стало легше читати.
+- FOCUS :: ネスト
+
+* Sense s-1092920-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9f495433c7163f7bd50cedc6aa8f198d53285ec6cc7718601f1ef9bd11feecf9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092920-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verschachteln
+*** en-s-1092920-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nest
+** Ukrainian glosses
+
+* Sense s-1092920-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 449220e8445248da95e86025cf07b23e08b72f4698f13bc62bffca44ace85172
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092920-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zufluchtsort
+** Ukrainian glosses
+
+* Sense s-1092920-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 298f8eb415410992e84cd75472c878e8a83e803b45a23cd371ceffaecf0af662
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092920-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einbettung
+*** en-s-1092920-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verschachtelung
+** Ukrainian glosses
+
+* Sense s-1092920-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 92839595032f0045aa417a6703478462330262f733525a567290f8231049d2b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092920-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: meghitt otthon
+*** en-s-1092920-007-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: meleg otthon
+*** en-s-1092920-007-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tanya
+** Ukrainian glosses
+
+* Sense s-1092920-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 682bf488be378adb7f517f38ba01aaedce8cbd3de528cc9b0e57408dddb9e119
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092920-008-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: näste
+** Ukrainian glosses
