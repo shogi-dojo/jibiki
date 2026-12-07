@@ -1,0 +1,137 @@
+#+TITLE: ロード
+#+JMDICT_ID: 2860924
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロード
+#+ROMAJI: roodo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2860924-001
+:PROPERTIES:
+:TEXT: ロード
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-2860924-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a444d80c627f741d652e8245a7878e517601f7f672effdb221a0ed29ebed5f6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- load
+** Ukrainian glosses
+*** uk-s-2860924-001-001
+:PROPERTIES:
+:END:
+- text :: вантаж; навантаження
+** Learner notes
+*** note-s-2860924-001-001
+:PROPERTIES:
+:END:
+- UK :: У технічних назвах може позначати дію сили або ваги на деталь. Наприклад, ロードセル вимірює силу, прикладену до датчика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2860924-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 01ca3bb38adb117c25e55881f41f9a6060743c2df6251fee7ef948b66cb14e06
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- comp
+** English glosses
+- loading (a program or data into memory)
+** Ukrainian glosses
+*** uk-s-2860924-002-001
+:PROPERTIES:
+:END:
+- text :: завантаження в пам'ять; завантажувати в пам'ять
+** Learner notes
+*** note-s-2860924-002-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється в іграх і програмах. Напис ロード中 означає, що потрібно дочекатися завершення операції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2860924-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: まだロード中だ。
+- READING :: まだろーどちゅうだ。
+- UK :: Ще завантажується.
+- FOCUS :: ロード
+*** ex-2860924-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昨日のデータをロードして、ゲームを再開した。
+- READING :: きのうのでーたをろーどして、げーむをさいかいした。
+- UK :: Я завантажив учорашнє збереження й продовжив гру.
+- FOCUS :: ロード
+*** ex-2860924-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い端末だと画像のロードに時間がかかるので、先に必要なページを開いておいた。
+- READING :: ふるいたんまつだとがぞうのろーどにじかんがかかるので、さきにひつようなぺーじをひらいておいた。
+- UK :: На старому пристрої зображення завантажуються довго, тому я заздалегідь відкрила потрібну сторінку.
+- FOCUS :: ロード
+
+* Sense s-2860924-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1518e2299ee6ddec205993a6f23983b7ae3329c61ae1593193ef8d6855481491
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2860924-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} laden
+** Ukrainian glosses
+
+* Sense s-2860924-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 55c35987952ba59065ffa8eb0aecfaf34d181ff613acb682c53c34ff970ce7e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2860924-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: laden (ein Programm in den Speicher)
+** Ukrainian glosses
