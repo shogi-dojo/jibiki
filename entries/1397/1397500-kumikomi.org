@@ -1,0 +1,165 @@
+#+TITLE: 組み込み
+#+JMDICT_ID: 1397500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くみこみ
+#+ROMAJI: kumikomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1397500-001
+:PROPERTIES:
+:TEXT: 組み込み
+:END:
+*** Priorities
+- news2
+- nf29
+** Written form wf-1397500-002
+:PROPERTIES:
+:TEXT: 組込み
+:END:
+** Written form wf-1397500-003
+:PROPERTIES:
+:TEXT: 組込
+:END:
+** Reading rd-1397500-001
+:PROPERTIES:
+:TEXT: くみこみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf29
+
+* Sense s-1397500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3a040152d596dd419f5ed1760a502fdf2e31e474524b7167dba9070f67e86b4b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- cut-in (printing)
+- insertion
+- inclusion
+** Ukrainian glosses
+*** uk-s-1397500-001-001
+:PROPERTIES:
+:END:
+- text :: вставляння; включення до складу; інтегрування
+** Learner notes
+*** note-s-1397500-001-001
+:PROPERTIES:
+:END:
+- UK :: У верстці може стосуватися розміщення ілюстрації в тексті. У конструкції 〜への組み込み частка へ вказує, до чого додають елемент.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1397500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebc30951cb3f1cd8129fad540abf3236425efc4d574ecd4936b777f00b7b44dd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-f
+** English glosses
+- built-in
+- predefined
+- embedded (e.g. software)
+** Ukrainian glosses
+*** uk-s-1397500-002-001
+:PROPERTIES:
+:END:
+- text :: вбудований; попередньо визначений
+** Learner notes
+*** note-s-1397500-002-001
+:PROPERTIES:
+:END:
+- UK :: У технічній лексиці ставиться перед іменником, як у 組み込みソフトウェア. Часто йдеться про програму, що керує конкретним пристроєм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1397500-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これは組み込み機器です。
+- READING :: これはくみこみききです。
+- UK :: Це пристрій із вбудованою системою.
+- FOCUS :: 組み込み
+*** ex-1397500-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この洗濯機は、組み込みソフトウェアで水の量を調整します。
+- READING :: このせんたくきは、くみこみそふとうぇあでみずのりょうをちょうせいします。
+- UK :: У цій пральній машині кількість води регулює вбудоване програмне забезпечення.
+- FOCUS :: 組み込み
+*** ex-1397500-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 通信が途切れても装置が安全に止まるように、組み込みソフトウェアを改良した。
+- READING :: つうしんがとぎれてもそうちがあんぜんにとまるように、くみこみそふとうぇあをかいりょうした。
+- UK :: Вбудоване програмне забезпечення вдосконалили, щоб пристрій безпечно зупинявся навіть у разі втрати зв'язку.
+- FOCUS :: 組み込み
+
+* Sense s-1397500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 62f782b5b898865bf858b7962a52df19d8b8976e4d26b5ed66abbb89890b4b23
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1397500-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Installation
+** Ukrainian glosses
+
+* Sense s-1397500-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c4499cea722bc9ca02ac8ebcd5d966bb43f38ee44071f1b755e2137b9b490cba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1397500-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: betét
+*** en-s-1397500-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reklámmelléklet
+** Ukrainian glosses
