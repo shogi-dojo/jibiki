@@ -1,0 +1,267 @@
+#+TITLE: デーモン
+#+JMDICT_ID: 1081470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デーモン
+#+ROMAJI: deemon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1081470-001
+:PROPERTIES:
+:TEXT: デーモン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1081470-002
+:PROPERTIES:
+:TEXT: デモン
+:NO_KANJI: false
+:END:
+** Reading rd-1081470-003
+:PROPERTIES:
+:TEXT: ディーモン
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1081470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 412acbb62078a01f0ad8e216221369341616443ea2e4adcbe8f00a4ef86c0f62
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- demon
+** Ukrainian glosses
+*** uk-s-1081470-001-001
+:PROPERTIES:
+:END:
+- text :: демон
+** Learner notes
+*** note-s-1081470-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто вживається у фентезі та іграх як назва надприродної істоти або виду істот.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1081470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 92eb752045820af022e312388f59def6821d6158928929d43b584ac2bdcd30f7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- daemon (in Unix, etc.)
+** Ukrainian glosses
+*** uk-s-1081470-002-001
+:PROPERTIES:
+:END:
+- text :: демон; фоновий службовий процес
+** Learner notes
+*** note-s-1081470-002-001
+:PROPERTIES:
+:END:
+- UK :: У системах на кшталт Unix такий процес зазвичай працює без прямої взаємодії з користувачем. Типове сполучення — デーモンを起動する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1081470-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: デーモンを起動した。
+- READING :: でーもんをきどうした。
+- UK :: Я запустив демон.
+- FOCUS :: デーモン
+*** ex-1081470-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 設定を変えたので、デーモンを再起動した。
+- READING :: せっていをかえたので、でーもんをさいきどうした。
+- UK :: Я змінив налаштування й перезапустив демон.
+- FOCUS :: デーモン
+*** ex-1081470-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: サーバーの再起動後にデーモンが自動で立ち上がるように設定しておいた。
+- READING :: さーばーのさいきどうごにでーもんがじどうでたちあがるようにせっていしておいた。
+- UK :: Я налаштував автоматичний запуск демона після перезавантаження сервера.
+- FOCUS :: デーモン
+
+* Sense s-1081470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 077b69dfc4f71677e90987f9c3394d2df250a1a68d506c05fa9c5bdd2d9130bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1081470-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: demon
+*** en-s-1081470-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boze geest
+*** en-s-1081470-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: duivel
+** Ukrainian glosses
+
+* Sense s-1081470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 408ebf6c2478888ab9e21667375d496929b6f4084cb4b7309515baa9d6316b22
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1081470-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {myth.} demon
+*** en-s-1081470-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: halfgod
+** Ukrainian glosses
+
+* Sense s-1081470-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 748b561de8427c29f09515f80bc5b2095cd9666d4c951020da07edef79a87d0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1081470-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Damon
+** Ukrainian glosses
+
+* Sense s-1081470-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 49a368d370d6203ed6642064a487143992fa42107bf9d4fdc104ef57cd161abd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1081470-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dämon
+*** en-s-1081470-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dämon
+*** en-s-1081470-006-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teufel
+*** en-s-1081470-006-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dämon
+** Ukrainian glosses
+
+* Sense s-1081470-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 0dd62bc71a801060c492c0f47b5b4b4a7bf6d5c8ff2429726aa9936ad8a555c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1081470-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gonosz szellem
+** Ukrainian glosses
+
+* Sense s-1081470-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: e263d85488d1f208cf59c15226253df0bb4ecf878019a19f5d582b24a34c31c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1081470-008-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: демон
+** Ukrainian glosses
