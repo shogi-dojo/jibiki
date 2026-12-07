@@ -237,8 +237,21 @@ namespace :translit do
   end
 end
 
+namespace :glossaries do
+  desc 'Check the subject glossaries (glossaries/*.json): shape, transliteration, JMdict links'
+  task :check do
+    env = File.directory?(TRANSLIT_DATA_DIR) ? { 'YANAGI_DATA_DIR' => TRANSLIT_DATA_DIR } : {}
+    sh env, RUBY, 'scripts/check_glossary.rb'
+  end
+
+  desc 'Rebuild glossaries/shogi.json from the main site: rake "glossaries:import[../japan_dojo_games/apps/main/src/content/shogi/vocabulary.json]"'
+  task :import, %i[vocabulary] do |_task, args|
+    sh RUBY, 'scripts/import_glossary.rb', args.fetch(:vocabulary)
+  end
+end
+
 desc 'Test extractors, validate entries, Org-lint files, and check transliteration'
-task default: [:test, 'entries:validate', 'org:lint', :doctor, 'translit:gold']
+task default: [:test, 'entries:validate', 'org:lint', :doctor, 'translit:gold', 'glossaries:check']
 
 namespace :jmdict do
   desc 'Build the JMdict lookup index for sources/jmdict/JMdict.xml.gz (once per archive; minutes, all cores)'
