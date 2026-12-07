@@ -1,0 +1,131 @@
+#+TITLE: 麻婆
+#+JMDICT_ID: 2871629
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マーボー
+#+ROMAJI: maaboo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2871629-001
+:PROPERTIES:
+:TEXT: 麻婆
+:END:
+*** Priorities
+- spec2
+** Reading rd-2871629-001
+:PROPERTIES:
+:TEXT: マーボー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- spec2
+** Reading rd-2871629-002
+:PROPERTIES:
+:TEXT: マーボ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2871629-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c29f20aedbc644f57859c2da0383512bcffe12ccc42e806adb057c341c2174ee
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Language sources
+**** Language source ls-s-2871629-001-001
+:PROPERTIES:
+:LANG: chi
+:TYPE: full
+:WASEI: false
+:END:
+- text :: mápó
+** English glosses
+- mapo (style of dish)
+- dish featuring minced meat stir-fried and seasoned with chili bean paste (e.g. mabo nasu)
+** Ukrainian glosses
+*** uk-s-2871629-001-001
+:PROPERTIES:
+:END:
+- text :: мапо; страва в стилі мапо
+** Learner notes
+*** note-s-2871629-001-001
+:PROPERTIES:
+:END:
+- UK :: У назві ставиться перед головним інгредієнтом, наприклад 麻婆茄子 для баклажанів. Для смаку характерні гостра бобова паста й обсмажений фарш.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2871629-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 84df8fe24148d5ab80c50d6cb90b28f57b82f7b8ca75f0e4c83768f049c9e714
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 麻婆豆腐
+** English glosses
+- mapo tofu (spicy Sichuan dish of tofu and minced meat)
+- mabo tofu
+** Ukrainian glosses
+*** uk-s-2871629-002-001
+:PROPERTIES:
+:END:
+- text :: тофу мапо
+** Learner notes
+*** note-s-2871629-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 麻婆豆腐, поширене в побуті та в розмовах про меню.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2871629-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日は麻婆にしよう。
+- READING :: きょうはまーぼーにしよう。
+- UK :: Сьогодні приготуємо тофу мапо.
+- FOCUS :: 麻婆
+*** ex-2871629-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ここの麻婆は辛くて、ご飯によく合う。
+- READING :: ここのまーぼーはからくて、ごはんによくあう。
+- UK :: Тофу мапо тут гостре й добре смакує з рисом.
+- FOCUS :: 麻婆
+*** ex-2871629-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 豆腐が余っていたので麻婆を作ったが、子どもも食べられるように辛さは控えめにした。
+- READING :: とうふがあまっていたのでまーぼーをつくったが、こどももたべられるようにからさはひかえめにした。
+- UK :: У мене залишився тофу, тож я приготувала мапо й додала менше гострої приправи, щоб діти теж могли його їсти.
+- FOCUS :: 麻婆
+
