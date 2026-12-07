@@ -1,0 +1,201 @@
+#+TITLE: 最大公約数
+#+JMDICT_ID: 1721190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいだいこうやくすう
+#+ROMAJI: saidaikouyakusuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1721190-001
+:PROPERTIES:
+:TEXT: 最大公約数
+:END:
+*** Priorities
+- news2
+- nf28
+** Reading rd-1721190-001
+:PROPERTIES:
+:TEXT: さいだいこうやくすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf28
+
+* Sense s-1721190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 84de594b98dad16b42c897afe704ba8b3b08cbede23bca1c71c7ee1f0217c444
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- greatest common divisor
+- GCD
+** Ukrainian glosses
+*** uk-s-1721190-001-001
+:PROPERTIES:
+:END:
+- text :: найбільший спільний дільник; НСД
+** Learner notes
+*** note-s-1721190-001-001
+:PROPERTIES:
+:END:
+- UK :: Числа, для яких його шукають, ставлять перед の, наприклад 六と九の最大公約数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1721190-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 六と九の最大公約数は三です。
+- READING :: ろくときゅうのさいだいこうやくすうはさんです。
+- UK :: Найбільший спільний дільник чисел шість і дев'ять дорівнює трьом.
+- FOCUS :: 最大公約数
+*** ex-1721190-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宿題で二つの数の最大公約数を求めた。
+- READING :: しゅくだいでふたつのかずのさいだいこうやくすうをもとめた。
+- UK :: У домашньому завданні я знайшов найбільший спільний дільник двох чисел.
+- FOCUS :: 最大公約数
+*** ex-1721190-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 分子と分母を最大公約数で割ると、これ以上約分できない分数になります。
+- READING :: ぶんしとぶんぼをさいだいこうやくすうでわると、これいじょうやくぶんできないぶんすうになります。
+- UK :: Якщо поділити чисельник і знаменник на їхній найбільший спільний дільник, дістанемо нескоротний дріб.
+- FOCUS :: 最大公約数
+
+* Sense s-1721190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9d896f4a740d8bfd4bb9bfc7c16435b32cdb1e20c35975b1a933b71e899c28d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1721190-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {wisk.} grootste gemene deler
+*** en-s-1721190-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {afk.} g.g.d.
+** Ukrainian glosses
+
+* Sense s-1721190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 565d569800b8fd152bafca43f5b93233243d1dd48b4e86e3eff7ee8c4f99eb14
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1721190-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {fig.} enige raakvlak
+*** en-s-1721190-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: enige punt van overeenkomst
+** Ukrainian glosses
+
+* Sense s-1721190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 35c656a3d0747c1fd662480edd3dd1effa37ddae9c7f1ddc6d4b439e7222bef7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1721190-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: größter gemeinsamer Teiler
+*** en-s-1721190-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: größter gemeinsamer Divisor
+** Ukrainian glosses
+
+* Sense s-1721190-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 0f75579eca0eec8623dc1386721c43f879957304034878d35bb00d7aac2327fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1721190-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: legnagyobb közös osztó
+** Ukrainian glosses
+
+* Sense s-1721190-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 8593b9400023d7dd57da497599a588a9b9137d0a5addd4f3bbf0322972f3202e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1721190-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: наибольший общий делитель
+** Ukrainian glosses
