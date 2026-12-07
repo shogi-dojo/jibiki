@@ -244,9 +244,9 @@ namespace :glossaries do
     sh env, RUBY, 'scripts/check_glossary.rb'
   end
 
-  desc 'Rebuild glossaries/shogi.json from the main site: rake "glossaries:import[../japan_dojo_games/apps/main/src/content/shogi/vocabulary.json]"'
-  task :import, %i[vocabulary] do |_task, args|
-    sh RUBY, 'scripts/import_glossary.rb', args.fetch(:vocabulary)
+  desc 'Rebuild a glossary from its edited copy: rake "glossaries:import[../japan_dojo_games/apps/main/src/content/shogi/vocabulary.json]" (add ",go" or ",mahjong" for the other games)'
+  task :import, %i[vocabulary domain] do |_task, args|
+    sh RUBY, 'scripts/import_glossary.rb', '--domain', args.fetch(:domain, 'shogi'), args.fetch(:vocabulary)
   end
 end
 

@@ -99,9 +99,26 @@ class GlossaryTest < Minitest::Test
   end
 
   def test_structure_reports_the_header
-    problems = Glossary.structure_problems({ 'domain' => 'go', 'license' => 'MIT', 'terms' => {} })
+    problems = Glossary.structure_problems({ 'domain' => 'chess', 'license' => 'MIT', 'terms' => {} })
 
-    assert_equal ['unknown domain "go"', 'license must be CC-BY-SA-4.0', 'terms must be an array'], problems
+    assert_equal ['unknown domain "chess"', 'license must be CC-BY-SA-4.0', 'terms must be an array'], problems
+  end
+
+  def test_structure_checks_categories_against_the_glossarys_domain
+    joseki = term(ja: '定石', kana: 'じょうせき', romaji: 'jōseki', category: 'joseki', uk: 'Джьосекі', en: 'Joseki')
+    go = { 'domain' => 'go', 'license' => 'CC-BY-SA-4.0', 'terms' => [joseki] }
+
+    assert_empty Glossary.structure_problems(go)
+    assert_equal ['term 1 (定石): unknown category "joseki"'], Glossary.structure_problems(glossary(joseki))
+  end
+
+  def test_resolve_links_the_senses_of_the_domains_field
+    atari = entry(1_000_010, written: %w[当たり], readings: %w[あたり], senses: [[], %w[go], %w[mahj]])
+    go = Glossary.resolve(term(ja: '当たり', kana: 'あたり'), [atari], 'go')
+    mahjong = Glossary.resolve(term(ja: '当たり', kana: 'あたり'), [atari], 'mahj')
+
+    assert_equal ['s-1000010-002'], go['senses']
+    assert_equal ['s-1000010-003'], mahjong['senses']
   end
 
   def test_links_are_checked_against_jmdict
