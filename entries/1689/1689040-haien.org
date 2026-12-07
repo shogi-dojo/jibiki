@@ -1,0 +1,207 @@
+#+TITLE: 排煙
+#+JMDICT_ID: 1689040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいえん
+#+ROMAJI: haien
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1689040-001
+:PROPERTIES:
+:TEXT: 排煙
+:END:
+*** Priorities
+- news2
+- nf27
+** Reading rd-1689040-001
+:PROPERTIES:
+:TEXT: はいえん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- news2
+- nf27
+
+* Sense s-1689040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3f7217d697f4c25714e4774c1fcb4c5b9d92f8277ee6334e7029eb689a3182dd
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- smokestack smoke
+- flue gas
+- factory smog
+- exhaust gas
+** Ukrainian glosses
+*** uk-s-1689040-001-001
+:PROPERTIES:
+:END:
+- text :: димові гази; димові викиди
+** Learner notes
+*** note-s-1689040-001-001
+:PROPERTIES:
+:END:
+- UK :: У промислових описах так називають потік із димаря, склад якого вимірюють або контролюють.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1689040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdb43d606d3cbe7692e43d1a26f587a1e3b569f0ebc9e386bc8add0f742b69d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+** English glosses
+- smoke extraction
+- smoke ejection
+- smoke dispersal
+** Ukrainian glosses
+*** uk-s-1689040-002-001
+:PROPERTIES:
+:END:
+- text :: димовидалення; відведення диму; розсіювання диму
+** Learner notes
+*** note-s-1689040-002-001
+:PROPERTIES:
+:END:
+- UK :: У будівлях часто йдеться про обладнання, яке вмикається під час пожежі, щоб шляхи евакуації залишалися прохідними.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1689040-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 排煙が始まった。
+- READING :: はいえんがはじまった。
+- UK :: Почалося відведення диму.
+- FOCUS :: 排煙
+*** ex-1689040-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 点検のため、排煙の設備を動かします。
+- READING :: てんけんのため、はいえんのせつびをうごかします。
+- UK :: Для перевірки ми ввімкнемо систему димовидалення.
+- FOCUS :: 排煙
+*** ex-1689040-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 火災のときに煙が廊下へ広がらないよう、この建物では自動で排煙する仕組みになっている。
+- READING :: かさいのときにけむりがろうかへひろがらないよう、このたてものではじどうではいえんするしくみになっている。
+- UK :: У цій будівлі дим відводиться автоматично, щоб під час пожежі він не поширювався коридором.
+- FOCUS :: 排煙
+
+* Sense s-1689040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bc79b30c9b01ba39d3ae36d0a0ad7e5ffdbc26a82a827fccc1c2e6f43e378ab9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1689040-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rauchen
+*** en-s-1689040-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rauch
+*** en-s-1689040-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rauchgas
+** Ukrainian glosses
+
+* Sense s-1689040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4229509511012db5abb76f7befe548516651fcadd6ef65cca06fee8310d08e9d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1689040-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dohányzás
+*** en-s-1689040-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: füst
+*** en-s-1689040-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ködfelhő
+*** en-s-1689040-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pipázás
+*** en-s-1689040-004-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: porfelhő
+*** en-s-1689040-004-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szívnivaló
+** Ukrainian glosses
