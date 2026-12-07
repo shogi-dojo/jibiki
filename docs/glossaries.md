@@ -48,10 +48,11 @@ rake glossaries:check
 ```
 
 The import resolves the links in one pass over the JMdict archive (a few
-seconds) and writes one term per line. `glossaries:check` (part of `rake` and
-CI) checks the shape, the Ukrainian against the house transliteration (yanagi
+seconds) and writes one term per line. `glossaries:check` (part of `rake`)
+checks the shape, the Ukrainian against the house transliteration (yanagi
 tier 1, when `rake translit:lexicon` has built the lexicon), and every link
-against JMdict.
+against JMdict. CI runs `rake test`, which checks the shape of the committed
+glossaries.
 
 ## On the site
 
