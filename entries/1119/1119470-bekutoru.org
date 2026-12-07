@@ -1,0 +1,261 @@
+#+TITLE: ベクトル
+#+JMDICT_ID: 1119470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベクトル
+#+ROMAJI: bekutoru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1119470-001
+:PROPERTIES:
+:TEXT: ベクトル
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1119470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 82839d6b7272bcd3ff62de9834926ff4c7c7c62cbdb5d05bef88c2d910e50e0f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+- physics
+*** Language sources
+**** Language source ls-s-1119470-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Vektor
+** English glosses
+- vector
+** Ukrainian glosses
+*** uk-s-1119470-001-001
+:PROPERTIES:
+:END:
+- text :: вектор
+** Learner notes
+*** note-s-1119470-001-001
+:PROPERTIES:
+:END:
+- UK :: У шкільних задачах його часто зображають стрілкою. Типові сполуки: ベクトルの大きさ і ベクトルの向き.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1119470-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 二つのベクトルを足す。
+- READING :: ふたつのべくとるをたす。
+- UK :: Додаємо два вектори.
+- FOCUS :: ベクトル
+*** ex-1119470-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 矢印の長さはベクトルの大きさを表す。
+- READING :: やじるしのながさはべくとるのおおきさをあらわす。
+- UK :: Довжина стрілки позначає модуль вектора.
+- FOCUS :: ベクトル
+*** ex-1119470-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 物体に働く二つの力をそれぞれベクトルで表すと、合力の向きが分かりやすくなる。
+- READING :: ぶったいにはたらくふたつのちからをそれぞれべくとるであらわすと、ごうりょくのむきがわかりやすくなる。
+- UK :: Якщо зобразити кожну з двох сил, що діють на тіло, вектором, напрям рівнодійної буде легше визначити.
+- FOCUS :: ベクトル
+
+* Sense s-1119470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8eed43d4baf69ca58befaa78a43d31567014dc4f3b2cb1baf0827d76c549711
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+** English glosses
+- direction (e.g. of one's activities or interests)
+- focus
+** Ukrainian glosses
+*** uk-s-1119470-002-001
+:PROPERTIES:
+:END:
+- text :: напрям; спрямованість
+** Learner notes
+*** note-s-1119470-002-001
+:PROPERTIES:
+:END:
+- UK :: Переносне вживання. Сполука ベクトルが違う вказує, що люди чи групи орієнтуються на різні цілі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1119470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 66a48d67bd391d7f476dadc53c4daa9e92e77dc4a9eb9a73f283a95ecbd62bae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {wisk.} vector
+** Ukrainian glosses
+
+* Sense s-1119470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4f34b259236f92507148c482bc4203fc28eaea7af3ada223e0088d211a3e4423
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vektor
+** Ukrainian glosses
+
+* Sense s-1119470-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ca56ef5dd53fb4464708d8b892ab78677aa0588f2f909fb8bec87c42cea88607
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kurs
+** Ukrainian glosses
+
+* Sense s-1119470-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 8318e1806ab7cfe7aa27cffb64a906e75d7430e415b78f7f35485b5c0259a8e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: betegséghordozó
+*** en-s-1119470-006-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vektor
+*** en-s-1119470-006-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vírushordozó
+** Ukrainian glosses
+
+* Sense s-1119470-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: e6348c5af0c55fd38833543609f59749d6c85c2cee3e9c7bef838ff85d5dc388
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-007-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((нем.) Vector) (мат.) вектор
+*** en-s-1119470-007-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～量} векторная величина
+** Ukrainian glosses
+
+* Sense s-1119470-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: f653c906ba268bbc40637f3494b503bb00ed38c86dd9447f14e41a90ed0febb9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-008-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vector (ger: Vektor)
+** Ukrainian glosses
+
+* Sense s-1119470-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: 0397c84281f40bcff988da9de44297371a955bce839c02c2484d31588db0ca0e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119470-009-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vektor
+** Ukrainian glosses
