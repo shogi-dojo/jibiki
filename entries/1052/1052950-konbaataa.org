@@ -1,0 +1,160 @@
+#+TITLE: コンバーター
+#+JMDICT_ID: 1052950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンバーター
+#+ROMAJI: konbaataa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1052950-001
+:PROPERTIES:
+:TEXT: コンバーター
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1052950-002
+:PROPERTIES:
+:TEXT: コンバータ
+:NO_KANJI: false
+:END:
+
+* Sense s-1052950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 09e1c1439a48f4eda69a146b78d54ba70dc5b175e1a28f244e39cc2aaae6a96e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- converter
+** Ukrainian glosses
+*** uk-s-1052950-001-001
+:PROPERTIES:
+:END:
+- text :: конвертер; перетворювач
+** Learner notes
+*** note-s-1052950-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначає як електронні пристрої для зміни напруги чи сигналу, так і програми для перекодування форматів файлів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1052950-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 電源コンバーターを買う。
+- READING :: でんげんこんばーたーをかう。
+- UK :: Я купую перетворювач живлення.
+- FOCUS :: コンバーター
+*** ex-1052950-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い映像データを読み込むために、無料の動画コンバーターを使った。
+- READING :: ふるいえいぞうでーたをよみこむために、むりょうのどうがこんばーたーをつかった。
+- UK :: Щоб відкрити старі відеодані, я скористався безкоштовним відеоконвертером.
+- FOCUS :: コンバーター
+*** ex-1052950-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 海外の電化製品を自宅で安全に使うには、電圧を変換するコンバーターをあらかじめ用意しておく必要がある。
+- READING :: かいがいのでんかせいひんをじたくであんぜんにつかうには、でんあつをへんかんするこんばーたーをあらかじめよういしておくひつようがある。
+- UK :: Щоб безпечно користуватися закордонною побутовою технікою вдома, потрібно заздалегідь підготувати перетворювач напруги.
+- FOCUS :: コンバーター
+
+* Sense s-1052950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63e9679c67bbdb95d26ce07d595afbf9c9e87df293e49293476ea358baa18d30
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1052950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konverter
+** Ukrainian glosses
+
+* Sense s-1052950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8d02dce0dda2e09523fe28d0ecfa1681e787492d280c70298e73c629198aced3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1052950-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: konverter
+** Ukrainian glosses
+
+* Sense s-1052950-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: efdaea5cad87cc955cf3753eecde81fd8a725cb7b722d5dcff9b75610d718c17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1052950-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: konverter
+*** en-s-1052950-004-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: omvandlare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1052950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1052950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: コンバーター

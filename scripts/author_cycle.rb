@@ -215,13 +215,18 @@ todo = batches.each_with_index.map { |rows, idx| [idx + 1, rows] }
 todo.reject! { |batch, _| state['done'].include?(batch) }
 todo.select! { |batch, _| batch <= options[:batches] } if options[:batches]
 # Commits stay in source order: each batch waits for its own call only.
+# A batch with words still failing is not committed, and neither is any
+# batch after it, but authoring goes on so one rerun can retry every
+# failing word and commit the rest from the saved payloads.
 author_job = ->(job) { author_batch.(*job) }
+failed = {}
 Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do |(batch, rows), failures|
   unless failures.empty?
-    abort "batch #{batch}: #{failures.size} word(s) still failing after retries " \
-          "(#{failures.keys.join(', ')}); see #{work}/failures-#{format('%02d', batch)}.json, " \
-          "fix #{work}/batch-#{format('%02d', batch)}.json by hand or rerun to retry"
+    failed[batch] = failures
+    warn "batch #{batch}: #{failures.size} word(s) still failing after retries " \
+         "(#{failures.keys.join(', ')}); see #{work}/failures-#{format('%02d', batch)}.json"
   end
+  next unless failed.empty?
 
   payload = JSON.parse(File.read(File.join(work, format('batch-%02d.json', batch)), encoding: 'UTF-8'))
   paths = CHECKS.synchronize do
@@ -232,6 +237,13 @@ Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do
   state['done'] << batch
   File.write(state_path, JSON.pretty_generate(state))
   puts "batch #{batch}/#{batches.size}: #{rows.size} words #{options[:commit] ? 'committed' : 'checked'}"
+end
+
+unless failed.empty?
+  words = failed.values.sum(&:size)
+  abort "#{words} word(s) in #{failed.size} batch(es) still failing (#{failed.keys.join(', ')}); " \
+        "batches from #{failed.keys.min} on are authored but not committed. " \
+        "Fix #{work}/batch-NN.json by hand or rerun to retry the failing words and commit the rest."
 end
 
 finished = state['done'].size == batches.size

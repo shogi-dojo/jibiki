@@ -1,0 +1,124 @@
+#+TITLE: スターリングエンジン
+#+JMDICT_ID: 1069440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スターリングエンジン
+#+ROMAJI: sutaaringuenjin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1069440-001
+:PROPERTIES:
+:TEXT: スターリングエンジン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1069440-002
+:PROPERTIES:
+:TEXT: スターリング・エンジン
+:NO_KANJI: false
+:END:
+
+* Sense s-1069440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01f0eb8364fc0e9858393d20b8ec28bde4dec08b543824cf590019877c4de0c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Sterling engine
+** Ukrainian glosses
+*** uk-s-1069440-001-001
+:PROPERTIES:
+:END:
+- text :: двигун Стірлінга
+** Learner notes
+*** note-s-1069440-001-001
+:PROPERTIES:
+:END:
+- UK :: Теплова машина зовнішнього згоряння, що працює завдяки циклічному нагріванню й охолодженню газу; застосовується в техніці та навчальних проєктах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1069440-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 授業でスターリングエンジンを作った。
+- READING :: じゅぎょうですたーりんぐえんじんをつくった。
+- UK :: На уроці ми зробили двигун Стірлінга.
+- FOCUS :: スターリングエンジン
+*** ex-1069440-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この模型のスターリングエンジンは、お湯の熱だけで静かに動き出す。
+- READING :: このもけいのすたーりんぐえんじんは、おゆのねつだけでしずかにうごきだす。
+- UK :: Ця модель двигуна Стірлінга тихо запускається лише від тепла гарячої води.
+- FOCUS :: スターリングエンジン
+*** ex-1069440-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 太陽熱や廃熱など多様な熱源を利用できるため、スターリングエンジンは環境に優しい動力源として研究が進められている。
+- READING :: たいようねつやはいねつなどたようなねつげんをりようできるため、すたーりんぐえんじんはかんきょうにやさしいどうりょくげんとしてけんきゅうがすすめられている。
+- UK :: Оскільки двигун Стірлінга може працювати від різних джерел тепла, як-от сонячна енергія чи відпрацьоване тепло, його досліджують як екологічний рушій.
+- FOCUS :: スターリングエンジン
+
+* Sense s-1069440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1fe5f90d6ae10f0455059a593e020a785f058779ec34486fd664b36e6e4c99b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stirlingmotor
+*** en-s-1069440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heißgasmotor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1069440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1069440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: スターリングエンジン

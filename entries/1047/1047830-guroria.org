@@ -1,0 +1,167 @@
+#+TITLE: グロリア
+#+JMDICT_ID: 1047830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グロリア
+#+ROMAJI: guroria
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1047830-001
+:PROPERTIES:
+:TEXT: グロリア
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1047830-002
+:PROPERTIES:
+:TEXT: グローリア
+:NO_KANJI: false
+:END:
+
+* Sense s-1047830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d264d26cb514d41875a7f5f2616268bd4a1332e94c8a018be2cd5b1d404bda31
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1047830-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Gloria
+** Ukrainian glosses
+*** uk-s-1047830-001-001
+:PROPERTIES:
+:END:
+- text :: «Глорія»; славослів'я
+** Learner notes
+*** note-s-1047830-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається передусім щодо християнського літургійного гімну «Слава во вишніх Богу» та музичних творів на його текст, а також як жіноче ім'я.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1047830-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 合唱団がグロリアを歌う。
+- READING :: がっしょうだんがぐろりあをうたう。
+- UK :: Хор співає «Глорію».
+- FOCUS :: グロリア
+*** ex-1047830-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クリスマスのミサで荘厳なグロリアが響き渡った。
+- READING :: くりすますのみさでそうごんなぐろりあがひびきわたった。
+- UK :: На різдвяній месі пролунала урочиста «Глорія».
+- FOCUS :: グロリア
+*** ex-1047830-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 有名な作曲家たちが手がけたグロリアの楽曲は、宗教音楽の枠を超えてコンサートでもよく演奏される。
+- READING :: ゆうめいなさっきょくかたちがてがけたぐろりあのがっきょくは、しゅうきょうおんがくのわくをこえてこんさーとでもよくえんそうされる。
+- UK :: Музичні твори «Глорія», створені відомими композиторами, виходять за межі духовної музики й часто виконуються на концертах.
+- FOCUS :: グロリア
+
+* Sense s-1047830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 051af9efdb0c852edd02d3a8047c0d75568a65400dea5358f94c9a8d971cadf8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gloria
+*** en-s-1047830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glanz
+** Ukrainian glosses
+
+* Sense s-1047830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bce34fc7fa4a85be3ffb75ebe8399ab176efc19ec7f1fab6c480b53125bdf4a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gloria (Lobgesang im Gottesdienst)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1047830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1047830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: グロリア
+** Accent accent-rd-1047830-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1047830-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: グローリア

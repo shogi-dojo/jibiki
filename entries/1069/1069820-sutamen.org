@@ -1,0 +1,160 @@
+#+TITLE: スタメン
+#+JMDICT_ID: 1069820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スタメン
+#+ROMAJI: sutamen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1069820-001
+:PROPERTIES:
+:TEXT: スタメン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1069820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e55fe099e3cc2f40ce710587de4e05161e3ed30d81cf0edf9720b74493eeb225
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- sports
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- スターティングメンバー
+** English glosses
+- starting lineup
+- player in the starting lineup
+** Ukrainian glosses
+*** uk-s-1069820-001-001
+:PROPERTIES:
+:END:
+- text :: стартовий склад; гравець основи
+** Learner notes
+*** note-s-1069820-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від スターティングメンバー. Позначає як першу шістку чи одинадцятку команди на початку гри, так і окремого спортсмена в ній.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1069820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日の試合でスタメンに入った。
+- READING :: きょうのしあいですためんにはいった。
+- UK :: У сьогоднішньому матчі він увійшов до стартового складу.
+- FOCUS :: スタメン
+*** ex-1069820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: けがから復帰したエースが、ようやく今夜のスタメンに名を連ねた。
+- READING :: けがからふっきしたえーすが、ようやくこんやのすためんになをつらねた。
+- UK :: Ключовий гравець, який відновився після травми, нарешті потрапив до стартового складу на сьогоднішню гру.
+- FOCUS :: スタメン
+*** ex-1069820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 若手の成長が著しいため、監督は次の大会に向けてスタメンを大幅に入れ替える決断を下した。
+- READING :: わかてのせいちょうがいちじるしいため、かんとくはつぎのたいかいにむけてすためんをおおはばにいれかえるけつだんをくだした。
+- UK :: Оскільки молоді гравці помітно зросли в майстерності, тренер вирішив суттєво оновити стартовий склад до наступного турніру.
+- FOCUS :: スタメン
+
+* Sense s-1069820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b4ef2725e296166e1be44b1258fe8bbf6adcd784dec1350ba73bee540fdbd2b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069820-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {sportt.} basisspeler
+*** en-s-1069820-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lid van de basisopstelling
+** Ukrainian glosses
+
+* Sense s-1069820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2f548594b88cdcbeb9f63ed962d1a10e8c2ac2a87374fb129a0fa90c80c69d7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mischgewebe aus Wolle und Hanf
+*** en-s-1069820-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Startaufstellung
+*** en-s-1069820-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sportler einer Mannschaft, der gleich zu Anfang antritt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1069820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1069820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: スタメン

@@ -1,0 +1,164 @@
+#+TITLE: ゲシュタポ
+#+JMDICT_ID: 1048530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲシュタポ
+#+ROMAJI: geshutapo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048530-001
+:PROPERTIES:
+:TEXT: ゲシュタポ
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1048530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f69b18442352a025bb0b093caf7be4a5136b3588b6aafcba3131e3e1754ba0d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Language sources
+**** Language source ls-s-1048530-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Gestapo
+** Ukrainian glosses
+*** uk-s-1048530-001-001
+:PROPERTIES:
+:END:
+- text :: гестапо
+** Learner notes
+*** note-s-1048530-001-001
+:PROPERTIES:
+:END:
+- UK :: Історична назва таємної державної поліції нацистської Німеччини. У переносному значенні іноді вживається щодо жорсткого репресивного контролю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048530-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ゲシュタポを恐れる。
+- READING :: げしゅたぽをおそれる。
+- UK :: Боятися гестапо.
+- FOCUS :: ゲシュタポ
+*** ex-1048530-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 当時の人々はゲシュタポの監視に怯えて暮らしていた。
+- READING :: とうじのひとびとはげしゅたぽのかんしにおびえてくらしていた。
+- UK :: Тодішні мешканці жили в постійному страху перед наглядом гестапо.
+- FOCUS :: ゲシュタポ
+*** ex-1048530-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 歴史の資料館で、戦時中にゲシュタポが行った弾圧の実態について詳しく学んだ。
+- READING :: れきしのしりょうかんで、せんじちゅうにげしゅたぽがおこなっただんあつのじったいについてくわしくまなんだ。
+- UK :: В історичному музеї я докладно дізнався про репресії, які гестапо проводило під час війни.
+- FOCUS :: ゲシュタポ
+
+* Sense s-1048530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ad8caa00eeacd0dfe7a86f51e66862ddc6359a617a58fedc54574a399e0f3df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gestapo
+*** en-s-1048530-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geheime Staatspolizei
+** Ukrainian glosses
+
+* Sense s-1048530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c46bb578dd1371e5e7c8e17b0f8edf3616b2ec734d44be0e3c54366931683227
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048530-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ゲスタポ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: ゲシュタポ
+** Accent accent-rd-1048530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1048530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: ゲシュタポ

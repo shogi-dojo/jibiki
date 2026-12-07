@@ -1,0 +1,181 @@
+#+TITLE: ゲイン
+#+JMDICT_ID: 1048510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲイン
+#+ROMAJI: gein
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048510-001
+:PROPERTIES:
+:TEXT: ゲイン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1048510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a06a40656650b73cd320d4e9d06279e442ffc619fc8bc7137875701ffdadbafc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gain
+** Ukrainian glosses
+*** uk-s-1048510-001-001
+:PROPERTIES:
+:END:
+- text :: підсилення; приріст; вигода
+** Learner notes
+*** note-s-1048510-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін для коефіцієнта підсилення сигналу в електроніці й аудіотехніці. Також уживається у значенні «здобуток» чи «перевага».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048510-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ゲインを上げる。
+- READING :: げいんをあげる。
+- UK :: Збільшую підсилення.
+- FOCUS :: ゲイン
+*** ex-1048510-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マイクのゲインを調整して音割れを防いだ。
+- READING :: まいくのげいんをちょうせいしておとわれをふせいだ。
+- UK :: Я налаштував підсилення мікрофона, щоб уникнути спотворення звуку.
+- FOCUS :: ゲイン
+*** ex-1048510-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 録音環境に合わせてアンプのゲインを細かく設定することで、クリアな音質が得られる。
+- READING :: ろくおんかんきょうにあわせてあんぷのげいんをこまかくせっていすることで、くりあなおんしつがえられる。
+- UK :: Якщо точно налаштувати рівень підсилення підсилювача відповідно до умов запису, можна отримати чисте звучання.
+- FOCUS :: ゲイン
+
+* Sense s-1048510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8bb24744ef66d8450ac0e06767c6f55ba27109790fe9e665a4044060cfd8876a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gewinn
+*** en-s-1048510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Profit
+** Ukrainian glosses
+
+* Sense s-1048510-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 41c79045fd7289bafc0135ac6018937e5a35891bacdefc97384c5390dc0fb683
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048510-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Raumgewinn
+** Ukrainian glosses
+
+* Sense s-1048510-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d27638190ca404dd388758f9ac84fc0758ff5de058656dc4d678db2d11c5b0db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048510-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csapfészek
+*** en-s-1048510-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyarapodás
+** Ukrainian glosses
+
+* Sense s-1048510-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 40d2a9b08d837a2d70056bbce88b5262a74517218702d4167f64dfdceb1dfed6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048510-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vinst
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: ゲイン

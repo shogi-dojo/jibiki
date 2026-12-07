@@ -1,0 +1,181 @@
+#+TITLE: サザンクロス
+#+JMDICT_ID: 1056530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サザンクロス
+#+ROMAJI: sazankurosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056530-001
+:PROPERTIES:
+:TEXT: サザンクロス
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1056530-002
+:PROPERTIES:
+:TEXT: サザン・クロス
+:NO_KANJI: false
+:END:
+
+* Sense s-1056530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 408388481305d62824afd2c1ae5e84027eed77117919713a756688bda6c77ba3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- astron
+*** Cross-references
+- 南十字星・みなみじゅうじせい
+** English glosses
+- Southern Cross (asterism formed with the brightest four stars of the constellation Crux)
+** Ukrainian glosses
+*** uk-s-1056530-001-001
+:PROPERTIES:
+:END:
+- text :: Південний Хрест
+** Learner notes
+*** note-s-1056530-001-001
+:PROPERTIES:
+:END:
+- UK :: Астрономічна назва сузір'я Південної півкулі, синонім до 南十字星. На відміну від японського варіанта, це запозичення частіше трапляється в назвах, піснях і туристичних описах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056530-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 南半球ではサザンクロスが見える。
+- READING :: みなみはんきゅうではさざんくろすがみえる。
+- UK :: У Південній півкулі видно Південний Хрест.
+- FOCUS :: サザンクロス
+*** ex-1056530-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オーストラリアの夜空で、初めてサザンクロスを見つけた。
+- READING :: おーすとらりあのよぞらで、はじめてさざんくろすをみつけた。
+- UK :: На нічному небі Австралії я вперше побачив Південний Хрест.
+- FOCUS :: サザンクロス
+*** ex-1056530-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔の航海士たちは、道に迷わないよう夜空に輝くサザンクロスを目印にして南へ進んだそうだ。
+- READING :: むかしのこうかいしたちは、みちにまよわないようよぞらにかがやくさざんくろすをめじるしにしてみなみへすすんだそうだ。
+- UK :: Кажуть, давні мореплавці пливли на південь, орієнтуючись по яскравому Південному Хресту на нічному небі, щоб не збитися з курсу.
+- FOCUS :: サザンクロス
+
+* Sense s-1056530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ddca520de03a584e1df633a214b41a873ffc3cd7d753c1349b5ead53360da479
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreuz des Südens
+*** en-s-1056530-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Crux
+** Ukrainian glosses
+
+* Sense s-1056530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6a60a634392e028acbc4d8b62dcef8814e7fd7db201861b776d3da26be32012
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056530-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Южный Крест
+** Ukrainian glosses
+
+* Sense s-1056530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 95a85f5f8eb7c607e2d92e2bcb06e49188a41e76e4ed8a6846705ba62061d6e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056530-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Södra korset
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1056530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: サザンクロス
+** Accent accent-rd-1056530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1056530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: サザンクロス

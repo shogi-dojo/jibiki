@@ -1,0 +1,127 @@
+#+TITLE: グランス
+#+JMDICT_ID: 1046820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グランス
+#+ROMAJI: guransu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1046820-001
+:PROPERTIES:
+:TEXT: グランス
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1046820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c097a93c707211f1c611c28afe22a0ee868192501ae73925dc28a0b7ed065dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1046820-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- glans
+** Ukrainian glosses
+*** uk-s-1046820-001-001
+:PROPERTIES:
+:END:
+- text :: головка (статевого члена або клітора)
+** Learner notes
+*** note-s-1046820-001-001
+:PROPERTIES:
+:END:
+- UK :: Анатомічний термін іншомовного походження; у побутовій мові трапляється рідко, зазвичай у медичних текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1046820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: グランスは敏感な部位だ。
+- READING :: ぐらんすはびんかんなぶいだ。
+- UK :: Головка — чутлива частина тіла.
+- FOCUS :: グランス
+*** ex-1046820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医学の授業でグランスの構造について学んだ。
+- READING :: いがくのじゅぎょうでぐらんすのこうぞうについてまなんだ。
+- UK :: На занятті з медицини ми вивчали будову головки.
+- FOCUS :: グランス
+*** ex-1046820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 衛生状態を保つために、グランスを毎日やさしく洗うことが大切だと医師は説明した。
+- READING :: えいせいじょうたいをたもつために、ぐらんすをまいにちやさしくあらうことがたいせつだといしはせつめいした。
+- UK :: Лікар пояснив, що для підтримання гігієни важливо щодня обережно мити головку.
+- FOCUS :: グランス
+
+* Sense s-1046820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a723992043945564b93ef943fe16f2936cc0de87b802f3308b0be46ab742a7c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1046820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glans
+*** en-s-1046820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eichel (vorderes verdicktes Ende des Penis)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1046820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1046820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: グランス

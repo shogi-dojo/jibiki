@@ -1,0 +1,126 @@
+#+TITLE: ゲームセット
+#+JMDICT_ID: 1048440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲームセット
+#+ROMAJI: geemusetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048440-001
+:PROPERTIES:
+:TEXT: ゲームセット
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1048440-002
+:PROPERTIES:
+:TEXT: ゲーム・セット
+:NO_KANJI: false
+:END:
+
+* Sense s-1048440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f3373b80329015d7c5190703b12bdcab6299e8f408bcaf709ef13c388015abb5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1048440-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: game set
+** English glosses
+- game, set and match
+- end of the game
+- end of the match
+** Ukrainian glosses
+*** uk-s-1048440-001-001
+:PROPERTIES:
+:END:
+- text :: завершення матчу; кінець гри
+** Learner notes
+*** note-s-1048440-001-001
+:PROPERTIES:
+:END:
+- UK :: Спортивний вигук судді про закінчення змагання (зокрема в бейсболі чи тенісі). Переносно також означає остаточну поразку чи кінець справи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048440-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これでゲームセットだ。
+- READING :: これでげーむせっとだ。
+- UK :: На цьому гру завершено.
+- FOCUS :: ゲームセット
+*** ex-1048440-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 審判の合図で試合はゲームセットとなった。
+- READING :: しんぱんのあいずでしあいはげーむせっととなった。
+- UK :: За сигналом судді матч завершився.
+- FOCUS :: ゲームセット
+*** ex-1048440-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 激しい雨が降り出したため、大会本部は試合を途中で打ち切り、その時点でゲームセットとした。
+- READING :: はげしいあめがふりだしたため、たいかいほんぶはしあいをとちゅうでうちきり、そのじてんでげーむせっととした。
+- UK :: Оскільки почалася сильна злива, організатори турніру перервали матч і оголосили про завершення гри.
+- FOCUS :: ゲームセット
+
+* Sense s-1048440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 093330a1335e5200af02dcbee5140761d359e9f7710d0e8507e59ad24188b3a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ende des Spieles
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: ゲームセット

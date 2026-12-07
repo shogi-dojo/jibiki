@@ -1,0 +1,336 @@
+#+TITLE: シミュレーション
+#+JMDICT_ID: 1061210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シミュレーション
+#+ROMAJI: shimyureeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1061210-001
+:PROPERTIES:
+:TEXT: シミュレーション
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1061210-002
+:PROPERTIES:
+:TEXT: シュミレーション
+:NO_KANJI: false
+:END:
+*** Information
+- ik
+
+* Sense s-1061210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fd82f84e1a134810f9c880b5f08ef9db5417f25b1a07399b881ab60e29ab3516
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- simulation
+** Ukrainian glosses
+*** uk-s-1061210-001-001
+:PROPERTIES:
+:END:
+- text :: моделювання; симуляція; імітація
+** Learner notes
+*** note-s-1061210-001-001
+:PROPERTIES:
+:END:
+- UK :: Відтворення реального процесу за допомогою моделі чи комп'ютерної програми для перевірки або тренування. Уживається з дієсловом する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1061210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: コンピューターでシミュレーションする。
+- READING :: こんぴゅーたーでしみゅれーしょんする。
+- UK :: Моделювати на комп'ютері.
+- FOCUS :: シミュレーション
+*** ex-1061210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい橋を建てる前に、強風の影響をシミュレーションで調べた。
+- READING :: あたらしいはしをたてるまえに、きょうふうのえいきょうをしみゅれーしょんでしらべた。
+- UK :: Перед будівництвом нового мосту вплив сильного вітру дослідили за допомогою моделювання.
+- FOCUS :: シミュレーション
+*** ex-1061210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 災害時の被害を正確に予測するため、最新のデータを使って複雑なシミュレーションを実施した。
+- READING :: さいがいじのひがいをせいかくによそくするため、さいしんのでーたをつかってふくざつなしみゅれーしょんをじっしした。
+- UK :: Щоб точно спрогнозувати збитки під час стихійного лиха, за найновішими даними провели складне моделювання.
+- FOCUS :: シミュレーション
+
+* Sense s-1061210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f088b7c200f7bb390de7d95e5803fc62f8578cd1aa8fab9e15e6c8d99d72afd2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- sports
+** English glosses
+- simulation (of a foul)
+- diving
+- flopping
+** Ukrainian glosses
+*** uk-s-1061210-002-001
+:PROPERTIES:
+:END:
+- text :: симуляція порушення (у спорті)
+** Learner notes
+*** note-s-1061210-002-001
+:PROPERTIES:
+:END:
+- UK :: Футбольний чи баскетбольний термін, коли гравець удає фол суперника, щоб виманити штрафний або попередження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1061210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 669463d3ad267106a6e8cfdc54abd37b7a408af9c1824485b2bf0057be6c256e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} simulatie
+*** en-s-1061210-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: model
+** Ukrainian glosses
+
+* Sense s-1061210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 52f074698d9d24c4447f7f5ff9eacb3256091e9bfdc82c42346001b52d483589
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Simulation
+** Ukrainian glosses
+
+* Sense s-1061210-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: b6480056062f3ac8f3382916af8fafa28017a9b30bf32f46e4b62e0914e13303
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwalbe
+*** en-s-1061210-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: simuliertes Foul
+*** en-s-1061210-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: simulieren
+** Ukrainian glosses
+
+* Sense s-1061210-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 1c274bda7755c3dc31085caa078805efb5ef98cc585d897b49dc3f7ce8724af8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megjátszás
+*** en-s-1061210-006-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mutatás
+** Ukrainian glosses
+
+* Sense s-1061210-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 370417faf76523183690a09af696d3bc7f098e86d30c2ddcf350a771a756b77a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-007-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) simulation)
+*** en-s-1061210-007-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) симуляция, притворство
+*** en-s-1061210-007-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) моделирующее, имитирующее притворство
+*** en-s-1061210-007-004
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 3) (ав.) тренажёр
+*** en-s-1061210-007-005
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～ゲーム} ((англ.) simulation game) (вчт.) игра-симулятор
+** Ukrainian glosses
+
+* Sense s-1061210-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: c7fcaf29837f5e14daa795e2698b7eafb1d2fa4ca96808e68c809b570b89ea44
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-008-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: simulación (eng: simulation)
+** Ukrainian glosses
+
+* Sense s-1061210-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: 9e5b35e4fbdd78151ae9ff7925225398922852e6fb6dd61ed6fddadd991cbea0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061210-009-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: simulering
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1061210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1061210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: シミュレーション
+** Accent accent-rd-1061210-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1061210-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: シュミレーション

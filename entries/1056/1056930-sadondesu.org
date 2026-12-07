@@ -1,0 +1,160 @@
+#+TITLE: サドンデス
+#+JMDICT_ID: 1056930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サドンデス
+#+ROMAJI: sadondesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056930-001
+:PROPERTIES:
+:TEXT: サドンデス
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+** Reading rd-1056930-002
+:PROPERTIES:
+:TEXT: サドン・デス
+:NO_KANJI: false
+:END:
+
+* Sense s-1056930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33eec3b4cafaf6ddef0d87a7367aea1dc15360141e8693b8170574e5680931ba
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sudden death
+** Ukrainian glosses
+*** uk-s-1056930-001-001
+:PROPERTIES:
+:END:
+- text :: раптова смерть
+** Learner notes
+*** note-s-1056930-001-001
+:PROPERTIES:
+:END:
+- UK :: Буквальне запозичення з англійської, що в медичному чи побутовому контексті трапляється рідко. Зазвичай натомість уживають японське слово 突然死.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1056930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 84003de66d8228caaef06dfa7977885681168b0c279c4dbb31041a538ba214d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- sports
+** English glosses
+- sudden-death (playoff)
+- golden goal playoff
+** Ukrainian glosses
+*** uk-s-1056930-002-001
+:PROPERTIES:
+:END:
+- text :: розіграш до першого гола чи очка; «раптова смерть»
+** Learner notes
+*** note-s-1056930-002-001
+:PROPERTIES:
+:END:
+- UK :: Основне значення в сучасній японській мові: вирішальний етап у спорті чи вікторинах, де все визначає перша результативна дія або перша помилка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056930-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 決勝はサドンデスになった。
+- READING :: けっしょうはさどんですになった。
+- UK :: Фінал вирішувався за правилом «раптової смерті».
+- FOCUS :: サドンデス
+*** ex-1056930-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 同点で試合が終わり、延長戦は緊張感あふれるサドンデスに突入した。
+- READING :: どうてんでしあいがおわり、えんちょうせんはきんちょうかんあふれるさどんですにとつにゅうした。
+- UK :: Матч завершився внічию, тож додатковий час перейшов у напружену гру до першого гола.
+- FOCUS :: サドンデス
+*** ex-1056930-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ゴルフ大会の最終日は二人が首位に並び、三ホールにわたるサドンデスの末に勝者が決まった。
+- READING :: ごるふたいかいのさいしゅうびはふたりがしゅいにならび、さんほーるにわたるさどんですのすえにしょうしゃがきまった。
+- UK :: В останній день гольф-турніру двоє гравців зрівнялися на першому місці, і переможця визначив трилунковий розіграш до першої переваги.
+- FOCUS :: サドンデス
+
+* Sense s-1056930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 09dd9a9516dd829eabef9aae8c80e69cc23b18d892ffb5576ae34d079c1ed1fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sudden Death (Spielentscheid bei unentschiedenem Spielstand durch den ersten Treffer in der Verlängerung)
+** Ukrainian glosses
+
+* Sense s-1056930-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a6cc8b26d628b40c192345324baed363916a7c3082fc1169e0d21eabe10a94d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056930-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: plötzlicher Tod
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1056930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: サドンデス

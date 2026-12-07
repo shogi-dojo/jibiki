@@ -1,0 +1,212 @@
+#+TITLE: コミット
+#+JMDICT_ID: 1050910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コミット
+#+ROMAJI: komitto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-06
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1050910-001
+:PROPERTIES:
+:TEXT: コミット
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai1
+
+* Sense s-1050910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9839669f3c6a648e4ef7a39777355a06653964a9adf2027febfb61f40da7173e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- committing (oneself to)
+- commitment
+- involvement
+- participation
+** Ukrainian glosses
+*** uk-s-1050910-001-001
+:PROPERTIES:
+:END:
+- text :: відданість справі; активна участь; взяття зобов'язань
+** Learner notes
+*** note-s-1050910-001-001
+:PROPERTIES:
+:END:
+- UK :: У діловому та повсякденному мовленні з する означає повну залученість або відповідальність за результат; походить від コミットメント.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1050910-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 私はこの仕事にコミットする。
+- READING :: わたしはこのしごとにこみっとする。
+- UK :: Я беру на себе відповідальність за цю роботу.
+- FOCUS :: コミット
+*** ex-1050910-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: チーム全員が目標達成に強くコミットしている。
+- READING :: ちーむぜんいんがもくひょうたっせいにつよくこみっとしている。
+- UK :: Усі члени команди глибоко віддані досягненню мети.
+- FOCUS :: コミット
+*** ex-1050910-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 表面的な協力だけでなく、長期的な改善に向けて組織全体でコミットしていく必要がある。
+- READING :: ひょうめんてきなきょうりょくだけでなく、ちょうきてきなかいぜんにむけてそしきぜんたいでこみっとしていくひつようがある。
+- UK :: Потрібно не обмежуватися поверхневою співпрацею, а всією організацією серйозно взятися за довгострокові покращення.
+- FOCUS :: コミット
+
+* Sense s-1050910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 78e683d91e8394b0f904f64b1e1d8740fb5341957860c2e9da34eb59f0df3ca7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Fields
+- comp
+** English glosses
+- commit (data management, version control)
+** Ukrainian glosses
+*** uk-s-1050910-002-001
+:PROPERTIES:
+:END:
+- text :: коміт; фіксація змін
+** Learner notes
+*** note-s-1050910-002-001
+:PROPERTIES:
+:END:
+- UK :: ІТ-термін із систем контролю версій (напр. Git); уживається з する для позначення збереження змін у репозиторії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1050910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 08e75e9dbadcc3c445846604162e34cf0b638e453f7edfa414d52b888eb2c0ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1050910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich verpflichten
+** Ukrainian glosses
+
+* Sense s-1050910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2a9dc190ad103a339506e366a56ebc95d427020d49697d4aa6c49f9cb3a3813f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1050910-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich beteiligen
+*** en-s-1050910-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verpflichtung
+*** en-s-1050910-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beteiligung
+** Ukrainian glosses
+
+* Sense s-1050910-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 26484918b03395d8c669c5a5975d2554c49794e5c518792f38351bc2a8715f06
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1050910-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: begå
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1050910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1050910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: コミット
+** Accent accent-rd-1050910-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1050910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-06
+:END:
+- reading :: コミット
