@@ -1,0 +1,152 @@
+#+TITLE: 荷為替
+#+JMDICT_ID: 1195260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にがわせ
+#+ROMAJI: nigawase
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1195260-001
+:PROPERTIES:
+:TEXT: 荷為替
+:END:
+** Reading rd-1195260-001
+:PROPERTIES:
+:TEXT: にがわせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1195260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9d127e7ebd70cf88e8da4b834b8bb3bf1446779065c4f7f6dd42ad2da542d373
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- documentary bill
+- bill of exchange
+** Ukrainian glosses
+*** uk-s-1195260-001-001
+:PROPERTIES:
+:END:
+- text :: документарна тратта; документарний вексель; післяплата
+** Learner notes
+*** note-s-1195260-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін торгівлі та банківської справи; часто вживається у звороті 荷為替を組む (виставити рахунок до оплати через банк або пошту).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1195260-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 荷為替を組む。
+- READING :: にがわせをくむ。
+- UK :: Оформлюємо документарну тратту.
+- FOCUS :: 荷為替
+*** ex-1195260-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この取引では荷為替で代金を決済する。
+- READING :: このとりひきではにがわせでだいきんをけっさいする。
+- UK :: У цій угоді оплату здійснюємо за документарним векселем.
+- FOCUS :: 荷為替
+*** ex-1195260-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 遠方の取引先へ商品を発送する際、安全のため荷為替を組んで代金を回収することにした。
+- READING :: えんぽうのとりひきさきへしょうひんをはっそうするさい、あんぜんのためにがわせをくんでだいきんをかいしゅうすることにした。
+- UK :: Під час відправлення товару віддаленому партнеру задля безпеки вирішили скористатися післяплатою.
+- FOCUS :: 荷為替
+
+* Sense s-1195260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 17a54b73a192214bd24f5b8cc9acdad28515b6615a38a9163f4e344edd00d872
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1195260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dokumententratte
+** Ukrainian glosses
+
+* Sense s-1195260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 966e51a0aeeeda3ba767705429246dc8a94dde28986d6ac28e16dc27d4b5c858
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1195260-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: váltó
+** Ukrainian glosses
+
+* Sense s-1195260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b81afea3c782191018d5d86b94d59428837dc24a66184aabeb14d125a236ec2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1195260-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: наложенный платёж [за груз]
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1195260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1195260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: にがわせ

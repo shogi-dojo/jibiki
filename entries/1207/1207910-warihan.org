@@ -1,0 +1,155 @@
+#+TITLE: 割判
+#+JMDICT_ID: 1207910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わりはん
+#+ROMAJI: warihan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1207910-001
+:PROPERTIES:
+:TEXT: 割判
+:END:
+** Written form wf-1207910-002
+:PROPERTIES:
+:TEXT: 割り判
+:END:
+** Reading rd-1207910-001
+:PROPERTIES:
+:TEXT: わりはん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1207910-002
+:PROPERTIES:
+:TEXT: わりばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1207910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe21f74941586a2fb369f72caffd9b95ef335259640e06d75eed403a4608eeae
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 割り印
+** English glosses
+- seal over the edges of adjacent sheets
+- tally impression
+** Ukrainian glosses
+*** uk-s-1207910-001-001
+:PROPERTIES:
+:END:
+- text :: стиковий відбиток печатки; печатка на стику двох аркушів
+** Learner notes
+*** note-s-1207910-001-001
+:PROPERTIES:
+:END:
+- UK :: Синонім до 割印. Відтиск ставлять поверх межі двох документів або копій, щоб засвідчити їхню справжність і зв'язок між ними.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1207910-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 割判を押す。
+- READING :: わりはんをおす。
+- UK :: Поставити стикову печатку.
+- FOCUS :: 割判
+*** ex-1207910-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 契約書の原本と控えを少しずらして重ね、境目に割判を押した。
+- READING :: けいやくしょのげんぽんとひかえをすこしずらしてかさね、さかいめにわりはんをおした。
+- UK :: Оригінал і копію договору злегка змістили один щодо одного та поставили печатку на їхньому стику.
+- FOCUS :: 割判
+*** ex-1207910-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 改ざんを防ぐため、領収書を切り離す前に必ず台帳との間に割判を施す決まりだった。
+- READING :: かいざんをふせぐため、りょうしゅうしょをきりはなすまえにかならずだいちょうとのあいだにわりはんをほどこすきまりだった。
+- UK :: Щоб унеможливити підробку, перед відриванням квитанції обов'язково ставили стикову печатку між нею та книгою обліку.
+- FOCUS :: 割判
+
+* Sense s-1207910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 61545a4906fdef31dc3e6e0c2884640c9bba2ab2d513c724d2647f09d81dc7bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1207910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geteiltes Siegel
+*** en-s-1207910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Siegel über zwei überlappende Blätter (zur gleichzeitigen Bestätigung)
+** Ukrainian glosses
+
+* Sense s-1207910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7286df2e176f8973c5e338d320015b8b31f743a1a5f784f7fe89bf0b4e5b711b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1207910-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) わりいん
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1207910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1207910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: わりはん

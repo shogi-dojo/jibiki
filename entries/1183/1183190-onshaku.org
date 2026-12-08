@@ -1,0 +1,170 @@
+#+TITLE: 恩借
+#+JMDICT_ID: 1183190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おんしゃく
+#+ROMAJI: onshaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1183190-001
+:PROPERTIES:
+:TEXT: 恩借
+:END:
+** Reading rd-1183190-001
+:PROPERTIES:
+:TEXT: おんしゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1183190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c2bb6254a0bedcec041d9acd68afc6ea10c2f45a3185e466433adbee9199af85
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- loan
+- borrowing
+** Ukrainian glosses
+*** uk-s-1183190-001-001
+:PROPERTIES:
+:END:
+- text :: позика; запозичення
+** Learner notes
+*** note-s-1183190-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово ввічливості для шанобливого звернення до старших за статусом або в офіційних листах. У сучасній мові частіше вживають синонім 拝借.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1183190-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 貴重な書物を恩借した。
+- READING :: きちょうなしょもつをおんしゃくした。
+- UK :: Я з вдячністю позичив цінну книжку.
+- FOCUS :: 恩借
+*** ex-1183190-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先輩から資料の恩借を願い出た。
+- READING :: せんぱいからしりょうのおんしゃくをねがいでた。
+- UK :: Я звернувся до старшого колеги з проханням позичити матеріали.
+- FOCUS :: 恩借
+*** ex-1183190-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 師匠の蔵書を恩借にあずかり、研究を大きく進めることができた。
+- READING :: ししょうのぞうしょをおんしゃくにあずかり、けんきゅうをおおきくすすめることができた。
+- UK :: Завдяки ласкавій позиці книжок із бібліотеки наставника мені вдалося суттєво просунутися в дослідженні.
+- FOCUS :: 恩借
+
+* Sense s-1183190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e78e4434b4feda272d0a854daa21a4e31ad5fb00da63f0d0c495e41d146ef58c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1183190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausleihen
+*** en-s-1183190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Borgen
+** Ukrainian glosses
+
+* Sense s-1183190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a5a6d946257a15ddba82a258c92577ab48412ef806ede9a06d3dbf6dfcdfdaac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1183190-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kölcsön
+*** en-s-1183190-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kölcsönadás
+** Ukrainian glosses
+
+* Sense s-1183190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0bd9ef328c01d537a361c3fbc30a11aebc201c1208a6807f95a62d67579e3d77
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1183190-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн. см.) はいしゃく
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1183190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1183190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: おんしゃく

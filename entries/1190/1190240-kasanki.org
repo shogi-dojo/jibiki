@@ -1,0 +1,177 @@
+#+TITLE: 加算器
+#+JMDICT_ID: 1190240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かさんき
+#+ROMAJI: kasanki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1190240-001
+:PROPERTIES:
+:TEXT: 加算器
+:END:
+** Written form wf-1190240-002
+:PROPERTIES:
+:TEXT: 加算機
+:END:
+** Reading rd-1190240-001
+:PROPERTIES:
+:TEXT: かさんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1190240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2950e310d86d325dd2228327de95318a6d627cdc0b511131e1c0bb60ea5739df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- adder (written)
+- adding machine
+** Ukrainian glosses
+*** uk-s-1190240-001-001
+:PROPERTIES:
+:END:
+- text :: суматор; лічильна машина для додавання
+** Learner notes
+*** note-s-1190240-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін на позначення механічного пристрою або вузла цифрової схеми. Сьогодні частіше стосується логічних елементів процесора.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1190240-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 加算器を作る。
+- READING :: かさんきをつくる。
+- UK :: Зібрати суматор.
+- FOCUS :: 加算器
+*** ex-1190240-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で簡単な加算器の仕組みを学びました。
+- READING :: じゅぎょうでかんたんなかさんきのしくみをまなびました。
+- UK :: На занятті ми вивчили принцип роботи простого суматора.
+- FOCUS :: 加算器
+*** ex-1190240-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 半加算器と全加算器を組み合わせることで、複雑な二進数の計算ができるようになります。
+- READING :: はんかさんきとぜんかさんきをくみあわせることで、ふくざつなにしんすうのけいさんができるようになります。
+- UK :: Поєднуючи напівсуматор і повний суматор, можна виконувати складні обчислення у двійковій системі.
+- FOCUS :: 加算器
+
+* Sense s-1190240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e8cf1051ffa0c17fe42d97dd4e029d8abdf0e24dd4ed1bfc1254b7226846f80
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Addierer
+*** en-s-1190240-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Addierglied
+*** en-s-1190240-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Addierwerk
+*** en-s-1190240-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Adder
+** Ukrainian glosses
+
+* Sense s-1190240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7f861b135c8ac5a835e3f60ec95a3468e605e19fc780c131ae9df6abab9f880e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190240-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összeadást végző
+*** en-s-1190240-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összeadó
+*** en-s-1190240-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: számológép
+** Ukrainian glosses
+
+* Sense s-1190240-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ee5fb1a8004dd04a7344bc85497638caba79ba2b60819c92744ca59c41873c2d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190240-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: арифмометр
+** Ukrainian glosses

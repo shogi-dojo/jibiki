@@ -1,0 +1,184 @@
+#+TITLE: 冊立
+#+JMDICT_ID: 1298560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さくりつ
+#+ROMAJI: sakuritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1298560-001
+:PROPERTIES:
+:TEXT: 冊立
+:END:
+** Reading rd-1298560-001
+:PROPERTIES:
+:TEXT: さくりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1298560-002
+:PROPERTIES:
+:TEXT: さくりゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1298560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d5a978fd5a1e794a4749e2b2ea05cc0f3f9f4e8c8cb95d421ff797b96f19c8c5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- imperial investiture
+- installation
+** Ukrainian glosses
+*** uk-s-1298560-001-001
+:PROPERTIES:
+:END:
+- text :: зведення на престол; проголошення наступником
+** Learner notes
+*** note-s-1298560-001-001
+:PROPERTIES:
+:END:
+- UK :: Урочистий історичний термін, що означає офіційне надання імператорського титулу або статусу кронпринца через едикт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1298560-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 皇太子の冊立が行われた。
+- READING :: こうたいしのさくりつがおこなわれた。
+- UK :: Відбулося проголошення спадкоємця престолу.
+- FOCUS :: 冊立
+*** ex-1298560-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 皇帝は長男を正式に皇太子として冊立した。
+- READING :: こうていはちょうなんをせいしきにこうたいしとしてさくりつした。
+- UK :: Імператор офіційно проголосив старшого сина спадкоємцем престолу.
+- FOCUS :: 冊立
+*** ex-1298560-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 朝廷の重臣たちが集まる中、新しい皇后の冊立に関する儀式が厳かに執り行われた。
+- READING :: ちょうていのじゅうしんたちがあつまるなか、あたらしいこうごうのさくりつにかんするぎしきがおごそかにとりおこなわれた。
+- UK :: У присутності вищих придворних сановників урочисто провели церемонію проголошення нової імператриці.
+- FOCUS :: 冊立
+
+* Sense s-1298560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 732261eb6d8f504c41698424261c488789e48bb232b8693ba257c4515f6abdd6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einsetzen
+*** en-s-1298560-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: installieren
+*** en-s-1298560-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserliche Investitur
+*** en-s-1298560-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einsetzung der Kaiserin oder des Kronprinzen
+** Ukrainian glosses
+
+* Sense s-1298560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bbcc8b195dfc7a15b2994ea91fd7fba508c71378c52153d3d4103f408aa45149
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298560-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～する} (кн.) облекать властью; объявлять (напр. наследным принцем)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1298560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1298560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: さくりつ
+** Accent accent-rd-1298560-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1298560-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: さくりゅう

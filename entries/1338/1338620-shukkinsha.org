@@ -1,0 +1,141 @@
+#+TITLE: 出勤者
+#+JMDICT_ID: 1338620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅっきんしゃ
+#+ROMAJI: shukkinsha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1338620-001
+:PROPERTIES:
+:TEXT: 出勤者
+:END:
+** Reading rd-1338620-001
+:PROPERTIES:
+:TEXT: しゅっきんしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1338620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cdd653c7da4d3e38ef9ee85da1e78d98dad951ed5d573143a3491c1897ad1526
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- workers on the job
+** Ukrainian glosses
+*** uk-s-1338620-001-001
+:PROPERTIES:
+:END:
+- text :: працівник, який вийшов на роботу; присутній на робочому місці співробітник
+** Learner notes
+*** note-s-1338620-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначає саме тих працівників, які фактично з'явилися на зміну або в офіс. Часто вживається в адміністративних звітах та обліку відвідуваності, наприклад 出勤者数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1338620-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今日の出勤者は少ない。
+- READING :: きょうのしゅっきんしゃはすくない。
+- UK :: Сьогодні на роботі мало працівників.
+- FOCUS :: 出勤者
+*** ex-1338620-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 台風の影響で、午前の出勤者がかなり減った。
+- READING :: たいふうのえいきょうで、ごぜんのしゅっきんしゃがかなりへった。
+- UK :: Через тайфун уранці на роботу вийшло значно менше працівників.
+- FOCUS :: 出勤者
+*** ex-1338620-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 在宅勤務が広がって以来、オフィスへの出勤者を確認する新しい仕組みが導入された。
+- READING :: ざいたくきんむがひろがっていらい、おふぃすへのしゅっきんしゃをかくにんするあたらしいしくみがどうにゅうされた。
+- UK :: Відколи поширилася віддалена робота, запровадили нову систему обліку співробітників, які приходять в офіс.
+- FOCUS :: 出勤者
+
+* Sense s-1338620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5dc9ba4c531c299a74c1a2c48283de4203296deedd3ee24819462ce955562308
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1338620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anwesender
+*** en-s-1338620-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zum Dienst Erschienener
+** Ukrainian glosses
+
+* Sense s-1338620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 343406780b37338ca594a12c0fd59f043230d20d6239def2089a97530cfc12a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1338620-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: явившийся на службу, вышедший на работу
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1338620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1338620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: しゅっきんしゃ

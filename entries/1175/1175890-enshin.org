@@ -1,0 +1,152 @@
+#+TITLE: 円心
+#+JMDICT_ID: 1175890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんしん
+#+ROMAJI: enshin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1175890-001
+:PROPERTIES:
+:TEXT: 円心
+:END:
+** Reading rd-1175890-001
+:PROPERTIES:
+:TEXT: えんしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1175890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d70165a4cace230a09e1d68df69a78579ed4affe24e59b33a67eae8da1093436
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- centre of circle
+- center of circle
+** Ukrainian glosses
+*** uk-s-1175890-001-001
+:PROPERTIES:
+:END:
+- text :: центр кола
+** Learner notes
+*** note-s-1175890-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний та креслярський термін, що позначає точку, рівновіддалену від усіх точок кола; у шкільній геометрії частіше кажуть 円の中心.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1175890-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: まず円心に印をつける。
+- READING :: まずえんしんにしるしをつける。
+- UK :: Спочатку постав позначку в центрі кола.
+- FOCUS :: 円心
+*** ex-1175890-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コンパスの針を円心にしっかり固定してから線を引いてください。
+- READING :: こんぱすのはりをえんしんにしっかりこていしてからせんをひいてください。
+- UK :: Надійно зафіксуйте вістря циркуля в центрі кола, а тоді проведіть лінію.
+- FOCUS :: 円心
+*** ex-1175890-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 正確な歯車を設計するためには、すべての部品の円心がずれないように計算する必要がある。
+- READING :: せいかくなはぐるまをせっけいするためには、すべてのぶひんのえんしんがずれないようにけいさんするひつようがある。
+- UK :: Щоб спроєктувати точне зубчасте колесо, потрібно розрахувати все так, аби центри кіл усіх деталей не зміщувалися.
+- FOCUS :: 円心
+
+* Sense s-1175890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7a1f7f055dae777bc7fa739a0e527975dc3968ce04ed2f6395a7a1014ab0276e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreismittelpunkt
+** Ukrainian glosses
+
+* Sense s-1175890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 70c471d65f7548665118f04fdef7c0cf7325918f679481660485c4c7bfbb8499
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175890-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: центр окружности
+** Ukrainian glosses
+
+* Sense s-1175890-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9082844fa59f17f4370f8fc07d1ebb6d66ec2bd4ecb902d11ff28c1c8eb5aa3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175890-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: centro del circulo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1175890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1175890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: えんしん

@@ -1,0 +1,179 @@
+#+TITLE: 空風
+#+JMDICT_ID: 1210140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: からかぜ
+#+ROMAJI: karakaze
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1210140-001
+:PROPERTIES:
+:TEXT: 空風
+:END:
+** Written form wf-1210140-002
+:PROPERTIES:
+:TEXT: から風
+:END:
+** Written form wf-1210140-003
+:PROPERTIES:
+:TEXT: 乾風
+:END:
+*** Information
+- rK
+** Reading rd-1210140-001
+:PROPERTIES:
+:TEXT: からかぜ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1210140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1d6baea209b6fe2dad8dff2880fca283310d134fed2adf197dc1be3f4c18452
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 空っ風
+** English glosses
+- dry wind
+** Ukrainian glosses
+*** uk-s-1210140-001-001
+:PROPERTIES:
+:END:
+- text :: сухий холодний вітер; суховій
+** Learner notes
+*** note-s-1210140-001-001
+:PROPERTIES:
+:END:
+- UK :: Зимовий північний або північно-західний вітер, що приносить сухе повітря після переходу через гори; у розмові частіше кажуть からっ風.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1210140-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 冷たい空風が吹く。
+- READING :: つめたいからかぜがふく。
+- UK :: Дме холодний сухий вітер.
+- FOCUS :: 空風
+*** ex-1210140-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 真冬の朝、乾いた空風が頬に当たって痛いくらいだった。
+- READING :: まふゆのあさ、かわいたからかぜがほほにあたっていたいくらいだった。
+- UK :: Уранці посеред зими сухий вітер так різко бив у щоки, що аж боліло.
+- FOCUS :: 空風
+*** ex-1210140-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 高い山を越えて吹き降りてくる空風は、冬の晴れた日に空気をいっそう乾燥させる。
+- READING :: たかいやまをこえてふきおりてくるからかぜは、ふゆのはれたひにくうきをいっそうかんそうさせる。
+- UK :: Сухий вітер, що переходить через високі гори й спускається в долину, у ясні зимові дні робить повітря ще сухішим.
+- FOCUS :: 空風
+
+* Sense s-1210140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: beff142a119367f475075d2c9d5c0e0b54f9197283a969f4f9eaf319255b80f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1210140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trockener Wind
+** Ukrainian glosses
+
+* Sense s-1210140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 89e940be9be1f9d4f02dddf6cb2336db1eec95dfc97fbee376427c513220314d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1210140-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) からっかぜ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1210140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1210140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: からかぜ
+** Accent accent-rd-1210140-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1210140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: からかぜ
+** Accent accent-rd-1210140-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1210140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: からかぜ

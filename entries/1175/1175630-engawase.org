@@ -1,0 +1,183 @@
+#+TITLE: 円為替
+#+JMDICT_ID: 1175630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんがわせ
+#+ROMAJI: engawase
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1175630-001
+:PROPERTIES:
+:TEXT: 円為替
+:END:
+** Reading rd-1175630-001
+:PROPERTIES:
+:TEXT: えんがわせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1175630-002
+:PROPERTIES:
+:TEXT: えんかわせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1175630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95f56562d9e005151dce9e4f8b75586bf90faba4465ce91daeaf725e209e6c60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- yen exchange
+** Ukrainian glosses
+*** uk-s-1175630-001-001
+:PROPERTIES:
+:END:
+- text :: валютний курс єни; розрахунки в єнах
+** Learner notes
+*** note-s-1175630-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансовий термін, що стосується міжнародних валютних операцій та переказів із японською грошовою одиницею; у новинах частіше вживають 円相場.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1175630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 円為替の動きを確認する。
+- READING :: えんがわせのうごきをかくにんする。
+- UK :: Я перевіряю коливання курсу єни.
+- FOCUS :: 円為替
+*** ex-1175630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 輸出企業にとって、円為替の急激な変動は大きなリスクになる。
+- READING :: ゆしゅつきぎょうにとって、えんがわせのきゅうげきなへんどうはおおきなりすくになる。
+- UK :: Для експортних компаній різкі коливання валютного курсу єни стають серйозним ризиком.
+- FOCUS :: 円為替
+*** ex-1175630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 国際金融市場の動向によって円為替が不安定になり、多くの輸入業者が対応に追われている。
+- READING :: こくさいきんゆうしじょうのどうこうによってえんがわせがふあんていになり、おおくのゆにゅうぎょうしゃがたいおうにおわれている。
+- UK :: Через тенденції на міжнародному фінансовому ринку курс єни став нестабільним, і багато імпортерів змушені терміново реагувати.
+- FOCUS :: 円為替
+
+* Sense s-1175630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7fdb83f4a372503392baab323d718e25eb7fe00216e46610d177a32c8e45cd65
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wechselkurs auf Yen-Basis
+*** en-s-1175630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Yen-Kurs
+** Ukrainian glosses
+
+* Sense s-1175630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4c159749802f7ec6ff87a9df1bc4e3c52dac03dd040c1d557cbe7b49873c3859
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175630-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (фин.) девизы на Японию
+** Ukrainian glosses
+
+* Sense s-1175630-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 63a3f5da5db55049aee53d3e572792599e96e96547d32df2a9b5cf0aecd0da55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175630-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cambio del yen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1175630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1175630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: えんがわせ
+** Accent accent-rd-1175630-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1175630-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: えんかわせ

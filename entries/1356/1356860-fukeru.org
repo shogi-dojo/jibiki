@@ -1,0 +1,134 @@
+#+TITLE: 蒸ける
+#+JMDICT_ID: 1356860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふける
+#+ROMAJI: fukeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1356860-001
+:PROPERTIES:
+:TEXT: 蒸ける
+:END:
+** Reading rd-1356860-001
+:PROPERTIES:
+:TEXT: ふける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1356860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c3bcc64ff6d00a0ab130f2a347a860f20aade77977606bdde353ac355b32e4a1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+** English glosses
+- to become ready to eat (as a result of steaming)
+** Ukrainian glosses
+*** uk-s-1356860-001-001
+:PROPERTIES:
+:END:
+- text :: розпаритися; зваритися на парі; упріти
+** Learner notes
+*** note-s-1356860-001-001
+:PROPERTIES:
+:END:
+- UK :: Неперехідне дієслово (на відміну від перехідного 蒸かす); стосується картоплі, батату чи рису, що вже готові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1356860-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 芋が蒸けた。
+- READING :: いもがふけた。
+- UK :: Картопля зварилася на парі.
+- FOCUS :: 蒸けた
+*** ex-1356860-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: さつまいもがちょうどよく蒸けて、甘い香りが広がっています。
+- READING :: さつまいもがちょうどよくふけて、あまいかおりがひろがっています。
+- UK :: Батат чудово розпарився, і вже шириться солодкий аромат.
+- FOCUS :: 蒸けて
+*** ex-1356860-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 蒸し器の蓋を開けると、中から白い湯気とともに、ほくほくに蒸けた栗が現れた。
+- READING :: むしきのふたをあけると、なかからしろいゆげとともに、ほくほくにふけたくりがあらわれた。
+- UK :: Коли відкрили кришку пароварки, з-поміж білої пари з'явилися розсипчасті варені на парі каштани.
+- FOCUS :: 蒸けた
+
+* Sense s-1356860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a9aaec4c69cd0aeabc81fbca3eeed752b4397499de40721be5b5adff00fb358e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1356860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dämpfen
+** Ukrainian glosses
+
+* Sense s-1356860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2173c8b43f691a622730f6ef54f7abe721dda2d55597ce61b23faaf991cd5d03
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1356860-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: развариться; перетушиться
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1356860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1356860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: ふける

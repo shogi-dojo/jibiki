@@ -1,0 +1,115 @@
+#+TITLE: 原被
+#+JMDICT_ID: 1262290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんぴ
+#+ROMAJI: genpi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1262290-001
+:PROPERTIES:
+:TEXT: 原被
+:END:
+** Reading rd-1262290-001
+:PROPERTIES:
+:TEXT: げんぴ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1262290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b7d5f1964e6b4d2c5299e15d174d172f6cbf746a2f6f9caf12b56b4ff5c3abb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- plaintiff and defendant
+** Ukrainian glosses
+*** uk-s-1262290-001-001
+:PROPERTIES:
+:END:
+- text :: позивач і відповідач
+** Learner notes
+*** note-s-1262290-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичне скорочення від 原告 (позивач) та 被告 (відповідач). Уживається переважно в судових протоколах, протоколах засідань і фахових правничих текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1262290-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 原被が法廷に揃った。
+- READING :: げんぴがほうていにそろった。
+- UK :: Позивач і відповідач з'явилися до суду.
+- FOCUS :: 原被
+*** ex-1262290-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 裁判官は原被双方の主張を丁寧に聞き取った。
+- READING :: さいばんかんはげんぴそうほうのしゅちょうをていねいにききとった。
+- UK :: Суддя уважно вислухав аргументи як позивача, так і відповідача.
+- FOCUS :: 原被
+*** ex-1262290-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長期にわたった訴訟は、最終的に原被の間で和解が成立したことでようやく終結を迎えた。
+- READING :: ちょうきにわたったそしょうは、さいしゅうてきにげんぴのあいだでわかいがせいりつしたことでようやくしゅうけつをむかえた。
+- UK :: Тривалий судовий процес нарешті завершився тим, що позивач і відповідач досягли мирової угоди.
+- FOCUS :: 原被
+
+* Sense s-1262290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 99c50baae1609f6f4fecb7c3a203894d1bec643f3a78a4f084b42cc4a8a9914d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1262290-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((сокр.) 原告 и 被告) истец и ответчик
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1262290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1262290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: げんぴ

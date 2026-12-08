@@ -1,0 +1,356 @@
+#+TITLE: フラグ
+#+JMDICT_ID: 1111260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フラグ
+#+ROMAJI: furagu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1111260-001
+:PROPERTIES:
+:TEXT: フラグ
+:NO_KANJI: false
+:END:
+*** Priorities
+- spec2
+
+* Sense s-1111260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ffa7e7f197ead968a568f9a8414bd9acf82ecc47c3e4359e2df9a75b942c7929
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- flag
+- boolean value
+** Ukrainian glosses
+*** uk-s-1111260-001-001
+:PROPERTIES:
+:END:
+- text :: прапорець; булевий індикатор
+** Learner notes
+*** note-s-1111260-001-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні часто позначає стан або умову. Вираз フラグを立てる зазвичай означає встановити значення істини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1111260-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: フラグを立てた。
+- READING :: ふらぐをたてた。
+- UK :: Я встановив прапорець.
+- FOCUS :: フラグ
+*** ex-1111260-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 保存が終わったら、このフラグを更新する。
+- READING :: ほぞんがおわったら、このふらぐをこうしんする。
+- UK :: Коли збереження завершиться, цей прапорець оновиться.
+- FOCUS :: フラグ
+*** ex-1111260-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 同じ通知を二度送らないように、送信が成功した時点でフラグを立てる。
+- READING :: おなじつうちをにどおくらないように、そうしんがせいこうしたじてんでふらぐをたてる。
+- UK :: Щоб не надіслати те саме сповіщення двічі, ми встановлюємо прапорець одразу після успішного надсилання.
+- FOCUS :: フラグ
+
+* Sense s-1111260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d46342b32694779296dc15b66f250d8b5170e809afaa98b5c62dd358cd7a4cf8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+** English glosses
+- something that foreshadows a future event or outcome (in a film, novel, etc.)
+** Ukrainian glosses
+*** uk-s-1111260-002-001
+:PROPERTIES:
+:END:
+- text :: сюжетний натяк; передвістя
+** Learner notes
+*** note-s-1111260-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово з ігор і фанатських обговорень. Наприклад, 死亡フラグ — репліка чи подія, після якої очікують загибелі персонажа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1111260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2c60afee571406c9457c780afd801c0b99c9d76e5373698869b9d79664aa000d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vlag
+*** en-s-1111260-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} flag
+** Ukrainian glosses
+
+* Sense s-1111260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8e80d256dc67732ff534af1a792d384e4eba4a5f9de36780dd20d58433eae62d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flagg
+*** en-s-1111260-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hulagu
+*** en-s-1111260-004-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hülegü
+** Ukrainian glosses
+
+* Sense s-1111260-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c1e3932c6468422805f658c29d4418731731d763950b412752644e811829fc33
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flagge
+*** en-s-1111260-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fahne
+** Ukrainian glosses
+
+* Sense s-1111260-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 74e9cc0276ee48d69a08f5fa0c5cdfa81c5ba4553a1727f5ae6eedfa9edd04e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flag
+** Ukrainian glosses
+
+* Sense s-1111260-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 0893f92fd851ba7596a5c4ed3e344e13621a7ae956eb855732d54898bc1697fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aranyzab
+*** en-s-1111260-007-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elsárgult levél
+*** en-s-1111260-007-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hiányjelző kartonnyelv
+*** en-s-1111260-007-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hosszúszőrű angol vizsla farka
+*** en-s-1111260-007-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: járdakő
+*** en-s-1111260-007-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: korhadt ág
+*** en-s-1111260-007-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kőkocka
+*** en-s-1111260-007-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kőlap
+*** en-s-1111260-007-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lobogó
+*** en-s-1111260-007-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: másodrendű evezőtoll
+*** en-s-1111260-007-011
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: száraz levél
+*** en-s-1111260-007-012
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: széles levelű gyékény
+*** en-s-1111260-007-013
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tipegőkő
+** Ukrainian glosses
+
+* Sense s-1111260-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 1df1fbff004b0a4043976f12c38565b2e260f8a570812715af44738125428e79
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-008-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bandera (eng: flag)
+** Ukrainian glosses
+
+* Sense s-1111260-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: fd10b32b789e7159ddd84d0e52c4c8014ecd368cabc2862fc737686dca11569e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111260-009-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fana
+** Ukrainian glosses

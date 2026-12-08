@@ -1,0 +1,176 @@
+#+TITLE: 煙毒
+#+JMDICT_ID: 1177310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんどく
+#+ROMAJI: endoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1177310-001
+:PROPERTIES:
+:TEXT: 煙毒
+:END:
+** Reading rd-1177310-001
+:PROPERTIES:
+:TEXT: えんどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1177310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dbd5722d70134b181c2b6f604974a69deff09ab0212d955be3f1f3057883a5bb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- smoke pollution
+** Ukrainian glosses
+*** uk-s-1177310-001-001
+:PROPERTIES:
+:END:
+- text :: забруднення димом; отруєння шкідливим димом
+** Learner notes
+*** note-s-1177310-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначає шкоду для довкілля та здоров'я від заводського диму чи викидів; історично вживалося щодо промислових регіонів, а нині частіше кажуть 大気汚染 або 煙害.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1177310-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 工場の煙毒が問題になった。
+- READING :: こうじょうのえんどくがもんだいになった。
+- UK :: Забруднення димом із заводу стало проблемою.
+- FOCUS :: 煙毒
+*** ex-1177310-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鉱山の周辺では、長年にわたる煙毒によって山林の枯死が広がった。
+- READING :: こうざんのしゅうへんでは、ながねんにわたるえんどくによってさんりんのこしがひろがった。
+- UK :: Навколо копалень через багаторічне забруднення токсичним димом почали масово всихати ліси.
+- FOCUS :: 煙毒
+*** ex-1177310-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 産業が急速に発展した時代には、対策が不十分なまま排出される煙毒が地域住民の健康を脅かしていた。
+- READING :: さんぎょうがきゅうそくにはってんしたじだいには、たいさくがふじゅうぶんなままはいしゅつされるえんどくがちいきじゅうみんのけんこうをおびやかしていた。
+- UK :: В епоху стрімкого розвитку промисловості шкідливий дим, який викидали без належних очисних заходів, загрожував здоров'ю місцевих мешканців.
+- FOCUS :: 煙毒
+
+* Sense s-1177310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3bddc578e9877f7877da0fdca8253ec63ac3f84142460320f781a81cfc54c98c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1177310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rauchverschmutzung
+*** en-s-1177310-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umweltverschmutzung durch Rauch
+** Ukrainian glosses
+
+* Sense s-1177310-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e34bc10db11829643cc4b104f441889078f580b1d6a39543786b43e7265ab44f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1177310-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: загрязнение дымом
+** Ukrainian glosses
+
+* Sense s-1177310-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c91e1fe5ea8428ef8d933075c9905f5833fddf23a7054077c5a293dd858d1bfc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1177310-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: polución
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1177310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1177310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: えんどく
+** Accent accent-rd-1177310-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1177310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: えんどく

@@ -1,0 +1,183 @@
+#+TITLE: ファイアウォール
+#+JMDICT_ID: 1958000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ファイアウォール
+#+ROMAJI: faiawooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-07
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1958000-001
+:PROPERTIES:
+:TEXT: ファイアウォール
+:NO_KANJI: false
+:END:
+*** Priorities
+- spec1
+** Reading rd-1958000-002
+:PROPERTIES:
+:TEXT: ファイヤーウォール
+:NO_KANJI: false
+:END:
+** Reading rd-1958000-003
+:PROPERTIES:
+:TEXT: ファイアーウォール
+:NO_KANJI: false
+:END:
+** Reading rd-1958000-004
+:PROPERTIES:
+:TEXT: ファイヤウォール
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1958000-005
+:PROPERTIES:
+:TEXT: ファイアウオール
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1958000-006
+:PROPERTIES:
+:TEXT: ファイアーウオール
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1958000-007
+:PROPERTIES:
+:TEXT: ファイヤーウオール
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1958000-008
+:PROPERTIES:
+:TEXT: ファイヤウオール
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1958000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 478aceb4768b87c27fc12c1b8227244fa5324125e1eb655733341cf30306ac65
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- firewall
+** Ukrainian glosses
+*** uk-s-1958000-001-001
+:PROPERTIES:
+:END:
+- text :: брандмауер; мережевий екран; файрвол
+** Learner notes
+*** note-s-1958000-001-001
+:PROPERTIES:
+:END:
+- UK :: Фільтрує мережеві з'єднання за заданими правилами. Часто вживається з 設定する або 有効にする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1958000-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ファイアウォールを有効にした。
+- READING :: ふぁいあうぉーるをゆうこうにした。
+- UK :: Я ввімкнув брандмауер.
+- FOCUS :: ファイアウォール
+*** ex-1958000-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ファイアウォールの設定を確認してみて。
+- READING :: ふぁいあうぉーるのせっていをかくにんしてみて。
+- UK :: Спробуй перевірити налаштування брандмауера.
+- FOCUS :: ファイアウォール
+*** ex-1958000-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 社内のサーバーに外部から直接アクセスできないように、ファイアウォールで通信を制限している。
+- READING :: しゃないのさーばーにがいぶからちょくせつあくせすできないように、ふぁいあうぉーるでつうしんをせいげんしている。
+- UK :: Ми обмежуємо мережевий трафік за допомогою брандмауера, щоб ззовні не можна було напряму під'єднатися до внутрішнього сервера.
+- FOCUS :: ファイアウォール
+
+* Sense s-1958000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c99eeb8572d5cbb3aeb3544af192d4e4f7aab98486e9d14bab5f7ae76a853091
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1958000-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} firewall
+** Ukrainian glosses
+
+* Sense s-1958000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 29fb69342cf92184a00f4c516e3d489f7ba8d0a2de5ec9a5ca1c108bbce7cc69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1958000-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Firewall
+*** en-s-1958000-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Firewall (durch Hardware und Software erfolgende Abschirmung lokaler Netze gegenüber Zugriffen überregionaler Netze)
+** Ukrainian glosses
+
+* Sense s-1958000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d3139b327ceb7a1f35b4dd5d3d8db933d803f7649fb403c37280faf60ae8b002
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1958000-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cortafuegos (eng: firewall)
+** Ukrainian glosses

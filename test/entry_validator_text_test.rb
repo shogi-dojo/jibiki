@@ -27,6 +27,13 @@ class EntryValidatorTextTest < Minitest::Test
     assert(errors.any? { |error| error.include?('U+FFFD replacement characters') }, errors.inspect)
   end
 
+  def test_rejects_a_reading_that_does_not_spell_out_its_sentence
+    line = AO.lines.find { |l| l.start_with?('- READING :: ') }
+    errors = EntryValidator.validate_text(AO.sub(line, line.sub('。', 'ではなく。')))
+
+    assert(errors.any? { |error| error.include?('does not spell out the JA sentence') }, errors.inspect)
+  end
+
   def test_run_reports_json_and_fails_the_batch
     io = StringIO.new
     code = EntryValidator.run([File.join(ROOT, 'entries/does-not-exist.org')], io: io, json: true)

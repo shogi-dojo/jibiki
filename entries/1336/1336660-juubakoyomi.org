@@ -1,0 +1,159 @@
+#+TITLE: 重箱読み
+#+JMDICT_ID: 1336660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅうばこよみ
+#+ROMAJI: juubakoyomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1336660-001
+:PROPERTIES:
+:TEXT: 重箱読み
+:END:
+** Written form wf-1336660-002
+:PROPERTIES:
+:TEXT: 重箱読
+:END:
+*** Information
+- io
+** Reading rd-1336660-001
+:PROPERTIES:
+:TEXT: じゅうばこよみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1336660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f5505522a4d961792284b953b7fa479ffc19e222df95ca3ed2f16145000ec006
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 湯桶読み
+** English glosses
+- mixed on-kun kanji reading
+** Ukrainian glosses
+*** uk-s-1336660-001-001
+:PROPERTIES:
+:END:
+- text :: читання «он-кун»; змішане читання ієрогліфів
+** Learner notes
+*** note-s-1336660-001-001
+:PROPERTIES:
+:END:
+- UK :: Перший ієрогліф двоскладового слова читається за китайським зразком (он), а другий — по-японськи (кун), як у слові 重箱. Протилежне явище — 湯桶読み.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1336660-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 「番組」は重箱読みだ。
+- READING :: 「ばんぐみ」はじゅうばこよみだ。
+- UK :: Слово «банґумі» має читання «он-кун».
+- FOCUS :: 重箱読み
+*** ex-1336660-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本語の授業で、重箱読みの例をいくつか覚えた。
+- READING :: にほんごのじゅぎょうで、じゅうばこよみのれいをいくつかおぼえた。
+- UK :: На уроці японської мови я вивчив кілька прикладів читання «он-кун».
+- FOCUS :: 重箱読み
+*** ex-1336660-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 漢字の熟語には例外も多く、同じ言葉でも人によって重箱読みになることがある。
+- READING :: かんじのじゅくごにはれいがいもおおく、おなじことばでもひとによってじゅうばこよみになることがある。
+- UK :: Серед ієрогліфічних слів трапляється чимало винятків, і те саме слово різні люди іноді читають за моделлю «он-кун».
+- FOCUS :: 重箱読み
+
+* Sense s-1336660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0470cc5e46918ce6254e0260a0a23e474806d79736b40ffc528e7c745cbbe1e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1336660-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jūbako-leeswijze {= leeswijze van een kanjipaar waarbij voor het eerste karakter on'yomi (Sino-Japanse leeswijze) en voor het tweede kun'yomi (Japanse leeswijze) geldt}
+** Ukrainian glosses
+
+* Sense s-1336660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c9e632ed835221870e6e44bf984e0c6f42fa874b697e64b70305d3f615c61cc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1336660-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mischung von On- und Kun-Lesungen in einem Kanji-Kompositum wie in jū・bako (zunächst sinojapanische Lesung dann japanische)
+** Ukrainian glosses
+
+* Sense s-1336660-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7cea51cb0c9b834bfab7d17b5c522abcc202ed8f512a9137d35b39b219227c20
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1336660-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чтение по типу дзюбако ((т. е. первого иероглифа, как он, второго, как кун); (ср.) ゆとうよみ)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1336660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1336660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: じゅうばこよみ

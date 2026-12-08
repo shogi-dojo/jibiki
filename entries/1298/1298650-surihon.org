@@ -1,0 +1,178 @@
+#+TITLE: 刷本
+#+JMDICT_ID: 1298650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すりほん
+#+ROMAJI: surihon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1298650-001
+:PROPERTIES:
+:TEXT: 刷本
+:END:
+** Written form wf-1298650-002
+:PROPERTIES:
+:TEXT: 刷り本
+:END:
+** Written form wf-1298650-003
+:PROPERTIES:
+:TEXT: 摺り本
+:END:
+** Reading rd-1298650-001
+:PROPERTIES:
+:TEXT: すりほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1298650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 86a387d0aa297b1e75c75d19b02d8f6399aca353fa0fef875ac27505e0b26105
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- unbound book (damp from the press)
+- printed sheets
+** Ukrainian glosses
+*** uk-s-1298650-001-001
+:PROPERTIES:
+:END:
+- text :: незброшурований відбиток; щойно видрукувані аркуші
+** Learner notes
+*** note-s-1298650-001-001
+:PROPERTIES:
+:END:
+- UK :: Друкарський термін на позначення ще не зшитих і не обрізаних сторінок книжки, які щойно вийшли з-під верстата.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1298650-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 刷本が届いた。
+- READING :: すりほんがとどいた。
+- UK :: Надійшли незброшуровані аркуші.
+- FOCUS :: 刷本
+*** ex-1298650-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 印刷所から運ばれてきた刷本には、まだインクのにおいが残っていた。
+- READING :: いんさつじょからはこばれてきたすりほんには、まだいんくのにおいがのこっていた。
+- UK :: Щойно видрукувані аркуші, привезені з друкарні, ще пахли фарбою.
+- FOCUS :: 刷本
+*** ex-1298650-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 製本工場では、山積みになった刷本を順番にそろえて表紙を付ける作業が進められている。
+- READING :: せいほんこうじょうでは、やまづみになったすりほんをじゅんばんにそろえてひょうしをつけるさぎょうがすすめられている。
+- UK :: У палітурному цеху триває робота: стоси незброшурованих аркушів по черзі складають і прикріплюють обкладинки.
+- FOCUS :: 刷本
+
+* Sense s-1298650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 94ba6e0623afc2328cd8b69bdb499040415084668c801e3ea5ceb090934e84dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedrucktes Buch
+** Ukrainian glosses
+
+* Sense s-1298650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 87e8a6f10ae9d1fcb8312c2761d63e475c39086a5d6cedfb19addb5ac767096d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298650-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedruckte, aber noch nicht gebundene Bücher
+** Ukrainian glosses
+
+* Sense s-1298650-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6af9d6e55333fa255cb37668020b67c038b4675ccf710c0c4426ed621bfc16e7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298650-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: печатная книга
+** Ukrainian glosses
+
+* Sense s-1298650-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 279c25fc1b66fe9b8672f42f16f491bcd3d8b027ed5578d65ef5a7bfaebbd92f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298650-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: libro impreso
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1298650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1298650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: すりほん

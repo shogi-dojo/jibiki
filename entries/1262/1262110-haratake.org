@@ -1,0 +1,125 @@
+#+TITLE: 原茸
+#+JMDICT_ID: 1262110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はらたけ
+#+ROMAJI: haratake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1262110-001
+:PROPERTIES:
+:TEXT: 原茸
+:END:
+** Reading rd-1262110-001
+:PROPERTIES:
+:TEXT: はらたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1262110-002
+:PROPERTIES:
+:TEXT: ハラタケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1262110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 51b831a039399d819e26c925d0419f1e0cd225e7df7d3e27123581e7086ae382
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- field mushroom (Agaricus campestris)
+- meadow mushroom
+** Ukrainian glosses
+*** uk-s-1262110-001-001
+:PROPERTIES:
+:END:
+- text :: печериця звичайна; печериця лучна
+** Learner notes
+*** note-s-1262110-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологічна назва дикорослої лучної печериці; у текстах зазвичай пишеться каною як ハラタケ або はらたけ. Їстівний гриб, близький родич культивованих печериць (マッシュルーム).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1262110-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 草原にハラタケが生えている。
+- READING :: そうげんにはらたけがはえている。
+- UK :: На луках ростуть печериці.
+- FOCUS :: ハラタケ
+*** ex-1262110-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋になると、牧草地でたくさんのハラタケが見つかる。
+- READING :: あきになると、ぼくそうちでたくさんのはらたけがみつかる。
+- UK :: Восени на пасовищах можна знайти багато лучних печериць.
+- FOCUS :: ハラタケ
+*** ex-1262110-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ハラタケは傘の裏が淡い桃色からやがて黒褐色へと変化するのが特徴で、古くから食用として親しまれてきた。
+- READING :: はらたけはかさのうらがあわいももいろからやがてこっかっしょくへとへんかするのがとくちょうで、ふるくからしょくようとしてしたしまれてきた。
+- UK :: Характерною ознакою лучної печериці є те, що пластинки під її шапинкою змінюють колір із ніжно-рожевого на темно-коричневий, і цей гриб здавна цінують як їстівний.
+- FOCUS :: ハラタケ
+
+* Sense s-1262110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6cd93babc7cb398277b9aca41f71c3aadb222d1876d224e75edca6aa9127e1d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1262110-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: шампиньон, Agaricus campestris (L.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1262110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1262110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: はらたけ

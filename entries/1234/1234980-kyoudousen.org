@@ -1,0 +1,133 @@
+#+TITLE: 共同線
+#+JMDICT_ID: 1234980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょうどうせん
+#+ROMAJI: kyoudousen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1234980-001
+:PROPERTIES:
+:TEXT: 共同線
+:END:
+** Reading rd-1234980-001
+:PROPERTIES:
+:TEXT: きょうどうせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1234980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce90a02fe38cdbb282119644586a7376ab84d9db08cb846f105315b2eb4d531a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- party line
+** Ukrainian glosses
+*** uk-s-1234980-001-001
+:PROPERTIES:
+:END:
+- text :: спарена телефонна лінія; спільна лінія зв'язку
+** Learner notes
+*** note-s-1234980-001-001
+:PROPERTIES:
+:END:
+- UK :: Застарілий телекомунікаційний термін, скорочення від 共同加入線. Позначає один канал зв'язку, до якого підключено кількох абонентів одночасно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1234980-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この電話は共同線だ。
+- READING :: このでんわはきょうどうせんだ。
+- UK :: Цей телефон підключений до спареної лінії.
+- FOCUS :: 共同線
+*** ex-1234980-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は共同線を使っていたため、隣人が話している間は電話をかけられなかった。
+- READING :: むかしはきょうどうせんをつかっていたため、りんじんがはなしているあいだはでんわをかけられなかった。
+- UK :: Колись користувалися спареною лінією, тому, поки сусід розмовляв, зателефонувати було неможливо.
+- FOCUS :: 共同線
+*** ex-1234980-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 電話回線がまだ十分でなかった時代には、複数の家庭で一つの共同線を分け合うのが珍しくなかった。
+- READING :: でんわかいせんがまだじゅうぶんでなかったじだいには、ふくすうのかていでひとつのきょうどうせんをわけあうのがめずらしくなかった。
+- UK :: У часи, коли телефонних мереж іще бракувало, для кількох родин було звичною справою ділити одну спарену лінію.
+- FOCUS :: 共同線
+
+* Sense s-1234980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 55818ee21c42f2fcccdf9e7bbe970c4f8baa8356c944100983396000199e3d40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1234980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemeinsame Linie
+** Ukrainian glosses
+
+* Sense s-1234980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3cd93b712edbbfabf94c4b739fe4ba939fdc637829f58f1b24fea437a7991e82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1234980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) きょうどうかにゅうせん
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1234980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1234980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: きょうどうせん

@@ -1,0 +1,145 @@
+#+TITLE: 会意
+#+JMDICT_ID: 1198210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいい
+#+ROMAJI: kaii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1198210-001
+:PROPERTIES:
+:TEXT: 会意
+:END:
+** Reading rd-1198210-001
+:PROPERTIES:
+:TEXT: かいい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1198210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54d7bb9f6bbfa01d48d5ce4b58f868f1c72da40780c5c683aae93e53e43b4bdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- one of the six classes of Chinese characters
+*** Cross-references
+- 六書・1
+** English glosses
+- compound ideograph
+*** en-s-1198210-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: character made up of meaningful parts
+** Ukrainian glosses
+*** uk-s-1198210-001-001
+:PROPERTIES:
+:END:
+- text :: складена ідеограма; ідеографічний ієрогліф
+** Learner notes
+*** note-s-1198210-001-001
+:PROPERTIES:
+:END:
+- UK :: Один із шести традиційних способів творення китайських ієрогліфів (六書), коли новий знак утворюється поєднанням значень двох чи більше складників, як-от 休 («відпочинок») із 人 і 木.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1198210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 漢字の成り立ちの一つに会意がある。
+- READING :: かんじのなりたちのひとつにかいいがある。
+- UK :: Одним зі способів творення ієрогліфів є складена ідеограма.
+- FOCUS :: 会意
+*** ex-1198210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業で会意の仕組みをわかりやすく学んだ。
+- READING :: じゅぎょうでかいいのしくみをわかりやすくまなんだ。
+- UK :: На уроці ми доступно вивчили принцип утворення складених ідеограм.
+- FOCUS :: 会意
+*** ex-1198210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 意味を持つ複数の要素を組み合わせて新しい意味を表す会意は、漢字を覚える際の大きな手がかりになる。
+- READING :: いみをもつふくすうのようそをくみあわせてあたらしいいみをあらわすかいいは、かんじをおぼえるさいのおおきなてがかりになる。
+- UK :: Складені ідеограми, що передають нове значення через поєднання кількох змістових елементів, стають чудовою підказкою під час запам'ятовування ієрогліфів.
+- FOCUS :: 会意
+
+* Sense s-1198210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d63c58a5810c13d489b4d79e4ae22374deea9a7c6823df4057fde8a0bbdac396
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1198210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bildung eines Kanji aus zwei od. mehr Kanji zu einem neuen mit kombinierten Bedeutungen
+** Ukrainian glosses
+
+* Sense s-1198210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b27c7f30993632b45b2eab48facdf7ac03543ff9dfbd04937b369a7ac6eeb4ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1198210-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: соединение двух (нескольких) иероглифов для образования третьего с новым значением (напр. образование из) 山, 上, 下 (иероглифа) 峠(); (ср.) りくしょ【六書】
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1198210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1198210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: かいい

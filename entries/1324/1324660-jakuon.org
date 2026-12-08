@@ -1,0 +1,174 @@
+#+TITLE: 弱音
+#+JMDICT_ID: 1324660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゃくおん
+#+ROMAJI: jakuon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1324660-001
+:PROPERTIES:
+:TEXT: 弱音
+:END:
+** Reading rd-1324660-001
+:PROPERTIES:
+:TEXT: じゃくおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1324660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 30b9eb4a1dd7ea54bf9b7b5e1036c856a4ee9be3eb017383b9381dcaf95a40e3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soft sound
+** Ukrainian glosses
+*** uk-s-1324660-001-001
+:PROPERTIES:
+:END:
+- text :: тихий звук; слабкий тон
+** Learner notes
+*** note-s-1324660-001-001
+:PROPERTIES:
+:END:
+- UK :: Акустичний або музичний термін (на відміну від омографічного よわね — «скарження»). Утворює слово 弱音器 («сурдина, глушник»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1324660-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ピアノの弱音が美しい。
+- READING :: ぴあののじゃくおんがうつくしい。
+- UK :: Тихий звук фортепіано прекрасний.
+- FOCUS :: 弱音
+*** ex-1324660-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: バイオリンの繊細な弱音をホールいっぱいに響かせるのは難しい。
+- READING :: ばいおりんのせんさいなじゃくおんをほーるいっぱいにひびかせるのはむずかしい。
+- UK :: Досягти того, щоб делікатний тихий звук скрипки лунав на всю залу, доволі складно.
+- FOCUS :: 弱音
+*** ex-1324660-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この曲は、激しい強音とささやくような弱音との対比が見事に表現されている。
+- READING :: このきょくは、はげしいきょうおんとささやくようなじゃくおんとのたいひがみごとにひょうげんされている。
+- UK :: У цьому творі майстерно передано контраст між потужним форте й ледь чутним, немов шепіт, тихим звуком.
+- FOCUS :: 弱音
+
+* Sense s-1324660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c1576629cb6ecde9a888c337fd2941e61f4a66f4cf36de21faf82875ff12e47c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dampening (of sound)
+** Ukrainian glosses
+*** uk-s-1324660-002-001
+:PROPERTIES:
+:END:
+- text :: приглушення звуку; послаблення звучання
+** Learner notes
+*** note-s-1324660-002-001
+:PROPERTIES:
+:END:
+- UK :: Спеціальний термін із музики та звукотехніки, що описує зменшення гучності чи пом'якшення тембру інструмента.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1324660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8c74067ff9eee7acb8d9ad89283e890363d320fcb535d550e6614a2e98aad5a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1324660-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zwak geluid
+** Ukrainian glosses
+
+* Sense s-1324660-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: addac1ca33c3cbf42e9bd64d45ed7fedb8bbf680bcf5c1985dd425dc5cf6032f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1324660-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leiser Ton
+** Ukrainian glosses
+
+* Sense s-1324660-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4d4190e4ce65228c80c9540b7198e221adce207e7dce98d163afb8d012acd1aa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1324660-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: слабый тон (звук)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1324660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1324660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: じゃくおん

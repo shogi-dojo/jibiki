@@ -1,0 +1,137 @@
+#+TITLE: 仮名交じり文
+#+JMDICT_ID: 1188120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かなまじりぶん
+#+ROMAJI: kanamajiribun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1188120-001
+:PROPERTIES:
+:TEXT: 仮名交じり文
+:END:
+** Written form wf-1188120-002
+:PROPERTIES:
+:TEXT: かな交じり文
+:END:
+** Reading rd-1188120-001
+:PROPERTIES:
+:TEXT: かなまじりぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1188120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 17e864fa212f4fda54b281915d198b4dc171e0bd1f04c378280b63c11e7ab886
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mixed writing (kanji and kana)
+** Ukrainian glosses
+*** uk-s-1188120-001-001
+:PROPERTIES:
+:END:
+- text :: змішане письмо (канджі та кана)
+** Learner notes
+*** note-s-1188120-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін мовознавства на позначення тексту, де ієрогліфи поєднуються зі складовою абеткою (хіраґаною або катаканою), як у сучасній японській.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1188120-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 日本語は仮名交じり文で書かれる。
+- READING :: にほんごはかなまじりぶんでかかれる。
+- UK :: Японською пишуть змішаним письмом.
+- FOCUS :: 仮名交じり文
+*** ex-1188120-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢文と違って、仮名交じり文のほうが読みやすい。
+- READING :: かんぶんとちがって、かなまじりぶんのほうがよみやすい。
+- UK :: На відміну від камбуну, текст змішаним письмом читати легше.
+- FOCUS :: 仮名交じり文
+*** ex-1188120-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古くから漢字と平仮名を組み合わせた仮名交じり文が広く使われ、豊かな文学作品が生み出されてきた。
+- READING :: ふるくからかんじとひらがなをくみあわせたかなまじりぶんがひろくつかわれ、ゆたかなぶんがくさくひんがうみだされてきた。
+- UK :: Здавна широко використовувалося змішане письмо з канджі та хіраґани, і було створено багату літературну спадщину.
+- FOCUS :: 仮名交じり文
+
+* Sense s-1188120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4b8ca135b40cafd579e59293fa09af9d0c98b1aa9f026a20ab3cfd0e6c9c949
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Text in Mischschreibung aus Kana und Kanji
+** Ukrainian glosses
+
+* Sense s-1188120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f145f881f2dafc53c829f26702a017793be38cc84a94929e7af2dffcf72bd9ec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188120-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) かんじかなまじりぶん
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1188120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1188120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: かなまじりぶん

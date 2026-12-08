@@ -6,6 +6,7 @@ require 'fileutils'
 require 'tmpdir'
 require_relative 'dictionary_sources/jmdict_index'
 require_relative 'org_entry'
+require_relative 'reading_alignment'
 require_relative 'romaji'
 require_relative 'generated/unicode_scripts'
 
@@ -202,6 +203,13 @@ module EntryValidator
         reading_without_ruby = reading_val.gsub(/\[.*?\]/, '')
         if UnicodeScripts::HAN.match?(reading_without_ruby)
           errors << "Line #{line_num} READING contains kanji: #{reading_val}"
+        end
+
+        # An example's READING sits on the line after its JA sentence.
+        previous = idx.positive? ? lines[idx - 1] : ''
+        if previous.start_with?('- JA :: ') && !ReadingAlignment.matches?(previous[8..], reading_val)
+          errors << "Line #{line_num} READING does not spell out the JA sentence above it " \
+                    "(missing, extra or changed kana): #{reading_val}"
         end
       end
 
