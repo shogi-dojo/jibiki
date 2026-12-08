@@ -363,6 +363,7 @@ See [`docs/export-formats.md`](docs/export-formats.md) for full schema documenta
 
 - `PROGRESS.md` — merge-oriented inventory and editorial maturity ledger
 - `entries/` — canonical authored Org dictionary entries
+- `glossaries/` — subject glossaries (the shogi terms), linked to entries; see `docs/glossaries.md`
 - `lib/dictionary_sources/` — reusable source readers and parsers
 - `scripts/` — command-line extraction and validation tools
 - `tools/jb/` — the `jb` loop CLI (Spinel-compilable; see `tools/jb/DEVELOPING.md`)
@@ -380,7 +381,7 @@ Two licences apply; see `LICENSE` for the full terms and `NOTICE` for
 third-party attribution and provenance.
 
 - **Code** (`scripts/`, `lib/`, `Rakefile`, `test/`) — MIT.
-- **Dictionary content** (`entries/`, `docs/`) — CC BY-SA 4.0.
+- **Dictionary content** (`entries/`, `glossaries/`, `docs/`) — CC BY-SA 4.0.
 
 Entries are derived from JMdict, which is CC BY-SA 4.0, so ShareAlike applies
 to the dictionary content: redistributions and adaptations must stay under
@@ -395,6 +396,15 @@ Upstream sources in `sources/` are third-party works, are excluded from this
 repository, and are not licensed here. Warodai in particular is CC BY-NC-ND
 3.0: no Warodai text is present in this repository, and its content must not
 be copied, translated, or published as part of this project.
+
+## Subject glossaries
+
+`glossaries/` holds the Japan Dojo glossaries of the club's games: 1,080 shogi
+terms (`shogi.json`), 430 go terms (`go.json`) and 489 riichi mahjong terms
+(`mahjong.json`), each linked to its JMdict entry and the senses of its subject
+where JMdict has them. They are generated from the copies the apps edit with
+`rake glossaries:import[...]` and checked by `rake glossaries:check`; see
+[docs/glossaries.md](docs/glossaries.md).
 
 ## Kanji records
 
