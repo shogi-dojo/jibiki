@@ -19,6 +19,7 @@ module ReadingAlignment
 
   IGNORED = /[\p{P}\p{S}\s]/
   RUBY = /\[[^\]]*\]/
+  LATIN = /[A-Za-zＡ-Ｚａ-ｚ]/
   LONG_MARK = 'ー'
   # Kana that must appear verbatim: ぁ (U+3041) .. ゔ (U+3094). ゕ and ゖ come
   # from the counters ヵ and ヶ (三ヶ月 さんかげつ), so they are read like kanji.
@@ -36,6 +37,10 @@ module ReadingAlignment
     target = normalize(reading.to_s.gsub(RUBY, '')).chars
     kinds, values = tokens(normalize(sentence.to_s))
     return true if kinds.empty? || target.empty?
+    # A kanji slot has room for a stray English word (はっぴょう with
+    # "happy" in front still fits 発表), so Latin letters in a reading need
+    # Latin letters in the sentence.
+    return false if LATIN.match?(reading.to_s) && !LATIN.match?(sentence.to_s)
 
     reach = Array.new(target.length + 1, false)
     reach[0] = true

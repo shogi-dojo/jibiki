@@ -57,6 +57,13 @@ class ReadingAlignmentTest < Minitest::Test
     refute ReadingAlignment.matches?('葉を摘む。', 'はをかなりたくさんのはっぱつむ。')
   end
 
+  # Sets 446-465 and an older entry: English words the slack let through.
+  def test_rejects_latin_letters_the_sentence_does_not_have
+    refute ReadingAlignment.matches?('学会で発表した研究。', 'がっかいでhappyはっぴょうしたけんきゅう。')
+    refute ReadingAlignment.matches?('頭の真上に位置し、', 'あたまのまうえにいlobsterちし、')
+    assert ReadingAlignment.matches?('IT企業に応募した。', 'ITきぎょうにおうぼした。')
+  end
+
   def test_skips_empty_text
     assert ReadingAlignment.matches?('', 'よみ')
     assert ReadingAlignment.matches?('文', '')
