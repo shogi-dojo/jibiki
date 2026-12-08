@@ -1,0 +1,80 @@
+#+TITLE: アレイ
+#+JMDICT_ID: 1019690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アレイ
+#+ROMAJI: arei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1019690-001
+:PROPERTIES:
+:TEXT: アレイ
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai2
+** Reading rd-1019690-002
+:PROPERTIES:
+:TEXT: アレー
+:NO_KANJI: false
+:END:
+
+* Sense s-1019690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d3309101a0bc1e4e924ecf6c9168b139fab0ec979923a4e77014e1c8858df4a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- array
+** Ukrainian glosses
+*** uk-s-1019690-001-001
+:PROPERTIES:
+:END:
+- text :: масив; решітка; лінійка
+** Learner notes
+*** note-s-1019690-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно технічний термін: позначає впорядкований набір елементів у програмуванні або систему датчиків чи антен.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1019690-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: アレイを作る。
+- READING :: あれいをつくる。
+- UK :: Створюємо масив.
+- FOCUS :: アレイ
+*** ex-1019690-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: データをアレイに格納する。
+- READING :: でーたをあれいにかくのうする。
+- UK :: Зберігаємо дані в масиві.
+- FOCUS :: アレイ
+*** ex-1019690-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 天文学では、複数の電波望遠鏡を並べたアレイを使って遠くの銀河を観測する。
+- READING :: てんもんがくでは、ふくすうのでんぱぼうえんきょうをならべたあれいをつかってとおくのぎんがをかんそくする。
+- UK :: В астрономії далекі галактики спостерігають за допомогою решітки з кількох радіотелескопів.
+- FOCUS :: アレイ
+
