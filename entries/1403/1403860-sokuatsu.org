@@ -1,0 +1,141 @@
+#+TITLE: 側圧
+#+JMDICT_ID: 1403860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そくあつ
+#+ROMAJI: sokuatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1403860-001
+:PROPERTIES:
+:TEXT: 側圧
+:END:
+** Reading rd-1403860-001
+:PROPERTIES:
+:TEXT: そくあつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1403860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3ec02511ce3f40b8d96ffcc9a97bd66f45bf94ac789fe7b8c46b6183b894da93
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lateral pressure
+** Ukrainian glosses
+*** uk-s-1403860-001-001
+:PROPERTIES:
+:END:
+- text :: бічний тиск
+** Learner notes
+*** note-s-1403860-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний і науковий термін, уживаний у будівництві, геології та механіці для опису навантаження на бічні стінки конструкцій чи ґрунту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1403860-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 土の側圧を測る。
+- READING :: つちのそくあつをはかる。
+- UK :: Вимірюють бічний тиск ґрунту.
+- FOCUS :: 側圧
+*** ex-1403860-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 強い側圧に耐えられる壁を設計した。
+- READING :: つよいそくあつにたえられるかべをせっけいした。
+- UK :: Спроєктували стіну, здатну витримати сильний бічний тиск.
+- FOCUS :: 側圧
+*** ex-1403860-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 地下室を掘る際には、周囲の地盤からかかる側圧をしっかり計算しなければならない。
+- READING :: ちかしつをほるさいには、しゅういのじばんからかかるそくあつをしっかりけいさんしなければならない。
+- UK :: Коли копають підвал, потрібно ретельно розрахувати бічний тиск від навколишнього ґрунту.
+- FOCUS :: 側圧
+
+* Sense s-1403860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc7bbc9f70271d04116a1be9ed94d999982c4bb384cb49c7f2b55383705ef154
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1403860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: seitlicher Druck
+*** en-s-1403860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Druck von der Seite
+** Ukrainian glosses
+
+* Sense s-1403860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 555f0c46b6ce855a3729071dd0d50d8eaa509dd1cc9c1d21b714772e1f71e3cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1403860-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (тех.) боковое давление
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1403860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1403860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: そくあつ

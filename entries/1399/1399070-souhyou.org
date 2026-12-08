@@ -1,0 +1,137 @@
+#+TITLE: 叢氷
+#+JMDICT_ID: 1399070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうひょう
+#+ROMAJI: souhyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1399070-001
+:PROPERTIES:
+:TEXT: 叢氷
+:END:
+** Written form wf-1399070-002
+:PROPERTIES:
+:TEXT: そう氷
+:END:
+** Reading rd-1399070-001
+:PROPERTIES:
+:TEXT: そうひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1399070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f13a6e0680d6971f1c7970a6ae3170f9a8ebf85a6cd8da85dd88bca6b91687d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pack ice
+** Ukrainian glosses
+*** uk-s-1399070-001-001
+:PROPERTIES:
+:END:
+- text :: паковий лід
+** Learner notes
+*** note-s-1399070-001-001
+:PROPERTIES:
+:END:
+- UK :: Географічний термін для суцільного скупчення морської криги, що дрейфує. Переважно трапляється в наукових текстах і морських зведеннях про полярні широти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1399070-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 叢氷が広がる。
+- READING :: そうひょうがひろがる。
+- UK :: Простягається паковий лід.
+- FOCUS :: 叢氷
+*** ex-1399070-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の海では叢氷に注意が必要だ。
+- READING :: ふゆのうみではそうひょうにちゅういがひつようだ。
+- UK :: У зимовому морі потрібно остерігатися пакового льоду.
+- FOCUS :: 叢氷
+*** ex-1399070-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 強い風に押された叢氷が海岸近くまで迫り、船の航行を妨げた。
+- READING :: つよいかぜにおされたそうひょうがかいがんちかくまでせまり、ふねのこうこうをさまたげた。
+- UK :: Пригнаний сильним вітром паковий лід підійшов близько до берега й завадив руху суден.
+- FOCUS :: 叢氷
+
+* Sense s-1399070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ca49e636f0c2e54bc76ed0687aff178f6dc3c27865debfe052e416f0b6f3b6f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1399070-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: паковый лёд, пак; масса плавучего льда
+** Ukrainian glosses
+
+* Sense s-1399070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d664280300c4d6f504eb698ca214a7181c23e5e3a27eceaaddcf6239574199f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1399070-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kylklamp
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1399070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1399070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: そうひょう

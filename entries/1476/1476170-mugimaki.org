@@ -1,0 +1,158 @@
+#+TITLE: 麦蒔
+#+JMDICT_ID: 1476170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むぎまき
+#+ROMAJI: mugimaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1476170-001
+:PROPERTIES:
+:TEXT: 麦蒔
+:END:
+** Reading rd-1476170-001
+:PROPERTIES:
+:TEXT: むぎまき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1476170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 39e4a04b9fe7c638da9f2f3065fec9517810aecf11cc9483cf9b23658874ab24
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- wheat planting
+** Ukrainian glosses
+*** uk-s-1476170-001-001
+:PROPERTIES:
+:END:
+- text :: сівба пшениці; озимий сів зернових
+** Learner notes
+*** note-s-1476170-001-001
+:PROPERTIES:
+:END:
+- UK :: Сільськогосподарське слово для осіннього засівання полів пшеницею чи ячменем. У японському календарі асоціюється з пізньою осінню; також пишеться як 麦蒔き.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1476170-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 秋になると麦蒔が始まる。
+- READING :: あきになるとむぎまきがはじまる。
+- UK :: Восени починається сівба пшениці.
+- FOCUS :: 麦蒔
+*** ex-1476170-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 農家の人たちが朝から畑で麦蒔をしている。
+- READING :: のうかのひとたちがあさからはたけでむぎまきをしている。
+- UK :: Селяни зранку сіють пшеницю на полі.
+- FOCUS :: 麦蒔
+*** ex-1476170-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 稲刈りを終えたばかりの田んぼを耕し、村の人々は冬の前に麦蒔を済ませようと急いだ。
+- READING :: いねかりをおえたばかりのたんぼをたがやし、むらのひとびとはふゆのまえにむぎまきをすませようといそいだ。
+- UK :: Зоравши рисові поля одразу після жнив, жителі села поспішали завершити сівбу пшениці до настання зими.
+- FOCUS :: 麦蒔
+
+* Sense s-1476170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0862ccb1ed86446ee9758dffab3c5694d0bd8e0d6e19ceed192b7db0b5fa4f7f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1476170-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (орнит.) таёжная мухоловка, мухоловка мугимаки, Muscicapa mugimaki (Temminck.)
+*** en-s-1476170-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: [по]сев пшеницы (ячменя, зерновых)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1476170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1476170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: むぎまき
+** Accent accent-rd-1476170-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1476170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: むぎまき
+** Accent accent-rd-1476170-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1476170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: むぎまき

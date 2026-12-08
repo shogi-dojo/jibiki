@@ -1,0 +1,142 @@
+#+TITLE: 内患
+#+JMDICT_ID: 1457980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ないかん
+#+ROMAJI: naikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1457980-001
+:PROPERTIES:
+:TEXT: 内患
+:END:
+** Reading rd-1457980-001
+:PROPERTIES:
+:TEXT: ないかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1457980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f3c3e39ca8a9cf66aefdc85df704fe70b1171a46c10689cd4aef45b35698b289
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- internal trouble
+- domestic trouble
+** Ukrainian glosses
+*** uk-s-1457980-001-001
+:PROPERTIES:
+:END:
+- text :: внутрішня загроза; внутрішній розбрат
+** Learner notes
+*** note-s-1457980-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, що позначає політичну нестабільність, заколоти чи кризи всередині держави або родини. Часто вживається в парі з 外憂 (зовнішня небезпека) у вислові 内憂外患.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1457980-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 国は深刻な内患を抱えている。
+- READING :: くにはしんこくなないかんをかかえている。
+- UK :: Країна потерпає від глибокого внутрішнього розбрату.
+- FOCUS :: 内患
+*** ex-1457980-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 外からの敵を退けても、国内の内患が収まらなければ平和は訪れない。
+- READING :: そとからのてきをしりぞけても、こくないのないかんがおさまらなければへいわはおとずれない。
+- UK :: Навіть якщо відбити зовнішнього ворога, мир не настане, доки не вщухне внутрішній розбрат.
+- FOCUS :: 内患
+*** ex-1457980-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長引く財政難と相次ぐ内患により、当時の政権は次第に求心力を失っていった。
+- READING :: ながびくざいせいなんとあいつぐないかんにより、とうじのせいけんはしだいにきゅうしんりょくをうしなっていった。
+- UK :: Через затяжну фінансову скруту й безперервні внутрішні заворушення тодішня влада поступово втрачала підтримку.
+- FOCUS :: 内患
+
+* Sense s-1457980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 90e8422f19452c9dddab6db59cd5e8ef1846ef963b09fb82d13602755fc70c85
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1457980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: innere Schwierigkeiten
+*** en-s-1457980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: interne Probleme (in einem Land, einer Organisation etc.)
+** Ukrainian glosses
+
+* Sense s-1457980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7fc4fa5e33b5c4b48129e88ec12e7a81fde39c9291df9c008681ecec23274f52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1457980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) ないゆう
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1457980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1457980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: ないかん

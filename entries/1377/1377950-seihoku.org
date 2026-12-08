@@ -1,0 +1,141 @@
+#+TITLE: 正北
+#+JMDICT_ID: 1377950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいほく
+#+ROMAJI: seihoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1377950-001
+:PROPERTIES:
+:TEXT: 正北
+:END:
+** Reading rd-1377950-001
+:PROPERTIES:
+:TEXT: せいほく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1377950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7de688cca9ae753092d7b676bd516168110420d7d5c9d6bc3c1f7d2859bc86a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- due north
+** Ukrainian glosses
+*** uk-s-1377950-001-001
+:PROPERTIES:
+:END:
+- text :: рівно на північ; чиста північ
+** Learner notes
+*** note-s-1377950-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначає точний азимут 0° у географії й навігації; у розмовному мовленні натомість переважає слово 真北.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1377950-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 部屋は正北を向く。
+- READING :: へやはせいほくをむく。
+- UK :: Кімната виходить рівно на північ.
+- FOCUS :: 正北
+*** ex-1377950-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 磁石の針は正北よりわずかにずれている。
+- READING :: じしゃくのはりはせいほくよりわずかにずれている。
+- UK :: Стрілка компаса трохи відхиляється від точної півночі.
+- FOCUS :: 正北
+*** ex-1377950-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 夜間でも星の位置を確かめれば、自分が正北に向かって歩いているかどうか判断できる。
+- READING :: やかんでもほしのいちをたしかめれば、じぶんがせいほくにむかってあるいているかどうかはんだんできる。
+- UK :: Навіть уночі за розташуванням зірок можна визначити, чи йдеш ти рівно на північ.
+- FOCUS :: 正北
+
+* Sense s-1377950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e61214cd23c12b01cfb3c876034c28577ff4661b3f4179a051e8beedd9fa01d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rechtweisend Nord
+*** en-s-1377950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geographisch Nord
+** Ukrainian glosses
+
+* Sense s-1377950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c5d379e2a2dabd9e76a57d65125daa511a0ecd65a3e8f9fdba4b621bb0d1b91d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377950-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～へ} прямо на север
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1377950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1377950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: せいほく

@@ -1,0 +1,209 @@
+#+TITLE: 人づて
+#+JMDICT_ID: 1368860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとづて
+#+ROMAJI: hitozute
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1368860-001
+:PROPERTIES:
+:TEXT: 人づて
+:END:
+** Written form wf-1368860-002
+:PROPERTIES:
+:TEXT: 人伝
+:END:
+** Written form wf-1368860-003
+:PROPERTIES:
+:TEXT: 人伝て
+:END:
+*** Information
+- sK
+** Written form wf-1368860-004
+:PROPERTIES:
+:TEXT: 人ずて
+:END:
+*** Information
+- sK
+** Reading rd-1368860-001
+:PROPERTIES:
+:TEXT: ひとづて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1368860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f402d9e37544e47ff6c8e10ac264563856fb979fbeeee44bf86f818ee119a6df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hearsay
+- hearing secondhand
+- hearing through the grapevine
+** Ukrainian glosses
+*** uk-s-1368860-001-001
+:PROPERTIES:
+:END:
+- text :: чутка; переказ через інших людей
+** Learner notes
+*** note-s-1368860-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай уживається у формі 人づてに з дієсловами 聞く або 知る, коли новина доходить не з перших вуст.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1368860-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 人づてに噂を聞いた。
+- READING :: ひとづてにうわさをきいた。
+- UK :: Я почув чутку через знайомих.
+- FOCUS :: 人づて
+*** ex-1368860-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その知らせは人づてに聞いて初めて知った。
+- READING :: そのしらせはひとづてにきいてはじめてしった。
+- UK :: Про ту новину я дізнався лише з чужих слів.
+- FOCUS :: 人づて
+*** ex-1368860-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 詳しい事情はまだ分からないが、人づてに入ってきた話では計画が延期されたらしい。
+- READING :: くわしいじじょうはまだわからないが、ひとづてにはいってきたはなしではけいかくがえんきされたらしい。
+- UK :: Подробиць я ще не знаю, але, як переказують люди, план нібито відклали.
+- FOCUS :: 人づて
+
+* Sense s-1368860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 29144c69ec153adf7c596c53dc74c923853120a75448cbda0d392cfb4b180b83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1368860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hörensagen
+** Ukrainian glosses
+
+* Sense s-1368860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4429b60526cdab43e7cfc688c715f975b0df72cd1a68203986740b28121d637c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1368860-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mendemonda
+*** en-s-1368860-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: értesítés
+*** en-s-1368860-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kinyilatkoztatás
+*** en-s-1368860-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tanítás
+*** en-s-1368860-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: üzenet
+** Ukrainian glosses
+
+* Sense s-1368860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c22563d561abdf7af6ff9956681feedf5ca5f500f90dc120ff08e9306d700786
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1368860-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) (связ.:) 人伝てに聞く знать понаслышке, слышать со стороны
+*** en-s-1368860-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (см.) ことづけ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1368860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1368860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: ひとづて

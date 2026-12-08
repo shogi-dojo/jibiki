@@ -1,0 +1,159 @@
+#+TITLE: 湯桶読み
+#+JMDICT_ID: 1448590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆとうよみ
+#+ROMAJI: yutouyomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1448590-001
+:PROPERTIES:
+:TEXT: 湯桶読み
+:END:
+** Written form wf-1448590-002
+:PROPERTIES:
+:TEXT: 湯桶読
+:END:
+*** Information
+- io
+** Reading rd-1448590-001
+:PROPERTIES:
+:TEXT: ゆとうよみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1448590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a11587b27a336138f343cb788036343805a5ba72219aff440c02f8a4e48e7b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 重箱読み
+** English glosses
+- mixed kun-on kanji reading
+** Ukrainian glosses
+*** uk-s-1448590-001-001
+:PROPERTIES:
+:END:
+- text :: читання кун-он (змішане читання кандзі)
+** Learner notes
+*** note-s-1448590-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавчий термін для двознакових слів, де перший ієрогліф читається за японським куном, а другий — за китайським оном, як у слові 湯桶. Антонім — 重箱読み.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1448590-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 湯桶読みを覚える。
+- READING :: ゆとうよみをおぼえる。
+- UK :: Запам'ятати читання кун-он.
+- FOCUS :: 湯桶読み
+*** ex-1448590-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「場所」や「荷物」は湯桶読みの例だ。
+- READING :: 「ばしょ」や「にもつ」はゆとうよみのれいだ。
+- UK :: «Башьо» та «німоцу» є прикладами читання кун-он.
+- FOCUS :: 湯桶読み
+*** ex-1448590-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 日本語の漢字熟語には、同じ音読みや訓読みが続くものだけでなく、湯桶読みのように組み合わせが混在する語もある。
+- READING :: にほんごのかんじじゅくごには、おなじおんよみやくんよみがつづくものだけでなく、ゆとうよみのようにくみあわせがこんざいするごもある。
+- UK :: Серед складних слів із кандзі в японській мові трапляються не лише поєднання однакових онних чи кунних читань, а й мішані варіанти на кшталт читання кун-он.
+- FOCUS :: 湯桶読み
+
+* Sense s-1448590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1598aa9035b501d9095915ca8896bb45a025aad74e61390ae5cee8cffa144678
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1448590-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: yutō-leeswijze {= leeswijze van een kanjipaar waarbij voor het eerste karakter kun'yomi en voor het tweede on'yomi geldt}
+** Ukrainian glosses
+
+* Sense s-1448590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9c5cd0e18d319d4a1bcf16beb3426097ecceac7407776c810909b841095f5b76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1448590-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mischung von On- und Kun-Lesungen in einem Kanji-Kompositum wie in yutō (zunächst japanische Lesung dann sinojapanische)
+** Ukrainian glosses
+
+* Sense s-1448590-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: eb184dc8f90cfc684bde81966a11463ef73df7a12431f635983e2bcb9d8b4460
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1448590-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чтение по типу юто (т. е. чтение первого иероглифа по куну, а второго по ону; (ср.) じゅうばこよみ)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1448590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1448590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: ゆとうよみ

@@ -1,0 +1,159 @@
+#+TITLE: 代印
+#+JMDICT_ID: 1411630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいいん
+#+ROMAJI: daiin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1411630-001
+:PROPERTIES:
+:TEXT: 代印
+:END:
+** Reading rd-1411630-001
+:PROPERTIES:
+:TEXT: だいいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1411630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c98e7f018c91f38f65f1b9a7eef6299a6609678b7b5e2f1f917bd16b3bb11bdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- signing by proxy
+** Ukrainian glosses
+*** uk-s-1411630-001-001
+:PROPERTIES:
+:END:
+- text :: підпис за дорученням; проставлення печатки замість іншого
+** Learner notes
+*** note-s-1411630-001-001
+:PROPERTIES:
+:END:
+- UK :: У японській традиції йдеться про використання печатки (ханко) або підпису замість іншої особи за її згодою. Уживається як іменник і з する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1411630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 本人に代わって代印を押す。
+- READING :: ほんにんにかわってだいいんをおす。
+- UK :: Поставити печатку замість самої особи.
+- FOCUS :: 代印
+*** ex-1411630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 急ぎの書類だったので、上司の許可を得て代印した。
+- READING :: いそぎのしょるいだったので、じょうしのきょかをえてだいいんした。
+- UK :: Оскільки документ був терміновим, я отримав дозвіл керівника й засвідчив його за дорученням.
+- FOCUS :: 代印
+*** ex-1411630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 契約書に無断で代印を押すことは法的な問題につながるため、必ず書面の委任状が必要だ。
+- READING :: けいやくしょにむだんでだいいんをおすことはほうてきなもんだいにつながるため、かならずしょめんのいにんじょうがひつようだ。
+- UK :: Самовільне проставлення підпису чи печатки замість іншої особи в договорі призводить до юридичних проблем, тому обов'язково потрібна письмова довіреність.
+- FOCUS :: 代印
+
+* Sense s-1411630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c26ee4e49ee5b7d2e86f54664c41e54a932e45dc1115c4540d4a97f617a86146
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1411630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stellvertretendes Unterzeichnen
+*** en-s-1411630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unterzeichnen anstelle von
+** Ukrainian glosses
+
+* Sense s-1411630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5cd58d3c0069b42957fe09754ea93254b4429b76d24465e33c2f76dca583b0d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1411630-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: приложение [личной] печати вместо другого лица
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1411630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1411630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: だいいん
+** Accent accent-rd-1411630-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1411630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: だいいん

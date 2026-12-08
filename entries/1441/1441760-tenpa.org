@@ -1,0 +1,151 @@
+#+TITLE: 点播
+#+JMDICT_ID: 1441760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんぱ
+#+ROMAJI: tenpa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1441760-001
+:PROPERTIES:
+:TEXT: 点播
+:END:
+** Reading rd-1441760-001
+:PROPERTIES:
+:TEXT: てんぱ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1441760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e42b6dc2a7af5c55c651ec170c35f12ad3035f19480e076f84350feecfdc706
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- sowing spaced seeds
+** Ukrainian glosses
+*** uk-s-1441760-001-001
+:PROPERTIES:
+:END:
+- text :: точкова сівба; гніздовий висів
+** Learner notes
+*** note-s-1441760-001-001
+:PROPERTIES:
+:END:
+- UK :: Агрономічний термін для висівання насіння окремими гніздами чи на сталій відстані. Уживається із «する»; протиставляється суцільному рядковому висіву.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1441760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 畑で豆を点播する。
+- READING :: はたけでまめをてんぱする。
+- UK :: На городі точково висівають боби.
+- FOCUS :: 点播
+*** ex-1441760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になると、農家は広い畑にトウモロコシを点播します。
+- READING :: はるになると、のうかはひろいはたけにとうもろこしをてんぱします。
+- UK :: Навесні фермери точково висівають кукурудзу на великому полі.
+- FOCUS :: 点播
+*** ex-1441760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 植物が養分を十分に吸収できるよう、今年は間隔を空けて野菜の種を点播することにした。
+- READING :: しょくぶつがようぶんをじゅうぶんにきゅうしゅうできるよう、ことしはかんかくをあけてやさいのたねをてんぱすることにした。
+- UK :: Щоб рослини могли краще поглинати поживні речовини, цього року насіння овочів вирішили висівати точково, з більшими проміжками.
+- FOCUS :: 点播
+
+* Sense s-1441760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: adf8cfbd80bc5a81fc8dfd402c66a02e9eae9ca6c01f2c625aff61abf468f90a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1441760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weiträumige Samenaussaat (zw. den Samen Platz lassen)
+** Ukrainian glosses
+
+* Sense s-1441760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0f58e6e8b8372cd64ce679318b197663ce1deb70e68398d04268676479ceb184
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1441760-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (с.-х.) точечный сев
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1441760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1441760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: てんぱ
+** Accent accent-rd-1441760-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1441760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: てんぱ

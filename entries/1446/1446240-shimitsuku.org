@@ -1,0 +1,121 @@
+#+TITLE: 凍み付く
+#+JMDICT_ID: 1446240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しみつく
+#+ROMAJI: shimitsuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1446240-001
+:PROPERTIES:
+:TEXT: 凍み付く
+:END:
+** Written form wf-1446240-002
+:PROPERTIES:
+:TEXT: 凍みつく
+:END:
+** Reading rd-1446240-001
+:PROPERTIES:
+:TEXT: しみつく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1446240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 46f3001f9df71d5629d56222dba760539a3b66f2c9993b595bbb256aff43b301
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+** English glosses
+- to freeze to
+- to be frozen to
+** Ukrainian glosses
+*** uk-s-1446240-001-001
+:PROPERTIES:
+:END:
+- text :: примерзати; прикипати від морозу
+** Learner notes
+*** note-s-1446240-001-001
+:PROPERTIES:
+:END:
+- UK :: Означає щільне зчеплення через мороз, наприклад про лід, сніг чи взуття на вулиці. Частіше трапляється в минулому часі або з допоміжними дієсловами на кшталт ている.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1446240-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 靴が氷に凍み付いた。
+- READING :: くつがこおりにしみついた。
+- UK :: Черевики примерзли до льоду.
+- FOCUS :: 凍み付いた
+*** ex-1446240-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窓ガラスに雪が凍み付いて取れない。
+- READING :: まどがらすにゆきがしみついてとれない。
+- UK :: Сніг примерз до шибки й не відстає.
+- FOCUS :: 凍み付いて
+*** ex-1446240-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 厳冬期には濡れた手で金属に触れると、皮膚がそのまま凍み付いてしまうことがある。
+- READING :: げんとうきにはぬれたてできんぞくにふれると、ひふがそのまましみついてしまうことがある。
+- UK :: У суворі морози, якщо торкнутися металу вологими руками, шкіра може миттєво примерзнути до нього.
+- FOCUS :: 凍み付いて
+
+* Sense s-1446240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8b06973bca0351af4b856a6fde6a508057734221bdff0dc22cf6a510c5d5a7f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446240-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: примерзать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1446240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1446240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: しみつく

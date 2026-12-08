@@ -1,0 +1,133 @@
+#+TITLE: 内力
+#+JMDICT_ID: 1459530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ないりょく
+#+ROMAJI: nairyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1459530-001
+:PROPERTIES:
+:TEXT: 内力
+:END:
+** Reading rd-1459530-001
+:PROPERTIES:
+:TEXT: ないりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1459530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0139d81da5a1a25e7d369791e1e7e68b3906837bf331f6eb767281d04b307e92
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- internal stress
+** Ukrainian glosses
+*** uk-s-1459530-001-001
+:PROPERTIES:
+:END:
+- text :: внутрішня напруга; внутрішнє зусилля
+** Learner notes
+*** note-s-1459530-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін будівельної механіки й опору матеріалів для сил, що виникають усередині тіла або конструкції під дією зовнішніх навантажень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1459530-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 柱の内部に内力が働く。
+- READING :: はしらのないぶにないりょくがはたらく。
+- UK :: Усередині колони діє внутрішня напруга.
+- FOCUS :: 内力
+*** ex-1459530-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 橋の設計では、重さによって生じる内力を正確に計算する必要がある。
+- READING :: はしのせっけいでは、おもさによってしょうじるないりょくをせいかくにけいさんするひつようがある。
+- UK :: Під час проєктування мосту потрібно точно розрахувати внутрішні зусилля, що виникають під вагою.
+- FOCUS :: 内力
+*** ex-1459530-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 地震の揺れが加わると建物の部材に大きな内力が発生するため、十分な強度が求められる。
+- READING :: じしんのゆれがくわわるとたてもののぶざいにおおきなないりょくがはっせいするため、じゅうぶんなきょうどがもとめられる。
+- UK :: Коли діють сейсмічні коливання, у конструкціях будівлі виникає значна внутрішня напруга, тож потрібна достатня міцність.
+- FOCUS :: 内力
+
+* Sense s-1459530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74e72ad57f2b05c35f956f5d0b9c31d36426c85f17448c6c86dd9e36d6fe6923
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1459530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: innere Kraft
+** Ukrainian glosses
+
+* Sense s-1459530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 36f946fcfe5c08449eb687af4acf31d26595da9373bde5db1dbaada40d1657f3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1459530-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (тех.) напряжение (напр. металла)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1459530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1459530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: ないりょく

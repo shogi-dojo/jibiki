@@ -1,0 +1,133 @@
+#+TITLE: 正訓
+#+JMDICT_ID: 1377000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいくん
+#+ROMAJI: seikun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1377000-001
+:PROPERTIES:
+:TEXT: 正訓
+:END:
+** Reading rd-1377000-001
+:PROPERTIES:
+:TEXT: せいくん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1377000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24f4c4b99369d4d0a587423df0cae64ba112e981a6a488941af71eaa7d5dad02
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- correct kun reading
+** Ukrainian glosses
+*** uk-s-1377000-001-001
+:PROPERTIES:
+:END:
+- text :: нормативне кунне читання; усталений кун ієрогліфа
+** Learner notes
+*** note-s-1377000-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавчий термін для стандартного японського читання кандзі, закріпленого у словниках і правописних нормах, на відміну від рідкісних чи умовних читань (наприклад, 義訓).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1377000-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この漢字の正訓を調べる。
+- READING :: このかんじのせいくんをしらべる。
+- UK :: Перевірити нормативне кунне читання цього ієрогліфа.
+- FOCUS :: 正訓
+*** ex-1377000-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国語の授業で、常用漢字表に載っている正訓と特別な読み方の違いを学んだ。
+- READING :: こくごのじゅぎょうで、じょうようかんじひょうにのっているせいくんととくべつなよみかたのちがいをまなんだ。
+- UK :: На уроці японської мови ми вивчали різницю між усталеним кунним читанням зі списку загальновживаних ієрогліфів та особливими читаннями.
+- FOCUS :: 正訓
+*** ex-1377000-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 小説などでは作者の意図を伝えるために当て字が使われることもあるが、公文書では原則として正訓を用いる。
+- READING :: しょうせつなどではさくしゃのいとをつたえるためにあてじがつかわれることもあるが、こうぶんしょではげんそくとしてせいくんをもちいる。
+- UK :: У художній прозі для передачі авторського задуму часом використовують умовні написання, проте в офіційних документах зазвичай уживають нормативне кунне читання.
+- FOCUS :: 正訓
+
+* Sense s-1377000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d071ee21f686e878eb95fe7e8b9130497732a5565044562153afd4a302234e36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: korrekte Lesung eines Kanji
+** Ukrainian glosses
+
+* Sense s-1377000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1221f67343a857608cfd2fd043e68b902a1430c31a3c8bf01cfcf9563db99190
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1377000-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: правильный кун [иероглифа]
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1377000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1377000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: せいくん

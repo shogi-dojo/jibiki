@@ -1,0 +1,133 @@
+#+TITLE: 単比
+#+JMDICT_ID: 1417910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんぴ
+#+ROMAJI: tanpi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1417910-001
+:PROPERTIES:
+:TEXT: 単比
+:END:
+** Reading rd-1417910-001
+:PROPERTIES:
+:TEXT: たんぴ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1417910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b660edeb65ab40b921b9ebb0cd84265e066d2138616a33f718f79b9e92c9a964
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- simple ratio
+** Ukrainian glosses
+*** uk-s-1417910-001-001
+:PROPERTIES:
+:END:
+- text :: просте відношення
+** Learner notes
+*** note-s-1417910-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін на позначення порівняння лише двох величин на противагу 複比 (з кількома величинами); у шкільній програмі майже не вживається.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1417910-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 二つの数の単比を求める。
+- READING :: ふたつのすうのたんぴをもとめる。
+- UK :: Знаходити просте відношення двох чисел.
+- FOCUS :: 単比
+*** ex-1417910-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題では、長さと幅の単比を計算する必要がある。
+- READING :: このもんだいでは、ながさとはばのたんぴをけいさんするひつようがある。
+- UK :: У цій задачі потрібно обчислити просте відношення довжини до ширини.
+- FOCUS :: 単比
+*** ex-1417910-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 複雑な図形の面積を比べる前に、まず辺の長さの単比を正確に整理しておこう。
+- READING :: ふくざつなずけいのめんせきをくらべるまえに、まずへんのながさのたんぴをせいかくにせいりしておこう。
+- UK :: Перед тим як порівнювати площі складних фігур, спершу точно впорядкуймо просте відношення довжин сторін.
+- FOCUS :: 単比
+
+* Sense s-1417910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 199a92e47084c81094ce1e6e3fa6d0bd8f02b2b0a124801675ac8d6c84c9a032
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1417910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einfaches Verhältnis (a:b)
+** Ukrainian glosses
+
+* Sense s-1417910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6885bca4a522d111d541cc4ea04d2cbd93b97bbc172b4dd009501e4b38a2ebff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1417910-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) простая пропорция
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1417910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1417910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-08
+:END:
+- reading :: たんぴ
