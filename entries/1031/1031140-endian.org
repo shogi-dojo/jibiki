@@ -1,0 +1,112 @@
+#+TITLE: エンディアン
+#+JMDICT_ID: 1031140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンディアン
+#+ROMAJI: endian
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-08
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031140-001
+:PROPERTIES:
+:TEXT: エンディアン
+:NO_KANJI: false
+:END:
+*** Priorities
+- gai2
+
+* Sense s-1031140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 352bf2cbf824142b28ff9817270709d734be81f19ea57a35cccdbd6543936626
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- suf
+*** Fields
+- comp
+** English glosses
+- -endian (i.e. big-endian or little-endian)
+** Ukrainian glosses
+*** uk-s-1031140-001-001
+:PROPERTIES:
+:END:
+- text :: порядок байтів; -ендіан
+** Learner notes
+*** note-s-1031140-001-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютерний термін, що вказує спосіб розміщення багатобайтових чисел у пам'яті; зазвичай вживається зі словами ビッグ або リトル.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031140-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この機種はリトルエンディアンを採用している。
+- READING :: このきしゅはりとるえんでぃあんをさいようしている。
+- UK :: Ця модель використовує зворотний порядок байтів.
+- FOCUS :: エンディアン
+*** ex-1031140-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: データを変換するときはエンディアンの違いに注意が必要だ。
+- READING :: でーたをへんかんするときはえんでぃあんのちがいにちゅういがひつようだ。
+- UK :: Під час конвертації даних потрібно зважати на різницю в порядку байтів.
+- FOCUS :: エンディアン
+*** ex-1031140-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 異なる環境の間でバイナリファイルをやり取りする場合、ビッグエンディアンかリトルエンディアンかを確認しなければならない。
+- READING :: ことなるかんきょうのあいだでばいなりふぁいるをやりとりするばあい、びっぐえんでぃあんかりとるえんでぃあんかをかくにんしなければならない。
+- UK :: Під час обміну двійковими файлами між різними системами необхідно перевірити, який порядок байтів використовується — прямий чи зворотний.
+- FOCUS :: エンディアン
+
+* Sense s-1031140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c2b5f21881af6fa04b1124deeb4bcedb6f09507e4ee0f4cac44f65d38e7d639
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Byte-Reihenfolge
+** Ukrainian glosses
+
+* Sense s-1031140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8f06642d58a4d45aff36bddffa06a2873e2a63d8b60be7ed580a490f80880f56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031140-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: -endian (computadora, ordenador)
+** Ukrainian glosses
