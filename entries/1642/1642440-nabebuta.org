@@ -1,0 +1,182 @@
+#+TITLE: 鍋蓋
+#+JMDICT_ID: 1642440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なべぶた
+#+ROMAJI: nabebuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1642440-001
+:PROPERTIES:
+:TEXT: 鍋蓋
+:END:
+** Written form wf-1642440-002
+:PROPERTIES:
+:TEXT: 鍋ぶた
+:END:
+*** Information
+- sK
+** Reading rd-1642440-001
+:PROPERTIES:
+:TEXT: なべぶた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1642440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1b228afa1351d0c98a847039ac582e7b606d44b723d8b377795652baad6578a1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pan lid
+- pot lid
+** Ukrainian glosses
+*** uk-s-1642440-001-001
+:PROPERTIES:
+:END:
+- text :: кришка до каструлі; кришка до пательні
+** Learner notes
+*** note-s-1642440-001-001
+:PROPERTIES:
+:END:
+- UK :: У розмові, коли вже зрозуміло, про який посуд ідеться, зазвичай достатньо слова 蓋.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1642440-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 鍋蓋を取って。
+- READING :: なべぶたをとって。
+- UK :: Зніми кришку з каструлі.
+- FOCUS :: 鍋蓋
+*** ex-1642440-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この鍋蓋は、うちのフライパンにも合う。
+- READING :: このなべぶたは、うちのふらいぱんにもあう。
+- UK :: Ця кришка від каструлі підходить і до нашої пательні.
+- FOCUS :: 鍋蓋
+*** ex-1642440-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: スープが吹きこぼれそうになったので、火を弱めて鍋蓋を少しずらした。
+- READING :: すーぷがふきこぼれそうになったので、ひをよわめてなべぶたをすこしずらした。
+- UK :: Суп от-от мав збігти, тож я зменшив вогонь і трохи зсунув кришку каструлі.
+- FOCUS :: 鍋蓋
+
+* Sense s-1642440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 687aa8d8498691cc5af430e59b3f70f1fff5bcc4e9ff0f8eb916af5e04ea1a7f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 卦算冠
+** English glosses
+- kanji "kettle lid" radical (radical 8)
+** Ukrainian glosses
+*** uk-s-1642440-002-001
+:PROPERTIES:
+:END:
+- text :: ключ «кришка» (亠, № 8)
+** Learner notes
+*** note-s-1642440-002-001
+:PROPERTIES:
+:END:
+- UK :: Така назва трапляється в покажчиках ключів. Цей елемент стоїть угорі, наприклад у 京 та 交.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1642440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f39b979cdce4fca88a0e93cf9c1ffccd6950f8e173c62a04ee41da24e4fee2da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1642440-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Topfdeckel
+** Ukrainian glosses
+
+* Sense s-1642440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1f73ba271c2d3e8cf8de9e12fe956ab5547368854a83c366759608c2e8a8fbe0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1642440-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: крышка кастрюли (котелка)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1642440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1642440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: なべぶた
+** Accent accent-rd-1642440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1642440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: なべぶた

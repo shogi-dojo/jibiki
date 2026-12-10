@@ -1,0 +1,158 @@
+#+TITLE: 譫語
+#+JMDICT_ID: 1572950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんご
+#+ROMAJI: sengo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1572950-001
+:PROPERTIES:
+:TEXT: 譫語
+:END:
+** Reading rd-1572950-001
+:PROPERTIES:
+:TEXT: せんご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1572950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4219b416dbb24b567cd2459daafd4a153e92fc4028ce6cef19ad0ce256ca0f52
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- talking in a delirium
+** Ukrainian glosses
+*** uk-s-1572950-001-001
+:PROPERTIES:
+:END:
+- text :: мовлення в стані марення; слова в маренні
+** Learner notes
+*** note-s-1572950-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово. У записі спостереження може вживатися зі зворотом 譫語が見られる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1572950-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 患者に譫語が見られた。
+- READING :: かんじゃにせんごがみられた。
+- UK :: Пацієнт говорив у маренні.
+- FOCUS :: 譫語
+*** ex-1572950-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 診療記録には、夜中に譫語があったと書いてある。
+- READING :: しんりょうきろくには、よなかにせんごがあったとかいてある。
+- UK :: У медичному записі зазначено, що пацієнт говорив у маренні серед ночі.
+- FOCUS :: 譫語
+*** ex-1572950-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 看護師は、患者の譫語がいつから続いているかを確かめ、交代の際にその経過を伝えた。
+- READING :: かんごしは、かんじゃのせんごがいつからつづいているかをたしかめ、こうたいのさいにそのけいかをつたえた。
+- UK :: Медсестра з'ясувала, відколи пацієнт говорить у маренні, і під час передавання зміни розповіла, як змінювався його стан.
+- FOCUS :: 譫語
+
+* Sense s-1572950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d3c53d4b0d2ebef832afd40aa518a885e5dc29e940a6cd52fe3249624b9647ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1572950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gerede im Delirium
+*** en-s-1572950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Irrrede
+** Ukrainian glosses
+
+* Sense s-1572950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2485839287b7ac3f770d6293337fa64e2f914ee7748d2fe23ac2598c768cb434
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1572950-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) бред
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1572950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1572950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: せんご
+** Accent accent-rd-1572950-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1572950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: せんご

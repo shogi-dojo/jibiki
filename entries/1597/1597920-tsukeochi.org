@@ -1,0 +1,141 @@
+#+TITLE: 付け落ち
+#+JMDICT_ID: 1597920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つけおち
+#+ROMAJI: tsukeochi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1597920-001
+:PROPERTIES:
+:TEXT: 付け落ち
+:END:
+** Written form wf-1597920-002
+:PROPERTIES:
+:TEXT: 付落ち
+:END:
+** Written form wf-1597920-003
+:PROPERTIES:
+:TEXT: 付落
+:END:
+** Reading rd-1597920-001
+:PROPERTIES:
+:TEXT: つけおち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1597920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d841336eaf973653f37adfdc592616a66da42f3e3f9a5d05d4f46264ca68166d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- omission in a bill
+** Ukrainian glosses
+*** uk-s-1597920-001-001
+:PROPERTIES:
+:END:
+- text :: пропущена позиція в рахунку; невнесена сума
+** Learner notes
+*** note-s-1597920-001-001
+:PROPERTIES:
+:END:
+- UK :: Стосується окремого запису. У вислові 付け落ちがある предмет такого запису часто зрозумілий із ситуації.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1597920-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 会計に付け落ちがあった。
+- READING :: かいけいにつけおちがあった。
+- UK :: У рахунку бракувало однієї позиції.
+- FOCUS :: 付け落ち
+*** ex-1597920-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 付け落ちがないか、注文票と会計を照らし合わせた。
+- READING :: つけおちがないか、ちゅうもんひょうとかいけいをてらしあわせた。
+- UK :: Я звірив замовлення з рахунком, щоб перевірити, чи всі позиції внесено.
+- FOCUS :: 付け落ち
+*** ex-1597920-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 店を閉めてから伝票を見直すと、昼に追加された飲み物に付け落ちがあることが分かった。
+- READING :: みせをしめてからでんぴょうをみなおすと、ひるについかされたのみものにつけおちがあることがわかった。
+- UK :: Після закриття я ще раз переглянув квитанції й помітив, що напій, який дозамовили в обід, не внесли до рахунку.
+- FOCUS :: 付け落ち
+
+* Sense s-1597920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ed04370e447854946ce0a15fdd0c55ffb07066b2ef7b26ed39683fcad6fdbb9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1597920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auslassung
+** Ukrainian glosses
+
+* Sense s-1597920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0935369d19bb2ca52754e984316bbc56c88b51190ef6fcf55dc28c1dd19bb81b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1597920-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) つけおとし
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1597920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1597920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: つけおち

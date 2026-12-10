@@ -1,0 +1,188 @@
+#+TITLE: 海髪
+#+JMDICT_ID: 1773100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おご
+#+ROMAJI: ogo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1773100-001
+:PROPERTIES:
+:TEXT: 海髪
+:END:
+** Reading rd-1773100-001
+:PROPERTIES:
+:TEXT: おご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1773100-002
+:PROPERTIES:
+:TEXT: うご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1773100-003
+:PROPERTIES:
+:TEXT: おごのり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1773100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fbabc886997cab02bc2bfcfa355aec0417ef380b753d983b3788dfd58457d2b1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ogo (seaweed)
+** Ukrainian glosses
+*** uk-s-1773100-001-001
+:PROPERTIES:
+:END:
+- text :: грацилярія (червона водорість)
+** Learner notes
+*** note-s-1773100-001-001
+:PROPERTIES:
+:END:
+- UK :: Те саме, що おごのり. Нею прикрашають сашімі, а також використовують як сировину для агар-агару.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1773100-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 海髪は海藻の一種だ。
+- READING :: おごはかいそうのいっしゅだ。
+- UK :: Грацилярія належить до водоростей.
+- FOCUS :: 海髪
+*** ex-1773100-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 刺身に海髪が添えてある。
+- READING :: さしみにおごがそえてある。
+- UK :: Сашімі прикрашено грацилярією.
+- FOCUS :: 海髪
+*** ex-1773100-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 海髪は寒天の原料にもなるので、昔から沿岸の地域で採られてきた。
+- READING :: おごはかんてんのげんりょうにもなるので、むかしからえんがんのちいきでとられてきた。
+- UK :: Грацилярія слугує сировиною для агар-агару, тому її здавна збирають у прибережних районах.
+- FOCUS :: 海髪
+
+* Sense s-1773100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8621645eae81ec15c6f7824f5a1acdcb5c5cc88569cfc18a2973e34c53dcbd9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1773100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: essbarer Seetang
+*** en-s-1773100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gracilaria verrucosa
+** Ukrainian glosses
+
+* Sense s-1773100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d5010c00c8c804ba5124d65e0797a13508e37bbb4c947b8fbf7068bd23b687c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1773100-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) おごのり
+*** en-s-1773100-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: красная водоросль Gracilaria verrucosa (Papenfuss (идёт на изготовление агар-агара)
+*** en-s-1773100-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) おごのり
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1773100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1773100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: うご
+** Accent accent-rd-1773100-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1773100-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: おごのり

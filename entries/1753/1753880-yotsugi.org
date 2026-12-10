@@ -1,0 +1,185 @@
+#+TITLE: 世継ぎ
+#+JMDICT_ID: 1753880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よつぎ
+#+ROMAJI: yotsugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1753880-001
+:PROPERTIES:
+:TEXT: 世継ぎ
+:END:
+** Written form wf-1753880-002
+:PROPERTIES:
+:TEXT: 世継
+:END:
+** Written form wf-1753880-003
+:PROPERTIES:
+:TEXT: 世嗣
+:END:
+** Reading rd-1753880-001
+:PROPERTIES:
+:TEXT: よつぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1753880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 12f1ece3ab79f72062c9ef1d8c71a1b1ee4484a12120b85031e5394e7eecbf20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- heir
+- successor
+** Ukrainian glosses
+*** uk-s-1753880-001-001
+:PROPERTIES:
+:END:
+- text :: спадкоємець; наступник
+** Learner notes
+*** note-s-1753880-001-001
+:PROPERTIES:
+:END:
+- UK :: Стосується продовження роду, особливо в монарших, самурайських чи давніх родинах. У юридичних текстах про спадок уживають 相続人, а про справу чи посаду кажуть 跡継ぎ або 後継者.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1753880-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 王には世継ぎがいない。
+- READING :: おうにはよつぎがいない。
+- UK :: Король не має спадкоємця.
+- FOCUS :: 世継ぎ
+*** ex-1753880-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 待望の世継ぎが生まれ、城中が喜んだ。
+- READING :: たいぼうのよつぎがうまれ、しろじゅうがよろこんだ。
+- UK :: Народився довгоочікуваний спадкоємець, і весь замок радів.
+- FOCUS :: 世継ぎ
+*** ex-1753880-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 世継ぎをめぐる争いが長引いたため、その大名家は次第に力を失っていった。
+- READING :: よつぎをめぐるあらそいがながびいたため、そのだいみょうけはしだいにちからをうしなっていった。
+- UK :: Через затяжну боротьбу за спадкоємство той рід даймьо поступово втрачав могутність.
+- FOCUS :: 世継ぎ
+
+* Sense s-1753880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b26be0841335c576f409abd679762e58e263475d920b1e464309cdfae041420
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1753880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erbe
+*** en-s-1753880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachfolger
+** Ukrainian glosses
+
+* Sense s-1753880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f7abf5a3c39b057418a19172e34239da7a7e702364b659836af590a0f62dcba3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1753880-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: örökös
+** Ukrainian glosses
+
+* Sense s-1753880-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 99433e2e34bcba1e2f39f709a6d3f4bcc1c6cf09655f034a2e9c6c9074a52f40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1753880-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: преемник; наследник
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1753880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1753880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: よつぎ
+** Accent accent-rd-1753880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1753880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: よつぎ

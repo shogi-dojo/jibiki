@@ -1,0 +1,180 @@
+#+TITLE: 筆洗
+#+JMDICT_ID: 1731960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひっせん
+#+ROMAJI: hissen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1731960-001
+:PROPERTIES:
+:TEXT: 筆洗
+:END:
+** Written form wf-1731960-002
+:PROPERTIES:
+:TEXT: 筆洗い
+:END:
+** Reading rd-1731960-001
+:PROPERTIES:
+:TEXT: ひっせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 筆洗
+** Reading rd-1731960-002
+:PROPERTIES:
+:TEXT: ふであらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1731960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5919e8f002f07334cb1986f9799032ddf69bbb2398318c51bd99614a16bf730b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- brush cleaner
+- brush cleaning
+- brush washing
+- writing brush washer
+** Ukrainian glosses
+*** uk-s-1731960-001-001
+:PROPERTIES:
+:END:
+- text :: посудинка для миття пензлів; миття пензлів
+** Learner notes
+*** note-s-1731960-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше означає саме посудину з водою, приладдя для каліграфії та живопису. Старовинні порцелянові вироби цінують як антикваріат і використовують у чайній церемонії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1731960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 筆洗に水を入れる。
+- READING :: ひっせんにみずをいれる。
+- UK :: Я наливаю воду в посудинку для пензлів.
+- FOCUS :: 筆洗
+*** ex-1731960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 絵の具の色を変える前に、筆洗で筆をよく洗ってください。
+- READING :: えのぐのいろをかえるまえに、ひっせんでふでをよくあらってください。
+- UK :: Перш ніж змінити колір фарби, добре промийте пензель у посудинці.
+- FOCUS :: 筆洗
+*** ex-1731960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 骨董市で見つけた青い磁器の筆洗は、今では花を浮かべる器として使っている。
+- READING :: こっとういちでみつけたあおいじきのひっせんは、いまでははなをうかべるうつわとしてつかっている。
+- UK :: Синю порцелянову посудинку для пензлів, знайдену на антикварному ярмарку, я тепер використовую як чашу для плавучих квітів.
+- FOCUS :: 筆洗
+
+* Sense s-1731960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fde2e4c6c33ab113551925981b75f2fc685a31097ff856d467abaf0d7f3e097
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1731960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pinseltrog
+*** en-s-1731960-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gefäß zum Pinselreinigen
+** Ukrainian glosses
+
+* Sense s-1731960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 63a5e6e2017aee1e092ebd06556ab7465635e96e599f1b2770826562859a2a8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1731960-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чашечка для промывания кисти
+*** en-s-1731960-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чашечка для прополаскивания кисти
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1731960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1731960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ひっせん
+** Accent accent-rd-1731960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1731960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ふであらい

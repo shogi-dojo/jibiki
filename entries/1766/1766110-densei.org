@@ -1,0 +1,134 @@
+#+TITLE: 電請
+#+JMDICT_ID: 1766110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんせい
+#+ROMAJI: densei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1766110-001
+:PROPERTIES:
+:TEXT: 電請
+:END:
+** Reading rd-1766110-001
+:PROPERTIES:
+:TEXT: でんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1766110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b759fca3b8b5cedd78cf5d70ffbff39770293ef96da032c839c75be31055b132
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- wire (one's government) for instructions
+** Ukrainian glosses
+*** uk-s-1766110-001-001
+:PROPERTIES:
+:END:
+- text :: телеграфний запит вказівок
+** Learner notes
+*** note-s-1766110-001-001
+:PROPERTIES:
+:END:
+- UK :: Дипломатичний термін: посол телеграмою просить в уряду інструкцій (電請する). Відповідь уряду — 回訓.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1766110-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 大使は本国に電請した。
+- READING :: たいしはほんごくにでんせいした。
+- UK :: Посол телеграфом попросив в уряду вказівок.
+- FOCUS :: 電請
+*** ex-1766110-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電請の返事を待っている。
+- READING :: でんせいのへんじをまっている。
+- UK :: Чекаємо відповіді на телеграфний запит.
+- FOCUS :: 電請
+*** ex-1766110-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 条件が予想と大きく異なったため、全権代表は署名を保留して本国政府に電請した。
+- READING :: じょうけんがよそうとおおきくことなったため、ぜんけんだいひょうはしょめいをほりゅうしてほんごくせいふにでんせいした。
+- UK :: Оскільки умови сильно відрізнялися від очікуваних, повноважний представник відклав підписання й телеграфом запросив вказівок уряду.
+- FOCUS :: 電請
+
+* Sense s-1766110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 010301797e8a827349c605e587aa310dc7c7c38b65652a1c76df7ee39c7736a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: telegrafische Bitte um Instruktionen (von Diplomaten bei ihrer heimatlichen Regierung)
+** Ukrainian glosses
+
+* Sense s-1766110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a431efc40cb3eb3c65ec81b358cfa63be0157806d0d7c896b0ab417eeb11028a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1766110-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: запрос (просьба) по телеграфу
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1766110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1766110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: でんせい

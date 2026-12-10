@@ -1,0 +1,181 @@
+#+TITLE: 突っかい
+#+JMDICT_ID: 1779320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つっかい
+#+ROMAJI: tsukkai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1779320-001
+:PROPERTIES:
+:TEXT: 突っかい
+:END:
+** Written form wf-1779320-002
+:PROPERTIES:
+:TEXT: 突っ支い
+:END:
+** Reading rd-1779320-001
+:PROPERTIES:
+:TEXT: つっかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1779320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a490c8601a7a5cdf726d28d7da2a886db458982e8efbdee13cd78f2aaaf71f39
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- prop
+- support
+** Ukrainian glosses
+*** uk-s-1779320-001-001
+:PROPERTIES:
+:END:
+- text :: підпора; підпірка; розпірка
+** Learner notes
+*** note-s-1779320-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться каною. Часто вживається у сполуці つっかい棒 та у звороті つっかいをする «підперти».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1779320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 棚につっかいをする。
+- READING :: たなにつっかいをする。
+- UK :: Підперти полицю.
+- FOCUS :: つっかい
+*** ex-1779320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戸が開かないようにつっかいをした。
+- READING :: とがあかないようにつっかいをした。
+- UK :: Я підпер двері, щоб вони не відчинялися.
+- FOCUS :: つっかい
+*** ex-1779320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 台風で塀が傾いたので、倒れないように太い木でつっかいをしておいた。
+- READING :: たいふうでへいがかたむいたので、たおれないようにふといきでつっかいをしておいた。
+- UK :: Через тайфун паркан похилився, тож я підпер його товстою колодою, щоб не впав.
+- FOCUS :: つっかい
+
+* Sense s-1779320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 67fca670fdbcfd9f94f672aac94a576ced124b637f592ef787f5bcd14ad40dcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1779320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stütze
+*** en-s-1779320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strebe
+*** en-s-1779320-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spreize
+** Ukrainian glosses
+
+* Sense s-1779320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 26f113796a24f0b95eeb2333eef5a5166fb6785d755cdaaa01c43a92685256ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1779320-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: подпорка
+*** en-s-1779320-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～をする} ставить подпорку
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1779320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1779320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: つっかい
+** Accent accent-rd-1779320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1779320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: つっかい

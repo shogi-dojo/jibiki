@@ -1,0 +1,181 @@
+#+TITLE: 船具
+#+JMDICT_ID: 1649890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんぐ
+#+ROMAJI: sengu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1649890-001
+:PROPERTIES:
+:TEXT: 船具
+:END:
+** Reading rd-1649890-001
+:PROPERTIES:
+:TEXT: せんぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1649890-002
+:PROPERTIES:
+:TEXT: ふなぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1649890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a7ef06a4e8f85d5e36480cea4d6aa0fec206f5f15d7ceec383f0ec76fadc5200
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ship's fittings or rigging
+** Ukrainian glosses
+*** uk-s-1649890-001-001
+:PROPERTIES:
+:END:
+- text :: суднове спорядження; суднове оснащення
+** Learner notes
+*** note-s-1649890-001-001
+:PROPERTIES:
+:END:
+- UK :: Збірна назва. У переліках майна може охоплювати канати, якорі та блоки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1649890-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 船具を点検した。
+- READING :: せんぐをてんけんした。
+- UK :: Ми перевірили суднове спорядження.
+- FOCUS :: 船具
+*** ex-1649890-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古くなった船具を港の店で買い替えた。
+- READING :: ふるくなったせんぐをみなとのみせでかいかえた。
+- UK :: Ми купили в портовій крамниці нове спорядження замість зношеного.
+- FOCUS :: 船具
+*** ex-1649890-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 出港前に船具を点検していたら、予備のロープが積まれていないことに気づいた。
+- READING :: しゅっこうまえにせんぐをてんけんしていたら、よびのろーぷがつまれていないことにきづいた。
+- UK :: Перевіряючи суднове спорядження перед виходом із порту, ми помітили, що на борту немає запасного каната.
+- FOCUS :: 船具
+
+* Sense s-1649890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc0608fb1430a06d029a17e0d3fae43e81e507d2d84b7f494349bdd2b254a6c1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1649890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Takelage
+*** en-s-1649890-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Takelage
+*** en-s-1649890-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schiffsgerät
+** Ukrainian glosses
+
+* Sense s-1649890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6c1866015fefc761284c124b9e15804733dd6fbbb2c9010367765018e12845ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1649890-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: оснастка судна
+*** en-s-1649890-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мор.) оснастка, снасти, такелаж
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1649890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1649890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: せんぐ
+** Accent accent-rd-1649890-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1649890-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ふなぐ

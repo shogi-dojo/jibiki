@@ -1,0 +1,201 @@
+#+TITLE: 面会日
+#+JMDICT_ID: 1812130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めんかいび
+#+ROMAJI: menkaibi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1812130-001
+:PROPERTIES:
+:TEXT: 面会日
+:END:
+** Reading rd-1812130-001
+:PROPERTIES:
+:TEXT: めんかいび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1812130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c0c9747d4bf7f54e2fe763db6791e53d4a77048316c254db3e5325cd2ed4e114
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- visiting day
+** Ukrainian glosses
+*** uk-s-1812130-001-001
+:PROPERTIES:
+:END:
+- text :: день відвідин; приймальний день
+** Learner notes
+*** note-s-1812130-001-001
+:PROPERTIES:
+:END:
+- UK :: Ідеться про лікарні, гуртожитки та в'язниці. Також так називають день, коли посадовець приймає відвідувачів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1812130-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 明日は面会日だ。
+- READING :: あしたはめんかいびだ。
+- UK :: Завтра день відвідин.
+- FOCUS :: 面会日
+*** ex-1812130-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 面会日には家族が病院に来る。
+- READING :: めんかいびにはかぞくがびょういんにくる。
+- UK :: У дні відвідин до лікарні приходять родичі.
+- FOCUS :: 面会日
+*** ex-1812130-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 寮の面会日は毎月第一日曜日と決まっているので、それ以外の日に来ても会えない。
+- READING :: りょうのめんかいびはまいつきだいいちにちようびときまっているので、それいがいのひにきてもあえない。
+- UK :: День відвідин у гуртожитку — перша неділя щомісяця, тож в інші дні зустрітися не вийде.
+- FOCUS :: 面会日
+
+* Sense s-1812130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1a0b3afe58befb08414f0122633ffb6d2f882a0eccf98efb4c817d669369ed04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812130-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bezoekdag
+*** en-s-1812130-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ontvangdag
+*** en-s-1812130-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jour
+** Ukrainian glosses
+
+* Sense s-1812130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f4b3f78f01f8857db8bc51059218b56d8f57d2eadf3c13467cc1d75fdea3e1ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812130-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Besuchstag
+*** en-s-1812130-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Empfangstag
+*** en-s-1812130-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sprechstunde
+** Ukrainian glosses
+
+* Sense s-1812130-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: caa2507a518a19383ace70a6132d01d2b27be4c61d80cf85708e39b31ca16066
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812130-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: приёмный день
+** Ukrainian glosses
+
+* Sense s-1812130-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d6a8315649b431a5f27179059854960b5bf47bcb345b310e9ce599002c700265
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812130-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besöksdag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1812130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1812130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: めんかいび

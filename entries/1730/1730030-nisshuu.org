@@ -1,0 +1,151 @@
+#+TITLE: 日収
+#+JMDICT_ID: 1730030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にっしゅう
+#+ROMAJI: nisshuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1730030-001
+:PROPERTIES:
+:TEXT: 日収
+:END:
+** Reading rd-1730030-001
+:PROPERTIES:
+:TEXT: にっしゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1730030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 67c92a9631a97634d365ca7ac578a88390faa13ca91d20679aec43535ff5cc50
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- daily income
+** Ukrainian glosses
+*** uk-s-1730030-001-001
+:PROPERTIES:
+:END:
+- text :: денний дохід; денний заробіток
+** Learner notes
+*** note-s-1730030-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається, коли йдеться про прибуток або заробіток за один день. Плата за день найманої праці — це 日給; пор. також 月収 і 年収.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1730030-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 日収は一万円です。
+- READING :: にっしゅうはいちまんえんです。
+- UK :: Денний дохід становить десять тисяч єн.
+- FOCUS :: 日収
+*** ex-1730030-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨の日は客が少なく、日収が半分になる。
+- READING :: あめのひはきゃくがすくなく、にっしゅうがはんぶんになる。
+- UK :: У дощові дні клієнтів мало, і денний заробіток зменшується вдвічі.
+- FOCUS :: 日収
+*** ex-1730030-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 屋台の日収は天気に左右されるため、毎月の収入を予想するのは難しい。
+- READING :: やたいのにっしゅうはてんきにさゆうされるため、まいつきのしゅうにゅうをよそうするのはむずかしい。
+- UK :: Денний дохід вуличної ятки залежить від погоди, тому передбачити місячний заробіток важко.
+- FOCUS :: 日収
+
+* Sense s-1730030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 842aac8ad3d2ef01bccd307e5b964248fe1a0a811545880e111e7783171792ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tageseinkommen
+** Ukrainian glosses
+
+* Sense s-1730030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a6b352970745553f5595819b52d78c7ec08b4e767b3250a100fbb3720b6bb09d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730030-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: дневной доход, поступления за день
+** Ukrainian glosses
+
+* Sense s-1730030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 26d9012e66d17c25089df8162df8050a95bad8f80a8b0c1594bd1253e7d77675
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730030-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dagsinkomst
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1730030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1730030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: にっしゅう

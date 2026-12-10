@@ -1,0 +1,160 @@
+#+TITLE: 刀背
+#+JMDICT_ID: 1582250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうはい
+#+ROMAJI: touhai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1582250-001
+:PROPERTIES:
+:TEXT: 刀背
+:END:
+** Reading rd-1582250-001
+:PROPERTIES:
+:TEXT: とうはい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1582250-002
+:PROPERTIES:
+:TEXT: むね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- gikun
+
+* Sense s-1582250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3f6e7f45da13218fe39b042bbfaee59260a554cf8da0c1288ffbcae1dd97a1a8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 棟・むね・2
+** English glosses
+- back of a sword
+** Ukrainian glosses
+*** uk-s-1582250-001-001
+:PROPERTIES:
+:END:
+- text :: обух клинка
+** Learner notes
+*** note-s-1582250-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін з описів однолезових клинків. У музейних каталогах цю частину часто називають 棟.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1582250-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 刀背に小さな傷がある。
+- READING :: とうはいにちいさなきずがある。
+- UK :: На обусі клинка є невелика подряпина.
+- FOCUS :: 刀背
+*** ex-1582250-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 展示の写真では、刀背の形がよく分かる。
+- READING :: てんじのしゃしんでは、とうはいのかたちがよくわかる。
+- UK :: На фото в експозиції добре видно форму обуха.
+- FOCUS :: 刀背
+*** ex-1582250-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 学芸員は、刀背の厚みが根元から先に向かってどう変わるかを図で示した。
+- READING :: がくげいいんは、とうはいのあつみがねもとからさきにむかってどうかわるかをずでしめした。
+- UK :: Працівник музею показав на схемі, як змінюється товщина обуха від основи клинка до вістря.
+- FOCUS :: 刀背
+
+* Sense s-1582250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59ad629321600f527658948a5b564d8732da35fb66a7a94b21138bfd633e63bc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1582250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwertrücken
+*** en-s-1582250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klingenrücken
+** Ukrainian glosses
+
+* Sense s-1582250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2cb5c9a1ce6b1b8823e244ef5a2c23de6b54dfa7326cbcd23bbdb2c2abaf4c9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1582250-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: обух клинка (сабли)
+*** en-s-1582250-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: тупая сторона сабли
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1582250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1582250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: とうはい

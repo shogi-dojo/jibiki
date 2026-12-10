@@ -1,0 +1,116 @@
+#+TITLE: 浮心
+#+JMDICT_ID: 1748540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふしん
+#+ROMAJI: fushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1748540-001
+:PROPERTIES:
+:TEXT: 浮心
+:END:
+** Reading rd-1748540-001
+:PROPERTIES:
+:TEXT: ふしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1748540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 64b4fe6d8d9d68ab986863a304c80c347ed77ba99815517239ff99f34a58ba5b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- center of buoyancy
+- centre of buoyancy
+** Ukrainian glosses
+*** uk-s-1748540-001-001
+:PROPERTIES:
+:END:
+- text :: центр плавучості; центр водотоннажності
+** Learner notes
+*** note-s-1748540-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін фізики й суднобудування: точка прикладання виштовхувальної сили. Його розглядають разом із 重心, коли оцінюють остійність судна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1748540-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 船が傾くと浮心も動く。
+- READING :: ふねがかたむくとふしんもうごく。
+- UK :: Коли судно нахиляється, центр плавучості теж зміщується.
+- FOCUS :: 浮心
+*** ex-1748540-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この図では、重心と浮心の位置を点で示している。
+- READING :: このずでは、じゅうしんとふしんのいちをてんでしめしている。
+- UK :: На цій схемі центр мас і центр плавучості позначено точками.
+- FOCUS :: 浮心
+*** ex-1748540-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 潜水艦を設計するときは、水中で安定した姿勢を保てるように、浮心を重心より高い位置に置く必要がある。
+- READING :: せんすいかんをせっけいするときは、すいちゅうであんていしたしせいをたもてるように、ふしんをじゅうしんよりたかいいちにおくひつようがある。
+- UK :: Проєктуючи підводний човен, центр плавучості потрібно розташувати вище від центра мас, щоб човен зберігав стійке положення під водою.
+- FOCUS :: 浮心
+
+* Sense s-1748540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad41ad77f2b52c31f05d47db80db3d9a528a12b929666e528b0c794ca98eb6e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1748540-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: центр плавучести
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1748540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1748540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ふしん

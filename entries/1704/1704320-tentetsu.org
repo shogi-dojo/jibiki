@@ -1,0 +1,142 @@
+#+TITLE: 転轍
+#+JMDICT_ID: 1704320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんてつ
+#+ROMAJI: tentetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1704320-001
+:PROPERTIES:
+:TEXT: 転轍
+:END:
+** Reading rd-1704320-001
+:PROPERTIES:
+:TEXT: てんてつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1704320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4651f533551cd9d4cca7fe6a44093cf99f92f061890fdf225d3f9e729838b71a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- switching or shunting (of a rail car)
+** Ukrainian glosses
+*** uk-s-1704320-001-001
+:PROPERTIES:
+:END:
+- text :: переведення стрілки; переведення (вагона, потяга) на іншу колію
+** Learner notes
+*** note-s-1704320-001-001
+:PROPERTIES:
+:END:
+- UK :: Залізничний термін. Найчастіше трапляється у складі слів 転轍機 «стрілковий перевід» і 転轍手 «стрілочник»; нині частіше вживають ポイント.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1704320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 駅員が転轍を行う。
+- READING :: えきいんがてんてつをおこなう。
+- UK :: Працівник станції переводить стрілку.
+- FOCUS :: 転轍
+*** ex-1704320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は手動で転轍していた。
+- READING :: むかしはしゅどうでてんてつしていた。
+- UK :: Колись стрілки переводили вручну.
+- FOCUS :: 転轍
+*** ex-1704320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 転轍の誤りが原因で、貨物列車が別の線路に入ってしまった。
+- READING :: てんてつのあやまりがげんいんで、かもつれっしゃがべつのせんろにはいってしまった。
+- UK :: Через помилку під час переведення стрілки вантажний потяг потрапив не на ту колію.
+- FOCUS :: 転轍
+
+* Sense s-1704320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5977231735f6d827662fb4965d5c7c346c4365c4a7e5f5b69e9c4847a6df2ae9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1704320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stellen einer Weiche
+** Ukrainian glosses
+
+* Sense s-1704320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 709b366203a92216b61249a34c23fd18a09ce05114a401de3a4d26076ba6be00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1704320-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ж.-д.) маневрирование
+*** en-s-1704320-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} переводить на другой путь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1704320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1704320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: てんてつ

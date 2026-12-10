@@ -1,0 +1,170 @@
+#+TITLE: 日夕
+#+JMDICT_ID: 1729990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にっせき
+#+ROMAJI: nisseki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1729990-001
+:PROPERTIES:
+:TEXT: 日夕
+:END:
+** Reading rd-1729990-001
+:PROPERTIES:
+:TEXT: にっせき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1729990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28d1a37c034cd9f828860ea1ed81999706401428627de8c305464c83539e3c82
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- n
+** English glosses
+- day and night
+- nightfall
+** Ukrainian glosses
+*** uk-s-1729990-001-001
+:PROPERTIES:
+:END:
+- text :: день і ніч; вдень і ввечері; надвечір'я
+** Learner notes
+*** note-s-1729990-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, властиве літературним і старішим текстам. Як прислівник передає безперервність дії; у розмові природніше сказати 一日中 або いつも.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1729990-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 彼は日夕、研究に励んだ。
+- READING :: かれはにっせき、けんきゅうにはげんだ。
+- UK :: Він день і ніч старанно працював над дослідженням.
+- FOCUS :: 日夕
+*** ex-1729990-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は日夕、息子の無事を祈っていた。
+- READING :: はははにっせき、むすこのぶじをいのっていた。
+- UK :: Мати вдень і вночі молилася, щоб із сином усе було гаразд.
+- FOCUS :: 日夕
+*** ex-1729990-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 師と日夕をともにした数年間が、その後の私の生き方を決めたと言ってもよい。
+- READING :: しとにっせきをともにしたすうねんかんが、そのごのわたしのいきかたをきめたといってもよい。
+- UK :: Можна сказати, що кілька років, коли я день у день був поруч з учителем, визначили моє подальше життя.
+- FOCUS :: 日夕
+
+* Sense s-1729990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dddfc50d236b1492f7fe3fa5d663e04ea6e117b33625c4ce46b14ffb1dd60d64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1729990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tag und Nacht
+** Ukrainian glosses
+
+* Sense s-1729990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 425453b9c40227ea1d42e31d40cfd2e04865dd96a482ff0a11f09c512e532a32
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1729990-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alkony
+** Ukrainian glosses
+
+* Sense s-1729990-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4a4ff1aebcebe50b8c200e7bfe7aee351656c7fc8dbde7993195ed4ec5efaa92
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1729990-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) утро и вечер; день и ночь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1729990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1729990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: にっせき
+** Accent accent-rd-1729990-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1729990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: にっせき

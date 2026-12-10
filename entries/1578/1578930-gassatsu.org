@@ -1,0 +1,159 @@
+#+TITLE: 合冊
+#+JMDICT_ID: 1578930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がっさつ
+#+ROMAJI: gassatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1578930-001
+:PROPERTIES:
+:TEXT: 合冊
+:END:
+** Reading rd-1578930-001
+:PROPERTIES:
+:TEXT: がっさつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1578930-002
+:PROPERTIES:
+:TEXT: ごうさつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1578930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e96f68ce7aee37f24dd9452537af5d77eb6483baaedbbae93978be5e10295997
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- collection in one volume
+** Ukrainian glosses
+*** uk-s-1578930-001-001
+:PROPERTIES:
+:END:
+- text :: об'єднання в один том; об'єднане видання
+** Learner notes
+*** note-s-1578930-001-001
+:PROPERTIES:
+:END:
+- UK :: У видавничій і бібліотечній справі з ～を合冊する перелічують матеріали, а з ～と合冊になっている вказують, із чим їх видано разом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1578930-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 上下巻を合冊した。
+- READING :: じょうげかんをがっさつした。
+- UK :: Верхній і нижній томи об'єднали в один.
+- FOCUS :: 合冊した
+*** ex-1578930-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この本は、雑誌の春号と夏号を合冊したものだ。
+- READING :: このほんは、ざっしのはるごうとなつごうをがっさつしたものだ。
+- UK :: У цій книжці зібрано весняний і літній випуски журналу.
+- FOCUS :: 合冊した
+*** ex-1578930-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 図書館では、ばらばらになりやすい薄い冊子を合冊して、書庫で保管している。
+- READING :: としょかんでは、ばらばらになりやすいうすいさっしをがっさつして、しょこでほかんしている。
+- UK :: У бібліотеці тонкі брошури, які легко розгубити, зшивають в один том і зберігають у книгосховищі.
+- FOCUS :: 合冊して
+
+* Sense s-1578930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f8103715f34d88475e3455e3a1c587e5614533fdf6e82c122bbfcca5259a8c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zu einem Buch gebundene Hefte
+** Ukrainian glosses
+
+* Sense s-1578930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 962bd91dde949b893f9186670ad184cd380682548cbb0113450d60e402677a1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578930-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {…と～である} быть переплетённым (объединённым) (с чем-л.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1578930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1578930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: がっさつ
+** Accent accent-rd-1578930-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1578930-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ごうさつ

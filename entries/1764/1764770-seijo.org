@@ -1,0 +1,135 @@
+#+TITLE: 整除
+#+JMDICT_ID: 1764770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいじょ
+#+ROMAJI: seijo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1764770-001
+:PROPERTIES:
+:TEXT: 整除
+:END:
+** Reading rd-1764770-001
+:PROPERTIES:
+:TEXT: せいじょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1764770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b0e5abc3fb3b98352eb66a6c0d134c36c067c7742c97c3a5cfda0ec4669f110
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- exact division
+** Ukrainian glosses
+*** uk-s-1764770-001-001
+:PROPERTIES:
+:END:
+- text :: ділення без остачі; ділення націло
+** Learner notes
+*** note-s-1764770-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін: 整除できる «ділиться націло». У розмовній мові частіше кажуть 割り切れる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1764770-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 十二は三で整除できる。
+- READING :: じゅうにはさんでせいじょできる。
+- UK :: Дванадцять ділиться на три без остачі.
+- FOCUS :: 整除
+*** ex-1764770-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この数は七で整除される。
+- READING :: このかずはななでせいじょされる。
+- UK :: Це число ділиться на сім націло.
+- FOCUS :: 整除
+*** ex-1764770-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ある整数が九で整除されるかどうかは、各桁の数字の和を調べれば分かる。
+- READING :: あるせいすうがきゅうでせいじょされるかどうかは、かくけたのすうじのわをしらべればわかる。
+- UK :: Чи ділиться ціле число на дев'ять без остачі, можна дізнатися, перевіривши суму його цифр.
+- FOCUS :: 整除
+
+* Sense s-1764770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e17cd7ab64d033a33bdac7aa2ffd89b54aa5c3b3455b1bf3815e25cdd1c1b11
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1764770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teilbarkeit
+** Ukrainian glosses
+
+* Sense s-1764770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 87f52c6f4ff2dbff5b25425b71fab4b112d84bee394b00a5d5b5fbfef2f0ae1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1764770-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) делимость
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1764770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1764770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: せいじょ

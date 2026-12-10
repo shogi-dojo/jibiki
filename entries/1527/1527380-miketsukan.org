@@ -1,0 +1,150 @@
+#+TITLE: 未決監
+#+JMDICT_ID: 1527380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みけつかん
+#+ROMAJI: miketsukan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1527380-001
+:PROPERTIES:
+:TEXT: 未決監
+:END:
+** Reading rd-1527380-001
+:PROPERTIES:
+:TEXT: みけつかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1527380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 69c28f8f327b2c6bab49fcb25964cd9eb0c7336c12872a2e783571dcf8d69dca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- detention prison
+** Ukrainian glosses
+*** uk-s-1527380-001-001
+:PROPERTIES:
+:END:
+- text :: в'язниця для досудового тримання; слідчий ізолятор
+** Learner notes
+*** note-s-1527380-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін. Ієрогліфи 未決 вказують на те, що у справі ще немає остаточного судового рішення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1527380-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ここには未決監があった。
+- READING :: ここにはみけつかんがあった。
+- UK :: Тут була в'язниця для досудового тримання.
+- FOCUS :: 未決監
+*** ex-1527380-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い地図には、裁判所の裏に未決監が描かれている。
+- READING :: ふるいちずには、さいばんしょのうらにみけつかんがえがかれている。
+- UK :: На старій карті за будівлею суду позначено слідчий ізолятор.
+- FOCUS :: 未決監
+*** ex-1527380-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 当時の記録によると、彼は裁判が始まるまでの数か月を未決監で過ごした。
+- READING :: とうじのきろくによると、かれはさいばんがはじまるまでのすうかげつをみけつかんですごした。
+- UK :: Згідно з тогочасними записами, до початку суду він провів кілька місяців у слідчому ізоляторі.
+- FOCUS :: 未決監
+
+* Sense s-1527380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 357db3036c659a1b1d71df6b9a0010e081e30b7719a506f2a760c732977503cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1527380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untersuchungsgefängnis
+** Ukrainian glosses
+
+* Sense s-1527380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5a00e0dbd9bbe729ccf157bd5411c819ab33ecc83ded812d50691d13ba024539
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1527380-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: дом (камера) предварительного заключения
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1527380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1527380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: みけつかん
+** Accent accent-rd-1527380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1527380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: みけつかん

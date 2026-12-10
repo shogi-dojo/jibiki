@@ -1,0 +1,177 @@
+#+TITLE: 曲がり尺
+#+JMDICT_ID: 1578095
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まがりがね
+#+ROMAJI: magarigane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1578095-001
+:PROPERTIES:
+:TEXT: 曲がり尺
+:END:
+** Written form wf-1578095-002
+:PROPERTIES:
+:TEXT: 曲り尺
+:END:
+** Written form wf-1578095-003
+:PROPERTIES:
+:TEXT: 曲がり金
+:END:
+** Written form wf-1578095-004
+:PROPERTIES:
+:TEXT: 曲り金
+:END:
+** Reading rd-1578095-001
+:PROPERTIES:
+:TEXT: まがりがね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1578095-002
+:PROPERTIES:
+:TEXT: まがりじゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 曲がり尺
+- 曲り尺
+
+* Sense s-1578095-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a18748e1a271ec93cb451181c04eba605ebd71ea00f99a633b7dfca112fde78
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 曲尺
+** English glosses
+- carpenter's square
+** Ukrainian glosses
+*** uk-s-1578095-001-001
+:PROPERTIES:
+:END:
+- text :: теслярський кутник
+** Learner notes
+*** note-s-1578095-001-001
+:PROPERTIES:
+:END:
+- UK :: Ним перевіряють прямий кут і розмічають лінії розпилу. У сучасному вжитку поширена також назва 曲尺（さしがね）.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1578095-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 曲がり尺を使う。
+- READING :: まがりがねをつかう。
+- UK :: Користуюся теслярським кутником.
+- FOCUS :: 曲がり尺
+*** ex-1578095-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 曲がり尺を板に当てて、線を引いた。
+- READING :: まがりがねをいたにあてて、せんをひいた。
+- UK :: Я приклав кутник до дошки й провів лінію.
+- FOCUS :: 曲がり尺
+*** ex-1578095-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 棚を組み立てる前に、切った板の角が直角かどうか、曲がり尺で確かめた。
+- READING :: たなをくみたてるまえに、きったいたのかどがちょっかくかどうか、まがりがねでたしかめた。
+- UK :: Перед тим як зібрати полицю, я кутником перевірив, чи під прямим кутом обрізано дошки.
+- FOCUS :: 曲がり尺
+
+* Sense s-1578095-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 39c8bee0ac61b8d66c39733309b28cbb7fb90b17dee3d21575f018a7461f9694
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- common Japanese foot
+** Ukrainian glosses
+*** uk-s-1578095-002-001
+:PROPERTIES:
+:END:
+- text :: звичайний японський фут; шяку
+** Learner notes
+*** note-s-1578095-002-001
+:PROPERTIES:
+:END:
+- UK :: Одиниця традиційної міри довжини, близько 30,3 см. Пов'язана з теслярською шкалою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1578095-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 49be10116336dc118308b46031f052b7b8f0acbae304f2eece0e85325b87b010
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578095-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zimmermannswinkel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1578095-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1578095-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: まがりがね
+** Accent accent-rd-1578095-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1578095-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: まがりじゃく

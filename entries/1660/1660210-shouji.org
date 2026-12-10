@@ -1,0 +1,153 @@
+#+TITLE: 消磁
+#+JMDICT_ID: 1660210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうじ
+#+ROMAJI: shouji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1660210-001
+:PROPERTIES:
+:TEXT: 消磁
+:END:
+** Reading rd-1660210-001
+:PROPERTIES:
+:TEXT: しょうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1660210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2e4042dcabbd6ae017d37044aa819063f292ac7f2aedd21107e4299b7c99bb4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- demagnetization
+- demagnetisation
+- degaussing
+** Ukrainian glosses
+*** uk-s-1660210-001-001
+:PROPERTIES:
+:END:
+- text :: розмагнічування
+** Learner notes
+*** note-s-1660210-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін: ідеться про магнітні стрічки, диски, екрани, корпуси кораблів. Уживається і як дієслово 消磁する; антонім — 着磁 або 磁化.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1660210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: テープを消磁する。
+- READING :: てーぷをしょうじする。
+- UK :: Розмагнічувати стрічку.
+- FOCUS :: 消磁
+*** ex-1660210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古いハードディスクは消磁してから捨てます。
+- READING :: ふるいはーどでぃすくはしょうじしてからすてます。
+- UK :: Старі жорсткі диски ми викидаємо лише після розмагнічування.
+- FOCUS :: 消磁
+*** ex-1660210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 磁気カードは強い磁石に近づけると消磁され、使えなくなることがある。
+- READING :: じきかーどはつよいじしゃくにちかづけるとしょうじされ、つかえなくなることがある。
+- UK :: Якщо піднести магнітну картку до сильного магніту, вона може розмагнітитися й перестати працювати.
+- FOCUS :: 消磁
+
+* Sense s-1660210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0da06a677131141d1439cc6842452ee01c973aa66de67ee30dc4a0db0cc3b9ec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1660210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entmagnetisierung
+** Ukrainian glosses
+
+* Sense s-1660210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 78b96246c3e8dac2986ceaf69b236c129f38b893fdac15dd858baf22a00ca688
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1660210-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lemágnesezés
+** Ukrainian glosses
+
+* Sense s-1660210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e90dc46911705dd304a75f2b55efa98de197f682d232209097d59b54ba1f5e18
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1660210-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) размагничивание
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1660210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1660210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: しょうじ

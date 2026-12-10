@@ -1,0 +1,169 @@
+#+TITLE: 応訴
+#+JMDICT_ID: 1684450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おうそ
+#+ROMAJI: ouso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1684450-001
+:PROPERTIES:
+:TEXT: 応訴
+:END:
+** Reading rd-1684450-001
+:PROPERTIES:
+:TEXT: おうそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1684450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 71c46d7c8c26ce359db754e34aec4fc6681746a7bf4c225f83a88676079eff85
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- countersuit
+** Ukrainian glosses
+*** uk-s-1684450-001-001
+:PROPERTIES:
+:END:
+- text :: зустрічний позов; судова відповідь на позов
+** Learner notes
+*** note-s-1684450-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний термін. У сучасному праві це передусім участь відповідача у справі та захист від позову; власне зустрічний позов точніше називати 反訴.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1684450-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 会社は応訴した。
+- READING :: かいしゃはおうそした。
+- UK :: Компанія дала судову відповідь на позов.
+- FOCUS :: 応訴した
+*** ex-1684450-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 訴えられたので、弁護士と相談して応訴することにした。
+- READING :: うったえられたので、べんごしとそうだんしておうそすることにした。
+- UK :: На мене подали до суду, тож, порадившись з адвокатом, я вирішив захищатися в суді.
+- FOCUS :: 応訴する
+*** ex-1684450-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 被告側は請求には根拠がないとして応訴し、裁判は三年以上も続くことになった。
+- READING :: ひこくがわはせいきゅうにはこんきょがないとしておうそし、さいばんはさんねんいじょうもつづくことになった。
+- UK :: Відповідач заперечив проти позову в суді, назвавши вимоги безпідставними, і процес затягнувся більш ніж на три роки.
+- FOCUS :: 応訴し
+
+* Sense s-1684450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b652baf657221ee2a42f87eb5db88588d4e48eecad079b9e0196efcb3012203f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1684450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einlassung
+*** en-s-1684450-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klageerwiderung
+** Ukrainian glosses
+
+* Sense s-1684450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 88fd8c0db8b9da45182fd9c7adfb80973aa0423a272c511ea95abc100f317e53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1684450-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: встречный иск
+*** en-s-1684450-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} подавать встречный иск
+** Ukrainian glosses
+
+* Sense s-1684450-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9d71b72ce8fa8d09fb9cfb06f4b545695b8705dfd8b8140c99ad6ec4150f0fd4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1684450-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: contestación a la demanda
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1684450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1684450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: おうそ

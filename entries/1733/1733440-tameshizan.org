@@ -1,0 +1,159 @@
+#+TITLE: 試し算
+#+JMDICT_ID: 1733440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ためしざん
+#+ROMAJI: tameshizan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1733440-001
+:PROPERTIES:
+:TEXT: 試し算
+:END:
+** Written form wf-1733440-002
+:PROPERTIES:
+:TEXT: ためし算
+:END:
+*** Information
+- sK
+** Reading rd-1733440-001
+:PROPERTIES:
+:TEXT: ためしざん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1733440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6fc575fdb16e14168edd88f56a1b08669c2de5890ca040cdb977c6deab1b0a75
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 検算
+** English glosses
+- checking a calculation
+** Ukrainian glosses
+*** uk-s-1733440-001-001
+:PROPERTIES:
+:END:
+- text :: перевірка обчислення; перевірка зворотною дією
+** Learner notes
+*** note-s-1733440-001-001
+:PROPERTIES:
+:END:
+- UK :: Типове слово для уроків арифметики: віднімання перевіряють додаванням, ділення — множенням. Синонім — 検算. Часто вживається з する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1733440-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 必ず試し算をしなさい。
+- READING :: かならずためしざんをしなさい。
+- UK :: Обов'язково перевіряйте обчислення.
+- FOCUS :: 試し算
+*** ex-1733440-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試し算をしたら、答えが間違っていた。
+- READING :: ためしざんをしたら、こたえがまちがっていた。
+- UK :: Я перевірив обчислення, і відповідь виявилася неправильною.
+- FOCUS :: 試し算
+*** ex-1733440-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 割り算の答えが正しいかどうかは、割る数と商を掛けて余りを足す試し算で確かめられる。
+- READING :: わりざんのこたえがただしいかどうかは、わるかずとしょうをかけてあまりをたすためしざんでたしかめられる。
+- UK :: Чи правильно виконано ділення, можна з'ясувати перевіркою: помножити дільник на частку й додати остачу.
+- FOCUS :: 試し算
+
+* Sense s-1733440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 49c44676e058b168ce0fe0271b7d81fc2b9224f5c797ec3925acc6dc2fbdc82f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1733440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überprüfung einer Rechnung
+** Ukrainian glosses
+
+* Sense s-1733440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 281f4fc328f91cc6a4a6dbdf0fa6508e39aff872fb572580f705fb338dd3bbfe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1733440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: egyeztetés
+** Ukrainian glosses
+
+* Sense s-1733440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d51a9d5134c23958d049e2592a7b90e9c284755ad3b57355d60111446b5634bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1733440-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пересчёт, проверка счёта
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1733440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1733440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ためしざん

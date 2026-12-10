@@ -1,0 +1,146 @@
+#+TITLE: 押し借り
+#+JMDICT_ID: 1790330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おしがり
+#+ROMAJI: oshigari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790330-001
+:PROPERTIES:
+:TEXT: 押し借り
+:END:
+** Written form wf-1790330-002
+:PROPERTIES:
+:TEXT: 押借り
+:END:
+** Reading rd-1790330-001
+:PROPERTIES:
+:TEXT: おしがり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a19fd5ad64c2f3495a9ab1c857e27e5973cf35d52b1c93d6aba7e9418bc69f40
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- forced borrowing
+** Ukrainian glosses
+*** uk-s-1790330-001-001
+:PROPERTIES:
+:END:
+- text :: примусова позика; вимагання грошей у борг
+** Learner notes
+*** note-s-1790330-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто про пограбування, замасковане під позику, без наміру повертати. Слово книжне й трохи застаріле; уживається з する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790330-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 押し借りはやめなさい。
+- READING :: おしがりはやめなさい。
+- UK :: Годі вимагати гроші в борг!
+- FOCUS :: 押し借り
+*** ex-1790330-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先輩に押し借りされて困っている。
+- READING :: せんぱいにおしがりされてこまっている。
+- UK :: Старший колега силоміць позичає в мене гроші, і я не знаю, що робити.
+- FOCUS :: 押し借りされて
+*** ex-1790330-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔、浪人たちは町の商人から押し借りをして、返すつもりなど全くなかった。
+- READING :: むかし、ろうにんたちはまちのしょうにんからおしがりをして、かえすつもりなどまったくなかった。
+- UK :: Колись безпритульні самураї силоміць позичали гроші в міських купців і зовсім не збиралися їх повертати.
+- FOCUS :: 押し借り
+
+* Sense s-1790330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9c04caab7f1da1c595bcdeb64ae55b79bf4484112b502c67dd7c19e46fb875b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gewaltsam entleihen
+** Ukrainian glosses
+
+* Sense s-1790330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 375298a4bf8f19189489e54afe2b346b326f35c3481cf7a98593e33f89ebdd8d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790330-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: насильственный заём [денег]
+*** en-s-1790330-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} вымогать ссуду (деньги в долг); (перен.) обирать (кого-л.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: おしがり

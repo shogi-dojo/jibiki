@@ -1,0 +1,136 @@
+#+TITLE: 直読
+#+JMDICT_ID: 1788340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょくどく
+#+ROMAJI: chokudoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1788340-001
+:PROPERTIES:
+:TEXT: 直読
+:END:
+** Reading rd-1788340-001
+:PROPERTIES:
+:TEXT: ちょくどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1788340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 888375e32e2bc40221c9514145692a0c026d36cad2df9e73d9045efe76cd79c2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- adj-no
+** English glosses
+- reading (Chinese) without syntactical rearrangement into Japanese
+** Ukrainian glosses
+*** uk-s-1788340-001-001
+:PROPERTIES:
+:END:
+- text :: читання китайського тексту в оригінальному порядку слів
+** Learner notes
+*** note-s-1788340-001-001
+:PROPERTIES:
+:END:
+- UK :: Протилежний спосіб — 訓読: текст переставляють на японський лад за допомогою службових позначок 返り点.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1788340-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 漢文を直読する。
+- READING :: かんぶんをちょくどくする。
+- UK :: Класичний китайський текст читають у первісному порядку слів.
+- FOCUS :: 直読する
+*** ex-1788340-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生は漢文の直読を勧めた。
+- READING :: せんせいはかんぶんのちょくどくをすすめた。
+- UK :: Учитель порадив читати класичні китайські тексти без перестановки слів.
+- FOCUS :: 直読
+*** ex-1788340-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 返り点を使わずに漢文を直読すると、中国語の語順のまま意味をつかむ力が身につく。
+- READING :: かえりてんをつかわずにかんぶんをちょくどくすると、ちゅうごくごのごじゅんのままいみをつかむちからがみにつく。
+- UK :: Якщо читати класичний китайський текст без позначок перестановки, вчишся розуміти зміст у китайському порядку слів.
+- FOCUS :: 直読すると
+
+* Sense s-1788340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9bdf95796a8365612378b2008fc4c9b5ad9753ea4a051b170f00fbbf452e881b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1788340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lesung von Kanbun in sinojapanischer Lesung und in der ursprünglichen Reihenfolge
+** Ukrainian glosses
+
+* Sense s-1788340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 138fe79c10086c038aacc2922cc20b10066d69210d6f5e5c946ac90e5dcee581
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1788340-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чтение китайских текстов без использования каэритэн
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1788340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1788340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ちょくどく

@@ -1,0 +1,175 @@
+#+TITLE: 近火
+#+JMDICT_ID: 1650360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きんか
+#+ROMAJI: kinka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1650360-001
+:PROPERTIES:
+:TEXT: 近火
+:END:
+** Reading rd-1650360-001
+:PROPERTIES:
+:TEXT: きんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1650360-002
+:PROPERTIES:
+:TEXT: ちかび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1650360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8915c4230a51f2c1fe8fa8bbaa6d4a18cae638d3ec0ad0434243092233179aba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fire in the neighborhood
+- fire in the neighbourhood
+** Ukrainian glosses
+*** uk-s-1650360-001-001
+:PROPERTIES:
+:END:
+- text :: пожежа поблизу; пожежа по сусідству
+** Learner notes
+*** note-s-1650360-001-001
+:PROPERTIES:
+:END:
+- UK :: У вислові 近火見舞い йдеться про вияв співчуття й турботи до людей, біля яких сталася пожежа. Слово має книжний відтінок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1650360-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 昨夜、近火があった。
+- READING :: さくや、きんかがあった。
+- UK :: Минулої ночі неподалік сталася пожежа.
+- FOCUS :: 近火
+*** ex-1650360-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近火の知らせを受けて、祖母はすぐに窓を閉めた。
+- READING :: きんかのしらせをうけて、そぼはすぐにまどをしめた。
+- UK :: Довідавшись, що поблизу пожежа, бабуся відразу зачинила вікна.
+- FOCUS :: 近火
+*** ex-1650360-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 近火の煙が風で流れてきたため、店では客を裏口から外に案内した。
+- READING :: きんかのけむりがかぜでながれてきたため、みせではきゃくをうらぐちからそとにあんないした。
+- UK :: Вітер приніс дим від пожежі поблизу, тож працівники крамниці вивели відвідувачів надвір через чорний хід.
+- FOCUS :: 近火
+
+* Sense s-1650360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc886e788369d779ce0636563d774f17cf93d85374be5dee6b94168ef41327a5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brand in der Nachbarschaft
+** Ukrainian glosses
+
+* Sense s-1650360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e72769d7c162dacac6bff1d56e99094cd1ece68b91c59bb21dbc270097b8ee3b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650360-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пожар по соседству (поблизости)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1650360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1650360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: きんか
+** Accent accent-rd-1650360-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1650360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: きんか
+** Accent accent-rd-1650360-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1650360-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ちかび

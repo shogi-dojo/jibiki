@@ -1,0 +1,160 @@
+#+TITLE: じり安
+#+JMDICT_ID: 1635150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じりやす
+#+ROMAJI: jiriyasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1635150-001
+:PROPERTIES:
+:TEXT: じり安
+:END:
+** Written form wf-1635150-002
+:PROPERTIES:
+:TEXT: ジリ安
+:END:
+** Reading rd-1635150-001
+:PROPERTIES:
+:TEXT: じりやす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- じり安
+** Reading rd-1635150-002
+:PROPERTIES:
+:TEXT: ジリやす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ジリ安
+
+* Sense s-1635150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c517df91fd147f34b3d15277869f06a4f040c248f5be0c3fe84143f718f915cd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gradual decline (of stock prices)
+** Ukrainian glosses
+*** uk-s-1635150-001-001
+:PROPERTIES:
+:END:
+- text :: поступове зниження біржових котирувань; повільне падіння цін на акції
+** Learner notes
+*** note-s-1635150-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін біржових оглядів. Описує рух дрібними кроками. Часто вживається в сполуці じり安が続く.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1635150-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 株価はじり安だ。
+- READING :: かぶかはじりやすだ。
+- UK :: Ціни на акції потроху падають.
+- FOCUS :: じり安
+*** ex-1635150-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先週から、この会社の株はじり安が続いている。
+- READING :: せんしゅうから、このかいしゃのかぶはじりやすがつづいている。
+- UK :: Із минулого тижня акції цієї компанії поступово дешевшають.
+- FOCUS :: じり安
+*** ex-1635150-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 午前中は買いが先行したものの、午後に入ると取引が細り、相場はじり安となった。
+- READING :: ごぜんちゅうはかいがせんこうしたものの、ごごにはいるととりひきがほそり、そうばはじりやすとなった。
+- UK :: До обіду переважали купівлі, але в другій половині дня торги стихли й котирування почали поступово знижуватися.
+- FOCUS :: じり安
+
+* Sense s-1635150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6dd262e0ed4c9712020df587ab04e05a9e2c6f7fff4b52322a00163c7334c7e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1635150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kursverlust
+*** en-s-1635150-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fallende Tendenz
+*** en-s-1635150-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Baissestimmung
+** Ukrainian glosses
+
+* Sense s-1635150-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 20fa74cdaee9e7aca8f4921c9184790c28cdacdb8395bda0403c22165d978bb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1635150-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (бирж.) тенденция к понижению
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1635150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1635150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: じりやす

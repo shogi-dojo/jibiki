@@ -1,0 +1,155 @@
+#+TITLE: 藁紙
+#+JMDICT_ID: 1562730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わらがみ
+#+ROMAJI: waragami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1562730-001
+:PROPERTIES:
+:TEXT: 藁紙
+:END:
+** Written form wf-1562730-002
+:PROPERTIES:
+:TEXT: わら紙
+:END:
+** Reading rd-1562730-001
+:PROPERTIES:
+:TEXT: わらがみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1562730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19f4ea76614ecf61d548e57f274f62ae58f95606395906c44165afdb088fa898
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- straw paper
+- rice paper
+** Ukrainian glosses
+*** uk-s-1562730-001-001
+:PROPERTIES:
+:END:
+- text :: папір із соломи; солом'яний папір
+** Learner notes
+*** note-s-1562730-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово трапляється в описах старих шкільних зошитів і роздаткових матеріалів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1562730-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 藁紙に字を書いた。
+- READING :: わらがみにじをかいた。
+- UK :: Я написав літери на солом'яному папері.
+- FOCUS :: 藁紙
+*** ex-1562730-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は藁紙に買い物のメモを書いた。
+- READING :: そぼはわらがみにかいもののめもをかいた。
+- UK :: Бабуся записала на солом'яному папері, що треба купити.
+- FOCUS :: 藁紙
+*** ex-1562730-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い資料を整理していたら、藁紙に印刷された学校のお知らせが出てきた。
+- READING :: ふるいしりょうをせいりしていたら、わらがみにいんさつされたがっこうのおしらせがでてきた。
+- UK :: Перебираючи старі документи, я натрапив на шкільне оголошення, надруковане на солом'яному папері.
+- FOCUS :: 藁紙
+
+* Sense s-1562730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7e039de7330aae27a5a6b5c28f9c565db5ffd15dffa8afd5355af49f1466b62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strohpapier
+** Ukrainian glosses
+
+* Sense s-1562730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6334fffd4f5dcf980206267c474263f3fe3179f15cf055776317a6052b36657
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562730-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: рисовая бумага
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1562730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1562730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: わらがみ
+** Accent accent-rd-1562730-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1562730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: わらがみ

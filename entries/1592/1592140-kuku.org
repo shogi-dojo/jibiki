@@ -1,0 +1,136 @@
+#+TITLE: 句々
+#+JMDICT_ID: 1592140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くく
+#+ROMAJI: kuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1592140-001
+:PROPERTIES:
+:TEXT: 句々
+:END:
+** Written form wf-1592140-002
+:PROPERTIES:
+:TEXT: 句句
+:END:
+** Reading rd-1592140-001
+:PROPERTIES:
+:TEXT: くく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1592140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 830f2be6c181be552acaf16be1e0b4904892fdf4a0b463627dfd0652f8a44bc5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- every clause
+** Ukrainian glosses
+*** uk-s-1592140-001-001
+:PROPERTIES:
+:END:
+- text :: кожна фраза; кожен вислів
+** Learner notes
+*** note-s-1592140-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, доречне, коли автор приділяє увагу окремим частинам промови чи тексту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1592140-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 句々に重みがある。
+- READING :: くくにおもみがある。
+- UK :: Кожна фраза має вагу.
+- FOCUS :: 句々
+*** ex-1592140-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 短い手紙だが、句々に温かさが感じられる。
+- READING :: みじかいてがみだが、くくにあたたかさがかんじられる。
+- UK :: Лист короткий, але в кожній фразі відчувається тепло.
+- FOCUS :: 句々
+*** ex-1592140-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 祖父が残した手紙を何度も読み返すうちに、句々に込められた家族への思いが伝わってきた。
+- READING :: そふがのこしたてがみをなんどもよみかえすうちに、くくにこめられたかぞくへのおもいがつたわってきた。
+- UK :: Раз у раз перечитуючи дідусів лист, я дедалі виразніше відчував, скільки любові до родини він вклав у кожну фразу.
+- FOCUS :: 句々
+
+* Sense s-1592140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 729aac3938f682acfcbc4a77106163bc4340132fda750b2f0a6140a21d043444
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1592140-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) каждая фраза
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1592140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1592140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: くく
+** Accent accent-rd-1592140-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1592140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: くく

@@ -1,0 +1,148 @@
+#+TITLE: 布団蒸し
+#+JMDICT_ID: 1690840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふとんむし
+#+ROMAJI: futonmushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1690840-001
+:PROPERTIES:
+:TEXT: 布団蒸し
+:END:
+** Written form wf-1690840-002
+:PROPERTIES:
+:TEXT: 蒲団蒸し
+:END:
+** Written form wf-1690840-003
+:PROPERTIES:
+:TEXT: 布団蒸
+:END:
+** Reading rd-1690840-001
+:PROPERTIES:
+:TEXT: ふとんむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1690840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 32e196d3e6ea833805e8faac578be270caa2357e79ef53c1214d13bc7b2e28f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- burying a person under a futon
+** Ukrainian glosses
+*** uk-s-1690840-001-001
+:PROPERTIES:
+:END:
+- text :: накривання людини футоном і притискання зверху (жарт або знущання)
+** Learner notes
+*** note-s-1690840-001-001
+:PROPERTIES:
+:END:
+- UK :: Грубий жарт, відомий зі шкільних поїздок і гуртожитків. Насправді небезпечний, бо людина може задихнутися.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1690840-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 布団蒸しは危ない。
+- READING :: ふとんむしはあぶない。
+- UK :: Накривати людину футоном і притискати небезпечно.
+- FOCUS :: 布団蒸し
+*** ex-1690840-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 修学旅行の夜、友達に布団蒸しにされた。
+- READING :: しゅうがくりょこうのよる、ともだちにふとんむしにされた。
+- UK :: Уночі під час шкільної поїздки друзі накрили мене футоном і навалилися зверху.
+- FOCUS :: 布団蒸し
+*** ex-1690840-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ふざけて布団蒸しをしていた生徒たちは、窒息の恐れがあると先生にひどく叱られた。
+- READING :: ふざけてふとんむしをしていたせいとたちは、ちっそくのおそれがあるとせんせいにひどくしかられた。
+- UK :: Учнів, які жартома притискали товариша футонами, учитель суворо насварив, бо той міг задихнутися.
+- FOCUS :: 布団蒸し
+
+* Sense s-1690840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 341040b0b97cc0d64186a1a019b83f7c9a2e1b0c976491275d9af16c3e2347b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1690840-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (прост.) избиение под одеялом
+*** en-s-1690840-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～にする} избить под одеялом (втёмную)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1690840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1690840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ふとんむし
+** Accent accent-rd-1690840-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1690840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ふとんむし

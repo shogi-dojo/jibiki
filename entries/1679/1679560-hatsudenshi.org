@@ -1,0 +1,195 @@
+#+TITLE: 発電子
+#+JMDICT_ID: 1679560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はつでんし
+#+ROMAJI: hatsudenshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1679560-001
+:PROPERTIES:
+:TEXT: 発電子
+:END:
+** Reading rd-1679560-001
+:PROPERTIES:
+:TEXT: はつでんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1679560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7ab83f88ad22d7a37f71181c824187150b3d4ef00331f30a1d647ecbb00f7516
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- armature
+** Ukrainian glosses
+*** uk-s-1679560-001-001
+:PROPERTIES:
+:END:
+- text :: якір генератора
+** Learner notes
+*** note-s-1679560-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехнічний термін: частина генератора з обмоткою, у якій виникає струм. Загальна назва якоря електричної машини — 電機子.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1679560-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 発電子が回転する。
+- READING :: はつでんしがかいてんする。
+- UK :: Якір генератора обертається.
+- FOCUS :: 発電子
+*** ex-1679560-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 技師は発電子のコイルを交換した。
+- READING :: ぎしははつでんしのこいるをこうかんした。
+- UK :: Інженер замінив обмотку якоря генератора.
+- FOCUS :: 発電子
+*** ex-1679560-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 磁場の中で発電子を回すと、コイルに電流が生じ、それを外へ取り出すことができる。
+- READING :: じばのなかではつでんしをまわすと、こいるにでんりゅうがしょうじ、それをそとへとりだすことができる。
+- UK :: Якщо обертати якір у магнітному полі, в обмотці виникає струм, який можна вивести назовні.
+- FOCUS :: 発電子
+
+* Sense s-1679560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c0b76ab3adf576ed69d204e4ed3230a5026d9c1e2867b1816ecc6a6aa72a5fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1679560-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {natuurk.} armatuur
+** Ukrainian glosses
+
+* Sense s-1679560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0c4ea6ad8d3ffde1030ca01a925d281d91e39d3cdf3aaa6064d1d10a4b6aa403
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1679560-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} anker
+** Ukrainian glosses
+
+* Sense s-1679560-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8481c8a36285cddd92494125ffdd76bee7d6421a45f87bb7610396079b8b48ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1679560-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anker (eines Generators)
+** Ukrainian glosses
+
+* Sense s-1679560-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 13e7b5f01caa0a7821b01e305fbcd1679650820a904a239984197841187dc811
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1679560-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: armatúra
+*** en-s-1679560-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: védőfegyverzet
+** Ukrainian glosses
+
+* Sense s-1679560-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: a0443253abba9d2b0c08676511fb71c36bc6049a171f5521b56ff5281855ed0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1679560-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) якорь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1679560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1679560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: はつでんし

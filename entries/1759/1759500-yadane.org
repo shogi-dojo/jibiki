@@ -1,0 +1,158 @@
+#+TITLE: 矢種
+#+JMDICT_ID: 1759500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やだね
+#+ROMAJI: yadane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1759500-001
+:PROPERTIES:
+:TEXT: 矢種
+:END:
+** Reading rd-1759500-001
+:PROPERTIES:
+:TEXT: やだね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1759500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 930b5481d7fc5236f70feaf5bb5384d7761a0479be78f096dd691f4629d8b46a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- one's supply of arrows
+** Ukrainian glosses
+*** uk-s-1759500-001-001
+:PROPERTIES:
+:END:
+- text :: запас стріл (у лучника)
+** Learner notes
+*** note-s-1759500-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово з воєнних оповідей та історичної прози. Зворот 矢種が尽きる вживають і переносно: вичерпано всі засоби.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1759500-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 矢種が尽きた。
+- READING :: やだねがつきた。
+- UK :: Запас стріл вичерпався.
+- FOCUS :: 矢種
+*** ex-1759500-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 城の兵たちは、残り少ない矢種を大切に使った。
+- READING :: しろのへいたちは、のこりすくないやだねをたいせつにつかった。
+- UK :: Воїни в замку ощадливо витрачали рештки стріл.
+- FOCUS :: 矢種
+*** ex-1759500-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 三日三晩戦い続けて矢種も尽き果てた武士たちは、刀を抜いて敵陣に斬り込んだ。
+- READING :: みっかみばんたたかいつづけてやだねもつきはてたぶしたちは、かたなをぬいててきじんにきりこんだ。
+- UK :: Після трьох діб безперервного бою, коли не лишилося жодної стріли, самураї вихопили мечі й увірвалися у ворожий стан.
+- FOCUS :: 矢種
+
+* Sense s-1759500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9f616f011bf7a25800b20d28620cfdceb563ae161499eca385682e1a22df9228
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfeilvorrat
+*** en-s-1759500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfeile im Köcher
+** Ukrainian glosses
+
+* Sense s-1759500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0aabdd98780f17efd7bbff82c8c26a6ce6fd7c32b5a6df74ce6a3141bb3a97fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1759500-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: стрелы в колчане
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1759500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1759500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: やだね
+** Accent accent-rd-1759500-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1759500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: やだね

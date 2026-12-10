@@ -1,0 +1,115 @@
+#+TITLE: 漏話
+#+JMDICT_ID: 1560920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろうわ
+#+ROMAJI: rouwa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1560920-001
+:PROPERTIES:
+:TEXT: 漏話
+:END:
+** Reading rd-1560920-001
+:PROPERTIES:
+:TEXT: ろうわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1560920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4408400254ea0d208c129463d41a49f3fd62554b152cd64ca2b4a50689c2cd9f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cross talk
+** Ukrainian glosses
+*** uk-s-1560920-001-001
+:PROPERTIES:
+:END:
+- text :: перехресні завади; перехресне наведення
+** Learner notes
+*** note-s-1560920-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін зв'язку й електроніки. У телефонії явище можна впізнати за тим, що в слухавці чути чужу розмову.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1560920-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 電話に漏話があった。
+- READING :: でんわにろうわがあった。
+- UK :: На телефонній лінії були перехресні завади.
+- FOCUS :: 漏話
+*** ex-1560920-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漏話で別の回線の声が聞こえた。
+- READING :: ろうわでべつのかいせんのこえがきこえた。
+- UK :: Через перехресні завади було чути голос із сусідньої лінії.
+- FOCUS :: 漏話
+*** ex-1560920-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 通話中にほかの回線の声が混じるという連絡を受け、技術者が漏話の原因を調べた。
+- READING :: つうわちゅうにほかのかいせんのこえがまじるというれんらくをうけ、ぎじゅつしゃがろうわのげんいんをしらべた。
+- UK :: Після повідомлення про те, що під час дзвінків чути голоси з іншої лінії, технік узявся з'ясовувати причину перехресних завад.
+- FOCUS :: 漏話
+
+* Sense s-1560920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ecd67e1dd89d1bfecedfc9d88fbb20ecd490902aa858f29edd5bf4c5d6c7a387
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1560920-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: перекрёстные искажения (о телефоне)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1560920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1560920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ろうわ

@@ -1,0 +1,159 @@
+#+TITLE: 標定
+#+JMDICT_ID: 1488800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうてい
+#+ROMAJI: hyoutei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1488800-001
+:PROPERTIES:
+:TEXT: 標定
+:END:
+** Reading rd-1488800-001
+:PROPERTIES:
+:TEXT: ひょうてい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1488800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90e2b6be453f88c1382cb21de3a30bdf36e9f8216ae55ef585402411641c203a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- standardization
+- standardisation
+- orientation
+** Ukrainian glosses
+*** uk-s-1488800-001-001
+:PROPERTIES:
+:END:
+- text :: установлення точної концентрації розчину; визначення просторової орієнтації
+** Learner notes
+*** note-s-1488800-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін. У хімії типове сполучення 溶液の標定, у фотограмметрії — 写真の標定.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1488800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 溶液の標定が終わった。
+- READING :: ようえきのひょうていがおわった。
+- UK :: Точну концентрацію розчину вже визначили.
+- FOCUS :: 標定
+*** ex-1488800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 実験の前に、使う溶液の標定を行った。
+- READING :: じっけんのまえに、つかうようえきのひょうていをおこなった。
+- UK :: Перед дослідом визначили точну концентрацію розчину, який мали використати.
+- FOCUS :: 標定
+*** ex-1488800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 前に調製した溶液を使うことになったので、滴定に入る前にもう一度標定を行った。
+- READING :: まえにちょうせいしたようえきをつかうことになったので、てきていにはいるまえにもういちどひょうていをおこなった。
+- UK :: Вирішили використати раніше приготований розчин, тож перед титруванням ще раз визначили його точну концентрацію.
+- FOCUS :: 標定
+
+* Sense s-1488800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 86d3ff63138a34c2ac4edc87c064be11c65ab56ec6505c84e950aaffff379a18
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1488800-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hitelesítés
+*** en-s-1488800-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szabványosítás
+*** en-s-1488800-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eligazítás
+*** en-s-1488800-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tájékozódás
+** Ukrainian glosses
+
+* Sense s-1488800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1b370ff9c06747e26831ec65daa7b5132beefc18aa0e255c1e41bda312a642bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1488800-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～する} определять, устанавливать; отмечать направление
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1488800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1488800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ひょうてい

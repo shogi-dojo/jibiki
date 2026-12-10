@@ -1,0 +1,133 @@
+#+TITLE: 連記投票
+#+JMDICT_ID: 1781910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れんきとうひょう
+#+ROMAJI: renkitouhyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1781910-001
+:PROPERTIES:
+:TEXT: 連記投票
+:END:
+** Reading rd-1781910-001
+:PROPERTIES:
+:TEXT: れんきとうひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1781910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f8ee7c888de49970547d0978f01a5571b480ec159e0b3483520fec45ec6228e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- secret balloting with multiple entries
+** Ukrainian glosses
+*** uk-s-1781910-001-001
+:PROPERTIES:
+:END:
+- text :: голосування списком; багатомандатне голосування
+** Learner notes
+*** note-s-1781910-001-001
+:PROPERTIES:
+:END:
+- UK :: Виборець вписує в бюлетень кількох кандидатів одразу. Протилежне поняття: 単記投票 (одне ім'я в бюлетені).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1781910-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 選挙は連記投票で行われた。
+- READING :: せんきょはれんきとうひょうでおこなわれた。
+- UK :: Вибори провели голосуванням списком.
+- FOCUS :: 連記投票
+*** ex-1781910-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 委員の選出には連記投票を用いる。
+- READING :: いいんのせんしゅつにはれんきとうひょうをもちいる。
+- UK :: Членів комісії обирають голосуванням списком.
+- FOCUS :: 連記投票
+*** ex-1781910-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 連記投票では、有権者が一枚の投票用紙に複数の候補者の名前を書くことができる。
+- READING :: れんきとうひょうでは、ゆうけんしゃがいちまいのとうひょうようしにふくすうのこうほしゃのなまえをかくことができる。
+- UK :: Під час голосування списком виборець може вписати в один бюлетень імена кількох кандидатів.
+- FOCUS :: 連記投票
+
+* Sense s-1781910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9356b5ded4994554e517c6049881f49440995c5739a0bdfd6327749bbdca336
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wahl mehrerer Kandidaten auf einem Wahlschein
+** Ukrainian glosses
+
+* Sense s-1781910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ebc5c9f86e8cfc17ade7cb860b60a391964136c4c580d9bcceee5aee30573aaf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781910-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: голосование списком
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1781910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1781910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: れんきとうひょう

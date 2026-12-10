@@ -1,0 +1,164 @@
+#+TITLE: すくい網
+#+JMDICT_ID: 1783800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すくいあみ
+#+ROMAJI: sukuiami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1783800-001
+:PROPERTIES:
+:TEXT: すくい網
+:END:
+** Written form wf-1783800-002
+:PROPERTIES:
+:TEXT: 掬い網
+:END:
+** Reading rd-1783800-001
+:PROPERTIES:
+:TEXT: すくいあみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1783800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3fad9e110e20701751a0b7bfc736ac3fed6ad20ca4202c3d4859624e8f9befac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- scoop net
+- dip net
+- insect net
+** Ukrainian glosses
+*** uk-s-1783800-001-001
+:PROPERTIES:
+:END:
+- text :: сачок; підсака
+** Learner notes
+*** note-s-1783800-001-001
+:PROPERTIES:
+:END:
+- UK :: Сітка на ручці для риби, комах чи золотих рибок. Інша назва — たも網.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1783800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: すくい網で魚をとった。
+- READING :: すくいあみでさかなをとった。
+- UK :: Я зловив рибу сачком.
+- FOCUS :: すくい網
+*** ex-1783800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもがすくい網を持って川へ行った。
+- READING :: こどもがすくいあみをもってかわへいった。
+- UK :: Дитина пішла до річки із сачком.
+- FOCUS :: すくい網
+*** ex-1783800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 釣り上げた大きな魚が暴れたので、父は急いですくい網を差し出して受け止めた。
+- READING :: つりあげたおおきなさかながあばれたので、ちちはいそいですくいあみをさしだしてうけとめた。
+- UK :: Велика риба на гачку почала битися, і батько швидко підставив підсаку й підхопив її.
+- FOCUS :: すくい網
+
+* Sense s-1783800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: facbda1f2bcb14215396f026781a37dbc4efcb2279398a132b1fee0d16c59b52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1783800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kescher
+*** en-s-1783800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Streichnetz
+** Ukrainian glosses
+
+* Sense s-1783800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f498f0d10a06891b32fc74fbf6c04b35be711630ae523269ea3ff41872bb08dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1783800-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: сачок (для ловли рыбы)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1783800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1783800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: すくいあみ
+** Accent accent-rd-1783800-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1783800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: すくいあみ

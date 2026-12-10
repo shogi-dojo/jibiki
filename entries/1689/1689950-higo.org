@@ -1,0 +1,174 @@
+#+TITLE: 飛語
+#+JMDICT_ID: 1689950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひご
+#+ROMAJI: higo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1689950-001
+:PROPERTIES:
+:TEXT: 飛語
+:END:
+** Written form wf-1689950-002
+:PROPERTIES:
+:TEXT: 蜚語
+:END:
+** Reading rd-1689950-001
+:PROPERTIES:
+:TEXT: ひご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1689950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 132d93a320f11a43bd743af8752957aeca51e046ef76fb738f7254e67a538ec0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- baseless rumor
+- baseless rumour
+- gossip
+- false report
+** Ukrainian glosses
+*** uk-s-1689950-001-001
+:PROPERTIES:
+:END:
+- text :: безпідставна чутка; плітка; поголос
+** Learner notes
+*** note-s-1689950-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; найчастіше вживається у сталому вислові 流言飛語. У розмові природніше сказати デマ або うわさ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1689950-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: それはただの飛語だ。
+- READING :: それはただのひごだ。
+- UK :: Це лише безпідставна чутка.
+- FOCUS :: 飛語
+*** ex-1689950-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 流言飛語に惑わされないでください。
+- READING :: りゅうげんひごにまどわされないでください。
+- UK :: Не піддавайтеся на чутки й плітки.
+- FOCUS :: 飛語
+*** ex-1689950-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 災害の直後は飛語が広まりやすいので、公式の情報を確かめることが大切だ。
+- READING :: さいがいのちょくごはひごがひろまりやすいので、こうしきのじょうほうをたしかめることがたいせつだ。
+- UK :: Одразу після стихійного лиха легко ширяться неправдиві чутки, тому важливо перевіряти офіційну інформацію.
+- FOCUS :: 飛語
+
+* Sense s-1689950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb4f3982698baa21e9e534f25f981c3b659a2695609bf693aaa3b15c07f08d8f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1689950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: haltloses Gerücht
+*** en-s-1689950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: falsches Gerücht
+** Ukrainian glosses
+
+* Sense s-1689950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 314bc1b215405f30df99115e4356c12309169dde8b3c8f6f375c111e2ecaad53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1689950-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pletykafészek
+** Ukrainian glosses
+
+* Sense s-1689950-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6f5662b6856db8a2f4fdaa39694d5c092c0e050080045f981e1aa567ed193ff2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1689950-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ложный слух
+*** en-s-1689950-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) ложный слух
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1689950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1689950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ひご

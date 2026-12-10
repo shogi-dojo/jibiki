@@ -1,0 +1,135 @@
+#+TITLE: 専管
+#+JMDICT_ID: 1703900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんかん
+#+ROMAJI: senkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1703900-001
+:PROPERTIES:
+:TEXT: 専管
+:END:
+** Reading rd-1703900-001
+:PROPERTIES:
+:TEXT: せんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1703900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 572aa5d6a125de5f6a622743ae6c7b042065274892455a2be727867bc2346433
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- exclusive jurisdiction
+** Ukrainian glosses
+*** uk-s-1703900-001-001
+:PROPERTIES:
+:END:
+- text :: виключна юрисдикція; виключне відання
+** Learner notes
+*** note-s-1703900-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається в праві та адміністрації, переважно у складних словах: 専管事項, 専管水域. Вказує, що інші органи не мають повноважень у цій справі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1703900-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 外交は国の専管事項だ。
+- READING :: がいこうはくにのせんかんじこうだ。
+- UK :: Зовнішня політика належить до виключного відання держави.
+- FOCUS :: 専管
+*** ex-1703900-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題は財務省が専管している。
+- READING :: このもんだいはざいむしょうがせんかんしている。
+- UK :: Це питання належить до виключної юрисдикції Міністерства фінансів.
+- FOCUS :: 専管している
+*** ex-1703900-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 防衛は国の専管事項だとされるが、基地のある自治体の意見も無視することはできない。
+- READING :: ぼうえいはくにのせんかんじこうだとされるが、きちのあるじちたいのいけんもむしすることはできない。
+- UK :: Оборону вважають виключною компетенцією держави, проте не можна нехтувати й думкою громад, на території яких розташовані військові бази.
+- FOCUS :: 専管
+
+* Sense s-1703900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eaa8fdc24789a588767b935663b6230c42af5f643f1f06f4284f836aa861d08c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: exklusive Hoheit
+** Ukrainian glosses
+
+* Sense s-1703900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3f53b470b289500b52e6f31ccb5dcf62abc41c4c1c76d80b618e85d738705b27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703900-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: исключительное ведение, исключительная юрисдикция
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1703900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1703900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: せんかん

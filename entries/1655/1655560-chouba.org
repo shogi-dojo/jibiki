@@ -1,0 +1,159 @@
+#+TITLE: 調馬
+#+JMDICT_ID: 1655560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうば
+#+ROMAJI: chouba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1655560-001
+:PROPERTIES:
+:TEXT: 調馬
+:END:
+** Reading rd-1655560-001
+:PROPERTIES:
+:TEXT: ちょうば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1655560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90e5df77280bca2ba4e1cc30c548dbf1163cc42f291bcde90fc840bfde7722c0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- horse training or breaking
+** Ukrainian glosses
+*** uk-s-1655560-001-001
+:PROPERTIES:
+:END:
+- text :: виїжджування коней; об'їжджання коня
+** Learner notes
+*** note-s-1655560-001-001
+:PROPERTIES:
+:END:
+- UK :: Фаховий термін кінної справи; трапляється у складних словах на кшталт 調馬師 (берейтор) і 調馬場 (манеж). Ширше поняття — 調教, дресирування будь-яких тварин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1655560-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 彼は調馬が上手だ。
+- READING :: かれはちょうばがじょうずだ。
+- UK :: Він добре об'їжджає коней.
+- FOCUS :: 調馬
+*** ex-1655560-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 牧場では毎朝早くから調馬が行われる。
+- READING :: ぼくじょうではまいあさはやくからちょうばがおこなわれる。
+- UK :: На кінній фермі щодня з раннього ранку виїжджують коней.
+- FOCUS :: 調馬
+*** ex-1655560-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 若い馬の調馬には、力よりも、馬の気持ちを読み取る根気と経験が必要だと言われている。
+- READING :: わかいうまのちょうばには、ちからよりも、うまのきもちをよみとるこんきとけいけんがひつようだといわれている。
+- UK :: Кажуть, що для об'їжджання молодого коня потрібна не так сила, як терпіння й досвід, щоб розуміти його настрій.
+- FOCUS :: 調馬
+
+* Sense s-1655560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f72f24007303f28f3527745cdbd1332a9104965b03a08190ecbf6322528b0884
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1655560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dressieren eines Pferdes
+** Ukrainian glosses
+
+* Sense s-1655560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e2f3c1a430fedf74d1ae8951a3c9584338855a2e9c80f82916d9d8cc66424b7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1655560-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: объездка (выездка) лошадей
+*** en-s-1655560-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} объезжать лошадь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1655560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1655560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ちょうば
+** Accent accent-rd-1655560-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1655560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ちょうば

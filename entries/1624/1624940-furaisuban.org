@@ -1,0 +1,187 @@
+#+TITLE: フライス盤
+#+JMDICT_ID: 1624940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フライスばん
+#+ROMAJI: furaisuban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1624940-001
+:PROPERTIES:
+:TEXT: フライス盤
+:END:
+** Reading rd-1624940-001
+:PROPERTIES:
+:TEXT: フライスばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1624940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 730a1de040ea132f32230f9a60c7fca4933b2736a2cc983cf8de562dafdf3e28
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- フライス
+** English glosses
+- milling machine
+** Ukrainian glosses
+*** uk-s-1624940-001-001
+:PROPERTIES:
+:END:
+- text :: фрезерний верстат
+** Learner notes
+*** note-s-1624940-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін. Типова конструкція フライス盤で削る, де で вказує на обладнання, яким обробляють деталь.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1624940-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: これはフライス盤です。
+- READING :: これはふらいすばんです。
+- UK :: Це фрезерний верстат.
+- FOCUS :: フライス盤
+*** ex-1624940-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フライス盤で金属の板に溝を掘った。
+- READING :: ふらいすばんできんぞくのいたにみぞをほった。
+- UK :: На фрезерному верстаті вирізали паз у металевій пластині.
+- FOCUS :: フライス盤
+*** ex-1624940-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 初めてフライス盤を使う学生は、指導員に手順を確認してから作業を始めた。
+- READING :: はじめてふらいすばんをつかうがくせいは、しどういんにてじゅんをかくにんしてからさぎょうをはじめた。
+- UK :: Студенти, які вперше працювали на фрезерному верстаті, спочатку уточнили в інструктора послідовність дій і тоді взялися до роботи.
+- FOCUS :: フライス盤
+
+* Sense s-1624940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 498c5a4d8cce9f3f0dbd4161f1e5b837d7fa1e384d6caf11f77652caa54142c0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1624940-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fräse
+*** en-s-1624940-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fräsmaschine
+** Ukrainian glosses
+
+* Sense s-1624940-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f683823078a556921cfed7cff60da81f1f4bb50f533743cec13971ec4d100802
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1624940-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: marógép
+*** en-s-1624940-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: peremrecéző gép
+** Ukrainian glosses
+
+* Sense s-1624940-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ee00fc5f0428524f895e66b543bd3964aba403dc4017f0a314e82aafded5fe2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1624940-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (тех.) фрезерный станок
+** Ukrainian glosses
+
+* Sense s-1624940-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: da69c1ff9ecee9df214d638add1828bd1ce9bf2dac3355822308382867ac1575
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1624940-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fresadora
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1624940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1624940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: フライスばん

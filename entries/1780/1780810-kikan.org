@@ -1,0 +1,154 @@
+#+TITLE: 飢寒
+#+JMDICT_ID: 1780810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きかん
+#+ROMAJI: kikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1780810-001
+:PROPERTIES:
+:TEXT: 飢寒
+:END:
+** Written form wf-1780810-002
+:PROPERTIES:
+:TEXT: 饑寒
+:END:
+** Reading rd-1780810-001
+:PROPERTIES:
+:TEXT: きかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1780810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 767ad6a444add84d7c1c0d68b691655abca51d4740b48009a480da400c5d2fc2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hunger and cold
+** Ukrainian glosses
+*** uk-s-1780810-001-001
+:PROPERTIES:
+:END:
+- text :: голод і холод; злидні
+** Learner notes
+*** note-s-1780810-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово для крайньої бідності. Типові вирази: 飢寒に苦しむ (страждати від нестатків), 飢寒に耐える (терпіти нестатки).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1780810-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 人々は飢寒に苦しんだ。
+- READING :: ひとびとはきかんにくるしんだ。
+- UK :: Люди страждали від голоду й холоду.
+- FOCUS :: 飢寒
+*** ex-1780810-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦後、多くの家族が飢寒に耐えた。
+- READING :: せんご、おおくのかぞくがきかんにたえた。
+- UK :: Після війни багато родин терпіли голод і холод.
+- FOCUS :: 飢寒
+*** ex-1780810-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 冬の間、その村では飢寒のために多くの老人が命を落としたと記録されている。
+- READING :: ふゆのあいだ、そのむらではきかんのためにおおくのろうじんがいのちをおとしたときろくされている。
+- UK :: Записано, що взимку в тому селі багато стариків загинули від голоду й холоду.
+- FOCUS :: 飢寒
+
+* Sense s-1780810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d519a1f63ab95a57d3b2680f238de534b24988a2142a3319ea945a3d553552c1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1780810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hunger und Kälte
+** Ukrainian glosses
+
+* Sense s-1780810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 28f81efb9a96ca81e27e609182fd745779973db3203558989b6d0436e10cf271
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1780810-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) голод и холод
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1780810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1780810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: きかん
+** Accent accent-rd-1780810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1780810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: きかん

@@ -1,0 +1,133 @@
+#+TITLE: 月越し
+#+JMDICT_ID: 1806330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つきごし
+#+ROMAJI: tsukigoshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1806330-001
+:PROPERTIES:
+:TEXT: 月越し
+:END:
+** Reading rd-1806330-001
+:PROPERTIES:
+:TEXT: つきごし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1806330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66b4f06f3fe9cb44cd4cdfd2c26bfa6ed007b4e978499b853d6ce0885d272e5f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- left (unpaid) from previous month
+** Ukrainian glosses
+*** uk-s-1806330-001-001
+:PROPERTIES:
+:END:
+- text :: неоплачений за минулий місяць; перехідний з минулого місяця
+** Learner notes
+*** note-s-1806330-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай уживається у формі 月越しの + іменник: 月越しの勘定, 月越しの借金.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1806330-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 月越しの勘定を払う。
+- READING :: つきごしのかんじょうをはらう。
+- UK :: Оплачують рахунок за минулий місяць.
+- FOCUS :: 月越し
+*** ex-1806330-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 月越しの家賃がまだ残っている。
+- READING :: つきごしのやちんがまだのこっている。
+- UK :: Ще лишилася неоплачена оренда за минулий місяць.
+- FOCUS :: 月越し
+*** ex-1806330-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 月越しの借金が重なって、今月はいつも以上に生活を切り詰めなければならない。
+- READING :: つきごしのしゃっきんがかさなって、こんげつはいつもいじょうにせいかつをきりつめなければならない。
+- UK :: Через борги, що перейшли з минулого місяця, цього місяця доведеться заощаджувати ще більше, ніж зазвичай.
+- FOCUS :: 月越し
+
+* Sense s-1806330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52255d142c3882487690c6315a95ef2097be0ced71dcf1f7d4326b0eaefa75e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1806330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Restbetrag des vorhergehenden Monats
+** Ukrainian glosses
+
+* Sense s-1806330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8874e6fd15c1a7db26ac7434a302979597eedbe52a3b292620c4b0ad567c4f92
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1806330-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～の} [перешедший] с прошлого месяца; [оставшийся] за прошлый месяц (неоплаченным и т. п.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1806330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1806330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: つきごし

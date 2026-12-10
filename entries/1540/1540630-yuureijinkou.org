@@ -1,0 +1,135 @@
+#+TITLE: 幽霊人口
+#+JMDICT_ID: 1540630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうれいじんこう
+#+ROMAJI: yuureijinkou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1540630-001
+:PROPERTIES:
+:TEXT: 幽霊人口
+:END:
+** Reading rd-1540630-001
+:PROPERTIES:
+:TEXT: ゆうれいじんこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1540630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7eb204c51d575a5de87e79272f7eff9f3ab79cf0e69f3032f4027726c249139
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fictitious population
+- bogus population
+- population which exists on paper but not in reality
+** Ukrainian glosses
+*** uk-s-1540630-001-001
+:PROPERTIES:
+:END:
+- text :: фіктивне населення; мешканці, що значаться лише на папері
+** Learner notes
+*** note-s-1540630-001-001
+:PROPERTIES:
+:END:
+- UK :: У статистиці так можуть назвати людей, яких і далі зараховують до населення громади після їхнього вибуття.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1540630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この村には幽霊人口がいる。
+- READING :: このむらにはゆうれいじんこうがいる。
+- UK :: У цьому селі є мешканці, які значаться лише на папері.
+- FOCUS :: 幽霊人口
+*** ex-1540630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 引っ越した人が名簿に残り、幽霊人口が増えた。
+- READING :: ひっこしたひとがめいぼにのこり、ゆうれいじんこうがふえた。
+- UK :: Люди, які переїхали, залишилися в списках, тож побільшало мешканців, які значаться лише на папері.
+- FOCUS :: 幽霊人口
+*** ex-1540630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 自治体が住民名簿と実際の居住状況を照合した結果、集計に含まれていた幽霊人口の規模が明らかになった。
+- READING :: じちたいがじゅうみんめいぼとじっさいのきょじゅうじょうきょうをしょうごうしたけっか、しゅうけいにふくまれていたゆうれいじんこうのきぼがあきらかになった。
+- UK :: Місцева влада звірила списки мешканців із даними про те, хто справді там живе, і встановила, скількох людей врахували лише за документами.
+- FOCUS :: 幽霊人口
+
+* Sense s-1540630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e7fb1b0ed764ff9a0f026b40652d3cae7b186e61972aef1a5ab17457946749b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1540630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht gemeldete Einwohner
+** Ukrainian glosses
+
+* Sense s-1540630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4736cd84cc8b5fb679a74686af3cb67b6b7ee22b01463ab70bfef020f085b15a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1540630-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: фиктивные лица, мёртвые души; население, значущееся только по документам
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1540630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1540630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ゆうれいじんこう

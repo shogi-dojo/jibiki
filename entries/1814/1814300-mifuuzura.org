@@ -1,0 +1,128 @@
+#+TITLE: 三斑鶉
+#+JMDICT_ID: 1814300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みふうずら
+#+ROMAJI: mifuuzura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1814300-001
+:PROPERTIES:
+:TEXT: 三斑鶉
+:END:
+** Written form wf-1814300-002
+:PROPERTIES:
+:TEXT: 三府鶉
+:END:
+** Reading rd-1814300-001
+:PROPERTIES:
+:TEXT: みふうずら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1814300-002
+:PROPERTIES:
+:TEXT: ミフウズラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1814300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ed1fab021361caf03088281ef18393534faed9e9945d3283b1a02e3ca913910
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- barred button quail (Turnix suscitator)
+** Ukrainian glosses
+*** uk-s-1814300-001-001
+:PROPERTIES:
+:END:
+- text :: триперстка смугаста
+** Learner notes
+*** note-s-1814300-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою ミフウズラ. У Японії водиться на південних островах. Самки яскравіші за самців і самі їх доглядають.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1814300-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 草むらにミフウズラがいた。
+- READING :: くさむらにみふうずらがいた。
+- UK :: У траві сиділа смугаста триперстка.
+- FOCUS :: ミフウズラ
+*** ex-1814300-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ミフウズラはウズラに似ているが、別の仲間の鳥だ。
+- READING :: みふうずらはうずらににているが、べつのなかまのとりだ。
+- UK :: Смугаста триперстка схожа на перепілку, але належить до іншої родини.
+- FOCUS :: ミフウズラ
+*** ex-1814300-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ミフウズラは雌のほうが体が大きく色も鮮やかで、子育ては主に雄が担当するという珍しい習性を持っている。
+- READING :: みふうずらはめすのほうがからだがおおきくいろもあざやかで、こそだてはおもにおすがたんとうするというめずらしいしゅうせいをもっている。
+- UK :: У смугастої триперстки незвичайні звички: самка більша й яскравіша, а пташенят здебільшого доглядає самець.
+- FOCUS :: ミフウズラ
+
+* Sense s-1814300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9797a3065b237e011891b14934bac995684d2386c8e332230a8d874338560fb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1814300-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (орнит.) трёхперстка Блэкстона, Turnix suscitator blakistoni (Swinhoe.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1814300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1814300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: みふうずら

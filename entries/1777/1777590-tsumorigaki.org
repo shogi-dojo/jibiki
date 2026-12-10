@@ -1,0 +1,141 @@
+#+TITLE: 積り書
+#+JMDICT_ID: 1777590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つもりがき
+#+ROMAJI: tsumorigaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1777590-001
+:PROPERTIES:
+:TEXT: 積り書
+:END:
+** Written form wf-1777590-002
+:PROPERTIES:
+:TEXT: 積もり書き
+:END:
+** Written form wf-1777590-003
+:PROPERTIES:
+:TEXT: 積り書き
+:END:
+** Reading rd-1777590-001
+:PROPERTIES:
+:TEXT: つもりがき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1777590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0591ecde0b65c5bc9b461741259ea9c0570f4120a8d138a4267add5bf51ed42d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- written estimate
+** Ukrainian glosses
+*** uk-s-1777590-001-001
+:PROPERTIES:
+:END:
+- text :: письмовий кошторис; калькуляція
+** Learner notes
+*** note-s-1777590-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле слово. Сьогодні частіше вживають 見積書. Зазвичай ідеться про документ від підрядника чи продавця з розрахунком вартості робіт або товарів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1777590-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 積り書をください。
+- READING :: つもりがきをください。
+- UK :: Дайте, будь ласка, письмовий кошторис.
+- FOCUS :: 積り書
+*** ex-1777590-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 業者から積り書が届いた。
+- READING :: ぎょうしゃからつもりがきがとどいた。
+- UK :: Від підрядника надійшов кошторис.
+- FOCUS :: 積り書
+*** ex-1777590-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 工事を始める前に、必ず積り書の内容を細かく確認してください。
+- READING :: こうじをはじめるまえに、かならずつもりがきのないようをこまかくかくにんしてください。
+- UK :: Перш ніж починати роботи, обов'язково ретельно перевірте зміст кошторису.
+- FOCUS :: 積り書
+
+* Sense s-1777590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 55c5d103c9f9283085e47be103be117649f6b57100e9b0584271a57d9077c143
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1777590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schriftlicher Kostenvoranschlag
+** Ukrainian glosses
+
+* Sense s-1777590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7a450ef7e3dee8844d8d3fd34a08ae1863bcd50d63372a563f2b5876725aa7db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1777590-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: письменный расчёт, калькуляция, смета
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1777590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1777590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: つもりがき

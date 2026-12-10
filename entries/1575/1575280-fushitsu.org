@@ -1,0 +1,181 @@
+#+TITLE: 麩質
+#+JMDICT_ID: 1575280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふしつ
+#+ROMAJI: fushitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1575280-001
+:PROPERTIES:
+:TEXT: 麩質
+:END:
+** Written form wf-1575280-002
+:PROPERTIES:
+:TEXT: 麸質
+:END:
+** Reading rd-1575280-001
+:PROPERTIES:
+:TEXT: ふしつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1575280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2fa211c204cc6902283c8590f97c4e74cbb2f326cb6c1a24fbdd7dcffbf5195d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- グルテン
+** English glosses
+- gluten
+** Ukrainian glosses
+*** uk-s-1575280-001-001
+:PROPERTIES:
+:END:
+- text :: глютен; клейковина
+** Learner notes
+*** note-s-1575280-001-001
+:PROPERTIES:
+:END:
+- UK :: У сучасних рецептах і на пакованні частіше трапляється написання グルテン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1575280-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 小麦粉には麩質が含まれる。
+- READING :: こむぎこにはふしつがふくまれる。
+- UK :: Пшеничне борошно містить глютен.
+- FOCUS :: 麩質
+*** ex-1575280-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この米粉パンには麩質が入っていません。
+- READING :: このこめこぱんにはふしつがはいっていません。
+- UK :: У цьому хлібі з рисового борошна немає глютену.
+- FOCUS :: 麩質
+*** ex-1575280-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 小麦粉に水を加えてこねると、麩質ができて生地に弾力が出る。
+- READING :: こむぎこにみずをくわえてこねると、ふしつができてきじにだんりょくがでる。
+- UK :: Якщо додати до пшеничного борошна води й вимісити тісто, утвориться клейковина, яка надасть йому пружності.
+- FOCUS :: 麩質
+
+* Sense s-1575280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3c9a7c9803afb26855cbee82785ba7e66488fe652aef86ded43c9843e5ad6488
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1575280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gluten
+*** en-s-1575280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kleber
+*** en-s-1575280-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klebereiweiß (in Weizen- und Roggenmehl vorkommendes Protein)
+** Ukrainian glosses
+
+* Sense s-1575280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f235be97e9ca16de0c70b7302d6d97a0f16f13822e03d5331307b6f3b35c75ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1575280-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: клейковина
+*** en-s-1575280-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～の} клейкий
+** Ukrainian glosses
+
+* Sense s-1575280-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 57a561dac7fc1dd74637774b7a05342685a3af7f999c71b4a0d35e9496e4e8b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1575280-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gluten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1575280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1575280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ふしつ

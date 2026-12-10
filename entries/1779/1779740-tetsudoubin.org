@@ -1,0 +1,150 @@
+#+TITLE: 鉄道便
+#+JMDICT_ID: 1779740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てつどうびん
+#+ROMAJI: tetsudoubin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1779740-001
+:PROPERTIES:
+:TEXT: 鉄道便
+:END:
+** Reading rd-1779740-001
+:PROPERTIES:
+:TEXT: てつどうびん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1779740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 093179a31e8fa339239a83e45520fc164c7e294e68f66000d6c3960678c155ac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rail transport
+** Ukrainian glosses
+*** uk-s-1779740-001-001
+:PROPERTIES:
+:END:
+- text :: залізничне перевезення; відправлення залізницею
+** Learner notes
+*** note-s-1779740-001-001
+:PROPERTIES:
+:END:
+- UK :: Про вантажі й пошту: 鉄道便で送る «надіслати залізницею». Протиставляється 航空便 та トラック便.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1779740-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 荷物を鉄道便で送った。
+- READING :: にもつをてつどうびんでおくった。
+- UK :: Я надіслав багаж залізницею.
+- FOCUS :: 鉄道便
+*** ex-1779740-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鉄道便なら三日で届きます。
+- READING :: てつどうびんならみっかでとどきます。
+- UK :: Залізницею доставлять за три дні.
+- FOCUS :: 鉄道便
+*** ex-1779740-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 環境への負担を減らすため、その会社はトラック輸送の一部を鉄道便に切り替えることにした。
+- READING :: かんきょうへのふたんをへらすため、そのかいしゃはとらっくゆそうのいちぶをてつどうびんにきりかえることにした。
+- UK :: Щоб зменшити навантаження на довкілля, компанія вирішила перевести частину вантажівочних перевезень на залізницю.
+- FOCUS :: 鉄道便
+
+* Sense s-1779740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc84f971509d327d37710ad4a2996a5dd54af8a8d7190ef6d95c198cc6e2b2d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1779740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Transport mit der Bahn
+** Ukrainian glosses
+
+* Sense s-1779740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8813ceabac95567a70fc27a94a5d765ef0c4e49c8f17fc4351a8824ba4dcf878
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1779740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～で} по железной дороге, поездом
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1779740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1779740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: てつどうびん
+** Accent accent-rd-1779740-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1779740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: てつどうびん

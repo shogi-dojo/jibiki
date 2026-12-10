@@ -1,0 +1,174 @@
+#+TITLE: 見かねる
+#+JMDICT_ID: 1641600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みかねる
+#+ROMAJI: mikaneru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1641600-001
+:PROPERTIES:
+:TEXT: 見かねる
+:END:
+** Written form wf-1641600-002
+:PROPERTIES:
+:TEXT: 見兼ねる
+:END:
+** Reading rd-1641600-001
+:PROPERTIES:
+:TEXT: みかねる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1641600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d3ea54ee95c645b5616fcd2bb57d2cd1e5b126fb2768e2f00aa3c22f794f6597
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to be unable to just watch (without doing anything)
+- to be unable to look on in silence
+- to be unable to overlook
+- to be unable to remain indifferent to
+** Ukrainian glosses
+*** uk-s-1641600-001-001
+:PROPERTIES:
+:END:
+- text :: не могти стояти осторонь; не могти дивитися мовчки; не могти заплющити очі
+** Learner notes
+*** note-s-1641600-001-001
+:PROPERTIES:
+:END:
+- UK :: Форма 見かねて часто вводить причину втручання. Це може бути і співчуття, і обурення побаченим.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1641600-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 見かねて手を貸した。
+- READING :: みかねててをかした。
+- UK :: Я не зміг стояти осторонь і допоміг.
+- FOCUS :: 見かねて
+*** ex-1641600-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 友達が一人で片づけているのを見かねて、私も手伝った。
+- READING :: ともだちがひとりでかたづけているのをみかねて、わたしもてつだった。
+- UK :: Побачивши, що друг прибирає сам, я не зміг стояти осторонь і взявся допомагати.
+- FOCUS :: 見かねて
+*** ex-1641600-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 新人が客に一方的に責められているのを見かねた店長が、事情を聞くために間に入った。
+- READING :: しんじんがきゃくにいっぽうてきにせめられているのをみかねたてんちょうが、じじょうをきくためにあいだにはいった。
+- UK :: Керівник магазину не міг мовчки дивитися, як покупець звинувачує нового працівника, не даючи йому слова, тож втрутився, щоб з'ясувати, що сталося.
+- FOCUS :: 見かねた
+
+* Sense s-1641600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7eceb885917e5bc6ba9a1e27fa876fd49f5a3c96dfa1d01d33d88bc7cbc038fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1641600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht länger mit ansehen können
+*** en-s-1641600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht länger ertragen können
+** Ukrainian glosses
+
+* Sense s-1641600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ca23bb71083777fb7cf3cbeedcb2f044c96efbe50ff01e7a3a086372c1987e51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1641600-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: не утерпеть (при виде чего-л.); быть не в состоянии смотреть (на что-л.)
+*** en-s-1641600-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: [見るに]見兼ねて彼は仲裁にはいった будучи не в состоянии оставаться только зрителем (не утерпев) он вмешался
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1641600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1641600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: みかねる
+** Accent accent-rd-1641600-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1641600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: みかねる

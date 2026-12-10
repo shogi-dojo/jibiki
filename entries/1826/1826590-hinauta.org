@@ -1,0 +1,139 @@
+#+TITLE: 鄙歌
+#+JMDICT_ID: 1826590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひなうた
+#+ROMAJI: hinauta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1826590-001
+:PROPERTIES:
+:TEXT: 鄙歌
+:END:
+** Written form wf-1826590-002
+:PROPERTIES:
+:TEXT: ひな歌
+:END:
+*** Information
+- sK
+** Reading rd-1826590-001
+:PROPERTIES:
+:TEXT: ひなうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1826590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e100386edf0f72971636557d094c6c39105176474216bb5ed4f469aba2ccc005
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- folk song
+** Ukrainian glosses
+*** uk-s-1826590-001-001
+:PROPERTIES:
+:END:
+- text :: сільська пісня; народна пісенька
+** Learner notes
+*** note-s-1826590-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, поетичне слово з відтінком простоти й провінційності. У нейтральному мовленні кажуть 民謡.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1826590-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 祖母が鄙歌を歌った。
+- READING :: そぼがひなうたをうたった。
+- UK :: Бабуся заспівала сільську пісню.
+- FOCUS :: 鄙歌
+*** ex-1826590-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この鄙歌は村に古くから伝わる。
+- READING :: このひなうたはむらにふるくからつたわる。
+- UK :: Ця сільська пісня здавна побутує в селі.
+- FOCUS :: 鄙歌
+*** ex-1826590-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 旅の途中で耳にした素朴な鄙歌が、なぜか今でも心に残っている。
+- READING :: たびのとちゅうでみみにしたそぼくなひなうたが、なぜかいまでもこころにのこっている。
+- UK :: Проста сільська пісенька, яку я почув у дорозі, чомусь досі не йде мені з голови.
+- FOCUS :: 鄙歌
+
+* Sense s-1826590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ff5c4bb06b0ae53cbdd648e1d18b31aca51e4c70e6cdea2c539a47b79f813879
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1826590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: volkstümliches Lied
+** Ukrainian glosses
+
+* Sense s-1826590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9382ecfe4b4497eba688d5a0c4bf1b90103ce7e9ab2b758cba6445473c3a1b9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1826590-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) сельская песня
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1826590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1826590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: ひなうた

@@ -1,0 +1,153 @@
+#+TITLE: 潤目
+#+JMDICT_ID: 1628690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うるめ
+#+ROMAJI: urume
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1628690-001
+:PROPERTIES:
+:TEXT: 潤目
+:END:
+** Reading rd-1628690-001
+:PROPERTIES:
+:TEXT: うるめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1628690-002
+:PROPERTIES:
+:TEXT: ウルメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1628690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 86c7bd4d64736b8874fe900e930bfc9f3f3dc28939d15d03bda818d69e9d34a0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+- abbr
+*** Cross-references
+- 潤目鰯
+** English glosses
+- round herring (Etrumeus teres)
+** Ukrainian glosses
+*** uk-s-1628690-001-001
+:PROPERTIES:
+:END:
+- text :: круглий оселедець (Etrumeus teres)
+** Learner notes
+*** note-s-1628690-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від うるめいわし. На ринках і в меню часто трапляється у сполуці うるめの丸干し.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1628690-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: うるめを焼いた。
+- READING :: うるめをやいた。
+- UK :: Я підсмажив круглого оселедця.
+- FOCUS :: うるめ
+*** ex-1628690-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 市場でうるめの丸干しを買った。
+- READING :: いちばでうるめのまるぼしをかった。
+- UK :: На ринку я купив круглих оселедців, сушених цілими.
+- FOCUS :: うるめ
+*** ex-1628690-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 朝市で勧められたうるめの丸干しを家で軽く焼いたら、皮まで香ばしくなった。
+- READING :: あさいちですすめられたうるめのまるぼしをいえでかるくやいたら、かわまでこうばしくなった。
+- UK :: На ранковому ринку мені порадили сушених круглих оселедців. Я злегка підсмажив їх удома, і навіть шкірка стала запашною.
+- FOCUS :: うるめ
+
+* Sense s-1628690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a2802e259e920e4f00204b3b6d3068ab08c8ec7942ee7a9f6e1b2037849b69ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1628690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Urume (eine Heringsart)
+*** en-s-1628690-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Etrumeus teres
+** Ukrainian glosses
+
+* Sense s-1628690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b7dba7439607aeb5f3899bbf9296046b23645c7a1a369917ed51eca8e240924f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1628690-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: урумэ, сельдь-гладкобрюшка, Etrumeus micropus (Temm. et Schl.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1628690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1628690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: うるめ

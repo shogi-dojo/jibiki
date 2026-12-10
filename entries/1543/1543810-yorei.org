@@ -1,0 +1,115 @@
+#+TITLE: 予令
+#+JMDICT_ID: 1543810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よれい
+#+ROMAJI: yorei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1543810-001
+:PROPERTIES:
+:TEXT: 予令
+:END:
+** Reading rd-1543810-001
+:PROPERTIES:
+:TEXT: よれい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1543810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: be55fa82c64c7fe24951849ef705fc55e9d1275d62cf5f39467dee7b9a9cd51f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- preparatory command
+** Ukrainian glosses
+*** uk-s-1543810-001-001
+:PROPERTIES:
+:END:
+- text :: підготовча команда
+** Learner notes
+*** note-s-1543810-001-001
+:PROPERTIES:
+:END:
+- UK :: У стройовій команді ця частина вказує, до якої дії готуватися. За нею йде 動令, за якою рух виконують.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1543810-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 予令を聞いた。
+- READING :: よれいをきいた。
+- UK :: Я почув підготовчу команду.
+- FOCUS :: 予令
+*** ex-1543810-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 予令のあとで、動令がかかった。
+- READING :: よれいのあとで、どうれいがかかった。
+- UK :: Після підготовчої команди пролунала виконавча.
+- FOCUS :: 予令
+*** ex-1543810-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 整列の練習では、予令が聞こえてもすぐには動かず、動令を待つように言われた。
+- READING :: せいれつのれんしゅうでは、よれいがきこえてもすぐにはうごかず、どうれいをまつようにいわれた。
+- UK :: На тренуванні з шикування нам сказали після підготовчої команди зачекати на виконавчу й тоді починати рух.
+- FOCUS :: 予令
+
+* Sense s-1543810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b216c1b95bd040690eef328caf9b8cc75c7b1951ea7b55a62ce13191d7a983d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1543810-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: предварительная команда
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1543810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1543810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: よれい

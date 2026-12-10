@@ -1,0 +1,158 @@
+#+TITLE: 金屑
+#+JMDICT_ID: 1682260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かなくず
+#+ROMAJI: kanakuzu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-10
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1682260-001
+:PROPERTIES:
+:TEXT: 金屑
+:END:
+** Reading rd-1682260-001
+:PROPERTIES:
+:TEXT: かなくず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1682260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d98552dd3a212fe121e6664e49f2d961d1cb7cdafcc93ed7bc5a035e13ab35d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- scrap metal
+** Ukrainian glosses
+*** uk-s-1682260-001-001
+:PROPERTIES:
+:END:
+- text :: металобрухт; металева стружка
+** Learner notes
+*** note-s-1682260-001-001
+:PROPERTIES:
+:END:
+- UK :: Охоплює обрізки й ошурки, що лишаються після обробки металу. Про брухт заліза як вторинну сировину частіше кажуть 鉄くず.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1682260-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 床に金屑が落ちている。
+- READING :: ゆかにかなくずがおちている。
+- UK :: На підлозі валяється металева стружка.
+- FOCUS :: 金屑
+*** ex-1682260-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場で出た金屑を業者に売った。
+- READING :: こうじょうででたかなくずをぎょうしゃにうった。
+- UK :: Ми продали скупникам металобрухт, що назбирався на заводі.
+- FOCUS :: 金屑
+*** ex-1682260-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 機械を使った後は、金屑が目に入らないように気をつけて掃除してください。
+- READING :: きかいをつかったあとは、かなくずがめにはいらないようにきをつけてそうじしてください。
+- UK :: Після роботи на верстаті прибирайте обережно, щоб металева стружка не потрапила в очі.
+- FOCUS :: 金屑
+
+* Sense s-1682260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 735b6b1461d2016681f31dee2382c7bb51c2136a714e9974fddec32f0c477a2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1682260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Metallspäne
+*** en-s-1682260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Metallabfälle
+** Ukrainian glosses
+
+* Sense s-1682260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9554e8178b860c38ec0fa64228912dbda1e4f94310f1034b334cd360459ec25b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1682260-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: отходы металла, металлическая стружка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1682260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1682260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: かなくず
+** Accent accent-rd-1682260-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1682260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-10
+:END:
+- reading :: かなくず
