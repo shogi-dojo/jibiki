@@ -19929,3 +19929,163 @@ Entries remain learner-profile drafts pending independent linguistic review.
 Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
 and doctor checks. All four batches are complete.
 Ignored helper files: `tmp/sets-511-515/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Sixteenth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10ae.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Seventeenth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10af.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Eighteenth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10ag.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Nineteenth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10ah.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Twentieth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10ai.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Twenty-first 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10aj.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Twenty-second 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10ak.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Twenty-third 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10al.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Twenty-fourth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10am.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Twenty-fifth 100-word vocabulary goal (2026-12-10)
+
+Baseline: `d3ed786abdeab1a9360157c6315abaa0374c7c68`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-10an.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/sets-516-525/sources.json`; the pre-existing untracked files are preserved.
