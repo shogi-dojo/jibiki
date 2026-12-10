@@ -9,11 +9,11 @@ The checks themselves live in `lib/`, in the same files `rake` and `scripts/` us
 
 ## Building Spinel
 
-There is no package for it. Build it from source and put its `bin/` on PATH; `make install` is optional.
+There is no package for it. Build it from source, from our fork (upstream master plus fixes not upstream yet), and put its `bin/` on PATH; `make install` is optional.
 
 ```sh
-git clone https://github.com/matz/spinel ~/projects/spinel
-cd ~/projects/spinel && git checkout 719eae49   # the commit jb was verified with
+git clone https://github.com/shogi-dojo/spinel ~/projects/spinel
+cd ~/projects/spinel && git checkout 0cc25cc17   # the commit jb was verified with
 make deps && make
 export PATH="$HOME/projects/spinel/bin:$PATH"
 ```
