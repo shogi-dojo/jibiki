@@ -1,4 +1,4 @@
 # Spinel package manifest. `spin build jb` compiles bin/jb.rb into ./build/bin/jb.
-# Verified with shogi-dojo/spinel 0cc25cc17 on macOS arm64: see DEVELOPING.md.
+# Verified with shogi-dojo/spinel f4450ea82 on macOS arm64: see DEVELOPING.md.
 name = "jb"
 version = "0.1.0"

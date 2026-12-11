@@ -13,7 +13,7 @@ There is no package for it. Build it from source, from our fork (upstream master
 
 ```sh
 git clone https://github.com/shogi-dojo/spinel ~/projects/spinel
-cd ~/projects/spinel && git checkout 0cc25cc17   # the commit jb was verified with
+cd ~/projects/spinel && git checkout f4450ea82   # the commit jb was verified with
 make deps && make
 export PATH="$HOME/projects/spinel/bin:$PATH"
 ```
