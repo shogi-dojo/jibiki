@@ -17,7 +17,7 @@ require_relative '../lib/dictionary_sources/n3_queue'
 require_relative 'source_cli'
 require_relative 'validate_entry'
 
-def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, created_at:)
+def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, created_at:, quality_profile: 'learner')
   title = jmdict_entry[:written_forms].first&.fetch(:text, nil) || primary_reading
 
   lines = []
@@ -27,7 +27,7 @@ def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, cr
   lines << "#+PRIMARY_READING: #{primary_reading}"
   lines << "#+ROMAJI: #{romaji}"
   lines << '#+ENTRY_STATUS: draft'
-  lines << '#+QUALITY_PROFILE: learner'
+  lines << "#+QUALITY_PROFILE: #{quality_profile}"
   lines << "#+JMDICT_SOURCE_SHA256: #{sha256}"
   lines << "#+CREATED_AT: #{created_at}"
   lines << '#+DEFAULT_AUTHOR_ID: antigravity'

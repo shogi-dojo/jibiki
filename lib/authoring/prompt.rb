@@ -9,7 +9,7 @@ module Authoring
     NOTE_MAX_CHARS = 200
     WARODAI_MAX_CHARS = 150
 
-    RULES = <<~RULES
+    RULES_TEMPLATE = <<~RULES
       You write content for a Japanese–Ukrainian learner dictionary. Reply with the requested lines only: no prose, no Markdown, no code fences, no tools.
 
       For each word @N you get its English JMdict senses S1..Sk and an optional Russian Warodai excerpt (W:). Warodai is for disambiguation only: never copy or translate it.
@@ -19,30 +19,43 @@ module Authoring
       G1|<Ukrainian gloss for S1>|<Ukrainian learner note for S1>
       ... one G line per sense, G1..Gk, none skipped ...
       E|<Japanese sentence>|<Ukrainian translation>|<focus>
-      E|...
-      E|...
-      Write each word once: no second, corrected copy of a word.
+      %<more_examples>sWrite each word once: no second, corrected copy of a word.
 
       Glosses: original, idiomatic Ukrainian equivalents (synonyms separated by "; "), matching that sense only.
       Notes: 1–2 sentences, at most #{NOTE_MAX_CHARS} characters, adding something the gloss does not say (usage, register, typical collocation, nuance vs. near-synonyms). Never repeat the gloss.
-      Examples: exactly 3, all for sense p, graded: 1) short and simple, 2) everyday sentence, 3) longer, more complex. Natural modern Japanese. The sentence must contain the word: <focus> is the word exactly as it appears in the sentence (an inflected form such as 食べた for 食べる); leave <focus> empty when the word appears unchanged.
+      %<examples_rule>s Natural modern Japanese. The sentence must contain the word: <focus> is the word exactly as it appears in the sentence (an inflected form such as 食べた for 食べる); leave <focus> empty when the word appears unchanged.
       Ukrainian: natural modern Ukrainian, no Russianisms or calques; keep euphony (у/в, з/із/зі, і/й); straight apostrophe '. Avoid Japanese personal and place names; if one is unavoidable, transliterate it with the NJS system (ші, чі, джі, ґ, дз, шьо — never сі, ті, дзі, г).
     RULES
+
+    EXAMPLE_RULES = {
+      3 => ["E|...\nE|...\n",
+            'Examples: exactly 3, all for sense p, graded: 1) short and simple, 2) everyday sentence, 3) longer, more complex.'],
+      1 => ['', 'Examples: exactly 1, for sense p: an everyday sentence.']
+    }.freeze
+    EXAMPLE_COUNTS = EXAMPLE_RULES.keys.freeze
 
     EXAMPLE_LINE = "E|<Japanese sentence>|<Ukrainian translation>|<focus>\n"
     READINGS_RULE = <<~RULE
       <reading> (required on every E line, also when <focus> is empty: E|ja|uk||reading): the whole sentence in hiragana, no spaces, same punctuation, kana in the sentence kept as they are (katakana written as hiragana).
     RULE
-    # The reading field goes into the format line itself: models skim past a
-    # field that only a later rule mentions.
-    RULES_WITH_READINGS = RULES.sub(EXAMPLE_LINE, EXAMPLE_LINE.sub("\n", "|<reading>\n")) + READINGS_RULE
+    # One fixed system prompt per example count and reading mode, so each stays
+    # cacheable. The reading field goes into the format line itself: models
+    # skim past a field that only a later rule mentions.
+    SYSTEM = EXAMPLE_RULES.to_h do |count, (more, rule)|
+      plain = format(RULES_TEMPLATE, more_examples: more, examples_rule: rule)
+      with = plain.sub(EXAMPLE_LINE, EXAMPLE_LINE.sub("\n", "|<reading>\n")) + READINGS_RULE
+      [count, { false => plain.freeze, true => with.freeze }.freeze]
+    end.freeze
+    RULES = SYSTEM.fetch(3).fetch(false)
+    RULES_WITH_READINGS = SYSTEM.fetch(3).fetch(true)
 
     module_function
 
     # rows: selection rows (see BccwjBatch::Selector) in batch order.
     # numbers: the item number for each row (defaults to 1..n).
     # errors: { number => [messages] } from a previous attempt, for retries.
-    def build(rows, numbers: nil, errors: {}, readings: false)
+    # examples: how many example sentences each word gets (see EXAMPLE_COUNTS).
+    def build(rows, numbers: nil, errors: {}, readings: false, examples: 3)
       numbers ||= (1..rows.size).to_a
       user = +''
       unless errors.empty?
@@ -53,7 +66,7 @@ module Authoring
         user << "\n"
       end
       rows.zip(numbers).each { |row, n| user << word_block(n, row) << "\n" }
-      { system: readings ? RULES_WITH_READINGS : RULES, user: }
+      { system: SYSTEM.fetch(examples).fetch(readings), user: }
     end
 
     def word_block(number, row)

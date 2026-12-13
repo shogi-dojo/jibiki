@@ -72,4 +72,21 @@ class AuthoringItemCheckTest < Minitest::Test
 
     assert_equal({ '1' => ["Polivanov spelling 'Сіндзюку' (use 'Шінджюку')"] }, failures)
   end
+
+  def test_one_example_renderer_writes_a_core_entry_that_passes
+    renderer = BccwjBatch::Renderer.new(sources: [@row], sha256: EntryValidator::KNOWN_JMDICT_SHA256S.first,
+                                        created_at: '2026-11-28', examples: 1)
+    data = good_data.tap { |d| d['examples'] = d['examples'].first(1) }
+
+    assert_equal({}, Authoring::ItemCheck.run(renderer, { '1' => [@row, data] }))
+    text = renderer.render_text(row: @row, data:)
+    assert_includes text, "#+QUALITY_PROFILE: core\n"
+    assert_equal 1, text.scan(/^\*\*\* ex-/).size
+    assert_includes text, ":LEVEL: neutral\n"
+  end
+
+  def test_three_example_renderer_still_writes_a_learner_entry
+    assert_includes @renderer.render_text(row: @row, data: good_data), "#+QUALITY_PROFILE: learner\n"
+    assert_raises(ArgumentError) { BccwjBatch::Renderer.new(sources: [@row], examples: 2) }
+  end
 end

@@ -267,9 +267,16 @@ module BccwjBatch
   # Renders authored JSON batch payloads alongside selection rows using
   # scripts/scaffold_entry.rb's canonical schema v2 formatter.
   class Renderer
+    attr_reader :examples
+
+    # examples: example sentences on the primary sense. Three make a graded
+    # learner entry; one makes a core entry (docs/org-format.md §19.1).
     def initialize(sources:, sha256: nil, jmdict_path: DEFAULT_JMDICT_PATH,
-                   created_at: Date.today.iso8601, batch_size: 10)
+                   created_at: Date.today.iso8601, batch_size: 10, examples: 3)
+      raise ArgumentError, "examples must be 1 or 3, got #{examples}" unless [1, 3].include?(examples)
+
       @sources = sources
+      @examples = examples
       @sha256 = sha256
       @jmdict_path = jmdict_path
       @created_at = created_at
@@ -318,7 +325,8 @@ module BccwjBatch
         primary_reading: row.fetch('reading'),
         romaji: row.fetch('romaji'),
         sha256: resolved_sha256,
-        created_at: @created_at
+        created_at: @created_at,
+        quality_profile: @examples == 1 ? 'core' : 'learner'
       )
 
       splice_authored_sections(text:, id:, row:, data:)
@@ -373,7 +381,7 @@ module BccwjBatch
 
       if is_primary
         examples = data['examples'] || []
-        raise "Expected 3 examples for #{row['written']}, got #{examples.size}" unless examples.size == 3
+        raise "Expected #{@examples} examples for #{row['written']}, got #{examples.size}" unless examples.size == @examples
 
         lines << '** Examples'
         examples.each_with_index do |example, ex_idx|
@@ -384,7 +392,7 @@ module BccwjBatch
 
           lines << "*** ex-#{id}-#{sense_num}-#{format('%03d', ex_idx + 1)}"
           lines << ':PROPERTIES:'
-          lines << ":LEVEL: #{EXAMPLE_LEVELS[ex_idx]}"
+          lines << ":LEVEL: #{@examples == 1 ? 'neutral' : EXAMPLE_LEVELS[ex_idx]}"
           lines << ':REGISTER: neutral'
           lines << ':END:'
           lines << "- JA :: #{ja}"

@@ -68,4 +68,14 @@ class AuthoringReplyParserTest < Minitest::Test
     assert_empty result.errors
     refute_empty result.payload['1']['senses'][0][1]
   end
+
+  def test_one_example_mode_wants_exactly_one_e_line
+    one = AuthoringRows.ao_reply.sub(/^E\|信号.*\n/, '').sub(/^E\|青色.*\n/, '')
+    rows = { '1' => AuthoringRows.ao }
+
+    assert_equal [['青になりました。', nil, 'Загорілося зелене.']],
+                 Authoring::ReplyParser.parse(one, rows, examples: 1).payload.fetch('1')['examples']
+    assert_equal ['expected 1 example, got 3'],
+                 Authoring::ReplyParser.parse(AuthoringRows.ao_reply, rows, examples: 1).errors['1']
+  end
 end
