@@ -408,6 +408,8 @@ module EntryValidator
     # Schema v2 LEARNER_PRIORITY example requirement (§10/§18): a sense marked
     # primary needs at least 3 examples with a graded LEVEL mix, replacing the
     # old informal "3 examples per common word" guidance with a structural gate.
+    # A core entry (§19.1) only promises one example on that sense.
+    core = quality_profile == 'core'
     sense_starts.each_with_index do |(s_id, start_idx), sense_index|
       next unless senses[s_id]['LEARNER_PRIORITY'] == 'primary'
 
@@ -426,7 +428,11 @@ module EntryValidator
         levels << (level || 'beginner')
       end
 
-      if levels.length < 3
+      if core
+        if levels.empty?
+          errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has no example; a core entry needs at least 1"
+        end
+      elsif levels.length < 3
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has only #{levels.length} example(s); at least 3 are required"
       elsif !levels.include?('beginner') || !(levels.include?('intermediate') || levels.include?('neutral'))
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but its examples are not graded (need at least one beginner and one neutral/intermediate LEVEL); got #{levels.inspect}"

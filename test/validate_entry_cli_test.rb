@@ -254,6 +254,59 @@ class ValidateEntryCliTest < Minitest::Test
     end
   end
 
+  def test_core_entry_passes_with_one_example_on_its_primary_sense
+    Dir.mktmpdir do |directory|
+      jmdict = build_jmdict(directory)
+      path = write_primary_entry(directory, jmdict, profile: 'core', examples: <<~ORG)
+        ** Examples
+        *** ex-1381380-001-001
+        :PROPERTIES:
+        :LEVEL: beginner
+        :END:
+        - JA :: 青い空。
+        - READING :: あおいそら。
+        - UK :: Синє небо.
+      ORG
+
+      _stdout, stderr, status = run_cli(jmdict, path)
+
+      assert status.success?, "a core entry needs only one example on its primary sense: #{stderr}"
+    end
+  end
+
+  def test_core_entry_without_an_example_on_its_primary_sense_fails
+    Dir.mktmpdir do |directory|
+      jmdict = build_jmdict(directory)
+      path = write_primary_entry(directory, jmdict, profile: 'core')
+
+      stdout, _stderr, status = run_cli(jmdict, path)
+
+      refute status.success?, 'a core primary sense still needs one example'
+      assert_includes stdout, 'a core entry needs at least 1'
+    end
+  end
+
+  def test_learner_entry_with_one_example_on_its_primary_sense_fails
+    Dir.mktmpdir do |directory|
+      jmdict = build_jmdict(directory)
+      path = write_primary_entry(directory, jmdict, profile: 'learner', examples: <<~ORG)
+        ** Examples
+        *** ex-1381380-001-001
+        :PROPERTIES:
+        :LEVEL: beginner
+        :END:
+        - JA :: 青い空。
+        - READING :: あおいそら。
+        - UK :: Синє небо.
+      ORG
+
+      stdout, _stderr, status = run_cli(jmdict, path)
+
+      refute status.success?, 'a learner primary sense still needs the graded three'
+      assert_includes stdout, 'has only 1 example(s); at least 3 are required'
+    end
+  end
+
   def test_non_priority_sense_without_examples_passes
     Dir.mktmpdir do |directory|
       jmdict = build_jmdict(directory)
@@ -422,6 +475,16 @@ class ValidateEntryCliTest < Minitest::Test
   end
 
   # Mirrors the on-disk layout the validator enforces: entries/<id[0,4]>/<id>-<romaji>.org
+  def write_primary_entry(directory, jmdict, profile:, examples: nil)
+    path = write_entry(directory, ent_seq: '1381380', jmdict: jmdict, examples:)
+    fingerprint = ":SOURCE_FINGERPRINT: #{source_fingerprint(jmdict, '1381380')}\n"
+    content = File.read(path, encoding: Encoding::UTF_8)
+                  .sub("#{fingerprint}:END:", "#{fingerprint}:LEARNER_PRIORITY: primary\n:END:")
+                  .sub('#+QUALITY_PROFILE: learner', "#+QUALITY_PROFILE: #{profile}")
+    File.write(path, content, encoding: Encoding::UTF_8)
+    path
+  end
+
   def write_entry(directory, ent_seq:, jmdict: nil, fingerprint: nil, examples: nil, romaji: 'ao', sha256: nil)
     fingerprint ||= source_fingerprint(jmdict, ent_seq)
     sha256 ||= (jmdict ? Digest::SHA256.file(jmdict).hexdigest : '62f5fd402cfbff619e592e11b16276fa8cdb7c7524126194e9000af6019dfcf5')
