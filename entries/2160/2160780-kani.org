@@ -1,0 +1,122 @@
+#+TITLE: 換位
+#+JMDICT_ID: 2160780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんい
+#+ROMAJI: kani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2160780-001
+:PROPERTIES:
+:TEXT: 換位
+:END:
+** Reading rd-2160780-001
+:PROPERTIES:
+:TEXT: かんい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2160780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0aa20b465656795443ff4b8d4378907222316cb4a9ed914aa473bb3a9c58e758
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (logical) conversion (transposition of subject and predicate to form a new proposition)
+** Ukrainian glosses
+*** uk-s-2160780-001-001
+:PROPERTIES:
+:END:
+- text :: обернення (судження)
+** Learner notes
+*** note-s-2160780-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін формальної логіки: перестановка суб'єкта й предиката для утворення нового висновку. Уживається з дієсловом する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2160780-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この命題は換位できる。
+- READING :: このめいだいはかんいできる。
+- UK :: Це судження можна обернути.
+- FOCUS :: 換位
+*** ex-2160780-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 全称否定命題はそのまま換位することが可能だ。
+- READING :: ぜんしょうひていめいだいはそのままかんいすることがかのうだ。
+- UK :: Загальнозаперечне судження можна обернути безпосередньо.
+- FOCUS :: 換位
+*** ex-2160780-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 論理学の講義では、主語と述語を入れ替える換位の規則と、その誤った適用例について学んだ。
+- READING :: ろんりがくのこうぎでは、しゅごとじゅつごをいれかえるかんいのきそくと、そのあやまったてきようれいについてまなんだ。
+- UK :: На лекції з логіки ми розбирали правила обернення, за яким переставляють суб'єкт і предикат, а також приклади хибного застосування.
+- FOCUS :: 換位
+
+* Sense s-2160780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc843555b4c3b98f8145f765b0b3bc7632dcd39f2d3998abfe9e78ac12af6dd3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konversion
+** Ukrainian glosses
+
+* Sense s-2160780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 01616e3993888abfc32bce4a47083856434cfd9da07627c88b0c9b51773f138d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160780-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) перемещение; (лог.) обращение (суждения)
+*** en-s-2160780-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～する} перемещать; (лог.) обращать (суждение)
+** Ukrainian glosses
