@@ -40,6 +40,12 @@ yourself**; run the script and review what it reports.
    the same `--tag` to resume: rerunning the same command picks up where it
    stopped. Once the BCCWJ pool is spent, add `--source jmdict` (see
    [Choosing the source](#choosing-the-source)).
+
+   Each word gets three graded examples until `entries/` holds 70,000
+   entries. From then on a cycle asks for one everyday example and writes the
+   word as a `core` entry (`docs/org-format.md` §19.1). The count is fixed in
+   `tmp/<tag>/state.json` when the cycle starts; `--examples 1|3` overrides
+   it for a new cycle.
 3. If it stops with words still failing, read
    `tmp/<tag>/failures-NN.json`. Rerun to retry, or fix that word in
    `tmp/<tag>/batch-NN.json` and rerun.

@@ -20,6 +20,10 @@
 # Everything lives in tmp/<tag>/: sources.json, batch-NN.json payloads, the
 # prompt and reply of every call, usage.tsv (one row per call),
 # reading-flags.jsonl (analyzer disagreements to review) and state.json.
+#
+# Each word gets 3 graded examples until entries/ holds 70,000 entries, then
+# 1 (a core entry; Authoring::ExamplePolicy). --examples overrides that. The
+# count is fixed in state.json when a cycle starts, so a rerun keeps it.
 
 require 'date'
 require 'fileutils'
@@ -30,6 +34,7 @@ require_relative '../lib/acp_client'
 require_relative '../lib/bccwj_batch'
 require_relative '../lib/dictionary_sources/jmdict'
 require_relative '../lib/authoring/batch_author'
+require_relative '../lib/authoring/example_policy'
 require_relative '../lib/authoring/ordered_pool'
 require_relative '../lib/authoring/set_names'
 
@@ -58,6 +63,9 @@ OptionParser.new do |cli|
   cli.on('--batch-size N', Integer, "Words per model call (default: #{options[:batch_size]})") { |v| options[:batch_size] = v }
   cli.on('--batches N', Integer, 'Stop after N batches (trial runs)') { |v| options[:batches] = v }
   cli.on('--parallel N', Integer, "Model calls at once (default: #{options[:parallel]})") { |v| options[:parallel] = v }
+  cli.on('--examples N', Integer, 'Examples per word: 3 or 1 (default: 3 below 70,000 entries, then 1)') do |v|
+    options[:examples] = v
+  end
   cli.on('--max-retries N', Integer, "Retries for failing words (default: #{options[:max_retries]})") { |v| options[:max_retries] = v }
   cli.on('--timeout SEC', Integer, "Per call (default: #{options[:timeout]})") { |v| options[:timeout] = v }
   cli.on('--replay', 'Reuse saved replies in tmp/<tag>/; call the model only where none is saved') { options[:replay] = true }
@@ -67,6 +75,7 @@ OptionParser.new do |cli|
   cli.on('--data-root DIR', 'Checkout holding sources/ and tmp/ caches (default: this repo)') { |v| options[:data_root] = File.expand_path(v) }
 end.parse!
 abort 'Provide --tag.' unless options[:tag]
+abort '--examples must be 1 or 3.' if options[:examples] && ![1, 3].include?(options[:examples])
 if options[:account]
   abort 'Use --account or --home, not both.' if options[:home]
   begin
@@ -134,7 +143,19 @@ sha_path = File.join(work, 'sha256')
 unless File.exist?(sha_path)
   File.write(sha_path, DictionarySources::Jmdict.new(data.(BccwjBatch::DEFAULT_JMDICT_PATH)).archive_sha256)
 end
-renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date])
+state_path = File.join(work, 'state.json')
+state = File.exist?(state_path) ? JSON.parse(File.read(state_path)) : { 'done' => [] }
+unless state['examples']
+  entries = Authoring::ExamplePolicy.entry_count
+  state['examples'] = options[:examples] || Authoring::ExamplePolicy.count(entries)
+  File.write(state_path, JSON.pretty_generate(state))
+  puts "examples per word: #{state['examples']} (#{entries} entries)"
+end
+if options[:examples] && options[:examples] != state['examples']
+  abort "This cycle started with #{state['examples']} example(s) per word; rerun it without --examples."
+end
+examples = state['examples']
+renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date], examples:)
 
 # --- model -----------------------------------------------------------------
 call_log = Hash.new(0)
@@ -182,8 +203,6 @@ log_attempts = lambda do |batch, attempts|
 end
 
 # --- batches ---------------------------------------------------------------
-state_path = File.join(work, 'state.json')
-state = File.exist?(state_path) ? JSON.parse(File.read(state_path)) : { 'done' => [] }
 batches = sources.each_slice(options[:batch_size]).to_a
 
 # Authors one batch (in a worker thread) and saves its payload, usage and
@@ -257,7 +276,7 @@ ledgers = Authoring::SetNames.ledger_paths(options[:date], sets)
 names = (first...(first + sets)).map { |n| Authoring::SetNames.ordinal(n) }.join(',')
 run!(*jb_command, 'checkpoint', '--sources', sources_path, '--baseline', baseline_path,
      *ledgers.flat_map { |l| ['--ledger', l] }, '--set-names', names, '--date', options[:date],
-     '--batch-size', options[:batch_size].to_s)
+     '--batch-size', options[:batch_size].to_s, '--examples-per-word', examples.to_s)
 run!('git', 'add', 'PROGRESS.md', *ledgers)
 run!('git', 'commit', '-q', '-m', "docs: record sets #{range} vocabulary selection and commit ledgers")
 run!(RbConfig.ruby, 'scripts/import_kanjium_accents.rb', '--accents', data.('sources/kanjium/accents.txt'))
