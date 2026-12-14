@@ -37,4 +37,15 @@ class AuthoringPromptTest < Minitest::Test
     line = Authoring::Prompt.build([row])[:user].lines.find { |l| l.start_with?('W: ') }
     assert_equal Authoring::Prompt::WARODAI_MAX_CHARS + 1, line.strip.delete_prefix('W: ').length
   end
+
+  def test_one_example_prompt_asks_for_a_single_e_line
+    three = Authoring::Prompt.build([AuthoringRows.ao], readings: true)[:system]
+    one = Authoring::Prompt.build([AuthoringRows.ao], readings: true, examples: 1)[:system]
+
+    assert_includes three, 'Examples: exactly 3'
+    assert_includes one, 'Examples: exactly 1, for sense p: an everyday sentence.'
+    assert_equal 1, one.scan(/^E\|/).size
+    assert_equal 3, three.scan(/^E\|/).size
+    assert_equal one, Authoring::Prompt.build([AuthoringRows.shiraburu], readings: true, examples: 1)[:system]
+  end
 end

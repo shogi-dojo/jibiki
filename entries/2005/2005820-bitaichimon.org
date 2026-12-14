@@ -1,0 +1,170 @@
+#+TITLE: びた一文
+#+JMDICT_ID: 2005820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: びたいちもん
+#+ROMAJI: bitaichimon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2005820-001
+:PROPERTIES:
+:TEXT: びた一文
+:END:
+** Written form wf-2005820-002
+:PROPERTIES:
+:TEXT: ビタ一文
+:END:
+** Written form wf-2005820-003
+:PROPERTIES:
+:TEXT: 鐚一文
+:END:
+** Reading rd-2005820-001
+:PROPERTIES:
+:TEXT: びたいちもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- びた一文
+- 鐚一文
+** Reading rd-2005820-002
+:PROPERTIES:
+:TEXT: ビタいちもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ビタ一文
+
+* Sense s-2005820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 435a939ac6b9afd36f14e84556cb1e01674456f6b7ab54e5f692276ed856a993
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- very small amount of money
+- penny
+- cent
+- nickel
+- dime
+** Ukrainian glosses
+*** uk-s-2005820-001-001
+:PROPERTIES:
+:END:
+- text :: шеляг; мізерна сума; копійчина
+** Learner notes
+*** note-s-2005820-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається переважно в заперечних реченнях на позначення повної відсутності грошей, наприклад びた一文ない («немає й шеляга»). Має емоційне, розмовне забарвлення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2005820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: びた一文持っていない。
+- READING :: びたいちもんもっていない。
+- UK :: У мене немає й шеляга.
+- FOCUS :: びた一文
+*** ex-2005820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今回はびた一文も払うつもりはない。
+- READING :: こんかいはびたいちもんもはらうつもりはない。
+- UK :: Цього разу я не збираюся платити ані копійки.
+- FOCUS :: びた一文
+*** ex-2005820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: どれだけ頼まれても、そんな怪しい計画にはびた一文出すわけにはいかない。
+- READING :: どれだけたのまれても、そんなあやしいけいかくにはびたいちもんだすわけにはいかない。
+- UK :: Хоч би як мене просили, я не можу вкласти в такий сумнівний проєкт жодного шеляга.
+- FOCUS :: びた一文
+
+* Sense s-2005820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6ff78a5fe2ed2040259732ad07975ef188565d49630415269ff71194ad52c4ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2005820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: überhaupt kein Geld
+** Ukrainian glosses
+
+* Sense s-2005820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: aa3327d5a4e4b753d5d39286673cd0cf9006108dadc105599eca9cd66eebd76a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2005820-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: грош, полушка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2005820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2005820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: びたいちもん
+** Accent accent-rd-2005820-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2005820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: びたいちもん

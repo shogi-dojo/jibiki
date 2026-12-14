@@ -18,8 +18,10 @@ module Authoring
     # llm: responds to call(system:, user:) with an object carrying text,
     #   seconds, usage, usage_update (AcpClient::Result).
     # analyzer: a Reading analyzer used to cross-check model readings, or nil.
-    def initialize(llm:, renderer:, max_retries: 2, analyzer: nil, scanner: Yanagi::Audit)
+    # examples: example sentences per word; it must match the renderer's.
+    def initialize(llm:, renderer:, max_retries: 2, analyzer: nil, scanner: Yanagi::Audit, examples: renderer.examples)
       @llm = llm
+      @examples = examples
       @renderer = renderer
       @max_retries = max_retries
       @analyzer = analyzer
@@ -35,9 +37,9 @@ module Authoring
       pending = rows
 
       (@max_retries + 1).times do
-        prompt = Prompt.build(pending.values, numbers: pending.keys, errors:, readings: true)
+        prompt = Prompt.build(pending.values, numbers: pending.keys, errors:, readings: true, examples: @examples)
         reply = @llm.call(**prompt)
-        parsed = ReplyParser.parse(reply.text, pending, readings: true)
+        parsed = ReplyParser.parse(reply.text, pending, readings: true, examples: @examples)
         checked = ItemCheck.run(@renderer, parsed.payload.to_h { |n, data| [n, [pending[n], data]] },
                                 scanner: @scanner)
         payload.merge!(parsed.payload.reject { |n, _| checked.key?(n) })

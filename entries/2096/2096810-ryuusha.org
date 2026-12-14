@@ -1,0 +1,147 @@
+#+TITLE: 竜舎
+#+JMDICT_ID: 2096810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りゅうしゃ
+#+ROMAJI: ryuusha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2096810-001
+:PROPERTIES:
+:TEXT: 竜舎
+:END:
+** Written form wf-2096810-002
+:PROPERTIES:
+:TEXT: 竜車
+:END:
+** Reading rd-2096810-001
+:PROPERTIES:
+:TEXT: りゅうしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2096810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c11b38712b55ab8ceba5d723faf6fb84d72d65115e63cc27712ae2ebad2fd536
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 宝珠・3
+- 水煙・2
+** English glosses
+- ryūsha
+*** en-s-2096810-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: spherical part of a pagoda finial between the hōju and suien
+** Ukrainian glosses
+*** uk-s-2096810-001-001
+:PROPERTIES:
+:END:
+- text :: рюшя; кулястий елемент шпиля пагоди
+** Learner notes
+*** note-s-2096810-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддійський архітектурний термін: сферична деталь під верхівкою шпиля пагоди (соріну) між оздобленням суйєн і дорогоцінним каменем ходжю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2096810-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 五重塔の竜舎を見上げる。
+- READING :: ごじゅうのとうのりゅうしゃをみあげる。
+- UK :: Дивитися вгору на рюшю п'ятиярусної пагоди.
+- FOCUS :: 竜舎
+*** ex-2096810-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 修復工事で竜舎の細部まで詳しく調べられた。
+- READING :: しゅうふくこうじでりゅうしゃのさいぶまでくわしくしらべられた。
+- UK :: Під час реставрації детально обстежили навіть дрібні частини рюші на шпилі.
+- FOCUS :: 竜舎
+*** ex-2096810-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 寺の案内板には、屋根の上の相輪を構成する竜舎などの役割が図解で説明されている。
+- READING :: てらのあんないばんには、やねのうえのそうりんをこうせいするりゅうしゃなどのやくわりがずかいでせつめいされている。
+- UK :: На інформаційному стенді біля храму зі схемами пояснено призначення рюші та інших частин шпиля на даху.
+- FOCUS :: 竜舎
+
+* Sense s-2096810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bde67fdecb045d7f7e467ba21998a1bc9acd7e2423fe245ee5f56314b42b1c5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2096810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ryūsha (kugelförmige Verzierung des metallenen Aufsatzes einer Pagode, sōrin相輪; zwischen hōju宝珠 und suien水煙)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2096810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2096810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: りゅうしゃ
+** Accent accent-rd-2096810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2096810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: りゅうしゃ

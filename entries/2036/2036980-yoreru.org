@@ -1,0 +1,157 @@
+#+TITLE: 縒れる
+#+JMDICT_ID: 2036980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よれる
+#+ROMAJI: yoreru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2036980-001
+:PROPERTIES:
+:TEXT: 縒れる
+:END:
+** Written form wf-2036980-002
+:PROPERTIES:
+:TEXT: 撚れる
+:END:
+** Reading rd-2036980-001
+:PROPERTIES:
+:TEXT: よれる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2036980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee0f4dda46740ebd39292981e4ab79a21883f822d98c4571517ce175c28ccb3b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+*** Miscellaneous and register
+- uk
+** English glosses
+- to get twisted
+- to get kinked
+** Ukrainian glosses
+*** uk-s-2036980-001-001
+:PROPERTIES:
+:END:
+- text :: перекручуватися; зминатися; витягуватися
+** Learner notes
+*** note-s-2036980-001-001
+:PROPERTIES:
+:END:
+- UK :: Про нитку, мотузку або тканину (зокрема комір чи одяг), що скрутилися або втратили форму від носіння чи прання. На письмі зазвичай передається каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2036980-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 糸がよれてしまった。
+- READING :: いとがよれてしまった。
+- UK :: Нитка перекрутилася.
+- FOCUS :: よれて
+*** ex-2036980-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 何度も洗濯したせいで、お気に入りのセーターの袖口がすっかりよれてしまった。
+- READING :: なんどもせんたくしたせいで、おきにいりのせーたーのそでぐちがすっかりよれてしまった。
+- UK :: Через часте прання манжети мого улюбленого светра зовсім втратили форму й покрутилися.
+- FOCUS :: よれて
+*** ex-2036980-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長く使い続けた延長コードの被覆がねじれてよれてきたので、安全のために新しいものへ買い替えることにした。
+- READING :: ながくつかいつづけたえんちょうこーどのひふくがねじれてよれてきたので、あんぜんのためにあたらしいものへかいかえることにした。
+- UK :: Ізоляція на старому подовжувачі, яким користувалися роками, почала перекручуватися й заламуватися, тож задля безпеки вирішили купити новий.
+- FOCUS :: よれて
+
+* Sense s-2036980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9cb9f3ec4c04ba702d545f8cc11cc36983e8a5086f9b740ba1ce921d8c617ad3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2036980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verdreht sein
+*** en-s-2036980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich verdrehen
+*** en-s-2036980-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich verbiegen
+** Ukrainian glosses
+
+* Sense s-2036980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7500cb577eaaef2bd6280041f50fb573787e6d1d2d345377dce6c16b8b0ed027
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2036980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: скручиваться, перекручиваться
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2036980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2036980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: よれる

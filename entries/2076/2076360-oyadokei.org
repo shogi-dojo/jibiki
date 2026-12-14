@@ -1,0 +1,142 @@
+#+TITLE: 親時計
+#+JMDICT_ID: 2076360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おやどけい
+#+ROMAJI: oyadokei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2076360-001
+:PROPERTIES:
+:TEXT: 親時計
+:END:
+** Reading rd-2076360-001
+:PROPERTIES:
+:TEXT: おやどけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2076360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 615c6c306b0e81d3007e30a127dd2b3c564c7b8cf03c39dfeb3a781ec802ba5d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- master clock
+- control clock
+** Ukrainian glosses
+*** uk-s-2076360-001-001
+:PROPERTIES:
+:END:
+- text :: первинний годинник; головний годинник
+** Learner notes
+*** note-s-2076360-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний прилад у школах, лікарнях чи на вокзалах, який надсилає сигнали точного часу до підпорядкованих вторинних пристроїв (子時計).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2076360-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 親時計の時刻を合わせる。
+- READING :: おやどけいのじこくをあわせる。
+- UK :: Налаштувати час на головному годиннику.
+- FOCUS :: 親時計
+*** ex-2076360-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 停電の後で、事務室にある親時計の設定を確認した。
+- READING :: ていでんのあとで、じむしつにあるおやどけいのせっていをかくにんした。
+- UK :: Після вимкнення електрики перевірили налаштування головного годинника в канцелярії.
+- FOCUS :: 親時計
+*** ex-2076360-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 校舎全体のチャイムや教室の時計がすべて同時に動くのは、放送室に設置された親時計が基準になっているからだ。
+- READING :: こうしゃぜんたいのちゃいむやきょうしつのとけいがすべてどうじにうごくのは、ほうそうしつにせっちされたおやどけいがきじゅんになっているからだ。
+- UK :: Шкільні дзвоники та годинники в усіх класах працюють синхронно завдяки головному годиннику в радіорубці, який задає єдиний час.
+- FOCUS :: 親時計
+
+* Sense s-2076360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a43b888e80f3e915a509794949c5af198c2bf7f89a92044301bdcde6207c45a4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2076360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steueruhr
+*** en-s-2076360-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kontrolluhr
+** Ukrainian glosses
+
+* Sense s-2076360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e8bb217a3a2e5c432d414912b8f2cfc6a2ea6850c348e679977008a1c30862d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2076360-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: главные электрочасы (по которым даётся ток на все остальные)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2076360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2076360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: おやどけい

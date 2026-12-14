@@ -1,0 +1,124 @@
+#+TITLE: 捨て仮名
+#+JMDICT_ID: 2072880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すてがな
+#+ROMAJI: sutegana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2072880-001
+:PROPERTIES:
+:TEXT: 捨て仮名
+:END:
+** Written form wf-2072880-002
+:PROPERTIES:
+:TEXT: 捨仮名
+:END:
+** Reading rd-2072880-001
+:PROPERTIES:
+:TEXT: すてがな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2072880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f8e47b6022411e2c381c65d4b5b2fccac473e60429b95417e2436586038be79
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- small okurigana used with kanbun
+** Ukrainian glosses
+*** uk-s-2072880-001-001
+:PROPERTIES:
+:END:
+- text :: окуріґана в камбуні
+** Learner notes
+*** note-s-2072880-001-001
+:PROPERTIES:
+:END:
+- UK :: Дрібні знаки кани, які дописували біля ієрогліфів у класичних китайських текстах для позначення японських граматичних закінчень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2072880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1ad27a2d06f112c86d27f6010344df45245f78c2ef4ab0fb2cea217384e8c88c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- small kana used for diphthongs (ya, yo, yu, i, etc.)
+** Ukrainian glosses
+*** uk-s-2072880-002-001
+:PROPERTIES:
+:END:
+- text :: малі знаки кани
+** Learner notes
+*** note-s-2072880-002-001
+:PROPERTIES:
+:END:
+- UK :: Зменшені символи на кшталт ゃ, ゅ, ょ чи っ, якими позначають палаталізовані звуки, подвоєння приголосних та іншомовні склади.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2072880-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 捨て仮名は小さく書く。
+- READING :: すてがなはちいさくかく。
+- UK :: Малі знаки кани пишуть дрібно.
+- FOCUS :: 捨て仮名
+*** ex-2072880-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもが書く文章では、捨て仮名の大きさが普通の文字と同じになりがちだ。
+- READING :: こどもがかくぶんしょうでは、すてがなのおおきさがふつうのもじとおなじになりがちだ。
+- UK :: У текстах, які пишуть діти, малі знаки кани часто виходять такого ж розміру, як і звичайні літери.
+- FOCUS :: 捨て仮名
+*** ex-2072880-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 日本語の文字入力に慣れていないと、小さな「つ」や「や」などの捨て仮名を正しく打ち込むのに少し戸惑うことがある。
+- READING :: にほんごのもじにゅうりょくになれていないと、ちいさな「つ」や「や」などのすてがなをただしくうちこむのにすこしとまどうことがある。
+- UK :: Якщо ще не звик до японського набору тексту, інколи можна трохи розгубитися, намагаючись правильно ввести малі знаки кани на зразок «цу» чи «я».
+- FOCUS :: 捨て仮名
+
+* Pronunciation
+** Accent accent-rd-2072880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2072880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: すてがな

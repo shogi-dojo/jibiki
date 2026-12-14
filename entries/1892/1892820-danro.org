@@ -1,0 +1,115 @@
+#+TITLE: 断路
+#+JMDICT_ID: 1892820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だんろ
+#+ROMAJI: danro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1892820-001
+:PROPERTIES:
+:TEXT: 断路
+:END:
+** Reading rd-1892820-001
+:PROPERTIES:
+:TEXT: だんろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1892820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5c1f5e9c92e84b7aee68fac543afce9840e18a017f2e767df6fee21898a32021
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- disconnection (of a wire)
+** Ukrainian glosses
+*** uk-s-1892820-001-001
+:PROPERTIES:
+:END:
+- text :: розрив кола; роз'єднання проводу
+** Learner notes
+*** note-s-1892820-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехнічний термін, що позначає переривання електричного ланцюга або вимкнення лінії. Близький за змістом до 断線, але частіше вказує на схему комутації.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1892820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 回路が断路になった。
+- READING :: かいろがだんろになった。
+- UK :: Коло розімкнулося.
+- FOCUS :: 断路
+*** ex-1892820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 安全に修理するため、作業の前に電源の断路を確認した。
+- READING :: あんぜんにしゅうりするため、さぎょうのまえにでんげんのだんろをかくにんした。
+- UK :: Для безпечного ремонту перед початком робіт перевірили роз'єднання живлення.
+- FOCUS :: 断路
+*** ex-1892820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 強い風で送電線に不具合が起き、一部の地域で一時的な断路が発生した。
+- READING :: つよいかぜでそうでんせんにふぐあいがおき、いちぶのちいきでいちじてきなだんろがはっせいした。
+- UK :: Через сильний вітер виникла несправність на лінії електропередачі, і в частині району сталося тимчасове роз'єднання.
+- FOCUS :: 断路
+
+* Sense s-1892820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1a1daeb5089a750a2f9f9b835d57fd8b6c1fa2d6e6d01d9504dc92c2ca3081d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1892820-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) отключение; выключение; разъединение
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1892820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1892820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: だんろ

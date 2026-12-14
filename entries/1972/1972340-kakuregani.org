@@ -1,0 +1,130 @@
+#+TITLE: 隠れ蟹
+#+JMDICT_ID: 1972340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくれがに
+#+ROMAJI: kakuregani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1972340-001
+:PROPERTIES:
+:TEXT: 隠れ蟹
+:END:
+** Written form wf-1972340-002
+:PROPERTIES:
+:TEXT: 隠蟹
+:END:
+*** Information
+- io
+** Reading rd-1972340-001
+:PROPERTIES:
+:TEXT: かくれがに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1972340-002
+:PROPERTIES:
+:TEXT: カクレガニ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1972340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bc5ade6bd0d8ce13fa144acc88d10380935de4940279b5e3c845076f54ae6bb4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- pea crab (any crab of the family Pinnotheridae)
+** Ukrainian glosses
+*** uk-s-1972340-001-001
+:PROPERTIES:
+:END:
+- text :: краб-горошинка (родина Pinnotheridae)
+** Learner notes
+*** note-s-1972340-001-001
+:PROPERTIES:
+:END:
+- UK :: Дрібне морське ракоподібне, що живе як коменсал усередині мушель двостулкових молюсків, наприклад устриць чи мідій. Зазвичай пишеться катаканою як カクレガニ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1972340-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: アサリの中にカクレガニがいた。
+- READING :: あさりのなかにかくれがにがいた。
+- UK :: У мушлі молюска був краб-горошинка.
+- FOCUS :: カクレガニ
+*** ex-1972340-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 買ったばかりの牡蠣を剥いていたら、小さなカクレガニが出てきた。
+- READING :: かったばかりのかきをむいていたら、ちいさなかくれがにがでてきた。
+- UK :: Коли я відкривав щойно куплену устрицю, звідти з'явився крихітний краб-горошинка.
+- FOCUS :: カクレガニ
+*** ex-1972340-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 二枚貝の殻の中で身を守りながら暮らすカクレガニは、食用になる貝から見つかることも珍しくない。
+- READING :: にまいがいのからのなかでみをまもりながらくらすかくれがには、しょくようになるかいからみつかることもめずらしくない。
+- UK :: Краб-горошинка, який ховається в мушлях двостулкових молюсків, нерідко трапляється навіть у їстівних молюсках.
+- FOCUS :: カクレガニ
+
+* Sense s-1972340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9564dd04527dfe11ed588be335839b9ee4d6c4630f984db62e2c945e0dc91c19
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1972340-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: краб Дехаана, Sesarma dehaani (M. Edward.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1972340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1972340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: かくれがに

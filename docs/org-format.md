@@ -566,7 +566,8 @@ Rules:
   one `neutral`- or `intermediate`-register example, and one further
   `intermediate` example — so a learner sees a minimal case, a typical case,
   and a context-rich case. This is a structural validation requirement (§18),
-  not just editorial guidance. Examples on a sense without `LEARNER_PRIORITY`
+  not just editorial guidance. A `core` entry (§19.1) needs only one example on
+  that sense. Examples on a sense without `LEARNER_PRIORITY`
   remain optional at every quality profile.
 - Corpus examples require the corpus sentence ID, URL when available, exact
   licence, and attribution. Audio licensing is tracked separately.
@@ -877,7 +878,8 @@ A strict validator must reject:
   examples, or whose examples do not include at least one `beginner` and one
   `intermediate` (or `neutral`-plus-`intermediate`) `LEVEL` (§10). This rule
   replaces the informal "three examples per common word" guidance with a
-  structural gate; senses without `LEARNER_PRIORITY` are not held to it.
+  structural gate; senses without `LEARNER_PRIORITY` are not held to it. In a
+  `core` entry (§19.1) that sense needs only one example, of any `LEVEL`.
 
 Validation should compare learner-content coverage with the declared profile.
 It must not warn that Core lacks examples or that Learner lacks audio. Content
@@ -905,7 +907,10 @@ The minimum useful dictionary entry:
 - explicit qualifiers where otherwise identical Ukrainian glosses would be
   misleading.
 
-Core does not require examples, notes, collocations, pitch accent, or audio.
+Core does not require notes, collocations, pitch accent, or audio. A sense
+marked `:LEARNER_PRIORITY: primary` needs one example of any `LEVEL`; other
+senses need none. The word cycles write rare words (beyond the first 70,000
+entries) as core entries with that single example.
 For a highly polysemous word that cannot be translated responsibly in the
 current task, leave it unclaimed rather than publishing guessed glosses.
 

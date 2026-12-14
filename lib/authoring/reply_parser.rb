@@ -13,12 +13,13 @@ module Authoring
     Result = Struct.new(:payload, :errors, keyword_init: true)
 
     HEADER = /\A@(\d+)\s+p=(\d+)\s*\z/
-    EXAMPLE_COUNT = 3
+    EXAMPLE_COUNT = 3 # the default; see Prompt::EXAMPLE_COUNTS
 
     module_function
 
     # rows_by_number: { "N" => selection row } for the items that were asked.
-    def parse(text, rows_by_number, readings: false)
+    # examples: the number of E lines each word must have.
+    def parse(text, rows_by_number, readings: false, examples: EXAMPLE_COUNT)
       items = collect(text)
       payload = {}
       errors = Hash.new { |h, k| h[k] = [] }
@@ -31,7 +32,7 @@ module Authoring
         end
 
         errors[number].concat(item[:problems])
-        data = build_item(item, row, errors[number], readings:)
+        data = build_item(item, row, errors[number], readings:, examples:)
         payload[number] = data if errors[number].empty?
       end
 
@@ -74,7 +75,7 @@ module Authoring
       end
     end
 
-    def build_item(item, row, errors, readings: false)
+    def build_item(item, row, errors, readings: false, examples: EXAMPLE_COUNT)
       sense_count = Prompt.english_senses(row).size
       expected = (1..sense_count).to_a
       got = item[:senses].keys.sort
@@ -84,11 +85,12 @@ module Authoring
         errors << "G#{index} has an empty gloss or note" if gloss.empty? || note.empty?
       end
 
+      count = examples
       examples = item[:examples].map { |fields| example_tuple(fields, errors) }
       if readings && examples.any? { |ex| ex && ex[1].nil? }
         errors << 'every E line needs its reading as the last field'
       end
-      errors << "expected #{EXAMPLE_COUNT} examples, got #{examples.size}" unless examples.size == EXAMPLE_COUNT
+      errors << "expected #{count} #{count == 1 ? 'example' : 'examples'}, got #{examples.size}" unless examples.size == count
       return nil unless errors.empty?
 
       {
