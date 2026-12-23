@@ -1,0 +1,113 @@
+#+TITLE: Ｇマーク
+#+JMDICT_ID: 1064080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ジーマーク
+#+ROMAJI: jiimaaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1064080-001
+:PROPERTIES:
+:TEXT: Ｇマーク
+:END:
+** Reading rd-1064080-001
+:PROPERTIES:
+:TEXT: ジーマーク
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1064080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b35d5cd9701f48d21602f4f502f5adf0137edff728ed4f36ed74bdab670ed383
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- G-Mark
+*** en-s-1064080-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mark indicating that a product has received a Good Design Award from the Japan Institute of Design Promotion
+** Ukrainian glosses
+*** uk-s-1064080-001-001
+:PROPERTIES:
+:END:
+- text :: знак G-Mark
+** Learner notes
+*** note-s-1064080-001-001
+:PROPERTIES:
+:END:
+- UK :: Японський знак якості дизайну, яким позначають товари, що отримали премію Good Design.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1064080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この椅子にはＧマークが付いている。
+- READING :: このいすにはじーまーくがついている。
+- UK :: На цьому стільці стоїть знак G-Mark.
+- FOCUS :: Ｇマーク
+
+* Sense s-1064080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0dacdbebd9c8dff63f77e54e7546ad5166ccd260aa7a37a7d8e57bfb844a66f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1064080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: G-Marke
+*** en-s-1064080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Marke für gutes Design (vom Miti verliehen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1064080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1064080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ジーマーク

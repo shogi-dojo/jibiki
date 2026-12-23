@@ -1,0 +1,108 @@
+#+TITLE: サルモネラ
+#+JMDICT_ID: 1058120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サルモネラ
+#+ROMAJI: sarumonera
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1058120-001
+:PROPERTIES:
+:TEXT: サルモネラ
+:NO_KANJI: false
+:END:
+
+* Sense s-1058120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 274885ec1e63730fdc9baab3d0e41398b54afd541c7b97c89dbfac361a0b4eb8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Salmonella
+** Ukrainian glosses
+*** uk-s-1058120-001-001
+:PROPERTIES:
+:END:
+- text :: сальмонела
+** Learner notes
+*** note-s-1058120-001-001
+:PROPERTIES:
+:END:
+- UK :: Бактерія, що спричиняє харчові отруєння, наприклад через сирі яйця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1058120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 生卵からサルモネラに感染することがある。
+- READING :: なまたまごからさるもねらにかんせんすることがある。
+- UK :: Сальмонелою можна заразитися від сирих яєць.
+- FOCUS :: サルモネラ
+
+* Sense s-1058120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5edbdb413909ba7efba6074deb22f4bbded375850a9a1bd2c82a32ef68a6f71d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1058120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Salmonelle (stäbchenförmiger Enterobakterie)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1058120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1058120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サルモネラ
+** Accent accent-rd-1058120-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1058120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サルモネラ

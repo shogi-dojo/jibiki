@@ -1,0 +1,86 @@
+#+TITLE: サンプリング周波数
+#+JMDICT_ID: 1058750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サンプリングしゅうはすう
+#+ROMAJI: sanpuringushuuhasuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1058750-001
+:PROPERTIES:
+:TEXT: サンプリング周波数
+:END:
+** Reading rd-1058750-001
+:PROPERTIES:
+:TEXT: サンプリングしゅうはすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1058750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e54123b5d8eb109b280f1ea8c9a1e656fdc9591d1127eaaa58b3cbb541df000a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sampling frequency
+** Ukrainian glosses
+*** uk-s-1058750-001-001
+:PROPERTIES:
+:END:
+- text :: частота дискретизації
+** Learner notes
+*** note-s-1058750-001-001
+:PROPERTIES:
+:END:
+- UK :: Кількість вимірів сигналу за секунду під час оцифрування звуку, наприклад 44,1 кГц.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1058750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この録音のサンプリング周波数は四十八キロヘルツだ。
+- READING :: このろくおんのさんぷりんぐしゅうはすうはよんじゅうはちきろへるつだ。
+- UK :: Частота дискретизації цього запису — сорок вісім кілогерц.
+- FOCUS :: サンプリング周波数
+
+* Sense s-1058750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 665805b4d76c6d75195c799b39c28c2a11699f1d25bea657b849744c63b3f796
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1058750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sampling-Frequenz
+*** en-s-1058750-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abtastfrequenz
+** Ukrainian glosses

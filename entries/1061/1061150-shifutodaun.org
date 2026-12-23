@@ -1,0 +1,123 @@
+#+TITLE: シフトダウン
+#+JMDICT_ID: 1061150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シフトダウン
+#+ROMAJI: shifutodaun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1061150-001
+:PROPERTIES:
+:TEXT: シフトダウン
+:NO_KANJI: false
+:END:
+** Reading rd-1061150-002
+:PROPERTIES:
+:TEXT: シフト・ダウン
+:NO_KANJI: false
+:END:
+
+* Sense s-1061150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cc38ed2d2f9f4109661086fe0141698432ec19216c98cfa91bf10651a344dd89
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Language sources
+**** Language source ls-s-1061150-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: shift down
+** English glosses
+- downshift
+- change to a lower gear
+** Ukrainian glosses
+*** uk-s-1061150-001-001
+:PROPERTIES:
+:END:
+- text :: перемикання на нижчу передачу
+** Learner notes
+*** note-s-1061150-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — シフトダウンする; переносно — уповільнитися, знизити темп.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1061150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 坂を下りる前にシフトダウンした。
+- READING :: さかをおりるまえにしふとだうんした。
+- UK :: Перед спуском я перемкнувся на нижчу передачу.
+- FOCUS :: シフトダウン
+
+* Sense s-1061150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eebe8580afe6d58b2b22b125178c903f922d34e3237b18c47f0cdd7381845e36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1061150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: runterschalten
+*** en-s-1061150-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: herunterschalten (einen Gang)
+*** en-s-1061150-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Herunterschalten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1061150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1061150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シフトダウン

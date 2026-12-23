@@ -1,0 +1,78 @@
+#+TITLE: スカッシング関数
+#+JMDICT_ID: 1067650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スカッシングかんすう
+#+ROMAJI: sukasshingukansuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1067650-001
+:PROPERTIES:
+:TEXT: スカッシング関数
+:END:
+** Reading rd-1067650-001
+:PROPERTIES:
+:TEXT: スカッシングかんすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1067650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dbb3bfee13013fcc7798813df4c72c411291c682c5c606a772da791e590e4ba6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- squashing function
+** Ukrainian glosses
+*** uk-s-1067650-001-001
+:PROPERTIES:
+:END:
+- text :: стискальна функція
+** Learner notes
+*** note-s-1067650-001-001
+:PROPERTIES:
+:END:
+- UK :: Функція в нейромережах, що стискає будь-яке значення в обмежений проміжок, наприклад від 0 до 1.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1067650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シグモイドはスカッシング関数の一つだ。
+- READING :: しぐもいどはすかっしんぐかんすうのひとつだ。
+- UK :: Сигмоїда — одна зі стискальних функцій.
+- FOCUS :: スカッシング関数
+
+* Sense s-1067650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ff8561b4ee695c565e65645c5b4a796585219576e4f7da075d888db9f25099ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Squashing-Funktion (eine nicht-linerare Funktion)
+** Ukrainian glosses

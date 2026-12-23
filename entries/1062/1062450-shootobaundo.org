@@ -1,0 +1,97 @@
+#+TITLE: ショートバウンド
+#+JMDICT_ID: 1062450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ショートバウンド
+#+ROMAJI: shootobaundo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1062450-001
+:PROPERTIES:
+:TEXT: ショートバウンド
+:NO_KANJI: false
+:END:
+** Reading rd-1062450-002
+:PROPERTIES:
+:TEXT: ショート・バウンド
+:NO_KANJI: false
+:END:
+
+* Sense s-1062450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e539d60aaeb6895b39297c2e26ba12b920cea12ab9fafef537676c252e49a620
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- short bound
+** Ukrainian glosses
+*** uk-s-1062450-001-001
+:PROPERTIES:
+:END:
+- text :: короткий відскок
+** Learner notes
+*** note-s-1062450-001-001
+:PROPERTIES:
+:END:
+- UK :: Спортивний термін: м'яч відскакує від землі просто перед гравцем, і його ловлять одразу після відскоку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1062450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三塁手はショートバウンドのボールをうまく取った。
+- READING :: さんるいしゅはしょーとばうんどのぼーるをうまくとった。
+- UK :: Третій базовий спритно спіймав м'яч після короткого відскоку.
+- FOCUS :: ショートバウンド
+
+* Sense s-1062450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: accb5751c4ada50af2e6ff8040a1235ae3c545aaf924e73445ea9c2bfa93cdc9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1062450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurz geworfener oder kurz geschlagener Ball
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1062450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1062450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ショートバウンド

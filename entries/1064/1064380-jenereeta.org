@@ -1,0 +1,206 @@
+#+TITLE: ジェネレータ
+#+JMDICT_ID: 1064380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ジェネレータ
+#+ROMAJI: jenereeta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1064380-001
+:PROPERTIES:
+:TEXT: ジェネレータ
+:NO_KANJI: false
+:END:
+** Reading rd-1064380-002
+:PROPERTIES:
+:TEXT: ジェネレーター
+:NO_KANJI: false
+:END:
+** Reading rd-1064380-003
+:PROPERTIES:
+:TEXT: ゼネレータ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1064380-004
+:PROPERTIES:
+:TEXT: ゼネレーター
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1064380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4bc5de7adb458df02bae404925c0e161c1cfb33e2fe5f021926e5455910c5262
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- generator
+** Ukrainian glosses
+*** uk-s-1064380-001-001
+:PROPERTIES:
+:END:
+- text :: генератор
+** Learner notes
+*** note-s-1064380-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій, що виробляє струм, сигнал чи газ, а також програма, що щось створює автоматично.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1064380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 停電のときはジェネレータで電気を作る。
+- READING :: ていでんのときはじぇねれーたででんきをつくる。
+- UK :: Коли зникає світло, електрику виробляє генератор.
+- FOCUS :: ジェネレータ
+
+* Sense s-1064380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bfa074d3bd2239c683138a5973b59c1c75612b9a61a65dab3e57661ad1772845
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1064380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Generator
+*** en-s-1064380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lichtmaschine
+** Ukrainian glosses
+
+* Sense s-1064380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 70f4a08fd244cd07ebccb27c9d433152cda8f14376634ce2e393014209357394
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1064380-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: generátor
+** Ukrainian glosses
+
+* Sense s-1064380-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5a30cdf2e387bc1e0fe425546d1b5af2c140e0ac0a41dfc69afab05e672b06b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1064380-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) generator)
+*** en-s-1064380-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) (авт.) генератор
+*** en-s-1064380-004-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (вчт.) генерирующая программа
+** Ukrainian glosses
+
+* Sense s-1064380-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: fb7d8e94939d7328a1eee2f776a839eef3de801221be9edf3fa12afb41b13da7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1064380-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: generador
+** Ukrainian glosses
+
+* Sense s-1064380-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 8769bd9a1cb236262b47e1f703e5cf7fe0dee45160b24ddb297b4e506d158d83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1064380-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: generator
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1064380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1064380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ジェネレーター

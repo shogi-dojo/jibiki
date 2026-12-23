@@ -1,0 +1,73 @@
+#+TITLE: シリアライズ
+#+JMDICT_ID: 1062950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シリアライズ
+#+ROMAJI: shiriaraizu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1062950-001
+:PROPERTIES:
+:TEXT: シリアライズ
+:NO_KANJI: false
+:END:
+
+* Sense s-1062950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6abf24406c1d9dcb1a6e531d376dc56844701db2a6c3a4450a704431bd1ba554
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- serialize
+- serialise
+** Ukrainian glosses
+*** uk-s-1062950-001-001
+:PROPERTIES:
+:END:
+- text :: серіалізувати
+** Learner notes
+*** note-s-1062950-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування: перетворити об'єкт на послідовність байтів чи тексту для збереження або передачі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1062950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: データをＪＳＯＮにシリアライズして保存した。
+- READING :: でーたをじぇいそんにしりあらいずしてほぞんした。
+- UK :: Я серіалізував дані в JSON і зберіг.
+- FOCUS :: シリアライズ
+
+* Sense s-1062950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8eac2acd7c43121e509542d08e4b4c725cc432e068cd4ef3f6a7390c37b34add
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1062950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Serialisierung
+** Ukrainian glosses

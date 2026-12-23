@@ -1,0 +1,173 @@
+#+TITLE: シュトルムウントドランク
+#+JMDICT_ID: 1062100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シュトルムウントドランク
+#+ROMAJI: shutorumuuntodoranku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1062100-001
+:PROPERTIES:
+:TEXT: シュトルムウントドランク
+:NO_KANJI: false
+:END:
+** Reading rd-1062100-002
+:PROPERTIES:
+:TEXT: シュトゥルムウントドラング
+:NO_KANJI: false
+:END:
+*** Information
+- rk
+** Reading rd-1062100-003
+:PROPERTIES:
+:TEXT: シュトルム・ウント・ドランク
+:NO_KANJI: false
+:END:
+** Reading rd-1062100-004
+:PROPERTIES:
+:TEXT: シュトゥルム・ウント・ドラング
+:NO_KANJI: false
+:END:
+** Reading rd-1062100-005
+:PROPERTIES:
+:TEXT: シュトルムウントドラング
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1062100-006
+:PROPERTIES:
+:TEXT: シュトゥルムウントドランク
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1062100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f549a289bc603187d9928b5e785a497ffb6fa4ba29144856e0389f69aa6d8c6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Language sources
+**** Language source ls-s-1062100-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Sturm und Drang
+- storm and stress
+** Ukrainian glosses
+*** uk-s-1062100-001-001
+:PROPERTIES:
+:END:
+- text :: «Буря й натиск»
+** Learner notes
+*** note-s-1062100-001-001
+:PROPERTIES:
+:END:
+- UK :: Напрям німецької літератури 1770-х років, що оспівував почуття й бунт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1062100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゲーテの初期の作品はシュトルムウントドランクの代表だ。
+- READING :: げーてのしょきのさくひんはしゅとるむうんとどらんくのだいひょうだ。
+- UK :: Ранні твори Ґете — яскравий приклад «Бурі й натиску».
+- FOCUS :: シュトルムウントドランク
+
+* Sense s-1062100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3c7184239cd6202f47775ac2ac1dce4568aeadf29681427a505f04de44fdcae4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1062100-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sturm und Drangperiode
+*** en-s-1062100-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sturm und Drangtijd
+*** en-s-1062100-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {verk.} Sturm und Drang
+** Ukrainian glosses
+
+* Sense s-1062100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 83f5a892fda5a23ba0ce2114e8aa9e9bbed908b5d9f00e8e381dd5189a986799
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1062100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sturm und Drang (literarische Strömung im Deutschland der zweiten Hälfte des 18. Jhd.)
+*** en-s-1062100-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sturm und Drang (literarische Strömung in Deutschland in der zweiten Hälfte des 18. Jhd.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1062100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1062100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シュトゥルムウントドラング

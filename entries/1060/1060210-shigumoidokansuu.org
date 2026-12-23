@@ -1,0 +1,86 @@
+#+TITLE: シグモイド関数
+#+JMDICT_ID: 1060210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シグモイドかんすう
+#+ROMAJI: shigumoidokansuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1060210-001
+:PROPERTIES:
+:TEXT: シグモイド関数
+:END:
+** Reading rd-1060210-001
+:PROPERTIES:
+:TEXT: シグモイドかんすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1060210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 458d5c8798721fe94556aed99745f9794eb16574f181646b7440e3965ad678f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sigmoid function
+** Ukrainian glosses
+*** uk-s-1060210-001-001
+:PROPERTIES:
+:END:
+- text :: сигмоїда; сигмоїдна функція
+** Learner notes
+*** note-s-1060210-001-001
+:PROPERTIES:
+:END:
+- UK :: Математична функція з S-подібним графіком, часто в нейромережах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1060210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ニューラルネットワークではシグモイド関数がよく使われる。
+- READING :: にゅーらるねっとわーくではしぐもいどかんすうがよくつかわれる。
+- UK :: У нейромережах часто використовують сигмоїдну функцію.
+- FOCUS :: シグモイド関数
+
+* Sense s-1060210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 32514832b21b3bd2a91a77fb330955fae91d4f243171eeaa37dc9cbbdf248be0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1060210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sigmoide Funktion
+*** en-s-1060210-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: logistische Funktion
+** Ukrainian glosses
