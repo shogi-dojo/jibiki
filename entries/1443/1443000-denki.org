@@ -81,22 +81,18 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-- JA :: 部屋の電気をつけてください。
-- READING :: へやのでんきをつけてください。
-- ROMAJI :: Heya no denki o tsukete kudasai.
-- UK :: Будь ласка, увімкніть світло в кімнаті.
-- EN :: Please turn on the light in the room.
+- JA :: この電車は電気で走る。
+- READING :: このでんしゃはでんきではしる。
+- UK :: Цей поїзд їздить на електриці.
 - FOCUS :: 電気
 *** ex-1443000-001-002
 :PROPERTIES:
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: 寝る前に電気を消します。
-- READING :: ねるまえにでんきをけします。
-- ROMAJI :: Neru mae ni denki o keshimasu.
-- UK :: Я вимикаю світло перед сном.
-- EN :: I turn off the light before going to sleep.
+- JA :: 使わない家電のコンセントを抜いて、電気を節約しています。
+- READING :: つかわないかでんのこんせんとをぬいて、でんきをせつやくしています。
+- UK :: Я вимикаю з розетки прилади, якими не користуюся, і заощаджую електроенергію.
 - FOCUS :: 電気
 *** ex-1443000-001-003
 :PROPERTIES:
@@ -126,6 +122,29 @@
 :END:
 - text :: світло
 - qualifier :: електричне
+** Examples
+*** ex-1443000-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 部屋の電気をつけてください。
+- READING :: へやのでんきをつけてください。
+- ROMAJI :: Heya no denki o tsukete kudasai.
+- UK :: Будь ласка, увімкніть світло в кімнаті.
+- EN :: Please turn on the light in the room.
+- FOCUS :: 電気
+*** ex-1443000-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寝る前に電気を消します。
+- READING :: ねるまえにでんきをけします。
+- ROMAJI :: Neru mae ni denki o keshimasu.
+- UK :: Я вимикаю світло перед сном.
+- EN :: I turn off the light before going to sleep.
+- FOCUS :: 電気
 
 * Pronunciation
 ** Accent accent-rd-1443000-001-001

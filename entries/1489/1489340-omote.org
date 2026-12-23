@@ -75,10 +75,9 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: 箱の表を見てください。
-- READING :: はこのおもてをみてください。
-- UK :: Подивіться на поверхню коробки.
-- EN :: Please look at the surface of the box.
+- JA :: この机は表が傷つきやすいので、いつも布を敷いています。
+- READING :: このつくえはおもてがきずつきやすいので、いつもぬのをしいています。
+- UK :: Поверхня цього стола легко дряпається, тому я завжди застеляю його тканиною.
 - FOCUS :: 表
 *** ex-1489340-001-003
 :PROPERTIES:
@@ -110,6 +109,18 @@
 :REVIEWED_AT:
 :END:
 - text :: лицьовий бік; видима сторона
+** Examples
+*** ex-1489340-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 箱の表を見てください。
+- READING :: はこのおもてをみてください。
+- UK :: Подивіться на поверхню коробки.
+- EN :: Please look at the surface of the box.
+- FOCUS :: 表
+
 * Sense s-1489340-003
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 3

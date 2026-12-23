@@ -98,23 +98,19 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: 昼はとても暑いです。
-- READING :: ひるはとてもあついです。
-- ROMAJI :: Hiru wa totemo atsui desu.
-- UK :: Вдень дуже спекотно.
-- EN :: It is very hot during the day.
-- FOCUS :: 昼 (hiru)
+- JA :: 昼のチャイムが鳴ったので、みんな手を止めて時計を見た。
+- READING :: ひるのちゃいむがなったので、みんなてをとめてとけいをみた。
+- UK :: Пролунав полуденний дзвінок, тож усі зупинилися й подивилися на годинник.
+- FOCUS :: 昼
 *** ex-1426250-001-003
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-- JA :: 仕事が忙しくて、昼を食べる時間がありませんでした。
-- READING :: しごとがいそがしくて、ひるをたべるじかんがありませんでした。
-- ROMAJI :: Shigoto ga isogashikute, hiru o taberu jikan ga arimasen deshita.
-- UK :: Через зайнятість на роботі я не мав часу пообідати.
-- EN :: Because I was busy with work, I didn't have time to eat lunch.
-- FOCUS :: 昼 (hiru)
+- JA :: 午前中に荷物を届け終わる予定だったが、道が混んでいて昼を過ぎてしまった。
+- READING :: ごぜんちゅうににもつをとどけおわるよていだったが、みちがこんでいてひるをすぎてしまった。
+- UK :: Я планував доставити посилки ще в першій половині дня, але через затори на дорогах минув уже й полудень.
+- FOCUS :: 昼
 
 * Sense s-1426250-002
 :PROPERTIES:
@@ -145,6 +141,18 @@
 :END:
 - text :: день
 - qualifier :: світла частина доби
+** Examples
+*** ex-1426250-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昼はとても暑いです。
+- READING :: ひるはとてもあついです。
+- ROMAJI :: Hiru wa totemo atsui desu.
+- UK :: Вдень дуже спекотно.
+- EN :: It is very hot during the day.
+- FOCUS :: 昼 (hiru)
 
 * Sense s-1426250-003
 :PROPERTIES:
@@ -173,6 +181,18 @@
 :REVIEWED_AT:
 :END:
 - text :: обід
+** Examples
+*** ex-1426250-003-001
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 仕事が忙しくて、昼を食べる時間がありませんでした。
+- READING :: しごとがいそがしくて、ひるをたべるじかんがありませんでした。
+- ROMAJI :: Shigoto ga isogashikute, hiru o taberu jikan ga arimasen deshita.
+- UK :: Через зайнятість на роботі я не мав часу пообідати.
+- EN :: Because I was busy with work, I didn't have time to eat lunch.
+- FOCUS :: 昼 (hiru)
 
 * Pronunciation
 ** Accent accent-rd-1426250-001-001

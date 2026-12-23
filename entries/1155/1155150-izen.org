@@ -43,7 +43,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 9a9d16cf619e7c5a97497c10f7bb568f6a1cc30c7b9325212392fc66d91e7c7c
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -72,43 +71,12 @@
 - Антонім: 以後 (いご / igo — після того, надалі), 以降 (いこう / ikou — відтоді).
 - LEVEL :: beginner
 - REGISTER :: neutral
-** Examples
-*** ex-1155150-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 以前、日本に行ったことがあります。
-- READING :: いぜん、にほんにいったことがあります。
-- ROMAJI :: Izen, Nihon ni itta koto ga arimasu.
-- UK :: Раніше я вже їздив до Японії.
-- EN :: I have been to Japan before.
-- FOCUS :: 以前、日本に
-*** ex-1155150-001-002
-:PROPERTIES:
-:AUTHOR_ID: claude
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: ここは以前、学校でした。
-- READING :: ここはいぜん、がっこうでした。
-- UK :: Колись тут була школа.
-- FOCUS :: 以前
-*** ex-1155150-001-003
-:PROPERTIES:
-:AUTHOR_ID: claude
-:LEVEL: intermediate
-:REGISTER: formal
-:END:
-- JA :: 以前より体の調子がいいのは、毎日歩いているからだ。
-- READING :: いぜんよりからだのちょうしがいいのは、まいにちあるいているからだ。
-- UK :: Я почуваюся краще, ніж раніше, бо щодня ходжу пішки.
-- FOCUS :: 以前
 
 * Sense s-1155150-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: d4806078c355960e57315052cd94a01fbc9f5bf1b4cbbf398684cd41c27e77d7
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -124,6 +92,46 @@
 :PROPERTIES:
 :END:
 - text :: минуле, раніше, колись (以前の生活 — колишнє життя)
+** Learner notes
+*** note-s-1155150-002-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Уживається самостійно або з より, から: 以前より «ніж раніше», 以前から «віддавна». Трохи офіційніше за 前に; про далеке минуле частіше кажуть 昔.
+- LEVEL :: beginner
+- REGISTER :: neutral
+** Examples
+*** ex-1155150-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 以前、日本に行ったことがあります。
+- READING :: いぜん、にほんにいったことがあります。
+- ROMAJI :: Izen, Nihon ni itta koto ga arimasu.
+- UK :: Раніше я вже їздив до Японії.
+- EN :: I have been to Japan before.
+- FOCUS :: 以前、日本に
+*** ex-1155150-002-002
+:PROPERTIES:
+:AUTHOR_ID: claude
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ここは以前、学校でした。
+- READING :: ここはいぜん、がっこうでした。
+- UK :: Колись тут була школа.
+- FOCUS :: 以前
+*** ex-1155150-002-003
+:PROPERTIES:
+:AUTHOR_ID: claude
+:LEVEL: intermediate
+:REGISTER: formal
+:END:
+- JA :: 以前より体の調子がいいのは、毎日歩いているからだ。
+- READING :: いぜんよりからだのちょうしがいいのは、まいにちあるいているからだ。
+- UK :: Я почуваюся краще, ніж раніше, бо щодня ходжу пішки.
+- FOCUS :: 以前
 
 * Sense s-1155150-003
 :PROPERTIES:
