@@ -1,0 +1,60 @@
+#+TITLE: ニューラルネット
+#+JMDICT_ID: 1092000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ニューラルネット
+#+ROMAJI: nyuurarunetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1092000-001
+:PROPERTIES:
+:TEXT: ニューラルネット
+:NO_KANJI: false
+:END:
+** Reading rd-1092000-002
+:PROPERTIES:
+:TEXT: ニューラル・ネット
+:NO_KANJI: false
+:END:
+
+* Sense s-1092000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b48785a056a6b4f3ae48bf50b81105ad2936ceabd3e22a18586d627a190949a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- neural net
+** Ukrainian glosses
+*** uk-s-1092000-001-001
+:PROPERTIES:
+:END:
+- text :: нейромережа; нейронна мережа
+** Learner notes
+*** note-s-1092000-001-001
+:PROPERTIES:
+:END:
+- UK :: Обчислювальна модель, що імітує роботу мозку; частіше ニューラルネットワーク.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1092000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このソフトはニューラルネットで画像を見分ける。
+- READING :: このそふとはにゅーらるねっとでがぞうをみわける。
+- UK :: Ця програма розпізнає зображення нейромережею.
+- FOCUS :: ニューラルネット
+
