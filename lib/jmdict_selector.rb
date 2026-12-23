@@ -81,6 +81,16 @@ module BccwjBatch
       2 if tags.intersect?(LOW_PRIORITY)
     end
 
+    # The ids of every cached entry with a priority tag, commonest first.
+    def self.common_ids(db)
+      keyed = db.execute('SELECT id, entry_json FROM entries').filter_map do |id, json|
+        entry = JSON.parse(json)
+        tier = common_tier(entry)
+        [sort_key(tier, entry, id), id] if tier
+      end
+      keyed.sort.map(&:last)
+    end
+
     # 5, 6 or 7 for a narrow term, else nil.
     def self.narrow_tier(entry)
       senses = english_senses(entry)

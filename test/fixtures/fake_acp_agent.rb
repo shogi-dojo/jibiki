@@ -8,6 +8,7 @@
 # FAKE_PROMPT_MODE: override | append | none (sessionCapabilities.systemPrompt)
 # FAKE_EXIT_ON_PROMPT: exit without answering session/prompt
 # FAKE_STDERR_HOLDER: leave a grandchild that keeps stderr open after exit
+# FAKE_AUTH_LOG: ask for a sign-in; append '<' when it starts and '>' when it ends
 # FAKE_LINGER: keep running after stdin closes, until terminated
 
 require 'json'
@@ -51,7 +52,12 @@ $stdin.each_line do |line|
     case message['method']
     when 'initialize'
       caps = { sessionCapabilities: capability ? { systemPrompt: capability } : {} }
-      { protocolVersion: 1, agentCapabilities: caps, authMethods: [] }
+      { protocolVersion: 1, agentCapabilities: caps, authMethods: ENV['FAKE_AUTH_LOG'] ? [{ id: 'oauth-personal' }] : [] }
+    when 'authenticate'
+      File.write(ENV.fetch('FAKE_AUTH_LOG'), '<', mode: 'a')
+      sleep 0.2
+      File.write(ENV.fetch('FAKE_AUTH_LOG'), '>', mode: 'a')
+      {}
     when 'session/new'
       state[:system_prompt] = params['systemPrompt']
       state[:meta] = params['_meta']

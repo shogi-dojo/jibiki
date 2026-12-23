@@ -87,10 +87,9 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-- JA :: テストの点は平均以下でした。
-- READING :: てすとのてんはへいきんいかでした。
-- UK :: Оцінка за тест була нижче середньої.
-- EN :: The test score was below average.
+- JA :: 千円以下の本を買った。
+- READING :: せんえんいかのほんをかった。
+- UK :: Я купив книжку не дорожче ніж за тисячу єн.
 - FOCUS :: 以下
 *** ex-1155060-001-002
 :PROPERTIES:
@@ -107,11 +106,10 @@
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-- JA :: 今年の冬は気温が氷点下になる日が、例年以下かもしれません。
-- READING :: ことしのふゆはきおんがひょうてんかになるひが、れいねんいかかもしれません。
-- UK :: Цієї зими днів із температурою нижче нуля може бути менше, ніж зазвичай.
-- EN :: This winter, there might be fewer days with sub-zero temperatures than usual.
-- FOCUS :: 例年以下
+- JA :: この割引券は、一回のお会計が三千円以下の場合には使うことができません。
+- READING :: このわりびきけんは、いっかいのおかいけいがさんぜんえんいかのばあいにはつかうことができません。
+- UK :: Цей купон на знижку не можна використовувати, якщо сума одного чека не перевищує трьох тисяч єн.
+- FOCUS :: 以下
 
 * Sense s-1155060-002
 :PROPERTIES:
@@ -142,6 +140,27 @@
 - UK :: Нижче певного стандарту або рівня. Наприклад, 平均以下 (нижче середнього).
 - LEVEL :: beginner
 - REGISTER :: neutral
+** Examples
+*** ex-1155060-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: テストの点は平均以下でした。
+- READING :: てすとのてんはへいきんいかでした。
+- UK :: Оцінка за тест була нижче середньої.
+- EN :: The test score was below average.
+- FOCUS :: 以下
+*** ex-1155060-002-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 今年の冬は気温が氷点下になる日が、例年以下かもしれません。
+- READING :: ことしのふゆはきおんがひょうてんかになるひが、れいねんいかかもしれません。
+- UK :: Цієї зими днів із температурою нижче нуля може бути менше, ніж зазвичай.
+- EN :: This winter, there might be fewer days with sub-zero temperatures than usual.
+- FOCUS :: 例年以下
 
 * Sense s-1155060-003
 :PROPERTIES:

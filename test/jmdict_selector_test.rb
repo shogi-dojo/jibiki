@@ -180,6 +180,16 @@ class JmdictSelectorTest < Minitest::Test
     end
   end
 
+  def test_common_ids_lists_only_tagged_words_commonest_first
+    db = SQLite3::Database.new(':memory:')
+    db.execute('CREATE TABLE entries (id INTEGER, entry_json TEXT)')
+    { 1 => %w[news1 nf20], 2 => [], 3 => %w[news2 nf25], 4 => %w[news1 nf02] }.each do |id, priorities|
+      db.execute('INSERT INTO entries VALUES (?, ?)', [id, JSON.generate(entry(priorities:))])
+    end
+
+    assert_equal [4, 1, 3], Selector.common_ids(db)
+  end
+
   def test_a_word_with_latin_letters_may_have_digits
     Dir.mktmpdir do |dir|
       entries_dir, jmdict_db, warodai_db = build_fixture(dir)
@@ -255,7 +265,7 @@ class JmdictSelectorTest < Minitest::Test
 
     jmdict_db = SQLite3::Database.new(File.join(dir, 'jmdict.sqlite'))
     jmdict_db.execute('CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)')
-    jmdict_db.execute("INSERT INTO meta VALUES ('sha256', 'sha-of-archive'), ('format', '#{JmdictCache::FORMAT}')")
+    jmdict_db.execute("INSERT INTO meta VALUES ('sha256', 'sha-of-archive'), ('format', '#{JmdictCache.format_key}')")
     jmdict_db.execute('CREATE TABLE entries (id INTEGER PRIMARY KEY, written TEXT, reading TEXT, romaji TEXT, entry_json TEXT)')
     warodai_db = SQLite3::Database.new(File.join(dir, 'warodai.sqlite'))
     warodai_db.execute('CREATE TABLE cards (card_id TEXT PRIMARY KEY, polivanov TEXT, kana_raw TEXT, written_raw TEXT, body TEXT)')

@@ -90,20 +90,18 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-- JA :: 答えがわかりません。
-- READING :: こたえがわかりません。
-- UK :: Я не знаю відповіді.
-- EN :: I don't know the answer.
+- JA :: お願いの答えを待っています。
+- READING :: おねがいのこたえをまっています。
+- UK :: Чекаю на відповідь щодо свого прохання.
 - FOCUS :: 答え
 *** ex-1449530-001-002
 :PROPERTIES:
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: この問題の答えを教えてください。
-- READING :: このもんだいのこたえをおしえてください。
-- UK :: Будь ласка, скажіть відповідь на це питання.
-- EN :: Please tell me the answer to this problem.
+- JA :: 部長に相談したら、その場で前向きな答えをもらえた。
+- READING :: ぶちょうにそうだんしたら、そのばでまえむきなこたえをもらえた。
+- UK :: Коли я звернувся по пораду до керівника відділу, він одразу дав схвальну відповідь.
 - FOCUS :: 答え
 *** ex-1449530-001-003
 :PROPERTIES:
@@ -145,6 +143,28 @@
 :REVIEWED_AT:
 :END:
 - text :: рішення (задачі, проблеми)
+** Examples
+*** ex-1449530-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 答えがわかりません。
+- READING :: こたえがわかりません。
+- UK :: Я не знаю відповіді.
+- EN :: I don't know the answer.
+- FOCUS :: 答え
+*** ex-1449530-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題の答えを教えてください。
+- READING :: このもんだいのこたえをおしえてください。
+- UK :: Будь ласка, скажіть відповідь на це питання.
+- EN :: Please tell me the answer to this problem.
+- FOCUS :: 答え
+
 * Sense s-1449530-003
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 3

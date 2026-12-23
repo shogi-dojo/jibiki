@@ -49,6 +49,10 @@ class EntryValidatorTextTest < Minitest::Test
 
     loose = AO.sub("** Learner notes\n", '')
     assert(EntryValidator.validate_text(loose).any? { |error| error.include?("is outside 'Learner notes'") })
+
+    gloss = "*** uk-s-1381380-001-099\n:PROPERTIES:\n:END:\n- text :: синява\n"
+    misplaced = AO.sub("** Examples\n", "** Examples\n#{gloss}")
+    assert(EntryValidator.validate_text(misplaced).any? { |error| error.include?("is outside 'Ukrainian glosses'") })
   end
 
   def test_rejects_a_space_the_sentence_does_not_have_in_its_reading

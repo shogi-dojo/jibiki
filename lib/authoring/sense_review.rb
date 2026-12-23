@@ -3,11 +3,11 @@
 require_relative 'prompt'
 
 module Authoring
-  # A blind second reading of a cycle's examples: the model gets each word's
+  # A blind second reading of example sentences: the model gets each word's
   # English senses and its Japanese sentences, not which sense they were
   # written for, and says which sense every sentence shows. A sentence whose
-  # answer leaves out the word's main sense is worth a human look; it is a flag,
-  # not a failure, since the reviewer can be wrong too.
+  # answer leaves out the sense it stands under is worth a human look; it is a
+  # flag, not a failure, since the reviewer can be wrong too.
   module SenseReview
     SYSTEM = <<~RULES
       You check example sentences for a Japanese dictionary. Reply with the requested lines only: no prose, no Markdown, no tools.
@@ -22,12 +22,37 @@ module Authoring
 
     module_function
 
-    # items: { number => [selection row, payload item] }.
+    # A word to review: a selection row (what Prompt.word_block reads) and its
+    # examples, each { ja:, uk:, sense: } with sense the English sense number.
+    Item = Struct.new(:row, :examples)
+
+    # A cycle's word: its selection row and the parsed reply (batch-NN.json).
+    def from_cycle(row, data)
+      Item.new(row.except('warodai_cards'),
+               data['examples'].map { |ja, _reading, uk, *| { ja:, uk:, sense: data['primary_sense'] } })
+    end
+
+    # A word in entries/. Senses are numbered among the English ones only.
+    def from_entry(entry)
+      senses = entry.senses.select { |s| english(s).any? }
+      row = { 'written' => entry.written_forms.first&.text || entry.primary_reading, 'reading' => entry.primary_reading,
+              'jmdict_id' => entry.jmdict_id.to_s, 'entry' => { 'senses' => senses.map { |s| sense_row(s) } } }
+      examples = senses.each_with_index.flat_map { |s, i| s.examples.map { |e| { ja: e.ja, uk: e.uk, sense: i + 1 } } }
+      Item.new(row, examples)
+    end
+
+    def english(sense) = sense.english_glosses.select { |g| g.lang == 'eng' }
+
+    def sense_row(sense)
+      { 'parts_of_speech' => sense.parts_of_speech, 'miscellaneous' => sense.miscellaneous, 'fields' => sense.fields,
+        'glosses' => english(sense).map { |g| { 'lang' => 'eng', 'text' => g.text } } }
+    end
+
+    # items: { number => Item }.
     def prompt(items)
-      user = items.map do |number, (row, data)|
-        block = Prompt.word_block(number, row.except('warodai_cards'))
-        sentences = data['examples'].each_with_index.map { |(ja, *), i| "E#{i + 1} #{ja}" }
-        [block, *sentences].join("\n")
+      user = items.map do |number, item|
+        sentences = item.examples.each_with_index.map { |e, i| "E#{i + 1} #{e[:ja]}" }
+        [Prompt.word_block(number, item.row), *sentences].join("\n")
       end.join("\n")
       { system: SYSTEM, user: }
     end
@@ -39,16 +64,16 @@ module Authoring
       end
     end
 
-    # One flag per sentence that does not show the main sense, or that the
-    # reply left out ('senses' => nil).
+    # One flag per sentence that does not show its sense, or that the reply left
+    # out ('senses' => nil).
     def flags(items, answers)
-      items.flat_map do |number, (row, data)|
-        data['examples'].each_with_index.filter_map do |(ja, _reading, uk, *), i|
+      items.flat_map do |number, item|
+        item.examples.each_with_index.filter_map do |e, i|
           senses = answers[[number, i]]
-          next if senses&.include?(data['primary_sense'])
+          next if senses&.include?(e[:sense])
 
-          { 'number' => number, 'written' => row['written'], 'jmdict_id' => row['jmdict_id'],
-            'primary' => data['primary_sense'], 'senses' => senses, 'ja' => ja, 'uk' => uk }
+          { 'number' => number, 'written' => item.row['written'], 'jmdict_id' => item.row['jmdict_id'],
+            'sense' => e[:sense], 'senses' => senses, 'ja' => e[:ja], 'uk' => e[:uk] }
         end
       end
     end

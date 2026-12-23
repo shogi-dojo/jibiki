@@ -37,7 +37,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 27d70e236967243543ea03db4e956d095630e0a3d0a3f67624360a038df051a4
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -59,42 +58,12 @@
 - UK :: Іменник 市民 (шімін) складається з кандзі 市 («місто») та 民 («народ, люди»), тому базове значення — «мешканець міста», проте слово широко вживається і в значенні «громадянин». Типові сполучення: 市民権 (шімінкен) — «права громадянина», 市民税 (шіміндзей) — «місцевий податок», 市民運動 (шімін ундо:) — «громадянський рух». У юридичному значенні «громадянин держави» частіше вживають 国民 (комін).
 - LEVEL :: beginner
 - REGISTER :: neutral
-** Examples
-*** ex-1308690-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 私はこの市の市民です。
-- READING :: わたしはこのしのしみんです。
-- UK :: Я мешканець цього міста.
-- EN :: I am a citizen of this city.
-- FOCUS :: 市民
-*** ex-1308690-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 市民は選挙で市長を選びます。
-- READING :: しみんはせんきょでしちょうをえらびます。
-- UK :: Містяни обирають мера на виборах.
-- EN :: Citizens elect the mayor in elections.
-- FOCUS :: 市民
-*** ex-1308690-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: 多くの市民が市の新しい政策に反対しました。
-- READING :: おおくのしみんがしのあたらしいせいさくにはんたいしました。
-- UK :: Багато містян виступили проти нової політики міської влади.
-- EN :: Many citizens opposed the city's new policy.
-- FOCUS :: 市民
 
 * Sense s-1308690-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 67f4f72cd2c0bf64263ec92dc27766eac6fb4daf4e48da2e3a895bcf8d8e7abc
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -113,6 +82,45 @@
 :REVIEWED_AT:
 :END:
 - text :: мешканець міста, містяни, жителі
+** Learner notes
+*** note-s-1308690-002-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Мешканці певного міста як громада: 市民税 «міський податок», 市民会館 «міський будинок культури». Мешканці префектури — 県民, громадяни країни — 国民.
+- LEVEL :: beginner
+- REGISTER :: neutral
+** Examples
+*** ex-1308690-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 私はこの市の市民です。
+- READING :: わたしはこのしのしみんです。
+- UK :: Я мешканець цього міста.
+- EN :: I am a citizen of this city.
+- FOCUS :: 市民
+*** ex-1308690-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 市民は選挙で市長を選びます。
+- READING :: しみんはせんきょでしちょうをえらびます。
+- UK :: Містяни обирають мера на виборах.
+- EN :: Citizens elect the mayor in elections.
+- FOCUS :: 市民
+*** ex-1308690-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 多くの市民が市の新しい政策に反対しました。
+- READING :: おおくのしみんがしのあたらしいせいさくにはんたいしました。
+- UK :: Багато містян виступили проти нової політики міської влади.
+- EN :: Many citizens opposed the city's new policy.
+- FOCUS :: 市民
 
 * Sense s-1308690-003
 :PROPERTIES:

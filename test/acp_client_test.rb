@@ -53,6 +53,16 @@ class AcpClientTest < Minitest::Test
     assert_equal "RULES\n\nWORDS", seen['prompt']
   end
 
+  def test_clients_of_one_account_sign_in_one_at_a_time
+    Dir.mktmpdir do |dir|
+      log = File.join(dir, 'auth')
+      Array.new(3) { Thread.new { client(provider: 'gemini', env: { 'FAKE_AUTH_LOG' => log }).prompt(system: nil, user: 'x') } }
+           .each(&:join)
+
+      assert_equal '<><><>', File.read(log)
+    end
+  end
+
   def test_host_session_env_is_scrubbed_and_home_is_set
     ENV['CLAUDE_TEST_LEAK'] = '1'
     seen = report(client(home: '/tmp/codex-acct').prompt(system: nil, user: 'x'))

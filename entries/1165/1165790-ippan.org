@@ -88,21 +88,18 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: この薬は一般の薬局では売っていないので、病院でもらうしかありません。
-- READING :: このくすりはいっぱんのやっきょくではうっていないので、びょういんでもらうしかありません。
-- ROMAJI :: Kono kusuri wa ippan no yakkyoku de wa utte inai node, byouin de morau shika arimasen.
-- UK :: Цих ліків не продають у звичайних аптеках, тому їх можна дістати лише в лікарні.
-- EN :: This medicine is not sold at ordinary pharmacies, so the only way to get it is at a hospital.
-- FOCUS :: 一般の薬局では
+- JA :: 例外は少しありますが、これは一般の規則です。
+- READING :: れいがいはすこしありますが、これはいっぱんのきそくです。
+- UK :: Хоча є деякі винятки, це загальне правило.
+- FOCUS :: 一般
 *** ex-1165790-001-003
 :PROPERTIES:
-:AUTHOR_ID: claude
 :LEVEL: intermediate
 :REGISTER: formal
 :END:
-- JA :: この庭園は、春と秋だけ一般の人にも公開される。
-- READING :: このていえんは、はるとあきだけいっぱんのひとにもこうかいされる。
-- UK :: Цей сад відкривають для всіх охочих лише навесні та восени.
+- JA :: 国や時代が違っても変わらず当てはまるのは、世界に共通する一般の原則です。
+- READING :: くにやじだいがちがってもかわらずあてはまるのは、せかいにきょうつうするいっぱんのげんそくです。
+- UK :: Те, що незмінно діє попри відмінності країн та епох, є спільним для світу загальним принципом.
 - FOCUS :: 一般
 
 * Sense s-1165790-002
@@ -130,6 +127,28 @@
 :PROPERTIES:
 :END:
 - text :: непублічна особа, «проста людина» (一般人 — пересічна людина, не знаменитість)
+** Examples
+*** ex-1165790-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この薬は一般の薬局では売っていないので、病院でもらうしかありません。
+- READING :: このくすりはいっぱんのやっきょくではうっていないので、びょういんでもらうしかありません。
+- ROMAJI :: Kono kusuri wa ippan no yakkyoku de wa utte inai node, byouin de morau shika arimasen.
+- UK :: Цих ліків не продають у звичайних аптеках, тому їх можна дістати лише в лікарні.
+- EN :: This medicine is not sold at ordinary pharmacies, so the only way to get it is at a hospital.
+- FOCUS :: 一般の薬局では
+*** ex-1165790-002-002
+:PROPERTIES:
+:AUTHOR_ID: claude
+:LEVEL: intermediate
+:REGISTER: formal
+:END:
+- JA :: この庭園は、春と秋だけ一般の人にも公開される。
+- READING :: このていえんは、はるとあきだけいっぱんのひとにもこうかいされる。
+- UK :: Цей сад відкривають для всіх охочих лише навесні та восени.
+- FOCUS :: 一般
 
 * Sense s-1165790-003
 :PROPERTIES:

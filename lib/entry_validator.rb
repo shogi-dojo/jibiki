@@ -468,13 +468,16 @@ module EntryValidator
       end
     end
 
-    # Notes and examples sit in their own section, and an example is complete.
+    # Glosses, notes and examples sit in their own section, and an example is
+    # complete.
     section = nil
     lines.each_with_index do |line, idx|
       section = line[/^\*\* (.*)$/, 1] if line.start_with?('* ', '** ')
-      next unless line.start_with?('*** ex-', '*** note-')
+      next unless line.start_with?('*** ex-', '*** note-', '*** uk-s-')
 
-      home = line.start_with?('*** ex-') ? 'Examples' : 'Learner notes'
+      home = 'Examples'
+      home = 'Learner notes' if line.start_with?('*** note-')
+      home = 'Ukrainian glosses' if line.start_with?('*** uk-s-')
       id = line.delete_prefix('*** ')
       errors << "Line #{idx + 1} #{id} is outside '#{home}'" unless section == home
       next unless home == 'Examples'

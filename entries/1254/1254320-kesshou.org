@@ -37,7 +37,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: db5e8dbad660a3267e7b2ce549e454c5c911e51045270a5fe03ac5aa838cedbe
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -60,42 +59,12 @@
 - UK :: Остаточне виявлення найсильнішого у спортивному протистоянні або чемпіонаті за підсумками серії турнірних ігор чи особистого двобою.
 - LEVEL :: intermediate
 - REGISTER :: neutral
-** Examples
-*** ex-1254320-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 大会の最終日に決勝を行う。
-- READING :: たいかいのさいしゅうびにけっしょうをおこなう。
-- UK :: В останній день турніру проводять вирішальну гру.
-- EN :: The deciding match is held on the last day of the tournament.
-- FOCUS :: 決勝
-*** ex-1254320-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 両チームは優勝を目指して決勝で戦った。
-- READING :: りょうちーむはゆうしょうをめざしてけっしょうでたたかった。
-- UK :: Обидві команди боролися у вирішальній грі за чемпіонство.
-- EN :: Both teams fought for the championship in the deciding match.
-- FOCUS :: 決勝
-*** ex-1254320-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: 決勝の試合は延長戦にもつれ込み、両チームは最後まで全力で戦った。
-- READING :: けっしょうのしあいはえんちょうせんにもつれこみ、りょうちーむはさいごまでぜんりょくでたたかった。
-- UK :: Вирішальна гра перейшла в додатковий час, і обидві команди до кінця боролися щосили.
-- EN :: The deciding match went into extra time, and both teams fought with all their strength until the end.
-- FOCUS :: 決勝
 
 * Sense s-1254320-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 5d8461def871fc6c8eca0affcf7805a7b279fae38d23a77e81a03b8552b63890
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -130,6 +99,36 @@
 - READING :: ちーむはじゅんけっしょうをかちぬき、ついにけっしょうへしんしゅつした。
 - UK :: Команда виграла півфінал і нарешті пробилася до фіналу.
 - EN :: The team won through the semi-finals and finally advanced to the finals.
+- FOCUS :: 決勝
+*** ex-1254320-002-002
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 大会の最終日に決勝を行う。
+- READING :: たいかいのさいしゅうびにけっしょうをおこなう。
+- UK :: В останній день турніру проводять вирішальну гру.
+- EN :: The deciding match is held on the last day of the tournament.
+- FOCUS :: 決勝
+*** ex-1254320-002-003
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 両チームは優勝を目指して決勝で戦った。
+- READING :: りょうちーむはゆうしょうをめざしてけっしょうでたたかった。
+- UK :: Обидві команди боролися у вирішальній грі за чемпіонство.
+- EN :: Both teams fought for the championship in the deciding match.
+- FOCUS :: 決勝
+*** ex-1254320-002-004
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 決勝の試合は延長戦にもつれ込み、両チームは最後まで全力で戦った。
+- READING :: けっしょうのしあいはえんちょうせんにもつれこみ、りょうちーむはさいごまでぜんりょくでたたかった。
+- UK :: Вирішальна гра перейшла в додатковий час, і обидві команди до кінця боролися щосили.
+- EN :: The deciding match went into extra time, and both teams fought with all their strength until the end.
 - FOCUS :: 決勝
 
 * Sense s-1254320-003

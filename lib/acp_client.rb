@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require 'digest'
 require 'json'
 require 'open3'
 require 'timeout'
@@ -116,12 +117,22 @@ class AcpClient
                          clientInfo: { name: 'jibiki-author', version: '1' },
                          clientCapabilities: { fs: { readTextFile: false, writeTextFile: false }, terminal: false }
                        })
-        request('authenticate', { methodId: @auth }) if @auth && advertised_auth?(init)
+        sign_in if @auth && advertised_auth?(init)
         session_id = open_session(cwd, system, init)
         yield session_id
       ensure
         shutdown
       end
+    end
+  end
+
+  # One client at a time, other processes included: servers that refresh the
+  # same saved sign-in at once can lose it and open the browser instead.
+  def sign_in
+    account = Digest::SHA256.hexdigest([@auth, *@env.sort].join("\0"))[0, 12]
+    File.open(File.join(Dir.tmpdir, "jibiki-acp-#{account}.lock"), File::RDWR | File::CREAT) do |lock|
+      lock.flock(File::LOCK_EX)
+      request('authenticate', { methodId: @auth })
     end
   end
 
