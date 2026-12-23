@@ -1,0 +1,98 @@
+#+TITLE: オイルサンド
+#+JMDICT_ID: 1033920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オイルサンド
+#+ROMAJI: oirusando
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1033920-001
+:PROPERTIES:
+:TEXT: オイルサンド
+:NO_KANJI: false
+:END:
+** Reading rd-1033920-002
+:PROPERTIES:
+:TEXT: オイル・サンド
+:NO_KANJI: false
+:END:
+
+* Sense s-1033920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0409b77f86160a8551d790286234489a5b1a3104e43272ae8fee95fac3e4907f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- oil sands
+- tar sands
+- bituminous sands
+** Ukrainian glosses
+*** uk-s-1033920-001-001
+:PROPERTIES:
+:END:
+- text :: нафтові піски; бітумінозні піски
+** Learner notes
+*** note-s-1033920-001-001
+:PROPERTIES:
+:END:
+- UK :: Пісок, просочений важкою нафтою; великі родовища є в Канаді.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1033920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カナダではオイルサンドから石油を取っている。
+- READING :: かなだではおいるさんどからせきゆをとっている。
+- UK :: У Канаді нафту видобувають із нафтових пісків.
+- FOCUS :: オイルサンド
+
+* Sense s-1033920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 57ad496f4c5c21572e0c959ead4769c4bfb273ca0f68ee31901520df92a1f440
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ölsand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1033920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1033920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オイルサンド

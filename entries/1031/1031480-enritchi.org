@@ -1,0 +1,127 @@
+#+TITLE: エンリッチ
+#+JMDICT_ID: 1031480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンリッチ
+#+ROMAJI: enritchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031480-001
+:PROPERTIES:
+:TEXT: エンリッチ
+:NO_KANJI: false
+:END:
+
+* Sense s-1031480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fc4feed710dd92ca97c75c0512f0a4431a19fd6f86d3888d89adafe4d2ffe5bb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- enrichment (of food)
+** Ukrainian glosses
+*** uk-s-1031480-001-001
+:PROPERTIES:
+:END:
+- text :: збагачення (харчових продуктів)
+** Learner notes
+*** note-s-1031480-001-001
+:PROPERTIES:
+:END:
+- UK :: Додавання вітамінів і мінералів у продукти; також кажуть 強化.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この牛乳はビタミンでエンリッチされている。
+- READING :: このぎゅうにゅうはびたみんでえんりっちされている。
+- UK :: Це молоко збагачене вітамінами.
+- FOCUS :: エンリッチ
+
+* Sense s-1031480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 235c54daf49361f19e924cf602b199bd354821384fccb7d98dcbb439a5423881
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anreicherung
+** Ukrainian glosses
+
+* Sense s-1031480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b13e5ff4849135e1578d76775a4a7ba3199fb28f11b986f6e445e7cf60f1b356
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031480-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: enriquecido
+** Ukrainian glosses
+
+* Sense s-1031480-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c1d782c7e53d981b30f0778b9b1c9e5e46d495e445d9a4b4451f18c2d5f406d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031480-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: berika
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンリッチ

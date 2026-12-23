@@ -1,0 +1,109 @@
+#+TITLE: エステラーゼ
+#+JMDICT_ID: 1028740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エステラーゼ
+#+ROMAJI: esuteraaze
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1028740-001
+:PROPERTIES:
+:TEXT: エステラーゼ
+:NO_KANJI: false
+:END:
+
+* Sense s-1028740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 833db04823b39659010bfce099c3801a10db6249e966e3e0f4ce7e9b0315734f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- esterase
+** Ukrainian glosses
+*** uk-s-1028740-001-001
+:PROPERTIES:
+:END:
+- text :: естераза
+** Learner notes
+*** note-s-1028740-001-001
+:PROPERTIES:
+:END:
+- UK :: Біохімічний термін: фермент, що розщеплює складні ефіри.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1028740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: エステラーゼは脂肪の分解にも関わっている。
+- READING :: えすてらーぜはしぼうのぶんかいにもかかわっている。
+- UK :: Естерази беруть участь і в розщепленні жирів.
+- FOCUS :: エステラーゼ
+
+* Sense s-1028740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdd36bb168d248ce9d4125e20a981b14065f2690d328b8c46d1d83151d491cc9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Esterase (Fett spaltendes Enzym)
+** Ukrainian glosses
+
+* Sense s-1028740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 53a8112c5dfe1b6c91125269b0523e168b808dcd367f780efbc07bec1c827c17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028740-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: esterase
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1028740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1028740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エステラーゼ

@@ -1,0 +1,148 @@
+#+TITLE: エンジンブレーキ
+#+JMDICT_ID: 1030970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンジンブレーキ
+#+ROMAJI: enjinbureeki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1030970-001
+:PROPERTIES:
+:TEXT: エンジンブレーキ
+:NO_KANJI: false
+:END:
+** Reading rd-1030970-002
+:PROPERTIES:
+:TEXT: エンジン・ブレーキ
+:NO_KANJI: false
+:END:
+
+* Sense s-1030970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 495c0318f02f010bcd6f30fb1f2fa700d0ec67d0df2b77672de092f146425fe5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1030970-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: false
+:END:
+- text :: engine brake
+** English glosses
+- engine braking
+** Ukrainian glosses
+*** uk-s-1030970-001-001
+:PROPERTIES:
+:END:
+- text :: гальмування двигуном
+** Learner notes
+*** note-s-1030970-001-001
+:PROPERTIES:
+:END:
+- UK :: Сповільнення через перемикання на нижчу передачу, без гальмівних колодок; корисне на спусках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1030970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 長い下り坂ではエンジンブレーキを使いなさい。
+- READING :: ながいくだりざかではえんじんぶれーきをつかいなさい。
+- UK :: На довгому спуску гальмуйте двигуном.
+- FOCUS :: エンジンブレーキ
+
+* Sense s-1030970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc4ab2c14e4f9f482bb2e6dab98b4e8d3ae71381fa08aeab8e2493381e57905d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030970-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: motorrem
+*** en-s-1030970-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het afremmen op de motor
+** Ukrainian glosses
+
+* Sense s-1030970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f18e3bb26accf0cdfb9b280bf23149a27477347d5d6b762020cbf572e3d3ec7e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030970-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Motorbremse
+** Ukrainian glosses
+
+* Sense s-1030970-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 23cf9b3d41c51e12536185de68edf8488737498ace739086ce2ae0a6cb6e59f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030970-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: freno de maquina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1030970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1030970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンジンブレーキ

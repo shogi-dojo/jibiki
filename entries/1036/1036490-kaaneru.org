@@ -1,0 +1,204 @@
+#+TITLE: カーネル
+#+JMDICT_ID: 1036490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カーネル
+#+ROMAJI: kaaneru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1036490-001
+:PROPERTIES:
+:TEXT: カーネル
+:NO_KANJI: false
+:END:
+
+* Sense s-1036490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 757c235b252fd6a3fd4c82094fc0897159ae1e3471436c7ac9a3c1aa3c31cec6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- kernel (of an operating system)
+** Ukrainian glosses
+*** uk-s-1036490-001-001
+:PROPERTIES:
+:END:
+- text :: ядро (операційної системи)
+** Learner notes
+*** note-s-1036490-001-001
+:PROPERTIES:
+:END:
+- UK :: Центральна частина ОС, що керує пам'яттю, процесами й пристроями.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1036490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パソコンのカーネルを更新した。
+- READING :: ぱそこんのかーねるをこうしんした。
+- UK :: Я оновив ядро операційної системи на комп'ютері.
+- FOCUS :: カーネル
+
+* Sense s-1036490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 999190cb96fa24eaff814d321928c5776f0d0927b064a612064c0733c2171f0d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kernel (of a nut or grain)
+** Ukrainian glosses
+*** uk-s-1036490-002-001
+:PROPERTIES:
+:END:
+- text :: ядро (горіха); зерно
+** Learner notes
+*** note-s-1036490-002-001
+:PROPERTIES:
+:END:
+- UK :: Їстівна внутрішня частина горіха чи зернини; звичайніше 仁 або 核.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1036490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4c6b2e97eba6ba8a7a85356461dd92b62aab1c07701654a1ddd8878199960858
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036490-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} kernel
+** Ukrainian glosses
+
+* Sense s-1036490-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1d19b6597fa1ef5ebb8f9b65a2a374bf2d5b01bb3128be4d736970d489c65d34
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036490-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Carnell
+** Ukrainian glosses
+
+* Sense s-1036490-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d7785b167f23ca96f2860c733a7ae12f61977d666a1ce5e959ba93ec507ddd39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036490-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Betriebsystemkern
+** Ukrainian glosses
+
+* Sense s-1036490-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 8b6f9e1320914aa74b031ed95d179dd4eced1b65958720139ff6dde2bb75e4f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036490-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dióbél
+*** en-s-1036490-006-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: duzzadt mirigy
+*** en-s-1036490-006-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyökér
+** Ukrainian glosses
+
+* Sense s-1036490-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: fa5c358add9e7e5e533c437e3d63cd23546e3a97087f5cd0ce365be57b77ca6a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036490-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kärna
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1036490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1036490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カーネル

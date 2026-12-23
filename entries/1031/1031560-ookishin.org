@@ -1,0 +1,109 @@
+#+TITLE: オーキシン
+#+JMDICT_ID: 1031560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーキシン
+#+ROMAJI: ookishin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031560-001
+:PROPERTIES:
+:TEXT: オーキシン
+:NO_KANJI: false
+:END:
+
+* Sense s-1031560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9020eca4d504bcdcf3a9786818291b654d4dce3518c1b06046855efbd8519886
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- auxin (plant growth hormone)
+** Ukrainian glosses
+*** uk-s-1031560-001-001
+:PROPERTIES:
+:END:
+- text :: ауксин
+** Learner notes
+*** note-s-1031560-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослинний гормон, що стимулює ріст стебла й коренів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 植物はオーキシンの働きで光の方へ伸びる。
+- READING :: しょくぶつはおーきしんのはたらきでひかりのほうへのびる。
+- UK :: Завдяки ауксину рослини тягнуться до світла.
+- FOCUS :: オーキシン
+
+* Sense s-1031560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b556c78614b471a7227e5e1797aafa697792e554c37702f111781a95e092eb2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031560-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} auxine
+** Ukrainian glosses
+
+* Sense s-1031560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5ecd2085533a7820ad8d12080293912f8041cf64298e15c74c0d431c45068e4e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031560-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auxin (organische Verbindung, die Pflanzenwachstum fördert)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーキシン

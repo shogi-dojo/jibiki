@@ -1,0 +1,174 @@
+#+TITLE: エアブレーキ
+#+JMDICT_ID: 1027420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エアブレーキ
+#+ROMAJI: eabureeki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027420-001
+:PROPERTIES:
+:TEXT: エアブレーキ
+:NO_KANJI: false
+:END:
+** Reading rd-1027420-002
+:PROPERTIES:
+:TEXT: エア・ブレーキ
+:NO_KANJI: false
+:END:
+
+* Sense s-1027420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e1ac7f0ed60cf3aade9d565bb4eca24e1f3b7e545c9e0498cfd7260dd2ff84e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- air brake
+** Ukrainian glosses
+*** uk-s-1027420-001-001
+:PROPERTIES:
+:END:
+- text :: пневматичне гальмо
+** Learner notes
+*** note-s-1027420-001-001
+:PROPERTIES:
+:END:
+- UK :: Гальмо, що діє стисненим повітрям; стоїть на вантажівках, автобусах і потягах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: バスが止まるとエアブレーキの音がした。
+- READING :: ばすがとまるとえあぶれーきのおとがした。
+- UK :: Коли автобус зупинився, зашипіло пневматичне гальмо.
+- FOCUS :: エアブレーキ
+
+* Sense s-1027420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59310c18d1f77ab7279ce28306ca040fc35021f29316b87e6721aa2b26bc9714
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027420-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: luchtdrukrem
+*** en-s-1027420-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: luchtrem
+** Ukrainian glosses
+
+* Sense s-1027420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b3de57876ad3e6fd588e0ad65e2edeb17a6b60166a67f8b00670ac21f1041119
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027420-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Druckluftbremse
+*** en-s-1027420-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftdruckbremse
+*** en-s-1027420-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftbremse
+** Ukrainian glosses
+
+* Sense s-1027420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1600df76412926e66a0a0d8237d7b1ff150b8829ba777f6374e26c535b482d36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027420-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) air-brake) воздушный тормоз
+** Ukrainian glosses
+
+* Sense s-1027420-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 037e8b2f099896bcc9609f511432ab6fa5a4c4223840de2e0ed7f6d6ef016aee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027420-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: freno neumático
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1027420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアブレーキ

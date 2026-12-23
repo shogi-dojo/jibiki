@@ -1,0 +1,107 @@
+#+TITLE: オーバーローン
+#+JMDICT_ID: 1032860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーバーローン
+#+ROMAJI: oobaaroon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1032860-001
+:PROPERTIES:
+:TEXT: オーバーローン
+:NO_KANJI: false
+:END:
+
+* Sense s-1032860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c09d10cac80e1f56a112cd5a487e63d41e76401fcc2e8cf024de5b5ed6fc9c93
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1032860-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: overloan
+** English glosses
+- overlent situation in a bank
+** Ukrainian glosses
+*** uk-s-1032860-001-001
+:PROPERTIES:
+:END:
+- text :: надмірне кредитування (у банку)
+** Learner notes
+*** note-s-1032860-001-001
+:PROPERTIES:
+:END:
+- UK :: Стан, коли банк видав кредитів більше, ніж має вкладів, і позичає в центрального банку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1032860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 当時の銀行はオーバーローンが続いていた。
+- READING :: とうじのぎんこうはおーばーろーんがつづいていた。
+- UK :: Банки тоді довго перебували в стані надмірного кредитування.
+- FOCUS :: オーバーローン
+
+* Sense s-1032860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 397fed78739fcecb92e323eb57d717762305cbf7db755830ed724e8c36eb1875
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überlastung
+*** en-s-1032860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überschuldung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1032860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1032860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーバーローン
