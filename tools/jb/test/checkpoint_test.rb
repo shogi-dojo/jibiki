@@ -71,6 +71,11 @@ Dir.mktmpdir do |directory|
     JB::Check.equal('state file', { 'total_target' => 4, 'total_completed' => 4, 'total_remaining' => 0,
                                     'current_batch' => 5 }, state)
 
+    FileUtils.cp('tmp/t-sources.json', 'tmp/sources.json')
+    JB::Check.run(*args.map { |arg| arg == 'tmp/t-sources.json' ? 'tmp/sources.json' : arg })
+    JB::Check.equal('a plain sources.json is not overwritten with the state', true,
+                    FileUtils.identical?('tmp/t-sources.json', 'tmp/sources.json') && File.exist?('tmp/sources-state.json'))
+
     JB::Check.run(*args, '--examples-per-word', '3,3,3,1')
     first, second = File.read('PROGRESS.md').split('## Second')
     JB::Check.includes('a count per batch: before the switch', first, 'have 6 original examples')

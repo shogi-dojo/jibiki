@@ -122,7 +122,8 @@ module JB
         end
         raise UsageError, "usage: #{USAGE}" if opts[:sources].nil? || opts[:baseline].nil? || opts[:ledgers].empty?
 
-        opts[:state] ||= opts[:sources].sub(/-sources\.json\z/, '-state.json')
+        # Never the sources file itself, whatever it is called.
+        opts[:state] ||= "#{opts[:sources].sub(/(-sources)?(\.json)?\z/, '')}-state.json"
         opts[:helpers] = opts[:sources].sub(/-sources\.json\z/, '-*')
         opts
       end
