@@ -1,0 +1,161 @@
+#+TITLE: アイスティ
+#+JMDICT_ID: 1014000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アイスティ
+#+ROMAJI: aisuti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1014000-001
+:PROPERTIES:
+:TEXT: アイスティ
+:NO_KANJI: false
+:END:
+** Reading rd-1014000-002
+:PROPERTIES:
+:TEXT: アイスティー
+:NO_KANJI: false
+:END:
+** Reading rd-1014000-003
+:PROPERTIES:
+:TEXT: アイス・ティ
+:NO_KANJI: false
+:END:
+** Reading rd-1014000-004
+:PROPERTIES:
+:TEXT: アイス・ティー
+:NO_KANJI: false
+:END:
+
+* Sense s-1014000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: de8c8efd41d49847789cd590c2cfc5589189c5eb0ee21e44d3399ca873a94ceb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- iced tea
+- ice tea
+** Ukrainian glosses
+*** uk-s-1014000-001-001
+:PROPERTIES:
+:END:
+- text :: холодний чай; айс-ті
+** Learner notes
+*** note-s-1014000-001-001
+:PROPERTIES:
+:END:
+- UK :: Освіжний напій із льодом, популярний улітку в кав'ярнях і ресторанах; частіше трапляється написання アイスティー з довгим кінцевим звуком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1014000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カフェでランチと一緒にアイスティを注文した。
+- READING :: かふぇでらんちといっしょにあいすてぃをちゅうもんした。
+- UK :: У кафе я замовив до обіду холодний чай.
+- FOCUS :: アイスティ
+
+* Sense s-1014000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4bd63e1cdc8de2286d005fafb248c740dfc26af244114fb67505c8fbda00c441
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014000-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ijsthee
+** Ukrainian glosses
+
+* Sense s-1014000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e14920b41c0de59130b8a95b5be1baff1620817d916b98decc8d34c981a7ba06
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014000-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eistee
+** Ukrainian glosses
+
+* Sense s-1014000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b29def3ca40d493e09c6dbe685c40d0f24d6a4a3404dcf39e8bea6d627b99077
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014000-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: холодный чай со льдом
+** Ukrainian glosses
+
+* Sense s-1014000-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 433a3d6a6ee7f06dd89529557f930d31a3c76ad192a7e3391f1f5fc77971bf98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014000-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: iste
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1014000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1014000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アイスティー

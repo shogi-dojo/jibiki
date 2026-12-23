@@ -111,10 +111,10 @@ class AcpClientTest < Minitest::Test
   end
 
   def test_shutdown_releases_the_stderr_reader_when_a_grandchild_holds_stderr
-    before = Thread.list.size
+    # Other tests leave threads behind (Timeout's, a reaper), so count ours only.
     3.times { client(env: { 'FAKE_STDERR_HOLDER' => '1' }).prompt(system: nil, user: 'hi') }
 
-    assert_operator Thread.list.size, :<=, before
+    assert_empty(Thread.list.select { |thread| thread.name == AcpClient::STDERR_READER })
   end
 
   # The 2000-word cycle once died here: Timeout.timeout needs a thread, and

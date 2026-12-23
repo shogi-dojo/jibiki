@@ -78,9 +78,9 @@ module EntryValidator
 
   # Romaji rendering follows the yanagi gem, which owns the kana->Hepburn
   # rules shared with the meijin repo; lib/romaji.rb restates it without the
-  # gem so the validator compiles under Spinel.
+  # gem so the validator compiles under Spinel. A proverb's 、 has no romaji.
   def to_romaji(str)
-    Romaji.call(str).gsub('jiぇ', 'je').gsub('cheぇ', 'che').gsub('sheぇ', 'she').gsub('tiぃ', 'ti').gsub('diぃ', 'di').gsub('iぇ', 'ye')
+    Romaji.call(str).gsub('、', '').gsub('jiぇ', 'je').gsub('cheぇ', 'che').gsub('sheぇ', 'she').gsub('tiぃ', 'ti').gsub('diぃ', 'di').gsub('iぇ', 'ye')
   end
 
   KANA = /[\u{3041}-\u{3096}\u{30A1}-\u{30FC}]/

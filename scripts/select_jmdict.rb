@@ -10,6 +10,7 @@ require 'json'
 require 'optparse'
 require 'sqlite3'
 require_relative '../lib/dictionary_sources/jmdict'
+require_relative '../lib/jmdict_cache'
 require_relative '../lib/jmdict_selector'
 require_relative 'source_cli'
 
@@ -55,6 +56,9 @@ jmdict_db = SQLite3::Database.new(options[:jmdict_cache], readonly: true)
 warodai_db = SQLite3::Database.new(options[:warodai_cache], readonly: true)
 
 begin
+  unless JmdictCache.current?(jmdict_db)
+    abort "#{options[:jmdict_cache]} is out of date: rebuild it with scripts/build_jmdict_cache.rb"
+  end
   # The cache records the archive's SHA-256 it was built from.
   source_sha256 = jmdict_db.get_first_value("SELECT value FROM meta WHERE key = 'sha256'")
   selector = BccwjBatch::JmdictSelector.new(

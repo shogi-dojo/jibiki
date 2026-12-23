@@ -1,0 +1,160 @@
+#+TITLE: ぶれ
+#+JMDICT_ID: 1011270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶれ
+#+ROMAJI: bure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1011270-001
+:PROPERTIES:
+:TEXT: ぶれ
+:NO_KANJI: false
+:END:
+** Reading rd-1011270-002
+:PROPERTIES:
+:TEXT: ブレ
+:NO_KANJI: false
+:END:
+
+* Sense s-1011270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f356b20792c9e09b0794b3edd67b33bdbeec2d98ccf3f48e092d40051c880016
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 振れる・ふれる・1
+** English glosses
+- camera shake
+- picture blur
+** Ukrainian glosses
+*** uk-s-1011270-001-001
+:PROPERTIES:
+:END:
+- text :: змазаність; тремтіння камери
+** Learner notes
+*** note-s-1011270-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмитість фото чи відео через рух рук або об'єкта під час зйомки; часто трапляється у складі 手ぶれ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1011270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三脚を使えば、写真のぶれを防げる。
+- READING :: さんきゃくをつかえば、しゃしんのぶれをふせげる。
+- UK :: Якщо користуватися штативом, можна уникнути змазаності на фото.
+- FOCUS :: ぶれ
+
+* Sense s-1011270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 07b46ef7f4b0f2d92ba1c8ada9a86a54d6de44d634e848b758f01ba1c4886b1e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 振れる・ふれる・2
+** English glosses
+- deviation
+- slight shifting
+** Ukrainian glosses
+*** uk-s-1011270-002-001
+:PROPERTIES:
+:END:
+- text :: відхилення; розбіжність; хитання
+** Learner notes
+*** note-s-1011270-002-001
+:PROPERTIES:
+:END:
+- UK :: Невелике зміщення від норми, осі чи початкового курсу, а також непослідовність у поглядах чи рішеннях.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1011270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 923cf1b19fa87443922f84c89f4147c54b4efd22b083a4f0a96cac4d776d1d21
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1011270-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unschärfe
+** Ukrainian glosses
+
+* Sense s-1011270-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7973f1e41589bdf30cbf6a7d06497bab20d4487c015da0ef33b76977264ba103
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1011270-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verwackeln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1011270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1011270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ぶれ
+** Accent accent-rd-1011270-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1011270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ブレ

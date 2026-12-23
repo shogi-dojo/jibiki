@@ -1,0 +1,206 @@
+#+TITLE: 些と
+#+JMDICT_ID: 1007550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちっと
+#+ROMAJI: chitto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1007550-001
+:PROPERTIES:
+:TEXT: 些と
+:END:
+*** Information
+- rK
+** Written form wf-1007550-002
+:PROPERTIES:
+:TEXT: 少と
+:END:
+*** Information
+- rK
+** Reading rd-1007550-001
+:PROPERTIES:
+:TEXT: ちっと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1007550-002
+:PROPERTIES:
+:TEXT: ちと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1007550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5c7a42f681d42e0b128ddbc91dfa99e7b51f2b93f0fee8e239a8b3bff3b384ed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- uk
+** English glosses
+- a little bit
+** Ukrainian glosses
+*** uk-s-1007550-001-001
+:PROPERTIES:
+:END:
+- text :: трішки; трохи; анітрохи (із запереченням)
+** Learner notes
+*** note-s-1007550-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається в розмовному мовленні, часто із запереченням у значенні «зовсім не»; пом'якшена чи стягнена форма від «ちょっと».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1007550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この料理はちっと味が薄い気がする。
+- READING :: このりょうりはちっとあじがうすいきがする。
+- UK :: Здається, ця страва трохи недосолена.
+- FOCUS :: ちっと
+
+* Sense s-1007550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dbcf6ba94d3b4df454397223abc45ebc96bc52ed90e9d3e7680f3634e1891d67
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- uk
+** English glosses
+- a little while
+** Ukrainian glosses
+*** uk-s-1007550-002-001
+:PROPERTIES:
+:END:
+- text :: ненадовго; хвильку; трохи часу
+** Learner notes
+*** note-s-1007550-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовний ужиток для позначення короткого проміжку часу; трапляється рідше, ніж «ちょっと».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1007550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 90730ca5a6d93dc0315588160c1427948eb7e572c2fdc20adde5e5f6842b1e87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1007550-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (прост.)
+*** en-s-1007550-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) немножко; крошечку, капельку, чуточку
+*** en-s-1007550-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) когда-нибудь; кое-когда
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1007550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1007550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ちっと
+** Accent accent-rd-1007550-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1007550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ちっと
+** Accent accent-rd-1007550-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1007550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ちと
+** Accent accent-rd-1007550-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1007550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ちと

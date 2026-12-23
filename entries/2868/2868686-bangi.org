@@ -1,0 +1,166 @@
+#+TITLE: 板木
+#+JMDICT_ID: 2868686
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばんぎ
+#+ROMAJI: bangi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2868686-001
+:PROPERTIES:
+:TEXT: 板木
+:END:
+** Reading rd-2868686-001
+:PROPERTIES:
+:TEXT: ばんぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2868686-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ad46758037d7a2a4f2ee02f133510c833542591e027ff3d2b1e5f00159962da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wooden board struck with a mallet as a signal
+** Ukrainian glosses
+*** uk-s-2868686-001-001
+:PROPERTIES:
+:END:
+- text :: сигнальна дощечка
+** Learner notes
+*** note-s-2868686-001-001
+:PROPERTIES:
+:END:
+- UK :: Дерев'яна пластина, по якій б'ють молоточком для подання звукового знака в дзен-буддійських монастирях або традиційному театрі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2868686-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お寺の朝は、板木を打つ音で始まる。
+- READING :: おてらのあさは、ばんぎをうつおとではじまる。
+- UK :: Ранок у храмі починається зі звуку ударів по сигнальній дощечці.
+- FOCUS :: 板木
+
+* Sense s-2868686-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2fd9fc3087cc5c3a0da272c1356e3e6a867c5e691015d61ef089954744a4f959
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2868686-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlagbrett (in Tempeln als Versammlungssignal genutztes, mit einem Holzhammer geschlagenes, langes Brett; in der Edo-Zeit als Feueralarm)
+** Ukrainian glosses
+
+* Sense s-2868686-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 86a7f0cea7d7030be394cda5213018e589c789f8ae70fc5a9cb02686597245dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2868686-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blokáció
+*** en-s-2868686-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: féktuskó
+*** en-s-2868686-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fametszet
+** Ukrainian glosses
+
+* Sense s-2868686-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 44ecd6ec72aed22cd00fdb2416247c4733458f44185cde47e2f590ef71148a52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2868686-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: колотушка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2868686-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2868686-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ばんぎ
+** Accent accent-rd-2868686-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2868686-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ばんぎ

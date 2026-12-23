@@ -1,0 +1,144 @@
+#+TITLE: ミンミン蝉
+#+JMDICT_ID: 1012300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミンミンゼミ
+#+ROMAJI: minminzemi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1012300-001
+:PROPERTIES:
+:TEXT: ミンミン蝉
+:END:
+** Written form wf-1012300-002
+:PROPERTIES:
+:TEXT: 蛁蟟
+:END:
+*** Information
+- rK
+** Written form wf-1012300-003
+:PROPERTIES:
+:TEXT: みんみん蝉
+:END:
+*** Information
+- sK
+** Reading rd-1012300-001
+:PROPERTIES:
+:TEXT: ミンミンゼミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1012300-002
+:PROPERTIES:
+:TEXT: みんみんぜみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1012300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83622603853a3f7ef2ec19e191f1a3b8f43017740d3c417ef54a240590683c1f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- robust cicada (Oncotympana maculaticollis)
+- mingming cicada
+** Ukrainian glosses
+*** uk-s-1012300-001-001
+:PROPERTIES:
+:END:
+- text :: цикада мінмін; криклива літня цикада
+** Learner notes
+*** note-s-1012300-001-001
+:PROPERTIES:
+:END:
+- UK :: Поширена в Японії літня комаха, названа за характерним гучним криком «мін-мін-мін». Зазвичай пишеться катаканою як ミンミンゼミ й активна в ранкові години.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1012300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公園の木の上でミンミンゼミが元気に鳴いている。
+- READING :: こうえんのきのうえでみんみんぜみがげんきにないている。
+- UK :: На дереві в парку голосно сюрчить цикада мінмін.
+- FOCUS :: ミンミンゼミ
+
+* Sense s-1012300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8fcf139fd7a1b0d10cfef1ee86f9d90020f3eadf2690f9ee88b06684ffea0d90
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1012300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Minmin-Zikade
+*** en-s-1012300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oncotympana maculaticollis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1012300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1012300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ミンミンゼミ
+** Accent accent-rd-1012300-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1012300-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: みんみんぜみ

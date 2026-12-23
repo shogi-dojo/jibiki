@@ -1,0 +1,172 @@
+#+TITLE: アストリンゼント
+#+JMDICT_ID: 1016000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アストリンゼント
+#+ROMAJI: asutorinzento
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1016000-001
+:PROPERTIES:
+:TEXT: アストリンゼント
+:NO_KANJI: false
+:END:
+** Reading rd-1016000-002
+:PROPERTIES:
+:TEXT: アストリンゼン
+:NO_KANJI: false
+:END:
+
+* Sense s-1016000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d638e78408322d618deef6d5c8c05004d81584ad6187d49faf9f4a9c0bbdf6d5
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- astringent
+** Ukrainian glosses
+*** uk-s-1016000-001-001
+:PROPERTIES:
+:END:
+- text :: в'яжучий засіб
+** Learner notes
+*** note-s-1016000-001-001
+:PROPERTIES:
+:END:
+- UK :: У медицині й фармакології — речовина, що стягує тканини та зменшує виділення чи кровотечу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1016000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa53053beee89cfa9c39c9034fc434b3708c3d5df81b2b1656104eb6632f2f08
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- astringent lotion
+** Ukrainian glosses
+*** uk-s-1016000-002-001
+:PROPERTIES:
+:END:
+- text :: в'яжучий лосьйон; тонік для звуження пор
+** Learner notes
+*** note-s-1016000-002-001
+:PROPERTIES:
+:END:
+- UK :: У косметиці позначає доглядовий продукт, який тонізує шкіру й зменшує жирний блиск після вмивання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1016000-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 洗顔後にアストリンゼントをつけて肌を引き締める。
+- READING :: せんがんごにあすとりんぜんとをつけてはだをひきしめる。
+- UK :: Після вмивання я наношу в'яжучий лосьйон, щоб підтягнути шкіру.
+- FOCUS :: アストリンゼント
+
+* Sense s-1016000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 47b9efbd9b366efb138239ef7984eb03f037121b81bb71a1f69aec2955958f91
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016000-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adstringerende lotion
+** Ukrainian glosses
+
+* Sense s-1016000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c7e41636ac09425578e218d3c5381b5f5ff9ccbef294e3dda3a44d73779021a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016000-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Adstringens
+** Ukrainian glosses
+
+* Sense s-1016000-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 520e56dab4b0623cbf14be92f150a56261465dd07ea961b95350daee99fb47d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016000-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adstringerande
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1016000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1016000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アストリンゼント
+** Accent accent-rd-1016000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1016000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アストリンゼン

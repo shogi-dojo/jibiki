@@ -1,0 +1,126 @@
+#+TITLE: 跆拳道
+#+JMDICT_ID: 1008330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: テコンドー
+#+ROMAJI: tekondoo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1008330-001
+:PROPERTIES:
+:TEXT: 跆拳道
+:END:
+*** Information
+- rK
+** Reading rd-1008330-001
+:PROPERTIES:
+:TEXT: テコンドー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1008330-002
+:PROPERTIES:
+:TEXT: テコンド
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1008330-003
+:PROPERTIES:
+:TEXT: テコンドウ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1008330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66443629a65dfbd004c72d044f4446fa69652519cea86251672c1ca7190ff410
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-1008330-001-001
+:PROPERTIES:
+:LANG: kor
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- taekwondo
+- tae kwon do
+** Ukrainian glosses
+*** uk-s-1008330-001-001
+:PROPERTIES:
+:END:
+- text :: тхеквондо
+** Learner notes
+*** note-s-1008330-001-001
+:PROPERTIES:
+:END:
+- UK :: Корейське бойове мистецтво, відоме високими ударами ногами. Майже завжди записується катаканою без ієрогліфів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1008330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弟は小学生の頃からテコンドーを習っている。
+- READING :: おとうとはしょうがくせいのころからてこんどーをならっている。
+- UK :: Молодший брат займається тхеквондо ще з початкової школи.
+- FOCUS :: テコンドー
+
+* Sense s-1008330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: acf7e5db3b5da09847290170e87afab061d6a7bd96488f265528bb9a4d676c09
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1008330-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((кор.) tae kwon do) тайквондо (корейская разновидность восточных единоборств).)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1008330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1008330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: テコンドー

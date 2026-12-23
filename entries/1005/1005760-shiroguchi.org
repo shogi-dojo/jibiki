@@ -1,0 +1,133 @@
+#+TITLE: 白口
+#+JMDICT_ID: 1005760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろぐち
+#+ROMAJI: shiroguchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1005760-001
+:PROPERTIES:
+:TEXT: 白口
+:END:
+** Reading rd-1005760-001
+:PROPERTIES:
+:TEXT: しろぐち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1005760-002
+:PROPERTIES:
+:TEXT: シログチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1005760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a3e65c7e25a837d8831d2fd230c8098cb31ecf9aeddbb4f3328c373ca35afbe7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- silver white croaker (Pennahia argentata)
+- silver croaker
+- white croaker
+** Ukrainian glosses
+*** uk-s-1005760-001-001
+:PROPERTIES:
+:END:
+- text :: сріблястий горбань; білий горбань
+** Learner notes
+*** note-s-1005760-001-001
+:PROPERTIES:
+:END:
+- UK :: Морська риба родини горбаневих, відома також під назвою イシモチ. Зазвичай записується каною й цінується в японській кухні для приготування камабоко.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1005760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スーパーで新鮮なシログチを見つけたので、塩焼きにした。
+- READING :: すーぱーでしんせんなしろぐちをみつけたので、しおやきにした。
+- UK :: У супермаркеті трапився свіжий сріблястий горбань, тож я запік його в солі.
+- FOCUS :: シログチ
+
+* Sense s-1005760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 43a0261fe581e928d24ae603c3bf9dc00f1308836b5d7cdf2b39d6306876ee84
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1005760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Adlerfisch
+*** en-s-1005760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Argyrosomus argentatus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1005760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1005760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: しろぐち
+** Accent accent-rd-1005760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1005760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シログチ

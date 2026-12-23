@@ -1,0 +1,133 @@
+#+TITLE: アイデンティファイ
+#+JMDICT_ID: 1014300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アイデンティファイ
+#+ROMAJI: aidentifai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1014300-001
+:PROPERTIES:
+:TEXT: アイデンティファイ
+:NO_KANJI: false
+:END:
+** Reading rd-1014300-002
+:PROPERTIES:
+:TEXT: アイデンテファイ
+:NO_KANJI: false
+:END:
+
+* Sense s-1014300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 421920ecb04e71c45bb58efd9f06adf7424d0ff321196b13f98bcc3db9ef1a1a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- identify
+** Ukrainian glosses
+*** uk-s-1014300-001-001
+:PROPERTIES:
+:END:
+- text :: ідентифікація; ідентифікувати; розпізнавати
+** Learner notes
+*** note-s-1014300-001-001
+:PROPERTIES:
+:END:
+- UK :: Фаховий або книжний англіцизм, поширений у науці, ІТ та бізнесі. Часто поєднується зі する; у побуті природніше звучить 見分ける або 特定する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1014300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: データを分析して問題をアイデンティファイする必要がある。
+- READING :: でーたをぶんせきしてもんだいをあいでんてぃふぁいするひつようがある。
+- UK :: Потрібно проаналізувати дані та ідентифікувати проблему.
+- FOCUS :: アイデンティファイ
+
+* Sense s-1014300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02f170e6a6d14ba44587260335b4ed947c09d6066149bab516d75abd7af05e75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Identifikation
+** Ukrainian glosses
+
+* Sense s-1014300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 73ff7fdfc1c3e1f73244068427ec2202e51df938068594c9a802ffd8f89226e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014300-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: identificación
+** Ukrainian glosses
+
+* Sense s-1014300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e8bdbad3a765f4fa8021c1a4a52161531d8329d3557a1306f446b5c0642a347d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1014300-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: identifiera
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1014300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1014300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アイデンティファイ

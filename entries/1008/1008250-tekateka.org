@@ -1,0 +1,172 @@
+#+TITLE: テカテカ
+#+JMDICT_ID: 1008250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: テカテカ
+#+ROMAJI: tekateka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1008250-001
+:PROPERTIES:
+:TEXT: テカテカ
+:NO_KANJI: false
+:END:
+** Reading rd-1008250-002
+:PROPERTIES:
+:TEXT: てかてか
+:NO_KANJI: false
+:END:
+** Reading rd-1008250-003
+:PROPERTIES:
+:TEXT: テッカテカ
+:NO_KANJI: false
+:END:
+** Reading rd-1008250-004
+:PROPERTIES:
+:TEXT: てっかてか
+:NO_KANJI: false
+:END:
+
+* Sense s-1008250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 79b28402e04cca0195b5ee664dd1f4f1335af56d3d9a2742e3e7303b8423f11c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+- adj-na
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- gleaming
+- shining
+- glistening
+** Ukrainian glosses
+*** uk-s-1008250-001-001
+:PROPERTIES:
+:END:
+- text :: лискуче; блискуче; вилискуючи
+** Learner notes
+*** note-s-1008250-001-001
+:PROPERTIES:
+:END:
+- UK :: Вказує на жирний або відполірований вигляд шкіри, лисини чи поверхні, іноді з легким іронічним відтінком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1008250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 汗で顔がテカテカしている。
+- READING :: あせでかおがてかてかしている。
+- UK :: Обличчя аж лисніє від поту.
+- FOCUS :: テカテカ
+
+* Sense s-1008250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8989a51a03db70381f1d46b881d5fa3e628689e3a9a9f4f8084e077a2ba88ce3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1008250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hell
+*** en-s-1008250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: glänzend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1008250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1008250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: テカテカ
+** Accent accent-rd-1008250-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1008250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: テカテカ
+** Accent accent-rd-1008250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1008250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: てかてか
+** Accent accent-rd-1008250-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1008250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: てかてか

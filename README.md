@@ -130,7 +130,8 @@ same options and candidate rows: every JMdict entry in a fixed learner
 priority order (priority tags, then Warodai coverage, then the rest;
 names, archaic-only words, numerals and specialised words skipped).
 `scripts/select_jmdict.rb --common` instead lists every word with a priority tag
-that still has no entry, of any kind; run it before each cycle. `--narrow` lists
+that still has no entry, of any kind; run it before each cycle. Both selectors
+read `tmp/jmdict_cache.sqlite`, built by `scripts/build_jmdict_cache.rb`. `--narrow` lists
 the specialised words, names and archaic words, which become short entries.
 
 When EDRDG revises a sense, the stored fingerprints for that entry stop
@@ -263,6 +264,8 @@ passed are kept. If a word still fails, the run stops and names the payload to
 fix by hand; rerun the same command to resume. MeCab, when installed
 (`brew install mecab mecab-ipadic`), cross-checks every example reading, and
 `tmp/<tag>/reading-flags.jsonl` lists the disagreements for review.
+`scripts/review_senses.rb tmp/<tag>` then asks the model, without the answer,
+which sense each example shows, and lists those that miss the main one.
 
 `tmp/<tag>/` keeps every prompt and reply, the payloads, and `usage.tsv` (one
 row per model call: time, tokens, cost). `--no-commit` renders into

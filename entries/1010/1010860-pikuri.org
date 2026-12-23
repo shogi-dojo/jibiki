@@ -1,0 +1,163 @@
+#+TITLE: ピクリ
+#+JMDICT_ID: 1010860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピクリ
+#+ROMAJI: pikuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1010860-001
+:PROPERTIES:
+:TEXT: ピクリ
+:NO_KANJI: false
+:END:
+** Reading rd-1010860-002
+:PROPERTIES:
+:TEXT: ぴくり
+:NO_KANJI: false
+:END:
+
+* Sense s-1010860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0cf42ee35836706595bb3f595f3f9adec9f06db08b58d90c897874382d6b56bf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- adv
+*** Miscellaneous and register
+- on-mim
+*** Cross-references
+- ぴくっと
+** English glosses
+- with a twitch (e.g. an eyebrow)
+- with a dip
+- with a bob
+- with a flutter
+** Ukrainian glosses
+*** uk-s-1010860-001-001
+:PROPERTIES:
+:END:
+- text :: ледь здригнувшись; сіпнувшись; ворухнувшись
+** Learner notes
+*** note-s-1010860-001-001
+:PROPERTIES:
+:END:
+- UK :: На відміну від ピクピク (багаторазові рухи), означає один короткий раптовий поштовх. У запереченні ピクリともしない перекладається як «ані руш».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1010860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 眠っている猫の耳がピクリと動いた。
+- READING :: ねむっているねこのみみがぴくりとうごいた。
+- UK :: Вухо сплячого кота ледь помітно сіпнулося.
+- FOCUS :: ピクリ
+
+* Sense s-1010860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f54d6d1cf15396a5276d160289486cff6acb0c04ffd62fcf486e23854b10857c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1010860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zucken
+*** en-s-1010860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wackeln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1010860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1010860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピクリ
+** Accent accent-rd-1010860-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1010860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピクリ
+** Accent accent-rd-1010860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1010860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ぴくり
+** Accent accent-rd-1010860-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1010860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ぴくり

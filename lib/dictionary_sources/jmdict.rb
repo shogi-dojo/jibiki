@@ -69,6 +69,13 @@ module DictionarySources
       results
     end
 
+    # Every step-th entry from offset on, parsed, one at a time.
+    def each_entry(offset: 0, step: 1)
+      return enum_for(__method__, offset:, step:) unless block_given?
+
+      each_entry_xml.with_index { |xml, i| yield parse_entry(xml) if i % step == offset }
+    end
+
     # Every entry with a priority tag (news1, ichi1, spec1, ...) whose id is
     # not in except, parsed. Parsing is the slow part, hence the filter here.
     def common_entries(except: [])

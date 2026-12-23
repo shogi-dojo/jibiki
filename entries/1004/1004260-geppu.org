@@ -1,0 +1,211 @@
+#+TITLE: ゲップ
+#+JMDICT_ID: 1004260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲップ
+#+ROMAJI: geppu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1004260-001
+:PROPERTIES:
+:TEXT: ゲップ
+:NO_KANJI: false
+:END:
+** Reading rd-1004260-002
+:PROPERTIES:
+:TEXT: げっぷ
+:NO_KANJI: false
+:END:
+
+* Sense s-1004260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4c144caed103402a8a204a8c3bf23230d73ea108294c23f30a5d61744c947538
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- belch
+- burp
+- eructation
+** Ukrainian glosses
+*** uk-s-1004260-001-001
+:PROPERTIES:
+:END:
+- text :: відрижка
+** Learner notes
+*** note-s-1004260-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово, часто записуване катаканою або хіраґаною (げっぷ). Уживається зі словом が出る; переносно може означати пересит чи огиду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1004260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 炭酸飲料を一気に飲んだら、大きなゲップが出てしまった。
+- READING :: たんさんいんりょうをいっきにのんだら、おおきなげっぷがでてしまった。
+- UK :: Я залпом випив газованого напою, і в мене вирвалася гучна відрижка.
+- FOCUS :: ゲップ
+
+* Sense s-1004260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3aa9dea1c3496c73d106a641705c3dab18de1be2aea847fea8b3d1120117db3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1004260-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boer
+*** en-s-1004260-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oprisping
+** Ukrainian glosses
+
+* Sense s-1004260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 59796ea89f663534ad21e1bce3fc24606db549284ffd22d23c88c7674c47e944
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1004260-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rülpser
+*** en-s-1004260-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bäuerchen
+** Ukrainian glosses
+
+* Sense s-1004260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7fbf9758c476bbc3ef97d8ff1ea06904907ba02ef0963ee5fbd1381226af0369
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1004260-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: böffenés
+*** en-s-1004260-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: böfögés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1004260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1004260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゲップ
+** Accent accent-rd-1004260-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1004260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゲップ
+** Accent accent-rd-1004260-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1004260-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: げっぷ
+** Accent accent-rd-1004260-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1004260-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: げっぷ

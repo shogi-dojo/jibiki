@@ -1,0 +1,37 @@
+# frozen_string_literal: true
+
+require 'minitest/autorun'
+require_relative '../lib/authoring/sense_review'
+require_relative 'support/authoring_rows'
+
+class AuthoringSenseReviewTest < Minitest::Test
+  Review = Authoring::SenseReview
+
+  def setup
+    examples = [%w[青になった。 よみ Уже\ зелене.], %w[青が好きだ。 よみ Люблю\ синій.]]
+    @items = { '1' => [AuthoringRows.ao, { 'primary_sense' => 2, 'examples' => examples }] }
+  end
+
+  def test_prompt_shows_senses_and_sentences_but_not_the_answer
+    user = Review.prompt(@items)[:user]
+
+    assert_match(/^S2 /, user)
+    assert_includes user, "E1 青になった。\nE2 青が好きだ。"
+    refute_match(/p=|Уже|よみ|^W:/, user)
+  end
+
+  def test_parse_reads_one_or_several_senses_and_skips_prose
+    text = "Here you are:\n@1 E1=2\n@1 E2=1, 3\n@2 E1=S1\n@2 E2=0\n"
+
+    assert_equal({ ['1', 0] => [2], ['1', 1] => [1, 3], ['2', 0] => [1], ['2', 1] => [0] }, Review.parse(text))
+  end
+
+  def test_flags_sentences_that_miss_the_main_sense_or_got_no_answer
+    assert_empty Review.flags(@items, { ['1', 0] => [2], ['1', 1] => [1, 2] })
+
+    wrong = Review.flags(@items, { ['1', 0] => [2], ['1', 1] => [1] })
+    assert_equal [['青が好きだ。', 2, [1]]], wrong.map { |f| f.values_at('ja', 'primary', 'senses') }
+
+    assert_equal [nil, nil], Review.flags(@items, {}).map { |f| f['senses'] }
+  end
+end

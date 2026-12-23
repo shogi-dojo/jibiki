@@ -13,7 +13,9 @@ yourself**; run the script and review what it reports.
 
 - The git-ignored data (`sources/`, `tmp/jmdict_cache.sqlite`,
   `tmp/warodai_cache.sqlite`) lives in the main checkout. In a worktree, pass
-  `--data-root <main checkout>`.
+  `--data-root <main checkout>`. After a JMdict update, or when a selector says
+  the cache is out of date, rebuild it there with
+  `bundle exec ruby scripts/build_jmdict_cache.rb`.
 - The default model is Gemini 4 Hydrogen (high) through the Antigravity ACP
   server (`~/.local/share/agy-acp-server/agy_acp_server.par` or
   `AGY_ACP_SERVER`). The server has its own Google sign-in, separate from the
@@ -55,8 +57,8 @@ find one while working, fix it in the same PR.
    It sends four model calls at once (`--parallel`, default 4) and still
    commits in source order. One call at a time took about 50 minutes per 500
    words; parallel calls use the same quota, only sooner.
-   Pick `--source` as [What to add next](#what-to-add-next) says; `bccwj` and
-   `jmdict` continue from their highest rank in the ledgers. Keep the same
+   Pick `--source` as [What to add next](#what-to-add-next) says. The
+   selectors skip words that already have entries. Keep the same
    `--tag` to resume: rerunning the same command picks up where it stopped.
 
    Each word gets three graded examples until `entries/` holds 70,000
@@ -81,8 +83,18 @@ find one while working, fix it in the same PR.
    misreadings, in the entry's `READING` line, then run
    `tools/jb/build/bin/jb check --yanagi --emacs <files>` and commit them
    together as `fix: correct example readings in sets <first>-<last>`.
-5. Run `bundle exec rake test` and compare with `main`.
-6. Open a PR titled `feat: add 500 BCCWJ vocabulary entries (Sets <first>-<last>)`
+5. Review the examples' meaning. The model sees each sentence without the
+   answer and says which sense the word has in it:
+
+   ```sh
+   LANG=en_US.UTF-8 ruby scripts/review_senses.rb tmp/<tag>
+   ```
+
+   It prints the sentences that do not show the word's main sense (`0`: none
+   of its senses). The reviewer errs too, so read each one; fix a wrong example
+   in the entry and check it with `jb check` as in step 4.
+6. Run `bundle exec rake test` and compare with `main`.
+7. Open a PR titled `feat: add 500 BCCWJ vocabulary entries (Sets <first>-<last>)`
    (`JMdict` instead of `BCCWJ` for a `--source jmdict` cycle).
    Say in a few lines what the cycle took (time, retries, readings fixed),
    from `tmp/<tag>/usage.tsv`.
@@ -94,13 +106,12 @@ There are four selection sources. All write the same rows to
 
 - **`common`** (`--source common`, `scripts/select_jmdict.rb --common`): every
   word with a JMdict priority tag that has no entry, commonest first. It reads
-  the JMdict archive itself, because the others skip numerals and names and
-  the SQLite cache leaves out words in Latin letters. Usually a short cycle.
+  the JMdict archive itself; the others skip numerals and names. Usually a short cycle.
 - **`narrow`** (`--source narrow`, `scripts/select_jmdict.rb --narrow`): words
   without a priority tag whose every sense is specialised (a field tag such as
   comp or med, but not food), rare, archaic or a name; specialised words first,
   then names, then archaic ones. Words with a Warodai card stay in `jmdict` and
-  get an example. It leaves out what the SQLite cache does.
+  get an example.
 - **`bccwj`** (the default, `scripts/select_bccwj.rb`): BCCWJ frequency-list
   words, most frequent first, that have a JMdict entry and at least one
   Warodai card. Spent.
@@ -121,11 +132,8 @@ There are four selection sources. All write the same rows to
 The BCCWJ pool is spent: `--source bccwj --next 500` now selects nothing. Do not
 mix sources in one cycle.
 
-`--source jmdict --next 500` continues from the highest JMdict rank in the
-ledgers (ranks are over the whole of JMdict, added words included, so they do
-not move as the dictionary grows). After a JMdict update the ranks can shift;
-run that cycle once with `--source jmdict --min-rank 1 --limit 500` instead
-(words that already have entries are skipped either way).
+`--source jmdict --next 500` takes the first 500 words of that order that have
+no entry yet. Ranks are over the whole of JMdict, added words included.
 
 `jb checkpoint` writes the PROGRESS.md paragraph from each set's
 `source_name`: JMdict sets say they came from JMdict in priority order, not

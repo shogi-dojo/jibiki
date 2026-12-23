@@ -1,0 +1,160 @@
+#+TITLE: うだうだ
+#+JMDICT_ID: 1001000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うだうだ
+#+ROMAJI: udauda
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1001000-001
+:PROPERTIES:
+:TEXT: うだうだ
+:NO_KANJI: false
+:END:
+** Reading rd-1001000-002
+:PROPERTIES:
+:TEXT: ウダウダ
+:NO_KANJI: false
+:END:
+
+* Sense s-1001000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1409c4a4a5827cf80cb126bba897990a71fa4e61746b6f8be911f3d95b6b6cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- going on and on (about inconsequential things)
+- talking nonsense
+** Ukrainian glosses
+*** uk-s-1001000-001-001
+:PROPERTIES:
+:END:
+- text :: без кінця теревенити; базікати дурниці; нудно розводитися про дрібниці
+** Learner notes
+*** note-s-1001000-001-001
+:PROPERTIES:
+:END:
+- UK :: Передає роздратування від пустих, затягнутих розмов чи скарг, що не мають сенсу. Часто вживається у звороті «うだうだ言う».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1001000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 過去の失敗についていつまでもうだうだ言っていても仕方ない。
+- READING :: かこのしっぱいについていつまでもうだうだといっていてもしかたない。
+- UK :: Немає сенсу без кінця розводитися про минулі помилки.
+- FOCUS :: うだうだ
+
+* Sense s-1001000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 73bf5313ff99f4a6e70ecff801159d070680861241002dcd283f98baa29c8366
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- idling away the time
+- dawdling
+** Ukrainian glosses
+*** uk-s-1001000-002-001
+:PROPERTIES:
+:END:
+- text :: байдикувати; гаяти час; тинятися без діла
+** Learner notes
+*** note-s-1001000-002-001
+:PROPERTIES:
+:END:
+- UK :: Описує мляве неробство та відкладання справ без жодного результату, часто з дієсловом «する» або «過ごす».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1001000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7070520ba06c345a4d7dac0215583b27a17a02e8a7214604de06942d5dd38ea3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1001000-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elfoglaltság nélküli
+*** en-s-1001000-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: munka nélküli
+*** en-s-1001000-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tétlen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1001000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1001000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: うだうだ
+** Accent accent-rd-1001000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1001000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウダウダ

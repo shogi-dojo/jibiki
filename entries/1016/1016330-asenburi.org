@@ -1,0 +1,241 @@
+#+TITLE: アセンブリ
+#+JMDICT_ID: 1016330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アセンブリ
+#+ROMAJI: asenburi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1016330-001
+:PROPERTIES:
+:TEXT: アセンブリ
+:NO_KANJI: false
+:END:
+** Reading rd-1016330-002
+:PROPERTIES:
+:TEXT: アセンブリー
+:NO_KANJI: false
+:END:
+** Reading rd-1016330-003
+:PROPERTIES:
+:TEXT: アッセンブリー
+:NO_KANJI: false
+:END:
+** Reading rd-1016330-004
+:PROPERTIES:
+:TEXT: アッセンブリ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1016330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 433707d7ae4c61ec902fb75fe240b27ffb93abfa36e6802dd14a7fdd47e6db33
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- assembly
+** Ukrainian glosses
+*** uk-s-1016330-001-001
+:PROPERTIES:
+:END:
+- text :: складання; вузол; асамблея
+** Learner notes
+*** note-s-1016330-001-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється в техніці (монтаж деталей або готовий блок механізму), ІТ (програмний модуль) та діловій сфері (загальні збори).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1016330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場で部品のアセンブリ作業を行う。
+- READING :: こうじょうでぶひんのあせんぶりさぎょうをおこなう。
+- UK :: На заводі виконують складання деталей.
+- FOCUS :: アセンブリ
+
+* Sense s-1016330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47fe8793453ef4cb2f0422cc504f3bf99a839f14f52f1a740fde9c03444ae388
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+*** Cross-references
+- アセンブリ言語
+** English glosses
+- assembly (language)
+** Ukrainian glosses
+*** uk-s-1016330-002-001
+:PROPERTIES:
+:END:
+- text :: мова асемблера; асемблер
+** Learner notes
+*** note-s-1016330-002-001
+:PROPERTIES:
+:END:
+- UK :: Низькорівневий код, наближений до машинних команд. Зазвичай уживають повну форму アセンブリ言語, тоді як транслятор називають アセンブラ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1016330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 030372f7785974c0cda0f9d60543d58d4e3040d325841dc0d6f371b2cad5b73c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016330-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: assemblage
+*** en-s-1016330-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: montage
+*** en-s-1016330-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: samenvoeging
+** Ukrainian glosses
+
+* Sense s-1016330-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: de855814ca9898b85f18364bd94c3de46f90267349b523df854791df43d977d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016330-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Assemblieren
+** Ukrainian glosses
+
+* Sense s-1016330-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2d193ab6b30f1bf4aaa326b29560e7203ee2e44de6fb1b6b8e0bcc3a9257bc30
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016330-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Versammlung
+** Ukrainian glosses
+
+* Sense s-1016330-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: a36d85a4bffeb64be3dac50ae9773ff14425cba2a1eeb2a3f7194fc5cb5387f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016330-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbund
+** Ukrainian glosses
+
+* Sense s-1016330-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: f15a4f8195aa2fcdb2aa11d170aab299e461f511bcd014aca1f34d2b574b7284
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016330-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sorakozó
+** Ukrainian glosses
+
+* Sense s-1016330-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 8c388f91a06f33f4b5e6f5a9e4638503a34fffb480356a5ac80dea0bc61e3841
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016330-008-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: församling
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1016330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1016330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アセンブリー

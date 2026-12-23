@@ -1,0 +1,188 @@
+#+TITLE: 集り
+#+JMDICT_ID: 1007190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たかり
+#+ROMAJI: takari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1007190-001
+:PROPERTIES:
+:TEXT: 集り
+:END:
+** Reading rd-1007190-001
+:PROPERTIES:
+:TEXT: たかり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1007190-002
+:PROPERTIES:
+:TEXT: タカリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1007190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a7a7c8ee09cfb62bf1238397b9f43d0132d0638b312119517da8f408e286128
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- extortion
+- blackmail
+- shakedown
+** Ukrainian glosses
+*** uk-s-1007190-001-001
+:PROPERTIES:
+:END:
+- text :: вимагання; здирництво; рекет
+** Learner notes
+*** note-s-1007190-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово на позначення вимагання грошей чи речей погрозами; пишеться каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1007190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅前の通りでたかりに遭ったという話を聞いた。
+- READING :: えきまえのとおりでたかりにあったというはなしをきいた。
+- UK :: Я чув, що на вулиці перед станцією хтось зіткнувся з вимаганням.
+- FOCUS :: たかり
+
+* Sense s-1007190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 746266428e9bfc1bba151735f9d532e1015f019e7f8bc1532891c2950627ab99
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- extortionist
+- blackmailer
+- racketeer
+** Ukrainian glosses
+*** uk-s-1007190-002-001
+:PROPERTIES:
+:END:
+- text :: вимагач; здирник; рекетир
+** Learner notes
+*** note-s-1007190-002-001
+:PROPERTIES:
+:END:
+- UK :: Позначає особу, яка силою або залякуванням вимагає гроші чи цінності; переважно розмовний ужиток.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1007190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f68e398867e30b1b6dc712ff706aa197cb4799d90f2b6ae0135f395af61cbd85
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1007190-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erpressung
+** Ukrainian glosses
+
+* Sense s-1007190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b6724021db2ff5252fb42d32054ffa1affaddad6421776bc1411fe999de6e531
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1007190-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erpresser
+** Ukrainian glosses
+
+* Sense s-1007190-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 85de97984245b70b28b1ad0117ccae9b1cdeb4b8eeed4c44037c51d72dd777e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1007190-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Versammlung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1007190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1007190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: たかり
+** Accent accent-rd-1007190-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1007190-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: タカリ

@@ -1,0 +1,142 @@
+#+TITLE: 甘子
+#+JMDICT_ID: 1000490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまご
+#+ROMAJI: amago
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1000490-001
+:PROPERTIES:
+:TEXT: 甘子
+:END:
+** Written form wf-1000490-002
+:PROPERTIES:
+:TEXT: 天魚
+:END:
+** Written form wf-1000490-003
+:PROPERTIES:
+:TEXT: 雨子
+:END:
+** Reading rd-1000490-001
+:PROPERTIES:
+:TEXT: あまご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1000490-002
+:PROPERTIES:
+:TEXT: アマゴ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1000490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe0257885df80cecdbabfacc9dc8403b4ffd10ef2f367bc4f0361ebf766e76ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 皐月鱒
+** English glosses
+- land-locked variety of red-spotted masu trout (Oncorhynchus masou ishikawae)
+- amago
+** Ukrainian glosses
+*** uk-s-1000490-001-001
+:PROPERTIES:
+:END:
+- text :: амаґо; річкова сима з червоними цятками
+** Learner notes
+*** note-s-1000490-001-001
+:PROPERTIES:
+:END:
+- UK :: Прісноводна риба родини лососевих, популярний об'єкт риболовлі в гірських річках. Зазвичай пишеться каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1000490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏の清流であまごを釣るのが楽しみだ。
+- READING :: なつのせいりゅうであまごをつるのがたのしみだ。
+- UK :: Улітку приємно порибалити на амаґо в чистій гірській річці.
+- FOCUS :: あまご
+
+* Sense s-1000490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b69a86ec39363b3f732a195073c61c7f2ffcf6d35a2f8264f37c955b9e4ee069
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1000490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amago
+*** en-s-1000490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oncorhynchus rhodurus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1000490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1000490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あまご
+** Accent accent-rd-1000490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1000490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アマゴ

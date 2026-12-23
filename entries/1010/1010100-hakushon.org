@@ -1,0 +1,178 @@
+#+TITLE: ハクション
+#+JMDICT_ID: 1010100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハクション
+#+ROMAJI: hakushon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1010100-001
+:PROPERTIES:
+:TEXT: ハクション
+:NO_KANJI: false
+:END:
+** Reading rd-1010100-002
+:PROPERTIES:
+:TEXT: はくしょん
+:NO_KANJI: false
+:END:
+** Reading rd-1010100-003
+:PROPERTIES:
+:TEXT: ハックション
+:NO_KANJI: false
+:END:
+** Reading rd-1010100-004
+:PROPERTIES:
+:TEXT: はっくしょん
+:NO_KANJI: false
+:END:
+
+* Sense s-1010100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7a96e4de1d0d2e138ec4e4c59ef6653904151b97e42d5dd2f25f6c79a958047
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+** English glosses
+- achoo
+- atishoo
+** Ukrainian glosses
+*** uk-s-1010100-001-001
+:PROPERTIES:
+:END:
+- text :: апчхи
+** Learner notes
+*** note-s-1010100-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідувальний вигук, що передає звук чхання. Вживається переважно в розмовній мові, коміксах і художніх текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1010100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ほこりを吸って、思わず「ハクション」とくしゃみをした。
+- READING :: ほこりをすって、おもわず「はくしょん」とくしゃみをした。
+- UK :: Я вдихнув пил і мимоволі гучно чхнув: «Апчхи!».
+- FOCUS :: ハクション
+
+* Sense s-1010100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 42f11cd523322145adf1f5007aa0a4c81fc6384dbf2e73b7c3de4378e61e06c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1010100-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hatsjie
+** Ukrainian glosses
+
+* Sense s-1010100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8d96318a60c34f379967999d0f53f20ed3da5317a39e816d786ab3b0e6ba25d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1010100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hatschi!
+** Ukrainian glosses
+
+* Sense s-1010100-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a83dcbff8c7a459ec61116fddff09f819f14e70b2fcfa73f78651fda0a54875e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1010100-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tüsszentés
+** Ukrainian glosses
+
+* Sense s-1010100-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9a6d9ba8f05b76989c41522bac1bb0458addfc99ce35410ff850b92c6389abdc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1010100-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (межд.) апчхи
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1010100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1010100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ハクション
+** Accent accent-rd-1010100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1010100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: はくしょん

@@ -1,0 +1,203 @@
+#+TITLE: アトミック
+#+JMDICT_ID: 1016850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アトミック
+#+ROMAJI: atomikku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1016850-001
+:PROPERTIES:
+:TEXT: アトミック
+:NO_KANJI: false
+:END:
+
+* Sense s-1016850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f659f81e7309af1978d1634bb29cdd71d57ded9ada1e66e57863288629c2e096
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- atomic
+** Ukrainian glosses
+*** uk-s-1016850-001-001
+:PROPERTIES:
+:END:
+- text :: атомний; атомарний
+** Learner notes
+*** note-s-1016850-001-001
+:PROPERTIES:
+:END:
+- UK :: Вживається переважно в складних словах та ІТ-термінах для позначення неподільних операцій, а також у назвах проєктів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1016850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: そのシステムはアトミックな更新に対応している。
+- READING :: そのしすてむはあとみっくなこうしんにたいおうしている。
+- UK :: Ця система підтримує атомарне оновлення.
+- FOCUS :: アトミック
+
+* Sense s-1016850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a886fe62216275ce7807346c60f1fa165fc280cae14c27f7a94cbeda8866a11
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atomar
+** Ukrainian glosses
+
+* Sense s-1016850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b3e16a30aafa76c4675162c34d25f4857bc2f2507bbd7c805d12297ea571a808
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016850-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atomhajtású
+*** en-s-1016850-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atommeghajtású
+*** en-s-1016850-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atomokra vonatkozó
+*** en-s-1016850-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parányi
+*** en-s-1016850-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rendkívül kicsi
+*** en-s-1016850-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szabad atomokból álló
+** Ukrainian glosses
+
+* Sense s-1016850-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: aae9c04b5ee825a9a6e71fef99256812a56710db90b629631588fe52457d4259
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016850-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) atomic) атомный (в сочетаниях).)
+** Ukrainian glosses
+
+* Sense s-1016850-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 1fcb36928a1e531cd159da719fc1ca68d806c27dbce3bf7843bde7eef2e219c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016850-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atómico
+** Ukrainian glosses
+
+* Sense s-1016850-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 9382f25f58cb8f877ab05bdc39b7522ff5dc90178150b2fa348cc7f42d7f1cc3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1016850-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atomisk
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1016850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1016850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アトミック

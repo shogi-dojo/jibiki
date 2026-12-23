@@ -1,0 +1,136 @@
+#+TITLE: 謡う
+#+JMDICT_ID: 2862806
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うたう
+#+ROMAJI: utau
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2862806-001
+:PROPERTIES:
+:TEXT: 謡う
+:END:
+** Reading rd-2862806-001
+:PROPERTIES:
+:TEXT: うたう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2862806-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 48da35a8f0d6fb8f1fbe64ba2b17224e00ec4d55c2da1326be64ccc9fdf94150
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5u
+- vt
+*** Cross-references
+- 歌う・1
+** English glosses
+- to chant (a noh text)
+** Ukrainian glosses
+*** uk-s-2862806-001-001
+:PROPERTIES:
+:END:
+- text :: виконувати речитативом; співати партію но
+** Learner notes
+*** note-s-2862806-001-001
+:PROPERTIES:
+:END:
+- UK :: Спеціальний ієрогліф для мелодійного декламування текстів традиційного театру (謡曲), на відміну від звичайного 歌う.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2862806-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は趣味で能の一節を謡うことがある。
+- READING :: そふはしゅみでのうのいっせつをうたうことがある。
+- UK :: Дідусь інколи як хобі наспівує уривки з п'єс театру но.
+- FOCUS :: 謡う
+
+* Sense s-2862806-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4fd6b492815c2f149bbdc6b296b83c875156b34f855a5c56c34d7045d79872e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2862806-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: énekel
+** Ukrainian glosses
+
+* Sense s-2862806-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 85297dcc80fdb17d514a90bf9606055c3cfc587f897a40604b7179bb8ee4126b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2862806-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: читать нараспев (текст ёкёку или дзёрури)
+** Ukrainian glosses
+
+* Sense s-2862806-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ecf53ba7b11d7c199c8bc40b0efd85d60e5b9dd85a3d7cc2f3205aff959483a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2862806-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cantar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2862806-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2862806-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: うたう
