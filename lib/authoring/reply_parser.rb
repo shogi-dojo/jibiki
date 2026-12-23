@@ -82,7 +82,8 @@ module Authoring
       errors << "expected G1..G#{sense_count}, got #{got.map { |i| "G#{i}" }.join(',')}" unless got == expected
       errors << "p=#{item[:primary]} is not a sense number" unless expected.include?(item[:primary])
       item[:senses].each do |index, (gloss, note)|
-        errors << "G#{index} has an empty gloss or note" if gloss.empty? || note.empty?
+        # A short entry (no examples) needs a note only where the gloss puzzles.
+        errors << "G#{index} has an empty gloss or note" if gloss.empty? || (note.empty? && examples.positive?)
       end
 
       count = examples

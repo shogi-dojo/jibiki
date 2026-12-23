@@ -5,6 +5,7 @@ require 'json'
 require 'fileutils'
 require 'tmpdir'
 require_relative 'dictionary_sources/jmdict_index'
+require_relative 'narrow_term'
 require_relative 'org_entry'
 require_relative 'reading_alignment'
 require_relative 'romaji'
@@ -45,6 +46,35 @@ module EntryValidator
 
   STABLE_ID_PATTERN = /(?:\A|\s)(?<id>(?:(?:wf|rd|s|ru-ref)-\d+-\d{3}|(?:en-s|uk-s|note-s|col-s|con-s|rel-s|idiom-s|ex|accent-rd|audio-rd)-\d+-\d{3}-\d{3}))\z/
 
+  # NarrowTerm's rule over an entry's lines. German, Spanish... senses keep their
+  # glosses under the same heading, with a LANG each, and are not counted.
+  def narrow_term?(lines)
+    return false if lines.include?('*** Priorities')
+
+    narrow = []
+    tags = {}
+    heading = ''
+    english = false
+    (lines + ['* End']).each do |line|
+      if line.start_with?('* ')
+        if english
+          narrow << NarrowTerm.sense?(tags['*** Parts of speech'] || [], tags['*** Miscellaneous and register'] || [],
+                                      tags['*** Fields'] || [])
+        end
+        tags = {}
+        english = false
+      end
+      if line.start_with?('*')
+        heading = line
+      elsif line == ':LANG: eng'
+        english = true
+      elsif line.start_with?('- ')
+        english = true if heading == '** English glosses'
+        tags[heading] = (tags[heading] || []) + [line.delete_prefix('- ').strip]
+      end
+    end
+    !narrow.empty? && narrow.all?
+  end
 
   # Romaji rendering follows the yanagi gem, which owns the kana->Hepburn
   # rules shared with the meijin repo; lib/romaji.rb restates it without the
@@ -492,6 +522,12 @@ module EntryValidator
       elsif !levels.include?('beginner') || !(levels.include?('intermediate') || levels.include?('neutral'))
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but its examples are not graded (need at least one beginner and one neutral/intermediate LEVEL); got #{levels.inspect}"
       end
+    end
+
+    # A core entry without a primary sense is a short entry: no example at all,
+    # which only a narrow term may have (§19.1).
+    if core && senses.values.none? { |properties| properties['LEARNER_PRIORITY'] == 'primary' } && !narrow_term?(lines)
+      errors << 'A core entry needs a LEARNER_PRIORITY primary sense with an example; only narrow terms (NarrowTerm) may have none'
     end
 
     if senses.empty?

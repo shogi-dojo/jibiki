@@ -9,6 +9,17 @@ class AuthoringReplyParserTest < Minitest::Test
     Authoring::ReplyParser.parse(text, rows)
   end
 
+  def test_a_short_entry_may_leave_the_note_empty_but_not_the_gloss
+    row = AuthoringRows.ao
+    lines = AuthoringRows.ao_reply.lines.reject { |line| line.start_with?('E|') }
+    bare = lines.map { |line| line.start_with?('G') ? "#{line.split('|')[0, 2].join('|')}|\n" : line }.join
+    parse = ->(text, examples) { Authoring::ReplyParser.parse(text, { '1' => row }, examples:) }
+
+    assert_empty parse.(bare, 0).errors
+    assert_includes parse.(bare, 1).errors['1'], 'G1 has an empty gloss or note'
+    assert_includes parse.(bare.sub(/^G1\|[^|]+/, 'G1|'), 0).errors['1'], 'G1 has an empty gloss or note'
+  end
+
   def test_valid_reply_maps_to_renderer_payload
     result = parse("```\n#{AuthoringRows.ao_reply}```\n")
 

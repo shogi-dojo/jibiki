@@ -75,7 +75,7 @@ class JmdictSelectorTest < Minitest::Test
 
       rows = selector.select(source_url: 'sources/jmdict/JMdict.xml.gz', source_sha256: 'abc')
       # 先生 (rank 2) already has an entry; its rank is kept, not reused.
-      assert_equal [[1, '学校'], [3, 'げんご'], [4, 'あどけない'], [5, '紙魚'], [6, '定理']],
+      assert_equal [[1, '学校'], [3, 'げんご'], [4, 'あどけない'], [6, '定理']],
                    rows.map { |r| [r['source_order'], r['written']] }
 
       first = rows.first
@@ -88,15 +88,31 @@ class JmdictSelectorTest < Minitest::Test
       assert_equal 1, rows[1]['warodai_cards'].size # kana-only card
       assert_empty rows[2]['warodai_cards']
       assert_equal 'JMdict other', rows[2]['source_tags']
-      assert_equal 'JMdict marginal', rows[3]['source_tags']
 
-      resumed = Selector.new(jmdict_db:, warodai_db:, entries_dir:, min_rank: 5, limit: 2)
+      resumed = Selector.new(jmdict_db:, warodai_db:, entries_dir:, min_rank: 3, limit: 2)
                         .select(source_url: 'x', source_sha256: 'y')
-      assert_equal %w[紙魚 定理], resumed.map { |r| r['written'] }
+      assert_equal %w[げんご あどけない], resumed.map { |r| r['written'] }
 
       excluded = Selector.new(jmdict_db:, warodai_db:, entries_dir:, limit: 2, excluded_words: ['学校'])
                          .select(source_url: 'x', source_sha256: 'y')
       assert_equal %w[げんご あどけない], excluded.map { |r| r['written'] }
+    ensure
+      jmdict_db&.close
+      warodai_db&.close
+    end
+  end
+
+  # 紙魚 (rare) first, then the name 鈴木. 定理 (math) has a Warodai card, so it
+  # stays in the priority pool and gets an example; the archaic 古語 has a
+  # priority tag, so it is a common word and not a narrow one.
+  def test_narrow_selects_specialised_words_then_names
+    Dir.mktmpdir do |dir|
+      entries_dir, jmdict_db, warodai_db = build_fixture(dir)
+      rows = Selector.new(jmdict_db:, warodai_db:, entries_dir:, pool: :narrow).select(source_url: 'x', source_sha256: 'y')
+
+      assert_equal %w[紙魚 鈴木], rows.map { |r| r['written'] }
+      assert_equal ['JMdict marginal', 'JMdict name'], rows.map { |r| r['source_tags'] }
+      assert_equal ['JMdict Narrow'], rows.map { |r| r['source_name'] }.uniq
     ensure
       jmdict_db&.close
       warodai_db&.close
@@ -145,7 +161,7 @@ class JmdictSelectorTest < Minitest::Test
       entries_dir, jmdict_db, warodai_db = build_fixture(dir)
       archive = File.join(dir, 'JMdict.xml.gz')
       Zlib::GzipWriter.open(archive) { |gz| gz.write(COMMON_XML) }
-      rows = Selector.new(jmdict_db:, warodai_db:, entries_dir:, jmdict: DictionarySources::Jmdict.new(archive))
+      rows = Selector.new(jmdict_db:, warodai_db:, entries_dir:, pool: :common, jmdict: DictionarySources::Jmdict.new(archive))
                      .select(source_url: 'x', source_sha256: 'y')
 
       assert_equal %w[十二 ＣＭ デュオ], rows.map { |r| r['written'] }
@@ -170,9 +186,9 @@ class JmdictSelectorTest < Minitest::Test
         '--min-rank', '2', '--limit', '3', '--output', out
       )
       assert status.success?, stderr
-      assert_match(/Selected 3 candidates \(ranks 3\.\.5; 1 warodai, 1 other, 1 marginal\)/, stdout)
+      assert_match(/Selected 3 candidates \(ranks 3\.\.6; 1 warodai, 1 other, 1 marginal\)/, stdout)
       rows = JSON.parse(File.read(out))
-      assert_equal %w[げんご あどけない 紙魚], rows.map { |r| r['written'] }
+      assert_equal %w[げんご あどけない 定理], rows.map { |r| r['written'] }
       assert_equal 'sha-of-archive', rows.first['source_page_sha256']
       assert_equal 'sources/jmdict/JMdict.xml.gz', rows.first['source_url']
     end

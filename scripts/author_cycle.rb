@@ -14,6 +14,8 @@
 # for when the BCCWJ pool runs out; --next then continues from the highest
 # JMdict rank in the ledgers. --source common selects the words with a JMdict
 # priority tag that entries/ still lacks; it always starts from the commonest.
+# --source narrow selects narrow terms and names and writes them as short
+# entries, without an example.
 #
 # The model defaults to Gemini 4 Hydrogen (high) through Antigravity; pick
 # another with --provider/--model (scripts/acp_models.rb lists them).
@@ -51,7 +53,7 @@ options = {
   batch_size: 25, parallel: 4, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
   commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
 }
-SOURCES = %w[bccwj jmdict common].freeze
+SOURCES = %w[bccwj jmdict common narrow].freeze
 OptionParser.new do |cli|
   cli.banner = 'Usage: author_cycle.rb --tag TAG (--next N | --sources FILE | --min-rank N --limit N) [options]'
   cli.on('--tag TAG', 'Work directory name under tmp/') { |v| options[:tag] = v }
@@ -68,7 +70,7 @@ OptionParser.new do |cli|
   cli.on('--batch-size N', Integer, "Words per model call (default: #{options[:batch_size]})") { |v| options[:batch_size] = v }
   cli.on('--batches N', Integer, 'Stop after N batches (trial runs)') { |v| options[:batches] = v }
   cli.on('--parallel N', Integer, "Model calls at once (default: #{options[:parallel]})") { |v| options[:parallel] = v }
-  cli.on('--examples N', Integer, 'Examples per word: 3 or 1 (default: 3 below 70,000 entries, then 1)') do |v|
+  cli.on('--examples N', Integer, 'Examples per word: 3 or 1 (default: 3 below 70,000 entries, then 1; none with --source narrow)') do |v|
     options[:examples] = v
   end
   cli.on('--max-retries N', Integer, "Retries for failing words (default: #{options[:max_retries]})") { |v| options[:max_retries] = v }
@@ -81,6 +83,7 @@ OptionParser.new do |cli|
 end.parse!
 abort 'Provide --tag.' unless options[:tag]
 abort '--examples must be 1 or 3.' if options[:examples] && ![1, 3].include?(options[:examples])
+options[:examples] ||= 0 if options[:source] == 'narrow'
 if options[:account]
   abort 'Use --account or --home, not both.' if options[:home]
   begin
@@ -100,7 +103,7 @@ if options[:next]
   # JMdict ranks are unique. Selectors skip words that already have entries.
   options[:min_rank] ||=
     case options[:source]
-    when 'common' then 1
+    when 'common', 'narrow' then 1
     when 'jmdict'
       Authoring::SetNames.last_jmdict_rank.to_i + 1
     else
@@ -134,8 +137,9 @@ unless File.exist?(sources_path)
   range = ['--min-rank', options[:min_rank].to_s, '--limit', options[:limit].to_s]
   caches = ['--jmdict-cache', data.(BccwjBatch::DEFAULT_JMDICT_CACHE), '--warodai-cache', data.(BccwjBatch::DEFAULT_WARODAI_CACHE)]
   if options[:source] != 'bccwj'
-    common = options[:source] == 'common' ? ['--common', data.(BccwjBatch::DEFAULT_JMDICT_PATH)] : []
-    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *common, *range, *caches, '--output', sources_path)
+    pool = options[:source] == 'common' ? ['--common', data.(BccwjBatch::DEFAULT_JMDICT_PATH)] : []
+    pool = ['--narrow'] if options[:source] == 'narrow'
+    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *pool, *range, *caches, '--output', sources_path)
   else
     run!(RbConfig.ruby, 'scripts/select_bccwj.rb', *range, '--bccwj', data.(BccwjBatch::DEFAULT_BCCWJ_PATH), *caches,
          '--output', sources_path)

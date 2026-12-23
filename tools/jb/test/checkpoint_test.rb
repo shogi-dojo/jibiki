@@ -82,6 +82,11 @@ Dir.mktmpdir do |directory|
     JB::Check.includes('a count per batch: the set with the switch', second, 'have 4 original examples')
     JB::Check.includes('a set with both profiles says so', second, 'Entries remain learner- and core-profile drafts')
 
+    JB::Check.run(*args, '--examples-per-word', '0')
+    first = File.read('PROGRESS.md')
+    JB::Check.includes('short entries have no examples', first, 'have 0 original examples')
+    JB::Check.includes('short entries are core entries', first, 'Entries remain core-profile drafts')
+
     add_entry('entries/9/9-stray.org')
     code, _out, err = JB::Check.run(*args)
     JB::Check.equal('an unexpected entry commit is refused', [JB::EXIT_FAILED, true],

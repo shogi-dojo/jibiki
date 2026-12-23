@@ -128,9 +128,10 @@ ruby scripts/render_batch.rb --sources tmp/bccwj-sources.json --batch 1 --payloa
 Once the BCCWJ pool runs out, `scripts/select_jmdict.rb` takes over with the
 same options and candidate rows: every JMdict entry in a fixed learner
 priority order (priority tags, then Warodai coverage, then the rest;
-names, archaic-only words and numerals skipped, specialised words last).
+names, archaic-only words, numerals and specialised words skipped).
 `scripts/select_jmdict.rb --common` instead lists every word with a priority tag
-that still has no entry, of any kind; run it before each cycle.
+that still has no entry, of any kind; run it before each cycle. `--narrow` lists
+the specialised words, names and archaic words, which become short entries.
 
 When EDRDG revises a sense, the stored fingerprints for that entry stop
 matching. Re-derive them from the archive on disk rather than copying hashes out

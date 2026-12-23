@@ -286,6 +286,50 @@ class ValidateEntryCliTest < Minitest::Test
     end
   end
 
+  def test_core_entry_without_a_primary_sense_must_be_a_narrow_term
+    entry = lambda do |fields, priorities = ''|
+      <<~ORG.lines
+        #{priorities}* Sense s-1-001
+        ** JMdict metadata
+        *** Parts of speech
+        - n
+        #{fields}** English glosses
+        - content handler
+        * Sense s-1-002
+        ** JMdict metadata
+        *** Parts of speech
+        ** English glosses
+        *** en-s-1-002-001
+        :PROPERTIES:
+        :LANG: ger
+        :END:
+        - text :: Inhalt
+      ORG
+        .map(&:chomp)
+    end
+
+    assert EntryValidator.narrow_term?(entry.("*** Fields\n- comp\n"))
+    assert EntryValidator.narrow_term?(entry.("*** Miscellaneous and register\n- arch\n"))
+    assert EntryValidator.narrow_term?(entry.("*** Miscellaneous and register\n- place\n"))
+    refute EntryValidator.narrow_term?(entry.(''))
+    refute EntryValidator.narrow_term?(entry.("*** Fields\n- food\n"))
+    refute EntryValidator.narrow_term?(entry.("*** Miscellaneous and register\n- col\n"))
+    refute EntryValidator.narrow_term?(entry.("*** Fields\n- comp\n", "*** Priorities\n- spec1\n"))
+  end
+
+  def test_everyday_core_entry_without_a_primary_sense_fails
+    Dir.mktmpdir do |directory|
+      jmdict = build_jmdict(directory)
+      path = write_entry(directory, ent_seq: '1381380', jmdict: jmdict)
+      File.write(path, File.read(path).sub('#+QUALITY_PROFILE: learner', '#+QUALITY_PROFILE: core'))
+
+      stdout, _stderr, status = run_cli(jmdict, path)
+
+      refute status.success?, 'an everyday word needs its example'
+      assert_includes stdout, 'only narrow terms'
+    end
+  end
+
   def test_learner_entry_with_one_example_on_its_primary_sense_fails
     Dir.mktmpdir do |directory|
       jmdict = build_jmdict(directory)
