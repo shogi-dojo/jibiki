@@ -25,8 +25,9 @@
 # the one that wrote the replies.
 #
 # Each word gets 3 graded examples until entries/ holds 70,000 entries, then
-# 1 (a core entry; Authoring::ExamplePolicy). --examples overrides that. The
-# count is fixed in state.json when a cycle starts, so a rerun keeps it.
+# 1 (a core entry; Authoring::ExamplePolicy), decided per batch, so a cycle may
+# cross the line. --examples overrides that for the whole cycle. state.json
+# keeps the starting entry count or the override, so a rerun decides the same.
 
 require 'date'
 require 'fileutils'
@@ -148,18 +149,30 @@ unless File.exist?(sha_path)
 end
 state_path = File.join(work, 'state.json')
 state = File.exist?(state_path) ? JSON.parse(File.read(state_path)) : { 'done' => [] }
-unless state['examples']
-  entries = Authoring::ExamplePolicy.entry_count
-  state['examples'] = options[:examples] || Authoring::ExamplePolicy.count(entries)
+unless state['examples'] || state['entries']
+  if options[:examples]
+    state['examples'] = options[:examples]
+  else
+    state['entries'] = Authoring::ExamplePolicy.entry_count
+  end
   File.write(state_path, JSON.pretty_generate(state))
-  puts "examples per word: #{state['examples']} (#{entries} entries)"
 end
 if options[:examples] && options[:examples] != state['examples']
-  abort "This cycle started with #{state['examples']} example(s) per word; rerun it without --examples."
+  abort "This cycle started with #{state['examples'] || 'automatic'} example(s) per word; rerun it without --examples."
 end
-examples = state['examples']
-renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date], examples:,
-                                     author_id: options[:provider])
+batches = sources.each_slice(options[:batch_size]).to_a
+# Example sentences per word, one count per batch.
+examples = if state['examples']
+             batches.map { state['examples'] }
+           else
+             Authoring::ExamplePolicy.per_batch(state['entries'], words: sources.size, batch_size: options[:batch_size])
+           end
+puts "examples per word: #{examples.tally.map { |count, n| "#{count} in #{n} batch(es)" }.join(', ')}"
+renderers = examples.uniq.to_h do |count|
+  [count, BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date],
+                                   examples: count, author_id: options[:provider])]
+end
+renderer_for = ->(batch) { renderers.fetch(examples.fetch(batch - 1)) }
 
 # --- model -----------------------------------------------------------------
 call_log = Hash.new(0)
@@ -207,8 +220,6 @@ log_attempts = lambda do |batch, attempts|
 end
 
 # --- batches ---------------------------------------------------------------
-batches = sources.each_slice(options[:batch_size]).to_a
-
 # Authors one batch (in a worker thread) and saves its payload, usage and
 # reading flags as soon as it is done, so a later stop loses no finished call.
 # Returns the words still failing.
@@ -218,7 +229,7 @@ author_batch = lambda do |batch, rows|
   wanted = rows.each_with_index.to_h { |row, i| [(i + 1).to_s, row] }.reject { |n, _| payload.key?(n) }
   next {} if wanted.empty?
 
-  author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer:, max_retries: options[:max_retries], analyzer:)
+  author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer: renderer_for.(batch), max_retries: options[:max_retries], analyzer:)
   outcome = CHECKS.synchronize { author.author(wanted) }
   CHECKS.synchronize do
     log_attempts.(batch, outcome.attempts)
@@ -253,7 +264,7 @@ Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do
 
   payload = JSON.parse(File.read(File.join(work, format('batch-%02d.json', batch)), encoding: 'UTF-8'))
   paths = CHECKS.synchronize do
-    rows.each_with_index.map { |row, i| renderer.render_item(row:, data: payload.fetch((i + 1).to_s)) }
+    rows.each_with_index.map { |row, i| renderer_for.(batch).render_item(row:, data: payload.fetch((i + 1).to_s)) }
   end
   run!(*jb_command, 'check', '--yanagi', '--emacs', *paths)
   run!(*jb_command, 'commit', *paths) if options[:commit]
@@ -280,7 +291,7 @@ ledgers = Authoring::SetNames.ledger_paths(options[:date], sets)
 names = (first...(first + sets)).map { |n| Authoring::SetNames.ordinal(n) }.join(',')
 run!(*jb_command, 'checkpoint', '--sources', sources_path, '--baseline', baseline_path,
      *ledgers.flat_map { |l| ['--ledger', l] }, '--set-names', names, '--date', options[:date],
-     '--batch-size', options[:batch_size].to_s, '--examples-per-word', examples.to_s)
+     '--batch-size', options[:batch_size].to_s, '--examples-per-word', (examples.uniq.one? ? examples.first : examples.join(',')).to_s)
 run!('git', 'add', 'PROGRESS.md', *ledgers)
 run!('git', 'commit', '-q', '-m', "docs: record sets #{range} vocabulary selection and commit ledgers")
 run!(RbConfig.ruby, 'scripts/import_kanjium_accents.rb', '--accents', data.('sources/kanjium/accents.txt'))
