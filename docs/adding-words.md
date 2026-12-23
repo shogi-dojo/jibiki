@@ -11,11 +11,12 @@ yourself**; run the script and review what it reports.
 
 ## Before you start
 
-- The git-ignored data (`sources/`, `tmp/jmdict_cache.sqlite`,
-  `tmp/warodai_cache.sqlite`) lives in the main checkout. In a worktree, pass
-  `--data-root <main checkout>`. After a JMdict update, or when a selector says
-  the cache is out of date, rebuild it there with
-  `bundle exec ruby scripts/build_jmdict_cache.rb`.
+- `bundle exec ruby scripts/setup_sources.rb` fetches the git-ignored data
+  (`sources/`) and builds `tmp/jmdict_cache.sqlite` and
+  `tmp/warodai_cache.sqlite`; rerun it after a JMdict update, or when a selector
+  says the cache is out of date. In a worktree, pass `--data-root <main checkout>`
+  instead.
+- On a cloud machine, read [In the cloud](#in-the-cloud) first.
 - The default model is Gemini 4 Hydrogen (high) through the Antigravity ACP
   server (`~/.local/share/agy-acp-server/agy_acp_server.par` or
   `AGY_ACP_SERVER`). The server has its own Google sign-in, separate from the
@@ -98,6 +99,75 @@ find one while working, fix it in the same PR.
    (`JMdict` instead of `BCCWJ` for a `--source jmdict` cycle).
    Say in a few lines what the cycle took (time, retries, readings fixed),
    from `tmp/<tag>/usage.tsv`.
+
+## In the cloud
+
+A clean Linux clone needs Ruby (`.ruby-version`), 3 GB of disk and:
+
+```sh
+export LANG=C.UTF-8 BUNDLE_FROZEN=true BUNDLE_BUILD__SQLITE3=--enable-system-libraries
+apt-get install -y curl build-essential libsqlite3-dev pkg-config mecab mecab-ipadic-utf8 emacs-nox
+bundle install
+bundle exec ruby scripts/setup_sources.rb   # about 5 minutes on 8 cores
+```
+
+Run every script here with `bundle exec`: the `yanagi` gem comes from Git.
+With Emacs 30, `rake test` fails only `test_matches_emacs_org_lint_on_every_mutant`:
+its Org is older than the one `jb lint` follows.
+
+It downloads from `github.com`, `codeload.github.com`,
+`raw.githubusercontent.com`, GitHub's release-asset host and `rubygems.org`.
+Never commit or publish `sources/` or `tmp/`: they hold Warodai text
+(CC BY-NC-ND).
+
+**Take one rank range** and work only on it. Your task names it; do not use
+`--next`, which gives every agent the same words. Branch
+`feat/jmdict-<from>-<to>` from `main`, then follow [The cycle](#the-cycle) with
+this command:
+
+```sh
+bundle exec ruby scripts/author_cycle.rb --ranks <from>-<to> --provider claude --offline
+```
+
+**Without a model login**, `--offline` calls no model. It writes the prompts to
+`tmp/jmdict-<from>-<to>/`, lists them and exits with status 3:
+
+1. Answer each `reply-NN-K.prompt.txt` as its text says, and save only the
+   answer as `reply-NN-K.txt`. This is the one place where you write content
+   yourself.
+2. Rerun the same command. Words that fail the checks come back as a new prompt
+   with their errors. Repeat until it stops listing prompts.
+
+`--provider` names who wrote the replies.
+
+**With a login**, drop `--offline` and add `--model`. The adapters come from npm
+(see the README). The variables below are read from the environment; never put
+their values in a file or a command:
+
+- Claude, `--provider claude --model sonnet`: `AUTHOR_CLAUDE_CODE_OAUTH_TOKEN`
+  (from `claude setup-token`) or `AUTHOR_ANTHROPIC_API_KEY`. The prefix is
+  needed: the script hides the session's own `CLAUDE*` and `ANTHROPIC*`
+  variables from the adapter.
+- Codex, `--provider codex --model gpt-6.2-sol`: a signed-in `CODEX_HOME`.
+
+A range cycle records itself only in its ledgers,
+`docs/n10k-next100-jmdict-<from>-<to>-NN.tsv`. It takes no set numbers and leaves
+PROGRESS.md alone, so parallel branches do not conflict. Title the PR
+`feat: add JMdict vocabulary entries (ranks <from>-<to>)`.
+
+### Handing out ranges
+
+```sh
+bundle exec ruby scripts/plan_ranges.rb --count 4 --words 500
+```
+
+prints ranges that do not overlap, 500 words without an entry each, commonest
+first. It does not know which ranges are already out: while any range, or a PR
+with words, is unmerged, pass `--after <last rank handed out>`. Give each range to
+one agent, and run no `--source jmdict --next` cycle meanwhile. Only `jmdict` can
+be split: `common` and `narrow` renumber their words after every cycle. Ranks hold
+for one set of caches: rerun `scripts/setup_sources.rb` before planning, and plan
+again after a cache changes.
 
 ## Choosing the source
 

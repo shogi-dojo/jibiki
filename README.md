@@ -20,7 +20,8 @@ used under CC BY-SA 4.0. Tokyo pitch accents come from
 - Emacs for the `org-lint` task
 - optionally [Spinel](https://github.com/matz/spinel), to compile the `jb` loop
   CLI into a native binary (see `tools/jb/DEVELOPING.md`)
-- ignored local sources described in `sources/README.md`:
+- ignored local sources (`ruby scripts/setup_sources.rb` fetches JMdict, Warodai
+  and Kanjium):
   - `sources/jmdict/JMdict.xml.gz`
   - `sources/warodai/`
   - `sources/jlpt-n5/wiktionary-n5.tsv`
@@ -255,6 +256,7 @@ ledgers and PROGRESS.md, and the Kanjium accents.
 ```sh
 ruby scripts/author_cycle.rb --tag n10k-500ab --next 500   # or --min-rank N --limit N
 ruby scripts/author_cycle.rb --tag n10k-500ac --source jmdict --next 500
+ruby scripts/author_cycle.rb --ranks 41001-41730           # one of several parallel cycles
 ```
 
 Each batch is checked in memory before anything is written, with the same
@@ -272,7 +274,8 @@ row per model call: time, tokens, cost). `--no-commit` renders into
 `tmp/<tag>/entries` and only checks; `--replay` reruns from the saved replies
 and calls the model only for a reply that is missing, so replies written
 elsewhere (say, by hand in the Antigravity app) can be dropped in as
-`reply-NN-1.txt`.
+`reply-NN-1.txt`. `--offline` never calls the model: it writes the prompts still
+unanswered and stops.
 
 The model is called through ACP (`lib/acp_client.rb`) with the agent's own
 system prompt and tools turned off where the agent allows it. The default is
