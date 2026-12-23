@@ -39,10 +39,6 @@ module Authoring
     # selection starts (the selector skips words that already have entries).
     def last_bccwj_rank(root = '.') = last_rank('BCCWJ', root)
 
-    # The highest rank of BccwjBatch::JmdictSelector's order in the ledgers.
-    # Its common-word selection ('JMdict Common') numbers its own rows.
-    def last_jmdict_rank(root = '.') = last_rank('JMdict Priority', root)
-
     # The highest source_order among ledger rows whose source names source.
     def last_rank(source_name, root = '.')
       Dir.glob(File.join(root, LEDGER_GLOB)).filter_map do |path|

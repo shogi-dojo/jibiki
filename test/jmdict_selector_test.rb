@@ -9,6 +9,7 @@ require 'sqlite3'
 require 'tmpdir'
 require 'zlib'
 require_relative '../lib/dictionary_sources/jmdict'
+require_relative '../lib/jmdict_cache'
 require_relative '../lib/jmdict_selector'
 
 class JmdictSelectorTest < Minitest::Test
@@ -174,6 +175,36 @@ class JmdictSelectorTest < Minitest::Test
     end
   end
 
+  def test_a_word_with_latin_letters_may_have_digits
+    Dir.mktmpdir do |dir|
+      entries_dir, jmdict_db, warodai_db = build_fixture(dir)
+      jmdict_db.execute('INSERT INTO entries VALUES (?, ?, ?, ?, ?)',
+                        [1_000_020, 'Ｅ２Ｅ', 'イーツーイー', '', JSON.generate(entry(written: 'Ｅ２Ｅ', reading: 'イーツーイー'))])
+      words = Selector.new(jmdict_db:, warodai_db:, entries_dir:).select(source_url: 'x', source_sha256: 'y').map { |r| r['written'] }
+
+      assert_includes words, 'Ｅ２Ｅ'
+      refute_includes words, '４０'
+    ensure
+      jmdict_db&.close
+      warodai_db&.close
+    end
+  end
+
+  def test_cli_refuses_an_old_cache
+    Dir.mktmpdir do |dir|
+      entries_dir, jmdict_db, warodai_db = build_fixture(dir)
+      jmdict_db.execute("DELETE FROM meta WHERE key = 'format'")
+      [jmdict_db, warodai_db].each(&:close)
+      _out, stderr, status = Open3.capture3(
+        RbConfig.ruby, SELECT_SCRIPT, '--jmdict-cache', File.join(dir, 'jmdict.sqlite'),
+        '--warodai-cache', File.join(dir, 'warodai.sqlite'), '--entries-dir', entries_dir, '--output', File.join(dir, 'out.json')
+      )
+
+      refute status.success?
+      assert_includes stderr, 'scripts/build_jmdict_cache.rb'
+    end
+  end
+
   def test_cli_writes_candidate_rows
     Dir.mktmpdir do |dir|
       entries_dir, jmdict_db, warodai_db = build_fixture(dir)
@@ -219,7 +250,7 @@ class JmdictSelectorTest < Minitest::Test
 
     jmdict_db = SQLite3::Database.new(File.join(dir, 'jmdict.sqlite'))
     jmdict_db.execute('CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)')
-    jmdict_db.execute("INSERT INTO meta VALUES ('sha256', 'sha-of-archive')")
+    jmdict_db.execute("INSERT INTO meta VALUES ('sha256', 'sha-of-archive'), ('format', '#{JmdictCache::FORMAT}')")
     jmdict_db.execute('CREATE TABLE entries (id INTEGER PRIMARY KEY, written TEXT, reading TEXT, romaji TEXT, entry_json TEXT)')
     warodai_db = SQLite3::Database.new(File.join(dir, 'warodai.sqlite'))
     warodai_db.execute('CREATE TABLE cards (card_id TEXT PRIMARY KEY, polivanov TEXT, kana_raw TEXT, written_raw TEXT, body TEXT)')

@@ -28,9 +28,9 @@ module BccwjBatch
   # an English sense and lemmas BccwjBatch.clean_lemma? rejects.
   #
   # Ranks are computed over the whole cache, added entries included, so a
-  # word's rank does not move as the dictionary grows; the ledgers' highest
-  # JMdict rank is where the next cycle resumes. A new JMdict release can shift
-  # ranks: rerun once from --min-rank 1 then (added entries are skipped).
+  # word's rank does not move as the dictionary grows. Every cycle starts from
+  # rank 1 and skips the words that have entries: a homophone left out of the
+  # last selection, or a word a new JMdict release adds, comes up by itself.
   #
   # That is the :priority pool; of tier 5 it takes only words with a Warodai
   # card and those NarrowTerm does not count (お結び has only the tag food). Two
@@ -39,8 +39,8 @@ module BccwjBatch
   #   :common   every entry with a priority tag that entries/ still lacks,
   #             commonest first, whatever kind of word it is. It closes the gaps
   #             this order and the BCCWJ selector leave (十二, Ｔシャツ, 十四日,
-  #             ベートーヴェン). It reads jmdict, the archive, because the cache
-  #             leaves out Latin-letter words.
+  #             ベートーヴェン). It reads jmdict, the archive, so nothing the
+  #             cache leaves out is missed.
   #   :narrow   NarrowTerm words, for short entries: the rest of tier 5, then the
   #             names (6) and archaic-only words (7) the priority pool skips.
   class JmdictSelector
@@ -51,6 +51,7 @@ module BccwjBatch
     # or not words at all; BccwjBatch::Selector skips 数詞 the same way.
     SKIP_HEAD_POS = %w[num unc].freeze
     DIGITS = /[0-9０-９]/
+    LATIN = /[A-Za-zＡ-Ｚａ-ｚ]/ # Ｅ２Ｅ is a word, ４０ is not
     TIERS = { 1 => 'priority', 2 => 'priority2', 3 => 'warodai', 4 => 'other', 5 => 'marginal',
               6 => 'name', 7 => 'archaic' }.freeze
     NO_BAND = 99
@@ -151,7 +152,7 @@ module BccwjBatch
     def rank_all
       keyed = []
       @jmdict_db.execute('SELECT id, written, reading, entry_json FROM entries') do |id, written, reading, json|
-        next unless BccwjBatch.clean_lemma?(written, reading) && !written.match?(DIGITS)
+        next unless BccwjBatch.clean_lemma?(written, reading) && (!written.match?(DIGITS) || written.match?(LATIN))
 
         entry = JSON.parse(json)
         tier = self.class.tier(entry, has_warodai: warodai?(written, reading, entry))

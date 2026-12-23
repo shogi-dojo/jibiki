@@ -11,8 +11,8 @@
 # --next N selects N words from the highest BCCWJ rank the ledgers record on;
 # --min-rank/--limit pick the range by hand. --source jmdict selects from the
 # whole of JMdict in learner priority order instead (scripts/select_jmdict.rb),
-# for when the BCCWJ pool runs out; --next then continues from the highest
-# JMdict rank in the ledgers. --source common selects the words with a JMdict
+# for when the BCCWJ pool runs out; --next then takes the first N without an
+# entry. --source common selects the words with a JMdict
 # priority tag that entries/ still lacks; it always starts from the commonest.
 # --source narrow selects narrow terms and names and writes them as short
 # entries, without an example.
@@ -99,13 +99,11 @@ end
 
 Dir.chdir(ROOT)
 if options[:next]
-  # BCCWJ ranks tie (one rank, several lemmas), so that resume is inclusive;
-  # JMdict ranks are unique. Selectors skip words that already have entries.
+  # BCCWJ ranks tie (one rank, several lemmas), so that resume is inclusive.
+  # Selectors skip words that already have entries.
   options[:min_rank] ||=
     case options[:source]
-    when 'common', 'narrow' then 1
-    when 'jmdict'
-      Authoring::SetNames.last_jmdict_rank.to_i + 1
+    when 'common', 'narrow', 'jmdict' then 1
     else
       Authoring::SetNames.last_bccwj_rank || abort('No BCCWJ ledger found; use --min-rank.')
     end
