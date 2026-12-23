@@ -108,7 +108,7 @@ A clean Linux clone needs Ruby (`.ruby-version`), 3 GB of disk and:
 export LANG=C.UTF-8 BUNDLE_FROZEN=true BUNDLE_BUILD__SQLITE3=--enable-system-libraries
 apt-get install -y curl build-essential libsqlite3-dev pkg-config mecab mecab-ipadic-utf8 emacs-nox
 bundle install
-bundle exec ruby scripts/setup_sources.rb   # about 5 minutes on 8 cores
+bundle exec ruby scripts/setup_sources.rb   # 5 to 10 minutes on 8 cores
 ```
 
 Run every script here with `bundle exec`: the `yanagi` gem comes from Git.
@@ -138,9 +138,12 @@ bundle exec ruby scripts/author_cycle.rb --ranks <from>-<to> --provider claude -
 2. Rerun the same command. Words that fail the checks come back as a new prompt
    with their errors. Repeat until it stops listing prompts.
 
-`--provider` names who wrote the replies.
+`--provider` names who wrote the replies. `scripts/review_senses.rb --offline
+tmp/<tag>` works the same way with `senses-NN.prompt.txt`: judge each sentence by
+that file alone, better in a subagent that did not write it.
 
-**With a login**, drop `--offline` and add `--model`. The adapters come from npm
+**With a login**, drop `--offline` and add `--model`; give `review_senses.rb` the
+same `--provider` and `--model`. The adapters come from npm
 (see the README). The variables below are read from the environment; never put
 their values in a file or a command:
 
