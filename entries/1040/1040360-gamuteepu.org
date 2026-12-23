@@ -1,0 +1,122 @@
+#+TITLE: ガムテープ
+#+JMDICT_ID: 1040360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガムテープ
+#+ROMAJI: gamuteepu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1040360-001
+:PROPERTIES:
+:TEXT: ガムテープ
+:NO_KANJI: false
+:END:
+** Reading rd-1040360-002
+:PROPERTIES:
+:TEXT: ガム・テープ
+:NO_KANJI: false
+:END:
+
+* Sense s-1040360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c5ad17281b25e801846cd13a54b2823e96d1b6292673db6b629662b2112e7c0b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1040360-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: gum tape
+** English glosses
+- packing tape
+** Ukrainian glosses
+*** uk-s-1040360-001-001
+:PROPERTIES:
+:END:
+- text :: пакувальна стрічка; скотч для коробок
+** Learner notes
+*** note-s-1040360-001-001
+:PROPERTIES:
+:END:
+- UK :: Широка паперова чи тканинна клейка стрічка; слово утворене в Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1040360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 段ボールをガムテープで閉じた。
+- READING :: だんぼーるをがむてーぷでとじた。
+- UK :: Я заклеїв картонну коробку пакувальною стрічкою.
+- FOCUS :: ガムテープ
+
+* Sense s-1040360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52add7e93cb65c73cdec7bd87a3355b1178a4fd51868837efb9899160273523f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040360-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verpakkingsplakband
+** Ukrainian glosses
+
+* Sense s-1040360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e867463bddccacc04a93cd0700dadb3153ff1f4181751d83853c37b08bc14dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040360-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klebeband
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1040360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1040360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ガムテープ

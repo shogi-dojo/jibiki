@@ -1,0 +1,150 @@
+#+TITLE: カリフ
+#+JMDICT_ID: 1038810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カリフ
+#+ROMAJI: karifu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1038810-001
+:PROPERTIES:
+:TEXT: カリフ
+:NO_KANJI: false
+:END:
+** Reading rd-1038810-002
+:PROPERTIES:
+:TEXT: ハリファ
+:NO_KANJI: false
+:END:
+
+* Sense s-1038810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9c856f99e67ee6911962132a399dca213544b7d37640636c1058f7c493c6b586
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- caliph
+- chief civil and religious Muslim ruler (prior to 1924)
+** Ukrainian glosses
+*** uk-s-1038810-001-001
+:PROPERTIES:
+:END:
+- text :: халіф
+** Learner notes
+*** note-s-1038810-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний титул правителя мусульманської громади, що поєднував світську й духовну владу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1038810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カリフはイスラム世界を治めていた。
+- READING :: かりふはいすらむせかいをおさめていた。
+- UK :: Халіф правив ісламським світом.
+- FOCUS :: カリフ
+
+* Sense s-1038810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8dd78cd6b60f8680191f0e7a388f7e8e4cfb96de9428d020b6b4252ffe1d3e34
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038810-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kalief
+** Ukrainian glosses
+
+* Sense s-1038810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1b4eefdfe26a7b79e64d4a3946858c34a83b398b52acddd1a2378ab98a734781
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038810-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kalif (Titel von Mohammeds Nachfolgern in der Herrschaft über die muslim. Gemeinschaft)
+** Ukrainian glosses
+
+* Sense s-1038810-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4818e096f9c4a8f76bb900005c34bfcd910952788769cd94715a161de49dd104
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038810-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: califa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1038810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1038810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カリフ
+** Accent accent-rd-1038810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1038810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ハリファ

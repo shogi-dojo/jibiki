@@ -1,0 +1,111 @@
+#+TITLE: ギブアンドテイク
+#+JMDICT_ID: 1042970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ギブアンドテイク
+#+ROMAJI: gibuandoteiku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1042970-001
+:PROPERTIES:
+:TEXT: ギブアンドテイク
+:NO_KANJI: false
+:END:
+** Reading rd-1042970-002
+:PROPERTIES:
+:TEXT: ギブ・アンド・テイク
+:NO_KANJI: false
+:END:
+** Reading rd-1042970-003
+:PROPERTIES:
+:TEXT: ギブアンドテーク
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1042970-004
+:PROPERTIES:
+:TEXT: ギブ・アンド・テーク
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1042970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4d00c36f8d2ede34dcf29b2e5bfe2f257ef76717fa865ea15e147237594c02e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- give-and-take
+- give and take
+** Ukrainian glosses
+*** uk-s-1042970-001-001
+:PROPERTIES:
+:END:
+- text :: взаємні поступки; ти мені — я тобі
+** Learner notes
+*** note-s-1042970-001-001
+:PROPERTIES:
+:END:
+- UK :: Про стосунки чи угоду, де кожна сторона щось дає й отримує.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1042970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 人間関係はギブアンドテイクが大切だ。
+- READING :: にんげんかんけいはぎぶあんどていくがたいせつだ。
+- UK :: У стосунках між людьми важливо і давати, і брати.
+- FOCUS :: ギブアンドテイク
+
+* Sense s-1042970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b9335d036eada1a087432d3d4facbf333f445e8a174a5dfa982352a63f76e8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1042970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geben und Nehmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1042970-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1042970-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ギブアンドテーク

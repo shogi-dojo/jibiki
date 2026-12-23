@@ -1,0 +1,125 @@
+#+TITLE: クワス
+#+JMDICT_ID: 1046030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クワス
+#+ROMAJI: kuwasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1046030-001
+:PROPERTIES:
+:TEXT: クワス
+:NO_KANJI: false
+:END:
+
+* Sense s-1046030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f79ef26d3bc6b9bbb8d5b7c45df4ee6eeb393b490b9173c77973f3c68a521512
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1046030-001-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: full
+:WASEI: false
+:END:
+- text :: kvas
+** English glosses
+- kvass
+*** en-s-1046030-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fermented beverage made from rye bread
+** Ukrainian glosses
+*** uk-s-1046030-001-001
+:PROPERTIES:
+:END:
+- text :: квас
+** Learner notes
+*** note-s-1046030-001-001
+:PROPERTIES:
+:END:
+- UK :: Кислуватий напій з житнього хліба, поширений у Східній Європі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1046030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ロシアの店でクワスを買ってみた。
+- READING :: ろしあのみせでくわすをかってみた。
+- UK :: Я купив на пробу квас у крамниці з російськими товарами.
+- FOCUS :: クワス
+
+* Sense s-1046030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7293f47ad245d92b08fef9523656bffbf9e5f4afb0f2202de9ffd76c0af1deb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1046030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kwass (alkoholisches Getränk)
+** Ukrainian glosses
+
+* Sense s-1046030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ac60a9ce8feac1f2782065b4a0e4c9b5d4d31bd0802ba96a8ad1f102c0a9a221
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1046030-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((русск.) квас) квас
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1046030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1046030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クワス

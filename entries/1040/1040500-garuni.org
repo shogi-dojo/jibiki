@@ -1,0 +1,116 @@
+#+TITLE: ガルニ
+#+JMDICT_ID: 1040500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガルニ
+#+ROMAJI: garuni
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1040500-001
+:PROPERTIES:
+:TEXT: ガルニ
+:NO_KANJI: false
+:END:
+** Reading rd-1040500-002
+:PROPERTIES:
+:TEXT: ガロニ
+:NO_KANJI: false
+:END:
+
+* Sense s-1040500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7cc06b841942426da05c389ffa520001431d6cb3dcb1cb3c73e1af528fc57658
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- ガルニチュール
+*** Language sources
+**** Language source ls-s-1040500-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- garniture
+** Ukrainian glosses
+*** uk-s-1040500-001-001
+:PROPERTIES:
+:END:
+- text :: гарнір
+** Learner notes
+*** note-s-1040500-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від ガルニチュール у ресторанній мові: овочі чи інше до основної страви.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1040500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 肉料理のガルニにじゃがいもが添えてあった。
+- READING :: にくりょうりのがるににじゃがいもがそえてあった。
+- UK :: До м'ясної страви на гарнір подали картоплю.
+- FOCUS :: ガルニ
+
+* Sense s-1040500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8a3774b87ff8baa05241ca25c02cce3fc492fdad100ef09f5bdb1bae9f034abe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Garnierung
+*** en-s-1040500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Belag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1040500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1040500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ガルニ

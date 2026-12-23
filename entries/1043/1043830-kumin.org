@@ -1,0 +1,99 @@
+#+TITLE: クミン
+#+JMDICT_ID: 1043830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クミン
+#+ROMAJI: kumin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1043830-001
+:PROPERTIES:
+:TEXT: クミン
+:NO_KANJI: false
+:END:
+
+* Sense s-1043830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 58387df1ffb19bdbddf1b591aafc66fc55e1c06c93d782aa3489a229bf3b97c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cumin
+** Ukrainian glosses
+*** uk-s-1043830-001-001
+:PROPERTIES:
+:END:
+- text :: кумин; зіра
+** Learner notes
+*** note-s-1043830-001-001
+:PROPERTIES:
+:END:
+- UK :: Прянощі з характерним запахом, обов'язкові в каррі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1043830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カレーにクミンを入れると香りがよくなる。
+- READING :: かれーにくみんをいれるとかおりがよくなる。
+- UK :: Якщо додати в каррі зіру, аромат стає кращим.
+- FOCUS :: クミン
+
+* Sense s-1043830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52b3d289d7954a6b2058fcae3bac51bd0e23d2ce46db1851fe94dae50009a9b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1043830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreuzkümmel
+*** en-s-1043830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cuminum cyminum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1043830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1043830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クミン

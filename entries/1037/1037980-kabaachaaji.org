@@ -1,0 +1,122 @@
+#+TITLE: カバーチャージ
+#+JMDICT_ID: 1037980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カバーチャージ
+#+ROMAJI: kabaachaaji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1037980-001
+:PROPERTIES:
+:TEXT: カバーチャージ
+:NO_KANJI: false
+:END:
+** Reading rd-1037980-002
+:PROPERTIES:
+:TEXT: カバー・チャージ
+:NO_KANJI: false
+:END:
+
+* Sense s-1037980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 745d61d2635bbc95001fc52527d071548239307fa8d4de75ab6fa2f5f4dd5844
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cover charge
+** Ukrainian glosses
+*** uk-s-1037980-001-001
+:PROPERTIES:
+:END:
+- text :: плата за вхід; плата за обслуговування
+** Learner notes
+*** note-s-1037980-001-001
+:PROPERTIES:
+:END:
+- UK :: Фіксована плата в барі чи ресторані на додачу до напоїв і страв; японською також 席料.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1037980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店はカバーチャージが五百円かかる。
+- READING :: このみせはかばーちゃーじがごひゃくえんかかる。
+- UK :: У цьому закладі беруть п'ятсот єн плати за вхід.
+- FOCUS :: カバーチャージ
+
+* Sense s-1037980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a1818502700607eb8411e044e9a5873b7ce9a29bec9af398211bae5cf322f87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1037980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedeck
+*** en-s-1037980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedeckgebühr
+** Ukrainian glosses
+
+* Sense s-1037980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9cfd34c4dc042d3cf33746f5f8123351cb0dd4effbbdedf26e49b91943f7e1ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1037980-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kuvertavgift
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1037980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1037980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カバーチャージ

@@ -1,0 +1,104 @@
+#+TITLE: クリスチャンネーム
+#+JMDICT_ID: 1044820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クリスチャンネーム
+#+ROMAJI: kurisuchanneemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1044820-001
+:PROPERTIES:
+:TEXT: クリスチャンネーム
+:NO_KANJI: false
+:END:
+** Reading rd-1044820-002
+:PROPERTIES:
+:TEXT: クリスチャン・ネーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1044820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f9b5c2187ee02c1bb145c97542448d00d64e7fa9c9ba7f33e2e1dde0fa67b7c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Christian name
+** Ukrainian glosses
+*** uk-s-1044820-001-001
+:PROPERTIES:
+:END:
+- text :: ім'я, дане при хрещенні
+** Learner notes
+*** note-s-1044820-001-001
+:PROPERTIES:
+:END:
+- UK :: Хресне ім'я християнина, яке японці-християни часто мають на додачу до звичайного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1044820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女のクリスチャンネームはマリアだ。
+- READING :: かのじょのくりすちゃんねーむはまりあだ。
+- UK :: Її хресне ім'я — Марія.
+- FOCUS :: クリスチャンネーム
+
+* Sense s-1044820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5e1d9984bfb63a3e75ce15d1e82b87895eac70a7277f2247e7cefbab58ce2868
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1044820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorname
+*** en-s-1044820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Taufname
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1044820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1044820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クリスチャンネーム
