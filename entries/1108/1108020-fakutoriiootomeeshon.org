@@ -1,0 +1,112 @@
+#+TITLE: ファクトリーオートメーション
+#+JMDICT_ID: 1108020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ファクトリーオートメーション
+#+ROMAJI: fakutoriiootomeeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1108020-001
+:PROPERTIES:
+:TEXT: ファクトリーオートメーション
+:NO_KANJI: false
+:END:
+** Reading rd-1108020-002
+:PROPERTIES:
+:TEXT: ファクトリー・オートメーション
+:NO_KANJI: false
+:END:
+** Reading rd-1108020-003
+:PROPERTIES:
+:TEXT: ファクトリオートメーション
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1108020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 59d149328426bce05fddeb4691dc242f439c773def105bbdbd8ec12646314915
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- factory automation
+- FA
+** Ukrainian glosses
+*** uk-s-1108020-001-001
+:PROPERTIES:
+:END:
+- text :: автоматизація виробництва
+** Learner notes
+*** note-s-1108020-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочено FA; роботи та комп'ютерне керування на заводі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1108020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ファクトリーオートメーションで生産のスピードが上がった。
+- READING :: ふぁくとりーおーとめーしょんでせいさんのすぴーどがあがった。
+- UK :: Завдяки автоматизації виробництва швидкість випуску зросла.
+- FOCUS :: ファクトリーオートメーション
+
+* Sense s-1108020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 06465e498c76448ed2d452aeae67a9985616dd4c858cde77754c72573a64759d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1108020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fabrik-Automation
+*** en-s-1108020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fabrikautomatisierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1108020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1108020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ファクトリーオートメーション

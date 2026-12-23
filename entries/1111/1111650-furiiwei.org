@@ -1,0 +1,123 @@
+#+TITLE: フリーウェイ
+#+JMDICT_ID: 1111650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フリーウェイ
+#+ROMAJI: furiiwei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1111650-001
+:PROPERTIES:
+:TEXT: フリーウェイ
+:NO_KANJI: false
+:END:
+** Reading rd-1111650-002
+:PROPERTIES:
+:TEXT: フリーウェー
+:NO_KANJI: false
+:END:
+** Reading rd-1111650-003
+:PROPERTIES:
+:TEXT: フリーウエー
+:NO_KANJI: false
+:END:
+
+* Sense s-1111650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 394a1b831cada9e484b1bd44f0e5b4526bfcd6bba99feb8a7d6ce5106aa72fcc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 高速道路・こうそくどうろ
+** English glosses
+- freeway
+- expressway
+- motorway
+** Ukrainian glosses
+*** uk-s-1111650-001-001
+:PROPERTIES:
+:END:
+- text :: автострада; швидкісна дорога
+** Learner notes
+*** note-s-1111650-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно про американські дороги; японська — 高速道路.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1111650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ロサンゼルスではフリーウェイがいつも混んでいる。
+- READING :: ろさんぜるすではふりーうぇいがいつもこんでいる。
+- UK :: У Лос-Анджелесі автостради завжди забиті.
+- FOCUS :: フリーウェイ
+
+* Sense s-1111650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 06091cc96ced5e317e57e3e4f0b57c1fbc0a35f83d62a405897ca9019339bac3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Autobahn
+** Ukrainian glosses
+
+* Sense s-1111650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a94d760b57b0881a981b528a31f0878cb733f3611d6838b72027bc2339bc0d8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1111650-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: autópálya
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1111650-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1111650-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フリーウエー

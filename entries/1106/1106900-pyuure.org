@@ -1,0 +1,165 @@
+#+TITLE: ピューレ
+#+JMDICT_ID: 1106900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピューレ
+#+ROMAJI: pyuure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1106900-001
+:PROPERTIES:
+:TEXT: ピューレ
+:NO_KANJI: false
+:END:
+** Reading rd-1106900-002
+:PROPERTIES:
+:TEXT: ピュレ
+:NO_KANJI: false
+:END:
+
+* Sense s-1106900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9180b1be443ba3080f7cb4d84f4bdf3a7f65af08997fe2f4f08ca2091f65bf03
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1106900-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: purée
+** English glosses
+- puree
+** Ukrainian glosses
+*** uk-s-1106900-001-001
+:PROPERTIES:
+:END:
+- text :: пюре
+** Learner notes
+*** note-s-1106900-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно рідке пюре з овочів чи фруктів для соусів і супів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1106900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トマトのピューレでソースを作った。
+- READING :: とまとのぴゅーれでそーすをつくった。
+- UK :: Я зробив соус із томатного пюре.
+- FOCUS :: ピューレ
+
+* Sense s-1106900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 29f13b86bdc0fc2f0121422e07931adedc6cdaa6b02367511e20f1ef662953d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106900-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} puree
+*** en-s-1106900-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: moes
+** Ukrainian glosses
+
+* Sense s-1106900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2cca0d5d6b98fff8e218f2f7203730899f4805a4ad0375e27e29c52305f9af27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106900-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Püree
+** Ukrainian glosses
+
+* Sense s-1106900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 96fe44da8a5868fc88418db9a6bcf1cf695b17198c7abdc98aa9cf8fdf26be3f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106900-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: püré
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1106900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1106900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピューレ
+** Accent accent-rd-1106900-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1106900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピュレ

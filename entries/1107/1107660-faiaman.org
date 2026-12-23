@@ -1,0 +1,210 @@
+#+TITLE: ファイアマン
+#+JMDICT_ID: 1107660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ファイアマン
+#+ROMAJI: faiaman
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1107660-001
+:PROPERTIES:
+:TEXT: ファイアマン
+:NO_KANJI: false
+:END:
+** Reading rd-1107660-002
+:PROPERTIES:
+:TEXT: ファイアーマン
+:NO_KANJI: false
+:END:
+** Reading rd-1107660-003
+:PROPERTIES:
+:TEXT: ファイヤーマン
+:NO_KANJI: false
+:END:
+** Reading rd-1107660-004
+:PROPERTIES:
+:TEXT: ファイヤマン
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1107660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 162885598df07396d1e1cff9db8c12e5b729d60f22d1afbdb67007f8f33d4351
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 消防士
+** English glosses
+- fireman
+** Ukrainian glosses
+*** uk-s-1107660-001-001
+:PROPERTIES:
+:END:
+- text :: пожежник
+** Learner notes
+*** note-s-1107660-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайно 消防士.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1107660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ファイアマンが燃える家から子どもを助け出した。
+- READING :: ふぁいあまんがもえるいえからこどもをたすけだした。
+- UK :: Пожежник виніс дитину з палаючого будинку.
+- FOCUS :: ファイアマン
+
+* Sense s-1107660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f21ee55fe47ba22fd270705c80122bf9dbc1470a5cd8bee6cd283a6d85044eb6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- baseb
+*** Cross-references
+- 火消し役・3
+** English glosses
+- relief pitcher
+- fireman
+** Ukrainian glosses
+*** uk-s-1107660-002-001
+:PROPERTIES:
+:END:
+- text :: рятівник (пітчер на заміну)
+** Learner notes
+*** note-s-1107660-002-001
+:PROPERTIES:
+:END:
+- UK :: У бейсболі — пітчер, якого випускають, щоб «загасити» небезпечну ситуацію.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1107660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 81d28a73c603f23a5b6a5ad947ed94fdfc62ecab311d6d4cfe923e5aa83c825a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107660-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuerwehrmann
+** Ukrainian glosses
+
+* Sense s-1107660-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 694f77890832bacca3b560938ff51f154c24174951b9a43ea56b6b531ca032c0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107660-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heizer
+** Ukrainian glosses
+
+* Sense s-1107660-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bd51967efd4d01054e6fed3694dbe4383cc5f9769e3ce547efff6c96c747cce6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107660-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Relief-Pitcher
+** Ukrainian glosses
+
+* Sense s-1107660-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: bef2abb15195fbe34dd5f3df3c1471601f4d792cfb5d6adc34d5ef539122f622
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107660-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tűzoltó
+** Ukrainian glosses
+
+* Sense s-1107660-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 082016771347db465d0eec37d0b3c8ef00d4fa7370a3c843c2f103b5c9e5218d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107660-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brandman
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1107660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1107660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ファイアマン

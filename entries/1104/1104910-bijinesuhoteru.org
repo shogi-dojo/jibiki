@@ -1,0 +1,174 @@
+#+TITLE: ビジネスホテル
+#+JMDICT_ID: 1104910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ビジネスホテル
+#+ROMAJI: bijinesuhoteru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1104910-001
+:PROPERTIES:
+:TEXT: ビジネスホテル
+:NO_KANJI: false
+:END:
+** Reading rd-1104910-002
+:PROPERTIES:
+:TEXT: ビジネス・ホテル
+:NO_KANJI: false
+:END:
+
+* Sense s-1104910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 20bbf1c26fdfd302d9ef1d2d4a96b3f7834c671b6f43ee96a2d4a256f0d6c712
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1104910-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text ::
+** English glosses
+- business hotel
+*** en-s-1104910-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cheap but conveniently located hotel with only basic conveniences, targeted at business travellers
+** Ukrainian glosses
+*** uk-s-1104910-001-001
+:PROPERTIES:
+:END:
+- text :: бізнес-готель
+** Learner notes
+*** note-s-1104910-001-001
+:PROPERTIES:
+:END:
+- UK :: Недорогий готель біля станції з невеликими номерами й мінімумом зручностей, розрахований на відрядження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1104910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 出張のときはいつも駅前のビジネスホテルに泊まる。
+- READING :: しゅっちょうのときはいつもえきまえのびじねすほてるにとまる。
+- UK :: У відрядженнях я завжди зупиняюся в бізнес-готелі біля станції.
+- FOCUS :: ビジネスホテル
+
+* Sense s-1104910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7082a8742da21f2fab0bd2e47a5cadb446ca61bee386bf488eb23fbe744a708a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1104910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hotel
+*** en-s-1104910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hotel ohne besondere Ausstattung und im westlichen Stil
+** Ukrainian glosses
+
+* Sense s-1104910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ec920832f5520ffb366b6ca20ca32eeea618ce99000d6ab40a1e4130968070a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1104910-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((яп.) от (англ.) business + hotel) бизнес-отель [в Японии] (гостиница для деловых людей, удобно расположенная рядом с ж.-д. вокзалом, станцией метро и т. п., сравнительно недорогая).)
+** Ukrainian glosses
+
+* Sense s-1104910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 378e743d0745c896a50c73c2015314a5f34d5c3ac4cdb0ee5278e9a1ef5c231a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1104910-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hotel de negocios
+** Ukrainian glosses
+
+* Sense s-1104910-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9a0f93cc2aa74f12a62bd4aba787dc125e0e3cc6fd72d1ae9e67344c10b3a08a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1104910-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hotellrörelse
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1104910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1104910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ビジネスホテル

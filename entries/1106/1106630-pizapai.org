@@ -1,0 +1,117 @@
+#+TITLE: ピザパイ
+#+JMDICT_ID: 1106630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピザパイ
+#+ROMAJI: pizapai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1106630-001
+:PROPERTIES:
+:TEXT: ピザパイ
+:NO_KANJI: false
+:END:
+** Reading rd-1106630-002
+:PROPERTIES:
+:TEXT: ピザ・パイ
+:NO_KANJI: false
+:END:
+
+* Sense s-1106630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 34207381adf40dcc1a3e09c05c55e85dd5c408dd2b766261da213ddb2a38adb4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ピザ・1
+** English glosses
+- pizza pie
+- pizza
+** Ukrainian glosses
+*** uk-s-1106630-001-001
+:PROPERTIES:
+:END:
+- text :: піца
+** Learner notes
+*** note-s-1106630-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле; тепер просто ピザ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1106630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔はピザのことをピザパイと呼んでいた。
+- READING :: むかしはぴざのことをぴざぱいとよんでいた。
+- UK :: Колись піцу називали «піца-пай».
+- FOCUS :: ピザパイ
+
+* Sense s-1106630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9c4e9fb90422244c536f1f738ff5439e0d2830b4b110b3676a6a345d74255714
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106630-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pizza
+** Ukrainian glosses
+
+* Sense s-1106630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 19d61bd92eccd867d9fa07f3887a3c17fb2a7551bb81435c0f44f586ff2e8011
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106630-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pizza
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1106630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1106630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピザパイ

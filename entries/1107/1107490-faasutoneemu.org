@@ -1,0 +1,98 @@
+#+TITLE: ファーストネーム
+#+JMDICT_ID: 1107490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ファーストネーム
+#+ROMAJI: faasutoneemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1107490-001
+:PROPERTIES:
+:TEXT: ファーストネーム
+:NO_KANJI: false
+:END:
+** Reading rd-1107490-002
+:PROPERTIES:
+:TEXT: ファースト・ネーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1107490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cfc01da1657dd26d56a8e1723007a62e9392a63585db45e467afdf3af4411335
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ラストネーム
+** English glosses
+- first name
+** Ukrainian glosses
+*** uk-s-1107490-001-001
+:PROPERTIES:
+:END:
+- text :: ім'я
+** Learner notes
+*** note-s-1107490-001-001
+:PROPERTIES:
+:END:
+- UK :: Особисте ім'я на противагу прізвищу; японською 名.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1107490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アメリカの同僚はみんなファーストネームで呼び合う。
+- READING :: あめりかのどうりょうはみんなふぁーすとねーむでよびあう。
+- UK :: Мої американські колеги звертаються одне до одного на ім'я.
+- FOCUS :: ファーストネーム
+
+* Sense s-1107490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 524aadb53d08455a999e246ceeae6090d3de32141b7a25e8dad317562599e596
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorname
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1107490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1107490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ファーストネーム

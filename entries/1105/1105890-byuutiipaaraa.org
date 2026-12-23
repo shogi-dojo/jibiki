@@ -1,0 +1,97 @@
+#+TITLE: ビューティーパーラー
+#+JMDICT_ID: 1105890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ビューティーパーラー
+#+ROMAJI: byuutiipaaraa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1105890-001
+:PROPERTIES:
+:TEXT: ビューティーパーラー
+:NO_KANJI: false
+:END:
+** Reading rd-1105890-002
+:PROPERTIES:
+:TEXT: ビューティー・パーラー
+:NO_KANJI: false
+:END:
+
+* Sense s-1105890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 038b10007e27d6b636dc2e0f3350d57dcb773328ed5f851faae0fd0ea0c984f8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- beauty parlor
+- beauty parlour
+** Ukrainian glosses
+*** uk-s-1105890-001-001
+:PROPERTIES:
+:END:
+- text :: салон краси; перукарня
+** Learner notes
+*** note-s-1105890-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріліше, ніж ビューティーサロン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1105890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は若いころビューティーパーラーで働いていた。
+- READING :: はははわかいころびゅーてぃーぱーらーではたらいていた。
+- UK :: Замолоду мама працювала в салоні краси.
+- FOCUS :: ビューティーパーラー
+
+* Sense s-1105890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f0510da59f3c8f6a8608b6faf1af7d53c7c938c4d84041c5bc164e1cf00a1e82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1105890-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) beauty parlour) косметический кабинет
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1105890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1105890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ビューティーパーラー

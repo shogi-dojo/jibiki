@@ -1,0 +1,117 @@
+#+TITLE: ピカドール
+#+JMDICT_ID: 1106450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピカドール
+#+ROMAJI: pikadooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1106450-001
+:PROPERTIES:
+:TEXT: ピカドール
+:NO_KANJI: false
+:END:
+
+* Sense s-1106450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb42b4688837400e304a7712be9719944003509e32d09302db758001571e3f40
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1106450-001-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- picador
+** Ukrainian glosses
+*** uk-s-1106450-001-001
+:PROPERTIES:
+:END:
+- text :: пікадор
+** Learner notes
+*** note-s-1106450-001-001
+:PROPERTIES:
+:END:
+- UK :: Вершник, що списом дратує бика на кориді.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1106450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 闘牛でピカドールが馬に乗って登場した。
+- READING :: とうぎゅうでぴかどーるがうまにのってとうじょうした。
+- UK :: На кориді верхи на коні з'явився пікадор.
+- FOCUS :: ピカドール
+
+* Sense s-1106450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14a3fcdc61b06e58d24b1324795b0ed11e22013ab8545f6f12d719cdbf85d952
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Picador (Lanzenreiter, der den Stier mit Stichen reizt)
+** Ukrainian glosses
+
+* Sense s-1106450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3ff933fe2d181ba2b792fd5e48fe61d1411ca02f532e09ca629d202f93f037ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1106450-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: picador
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1106450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1106450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピカドール

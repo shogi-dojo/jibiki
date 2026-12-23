@@ -1,0 +1,132 @@
+#+TITLE: フェイルセーフ
+#+JMDICT_ID: 1109770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フェイルセーフ
+#+ROMAJI: feiruseefu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1109770-001
+:PROPERTIES:
+:TEXT: フェイルセーフ
+:NO_KANJI: false
+:END:
+** Reading rd-1109770-002
+:PROPERTIES:
+:TEXT: フェールセーフ
+:NO_KANJI: false
+:END:
+
+* Sense s-1109770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 231e81e8c37668092d03db995fb8d036d60c5626fe0d552038aec30d15ccf901
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fail-safe
+- failsafe
+** Ukrainian glosses
+*** uk-s-1109770-001-001
+:PROPERTIES:
+:END:
+- text :: відмовостійкий захист; безпечна відмова
+** Learner notes
+*** note-s-1109770-001-001
+:PROPERTIES:
+:END:
+- UK :: Конструкція, що в разі збою переходить у безпечний стан.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1109770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この機械にはフェイルセーフの仕組みがある。
+- READING :: このきかいにはふぇいるせーふのしくみがある。
+- UK :: Ця машина має механізм безпечної відмови.
+- FOCUS :: フェイルセーフ
+
+* Sense s-1109770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 200c512639e264faa15387855790cad32f77b0c7fea0e0993ab366dc6f2ed92d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1109770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ausfallsicheres System
+** Ukrainian glosses
+
+* Sense s-1109770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0344b8f434170a40071742878d12c1a5d71b634eaa058caadeb7574ef107bace
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1109770-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: üzembiztos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1109770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1109770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フェイルセーフ
+** Accent accent-rd-1109770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1109770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フェールセーフ

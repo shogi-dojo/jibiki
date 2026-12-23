@@ -1,0 +1,99 @@
+#+TITLE: ビデオテックス
+#+JMDICT_ID: 1105490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ビデオテックス
+#+ROMAJI: bideotekkusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1105490-001
+:PROPERTIES:
+:TEXT: ビデオテックス
+:NO_KANJI: false
+:END:
+
+* Sense s-1105490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 989c8a7141d0cffa301b688153d4a5b8f984be8fae116d679a42e98709163f7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- videotex
+** Ukrainian glosses
+*** uk-s-1105490-001-001
+:PROPERTIES:
+:END:
+- text :: відеотекс
+** Learner notes
+*** note-s-1105490-001-001
+:PROPERTIES:
+:END:
+- UK :: Система 1980-х, що передавала текст і графіку на екран телевізора через телефонну лінію.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1105490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 八十年代にはビデオテックスでニュースを見ることができた。
+- READING :: はちじゅうねんだいにはびでおてっくすでにゅーすをみることができた。
+- UK :: У вісімдесятих новини можна було читати через відеотекс.
+- FOCUS :: ビデオテックス
+
+* Sense s-1105490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ee5b0254d67a5e7e8a97d1cfdcabc925adbe12251cd988ffa80e52d7627a636
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1105490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bildschirmtext
+*** en-s-1105490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Videotext
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1105490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1105490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ビデオテックス

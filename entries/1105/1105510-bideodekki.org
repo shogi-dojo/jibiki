@@ -1,0 +1,113 @@
+#+TITLE: ビデオデッキ
+#+JMDICT_ID: 1105510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ビデオデッキ
+#+ROMAJI: bideodekki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1105510-001
+:PROPERTIES:
+:TEXT: ビデオデッキ
+:NO_KANJI: false
+:END:
+** Reading rd-1105510-002
+:PROPERTIES:
+:TEXT: ビデオ・デッキ
+:NO_KANJI: false
+:END:
+
+* Sense s-1105510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: da9230efb059297a3786e6aff4765b750d4083f04a2c739e7b567487713d51ca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1105510-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: video deck
+** English glosses
+- videocassette recorder
+- VCR
+** Ukrainian glosses
+*** uk-s-1105510-001-001
+:PROPERTIES:
+:END:
+- text :: відеомагнітофон
+** Learner notes
+*** note-s-1105510-001-001
+:PROPERTIES:
+:END:
+- UK :: Побутовий касетний апарат для запису й перегляду відео.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1105510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 押し入れから古いビデオデッキが出てきた。
+- READING :: おしいれからふるいびでおでっきがでてきた。
+- UK :: У шафі знайшовся старий відеомагнітофон.
+- FOCUS :: ビデオデッキ
+
+* Sense s-1105510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b706e5b36b7345581d8d28eb69d8b49ad7b25181e01f26b5e944e29c07f650c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1105510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Videorekorder
+*** en-s-1105510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Videodeck
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1105510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1105510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ビデオデッキ

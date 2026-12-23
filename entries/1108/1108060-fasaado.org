@@ -1,0 +1,133 @@
+#+TITLE: ファサード
+#+JMDICT_ID: 1108060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ファサード
+#+ROMAJI: fasaado
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1108060-001
+:PROPERTIES:
+:TEXT: ファサード
+:NO_KANJI: false
+:END:
+
+* Sense s-1108060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 466abae1b2e6e081e73e1aa504eb0381562c9fed85065dad3cc904003d4a8322
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1108060-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: façade
+** English glosses
+- facade
+** Ukrainian glosses
+*** uk-s-1108060-001-001
+:PROPERTIES:
+:END:
+- text :: фасад
+** Learner notes
+*** note-s-1108060-001-001
+:PROPERTIES:
+:END:
+- UK :: Головний бік будівлі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1108060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅のファサードが新しくなった。
+- READING :: えきのふぁさーどがあたらしくなった。
+- UK :: Фасад вокзалу оновили.
+- FOCUS :: ファサード
+
+* Sense s-1108060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b37cba3b243e9b186efe247ff95df6cb0acf40e286ab3ec7b603d4fca75f3593
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1108060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fassade
+** Ukrainian glosses
+
+* Sense s-1108060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8bf770613b8a45264f9ef91f4dfa327a8fe8da50a0c63a59069825dfe0e392ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1108060-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arculat
+*** en-s-1108060-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: épülethomlokzat
+*** en-s-1108060-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megtévesztő külső
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1108060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1108060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ファサード

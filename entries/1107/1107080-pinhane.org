@@ -1,0 +1,191 @@
+#+TITLE: ピン撥ね
+#+JMDICT_ID: 1107080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピンはね
+#+ROMAJI: pinhane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1107080-001
+:PROPERTIES:
+:TEXT: ピン撥ね
+:END:
+*** Information
+- rK
+** Reading rd-1107080-001
+:PROPERTIES:
+:TEXT: ピンはね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1107080-002
+:PROPERTIES:
+:TEXT: ピンハネ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1107080-003
+:PROPERTIES:
+:TEXT: ぴんはね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1107080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7346a26f9a8fb631d53ff8e15c9d08b2df59ca8f5940942a5afdbfc1dcd86d07
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+*** Miscellaneous and register
+- uk
+** English glosses
+- taking a cut (of someone else's money)
+- taking a rake-off
+- pocketing a kickback
+- skimming (a percentage of the profits, proceeds, etc.)
+** Ukrainian glosses
+*** uk-s-1107080-001-001
+:PROPERTIES:
+:END:
+- text :: відкат; привласнення частки чужих грошей
+** Learner notes
+*** note-s-1107080-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, осудливе; ピンはねする — брати свою частку з чужого заробітку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1107080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 仲介業者が給料をピン撥ねしていた。
+- READING :: ちゅうかいぎょうしゃがきゅうりょうをぴんはねしていた。
+- UK :: Посередник забирав собі частину зарплати.
+- FOCUS :: ピン撥ねしていた
+
+* Sense s-1107080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c0088d4c07e2dc7bf7b69bec143eeeb0597578280f3db7613d3d9624e63fba87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anteil
+*** en-s-1107080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abzüge
+** Ukrainian glosses
+
+* Sense s-1107080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 666aeab3208c610c8b6b0f17fc95b97fb0ec597d4ffffaa346873448cd39d8ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1107080-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hátulütő
+*** en-s-1107080-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kellemetlen következmény
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1107080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1107080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピンはね
+** Accent accent-rd-1107080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1107080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ピンハネ
+** Accent accent-rd-1107080-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1107080-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ぴんはね

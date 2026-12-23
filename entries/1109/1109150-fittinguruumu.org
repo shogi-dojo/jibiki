@@ -1,0 +1,115 @@
+#+TITLE: フィッティングルーム
+#+JMDICT_ID: 1109150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フィッティングルーム
+#+ROMAJI: fittinguruumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1109150-001
+:PROPERTIES:
+:TEXT: フィッティングルーム
+:NO_KANJI: false
+:END:
+** Reading rd-1109150-002
+:PROPERTIES:
+:TEXT: フィッティング・ルーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1109150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8598d4c270b9bf68ab33eaec12975d49561a09e55105215e99bd32c05b3814fd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fitting room
+- dressing room
+** Ukrainian glosses
+*** uk-s-1109150-001-001
+:PROPERTIES:
+:END:
+- text :: приміряльня
+** Learner notes
+*** note-s-1109150-001-001
+:PROPERTIES:
+:END:
+- UK :: Кабінка в магазині одягу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1109150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フィッティングルームでズボンを試着した。
+- READING :: ふぃってぃんぐるーむでずぼんをしちゃくした。
+- UK :: Я приміряв штани в приміряльні.
+- FOCUS :: フィッティングルーム
+
+* Sense s-1109150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a9ac945a785da2c21a3c00f958f0d1b4e94fc9d822a54e6e8b0baa3100d09234
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1109150-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: próbaterem
+** Ukrainian glosses
+
+* Sense s-1109150-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 422ff7ed07098b6190e0056f98a0eb2923b41b508750a63b31dc78581577e91a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1109150-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: provrum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1109150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1109150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フィッティングルーム

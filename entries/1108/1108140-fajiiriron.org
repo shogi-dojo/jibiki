@@ -1,0 +1,142 @@
+#+TITLE: ファジー理論
+#+JMDICT_ID: 1108140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ファジーりろん
+#+ROMAJI: fajiiriron
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1108140-001
+:PROPERTIES:
+:TEXT: ファジー理論
+:END:
+** Written form wf-1108140-002
+:PROPERTIES:
+:TEXT: ファジィ理論
+:END:
+** Reading rd-1108140-001
+:PROPERTIES:
+:TEXT: ファジーりろん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ファジー理論
+** Reading rd-1108140-002
+:PROPERTIES:
+:TEXT: ファジィりろん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ファジィ理論
+
+* Sense s-1108140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 99e8c51aec4709fac8cd5b17b8c66c88f806ac286f10ab88445daced1bf6c117
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fuzzy theory
+** Ukrainian glosses
+*** uk-s-1108140-001-001
+:PROPERTIES:
+:END:
+- text :: теорія нечітких множин; нечітка логіка
+** Learner notes
+*** note-s-1108140-001-001
+:PROPERTIES:
+:END:
+- UK :: Математична теорія, де твердження можуть бути частково істинними; у 1990-х широко застосовували в японській побутовій техніці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1108140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この洗濯機はファジー理論で水の量を決める。
+- READING :: このせんたくきはふぁじーりろんでみずのりょうをきめる。
+- UK :: Ця пральна машина визначає кількість води за принципами нечіткої логіки.
+- FOCUS :: ファジー理論
+
+* Sense s-1108140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f8bdc94e791897120e2301aa581144c09e9adf7a5bc47d4d5c08e2e615d598e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1108140-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vage theorie
+*** en-s-1108140-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fuzzy theory
+** Ukrainian glosses
+
+* Sense s-1108140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e77dc0e58d89b5943f358af2af4f40e706c42ae7e0e281cc629e0108ae70bbac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1108140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fuzzytheorie
+*** en-s-1108140-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fuzzylogik (bei künstlicher Intelligenz angewandte Nachahmung menschlichen Denkens)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1108140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1108140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ファジーりろん

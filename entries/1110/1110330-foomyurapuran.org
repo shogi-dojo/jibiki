@@ -1,0 +1,96 @@
+#+TITLE: フォーミュラプラン
+#+JMDICT_ID: 1110330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フォーミュラプラン
+#+ROMAJI: foomyurapuran
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1110330-001
+:PROPERTIES:
+:TEXT: フォーミュラプラン
+:NO_KANJI: false
+:END:
+** Reading rd-1110330-002
+:PROPERTIES:
+:TEXT: フォーミュラ・プラン
+:NO_KANJI: false
+:END:
+
+* Sense s-1110330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33dd63ba6b6f91146df9926f130122a2cb43608202872300529f74be80c45d60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- formula plan
+** Ukrainian glosses
+*** uk-s-1110330-001-001
+:PROPERTIES:
+:END:
+- text :: формульний план інвестування
+** Learner notes
+*** note-s-1110330-001-001
+:PROPERTIES:
+:END:
+- UK :: Інвестування за наперед заданим правилом, напр. щомісяця на однакову суму.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1110330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父はフォーミュラプランで毎月株を買っている。
+- READING :: ちちはふぉーみゅらぷらんでまいつきかぶをかっている。
+- UK :: Батько щомісяця купує акції за заздалегідь визначеним планом.
+- FOCUS :: フォーミュラプラン
+
+* Sense s-1110330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d1d599fca30ee5783924c747411d9efba475da47679949d2de7e644f4cf8be87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1110330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Formel-Investitionsplan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1110330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1110330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フォーミュラプラン

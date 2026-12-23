@@ -1,0 +1,217 @@
+#+TITLE: ヒエラルキー
+#+JMDICT_ID: 1103660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヒエラルキー
+#+ROMAJI: hierarukii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1103660-001
+:PROPERTIES:
+:TEXT: ヒエラルキー
+:NO_KANJI: false
+:END:
+** Reading rd-1103660-002
+:PROPERTIES:
+:TEXT: ヒエラルヒー
+:NO_KANJI: false
+:END:
+
+* Sense s-1103660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b21b99acbdcab96e8e6afb3722ca0e0b2289deebf7da04826a7551e1599b2fb7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1103660-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Hierachie
+** English glosses
+- hierarchy
+** Ukrainian glosses
+*** uk-s-1103660-001-001
+:PROPERTIES:
+:END:
+- text :: ієрархія
+** Learner notes
+*** note-s-1103660-001-001
+:PROPERTIES:
+:END:
+- UK :: Також пишуть ヒエラルヒー; японською 階層制.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1103660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この会社はヒエラルキーがとても厳しい。
+- READING :: このかいしゃはひえらるきーがとてもきびしい。
+- UK :: У цій компанії дуже сувора ієрархія.
+- FOCUS :: ヒエラルキー
+
+* Sense s-1103660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e863735b53c8753381a1acc27d8fa3bbc07f253d7e9dcd09b1c25b510ed85462
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1103660-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hiërarchie
+*** en-s-1103660-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rangorde
+** Ukrainian glosses
+
+* Sense s-1103660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a9909e5e4f18f25f1fce78514fc54c31f13f6ff30dd6e36e10e2f37472a1fc09
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1103660-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hierarchie
+** Ukrainian glosses
+
+* Sense s-1103660-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 39c86a861ffa76d85dc49a89f27ba158a8fa84db3611959c845119323eebbcf3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1103660-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hierarchia
+*** en-s-1103660-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: papi kormányszervezet
+*** en-s-1103660-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rangsor
+*** en-s-1103660-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rangszervezet
+** Ukrainian glosses
+
+* Sense s-1103660-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 623192ff9eea1421fbad86237d3a4b86805caf4567e6f9fe5a728774efb35292
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+** Ukrainian glosses
+
+* Sense s-1103660-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 97f0b188750f8183b5c976693e52c2fcbc8cd513c2ff2bda0b53ca199750a00f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1103660-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jerarquía (ger: Hierachie)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1103660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1103660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヒエラルキー
+** Accent accent-rd-1103660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1103660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヒエラルヒー
