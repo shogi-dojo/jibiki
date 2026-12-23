@@ -119,6 +119,9 @@ class BccwjBatchTest < Minitest::Test
       assert_includes content, '- text :: синій, блакитний'
       assert_includes content, '- FOCUS :: 青色'
       assert_equal [], EntryValidator.validate_text(content)
+      assert_includes content, '#+DEFAULT_AUTHOR_ID: antigravity'
+      claude = BccwjBatch::Renderer.new(sources:, sha256: EntryValidator::KNOWN_JMDICT_SHA256S.first, author_id: 'claude')
+      assert_includes claude.render_text(row: sources.first, data: payload['1']), '#+DEFAULT_AUTHOR_ID: claude'
     end
   end
 

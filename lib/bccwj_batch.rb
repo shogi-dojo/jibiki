@@ -271,12 +271,14 @@ module BccwjBatch
 
     # examples: example sentences on the primary sense. Three make a graded
     # learner entry; one makes a core entry (docs/org-format.md §19.1).
+    # author_id: who writes the payload, for DEFAULT_AUTHOR_ID.
     def initialize(sources:, sha256: nil, jmdict_path: DEFAULT_JMDICT_PATH,
-                   created_at: Date.today.iso8601, batch_size: 10, examples: 3)
+                   created_at: Date.today.iso8601, batch_size: 10, examples: 3, author_id: DEFAULT_AUTHOR_ID)
       raise ArgumentError, "examples must be 1 or 3, got #{examples}" unless [1, 3].include?(examples)
 
       @sources = sources
       @examples = examples
+      @author_id = author_id
       @sha256 = sha256
       @jmdict_path = jmdict_path
       @created_at = created_at
@@ -326,7 +328,8 @@ module BccwjBatch
         romaji: row.fetch('romaji'),
         sha256: resolved_sha256,
         created_at: @created_at,
-        quality_profile: @examples == 1 ? 'core' : 'learner'
+        quality_profile: @examples == 1 ? 'core' : 'learner',
+        author_id: @author_id
       )
 
       splice_authored_sections(text:, id:, row:, data:)

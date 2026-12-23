@@ -21,6 +21,9 @@
 # prompt and reply of every call, usage.tsv (one row per call),
 # reading-flags.jsonl (analyzer disagreements to review) and state.json.
 #
+# DEFAULT_AUTHOR_ID in each entry is the provider, also under --replay: name
+# the one that wrote the replies.
+#
 # Each word gets 3 graded examples until entries/ holds 70,000 entries, then
 # 1 (a core entry; Authoring::ExamplePolicy). --examples overrides that. The
 # count is fixed in state.json when a cycle starts, so a rerun keeps it.
@@ -155,7 +158,8 @@ if options[:examples] && options[:examples] != state['examples']
   abort "This cycle started with #{state['examples']} example(s) per word; rerun it without --examples."
 end
 examples = state['examples']
-renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date], examples:)
+renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date], examples:,
+                                     author_id: options[:provider])
 
 # --- model -----------------------------------------------------------------
 call_log = Hash.new(0)

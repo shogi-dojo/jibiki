@@ -175,6 +175,9 @@ Optional file keywords:
 Dates use ISO 8601. Generated exporters may replace `UPDATED_AT`; translators
 must not use it as a review record.
 
+`DEFAULT_AUTHOR_ID` names who wrote the text: `author_cycle.rb` writes the
+provider it ran (`antigravity`, `claude`, `codex`).
+
 `DEFAULT_AUTHOR_ID`, `DEFAULT_LICENSE`, `DEFAULT_SOURCE_TYPE`, and
 `DEFAULT_STATUS` set the file-wide provenance values that authored blocks
 (`uk-`, `note-`, `ex-`, and other learner enrichments) inherit when their own
