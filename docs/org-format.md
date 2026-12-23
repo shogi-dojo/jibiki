@@ -870,6 +870,8 @@ A strict validator must reject:
   file's matching `#+DEFAULT_*` keyword — it must be omitted from the block
   and inherited instead;
 - Cyrillic text in Japanese fields (`JA`, `READING`, or `FOCUS`);
+- a Cyrillic letter touching kana or kanji on any line (`舌なмずり`, `про投球`):
+  a mistyped letter or a missing space;
 - kanji in `- READING ::` fields (which must be kana-only furigana);
 - an empty `- text ::` list item in a Ukrainian gloss block;
 - a `ROMAJI` header that does not match the computed transliteration of `PRIMARY_READING`;

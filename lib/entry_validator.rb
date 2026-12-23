@@ -53,6 +53,11 @@ module EntryValidator
     Romaji.call(str).gsub('jiぇ', 'je').gsub('cheぇ', 'che').gsub('sheぇ', 'she').gsub('tiぃ', 'ti').gsub('diぃ', 'di').gsub('iぇ', 'ye')
   end
 
+  KANA = /[\u{3041}-\u{3096}\u{30A1}-\u{30FC}]/
+
+  def cyrillic?(char) = UnicodeScripts::CYRILLIC.match?(char)
+  def japanese?(char) = KANA.match?(char) || UnicodeScripts::HAN.match?(char)
+
   def romaji_matches?(reading, romaji)
     expected = to_romaji(reading)
     return true if romaji == expected
@@ -196,6 +201,18 @@ module EntryValidator
 
       if line.match?(/^- (?:JA|READING|FOCUS) :: /) && UnicodeScripts::CYRILLIC.match?(line)
         errors << "Line #{line_num} contains Cyrillic text in a Japanese field"
+      end
+
+      # A Cyrillic letter glued to kana or kanji is a slip (舌なмずり) or a
+      # missing space (про投球), whichever field it is in.
+      if UnicodeScripts::CYRILLIC.match?(line)
+        chars = line.chars
+        chars.each_cons(2) do |left, right|
+          next unless (cyrillic?(left) && japanese?(right)) || (japanese?(left) && cyrillic?(right))
+
+          errors << "Line #{line_num} has a Cyrillic letter touching Japanese text: #{left}#{right}"
+          break
+        end
       end
 
       if line =~ /^- READING :: (.*)$/

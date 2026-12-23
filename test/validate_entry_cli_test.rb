@@ -340,6 +340,20 @@ class ValidateEntryCliTest < Minitest::Test
     end
   end
 
+  def test_rejects_cyrillic_touching_japanese_text
+    Dir.mktmpdir do |directory|
+      jmdict = build_jmdict(directory)
+      path = write_entry(directory, ent_seq: '1381380', jmdict: jmdict)
+      clean = File.read(path, encoding: 'UTF-8')
+      { '舌なмずり' => 'なм', 'про投球' => 'о投', 'про 投球' => nil, '«青い»、青い-форма' => nil }.each do |note, pair|
+        File.write(path, "#{clean.chomp}\n# #{note}\n", encoding: 'UTF-8')
+        stdout, = run_cli(jmdict, path)
+        message = 'has a Cyrillic letter touching Japanese text'
+        pair ? assert_includes(stdout, "#{message}: #{pair}") : refute_includes(stdout, message)
+      end
+    end
+  end
+
   def test_rejects_kanji_in_reading
     Dir.mktmpdir do |directory|
       jmdict = build_jmdict(directory)
