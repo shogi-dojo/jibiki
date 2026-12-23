@@ -93,6 +93,9 @@ find one while working, fix it in the same PR.
    It prints the sentences that do not show the word's main sense (`0`: none
    of its senses). The reviewer errs too, so read each one; fix a wrong example
    in the entry and check it with `jb check` as in step 4.
+   `--common 1-3000 tmp/<tag>` reviews finished entries instead, by JMdict
+   priority. There a good sentence under the wrong sense moves to the right one,
+   and the main sense gets a new example in its place.
 6. Run `bundle exec rake test` and compare with `main`.
 7. Open a PR titled `feat: add 500 BCCWJ vocabulary entries (Sets <first>-<last>)`
    (`JMdict` instead of `BCCWJ` for a `--source jmdict` cycle).
