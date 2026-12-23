@@ -1,0 +1,139 @@
+#+TITLE: カフェオレ
+#+JMDICT_ID: 1038090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カフェオレ
+#+ROMAJI: kafeore
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1038090-001
+:PROPERTIES:
+:TEXT: カフェオレ
+:NO_KANJI: false
+:END:
+** Reading rd-1038090-002
+:PROPERTIES:
+:TEXT: カフェオーレ
+:NO_KANJI: false
+:END:
+** Reading rd-1038090-003
+:PROPERTIES:
+:TEXT: カフェ・オ・レ
+:NO_KANJI: false
+:END:
+** Reading rd-1038090-004
+:PROPERTIES:
+:TEXT: カフェ・オーレ
+:NO_KANJI: false
+:END:
+** Reading rd-1038090-005
+:PROPERTIES:
+:TEXT: カフェ・オレ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1038090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 39f44f7455fc58a7adbfeab0c71d86ba09c5310a4d9528df305468b218bef450
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1038090-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- café au lait
+** Ukrainian glosses
+*** uk-s-1038090-001-001
+:PROPERTIES:
+:END:
+- text :: кава з молоком; кафе-о-ле
+** Learner notes
+*** note-s-1038090-001-001
+:PROPERTIES:
+:END:
+- UK :: Кава навпіл з гарячим молоком; також солодкий молочно-кавовий напій у пляшках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1038090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝はいつもカフェオレを飲む。
+- READING :: あさはいつもかふぇおれをのむ。
+- UK :: Зранку я завжди п'ю каву з молоком.
+- FOCUS :: カフェオレ
+
+* Sense s-1038090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f76eba80b58c40aa68883b78f004f60543bc4f32beb814dbf40bb907eb0d0870
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Milchkaffee
+** Ukrainian glosses
+
+* Sense s-1038090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3ac8c835d263f16882fdc846186193e2cbf92afe74b18fd7881f44a633248ef3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038090-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: café con leche
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1038090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1038090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カフェオレ

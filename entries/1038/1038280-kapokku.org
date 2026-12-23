@@ -1,0 +1,193 @@
+#+TITLE: カポック
+#+JMDICT_ID: 1038280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カポック
+#+ROMAJI: kapokku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1038280-001
+:PROPERTIES:
+:TEXT: カポック
+:NO_KANJI: false
+:END:
+
+* Sense s-1038280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f0ab35921026eb279b5911682d97830fe71bb501bd413c1b7e19b5fb1e22e2d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kapok (Ceiba pentandra)
+** Ukrainian glosses
+*** uk-s-1038280-001-001
+:PROPERTIES:
+:END:
+- text :: капок (дерево й волокно)
+** Learner notes
+*** note-s-1038280-001-001
+:PROPERTIES:
+:END:
+- UK :: Тропічне дерево сейба та легке волокно з його плодів для набивання подушок і рятувальних жилетів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1038280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c78f46ff4e684c61d829a276ce0b46ccb3b482d7c17352d6717c788d45c5049
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ivy tree (Schefflera heptaphylla)
+** Ukrainian glosses
+*** uk-s-1038280-002-001
+:PROPERTIES:
+:END:
+- text :: шефлера (кімнатна рослина)
+** Learner notes
+*** note-s-1038280-002-001
+:PROPERTIES:
+:END:
+- UK :: У Японії так звуть популярну кімнатну рослину з пальчастим листям.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1038280-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: リビングにカポックの鉢を置いた。
+- READING :: りびんぐにかぽっくのはちをおいた。
+- UK :: Я поставив у вітальні вазон із шефлерою.
+- FOCUS :: カポック
+
+* Sense s-1038280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a06765b8dff85477eee2097f8a8deae83dccd0d75301a68d423520d964b9dd53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038280-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {stofn.} kapok
+** Ukrainian glosses
+
+* Sense s-1038280-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d1c19104890e574ae195ca97d97d9a3b87f4e07cc9736b62cb5981a7e2f97381
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038280-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} kapokboom
+*** en-s-1038280-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ceiba pentandra
+** Ukrainian glosses
+
+* Sense s-1038280-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 19974228fd4bf6822906f2114e20515562f5ea11a0f6711544f22a9274b535e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038280-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kapok (Samenfaser des Kapokbaums)
+** Ukrainian glosses
+
+* Sense s-1038280-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 76ada1ecf4019265ec3d0a115e6050313098820a9e5c6477614aaf5af1ec8e69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038280-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kapock
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1038280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1038280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カポック
+** Accent accent-rd-1038280-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1038280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カポック

@@ -1,0 +1,107 @@
+#+TITLE: コージェネレーションシステム
+#+JMDICT_ID: 1050050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コージェネレーションシステム
+#+ROMAJI: koojenereeshonshisutemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1050050-001
+:PROPERTIES:
+:TEXT: コージェネレーションシステム
+:NO_KANJI: false
+:END:
+** Reading rd-1050050-002
+:PROPERTIES:
+:TEXT: コジェネレーションシステム
+:NO_KANJI: false
+:END:
+** Reading rd-1050050-003
+:PROPERTIES:
+:TEXT: コージェネレーション・システム
+:NO_KANJI: false
+:END:
+** Reading rd-1050050-004
+:PROPERTIES:
+:TEXT: コジェネレーション・システム
+:NO_KANJI: false
+:END:
+
+* Sense s-1050050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ef3f3e5dbae6ae88ed45be239f6bad4e5a0856c2d26af305ba7c4f2f5b8d441f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- co-generation system
+- cogeneration system
+** Ukrainian glosses
+*** uk-s-1050050-001-001
+:PROPERTIES:
+:END:
+- text :: когенераційна система; когенерація
+** Learner notes
+*** note-s-1050050-001-001
+:PROPERTIES:
+:END:
+- UK :: Одночасне вироблення електрики й тепла з одного палива; скорочено コージェネ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1050050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この病院はコージェネレーションシステムで電気とお湯を作っている。
+- READING :: このびょういんはこーじぇねれーしょんしすてむででんきとおゆをつくっている。
+- UK :: Ця лікарня виробляє електрику й гарячу воду за допомогою когенераційної системи.
+- FOCUS :: コージェネレーションシステム
+
+* Sense s-1050050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 36cced8ef070b27857f64303afb11088f9cf3f907d8c29bb87ddf42db9e76a04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1050050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kraft-Wärme-Kopplungs-System
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1050050-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1050050-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コジェネレーションシステム

@@ -1,0 +1,99 @@
+#+TITLE: グリセード
+#+JMDICT_ID: 1047170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グリセード
+#+ROMAJI: guriseedo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1047170-001
+:PROPERTIES:
+:TEXT: グリセード
+:NO_KANJI: false
+:END:
+
+* Sense s-1047170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c48ff3cd8e8c78c4a23d26e695a833da6eec50d11c4c9670229f2666981226d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- glissade
+** Ukrainian glosses
+*** uk-s-1047170-001-001
+:PROPERTIES:
+:END:
+- text :: глісада; ковзання по снігу
+** Learner notes
+*** note-s-1047170-001-001
+:PROPERTIES:
+:END:
+- UK :: Спуск схилом на ногах без лиж, наче на лижах, а також ковзний крок у балеті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1047170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雪の斜面をグリセードで下りた。
+- READING :: ゆきのしゃめんをぐりせーどでおりた。
+- UK :: Ми спустилися засніженим схилом, ковзаючи на ногах.
+- FOCUS :: グリセード
+
+* Sense s-1047170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7443d7c30db09e19cbf758fe08bdaf342020b07a5f6e3f4c57418e18c06f4a0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (kontrolliert)Abrutschen
+*** en-s-1047170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hinunterrutschen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1047170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1047170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: グリセード

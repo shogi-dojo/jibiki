@@ -1,0 +1,165 @@
+#+TITLE: クレジットタイトル
+#+JMDICT_ID: 1045350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クレジットタイトル
+#+ROMAJI: kurejittotaitoru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1045350-001
+:PROPERTIES:
+:TEXT: クレジットタイトル
+:NO_KANJI: false
+:END:
+** Reading rd-1045350-002
+:PROPERTIES:
+:TEXT: クレジット・タイトル
+:NO_KANJI: false
+:END:
+
+* Sense s-1045350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9aedb00d2445b930f29816f9c7100bebd4aebfe61a1c362929d598ead530e159
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- credit titles (of a film, TV show, etc.)
+- credits
+** Ukrainian glosses
+*** uk-s-1045350-001-001
+:PROPERTIES:
+:END:
+- text :: титри (фільму, передачі)
+** Learner notes
+*** note-s-1045350-001-001
+:PROPERTIES:
+:END:
+- UK :: Перелік знімальної групи й акторів на початку чи наприкінці фільму.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1045350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 映画のクレジットタイトルに友達の名前があった。
+- READING :: えいがのくれじっとたいとるにともだちのなまえがあった。
+- UK :: У титрах фільму було ім'я мого друга.
+- FOCUS :: クレジットタイトル
+
+* Sense s-1045350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8d5dcaf65742f11aad1ce6c7a6ddc2d86017ccc25b8f74528617f99d5128a4ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045350-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: titelrol
+*** en-s-1045350-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aftiteling
+*** en-s-1045350-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eindgeneriek
+*** en-s-1045350-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: generiek
+*** en-s-1045350-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: credits
+** Ukrainian glosses
+
+* Sense s-1045350-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e650c06c3aa47e2f46df1a851d0b5e76794526c22244475d64970b2139974d97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045350-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Credits (Liste der Produktionsdaten, Namen der Mitwirkenden im Vor- oder Nachspann eines Filmes)
+** Ukrainian glosses
+
+* Sense s-1045350-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ca7f2c1475f688d43b0cf9b0aeced3a3c7cc5f738222fca8a5e65d944aa1ebb6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045350-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: créditos (de una película)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1045350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1045350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クレジットタイトル

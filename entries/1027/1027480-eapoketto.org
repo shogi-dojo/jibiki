@@ -1,0 +1,207 @@
+#+TITLE: エアポケット
+#+JMDICT_ID: 1027480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エアポケット
+#+ROMAJI: eapoketto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027480-001
+:PROPERTIES:
+:TEXT: エアポケット
+:NO_KANJI: false
+:END:
+** Reading rd-1027480-002
+:PROPERTIES:
+:TEXT: エア・ポケット
+:NO_KANJI: false
+:END:
+
+* Sense s-1027480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 935850c2573d090b1678d2f37235c8deab0c9fda3d4c4bb2260300ab646df703
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- air pocket
+** Ukrainian glosses
+*** uk-s-1027480-001-001
+:PROPERTIES:
+:END:
+- text :: повітряна яма
+** Learner notes
+*** note-s-1027480-001-001
+:PROPERTIES:
+:END:
+- UK :: Переносно також про раптовий провал чи затишшя, напр. у торгівлі або розмові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 飛行機がエアポケットに入って大きく揺れた。
+- READING :: ひこうきがえあぽけっとにはいっておおきくゆれた。
+- UK :: Літак потрапив у повітряну яму й сильно затрусився.
+- FOCUS :: エアポケット
+
+* Sense s-1027480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8ef2cc7aa5cca1d854bfd90be6f212fe364ba7e58309ea0969aa30728bab6c7f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027480-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {luchtv.} luchtzak
+** Ukrainian glosses
+
+* Sense s-1027480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6d5c64366006d262e3aeff64afdb63f76003cef51375cf151f3ed70b5f1b3293
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027480-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftloch
+*** en-s-1027480-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fallböe
+*** en-s-1027480-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Turbulenzen
+** Ukrainian glosses
+
+* Sense s-1027480-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3681dce01a4cc097616c7be12ae418faa28798a4375c1e077ca5848cd1b492e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027480-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ав.) воздушная яма
+** Ukrainian glosses
+
+* Sense s-1027480-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 043db4b2dcae861f9a6cc96b5d22da5d539dc6a0d325d9813ea46710cae0fee0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027480-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bache
+*** en-s-1027480-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bolsa de aire
+*** en-s-1027480-005-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bolsa de aire
+*** en-s-1027480-005-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bache de aire
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1027480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアポケット
+** Accent accent-rd-1027480-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1027480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアポケット

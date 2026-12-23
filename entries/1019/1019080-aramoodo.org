@@ -1,0 +1,208 @@
+#+TITLE: アラモード
+#+JMDICT_ID: 1019080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アラモード
+#+ROMAJI: aramoodo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1019080-001
+:PROPERTIES:
+:TEXT: アラモード
+:NO_KANJI: false
+:END:
+** Reading rd-1019080-002
+:PROPERTIES:
+:TEXT: ア・ラ・モード
+:NO_KANJI: false
+:END:
+
+* Sense s-1019080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a124de9eabef9ebee3e51beb163b2e7b1dcce7ca4a6a872cc17f6cb9c3febda
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1019080-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: à la mode
+** English glosses
+- a la mode
+** Ukrainian glosses
+*** uk-s-1019080-001-001
+:PROPERTIES:
+:END:
+- text :: модний; за останньою модою; (про десерт) з морозивом і фруктами
+** Learner notes
+*** note-s-1019080-001-001
+:PROPERTIES:
+:END:
+- UK :: Сьогодні найчастіше в назві десерту プリンアラモード — пудинг з фруктами й вершками.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1019080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母はいつもアラモードな服を着ていた。
+- READING :: そぼはいつもあらもーどなふくをきていた。
+- UK :: Бабуся завжди вдягалася за останньою модою.
+- FOCUS :: アラモード
+
+* Sense s-1019080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2fae0bfa4c0024afba4494013f56c34a94a76d0e0e81ec87e0af8d171dd4f20f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019080-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: modieuze kleding
+** Ukrainian glosses
+
+* Sense s-1019080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 420bf8a9e74a052262a36c4a89d0669813d198bbee89e27e2d497ab94ba48638
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019080-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} gebak met ijs
+** Ukrainian glosses
+
+* Sense s-1019080-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5f931f98733690f6c5168c49e321d26e780d124eeed5952718f13e21f1475128
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019080-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: modisch
+*** en-s-1019080-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: modern
+*** en-s-1019080-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: à la mode
+** Ukrainian glosses
+
+* Sense s-1019080-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 847ce756efbb1a32913fdebaf55ba728df36d9362bd30f115d8df11ec90211d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019080-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((фр.) à la mode) по последней моде
+** Ukrainian glosses
+
+* Sense s-1019080-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 800f03d09d3f6292ebc7f5df3af2b13efad2e77690cb1783257f6731a000a855
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019080-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: a la moda
+*** en-s-1019080-006-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: a la última
+*** en-s-1019080-006-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: postre en que se combinan pasteles u otros dulces con helado
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1019080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1019080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アラモード

@@ -1,0 +1,130 @@
+#+TITLE: イヤーブック
+#+JMDICT_ID: 1021840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イヤーブック
+#+ROMAJI: iyaabukku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1021840-001
+:PROPERTIES:
+:TEXT: イヤーブック
+:NO_KANJI: false
+:END:
+** Reading rd-1021840-002
+:PROPERTIES:
+:TEXT: イアブック
+:NO_KANJI: false
+:END:
+
+* Sense s-1021840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c67b1d8ade96cf469bcc69323822582f1aa0d413f6d7a104875eff6c13307adf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- yearbook
+** Ukrainian glosses
+*** uk-s-1021840-001-001
+:PROPERTIES:
+:END:
+- text :: щорічник; річний довідник
+** Learner notes
+*** note-s-1021840-001-001
+:PROPERTIES:
+:END:
+- UK :: Видання з підсумками й даними за рік; японською також 年鑑.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1021840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館でスポーツのイヤーブックを借りた。
+- READING :: としょかんですぽーつのいやーぶっくをかりた。
+- UK :: Я позичив у бібліотеці спортивний щорічник.
+- FOCUS :: イヤーブック
+
+* Sense s-1021840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e5a5bf72d8e39a357af06c424a62ef9b6b308364581c8e37d3aff62add1cdfe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021840-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jaarboek
+*** en-s-1021840-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: almanak
+** Ukrainian glosses
+
+* Sense s-1021840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2ac0b02194cf5a157fa27b9a7bd761358822492d1f3711b0f843112b97fa2c55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021840-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jahrbuch
+*** en-s-1021840-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Almanach
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1021840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1021840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イヤーブック

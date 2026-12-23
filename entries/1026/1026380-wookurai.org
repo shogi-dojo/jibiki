@@ -1,0 +1,85 @@
+#+TITLE: ウォークライ
+#+JMDICT_ID: 1026380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウォークライ
+#+ROMAJI: wookurai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1026380-001
+:PROPERTIES:
+:TEXT: ウォークライ
+:NO_KANJI: false
+:END:
+** Reading rd-1026380-002
+:PROPERTIES:
+:TEXT: ウォー・クライ
+:NO_KANJI: false
+:END:
+** Reading rd-1026380-003
+:PROPERTIES:
+:TEXT: ウオークライ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1026380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85c30f00f75d38c7a3d7f2992c79b81f7cd6e4a06e1b0f13124cc0ddfd638fba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- war cry
+** Ukrainian glosses
+*** uk-s-1026380-001-001
+:PROPERTIES:
+:END:
+- text :: бойовий клич
+** Learner notes
+*** note-s-1026380-001-001
+:PROPERTIES:
+:END:
+- UK :: Вигук перед боєм чи грою, що підбадьорює своїх; японською також 鬨の声.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1026380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 選手たちは試合の前にウォークライを叫んだ。
+- READING :: せんしゅたちはしあいのまえにうぉーくらいをさけんだ。
+- UK :: Перед матчем гравці вигукнули бойовий клич.
+- FOCUS :: ウォークライ
+
+* Pronunciation
+** Accent accent-rd-1026380-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1026380-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウオークライ

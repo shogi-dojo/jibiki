@@ -1,0 +1,132 @@
+#+TITLE: オープンシステム
+#+JMDICT_ID: 1033110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オープンシステム
+#+ROMAJI: oopunshisutemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1033110-001
+:PROPERTIES:
+:TEXT: オープンシステム
+:NO_KANJI: false
+:END:
+** Reading rd-1033110-002
+:PROPERTIES:
+:TEXT: オープン・システム
+:NO_KANJI: false
+:END:
+
+* Sense s-1033110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ede4a49baf2e3f7464f101ea6eb60e4f8ec816b6b79d1105c27115d524d902ff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- open system
+** Ukrainian glosses
+*** uk-s-1033110-001-001
+:PROPERTIES:
+:END:
+- text :: відкрита система
+** Learner notes
+*** note-s-1033110-001-001
+:PROPERTIES:
+:END:
+- UK :: У комп'ютерах — система зі стандартними сумісними компонентами; у науці — система, що обмінюється з довкіллям.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1033110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この会社はオープンシステムを採用している。
+- READING :: このかいしゃはおーぷんしすてむをさいようしている。
+- UK :: Ця компанія використовує відкриту систему.
+- FOCUS :: オープンシステム
+
+* Sense s-1033110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 64076475f0d2eb98db66ac802402ccd3cad5bcd20aa2df12c02e2bb350d48990
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033110-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: openreksysteem
+** Ukrainian glosses
+
+* Sense s-1033110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9cebc04287bee868b8403a32bebc7417bbf206e9bd2b9d9f7fe220d1c66b2dd9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033110-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} open systeem
+** Ukrainian glosses
+
+* Sense s-1033110-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 81bb4655112db82d9237dceac9a6470825586a5380b924f283f619b3b90cddc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033110-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: offenes System
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1033110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1033110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オープンシステム

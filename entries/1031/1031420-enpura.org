@@ -1,0 +1,113 @@
+#+TITLE: エンプラ
+#+JMDICT_ID: 1031420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンプラ
+#+ROMAJI: enpura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031420-001
+:PROPERTIES:
+:TEXT: エンプラ
+:NO_KANJI: false
+:END:
+
+* Sense s-1031420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62f0b0e7209ee9771f597b5a87eb2a72d4f0bcddcfc4ffb217c761d23d7c93c8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- エンジニアリングプラスチック
+** English glosses
+- engineering plastics
+** Ukrainian glosses
+*** uk-s-1031420-001-001
+:PROPERTIES:
+:END:
+- text :: конструкційні пластмаси
+** Learner notes
+*** note-s-1031420-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від エンジニアリングプラスチック; професійний жаргон.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この歯車はエンプラでできている。
+- READING :: このはぐるまはえんぷらでできている。
+- UK :: Ця шестерня зроблена з конструкційного пластику.
+- FOCUS :: エンプラ
+
+* Sense s-1031420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b1d8e48e4e9f402bcab2e3da5b5c1f41953f89f2f1c38563d819dc98bae9281a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: technische Kunststoffe
+** Ukrainian glosses
+
+* Sense s-1031420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 52015269fe5a873fd40c7969912b2001b2b62efe35fa1e2960be41b2eb4cd5b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031420-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ingeniería plástica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンプラ

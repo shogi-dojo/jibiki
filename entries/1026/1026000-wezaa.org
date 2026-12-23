@@ -1,0 +1,213 @@
+#+TITLE: ウェザー
+#+JMDICT_ID: 1026000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウェザー
+#+ROMAJI: wezaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1026000-001
+:PROPERTIES:
+:TEXT: ウェザー
+:NO_KANJI: false
+:END:
+** Reading rd-1026000-002
+:PROPERTIES:
+:TEXT: ウエザー
+:NO_KANJI: false
+:END:
+** Reading rd-1026000-003
+:PROPERTIES:
+:TEXT: ウェザ
+:NO_KANJI: false
+:END:
+
+* Sense s-1026000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1581573811d69aad51c22b17672953dfa0409935261d41e6170b24a8e7adf5d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- weather
+** Ukrainian glosses
+*** uk-s-1026000-001-001
+:PROPERTIES:
+:END:
+- text :: погода
+** Learner notes
+*** note-s-1026000-001-001
+:PROPERTIES:
+:END:
+- UK :: Здебільшого в назвах програм і застосунків про погоду; звичайне японське слово — 天気.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1026000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このアプリで明日のウェザーを確認した。
+- READING :: このあぷりであしたのうぇざーをかくにんした。
+- UK :: Я подивився в застосунку погоду на завтра.
+- FOCUS :: ウェザー
+
+* Sense s-1026000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 872a053b06daebdb4b6d7fc6ae11f9e91446ce24f5de00751df571b570f791be
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wetter
+*** en-s-1026000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wetterbericht
+** Ukrainian glosses
+
+* Sense s-1026000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5e6e97742205890ce1075946b00035f13ef2fc08dd6c44bc81d72be9095628f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026000-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bányalevegő
+*** en-s-1026000-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: időjárás
+*** en-s-1026000-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: időjárási
+*** en-s-1026000-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: meteorológiai
+*** en-s-1026000-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szél irányába néző
+** Ukrainian glosses
+
+* Sense s-1026000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f68fe1df84f9c94d406cbc41de4259fcf106c3c953c444cefc2b659f387b7c4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026000-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) weather) погода
+** Ukrainian glosses
+
+* Sense s-1026000-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 917b4e1ddba64bbf2f9d6ffa7ad6189dc6407136f6f407423002d31190f176cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026000-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tiempo (meteorológico) (eng: weather)
+** Ukrainian glosses
+
+* Sense s-1026000-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: d4573241008793f8e6fb97fead41ebf6b99fa3c502da6ffebfdc1e2a87143331
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026000-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: väder
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1026000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1026000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウエザー

@@ -1,0 +1,200 @@
+#+TITLE: オーデコロン
+#+JMDICT_ID: 1031900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーデコロン
+#+ROMAJI: oodekoron
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031900-001
+:PROPERTIES:
+:TEXT: オーデコロン
+:NO_KANJI: false
+:END:
+** Reading rd-1031900-002
+:PROPERTIES:
+:TEXT: オードコロン
+:NO_KANJI: false
+:END:
+** Reading rd-1031900-003
+:PROPERTIES:
+:TEXT: オー・デ・コロン
+:NO_KANJI: false
+:END:
+** Reading rd-1031900-004
+:PROPERTIES:
+:TEXT: オー・ド・コロン
+:NO_KANJI: false
+:END:
+
+* Sense s-1031900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 47c673aeb1e41a0b3533f9756f5b0c5d78bfc2b8840b708f3027e4b75d554dc9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1031900-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- eau de Cologne
+** Ukrainian glosses
+*** uk-s-1031900-001-001
+:PROPERTIES:
+:END:
+- text :: одеколон
+** Learner notes
+*** note-s-1031900-001-001
+:PROPERTIES:
+:END:
+- UK :: Легкі парфуми з невеликим вмістом ароматичних олій; тримаються менше, ніж オードトワレ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 出かける前にオーデコロンをつけた。
+- READING :: でかけるまえにおーでころんをつけた。
+- UK :: Перед виходом я побризкався одеколоном.
+- FOCUS :: オーデコロン
+
+* Sense s-1031900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b33c115a4f4228dc0e273a66f5798d9c3436b3995ec02ecbbd4e2faca943de4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031900-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eau de cologne
+*** en-s-1031900-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reukwater
+*** en-s-1031900-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boldoot
+*** en-s-1031900-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {niet alg.} Keuls water
+** Ukrainian glosses
+
+* Sense s-1031900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 831debbfb92c009455725e6ca338eff28368e17f7ed4cf2e26f2116c234fa2d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031900-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eau de Cologne
+*** en-s-1031900-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kölnischwasser
+** Ukrainian glosses
+
+* Sense s-1031900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d7e3135f3b584f82b83c1b1a46241a393bfa47a33c4a0f38cc89e9051a6b2587
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031900-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((фр.) eau de Cologne) одеколон
+** Ukrainian glosses
+
+* Sense s-1031900-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: dea6d212d2e51387ded6271fc861c9e489f85c69a1bc355f99314b9fa8dc20fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031900-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: agua de colonia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーデコロン

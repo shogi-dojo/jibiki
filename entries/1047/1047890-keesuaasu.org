@@ -1,0 +1,86 @@
+#+TITLE: ケースアース
+#+JMDICT_ID: 1047890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ケースアース
+#+ROMAJI: keesuaasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1047890-001
+:PROPERTIES:
+:TEXT: ケースアース
+:NO_KANJI: false
+:END:
+** Reading rd-1047890-002
+:PROPERTIES:
+:TEXT: ケース・アース
+:NO_KANJI: false
+:END:
+
+* Sense s-1047890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c6290b096fb265c718e381c6b5332e9f4b4b4ef02dd1bc491c902a78532de871
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1047890-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: case earth
+** English glosses
+- chassis ground
+- frame ground
+** Ukrainian glosses
+*** uk-s-1047890-001-001
+:PROPERTIES:
+:END:
+- text :: заземлення на корпус; заземлення на шасі
+** Learner notes
+*** note-s-1047890-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехнічний термін: металевий корпус приладу слугує «землею».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1047890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この機械はケースアースが必要だ。
+- READING :: このきかいはけーすあーすがひつようだ。
+- UK :: Цей прилад потребує заземлення на корпус.
+- FOCUS :: ケースアース
+
+* Sense s-1047890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2b69e94f83fef208f7bcb0e1d68dcbec1b1a6447d85627a8d5d710be0795e5e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gehäuseerdung
+** Ukrainian glosses

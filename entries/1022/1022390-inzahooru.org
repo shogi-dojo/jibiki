@@ -1,0 +1,96 @@
+#+TITLE: インザホール
+#+JMDICT_ID: 1022390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インザホール
+#+ROMAJI: inzahooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1022390-001
+:PROPERTIES:
+:TEXT: インザホール
+:NO_KANJI: false
+:END:
+** Reading rd-1022390-002
+:PROPERTIES:
+:TEXT: イン・ザ・ホール
+:NO_KANJI: false
+:END:
+
+* Sense s-1022390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 610ff7fa34d2e47df82f75a17d5a104fe22d57a0529844215c19cd3268f8b85a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- in the hole
+** Ukrainian glosses
+*** uk-s-1022390-001-001
+:PROPERTIES:
+:END:
+- text :: у невигідному становищі за рахунком (бейсбол)
+** Learner notes
+*** note-s-1022390-001-001
+:PROPERTIES:
+:END:
+- UK :: Про відбивача чи пітчера, що програє в рахунку м'ячів і страйків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1022390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 打者はインザホールに追い込まれた。
+- READING :: だしゃはいんざほーるにおいこまれた。
+- UK :: Відбивач опинився в невигідному становищі за рахунком.
+- FOCUS :: インザホール
+
+* Sense s-1022390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4350eeaafb7f0a028eb828cc353668af7217a7dee1988c4dc481f485e0d0a63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spieler mit schlechtem Schlag- bzw. Wurfergebnis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1022390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1022390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インザホール

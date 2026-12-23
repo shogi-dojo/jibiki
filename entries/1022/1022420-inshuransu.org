@@ -1,0 +1,140 @@
+#+TITLE: インシュランス
+#+JMDICT_ID: 1022420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インシュランス
+#+ROMAJI: inshuransu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1022420-001
+:PROPERTIES:
+:TEXT: インシュランス
+:NO_KANJI: false
+:END:
+** Reading rd-1022420-002
+:PROPERTIES:
+:TEXT: インシュアランス
+:NO_KANJI: false
+:END:
+
+* Sense s-1022420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a738265662cefb8c8b489e764de5284c8b4bb745d75f4132bd0d07641096353
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- insurance
+** Ukrainian glosses
+*** uk-s-1022420-001-001
+:PROPERTIES:
+:END:
+- text :: страхування; страховка
+** Learner notes
+*** note-s-1022420-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайне японське слово — 保険; запозичення трапляється в назвах компаній і полісів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1022420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 旅行の前にインシュランスに入った。
+- READING :: りょこうのまえにいんしゅらんすにはいった。
+- UK :: Перед подорожжю я оформив страховку.
+- FOCUS :: インシュランス
+
+* Sense s-1022420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8f0a9f86385469def66f9cd999b80f8757a38c17bf6f2bc74e8af0cd5a45a897
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Versicherung
+** Ukrainian glosses
+
+* Sense s-1022420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7766f510ff4a2c1a6a343961cdc3f9e7682a930820bbba03501c94588dc355a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022420-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: biztosítás
+** Ukrainian glosses
+
+* Sense s-1022420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 00e3cf154e1c58dbfd3f7a764fac9236b19cdfc41eb3d9f5350c164d0e4f7e9e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022420-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: assurans
+*** en-s-1022420-004-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: försäkring
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1022420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1022420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インシュアランス

@@ -1,0 +1,124 @@
+#+TITLE: アングラマネー
+#+JMDICT_ID: 1019890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アングラマネー
+#+ROMAJI: anguramanee
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1019890-001
+:PROPERTIES:
+:TEXT: アングラマネー
+:NO_KANJI: false
+:END:
+** Reading rd-1019890-002
+:PROPERTIES:
+:TEXT: アングラ・マネー
+:NO_KANJI: false
+:END:
+
+* Sense s-1019890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8339141c07780ecd8d6b495c272b3fb29b45b9b6945759a12a326c6e121bd9ce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- underground money
+** Ukrainian glosses
+*** uk-s-1019890-001-001
+:PROPERTIES:
+:END:
+- text :: тіньові гроші; брудні гроші
+** Learner notes
+*** note-s-1019890-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від アンダーグラウンドマネー: кошти з тіньової економіки чи злочинів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1019890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 警察はアングラマネーの流れを調べている。
+- READING :: けいさつはあんぐらまねーのながれをしらべている。
+- UK :: Поліція з'ясовує, куди йдуть тіньові гроші.
+- FOCUS :: アングラマネー
+
+* Sense s-1019890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2bbd4352cdc57601f03ef9927b4b3f4c38d32fdaffe7f0df1c13f5b2f70e1db2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwarzgeld
+** Ukrainian glosses
+
+* Sense s-1019890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 00c1b1c900423d5d79e507b1c470982f8ce99174308d2bb7d0df281295505047
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019890-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dinero proveniente de la economía sumergida
+*** en-s-1019890-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dinero negro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1019890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1019890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アングラマネー

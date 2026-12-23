@@ -1,0 +1,232 @@
+#+TITLE: コンベア
+#+JMDICT_ID: 1053820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンベア
+#+ROMAJI: konbea
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1053820-001
+:PROPERTIES:
+:TEXT: コンベア
+:NO_KANJI: false
+:END:
+** Reading rd-1053820-002
+:PROPERTIES:
+:TEXT: コンベヤ
+:NO_KANJI: false
+:END:
+** Reading rd-1053820-003
+:PROPERTIES:
+:TEXT: コンベヤー
+:NO_KANJI: false
+:END:
+** Reading rd-1053820-004
+:PROPERTIES:
+:TEXT: コンベアー
+:NO_KANJI: false
+:END:
+
+* Sense s-1053820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19b6c60ad9336f4137ec51bc39731721b7f17c194d99d0c3dc1097c641504e89
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- conveyor
+- conveyor belt
+** Ukrainian glosses
+*** uk-s-1053820-001-001
+:PROPERTIES:
+:END:
+- text :: конвеєр; стрічковий транспортер
+** Learner notes
+*** note-s-1053820-001-001
+:PROPERTIES:
+:END:
+- UK :: Також про стрічку в суші-ресторані: 回転寿司のコンベア. Пишуть і コンベヤー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1053820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 回転寿司のコンベアに皿が流れている。
+- READING :: かいてんずしのこんべあにさらがながれている。
+- UK :: Конвеєром у суші-ресторані пливуть тарілки.
+- FOCUS :: コンベア
+
+* Sense s-1053820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc35e5416e3b479ab6945ae001c2a59d8e10bae429293c57bed4b56aabbe7e08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1053820-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: transportband
+*** en-s-1053820-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: transporteur
+*** en-s-1053820-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lopende band
+*** en-s-1053820-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sorteerband
+*** en-s-1053820-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: roedelbaan
+** Ukrainian glosses
+
+* Sense s-1053820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 34e122b2f2d2169e1b66441cb16a480cf2f2e4512f4d29cf0472b95161ac8b12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1053820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fließband
+*** en-s-1053820-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Förderband
+*** en-s-1053820-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: laufendes Band
+** Ukrainian glosses
+
+* Sense s-1053820-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 078855e9d0b42512f2d787998b2a7513ea1bf53d9b0c037985f9f82ad1b9c3c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1053820-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szállítmányozó
+*** en-s-1053820-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szállítószalag
+*** en-s-1053820-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szállítószalag
+*** en-s-1053820-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: konvejor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1053820-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1053820-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンベヤー
+** Accent accent-rd-1053820-004-001
+:PROPERTIES:
+:TARGET_ID: rd-1053820-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンベアー

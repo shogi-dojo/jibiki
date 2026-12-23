@@ -1,0 +1,174 @@
+#+TITLE: シェーマ
+#+JMDICT_ID: 1059910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シェーマ
+#+ROMAJI: sheema
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1059910-001
+:PROPERTIES:
+:TEXT: シェーマ
+:NO_KANJI: false
+:END:
+
+* Sense s-1059910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 58661506138f3be9d2193c422606701e10db10db78d3d70c7cb1b6786b0619d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1059910-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Schema
+** English glosses
+- scheme
+- schema
+** Ukrainian glosses
+*** uk-s-1059910-001-001
+:PROPERTIES:
+:END:
+- text :: схема; шаблон
+** Learner notes
+*** note-s-1059910-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово з психології й філософії про узагальнену структуру знань; японською також 図式.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1059910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この図はシェーマとして分かりやすい。
+- READING :: このずはしぇーまとしてわかりやすい。
+- UK :: Як схема цей малюнок дуже зрозумілий.
+- FOCUS :: シェーマ
+
+* Sense s-1059910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b7a6f74667d2b38041248beb661a4f9de2aa98dbb9289afdf08afc5acea6cf5b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1059910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schema
+*** en-s-1059910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Diagramm
+** Ukrainian glosses
+
+* Sense s-1059910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5ebb272cd0244568cc7e71548d8198e34516d731e9afc5c7a49a7798678294ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1059910-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cselszövény
+*** en-s-1059910-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elrendezés
+*** en-s-1059910-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összeállítás
+*** en-s-1059910-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vázlat
+*** en-s-1059910-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beszédalakzat
+*** en-s-1059910-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szkéma
+*** en-s-1059910-003-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szóalakzat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1059910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1059910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シェーマ

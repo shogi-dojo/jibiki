@@ -1,0 +1,111 @@
+#+TITLE: コンストラクタ
+#+JMDICT_ID: 1052220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンストラクタ
+#+ROMAJI: konsutorakuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1052220-001
+:PROPERTIES:
+:TEXT: コンストラクタ
+:NO_KANJI: false
+:END:
+** Reading rd-1052220-002
+:PROPERTIES:
+:TEXT: コンストラクター
+:NO_KANJI: false
+:END:
+
+* Sense s-1052220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 501154a4c92a192b250e6dcc561fc3773ae06226cc5255ee560e8ff796ba5ce0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- constructor
+** Ukrainian glosses
+*** uk-s-1052220-001-001
+:PROPERTIES:
+:END:
+- text :: конструктор (у програмуванні)
+** Learner notes
+*** note-s-1052220-001-001
+:PROPERTIES:
+:END:
+- UK :: Метод, що створює й ініціалізує об'єкт; у «Формулі-1» так називають також команду-виробника болідів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1052220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クラスのコンストラクタで初期値を設定した。
+- READING :: くらすのこんすとらくたでしょきちをせっていした。
+- UK :: Я задав початкові значення в конструкторі класу.
+- FOCUS :: コンストラクタ
+
+* Sense s-1052220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebe0e282f78ea9534dfbd5fdfadf17a55d35e38b012603d609be3b3ecb312b62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1052220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konstrukteur
+*** en-s-1052220-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erbauer
+** Ukrainian glosses
+
+* Sense s-1052220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 09db88100b6c242512a960c5c8b4a68a71f6cba0a66991060c846c7c3aa10b04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1052220-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Constructor
+*** en-s-1052220-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konstruktor (Klassenmethode zum Erzeugen eines Objekts)
+** Ukrainian glosses

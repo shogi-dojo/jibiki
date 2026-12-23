@@ -1,0 +1,107 @@
+#+TITLE: ケミカルシューズ
+#+JMDICT_ID: 1048160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ケミカルシューズ
+#+ROMAJI: kemikarushuuzu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048160-001
+:PROPERTIES:
+:TEXT: ケミカルシューズ
+:NO_KANJI: false
+:END:
+** Reading rd-1048160-002
+:PROPERTIES:
+:TEXT: ケミカル・シューズ
+:NO_KANJI: false
+:END:
+
+* Sense s-1048160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 00c3bba521c3f469f6bfe150956e8f304ad690bb200faacf39654e10535a24db
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ケミカル・2
+*** Language sources
+**** Language source ls-s-1048160-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: chemical shoes
+** English glosses
+- footwear made from synthetic materials
+- imitation leather shoes
+** Ukrainian glosses
+*** uk-s-1048160-001-001
+:PROPERTIES:
+:END:
+- text :: взуття із синтетики; взуття зі штучної шкіри
+** Learner notes
+*** note-s-1048160-001-001
+:PROPERTIES:
+:END:
+- UK :: Недороге взуття з вінілу чи штучної шкіри; в Японії ним здавна славиться Кобе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ケミカルシューズは安くて雨にも強い。
+- READING :: けみかるしゅーずはやすくてあめにもつよい。
+- UK :: Взуття зі штучної шкіри дешеве й не боїться дощу.
+- FOCUS :: ケミカルシューズ
+
+* Sense s-1048160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b9deb1b7ee26876f0f67f4eb9f39bee4eba4bfc79199c56b78b26eb3d11068d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kunstlederschuhe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ケミカルシューズ

@@ -1,0 +1,118 @@
+#+TITLE: オフライン
+#+JMDICT_ID: 1034840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オフライン
+#+ROMAJI: ofurain
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1034840-001
+:PROPERTIES:
+:TEXT: オフライン
+:NO_KANJI: false
+:END:
+
+* Sense s-1034840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c2f3c314e831808a2fdeadc7d5bfd28455206f7aa5a06032c1b21c37b9a6747
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+** English glosses
+- offline
+** Ukrainian glosses
+*** uk-s-1034840-001-001
+:PROPERTIES:
+:END:
+- text :: офлайн; поза мережею
+** Learner notes
+*** note-s-1034840-001-001
+:PROPERTIES:
+:END:
+- UK :: Без підключення до інтернету; також про зустрічі наживо, на відміну від онлайн.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1034840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地図アプリはオフラインでも使える。
+- READING :: このちずあぷりはおふらいんでもつかえる。
+- UK :: Цією картографічною програмою можна користуватися й офлайн.
+- FOCUS :: オフライン
+
+* Sense s-1034840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: afd65a02f87573e57dd55f91cb995da7c17a1a2d36e89d81607096be60522402
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034840-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～の} offline
+** Ukrainian glosses
+
+* Sense s-1034840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 749e4c02794beee6765b3ff212dbc39c8a09e5ce458c0e606bcb8cf824fec716
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034840-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Offline-Betrieb (Betriebsart von Geräten, bei denen diese getrennt vom Netzwerk arbeiten)
+*** en-s-1034840-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: off-line…
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1034840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1034840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オフライン

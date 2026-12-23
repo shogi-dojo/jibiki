@@ -1,0 +1,116 @@
+#+TITLE: グレードアップ
+#+JMDICT_ID: 1047540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グレードアップ
+#+ROMAJI: gureedoappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1047540-001
+:PROPERTIES:
+:TEXT: グレードアップ
+:NO_KANJI: false
+:END:
+** Reading rd-1047540-002
+:PROPERTIES:
+:TEXT: グレード・アップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1047540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d61ac2231c57ac63ef24d5d32e397cdbc0e34e392d966b4ad242c8c8e300f997
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+- vt
+*** Language sources
+**** Language source ls-s-1047540-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: grade up
+** English glosses
+- upgrade
+- update
+** Ukrainian glosses
+*** uk-s-1047540-001-001
+:PROPERTIES:
+:END:
+- text :: підвищення класу; покращення; апгрейд
+** Learner notes
+*** note-s-1047540-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай із する: 部屋をグレードアップする — перейти в номер вищого класу. Про оновлення програм частіше кажуть アップデート.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1047540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホテルの部屋をグレードアップしてもらった。
+- READING :: ほてるのへやをぐれーどあっぷしてもらった。
+- UK :: Нам підвищили клас номера в готелі.
+- FOCUS :: グレードアップして
+
+* Sense s-1047540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 700b4564de860d07db43fd0b4e0016e34ca03d53c354ba1b1620d87b58497295
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ein Upgrade durchführen
+*** en-s-1047540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Upgrade
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1047540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1047540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: グレードアップ

@@ -1,0 +1,134 @@
+#+TITLE: オールディーズ
+#+JMDICT_ID: 1033640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オールディーズ
+#+ROMAJI: oorudiizu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1033640-001
+:PROPERTIES:
+:TEXT: オールディーズ
+:NO_KANJI: false
+:END:
+
+* Sense s-1033640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6c2b09af6dff74a7251fe4cbfa0930adf101d8e5db7e9c2e88bcc2a08741f7d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- oldies
+** Ukrainian glosses
+*** uk-s-1033640-001-001
+:PROPERTIES:
+:END:
+- text :: старі хіти; ретромузика
+** Learner notes
+*** note-s-1033640-001-001
+:PROPERTIES:
+:END:
+- UK :: Здебільшого про американську поп-музику 1950–60-х років.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1033640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父はオールディーズが大好きだ。
+- READING :: ちちはおーるでぃーずがだいすきだ。
+- UK :: Батько обожнює старі хіти.
+- FOCUS :: オールディーズ
+
+* Sense s-1033640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8395ff0b0a46b794c6b338c3aa157555019f0a8c5c44f10dbebd078fd859751c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033640-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {muz.} oud nummer
+*** en-s-1033640-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eentje uit de oude doos
+** Ukrainian glosses
+
+* Sense s-1033640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4c79066b6df7804c268b5c8ca0d7754b7b0582f43a1a1839f00d6cfe691a6aa3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033640-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oldies
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1033640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1033640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オールディーズ
+** Accent accent-rd-1033640-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1033640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オールディーズ

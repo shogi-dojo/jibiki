@@ -1,0 +1,158 @@
+#+TITLE: グロッサリー
+#+JMDICT_ID: 1047810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グロッサリー
+#+ROMAJI: gurossarii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1047810-001
+:PROPERTIES:
+:TEXT: グロッサリー
+:NO_KANJI: false
+:END:
+** Reading rd-1047810-002
+:PROPERTIES:
+:TEXT: グロサリー
+:NO_KANJI: false
+:END:
+
+* Sense s-1047810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41ffcaf0996a0568578f52ac599faccbc9c302e3cb41a9cbd504ab3026535a4c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- glossary
+** Ukrainian glosses
+*** uk-s-1047810-001-001
+:PROPERTIES:
+:END:
+- text :: глосарій; словник термінів
+** Learner notes
+*** note-s-1047810-001-001
+:PROPERTIES:
+:END:
+- UK :: Список спеціальних слів із поясненнями, зазвичай наприкінці книжки; японською також 用語集.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1047810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本の最後にグロッサリーが付いている。
+- READING :: ほんのさいごにぐろっさりーがついている。
+- UK :: Наприкінці книжки є глосарій.
+- FOCUS :: グロッサリー
+
+* Sense s-1047810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6ae8438904efaf2ec887fa98d8f9b3a094c0cad536005777e9500995f14451a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glossar
+** Ukrainian glosses
+
+* Sense s-1047810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: de949b33f47c348401e520192333069960b2965dfe43bb81d957da0fe1f78c7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047810-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: glosszárium
+*** en-s-1047810-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szójegyzék
+** Ukrainian glosses
+
+* Sense s-1047810-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 78d37fea6377bd7c2830a8e994813a908f34baa7150e22ea9c4cfb0df2dafb03
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047810-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) glossary) глоссарий
+** Ukrainian glosses
+
+* Sense s-1047810-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: be59cdacdf1c32fe213092b7f0c1da1f27b12ce74606610a86e89985e9fed2f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1047810-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: glosario
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1047810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1047810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: グロッサリー

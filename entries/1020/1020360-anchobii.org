@@ -1,0 +1,201 @@
+#+TITLE: アンチョビー
+#+JMDICT_ID: 1020360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アンチョビー
+#+ROMAJI: anchobii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1020360-001
+:PROPERTIES:
+:TEXT: アンチョビー
+:NO_KANJI: false
+:END:
+** Reading rd-1020360-002
+:PROPERTIES:
+:TEXT: アンチョビ
+:NO_KANJI: false
+:END:
+
+* Sense s-1020360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7161827aa0ea51ef5e92e7f3b216980e762c14512f35cd67825f56a79afc20b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- anchovy
+** Ukrainian glosses
+*** uk-s-1020360-001-001
+:PROPERTIES:
+:END:
+- text :: анчоус
+** Learner notes
+*** note-s-1020360-001-001
+:PROPERTIES:
+:END:
+- UK :: Здебільшого про солоні анчоуси в олії для піци й пасти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1020360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ピザにアンチョビーをのせた。
+- READING :: ぴざにあんちょびーをのせた。
+- UK :: Я поклав на піцу анчоуси.
+- FOCUS :: アンチョビー
+
+* Sense s-1020360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1a7adab74dcfa848fd69a1e5721fcbca9b4d956812ff0df8c7e5e7ae4cf172df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020360-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} ansjovis
+*** en-s-1020360-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Engraulis encrasicholus
+** Ukrainian glosses
+
+* Sense s-1020360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bc4dbb0afb6d4280fdf1637f94e2e2f01a0423baaef2a786ba103c5b4cad9f2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020360-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anschovis
+*** en-s-1020360-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sardelle
+** Ukrainian glosses
+
+* Sense s-1020360-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: da97095c40c371397d7a0a0db260e5425963d28b6bd9a4e00230e7d8a474a3ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020360-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ajóka
+** Ukrainian glosses
+
+* Sense s-1020360-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 38e99bc8f2a7912f38d6b6c51154844ea2e6b33f2a1bc3be3e89016d3092f25b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020360-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anchoa
+** Ukrainian glosses
+
+* Sense s-1020360-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 16863c35d749d60c2dfd84dbc0c6956f85aefb6b123f23f023827e8be22343e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020360-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sardell
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1020360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1020360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アンチョビー
+** Accent accent-rd-1020360-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1020360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アンチョビー

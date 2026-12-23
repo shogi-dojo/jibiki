@@ -1,0 +1,99 @@
+#+TITLE: シルミン
+#+JMDICT_ID: 1063320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シルミン
+#+ROMAJI: shirumin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1063320-001
+:PROPERTIES:
+:TEXT: シルミン
+:NO_KANJI: false
+:END:
+
+* Sense s-1063320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5dde922838ccdae5f6397b9a409b64b8385e3bc41f8c9bce387e6c451b3b0fcb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1063320-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Silumin
+** English glosses
+- aluminium and sicilicum alloy
+** Ukrainian glosses
+*** uk-s-1063320-001-001
+:PROPERTIES:
+:END:
+- text :: силумін
+** Learner notes
+*** note-s-1063320-001-001
+:PROPERTIES:
+:END:
+- UK :: Легкий сплав алюмінію з кремнієм для литих деталей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1063320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このエンジン部品はシルミンで作られている。
+- READING :: このえんじんぶひんはしるみんでつくられている。
+- UK :: Ця деталь двигуна відлита із силуміну.
+- FOCUS :: シルミン
+
+* Sense s-1063320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1917ac3a024ed877cefaee18dcef736741c7860d3387db93f897498bf9a0ac46
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1063320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Silumin (Leichtmetalllegierung aus Aluminium u. Silizium; Wz.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1063320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1063320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シルミン

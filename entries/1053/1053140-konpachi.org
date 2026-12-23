@@ -1,0 +1,146 @@
+#+TITLE: コンパチ
+#+JMDICT_ID: 1053140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンパチ
+#+ROMAJI: konpachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1053140-001
+:PROPERTIES:
+:TEXT: コンパチ
+:NO_KANJI: false
+:END:
+
+* Sense s-1053140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33c87f95ce0b81f4778bbe4d2e711c250bc2d9ca8a69778f4289ff4a0cc7d5b8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- コンパチビリティ
+** English glosses
+- compatibility
+** Ukrainian glosses
+*** uk-s-1053140-001-001
+:PROPERTIES:
+:END:
+- text :: сумісність
+** Learner notes
+*** note-s-1053140-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від コンパチビリティ, переважно в комп'ютерному жаргоні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1053140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2c9a2ee75ffa9bb2c4a499d5506156ad585e1a5be1de34c1ee864809f902e5a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+*** Miscellaneous and register
+- abbr
+** English glosses
+- compatible
+** Ukrainian glosses
+*** uk-s-1053140-002-001
+:PROPERTIES:
+:END:
+- text :: сумісний
+** Learner notes
+*** note-s-1053140-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне скорочення: コンパチ機 — сумісний пристрій; також про ігри, що виходять на кількох приставках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1053140-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この機種は前のモデルとコンパチだ。
+- READING :: このきしゅはまえのもでるとこんぱちだ。
+- UK :: Цей пристрій сумісний із попередньою моделлю.
+- FOCUS :: コンパチ
+
+* Sense s-1053140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 18744c0a18d42c9f1e6f9961ff1a57413e460deb29784727d7d8338f378e383a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1053140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kompatibilität (Abk.)
+** Ukrainian glosses
+
+* Sense s-1053140-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ec42eadeb3962a29a5aaaaf233677cfb5e647c764b933c105c92ae1881367e9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1053140-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összeegyeztethető
+*** en-s-1053140-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összeférhető
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1053140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1053140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンパチ

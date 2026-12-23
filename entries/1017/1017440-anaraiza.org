@@ -1,0 +1,148 @@
+#+TITLE: アナライザ
+#+JMDICT_ID: 1017440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アナライザ
+#+ROMAJI: anaraiza
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1017440-001
+:PROPERTIES:
+:TEXT: アナライザ
+:NO_KANJI: false
+:END:
+** Reading rd-1017440-002
+:PROPERTIES:
+:TEXT: アナライザー
+:NO_KANJI: false
+:END:
+
+* Sense s-1017440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: abe999417df6df61223de24fb46c074121745772dfb5003c692302f529ccce38
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- analyzer
+** Ukrainian glosses
+*** uk-s-1017440-001-001
+:PROPERTIES:
+:END:
+- text :: аналізатор
+** Learner notes
+*** note-s-1017440-001-001
+:PROPERTIES:
+:END:
+- UK :: Прилад або програма для аналізу, наприклад газоаналізатор чи аналізатор спектра; також пишуть アナライザー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1017440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場で新しいアナライザを使い始めた。
+- READING :: こうじょうであたらしいあならいざをつかいはじめた。
+- UK :: На заводі почали використовувати новий аналізатор.
+- FOCUS :: アナライザ
+
+* Sense s-1017440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 321a9fa3ad1248d5d40ddbcb9318f9e3c6c5834bd8b382c0f64316dcfc74508e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1017440-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: analysator
+*** en-s-1017440-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {i.h.b.} beeldontleder
+** Ukrainian glosses
+
+* Sense s-1017440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 20711207f23a7075fa715bd09287890fd68cb1af24b9a073611fa191f5d2e062
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1017440-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Analysator
+*** en-s-1017440-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Analysegerät
+** Ukrainian glosses
+
+* Sense s-1017440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 35385ca283c6e0ecbe1c64334a9d2b02a731c7ab0ba63aaf74cf6962545c3b4f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1017440-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: analizador
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1017440-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1017440-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アナライザー

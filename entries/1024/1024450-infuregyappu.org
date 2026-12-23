@@ -1,0 +1,122 @@
+#+TITLE: インフレギャップ
+#+JMDICT_ID: 1024450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インフレギャップ
+#+ROMAJI: infuregyappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1024450-001
+:PROPERTIES:
+:TEXT: インフレギャップ
+:NO_KANJI: false
+:END:
+** Reading rd-1024450-002
+:PROPERTIES:
+:TEXT: インフレ・ギャップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1024450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 751c6ca42845cc603d235cca5b9e092cdfd1a73151dab15ae73a4ffb9ecd938d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inflationary gap
+** Ukrainian glosses
+*** uk-s-1024450-001-001
+:PROPERTIES:
+:END:
+- text :: інфляційний розрив
+** Learner notes
+*** note-s-1024450-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний термін: попит перевищує можливості виробництва, і ціни зростають.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1024450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 経済学の授業でインフレギャップを学んだ。
+- READING :: けいざいがくのじゅぎょうでいんふれぎゃっぷをまなんだ。
+- UK :: На заняттях з економіки ми вивчали інфляційний розрив.
+- FOCUS :: インフレギャップ
+
+* Sense s-1024450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5aadee42ced3a15a456f7258c051039119861ebb85afc3c0bd16b7cbfcb61976
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1024450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inflatorische Lücke
+*** en-s-1024450-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inflationslücke
+** Ukrainian glosses
+
+* Sense s-1024450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a541867b411b063c4b4a4be4c456566808033abd71fc53abfd0b195f6a764c7e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1024450-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inflationsgap
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1024450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1024450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インフレギャップ

@@ -1,0 +1,99 @@
+#+TITLE: アポリア
+#+JMDICT_ID: 1018510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アポリア
+#+ROMAJI: aporia
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1018510-001
+:PROPERTIES:
+:TEXT: アポリア
+:NO_KANJI: false
+:END:
+
+* Sense s-1018510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dc98d35dac0d4caf8035eeecd5e0a5b4f2b860ae86f271def128279f505404aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1018510-001-001
+:PROPERTIES:
+:LANG: gre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- aporia
+** Ukrainian glosses
+*** uk-s-1018510-001-001
+:PROPERTIES:
+:END:
+- text :: апорія; нерозв'язна суперечність
+** Learner notes
+*** note-s-1018510-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософський термін про задачу, у якій однаково переконливі аргументи ведуть до протилежних висновків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1018510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題は一種のアポリアだ。
+- READING :: このもんだいはいっしゅのあぽりあだ。
+- UK :: Ця проблема — своєрідна апорія.
+- FOCUS :: アポリア
+
+* Sense s-1018510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ba724dddf8678e8334937a682e1b2e57e5150fe88a45454a3841f188f61496e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aporie (Unlösbarkeit eines logischen Problems)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1018510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1018510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アポリア

@@ -1,0 +1,152 @@
+#+TITLE: サイドブレーキ
+#+JMDICT_ID: 1055930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サイドブレーキ
+#+ROMAJI: saidobureeki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1055930-001
+:PROPERTIES:
+:TEXT: サイドブレーキ
+:NO_KANJI: false
+:END:
+** Reading rd-1055930-002
+:PROPERTIES:
+:TEXT: サイド・ブレーキ
+:NO_KANJI: false
+:END:
+
+* Sense s-1055930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9cee39fed23c45a26122d1e588321b3c8dc365919d07641343ce51e54a663673
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- パーキングブレーキ
+*** Language sources
+**** Language source ls-s-1055930-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: side brake
+** English glosses
+- handbrake
+- parking brake
+- emergency brake
+** Ukrainian glosses
+*** uk-s-1055930-001-001
+:PROPERTIES:
+:END:
+- text :: ручне гальмо; стоянкове гальмо
+** Learner notes
+*** note-s-1055930-001-001
+:PROPERTIES:
+:END:
+- UK :: Японське утворення; його «тягнуть»: サイドブレーキを引く.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1055930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 車を止めてサイドブレーキを引いた。
+- READING :: くるまをとめてさいどぶれーきをひいた。
+- UK :: Я зупинив машину й затягнув ручне гальмо.
+- FOCUS :: サイドブレーキ
+
+* Sense s-1055930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa01980274ed877ee83a7774cf79ace728248058f479b3bfd86dd7acb6e7991d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055930-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handrem
+*** en-s-1055930-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parkeerrem
+** Ukrainian glosses
+
+* Sense s-1055930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ff071356a8c843768a2b6379526cc4421092bfabd7f415648dd9585b0e247948
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Handbremse (an der Seite des Fahrersitzes)
+** Ukrainian glosses
+
+* Sense s-1055930-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fb35c47f03928a29b3895fdd4232cbc63bab750fa3b06f23d2fd837e9498be77
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055930-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((яп.) от (англ.) side + brake) (авт.) стояночный тормоз
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1055930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1055930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サイドブレーキ

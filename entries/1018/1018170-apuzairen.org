@@ -1,0 +1,108 @@
+#+TITLE: アプザイレン
+#+JMDICT_ID: 1018170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アプザイレン
+#+ROMAJI: apuzairen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1018170-001
+:PROPERTIES:
+:TEXT: アプザイレン
+:NO_KANJI: false
+:END:
+** Reading rd-1018170-002
+:PROPERTIES:
+:TEXT: アップザイレン
+:NO_KANJI: false
+:END:
+
+* Sense s-1018170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6b2cec0cb74ef5c9733b90b51fcbf0ca1a180e7b3ee8c97dfbeec90f91baf70c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Cross-references
+- 懸垂下降
+*** Language sources
+**** Language source ls-s-1018170-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Abseilen
+** English glosses
+- abseiling
+- rappelling
+** Ukrainian glosses
+*** uk-s-1018170-001-001
+:PROPERTIES:
+:END:
+- text :: спуск по мотузці; дюльфер
+** Learner notes
+*** note-s-1018170-001-001
+:PROPERTIES:
+:END:
+- UK :: Альпіністський термін з німецької; як дієслово — アプザイレンする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1018170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 岩場をアプザイレンで下りた。
+- READING :: いわばをあぷざいれんでおりた。
+- UK :: Ми спустилися зі скелі по мотузці.
+- FOCUS :: アプザイレン
+
+* Sense s-1018170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6525abb914fea49509036f1fca535e152fa5af505186341ea44c39c04d7e8f1d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abseilen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1018170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1018170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アプザイレン

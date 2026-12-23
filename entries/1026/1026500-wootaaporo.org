@@ -1,0 +1,126 @@
+#+TITLE: ウォーターポロ
+#+JMDICT_ID: 1026500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウォーターポロ
+#+ROMAJI: wootaaporo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1026500-001
+:PROPERTIES:
+:TEXT: ウォーターポロ
+:NO_KANJI: false
+:END:
+** Reading rd-1026500-002
+:PROPERTIES:
+:TEXT: ウオーターポロ
+:NO_KANJI: false
+:END:
+** Reading rd-1026500-003
+:PROPERTIES:
+:TEXT: ウォーター・ポロ
+:NO_KANJI: false
+:END:
+** Reading rd-1026500-004
+:PROPERTIES:
+:TEXT: ウオーター・ポロ
+:NO_KANJI: false
+:END:
+
+* Sense s-1026500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 083cd63cefc92c2b7ae40ada7aae7f9a2a166c3c6e49177dd88d83c63df3c127
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 水球
+** English glosses
+- water polo
+** Ukrainian glosses
+*** uk-s-1026500-001-001
+:PROPERTIES:
+:END:
+- text :: водне поло
+** Learner notes
+*** note-s-1026500-001-001
+:PROPERTIES:
+:END:
+- UK :: Командна гра з м'ячем у басейні; японською також 水球.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1026500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兄は大学でウォーターポロをしていた。
+- READING :: あにはだいがくでうぉーたーぽろをしていた。
+- UK :: Брат в університеті грав у водне поло.
+- FOCUS :: ウォーターポロ
+
+* Sense s-1026500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 312b21a6bc63b142227b795d340363a66b8b6820fa34814503732e18ac18d5ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasserball
+** Ukrainian glosses
+
+* Sense s-1026500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2bfb63f2a8c2d2d65536a7247495547fe5026aa4486c527811a2c95ff119a649
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026500-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) water-polo) ватерполо, водное поло
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1026500-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1026500-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウオーターポロ

@@ -1,0 +1,144 @@
+#+TITLE: オーバードクター
+#+JMDICT_ID: 1032530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーバードクター
+#+ROMAJI: oobaadokutaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1032530-001
+:PROPERTIES:
+:TEXT: オーバードクター
+:NO_KANJI: false
+:END:
+** Reading rd-1032530-002
+:PROPERTIES:
+:TEXT: オーバー・ドクター
+:NO_KANJI: false
+:END:
+
+* Sense s-1032530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e6ff23b6a13ae93ff3b265357cc0cd9903bcbd11f116c6a9b614717b6bf4654a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1032530-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: over doctor
+** English glosses
+- unemployed person with a PhD
+** Ukrainian glosses
+*** uk-s-1032530-001-001
+:PROPERTIES:
+:END:
+- text :: доктор філософії (PhD) без постійної роботи
+** Learner notes
+*** note-s-1032530-001-001
+:PROPERTIES:
+:END:
+- UK :: Науковець зі ступенем, який не знайшов посади; відома суспільна проблема в Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1032530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大学院を出てもオーバードクターになる人が多い。
+- READING :: だいがくいんをでてもおーばーどくたーになるひとがおおい。
+- UK :: Багато хто й після аспірантури лишається без постійної роботи.
+- FOCUS :: オーバードクター
+
+* Sense s-1032530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d5ac9c9afc45678c8728cd289d93f898d3c130b64a2511ab5f1506b6f76dbb03
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- postdoctoral fellow
+- postdoc
+** Ukrainian glosses
+*** uk-s-1032530-002-001
+:PROPERTIES:
+:END:
+- text :: постдок
+** Learner notes
+*** note-s-1032530-002-001
+:PROPERTIES:
+:END:
+- UK :: Науковець на тимчасовій посаді після здобуття ступеня; звичайніше ポスドク.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1032530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b41180ba1bf8843c6451bdc6378a426c5868d6d47d31635df5639ed285aeb96f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032530-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gepromoveerde zonder werk
+*** en-s-1032530-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: betrekking
+*** en-s-1032530-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aanstelling
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1032530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1032530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーバードクター

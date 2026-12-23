@@ -1,0 +1,131 @@
+#+TITLE: スキーリフト
+#+JMDICT_ID: 1067850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スキーリフト
+#+ROMAJI: sukiirifuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1067850-001
+:PROPERTIES:
+:TEXT: スキーリフト
+:NO_KANJI: false
+:END:
+** Reading rd-1067850-002
+:PROPERTIES:
+:TEXT: スキー・リフト
+:NO_KANJI: false
+:END:
+
+* Sense s-1067850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ac17b1f696bd7ba1f2a7059ed41c588547a4eeb7fd026f11826d2f42c408768
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ski lift
+- chairlift
+** Ukrainian glosses
+*** uk-s-1067850-001-001
+:PROPERTIES:
+:END:
+- text :: підйомник; крісельний підйомник
+** Learner notes
+*** note-s-1067850-001-001
+:PROPERTIES:
+:END:
+- UK :: Канатний підйомник на гірськолижному курорті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1067850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スキーリフトで山の上まで行った。
+- READING :: すきーりふとでやまのうえまでいった。
+- UK :: Ми піднялися на вершину крісельним підйомником.
+- FOCUS :: スキーリフト
+
+* Sense s-1067850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4926db4fda1f7ab0a047da893328e1348ea88fca8839f352a3f4885055f29d6b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067850-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: skilift
+*** en-s-1067850-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sleeplift
+*** en-s-1067850-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {i.h.b.} stoeltjeslift
+** Ukrainian glosses
+
+* Sense s-1067850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b55d2ef63f659ddd6ef918b927534fb2febed5c65bc52b52aa382e6d6eed8ab4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Skilift
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1067850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1067850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: スキーリフト

@@ -1,0 +1,209 @@
+#+TITLE: インコース
+#+JMDICT_ID: 1022290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インコース
+#+ROMAJI: inkoosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1022290-001
+:PROPERTIES:
+:TEXT: インコース
+:NO_KANJI: false
+:END:
+** Reading rd-1022290-002
+:PROPERTIES:
+:TEXT: イン・コース
+:NO_KANJI: false
+:END:
+
+* Sense s-1022290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24dc603e6602bd80227d2b7ca10a0187b77e29c00667b4fcc2152bea5215e38f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1022290-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: in course
+** English glosses
+- inside track
+** Ukrainian glosses
+*** uk-s-1022290-001-001
+:PROPERTIES:
+:END:
+- text :: внутрішня доріжка; внутрішній бік поворота
+** Learner notes
+*** note-s-1022290-001-001
+:PROPERTIES:
+:END:
+- UK :: Про доріжку ближче до центру стадіону чи траси; слово утворене в Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1022290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はインコースを走って一位になった。
+- READING :: かれはいんこーすをはしっていちいになった。
+- UK :: Він біг внутрішньою доріжкою й прийшов першим.
+- FOCUS :: インコース
+
+* Sense s-1022290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2665346514b805d404310cc33e75078bf7128967fc853b9720227b8b3eee8fc3
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- baseb
+** English glosses
+- inside pitch
+** Ukrainian glosses
+*** uk-s-1022290-002-001
+:PROPERTIES:
+:END:
+- text :: подача з внутрішнього боку (бейсбол)
+** Learner notes
+*** note-s-1022290-002-001
+:PROPERTIES:
+:END:
+- UK :: Про м'яч, кинутий з боку, ближчого до відбивача; протилежне アウトコース.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1022290-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e565e3ab9462c3a8e32b40481701956a0c1e2c36b42aef9f9cf941082e3e42c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022290-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {sportt.} binnenbaan
+** Ukrainian glosses
+
+* Sense s-1022290-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fd5b5fb53a5fb2b6217bcff1dee380ebbd04bcd1c269827781b05729cbbbc70e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022290-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {honkb.} inside
+** Ukrainian glosses
+
+* Sense s-1022290-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 77569edc0b0bbd125b9a2a364d5ea7d5ea29499d45e644a0f1a777b899ce6814
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022290-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inside
+*** en-s-1022290-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Incorner
+** Ukrainian glosses
+
+* Sense s-1022290-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: f18263786d1a10044e2155afda5b6dbe9e3db83c7a9344ee36cb3af1349fe8c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022290-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Innenbahn
+** Ukrainian glosses
+
+* Sense s-1022290-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: d3294f9a99071f63731d550ea6f1a83ca3ff7b664e104d1fc401b8067f7eb6b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022290-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: előnyös helyzet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1022290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1022290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インコース

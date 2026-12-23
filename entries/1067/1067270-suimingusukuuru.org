@@ -1,0 +1,114 @@
+#+TITLE: スイミングスクール
+#+JMDICT_ID: 1067270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スイミングスクール
+#+ROMAJI: suimingusukuuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1067270-001
+:PROPERTIES:
+:TEXT: スイミングスクール
+:NO_KANJI: false
+:END:
+** Reading rd-1067270-002
+:PROPERTIES:
+:TEXT: スイミング・スクール
+:NO_KANJI: false
+:END:
+
+* Sense s-1067270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4be1ec719a61e5c3b09b04374384d6b166e14fa410aa83f99bc93504d6d6ba27
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- swimming school
+** Ukrainian glosses
+*** uk-s-1067270-001-001
+:PROPERTIES:
+:END:
+- text :: школа плавання
+** Learner notes
+*** note-s-1067270-001-001
+:PROPERTIES:
+:END:
+- UK :: Платні курси з плавання, на які в Японії часто ходять діти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1067270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 娘は週に二回スイミングスクールに通っている。
+- READING :: むすめはしゅうににかいすいみんぐすくーるにかよっている。
+- UK :: Донька двічі на тиждень ходить до школи плавання.
+- FOCUS :: スイミングスクール
+
+* Sense s-1067270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1c52540edbb9788386a25ab25245e4a7563abc4d957dbd1c4cf113e46a94225a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwimmschule
+** Ukrainian glosses
+
+* Sense s-1067270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7d2de85bed88eb45f2962d625e62665a8e1f2eae8385e5fbd2d5ff34736a77fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067270-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: simskola
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1067270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1067270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: スイミングスクール

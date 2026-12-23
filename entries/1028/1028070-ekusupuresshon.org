@@ -1,0 +1,202 @@
+#+TITLE: エクスプレッション
+#+JMDICT_ID: 1028070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エクスプレッション
+#+ROMAJI: ekusupuresshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1028070-001
+:PROPERTIES:
+:TEXT: エクスプレッション
+:NO_KANJI: false
+:END:
+** Reading rd-1028070-002
+:PROPERTIES:
+:TEXT: エクスプレション
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1028070-003
+:PROPERTIES:
+:TEXT: エキスプレッション
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1028070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c700f44b4aed13bf15a14a96bf974e6446ef2e97ff69bf9c186fd28b079c28b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- expression
+** Ukrainian glosses
+*** uk-s-1028070-001-001
+:PROPERTIES:
+:END:
+- text :: вираження; виразність; вираз
+** Learner notes
+*** note-s-1028070-001-001
+:PROPERTIES:
+:END:
+- UK :: У мистецтві — виразність виконання; у програмуванні — вираз, що обчислюється.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1028070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女の歌はエクスプレッションが豊かだ。
+- READING :: かのじょのうたはえくすぷれっしょんがゆたかだ。
+- UK :: Її спів дуже виразний.
+- FOCUS :: エクスプレッション
+
+* Sense s-1028070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4fc9d093942e4d80566ae02d6f27df8ebef6f96d061fb395b85ab4afd1fef099
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausdruck
+** Ukrainian glosses
+
+* Sense s-1028070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 78131d6f126701ba5953ab720dc519782120f4cc20743175a1a1eec63b601b62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028070-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besonderes Register beim Harmonium
+** Ukrainian glosses
+
+* Sense s-1028070-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 042b47da3c27b01d40707613c032c02dc9a7cd5fd047810ba3acd5e275db58cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028070-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arckifejezés
+*** en-s-1028070-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szóhasználat
+** Ukrainian glosses
+
+* Sense s-1028070-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bbe3ad85bd31ab6bb5811ac02ae01ab88d013bc1d3c126ccac58a4d099852cce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028070-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: expresión
+** Ukrainian glosses
+
+* Sense s-1028070-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 8771548a87ee98e4c9f7bfe46ef23a74da86365d16e990211b4d96d787a2caca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028070-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: uttryck
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1028070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1028070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エクスプレッション
+** Accent accent-rd-1028070-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1028070-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エキスプレッション

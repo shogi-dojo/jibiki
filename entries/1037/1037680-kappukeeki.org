@@ -1,0 +1,97 @@
+#+TITLE: カップケーキ
+#+JMDICT_ID: 1037680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カップケーキ
+#+ROMAJI: kappukeeki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1037680-001
+:PROPERTIES:
+:TEXT: カップケーキ
+:NO_KANJI: false
+:END:
+** Reading rd-1037680-002
+:PROPERTIES:
+:TEXT: カップ・ケーキ
+:NO_KANJI: false
+:END:
+
+* Sense s-1037680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2326ccbd4354ceda08d5274273f93758912f92fa6d5990999b25d0652002a72
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cupcake
+- fairy cake
+** Ukrainian glosses
+*** uk-s-1037680-001-001
+:PROPERTIES:
+:END:
+- text :: капкейк
+** Learner notes
+*** note-s-1037680-001-001
+:PROPERTIES:
+:END:
+- UK :: Маленький кекс у паперовій формочці, часто з кремом зверху.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1037680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 娘の誕生日にカップケーキを焼いた。
+- READING :: むすめのたんじょうびにかっぷけーきをやいた。
+- UK :: На доньчин день народження я спекла капкейки.
+- FOCUS :: カップケーキ
+
+* Sense s-1037680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e499f97618f4053079b041bf218c6b0f20dfedca3c69d64a6f0b6e872d87c9ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1037680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rührkuchen in einem Förmchen aus Papier
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1037680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1037680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カップケーキ

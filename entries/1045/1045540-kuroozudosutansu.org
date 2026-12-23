@@ -1,0 +1,96 @@
+#+TITLE: クローズドスタンス
+#+JMDICT_ID: 1045540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クローズドスタンス
+#+ROMAJI: kuroozudosutansu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1045540-001
+:PROPERTIES:
+:TEXT: クローズドスタンス
+:NO_KANJI: false
+:END:
+** Reading rd-1045540-002
+:PROPERTIES:
+:TEXT: クローズド・スタンス
+:NO_KANJI: false
+:END:
+
+* Sense s-1045540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4b1a4bd53c112a07607b827d8388663c40bf892404e42c5342b7a8996c851b71
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- closed stance
+** Ukrainian glosses
+*** uk-s-1045540-001-001
+:PROPERTIES:
+:END:
+- text :: закрита стійка (у гольфі, бейсболі)
+** Learner notes
+*** note-s-1045540-001-001
+:PROPERTIES:
+:END:
+- UK :: Стійка, коли передня нога ступає ближче до лінії удару, ніж задня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1045540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コーチにクローズドスタンスを勧められた。
+- READING :: こーちにくろーずどすたんすをすすめられた。
+- UK :: Тренер порадив мені закриту стійку.
+- FOCUS :: クローズドスタンス
+
+* Sense s-1045540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d60c08116de7b9a70e8e69bf0719d038ac9a73850eb7c0850e320fe0a3697427
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geschlossene Beinstellung (beim Schlagen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1045540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1045540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クローズドスタンス

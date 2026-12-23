@@ -1,0 +1,178 @@
+#+TITLE: インタープリター
+#+JMDICT_ID: 1023160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インタープリター
+#+ROMAJI: intaapuritaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1023160-001
+:PROPERTIES:
+:TEXT: インタープリター
+:NO_KANJI: false
+:END:
+** Reading rd-1023160-002
+:PROPERTIES:
+:TEXT: インタプリタ
+:NO_KANJI: false
+:END:
+** Reading rd-1023160-003
+:PROPERTIES:
+:TEXT: インタープリタ
+:NO_KANJI: false
+:END:
+** Reading rd-1023160-004
+:PROPERTIES:
+:TEXT: インタプリター
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1023160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a0f4490bad9325984999dc12658ae432e3c0a6c742c94dc5dbc7d6d1075bb065
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- interpreter (guide who explains nature, history, etc. to visitors)
+** Ukrainian glosses
+*** uk-s-1023160-001-001
+:PROPERTIES:
+:END:
+- text :: гід-інтерпретатор (у природних парках, музеях)
+** Learner notes
+*** note-s-1023160-001-001
+:PROPERTIES:
+:END:
+- UK :: Фахівець, що пояснює відвідувачам природу, історію чи культуру місця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1023160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 森の中でインタープリターが木について説明してくれた。
+- READING :: もりのなかでいんたーぷりたーがきについてせつめいしてくれた。
+- UK :: У лісі гід розповів нам про дерева.
+- FOCUS :: インタープリター
+
+* Sense s-1023160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4c5bc8701031431aea8380c6b540a84c59a5e1da0cfde0c7c586a02761cca14
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 通訳者
+** English glosses
+- interpreter (person who translates orally)
+** Ukrainian glosses
+*** uk-s-1023160-002-001
+:PROPERTIES:
+:END:
+- text :: усний перекладач
+** Learner notes
+*** note-s-1023160-002-001
+:PROPERTIES:
+:END:
+- UK :: Звичайне японське слово — 通訳; запозичення трапляється рідше.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1023160-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5a3ee7ddfaaae4dd2a1845e0e0168fdd41bb1749ed0532d7ab4ec224d5b85f25
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+*** Sense information
+- esp. インタプリタ, インタープリタ
+** English glosses
+- interpreter
+** Ukrainian glosses
+*** uk-s-1023160-003-001
+:PROPERTIES:
+:END:
+- text :: інтерпретатор (програма)
+** Learner notes
+*** note-s-1023160-003-001
+:PROPERTIES:
+:END:
+- UK :: Програма, що виконує код рядок за рядком без попередньої компіляції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1023160-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 10d8caf268d80a07c8ad01fc6d390c7040bdbb58151fa208314090a6dc5edda1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023160-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Interpreter
+** Ukrainian glosses
+
+* Sense s-1023160-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 37f1a74d64259957dc6e4d277243db24d1f6b730e130b814385d3d647bcb2c3e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023160-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tolk
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1023160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1023160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インタープリター

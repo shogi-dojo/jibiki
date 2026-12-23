@@ -1,0 +1,165 @@
+#+TITLE: オープンゲーム
+#+JMDICT_ID: 1033050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オープンゲーム
+#+ROMAJI: oopungeemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1033050-001
+:PROPERTIES:
+:TEXT: オープンゲーム
+:NO_KANJI: false
+:END:
+** Reading rd-1033050-002
+:PROPERTIES:
+:TEXT: オープン・ゲーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1033050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b62294259ee412b67224727eb8006940fc3d7437e8ebd888a35b6f6999293b70
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1033050-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: open game
+** English glosses
+- open event
+- open tournament
+** Ukrainian glosses
+*** uk-s-1033050-001-001
+:PROPERTIES:
+:END:
+- text :: відкритий турнір
+** Learner notes
+*** note-s-1033050-001-001
+:PROPERTIES:
+:END:
+- UK :: Змагання, відкриті і для професіоналів, і для аматорів; звичайніше オープン大会.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1033050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cd67bf4b9b6fb89f4f06be42d244278c19d4321e9c3fc8d30e03154b509a7073
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- オープン戦
+** English glosses
+- exhibition game
+- preseason game
+** Ukrainian glosses
+*** uk-s-1033050-002-001
+:PROPERTIES:
+:END:
+- text :: товариська гра; передсезонна гра
+** Learner notes
+*** note-s-1033050-002-001
+:PROPERTIES:
+:END:
+- UK :: Гра без впливу на турнірну таблицю; у бейсболі частіше кажуть オープン戦.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1033050-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春はプロ野球のオープンゲームが始まる。
+- READING :: はるはぷろやきゅうのおーぷんげーむがはじまる。
+- UK :: Навесні починаються передсезонні ігри професійного бейсболу.
+- FOCUS :: オープンゲーム
+
+* Sense s-1033050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e52e417fd658483b16535169ea901202be32f8131f40723a2155343e5b6320a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033050-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {sportt.} demonstratiewedstrijd
+** Ukrainian glosses
+
+* Sense s-1033050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0510039a00b64c63f216352c1cadc7e51b1a9d2b0c9b6b9f6720913beec53f4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033050-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: offenes Turnier
+*** en-s-1033050-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Freundschaftsspiel
+*** en-s-1033050-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unverbindliches Spiel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1033050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1033050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オープンゲーム

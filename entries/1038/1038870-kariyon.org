@@ -1,0 +1,181 @@
+#+TITLE: カリヨン
+#+JMDICT_ID: 1038870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カリヨン
+#+ROMAJI: kariyon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1038870-001
+:PROPERTIES:
+:TEXT: カリヨン
+:NO_KANJI: false
+:END:
+** Reading rd-1038870-002
+:PROPERTIES:
+:TEXT: カリロン
+:NO_KANJI: false
+:END:
+
+* Sense s-1038870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9e7f1d1425274d484216075c648827475856dbe15c0dc3e2a67e334332790f0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1038870-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- carillon
+** Ukrainian glosses
+*** uk-s-1038870-001-001
+:PROPERTIES:
+:END:
+- text :: карильйон
+** Learner notes
+*** note-s-1038870-001-001
+:PROPERTIES:
+:END:
+- UK :: Набір настроєних дзвонів, на яких грають мелодії, часто на вежах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1038870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 教会の塔からカリヨンの音が聞こえた。
+- READING :: きょうかいのとうからかりよんのおとがきこえた。
+- UK :: З церковної вежі долинали звуки карильйону.
+- FOCUS :: カリヨン
+
+* Sense s-1038870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 55ebcd900cc03dfcc3b181ef39fe1b7cd8e7da09fa89115952d87b1d58eb2fda
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038870-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: carillon
+*** en-s-1038870-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beiaard
+*** en-s-1038870-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: klokkenspel
+** Ukrainian glosses
+
+* Sense s-1038870-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b909b30f111b096070ba58c1ebc8ec2110186df6153661a15a8a0d7c054f6318
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038870-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glockenspiel
+*** en-s-1038870-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Carillon
+** Ukrainian glosses
+
+* Sense s-1038870-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: bf7807e2e8126ef2d043baf55c50f62bad58f57dcf1097126a5939c60376b73e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038870-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: harangjátékmű billentyűsorral
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1038870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1038870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カリヨン
+** Accent accent-rd-1038870-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1038870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カリヨン
