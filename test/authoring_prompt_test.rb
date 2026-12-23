@@ -45,6 +45,13 @@ class AuthoringPromptTest < Minitest::Test
     assert_equal Authoring::Prompt::WARODAI_MAX_CHARS + 1, line.strip.delete_prefix('W: ').length
   end
 
+  def test_the_rare_reading_rule_is_there_only_when_examples_are_asked_for
+    system = ->(examples) { Authoring::Prompt.build([AuthoringRows.ao], examples:)[:system] }
+
+    [3, 1].each { |count| assert_includes system.(count), 'commoner reading' }
+    refute_includes system.(0), 'commoner reading'
+  end
+
   def test_one_example_prompt_asks_for_a_single_e_line
     three = Authoring::Prompt.build([AuthoringRows.ao], readings: true)[:system]
     one = Authoring::Prompt.build([AuthoringRows.ao], readings: true, examples: 1)[:system]
