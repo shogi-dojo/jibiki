@@ -36,6 +36,8 @@ class AcpClient
     'gemini' => { command: %w[gemini --acp], home_env: 'GEMINI_CLI_HOME', auth: 'oauth-personal' }
   }.freeze
 
+  STDERR_READER = 'acp-stderr'
+
   # Named Antigravity accounts: 'main' is the server's default (~/.gemini,
   # Keychain); any other NAME lives in ~/.gemini-acp-NAME with a file token.
   ANTIGRAVITY_MAIN = 'main'
@@ -131,6 +133,7 @@ class AcpClient
     @stdin, @stdout, @stderr, @wait = Open3.popen3(clean_env.merge(env), *@command, chdir: cwd)
     @stderr_tail = +''
     @stderr_thread = Thread.new do
+      Thread.current.name = STDERR_READER
       @stderr.each_line { |line| @stderr_tail = (@stderr_tail + line)[-4000..] || (@stderr_tail + line) }
     rescue IOError
       nil
@@ -278,7 +281,8 @@ class AcpClient
     # A grandchild can keep stderr open after the adapter exits, which
     # would leave the reader thread (and the pipes) alive for the rest of
     # a long cycle until Ruby can't allocate threads any more.
-    @stderr_thread&.kill
+    # The join waits for the kill to land: only then is the thread gone.
+    @stderr_thread&.kill&.join(1)
     [@stdout, @stderr].each { |io| io&.close unless io&.closed? }
     @system_applied = false
   end
