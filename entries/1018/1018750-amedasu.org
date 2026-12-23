@@ -1,0 +1,129 @@
+#+TITLE: ＡＭｅＤＡＳ
+#+JMDICT_ID: 1018750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アメダス
+#+ROMAJI: amedasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1018750-001
+:PROPERTIES:
+:TEXT: ＡＭｅＤＡＳ
+:END:
+*** Priorities
+- gai1
+** Reading rd-1018750-001
+:PROPERTIES:
+:TEXT: アメダス
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- gai1
+
+* Sense s-1018750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2840948681b26257698d5c64a1b63d6f79aafa3cdc386a619ac91b231bf2c1c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Automated Meteorological Data Acquisition System
+- AMeDAS
+*** en-s-1018750-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nationwide network of automatic weather stations operated by the Japan Meteorological Agency
+** Ukrainian glosses
+*** uk-s-1018750-001-001
+:PROPERTIES:
+:END:
+- text :: AMeDAS (автоматична мережа метеостанцій Японії)
+** Learner notes
+*** note-s-1018750-001-001
+:PROPERTIES:
+:END:
+- UK :: Працює з 1974 року й міряє опади, температуру, вітер. Назву часто чути у прогнозах погоди; вона співзвучна з 雨 (あめ).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1018750-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: アメダスで雨の量が分かります。
+- READING :: あめだすであめのりょうがわかります。
+- UK :: За даними AMeDAS можна дізнатися, скільки випало дощу.
+- FOCUS :: アメダス
+*** ex-1018750-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アメダスは全国に千か所以上ある。
+- READING :: あめだすはぜんこくにせんかしょいじょうある。
+- UK :: Станцій AMeDAS по всій країні понад тисяча.
+- FOCUS :: アメダス
+*** ex-1018750-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: アメダスの記録によると、昨夜の雨は観測史上最大だった。
+- READING :: あめだすのきろくによると、さくやのあめはかんそくしじょうさいだいだった。
+- UK :: За даними AMeDAS, нічна злива була найсильнішою за весь час спостережень.
+- FOCUS :: アメダス
+
+* Sense s-1018750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63ca11783fffafbb71e5ec4a329b191fa79f09ecaa9ce20dca6d6ab3d0c9031c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018750-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: AMeDAS {= Automated Meteorological Data Acquisition System; systeem voor het geautomatiseerd verzamelen van meteorologische gegevens}
+** Ukrainian glosses
+
+* Sense s-1018750-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0865de58cbfd2599be082d6af05d3effbb13f381b678d2b8521f01b7138ee6d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018750-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: AMeDAS (System zur automatischen Erfassung meteorologischer Datenseit 1974)
+** Ukrainian glosses
