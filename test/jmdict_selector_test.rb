@@ -94,6 +94,11 @@ class JmdictSelectorTest < Minitest::Test
                         .select(source_url: 'x', source_sha256: 'y')
       assert_equal %w[げんご あどけない], resumed.map { |r| r['written'] }
 
+      # A range takes its last rank and nothing past it, however high the limit.
+      ranged = Selector.new(jmdict_db:, warodai_db:, entries_dir:, min_rank: 2, max_rank: 4)
+                       .select(source_url: 'x', source_sha256: 'y')
+      assert_equal %w[げんご あどけない], ranged.map { |r| r['written'] }
+
       excluded = Selector.new(jmdict_db:, warodai_db:, entries_dir:, limit: 2, excluded_words: ['学校'])
                          .select(source_url: 'x', source_sha256: 'y')
       assert_equal %w[げんご あどけない], excluded.map { |r| r['written'] }

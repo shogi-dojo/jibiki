@@ -73,6 +73,17 @@ class AcpClientTest < Minitest::Test
     ENV.delete('CLAUDE_TEST_LEAK')
   end
 
+  def test_author_credentials_reach_the_adapter_without_their_prefix
+    ENV['CLAUDE_CODE_OAUTH_TOKEN'] = 'host'
+    ENV['AUTHOR_CLAUDE_CODE_OAUTH_TOKEN'] = 'author'
+    seen = report(client(provider: 'claude').prompt(system: nil, user: 'x'))
+
+    assert_equal({ 'CLAUDE_CODE_OAUTH_TOKEN' => 'author' }, seen['host_env'])
+  ensure
+    ENV.delete('CLAUDE_CODE_OAUTH_TOKEN')
+    ENV.delete('AUTHOR_CLAUDE_CODE_OAUTH_TOKEN')
+  end
+
   def test_antigravity_account_gets_its_own_gemini_home_and_file_token
     seen = report(client(provider: 'antigravity', home: '/tmp/agy-acct').prompt(system: nil, user: 'x'))
 

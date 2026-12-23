@@ -6,7 +6,9 @@
 # they stand under: item, JMdict id, word, its sense, senses seen (0: none of
 # them; ?: no answer), sentence, translation. The same rows go to
 # tmp/<tag>/sense-flags.jsonl. Replies are kept in tmp/<tag>/ under a digest of
-# the question, so a rerun asks only about words that changed.
+# the question, so a rerun asks only about words that changed. --offline calls
+# no model: it writes the prompts without a saved reply and exits with status 3,
+# like author_cycle.rb.
 #
 #   LANG=en_US.UTF-8 ruby scripts/review_senses.rb tmp/<tag>                  # a finished cycle
 #   LANG=en_US.UTF-8 ruby scripts/review_senses.rb --common 1-3000 tmp/<tag>  # entries/, commonest first
@@ -36,6 +38,7 @@ OptionParser.new do |cli|
   cli.on('--provider NAME', "Default: #{options[:provider]}") { |v| options.merge!(provider: v, model: nil, effort: nil) }
   cli.on('--model ID', "Default: #{options[:model]}") { |v| options[:model] = v }
   cli.on('--home DIR', 'Account config dir, as for author_cycle.rb') { |v| options[:home] = v }
+  cli.on('--offline', 'Write the unanswered prompts and stop instead of calling the model') { options[:offline] = true }
 end.parse!
 work = ARGV.first or abort 'Give a tmp/<tag> directory.'
 review = Authoring::SenseReview
@@ -57,10 +60,26 @@ else
 end
 items.reject! { |_, item| item.examples.empty? }
 
+slices = items.each_slice(options[:words]).to_a
+number_items = ->(slice) { slice.each_with_index.to_h { |(_, item), i| [(i + 1).to_s, item] } }
+reply_path = ->(question) { File.join(work, "senses-#{Digest::SHA256.hexdigest(question.values.join)[0, 12]}.txt") }
+
+if options[:offline]
+  questions = slices.map { |slice| review.prompt(number_items.(slice)) }
+  unanswered = questions.reject { |question| File.exist?(reply_path.(question)) }
+  unanswered.each do |question|
+    reply = reply_path.(question)
+    path = reply.sub(/txt\z/, 'prompt.txt')
+    File.write(path, "#{question[:system]}\n#{question[:user]}\n")
+    warn "#{path} -> #{reply}"
+  end
+  exit 3 if unanswered.any?
+end
+
 ask = lambda do |slice|
-  numbered = slice.each_with_index.to_h { |(_, item), i| [(i + 1).to_s, item] }
+  numbered = number_items.(slice)
   question = review.prompt(numbered)
-  reply = File.join(work, "senses-#{Digest::SHA256.hexdigest(question.values.join)[0, 12]}.txt")
+  reply = reply_path.(question)
   unless File.exist?(reply)
     client = AcpClient.new(provider: options[:provider], model: options[:model], effort: options[:effort], home: options[:home])
     File.write(reply, client.prompt(**question).text)
@@ -68,7 +87,7 @@ ask = lambda do |slice|
   answers = review.parse(File.read(reply, encoding: 'UTF-8'))
   review.flags(numbered, answers).map { |f| f.merge('number' => slice[f['number'].to_i - 1].first) }
 end
-flags = Authoring::OrderedPool.each(items.each_slice(options[:words]).to_a, size: options[:parallel], work: ask)
+flags = Authoring::OrderedPool.each(slices, size: options[:parallel], work: ask)
                               .flat_map { |_, found| found }
 
 File.write(File.join(work, 'sense-flags.jsonl'), flags.map { |f| "#{f.to_json}\n" }.join)
