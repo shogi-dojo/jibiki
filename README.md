@@ -129,6 +129,8 @@ Once the BCCWJ pool runs out, `scripts/select_jmdict.rb` takes over with the
 same options and candidate rows: every JMdict entry in a fixed learner
 priority order (priority tags, then Warodai coverage, then the rest;
 names, archaic-only words and numerals skipped, specialised words last).
+`scripts/select_jmdict.rb --common` instead lists every word with a priority tag
+that still has no entry, of any kind; run it before each cycle.
 
 When EDRDG revises a sense, the stored fingerprints for that entry stop
 matching. Re-derive them from the archive on disk rather than copying hashes out
