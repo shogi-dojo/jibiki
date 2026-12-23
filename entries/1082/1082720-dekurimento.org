@@ -1,0 +1,72 @@
+#+TITLE: デクリメント
+#+JMDICT_ID: 1082720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デクリメント
+#+ROMAJI: dekurimento
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1082720-001
+:PROPERTIES:
+:TEXT: デクリメント
+:NO_KANJI: false
+:END:
+
+* Sense s-1082720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 55e0381579be082cdde5f55e4e4a08ce2bc45908948c8a47cbe708c30f18a016
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- decrement
+** Ukrainian glosses
+*** uk-s-1082720-001-001
+:PROPERTIES:
+:END:
+- text :: декремент; зменшення на одиницю
+** Learner notes
+*** note-s-1082720-001-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні — операція, що зменшує значення змінної на 1; протилежне — インクリメント.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1082720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ループの最後でカウンターのデクリメントを行う。
+- READING :: るーぷのさいごでかうんたーのでくりめんとをおこなう。
+- UK :: Наприкінці циклу лічильник зменшують на одиницю.
+- FOCUS :: デクリメント
+
+* Sense s-1082720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dec05f6f2c28ce6e84fdc559bc3d5bd6681f3bc94495afe0bbe53f01459efc92
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1082720-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) decrement) (вчт.) уменьшение, декремент
+** Ukrainian glosses

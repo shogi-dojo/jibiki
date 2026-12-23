@@ -1,0 +1,74 @@
+#+TITLE: ディスクリプタ
+#+JMDICT_ID: 1081800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ディスクリプタ
+#+ROMAJI: disukuriputa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1081800-001
+:PROPERTIES:
+:TEXT: ディスクリプタ
+:NO_KANJI: false
+:END:
+** Reading rd-1081800-002
+:PROPERTIES:
+:TEXT: ディスクリプター
+:NO_KANJI: false
+:END:
+** Reading rd-1081800-003
+:PROPERTIES:
+:TEXT: デスクリプタ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1081800-004
+:PROPERTIES:
+:TEXT: デスクリプター
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1081800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 390cca24200f4b5c3991a715f53db9074aeeeffed457bba5d9b9e3db74cc5642
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- descriptor
+** Ukrainian glosses
+*** uk-s-1081800-001-001
+:PROPERTIES:
+:END:
+- text :: дескриптор
+** Learner notes
+*** note-s-1081800-001-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні — запис, що описує файл, пристрій чи структуру даних.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1081800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: プログラムはディスクリプタを使ってファイルを読む。
+- READING :: ぷろぐらむはでぃすくりぷたをつかってふぁいるをよむ。
+- UK :: Програма читає файл за допомогою дескриптора.
+- FOCUS :: ディスクリプタ
+
