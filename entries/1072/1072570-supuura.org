@@ -1,0 +1,79 @@
+#+TITLE: スプーラ
+#+JMDICT_ID: 1072570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スプーラ
+#+ROMAJI: supuura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1072570-001
+:PROPERTIES:
+:TEXT: スプーラ
+:NO_KANJI: false
+:END:
+** Reading rd-1072570-002
+:PROPERTIES:
+:TEXT: スプーラー
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1072570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f5e0e0929573e15a86a39526d0f09dd6b24a1bdde887d7122faceb5e8e7c0ef3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- spooler
+** Ukrainian glosses
+*** uk-s-1072570-001-001
+:PROPERTIES:
+:END:
+- text :: спулер; диспетчер черги друку
+** Learner notes
+*** note-s-1072570-001-001
+:PROPERTIES:
+:END:
+- UK :: Програма, що ставить завдання друку в чергу й передає їх принтеру.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1072570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 印刷が止まったので、スプーラを再起動した。
+- READING :: いんさつがとまったので、すぷーらをさいきどうした。
+- UK :: Друк зупинився, тож я перезапустив спулер.
+- FOCUS :: スプーラ
+
+* Sense s-1072570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e09b41922579e648d216d55843a4ca3d198816d7941bbf3ca622e919b8767e93
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1072570-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) spooler) (вчт.) спулер (программа-планировщик: принимает документы, сохраняет их и последовательно отправляет на доступный принтер).)
+** Ukrainian glosses
