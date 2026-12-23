@@ -1,0 +1,139 @@
+#+TITLE: ＡＳＣＩＩ
+#+JMDICT_ID: 1015920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アスキー
+#+ROMAJI: asukii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1015920-001
+:PROPERTIES:
+:TEXT: ＡＳＣＩＩ
+:END:
+*** Priorities
+- gai1
+** Reading rd-1015920-001
+:PROPERTIES:
+:TEXT: アスキー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- gai1
+
+* Sense s-1015920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 177d433fecac49338831767901d31662a2d255319b571456f1e56a11497320e0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- American Standard Code for Information Interchange
+- ASCII
+** Ukrainian glosses
+*** uk-s-1015920-001-001
+:PROPERTIES:
+:END:
+- text :: ASCII (американський стандартний код для обміну інформацією)
+** Learner notes
+*** note-s-1015920-001-001
+:PROPERTIES:
+:END:
+- UK :: Таблиця зі 128 знаків без японського письма, тому для нього потрібні інші кодування. У текстах звичайно アスキーコード або ASCIIコード.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1015920-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ASCIIは文字コードの一つです。
+- READING :: あすきーはもじこーどのひとつです。
+- UK :: ASCII — одне з кодувань символів.
+- FOCUS :: ASCII
+*** ex-1015920-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ASCIIには漢字が入っていません。
+- READING :: あすきーにはかんじがはいっていません。
+- UK :: У ASCII немає ієрогліфів.
+- FOCUS :: ASCII
+*** ex-1015920-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: ファイル名にはASCIIの文字だけを使ったほうが、問題が起きにくい。
+- READING :: ふぁいるめいにはあすきーのもじだけをつかったほうが、もんだいがおきにくい。
+- UK :: Якщо в назвах файлів є лише символи ASCII, проблеми виникають рідше.
+- FOCUS :: ASCII
+
+* Sense s-1015920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: efa997512f676e10f05306424305b99d8c62ef8381780cf1a72b31f3dd79c9b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1015920-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ASCII
+** Ukrainian glosses
+
+* Sense s-1015920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b716295bc2e9c17437924de00883215778ff376aefa0edbe503363aa4b40cf02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1015920-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ASCII (128 Grundzeichen am Computer)
+** Ukrainian glosses
+
+* Sense s-1015920-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e04cf9d546426474ba46cc29b4bb7eeb9c02168be430d0be0f0334e6dbb44f0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1015920-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: código ASCII (American National Standard Code for Information Interchange)
+** Ukrainian glosses
