@@ -20825,3 +20825,35 @@ Entries remain learner-profile drafts pending independent linguistic review.
 Completed 3 batches have 285 original examples and passed JMdict validation, Org lint,
 and doctor checks. Continue with batch 4.
 Ignored helper files: `tmp/frequent-gaps/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Seventy-second 100-word vocabulary goal (2026-12-23)
+
+Baseline: `d6282875c9732982af869d5836ec4eac42ca5ecb`. Target: 4 batches of 25, with a separate addition commit for each word.
+**100/100 committed; 0 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-23l.tsv).
+Completed 4 batches have 300 original examples and passed JMdict validation, Org lint,
+and doctor checks. All four batches are complete.
+Ignored helper files: `tmp/common-gaps/sources.json`; the pre-existing untracked files are preserved.
+
+## Five Hundred Seventy-third 100-word vocabulary goal (2026-12-23)
+
+Baseline: `d6282875c9732982af869d5836ec4eac42ca5ecb`. Target: 4 batches of 25, with a separate addition commit for each word.
+**13/100 committed; 87 remain.**
+
+Vocabulary selected from JMdict in learner priority order (priority tags, then Warodai coverage, then the rest).
+The ledger records the actual source and priority tier.
+Only identities, readings, and priority tags are taken from JMdict.
+Ukrainian glosses, notes, and Japanese examples are independently authored from JMdict senses and, where a card exists, Warodai references.
+Entries remain learner-profile drafts pending independent linguistic review.
+
+[Selection and commit ledger](docs/n10k-next100-2026-12-23m.tsv).
+Completed 0 batches have 39 original examples and passed JMdict validation, Org lint,
+and doctor checks. Continue with batch 1.
+Ignored helper files: `tmp/common-gaps/sources.json`; the pre-existing untracked files are preserved.
