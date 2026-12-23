@@ -1,0 +1,55 @@
+#+TITLE: リカージョン
+#+JMDICT_ID: 1141070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リカージョン
+#+ROMAJI: rikaajon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1141070-001
+:PROPERTIES:
+:TEXT: リカージョン
+:NO_KANJI: false
+:END:
+
+* Sense s-1141070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68f5f0cc872ca6f96f4b644ae4c8ba9d17cc804d01b576be696ab7d8922c6300
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- recursion
+** Ukrainian glosses
+*** uk-s-1141070-001-001
+:PROPERTIES:
+:END:
+- text :: рекурсія
+** Learner notes
+*** note-s-1141070-001-001
+:PROPERTIES:
+:END:
+- UK :: Коли функція викликає сама себе; частіше 再帰.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1141070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題はリカージョンを使うと簡単に解ける。
+- READING :: このもんだいはりかーじょんをつかうとかんたんにとける。
+- UK :: Цю задачу легко розв'язати за допомогою рекурсії.
+- FOCUS :: リカージョン
+
