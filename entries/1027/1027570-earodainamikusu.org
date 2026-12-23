@@ -1,0 +1,134 @@
+#+TITLE: エアロダイナミクス
+#+JMDICT_ID: 1027570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エアロダイナミクス
+#+ROMAJI: earodainamikusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027570-001
+:PROPERTIES:
+:TEXT: エアロダイナミクス
+:NO_KANJI: false
+:END:
+** Reading rd-1027570-002
+:PROPERTIES:
+:TEXT: エアロダイナミックス
+:NO_KANJI: false
+:END:
+
+* Sense s-1027570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 15d5e2820e84819524b8dc7f83d5d0723f82ccae720499faa856b483474a9bdc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 空気力学
+** English glosses
+- aerodynamics
+** Ukrainian glosses
+*** uk-s-1027570-001-001
+:PROPERTIES:
+:END:
+- text :: аеродинаміка
+** Learner notes
+*** note-s-1027570-001-001
+:PROPERTIES:
+:END:
+- UK :: Науковий термін, частіше кажуть 空気力学; в описах автомобілів — про обтічність кузова.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この車はエアロダイナミクスを考えて作られた。
+- READING :: このくるまはえあろだいなみくすをかんがえてつくられた。
+- UK :: Цей автомобіль сконструювали з урахуванням аеродинаміки.
+- FOCUS :: エアロダイナミクス
+
+* Sense s-1027570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b94746c7c86b920cdd68cfc7b8b7b356d6188f34cca8c2b689ab390d00b5db8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aerodynamik
+** Ukrainian glosses
+
+* Sense s-1027570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: adcbef106735186e3e962fe930f204c4cd77af77c2c00ab2bdebcc3ee537bfb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027570-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) aerodynamics) аэродинамика
+** Ukrainian glosses
+
+* Sense s-1027570-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b1cb8876a0b872761f560ef34361429ec0d199c6805329845836a56e44995d2c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027570-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aerodinámicos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1027570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアロダイナミックス

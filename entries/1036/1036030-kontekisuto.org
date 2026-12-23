@@ -1,0 +1,167 @@
+#+TITLE: コンテキスト
+#+JMDICT_ID: 1036030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンテキスト
+#+ROMAJI: kontekisuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1036030-001
+:PROPERTIES:
+:TEXT: コンテキスト
+:NO_KANJI: false
+:END:
+** Reading rd-1036030-002
+:PROPERTIES:
+:TEXT: コンテクスト
+:NO_KANJI: false
+:END:
+
+* Sense s-1036030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19dad0609ac5f7719f483873ec90cde2f1204d119ef9b34b78aab1539dcc46a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- context
+** Ukrainian glosses
+*** uk-s-1036030-001-001
+:PROPERTIES:
+:END:
+- text :: контекст
+** Learner notes
+*** note-s-1036030-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайніше 文脈 чи 状況; англійське слово поширене в IT і бізнесі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1036030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 言葉の意味はコンテキストによって変わる。
+- READING :: ことばのいみはこんてきすとによってかわる。
+- UK :: Значення слова залежить від контексту.
+- FOCUS :: コンテキスト
+
+* Sense s-1036030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b58c0e6c3d0e4bb6c06b07123146843b448e11913f5452be8cd82481de9e010
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kontext
+** Ukrainian glosses
+
+* Sense s-1036030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 485bf4ed3fadda2ce75a663bb650c1581d8430af71d729efb2f1223337297168
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036030-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szövegkörnyezet
+** Ukrainian glosses
+
+* Sense s-1036030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f4b3dba14086c10a252339c9e2756292abbe5c2a3efff2c892ac830512911aca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036030-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: contexto
+** Ukrainian glosses
+
+* Sense s-1036030-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: acf0285d75c0a2e1edb2aec4e2daddcc6aa7e2d586487b433265c182051b5434
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036030-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kontext
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1036030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1036030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンテキスト
+** Accent accent-rd-1036030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1036030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンテキスト

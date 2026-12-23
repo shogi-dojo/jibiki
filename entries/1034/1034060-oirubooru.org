@@ -1,0 +1,104 @@
+#+TITLE: オイルボール
+#+JMDICT_ID: 1034060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オイルボール
+#+ROMAJI: oirubooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1034060-001
+:PROPERTIES:
+:TEXT: オイルボール
+:NO_KANJI: false
+:END:
+** Reading rd-1034060-002
+:PROPERTIES:
+:TEXT: オイル・ボール
+:NO_KANJI: false
+:END:
+
+* Sense s-1034060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fdd5e0cd9daeb00b27e32c3f7a0078021f68ac4b9cf8a5e52454859387317be9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- oil ball
+** Ukrainian glosses
+*** uk-s-1034060-001-001
+:PROPERTIES:
+:END:
+- text :: нафтова грудка; грудка мазуту
+** Learner notes
+*** note-s-1034060-001-001
+:PROPERTIES:
+:END:
+- UK :: Згусток нафти, що утворюється в морі після розливу й викидається на берег.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1034060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海岸にオイルボールが流れ着いた。
+- READING :: かいがんにおいるぼーるがながれついた。
+- UK :: На берег викинуло грудки мазуту.
+- FOCUS :: オイルボール
+
+* Sense s-1034060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 92a850f33638d8cd19b281ca1e77a0b16d31242cce3a4ac7cb160fa7368b9c75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ölklumpen
+*** en-s-1034060-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teerklumpen (die bei einer Ölpest übrigbleiben, wenn die flüchtigen Anteile des Öls verflogen sind)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1034060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1034060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オイルボール

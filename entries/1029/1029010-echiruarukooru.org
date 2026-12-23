@@ -1,0 +1,223 @@
+#+TITLE: エチルアルコール
+#+JMDICT_ID: 1029010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エチルアルコール
+#+ROMAJI: echiruarukooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1029010-001
+:PROPERTIES:
+:TEXT: エチルアルコール
+:NO_KANJI: false
+:END:
+** Reading rd-1029010-002
+:PROPERTIES:
+:TEXT: エチル・アルコール
+:NO_KANJI: false
+:END:
+
+* Sense s-1029010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e9ed5ac3d38e225c223a1f447324ce52830b8b7e0b8dfb7e5de120653657c14e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1029010-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Äthylalkohol
+** English glosses
+- ethanol
+- ethyl alcohol
+** Ukrainian glosses
+*** uk-s-1029010-001-001
+:PROPERTIES:
+:END:
+- text :: етиловий спирт; етанол
+** Learner notes
+*** note-s-1029010-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімічна назва; у побуті кажуть アルコール або エタノール.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1029010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お酒にはエチルアルコールが含まれている。
+- READING :: おさけにはえちるあるこーるがふくまれている。
+- UK :: В алкогольних напоях міститься етиловий спирт.
+- FOCUS :: エチルアルコール
+
+* Sense s-1029010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 25283ad17ce5d676d176fddcbf7240442153f1c4f5308470f02a84704c52066e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1029010-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} ethylalcohol
+*** en-s-1029010-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ethanol
+*** en-s-1029010-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: spiritus
+** Ukrainian glosses
+
+* Sense s-1029010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9fde0b2f6589400c056baf7c514e3ad6b8aa9e97eacc533a388b23e7b62007f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1029010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Äthanol
+*** en-s-1029010-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ethanol
+*** en-s-1029010-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Äthylalkohol
+*** en-s-1029010-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ethylalkohol
+*** en-s-1029010-003-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weingeist
+** Ukrainian glosses
+
+* Sense s-1029010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 317657d805d02bfce2ea8644d90d82ada18bd6bda777f0a2285db03e88961bf0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1029010-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etanol
+*** en-s-1029010-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etilalkohol
+** Ukrainian glosses
+
+* Sense s-1029010-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 7dd2e2178ff0955b9f064ba0813befb6782870a1a8f140e3146cb94275aed89c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1029010-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etanol
+*** en-s-1029010-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alcohol etílico (ale: A"thylalkohol)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1029010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1029010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エチルアルコール

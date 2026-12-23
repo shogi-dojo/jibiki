@@ -1,0 +1,164 @@
+#+TITLE: オドメーター
+#+JMDICT_ID: 1034470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オドメーター
+#+ROMAJI: odomeetaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1034470-001
+:PROPERTIES:
+:TEXT: オドメーター
+:NO_KANJI: false
+:END:
+** Reading rd-1034470-002
+:PROPERTIES:
+:TEXT: オドメータ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1034470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bdb18d93df51e5ce1a04f5e0b9e15b38aae9c305df4180ec128d5d07bc1f36f3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- odometer
+** Ukrainian glosses
+*** uk-s-1034470-001-001
+:PROPERTIES:
+:END:
+- text :: одометр; лічильник пробігу
+** Learner notes
+*** note-s-1034470-001-001
+:PROPERTIES:
+:END:
+- UK :: Прилад, що показує загальну відстань, яку проїхав автомобіль.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1034470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オドメーターを見ると十万キロ走っていた。
+- READING :: おどめーたーをみるとじゅうまんきろはしっていた。
+- UK :: Одометр показував сто тисяч кілометрів пробігу.
+- FOCUS :: オドメーター
+
+* Sense s-1034470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8cd592465fef42316cb98e8a96b9c411414a61c4b35730055c734b20840ca67d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034470-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: odometer
+*** en-s-1034470-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hodometer
+*** en-s-1034470-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: afstandsmeter
+*** en-s-1034470-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wegmeter
+*** en-s-1034470-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {i.h.b.} kilometerteller
+*** en-s-1034470-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mijlenteller
+** Ukrainian glosses
+
+* Sense s-1034470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: aa4e64e95c6d8965025339f25b552406c029aa13948b2c8f6f8c30a7154ebdae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034470-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hodometer
+*** en-s-1034470-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wegmesser
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1034470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1034470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オドメーター

@@ -1,0 +1,134 @@
+#+TITLE: エンタシス
+#+JMDICT_ID: 1031100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンタシス
+#+ROMAJI: entashisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031100-001
+:PROPERTIES:
+:TEXT: エンタシス
+:NO_KANJI: false
+:END:
+
+* Sense s-1031100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca7eb9bff27a6217ca5be10990cabfc703374d5fb1812ce328bf6ade35ccd245
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- entasis
+** Ukrainian glosses
+*** uk-s-1031100-001-001
+:PROPERTIES:
+:END:
+- text :: ентазис
+** Learner notes
+*** note-s-1031100-001-001
+:PROPERTIES:
+:END:
+- UK :: Легке потовщення колони посередині, характерне для античної та давньої японської архітектури.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このお寺の柱にはエンタシスが見られる。
+- READING :: このおてらのはしらにはえんたしすがみられる。
+- UK :: У колонах цього храму помітний ентазис.
+- FOCUS :: エンタシス
+
+* Sense s-1031100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c0d7a78f0fc795f85c32d786e717199436c9ffe5a5a85e3d94df71c94b273e53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entase
+*** en-s-1031100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entasis (Schwellung des Säulenschaftes)
+** Ukrainian glosses
+
+* Sense s-1031100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bf74a0b5b56c1153134d1df6f24f21a1b33338254bc827f474872389e4c77b2c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031100-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: entasis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンタシス
+** Accent accent-rd-1031100-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1031100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンタシス

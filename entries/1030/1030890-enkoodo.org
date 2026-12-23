@@ -1,0 +1,181 @@
+#+TITLE: エンコード
+#+JMDICT_ID: 1030890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンコード
+#+ROMAJI: enkoodo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1030890-001
+:PROPERTIES:
+:TEXT: エンコード
+:NO_KANJI: false
+:END:
+
+* Sense s-1030890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 11bbebd989e397f7a677e53693e5dda7e237a6d8fed32fea05eccaa38dee5646
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Cross-references
+- デコード
+** English glosses
+- encoding
+** Ukrainian glosses
+*** uk-s-1030890-001-001
+:PROPERTIES:
+:END:
+- text :: кодування; кодувати
+** Learner notes
+*** note-s-1030890-001-001
+:PROPERTIES:
+:END:
+- UK :: Про перетворення відео, аудіо чи тексту в певний формат; протилежне — デコード.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1030890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動画をエンコードするのに一時間かかった。
+- READING :: どうがをえんこーどするのにいちじかんかかった。
+- UK :: Кодування відео зайняло годину.
+- FOCUS :: エンコード
+
+* Sense s-1030890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d0a12a1c00ec3c7f210f19294cf1bc22e992d067c728f6608c90e2ed674d325d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030890-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} encoderen
+*** en-s-1030890-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: coderen
+*** en-s-1030890-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} encodering
+*** en-s-1030890-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: codering
+** Ukrainian glosses
+
+* Sense s-1030890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a9bb03b73a54cbc39046ab565b0dead802fafdf2745bcf113d307acbf0456563
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030890-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: codieren
+*** en-s-1030890-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Codierung
+** Ukrainian glosses
+
+* Sense s-1030890-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 79a1a32c4bc0ff62c91f1d714ca8af9677205673d6c55eb1d0cfbe835e5ac7ee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030890-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: encode
+** Ukrainian glosses
+
+* Sense s-1030890-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c07b7ceb4aaf0ed0d41a2215b46dbf94bc681d7e963b343f07ec0f30d643ea50
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030890-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: koda in
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1030890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1030890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンコード

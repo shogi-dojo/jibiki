@@ -1,0 +1,145 @@
+#+TITLE: エアログラム
+#+JMDICT_ID: 1027550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エアログラム
+#+ROMAJI: earoguramu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027550-001
+:PROPERTIES:
+:TEXT: エアログラム
+:NO_KANJI: false
+:END:
+** Reading rd-1027550-002
+:PROPERTIES:
+:TEXT: エログラム
+:NO_KANJI: false
+:END:
+** Reading rd-1027550-003
+:PROPERTIES:
+:TEXT: エーログラム
+:NO_KANJI: false
+:END:
+
+* Sense s-1027550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1ceeace69e78f1f7faff3435ccdaaf71598646f6d662b14171dabd913544ab24
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- aerogram
+- aerogramme
+** Ukrainian glosses
+*** uk-s-1027550-001-001
+:PROPERTIES:
+:END:
+- text :: аерограма
+** Learner notes
+*** note-s-1027550-001-001
+:PROPERTIES:
+:END:
+- UK :: Тонкий складаний бланк-лист для авіапошти, який не потребує конверта; нині майже не вживається.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母にエアログラムで手紙を送った。
+- READING :: そぼにえあろぐらむでてがみをおくった。
+- UK :: Я надіслав бабусі лист аерограмою.
+- FOCUS :: エアログラム
+
+* Sense s-1027550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 641720afe3b6dd0c7b1558c5fb4213bfd335c4720f12e6e9738dac56f3a47296
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aerogramm
+*** en-s-1027550-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftpostleichtbrief
+** Ukrainian glosses
+
+* Sense s-1027550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0e376de3838c1a96810d5732a3f188d2ceeab9138bae3ab6c52da63e12236caa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027550-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aerograma
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1027550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアログラム
+** Accent accent-rd-1027550-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1027550-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エーログラム

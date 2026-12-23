@@ -1,0 +1,114 @@
+#+TITLE: オフィスオートメーション
+#+JMDICT_ID: 1034670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オフィスオートメーション
+#+ROMAJI: ofisuootomeeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1034670-001
+:PROPERTIES:
+:TEXT: オフィスオートメーション
+:NO_KANJI: false
+:END:
+** Reading rd-1034670-002
+:PROPERTIES:
+:TEXT: オフィス・オートメーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1034670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 56128fcd31865c3f460036a34348bb7fa315507e891fbfcdecb169bbaf841169
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- office automation
+** Ukrainian glosses
+*** uk-s-1034670-001-001
+:PROPERTIES:
+:END:
+- text :: автоматизація офісу
+** Learner notes
+*** note-s-1034670-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочено OA: комп'ютери, копіювальні апарати, факси в офісі; OA機器 — оргтехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1034670-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社はオフィスオートメーションで仕事を効率化した。
+- READING :: かいしゃはおふぃすおーとめーしょんでしごとをこうりつかした。
+- UK :: Компанія підвищила ефективність роботи завдяки автоматизації офісу.
+- FOCUS :: オフィスオートメーション
+
+* Sense s-1034670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bb066393456d52c7cdfb367e180f4e42dcc7d3a277c502d5873cec402d6bfb9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034670-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kantoorautomatisering
+** Ukrainian glosses
+
+* Sense s-1034670-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dbd244b45b5a563fc1e33d34cf77bb0797914b8ed3d8299050433897a7d78941
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034670-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Büroautomatisierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1034670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1034670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オフィスオートメーション

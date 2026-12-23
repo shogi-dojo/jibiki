@@ -1,0 +1,132 @@
+#+TITLE: オーケストラボックス
+#+JMDICT_ID: 1031620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーケストラボックス
+#+ROMAJI: ookesutorabokkusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031620-001
+:PROPERTIES:
+:TEXT: オーケストラボックス
+:NO_KANJI: false
+:END:
+** Reading rd-1031620-002
+:PROPERTIES:
+:TEXT: オーケストラ・ボックス
+:NO_KANJI: false
+:END:
+
+* Sense s-1031620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 926b2efd61b7205cdf966c953f63dde4ae3354b9015cc3b196d8f1786c00060f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- オーケストラピット
+*** Language sources
+**** Language source ls-s-1031620-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: orchestra box
+** English glosses
+- orchestra pit
+** Ukrainian glosses
+*** uk-s-1031620-001-001
+:PROPERTIES:
+:END:
+- text :: оркестрова яма
+** Learner notes
+*** note-s-1031620-001-001
+:PROPERTIES:
+:END:
+- UK :: Заглиблене місце для оркестру перед сценою; також кажуть オーケストラピット.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オーケストラボックスから音楽が聞こえてきた。
+- READING :: おーけすとらぼっくすからおんがくがきこえてきた。
+- UK :: З оркестрової ями долинала музика.
+- FOCUS :: オーケストラボックス
+
+* Sense s-1031620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c6f6ffbc5746b04540acef02c3a68f0f7a16449944c844013b3009a5055f7fca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031620-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orkestbak
+*** en-s-1031620-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orkestruimte
+** Ukrainian glosses
+
+* Sense s-1031620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2b06a0aa92ed6c19f5473dee42cf507fd1c01e6bf4ae1d6cec004c6752ae6536
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031620-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Orchestergraben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーケストラボックス

@@ -1,0 +1,104 @@
+#+TITLE: オーラルメソッド
+#+JMDICT_ID: 1033440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーラルメソッド
+#+ROMAJI: oorarumesoddo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1033440-001
+:PROPERTIES:
+:TEXT: オーラルメソッド
+:NO_KANJI: false
+:END:
+** Reading rd-1033440-002
+:PROPERTIES:
+:TEXT: オーラル・メソッド
+:NO_KANJI: false
+:END:
+
+* Sense s-1033440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a8d54d929f67941ecce83d9a6cf3c8e85e6a9b37111f2572e34c5f583b025c55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- oral method (of teaching foreign language)
+** Ukrainian glosses
+*** uk-s-1033440-001-001
+:PROPERTIES:
+:END:
+- text :: усний метод (навчання іноземної мови)
+** Learner notes
+*** note-s-1033440-001-001
+:PROPERTIES:
+:END:
+- UK :: Метод Гарольда Палмера: мову вчать через говоріння, а не через переклад.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1033440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生はオーラルメソッドで授業をしている。
+- READING :: せんせいはおーらるめそっどでじゅぎょうをしている。
+- UK :: Учитель веде уроки за усним методом.
+- FOCUS :: オーラルメソッド
+
+* Sense s-1033440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 94f6e3b5d22c0119bca5eaca536e501d69de0b290e7280f6be1b4c24e9988336
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1033440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orale Methode
+*** en-s-1033440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oraler Ansatz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1033440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1033440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーラルメソッド

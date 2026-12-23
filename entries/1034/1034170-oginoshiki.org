@@ -1,0 +1,125 @@
+#+TITLE: オギノ式
+#+JMDICT_ID: 1034170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オギノしき
+#+ROMAJI: oginoshiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1034170-001
+:PROPERTIES:
+:TEXT: オギノ式
+:END:
+** Written form wf-1034170-002
+:PROPERTIES:
+:TEXT: 荻野式
+:END:
+** Reading rd-1034170-001
+:PROPERTIES:
+:TEXT: オギノしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- オギノ式
+** Reading rd-1034170-002
+:PROPERTIES:
+:TEXT: おぎのしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 荻野式
+
+* Sense s-1034170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 32831dfca8833270cd82b4cdc9abd0b4f913eee30ffc7b8fa1f20ffe462a71fe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Ogino method (of birth control)
+- rhythm method
+** Ukrainian glosses
+*** uk-s-1034170-001-001
+:PROPERTIES:
+:END:
+- text :: метод Оґіно; календарний метод контрацепції
+** Learner notes
+*** note-s-1034170-001-001
+:PROPERTIES:
+:END:
+- UK :: Визначення безпечних днів за циклом, запропоноване японським лікарем Оґіно Кюсаку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1034170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オギノ式だけで避妊するのは確実ではない。
+- READING :: おぎのしきだけでひにんするのはかくじつではない。
+- UK :: Покладатися лише на метод Оґіно для запобігання вагітності ненадійно.
+- FOCUS :: オギノ式
+
+* Sense s-1034170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1742f5bd957449f1ec5fc5fbc4d061f6a5c49816bd0527a4e633006c02f6fd32
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ogino-Verhütungsmethode
+*** en-s-1034170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Knaus-Ogino-Verhütungsmethode
+*** en-s-1034170-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kalendermethode (nach Ogino Kyūsaku)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1034170-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1034170-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: おぎのしき

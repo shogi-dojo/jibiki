@@ -1,0 +1,184 @@
+#+TITLE: エンパイア
+#+JMDICT_ID: 1031300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンパイア
+#+ROMAJI: enpaia
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031300-001
+:PROPERTIES:
+:TEXT: エンパイア
+:NO_KANJI: false
+:END:
+** Reading rd-1031300-002
+:PROPERTIES:
+:TEXT: エンパイヤ
+:NO_KANJI: false
+:END:
+
+* Sense s-1031300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: efa7163c144f65c92179e506fd052eec26aed80b95df6daaca9deb90d929f13b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- empire
+** Ukrainian glosses
+*** uk-s-1031300-001-001
+:PROPERTIES:
+:END:
+- text :: імперія
+** Learner notes
+*** note-s-1031300-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайніше 帝国; переносно — велика бізнес-імперія, також у назвах і стилі ампір.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は一代で巨大なエンパイアを築いた。
+- READING :: かれはいちだいできょだいなえんぱいあをきずいた。
+- UK :: Він сам збудував величезну імперію.
+- FOCUS :: エンパイア
+
+* Sense s-1031300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 378a76347294567564863d328d338fc1648e38d6d978dc8d0f36bb5c9411152c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaiserreich
+*** en-s-1031300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Imperium
+** Ukrainian glosses
+
+* Sense s-1031300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a8742ce2a0c7be795526fb39217e50a9ae3ee0b8c02539df4c473981428ae5e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaiserherrschaft
+*** en-s-1031300-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaisertum
+** Ukrainian glosses
+
+* Sense s-1031300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f64d35e89f25bf980d86a528ce2d7a6c6feb76be42c721b4bc4123f86aa87329
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031300-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: birodalom
+** Ukrainian glosses
+
+* Sense s-1031300-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 3e139dd4cba61f12833402e84556ade1cded020f6b84b49a643bf5978bc1c342
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031300-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: imperio
+** Ukrainian glosses
+
+* Sense s-1031300-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: d7830a1f56645d1e83a7c621401fc00eb5da2abaddbd84428f1373b74264decf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031300-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: välde
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンパイア

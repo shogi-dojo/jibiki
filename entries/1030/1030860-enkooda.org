@@ -1,0 +1,132 @@
+#+TITLE: エンコーダ
+#+JMDICT_ID: 1030860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンコーダ
+#+ROMAJI: enkooda
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1030860-001
+:PROPERTIES:
+:TEXT: エンコーダ
+:NO_KANJI: false
+:END:
+** Reading rd-1030860-002
+:PROPERTIES:
+:TEXT: エンコーダー
+:NO_KANJI: false
+:END:
+
+* Sense s-1030860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2006c3ce18c4cf2d2d582491188346956c6b79e9c63947332035d401a987471
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- encoder
+** Ukrainian glosses
+*** uk-s-1030860-001-001
+:PROPERTIES:
+:END:
+- text :: кодер; енкодер
+** Learner notes
+*** note-s-1030860-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій чи програма, що перетворює дані в код; також датчик кута повороту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1030860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動画をエンコーダで変換した。
+- READING :: どうがをえんこーだでへんかんした。
+- UK :: Я перетворив відео за допомогою енкодера.
+- FOCUS :: エンコーダ
+
+* Sense s-1030860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b03c052d9065d5a3678bd9e173b5b9881664e260e3ed179b69cb35766d5e192d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Encoder
+** Ukrainian glosses
+
+* Sense s-1030860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6b466687bd21c0b22f5815c4d8a73e1a217c17165c0546fbf87a8a57ef45f20d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030860-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: enkóder
+** Ukrainian glosses
+
+* Sense s-1030860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: da393f41851ec9189030e6893db0d7065e608baa9b4bc5bd1613417050ba9d06
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030860-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: encoder
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1030860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1030860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンコーダー
