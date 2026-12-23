@@ -271,6 +271,13 @@ optional; when present its only value is `primary`, marking the sense(s) a
 learner is most likely to need for a common word (see §10 for the example
 requirement this triggers). Absence means "not marked," not "not primary."
 
+`SUPERSEDED_BY` is optional and marks an outdated name: a country, city,
+occupation or illness that Japanese now officially or normally calls something
+else. Its value is the current name as usually written (`:SUPERSEDED_BY: キーウ`
+on キエフ, `看護師` on 看護婦). Leave it off a name whose referent is gone (ソ連) and
+off words that are merely old; JMdict's `dated`, `hist` and `arch` tags cover
+those.
+
 Required sense subsections, in order:
 
 ```org
@@ -881,6 +888,8 @@ A strict validator must reject:
   a mistyped letter or a missing space;
 - kanji in `- READING ::` fields (which must be kana-only furigana);
 - a space in a `READING` whose `JA` sentence has none;
+- a `SUPERSEDED_BY` value that is not one Japanese name or is a form of the
+  entry itself;
 - an example without `JA`, `READING` or `UK`;
 - a learner note or example outside its own section (§8);
 - an empty `- text ::` list item in a Ukrainian gloss block;

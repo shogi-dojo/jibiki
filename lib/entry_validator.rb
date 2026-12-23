@@ -425,6 +425,19 @@ module EntryValidator
       end
     end
 
+    # An outdated name points at the current one (§8).
+    own_forms = lines.filter_map { |line| line[/^:TEXT:\s*(\S.*)$/, 1] }
+    sense_starts.each do |(s_id, _)|
+      next unless senses[s_id].key?('SUPERSEDED_BY')
+
+      name = senses[s_id]['SUPERSEDED_BY'].to_s
+      if !name.match?(/\A[ぁ-ゖァ-ヺー・々一-鿿㐀-䶿]+\z/)
+        errors << "Sense #{s_id} SUPERSEDED_BY must be one Japanese name, got '#{name}'"
+      elsif own_forms.include?(name)
+        errors << "Sense #{s_id} SUPERSEDED_BY '#{name}' is a form of the entry itself"
+      end
+    end
+
     # Notes and examples sit in their own section, and an example is complete.
     section = nil
     lines.each_with_index do |line, idx|

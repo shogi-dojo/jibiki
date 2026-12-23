@@ -34,6 +34,15 @@ class EntryValidatorTextTest < Minitest::Test
     assert(errors.any? { |error| error.include?('does not spell out the JA sentence') }, errors.inspect)
   end
 
+  def test_an_outdated_name_points_at_one_current_japanese_name
+    mark = ->(name) { EntryValidator.validate_text(AO.sub(":LEARNER_PRIORITY: primary\n", ":LEARNER_PRIORITY: primary\n:SUPERSEDED_BY: #{name}\n")) }
+
+    assert_empty mark.('キーウ')
+    ['', 'Київ', '看護師 さん', '青'].each do |name|
+      assert(mark.(name).any? { |error| error.include?('SUPERSEDED_BY') }, name.inspect)
+    end
+  end
+
   def test_rejects_an_example_without_its_text_and_blocks_outside_their_section
     empty = AO.sub(/^(\*\*\* ex-[^\n]*\n:PROPERTIES:\n.*?:END:\n)(?:- .*\n)+/m, '\\1')
     assert(EntryValidator.validate_text(empty).any? { |error| error.include?('has no JA, READING, UK') })
