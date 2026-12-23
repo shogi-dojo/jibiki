@@ -175,6 +175,16 @@ class JmdictSelectorTest < Minitest::Test
     end
   end
 
+  def test_common_ids_lists_only_tagged_words_commonest_first
+    db = SQLite3::Database.new(':memory:')
+    db.execute('CREATE TABLE entries (id INTEGER, entry_json TEXT)')
+    { 1 => %w[news1 nf20], 2 => [], 3 => %w[news2 nf25], 4 => %w[news1 nf02] }.each do |id, priorities|
+      db.execute('INSERT INTO entries VALUES (?, ?)', [id, JSON.generate(entry(priorities:))])
+    end
+
+    assert_equal [4, 1, 3], Selector.common_ids(db)
+  end
+
   def test_a_word_with_latin_letters_may_have_digits
     Dir.mktmpdir do |dir|
       entries_dir, jmdict_db, warodai_db = build_fixture(dir)
