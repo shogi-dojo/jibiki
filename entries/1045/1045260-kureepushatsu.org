@@ -1,0 +1,96 @@
+#+TITLE: クレープシャツ
+#+JMDICT_ID: 1045260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クレープシャツ
+#+ROMAJI: kureepushatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1045260-001
+:PROPERTIES:
+:TEXT: クレープシャツ
+:NO_KANJI: false
+:END:
+** Reading rd-1045260-002
+:PROPERTIES:
+:TEXT: クレープ・シャツ
+:NO_KANJI: false
+:END:
+
+* Sense s-1045260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a1beac5781d6ff277a8a4e6d1755f28662b49ac97934d27d0732f0e9f42d0fbf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- crepe shirt
+** Ukrainian glosses
+*** uk-s-1045260-001-001
+:PROPERTIES:
+:END:
+- text :: сорочка з крепу
+** Learner notes
+*** note-s-1045260-001-001
+:PROPERTIES:
+:END:
+- UK :: Сорочка з легкої зморшкуватої тканини, приємної влітку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1045260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏はさらっとしたクレープシャツが気持ちいい。
+- READING :: なつはさらっとしたくれーぷしゃつがきもちいい。
+- UK :: Улітку приємно носити легку сорочку з крепу.
+- FOCUS :: クレープシャツ
+
+* Sense s-1045260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 10ec56d25b5a7d2520c1eb4d79569dad63b9b2ac701ef0f6c36941a60baa0025
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hemd aus Crêpe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1045260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1045260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クレープシャツ

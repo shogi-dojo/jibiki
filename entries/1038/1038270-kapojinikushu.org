@@ -1,0 +1,108 @@
+#+TITLE: カポジ肉腫
+#+JMDICT_ID: 1038270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カポジにくしゅ
+#+ROMAJI: kapojinikushu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1038270-001
+:PROPERTIES:
+:TEXT: カポジ肉腫
+:END:
+** Written form wf-1038270-002
+:PROPERTIES:
+:TEXT: カポシ肉腫
+:END:
+** Reading rd-1038270-001
+:PROPERTIES:
+:TEXT: カポジにくしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- カポジ肉腫
+** Reading rd-1038270-002
+:PROPERTIES:
+:TEXT: カポシにくしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- カポシ肉腫
+
+* Sense s-1038270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f182a731dbccdf650b9fea5111e958680fafaac97b927dc337fcef4fbaebbbbc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Kaposi's sarcoma
+** Ukrainian glosses
+*** uk-s-1038270-001-001
+:PROPERTIES:
+:END:
+- text :: саркома Капоші
+** Learner notes
+*** note-s-1038270-001-001
+:PROPERTIES:
+:END:
+- UK :: Пухлина шкіри й слизових, часто пов'язана з ослабленим імунітетом, зокрема при СНІДі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1038270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医者はカポジ肉腫について説明した。
+- READING :: いしゃはかぽじにくしゅについてせつめいした。
+- UK :: Лікар розповів про саркому Капоші.
+- FOCUS :: カポジ肉腫
+
+* Sense s-1038270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 473a18607a96adb9d10ba274ba0eec924f3f55417b6a7fcfbf988298043c2d6c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1038270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaposi-Sarkom (bei Aidspatienten häufiger auftretender Hautkrebs)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1038270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1038270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カポジにくしゅ

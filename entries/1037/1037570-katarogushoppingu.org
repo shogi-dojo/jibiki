@@ -1,0 +1,97 @@
+#+TITLE: カタログショッピング
+#+JMDICT_ID: 1037570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カタログショッピング
+#+ROMAJI: katarogushoppingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1037570-001
+:PROPERTIES:
+:TEXT: カタログショッピング
+:NO_KANJI: false
+:END:
+** Reading rd-1037570-002
+:PROPERTIES:
+:TEXT: カタログ・ショッピング
+:NO_KANJI: false
+:END:
+
+* Sense s-1037570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2c4a13043a44b0f9463749cdec7c0c9908d270c8ec1230ecefd8003718c52d90
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- catalog shopping
+- catalogue shopping
+** Ukrainian glosses
+*** uk-s-1037570-001-001
+:PROPERTIES:
+:END:
+- text :: покупки за каталогом
+** Learner notes
+*** note-s-1037570-001-001
+:PROPERTIES:
+:END:
+- UK :: Замовлення товарів з поштового каталогу; японською також 通信販売.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1037570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母はカタログショッピングで服を買う。
+- READING :: そぼはかたろぐしょっぴんぐでふくをかう。
+- UK :: Бабуся купує одяг за каталогом.
+- FOCUS :: カタログショッピング
+
+* Sense s-1037570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0af1a55fba9f77ccddff23b80099ab68ce5b055c9d38610a3c59301fd1a51034
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1037570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einkauf per Katalog
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1037570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1037570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カタログショッピング

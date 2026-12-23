@@ -1,0 +1,174 @@
+#+TITLE: カッターシャツ
+#+JMDICT_ID: 1037600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カッターシャツ
+#+ROMAJI: kattaashatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1037600-001
+:PROPERTIES:
+:TEXT: カッターシャツ
+:NO_KANJI: false
+:END:
+** Reading rd-1037600-002
+:PROPERTIES:
+:TEXT: カッター・シャツ
+:NO_KANJI: false
+:END:
+
+* Sense s-1037600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db297a6ad6e55ffe4e44ae4f7afbeb2e2e5561fad332590eea3d3478ee324770
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- orig. a brand name for a long-sleeved sports shirt
+*** Cross-references
+- ワイシャツ
+*** Language sources
+**** Language source ls-s-1037600-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: cutter shirt
+** English glosses
+- (formal) shirt
+- dress shirt
+- business shirt
+** Ukrainian glosses
+*** uk-s-1037600-001-001
+:PROPERTIES:
+:END:
+- text :: сорочка (ділова, класична)
+** Learner notes
+*** note-s-1037600-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово, утворене в Японії, поширене передусім у західній частині країни; у Токіо частіше кажуть ワイシャツ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1037600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社にはカッターシャツとネクタイで行く。
+- READING :: かいしゃにはかったーしゃつとねくたいでいく。
+- UK :: На роботу я ходжу в сорочці й краватці.
+- FOCUS :: カッターシャツ
+
+* Sense s-1037600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8c975a7a40ed4a19ec8b7ea019575cbc590ddfa7961252dda1e8c870a292df33
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- shirt (as part of a school uniform)
+** Ukrainian glosses
+*** uk-s-1037600-002-001
+:PROPERTIES:
+:END:
+- text :: сорочка шкільної форми
+** Learner notes
+*** note-s-1037600-002-001
+:PROPERTIES:
+:END:
+- UK :: Біла сорочка, яку носять зі шкільною формою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1037600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5095f80b8149e13086e2a62161c3753673fb51a0ac78d02d77be1cd091bb55a8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- shirt with non-detachable cuffs and collar
+** Ukrainian glosses
+*** uk-s-1037600-003-001
+:PROPERTIES:
+:END:
+- text :: сорочка з пришитими комірцем і манжетами
+** Learner notes
+*** note-s-1037600-003-001
+:PROPERTIES:
+:END:
+- UK :: Про сорочку, у якої комір і манжети не знімаються, на відміну від старих фасонів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1037600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 148c197c36705394851b2e8b0332880c5d7ee44c7ba42fd7cb36927d127728eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1037600-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: langärmeliges Sporthemd
+** Ukrainian glosses
+
+* Sense s-1037600-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2a779480afa0029a5cadaca7e9b173b19da8064fd327e1e58bd860dd57ccdea6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1037600-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) cutter shirt) спортивная рубашка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1037600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1037600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カッターシャツ

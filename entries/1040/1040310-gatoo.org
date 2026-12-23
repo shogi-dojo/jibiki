@@ -1,0 +1,100 @@
+#+TITLE: ガトー
+#+JMDICT_ID: 1040310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガトー
+#+ROMAJI: gatoo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1040310-001
+:PROPERTIES:
+:TEXT: ガトー
+:NO_KANJI: false
+:END:
+
+* Sense s-1040310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 395a88d469790bd6889fa9fe5895fe091e4d819a7514833065d1a033f0ba37f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1040310-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: gâteau
+** English glosses
+- gateau
+- cake
+** Ukrainian glosses
+*** uk-s-1040310-001-001
+:PROPERTIES:
+:END:
+- text :: торт; тістечко (французьке)
+** Learner notes
+*** note-s-1040310-001-001
+:PROPERTIES:
+:END:
+- UK :: Французьке слово в назвах кондитерських виробів: ガトーショコラ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1040310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このお店のガトーはどれもおいしい。
+- READING :: このおみせのがとーはどれもおいしい。
+- UK :: У цій кондитерській усі тістечка смачні.
+- FOCUS :: ガトー
+
+* Sense s-1040310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7863dc5220be95de3a17970433f5f987282e43ddc037439982910dd50055a4c2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kuchen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1040310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1040310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ガトー

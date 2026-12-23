@@ -1,0 +1,115 @@
+#+TITLE: グラフィックイコライザー
+#+JMDICT_ID: 1046680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グラフィックイコライザー
+#+ROMAJI: gurafikkuikoraizaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1046680-001
+:PROPERTIES:
+:TEXT: グラフィックイコライザー
+:NO_KANJI: false
+:END:
+** Reading rd-1046680-002
+:PROPERTIES:
+:TEXT: グラフィック・イコライザー
+:NO_KANJI: false
+:END:
+
+* Sense s-1046680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b826365e2c066ca6696be583e8d93745859ed5befea2de77d35e543d8c0b2fe3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- graphic equalizer
+- graphic equaliser
+** Ukrainian glosses
+*** uk-s-1046680-001-001
+:PROPERTIES:
+:END:
+- text :: графічний еквалайзер
+** Learner notes
+*** note-s-1046680-001-001
+:PROPERTIES:
+:END:
+- UK :: Еквалайзер з повзунками для кожної смуги частот, положення яких наочно показує криву звуку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1046680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: グラフィックイコライザーで高音を調整した。
+- READING :: ぐらふぃっくいこらいざーでこうおんをちょうせいした。
+- UK :: Я налаштував високі частоти графічним еквалайзером.
+- FOCUS :: グラフィックイコライザー
+
+* Sense s-1046680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2cb8871f05038956b2567a7ef2bde9a96e5d51aa25b94a0ea43084cd87d5017c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1046680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grafikequalizer
+** Ukrainian glosses
+
+* Sense s-1046680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2ccca7991b83644e38cdc3a851075d967db458edf14d8026072f4c01060fe4cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1046680-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: графический эквалайзер
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1046680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1046680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: グラフィックイコライザー

@@ -1,0 +1,109 @@
+#+TITLE: クロスチェック
+#+JMDICT_ID: 1045710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クロスチェック
+#+ROMAJI: kurosuchekku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1045710-001
+:PROPERTIES:
+:TEXT: クロスチェック
+:NO_KANJI: false
+:END:
+
+* Sense s-1045710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 88a2c17c2b93b1aa4081f98b4ce894cb5145a19f36cc0e28bdab6170aee2127e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cross-check
+** Ukrainian glosses
+*** uk-s-1045710-001-001
+:PROPERTIES:
+:END:
+- text :: перехресна перевірка
+** Learner notes
+*** note-s-1045710-001-001
+:PROPERTIES:
+:END:
+- UK :: Перевірка даних, порівнюючи їх з іншими джерелами чи методами; у хокеї — заборонений прийом ключкою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1045710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二人でデータのクロスチェックをした。
+- READING :: ふたりででーたのくろすちぇっくをした。
+- UK :: Ми вдвох перехресно перевірили дані.
+- FOCUS :: クロスチェック
+
+* Sense s-1045710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d29724e10a42c269af610c32acfae7790b5b14ccb683c8d0c35f442ea945e284
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gegenprobe
+** Ukrainian glosses
+
+* Sense s-1045710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8dc01d47aaf9e328491ded550849f3f0a09c159dd5a1f0536adfedd1b2592d24
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1045710-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: crosschecka
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1045710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1045710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クロスチェック
