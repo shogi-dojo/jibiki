@@ -1,0 +1,198 @@
+#+TITLE: マッピング
+#+JMDICT_ID: 1128510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マッピング
+#+ROMAJI: mappingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1128510-001
+:PROPERTIES:
+:TEXT: マッピング
+:NO_KANJI: false
+:END:
+
+* Sense s-1128510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8c7ba9243636170671e5bf18201012027f3ac61c73a509741dba11ab4237021c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mapping (creating an association between data elements, etc.)
+** Ukrainian glosses
+*** uk-s-1128510-001-001
+:PROPERTIES:
+:END:
+- text :: відображення; зіставлення (даних)
+** Learner notes
+*** note-s-1128510-001-001
+:PROPERTIES:
+:END:
+- UK :: Встановлення відповідності між елементами даних.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1128510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古いデータと新しい項目のマッピングを作った。
+- READING :: ふるいでーたとあたらしいこうもくのまっぴんぐをつくった。
+- UK :: Я склав відповідність між старими даними й новими полями.
+- FOCUS :: マッピング
+
+* Sense s-1128510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c37d4d869630d8d1a7fe19b8bc6344d55c37c65014e4f50eb0d3b435a187b25c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+*** Cross-references
+- 写像
+** English glosses
+- mapping
+** Ukrainian glosses
+*** uk-s-1128510-002-001
+:PROPERTIES:
+:END:
+- text :: відображення (у математиці)
+** Learner notes
+*** note-s-1128510-002-001
+:PROPERTIES:
+:END:
+- UK :: Правило, що ставить кожному елементу множини елемент іншої.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1128510-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6546c7412d958c54166486c234a1ca52ea2346b9d5364a219530550064a0af2c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 地図作成
+** English glosses
+- mapping
+- cartography
+** Ukrainian glosses
+*** uk-s-1128510-003-001
+:PROPERTIES:
+:END:
+- text :: картографування
+** Learner notes
+*** note-s-1128510-003-001
+:PROPERTIES:
+:END:
+- UK :: Складання карт, у тому числі проєкційне мапування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1128510-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 32c5004068e03b57b27d29e62638b805a136617759b35dab667e79973f0c279c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1128510-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het in kaart brengen
+** Ukrainian glosses
+
+* Sense s-1128510-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2069633c4e5b676c3389790feb5edce6ffb625d08ac341d5c8c1be82f1671dcd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1128510-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {wisk.} afbeelding
+** Ukrainian glosses
+
+* Sense s-1128510-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 65a1006c66d48083a42cacbacdae27f778438ef17bb229adae07e9974886a543
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1128510-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mapping
+** Ukrainian glosses
+
+* Sense s-1128510-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: bf9e9bbbc002e8238c1a3c25f21c553827d8605912923304aae6647693d62b31
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1128510-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kartläggning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1128510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1128510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マッピング

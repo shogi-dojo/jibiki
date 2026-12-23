@@ -1,0 +1,99 @@
+#+TITLE: ポレミック
+#+JMDICT_ID: 1125980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポレミック
+#+ROMAJI: poremikku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1125980-001
+:PROPERTIES:
+:TEXT: ポレミック
+:NO_KANJI: false
+:END:
+
+* Sense s-1125980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e14fbacaaf577140640141a6f4d597b3e7019cffb00b75a99fcbe72b5cb41ed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+** English glosses
+- polemic
+** Ukrainian glosses
+*** uk-s-1125980-001-001
+:PROPERTIES:
+:END:
+- text :: полемічний
+** Learner notes
+*** note-s-1125980-001-001
+:PROPERTIES:
+:END:
+- UK :: Про гострий, суперечливий стиль висловлювання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1125980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の論文はポレミックな内容で話題になった。
+- READING :: かれのろんぶんはぽれみっくなないようでわだいになった。
+- UK :: Його стаття привернула увагу полемічним змістом.
+- FOCUS :: ポレミック
+
+* Sense s-1125980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b23702476d310e2f2cd7c4b1febc62e6bd7521ac825c6ea2483808298b504d85
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Polemik
+*** en-s-1125980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Polemiker
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1125980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1125980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ポレミック

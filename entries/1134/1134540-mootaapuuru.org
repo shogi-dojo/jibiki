@@ -1,0 +1,107 @@
+#+TITLE: モータープール
+#+JMDICT_ID: 1134540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: モータープール
+#+ROMAJI: mootaapuuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1134540-001
+:PROPERTIES:
+:TEXT: モータープール
+:NO_KANJI: false
+:END:
+** Reading rd-1134540-002
+:PROPERTIES:
+:TEXT: モーター・プール
+:NO_KANJI: false
+:END:
+
+* Sense s-1134540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 224ad494fa09ac517e0b5cde2c874d89275f29b7b06e30bdca97a98d7a46a3a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Dialects
+- ksb
+*** Language sources
+**** Language source ls-s-1134540-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: motor pool
+** English glosses
+- parking lot (esp. a private lot, e.g. for corporate cars)
+- car park
+** Ukrainian glosses
+*** uk-s-1134540-001-001
+:PROPERTIES:
+:END:
+- text :: автопарк; стоянка службових авто
+** Learner notes
+*** note-s-1134540-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово утворене в Японії: місце для машин фірми чи установи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1134540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社のモータープールに車を止めた。
+- READING :: かいしゃのもーたーぷーるにくるまをとめた。
+- UK :: Я поставив машину на стоянці службових авто фірми.
+- FOCUS :: モータープール
+
+* Sense s-1134540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 26a81a75a348d7076df84ffaca0f20206a4201ef23748c0d5dacba59b8b1a89b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1134540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Parkplatz (im Engl. eigentlich: eine Anzahl von zentral verwalteten Fahrzeugen, die dem Personal einer Einrichtung zur Verfügung stehen; überwiegend in Kansai gebräuchliche Bezeichnung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1134540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1134540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: モータープール

@@ -1,0 +1,107 @@
+#+TITLE: ミニレター
+#+JMDICT_ID: 1131490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミニレター
+#+ROMAJI: miniretaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1131490-001
+:PROPERTIES:
+:TEXT: ミニレター
+:NO_KANJI: false
+:END:
+** Reading rd-1131490-002
+:PROPERTIES:
+:TEXT: ミニ・レター
+:NO_KANJI: false
+:END:
+
+* Sense s-1131490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f858f2fb6873650af5705028cd65f638e856cc534f9883f5280c096f8eb9d064
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1131490-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: mini letter
+** English glosses
+- letter card
+- lettercard
+- aerogramme
+- aerogram
+** Ukrainian glosses
+*** uk-s-1131490-001-001
+:PROPERTIES:
+:END:
+- text :: лист-секретка
+** Learner notes
+*** note-s-1131490-001-001
+:PROPERTIES:
+:END:
+- UK :: Аркуш, що складається в конверт, який продає японська пошта; аерограма.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1131490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 郵便局でミニレターを買って手紙を書いた。
+- READING :: ゆうびんきょくでみにれたーをかっててがみをかいた。
+- UK :: Я купив на пошті лист-секретку й написав листа.
+- FOCUS :: ミニレター
+
+* Sense s-1131490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d119a8aac1eac7d8e6f37db7da9bc9e70dd3c527e8f14c81356ecd370c05d728
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1131490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kartenbrief
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1131490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1131490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ミニレター

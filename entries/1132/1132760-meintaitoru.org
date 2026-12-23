@@ -1,0 +1,138 @@
+#+TITLE: メインタイトル
+#+JMDICT_ID: 1132760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: メインタイトル
+#+ROMAJI: meintaitoru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1132760-001
+:PROPERTIES:
+:TEXT: メインタイトル
+:NO_KANJI: false
+:END:
+** Reading rd-1132760-002
+:PROPERTIES:
+:TEXT: メイン・タイトル
+:NO_KANJI: false
+:END:
+** Reading rd-1132760-003
+:PROPERTIES:
+:TEXT: メーンタイトル
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1132760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c810e05a6cbffa7e9a8496de4f84569c002bb30bfe90c393b2c82d6c0ae6e0f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- main title
+** Ukrainian glosses
+*** uk-s-1132760-001-001
+:PROPERTIES:
+:END:
+- text :: основна назва; головні титри
+** Learner notes
+*** note-s-1132760-001-001
+:PROPERTIES:
+:END:
+- UK :: Головна назва фільму чи книжки, на відміну від підзаголовка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1132760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 映画のメインタイトルが画面に出た。
+- READING :: えいがのめいんたいとるががめんにでた。
+- UK :: На екрані з'явилася назва фільму.
+- FOCUS :: メインタイトル
+
+* Sense s-1132760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2da0eb442f510d3df755d74ca8ba97a5ab3095d458255af8bc75a082e4bd7915
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1132760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haupttitel (eines Aufsatzes od. Buches)
+** Ukrainian glosses
+
+* Sense s-1132760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c79a45ebd8d362e069b912a14231bba1975077459f15cd9def846ddaf56caae4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1132760-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abspann eines Filmes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1132760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1132760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: メインタイトル
+** Accent accent-rd-1132760-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1132760-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: メーンタイトル

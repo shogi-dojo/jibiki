@@ -1,0 +1,140 @@
+#+TITLE: ミルクティー
+#+JMDICT_ID: 1132020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミルクティー
+#+ROMAJI: mirukutii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1132020-001
+:PROPERTIES:
+:TEXT: ミルクティー
+:NO_KANJI: false
+:END:
+** Reading rd-1132020-002
+:PROPERTIES:
+:TEXT: ミルクティ
+:NO_KANJI: false
+:END:
+** Reading rd-1132020-003
+:PROPERTIES:
+:TEXT: ミルク・ティー
+:NO_KANJI: false
+:END:
+** Reading rd-1132020-004
+:PROPERTIES:
+:TEXT: ミルク・ティ
+:NO_KANJI: false
+:END:
+
+* Sense s-1132020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 15965a4713b3414a51f9de2ec1e205da290fd6b625444f50aa215cc4ca99c8e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1132020-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: milk tea
+** English glosses
+- tea with milk
+** Ukrainian glosses
+*** uk-s-1132020-001-001
+:PROPERTIES:
+:END:
+- text :: чай з молоком
+** Learner notes
+*** note-s-1132020-001-001
+:PROPERTIES:
+:END:
+- UK :: Чорний чай з молоком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1132020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 午後はいつもミルクティーを飲む。
+- READING :: ごごはいつもみるくてぃーをのむ。
+- UK :: Удень я завжди п'ю чай з молоком.
+- FOCUS :: ミルクティー
+
+* Sense s-1132020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e1ac99cb47420c4ead7fc6a41b7fd92759e5399ff884c2a8d5e7d36af86ca303
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1132020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Milchtee
+*** en-s-1132020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tee mit Milch
+** Ukrainian glosses
+
+* Sense s-1132020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0d6ee08a1450b5a955859dd6f55eb624e938f6fa7bc19ebe543ac05b7617e9e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1132020-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: té con leche
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1132020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1132020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ミルクティー

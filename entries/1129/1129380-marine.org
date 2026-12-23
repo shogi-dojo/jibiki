@@ -1,0 +1,207 @@
+#+TITLE: マリネ
+#+JMDICT_ID: 1129380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マリネ
+#+ROMAJI: marine
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1129380-001
+:PROPERTIES:
+:TEXT: マリネ
+:NO_KANJI: false
+:END:
+
+* Sense s-1129380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37e217ee62c2727e69f33eae94cd5d4c9cb01e7c886e8926b1aabe2d5044eb94
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1129380-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: mariné
+** English glosses
+- marinade
+** Ukrainian glosses
+*** uk-s-1129380-001-001
+:PROPERTIES:
+:END:
+- text :: маринад
+** Learner notes
+*** note-s-1129380-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідина з оцту, олії й прянощів для маринування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1129380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 334b5304b19b7a8294c756d66f1ed74fff04dc1ecce52670c463f9564e2ae7df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- marinated food
+** Ukrainian glosses
+*** uk-s-1129380-002-001
+:PROPERTIES:
+:END:
+- text :: маринована страва
+** Learner notes
+*** note-s-1129380-002-001
+:PROPERTIES:
+:END:
+- UK :: Риба чи овочі, витримані в маринаді.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1129380-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サーモンのマリネを前菜に出した。
+- READING :: さーもんのまりねをぜんさいにだした。
+- UK :: На закуску я подав мариновану сьомгу.
+- FOCUS :: マリネ
+
+* Sense s-1129380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5ade24ce0be447f24bc1b34701041b13d922bc989fb79eb3de71599dad01dbb9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1129380-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} gemarineerd gerecht
+** Ukrainian glosses
+
+* Sense s-1129380-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3b8818c1492febf4dd744d1d016bd53c91fc33be8303f1d82245dc2034d922d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1129380-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Marinade
+** Ukrainian glosses
+
+* Sense s-1129380-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bdf8d06fda65557f4551695f109a68d8f24185e461908d9fdc793f8c077a05f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1129380-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besózott hal
+*** en-s-1129380-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besózott hús
+*** en-s-1129380-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boros ecetes fűszeres pác
+*** en-s-1129380-005-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pácolt hal
+*** en-s-1129380-005-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pácolt hús
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1129380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1129380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マリネ
+** Accent accent-rd-1129380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1129380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マリネ

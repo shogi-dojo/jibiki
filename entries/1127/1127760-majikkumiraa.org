@@ -1,0 +1,113 @@
+#+TITLE: マジックミラー
+#+JMDICT_ID: 1127760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マジックミラー
+#+ROMAJI: majikkumiraa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1127760-001
+:PROPERTIES:
+:TEXT: マジックミラー
+:NO_KANJI: false
+:END:
+** Reading rd-1127760-002
+:PROPERTIES:
+:TEXT: マジック・ミラー
+:NO_KANJI: false
+:END:
+
+* Sense s-1127760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b8c211816bf284a5d08eb49703a2ec75058357ef085f8ca6fa14f7c83759e470
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1127760-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: magic mirror
+** English glosses
+- one-way mirror
+- two-way mirror
+** Ukrainian glosses
+*** uk-s-1127760-001-001
+:PROPERTIES:
+:END:
+- text :: одностороннє дзеркало
+** Learner notes
+*** note-s-1127760-001-001
+:PROPERTIES:
+:END:
+- UK :: Дзеркало, крізь яке видно лише з одного боку, як у кімнаті для допитів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1127760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 取調室にはマジックミラーがある。
+- READING :: とりしらべしつにはまじっくみらーがある。
+- UK :: У кімнаті для допитів є одностороннє дзеркало.
+- FOCUS :: マジックミラー
+
+* Sense s-1127760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 229b0af17cba5bfefeb9f704a8e214fee604e14f698c5755812795f7345fc865
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1127760-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: magische spiegel
+*** en-s-1127760-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: toverspiegel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1127760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1127760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マジックミラー

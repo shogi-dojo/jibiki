@@ -1,0 +1,104 @@
+#+TITLE: ボトルキープ
+#+JMDICT_ID: 1124180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ボトルキープ
+#+ROMAJI: botorukiipu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1124180-001
+:PROPERTIES:
+:TEXT: ボトルキープ
+:NO_KANJI: false
+:END:
+** Reading rd-1124180-002
+:PROPERTIES:
+:TEXT: ボトル・キープ
+:NO_KANJI: false
+:END:
+
+* Sense s-1124180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d9bbddb491b76dba9918fa4adb3d8dc3851a453852154545442e59b5b3a8da11
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1124180-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: bottle keep
+** English glosses
+- practice of buying a bottle of spirits at a bar which is then kept there for the customer
+** Ukrainian glosses
+*** uk-s-1124180-001-001
+:PROPERTIES:
+:END:
+- text :: пляшка на зберіганні в барі
+** Learner notes
+*** note-s-1124180-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово утворене в Японії: клієнт купує пляшку, і бар зберігає її для наступних візитів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1124180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 行きつけのバーでウイスキーのボトルキープをしている。
+- READING :: いきつけのばーでういすきーのぼとるきーぷをしている。
+- UK :: У моєму улюбленому барі на мене зберігається пляшка віскі.
+- FOCUS :: ボトルキープ
+
+* Sense s-1124180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ed353e4c128e06a9d7b893eb62b5c8985fd682aae866463e2461fae561e8e5a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufbewahren einer persönlichen Flasche in der Stammkneipe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1124180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1124180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ボトルキープ

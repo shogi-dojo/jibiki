@@ -1,0 +1,104 @@
+#+TITLE: メタルフレーム
+#+JMDICT_ID: 1133440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: メタルフレーム
+#+ROMAJI: metarufureemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1133440-001
+:PROPERTIES:
+:TEXT: メタルフレーム
+:NO_KANJI: false
+:END:
+** Reading rd-1133440-002
+:PROPERTIES:
+:TEXT: メタル・フレーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1133440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b0022bf156d98a60cb9abf497089dc602ff67bed67d9ed0222fa7e7d692a2597
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1133440-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: metal frame
+** English glosses
+- wire frame (glasses)
+** Ukrainian glosses
+*** uk-s-1133440-001-001
+:PROPERTIES:
+:END:
+- text :: металева оправа (окулярів)
+** Learner notes
+*** note-s-1133440-001-001
+:PROPERTIES:
+:END:
+- UK :: Тонка дротяна оправа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1133440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しいメガネはメタルフレームにした。
+- READING :: あたらしいめがねはめたるふれーむにした。
+- UK :: Для нових окулярів я обрав металеву оправу.
+- FOCUS :: メタルフレーム
+
+* Sense s-1133440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e807d2ea17f62c1aa19c54babfde1711fe7129812053a7439eb876ec226471c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1133440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Metallrahmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1133440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1133440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: メタルフレーム

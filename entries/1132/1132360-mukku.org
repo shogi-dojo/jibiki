@@ -1,0 +1,101 @@
+#+TITLE: ムック
+#+JMDICT_ID: 1132360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ムック
+#+ROMAJI: mukku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1132360-001
+:PROPERTIES:
+:TEXT: ムック
+:NO_KANJI: false
+:END:
+
+* Sense s-1132360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e4ff6d3c234430587d3c39d0cb024fd38427edc913e2a2805e1c1a217a1af1c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- from m(agazine) + (b)ook
+*** Language sources
+**** Language source ls-s-1132360-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: false
+:END:
+- text :: mook
+** English glosses
+- book with the look and layout of a magazine
+** Ukrainian glosses
+*** uk-s-1132360-001-001
+:PROPERTIES:
+:END:
+- text :: книжка-журнал; мук
+** Learner notes
+*** note-s-1132360-001-001
+:PROPERTIES:
+:END:
+- UK :: Видання, оформлене як журнал, але продається як книжка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1132360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本屋で旅行のムックを買った。
+- READING :: ほんやでりょこうのむっくをかった。
+- UK :: У книгарні я купив книжку-журнал про подорожі.
+- FOCUS :: ムック
+
+* Sense s-1132360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9c4f20a27d90271f556a27d5e1947c0a46d3c6959787ea28b2a01b44ec5fe2ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1132360-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: moek {boek dat qua opmaak op een tijdschrift lijkt en waarin illustraties minstens even belangrijk zijn als de tekst}
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1132360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1132360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ムック

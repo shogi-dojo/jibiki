@@ -1,0 +1,145 @@
+#+TITLE: モーターカー
+#+JMDICT_ID: 1134500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: モーターカー
+#+ROMAJI: mootaakaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1134500-001
+:PROPERTIES:
+:TEXT: モーターカー
+:NO_KANJI: false
+:END:
+** Reading rd-1134500-002
+:PROPERTIES:
+:TEXT: モーター・カー
+:NO_KANJI: false
+:END:
+
+* Sense s-1134500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0fdd3c970015313dd97af5c5e5b7f50695079744e609e75a125ac3c348da4831
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- motorcar
+- automobile
+** Ukrainian glosses
+*** uk-s-1134500-001-001
+:PROPERTIES:
+:END:
+- text :: автомобіль
+** Learner notes
+*** note-s-1134500-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле слово; звичайно кажуть 自動車.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1134500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜中にモーターカーが線路を点検していた。
+- READING :: よなかにもーたーかーがせんろをてんけんしていた。
+- UK :: Уночі моторна дрезина перевіряла колію.
+- FOCUS :: モーターカー
+
+* Sense s-1134500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 65818228dcaf8c7a55af37e2408a31e72207c5ded783c952a617a365379f7eed
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- motor car (self-propelled railroad car)
+** Ukrainian glosses
+*** uk-s-1134500-002-001
+:PROPERTIES:
+:END:
+- text :: моторна дрезина; моторний вагон
+** Learner notes
+*** note-s-1134500-002-001
+:PROPERTIES:
+:END:
+- UK :: Самохідний залізничний вагон для обслуговування колії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1134500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0c96690eadbf3756833a6bf91333077f0ab9d46b452d3b63f43bf96d63dd0317
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1134500-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kraftfahrzeug
+*** en-s-1134500-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Automobil
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1134500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1134500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: モーターカー
+** Accent accent-rd-1134500-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1134500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: モーターカー

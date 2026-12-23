@@ -1,0 +1,128 @@
+#+TITLE: メインスタンド
+#+JMDICT_ID: 1132740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: メインスタンド
+#+ROMAJI: meinsutando
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1132740-001
+:PROPERTIES:
+:TEXT: メインスタンド
+:NO_KANJI: false
+:END:
+** Reading rd-1132740-002
+:PROPERTIES:
+:TEXT: メイン・スタンド
+:NO_KANJI: false
+:END:
+** Reading rd-1132740-003
+:PROPERTIES:
+:TEXT: メーンスタンド
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1132740-004
+:PROPERTIES:
+:TEXT: メーン・スタンド
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1132740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 796b8b9f98cdd3d56412bd2e8f806a1dad1371e340bcae7aa7152fa6fe856482
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- main stand
+- grandstand
+** Ukrainian glosses
+*** uk-s-1132740-001-001
+:PROPERTIES:
+:END:
+- text :: головна трибуна
+** Learner notes
+*** note-s-1132740-001-001
+:PROPERTIES:
+:END:
+- UK :: Найбільша трибуна стадіону, зазвичай з дахом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1132740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サッカーの試合をメインスタンドから見た。
+- READING :: さっかーのしあいをめいんすたんどからみた。
+- UK :: Я дивився футбольний матч з головної трибуни.
+- FOCUS :: メインスタンド
+
+* Sense s-1132740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 10ea5f9fcda5eeeca10ad86b25741f2a3d3c7bf05ce36ce5c14fc80febd49820
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1132740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haupttribüne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1132740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1132740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: メインスタンド
+** Accent accent-rd-1132740-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1132740-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: メーンスタンド

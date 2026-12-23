@@ -1,0 +1,96 @@
+#+TITLE: マッチポイント
+#+JMDICT_ID: 1128450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マッチポイント
+#+ROMAJI: matchipointo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1128450-001
+:PROPERTIES:
+:TEXT: マッチポイント
+:NO_KANJI: false
+:END:
+** Reading rd-1128450-002
+:PROPERTIES:
+:TEXT: マッチ・ポイント
+:NO_KANJI: false
+:END:
+
+* Sense s-1128450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1b7584ec46e01697eacd8e75da77477fef7af6e5c10c5638ef6512fecddb1ea5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- match point
+** Ukrainian glosses
+*** uk-s-1128450-001-001
+:PROPERTIES:
+:END:
+- text :: матчбол
+** Learner notes
+*** note-s-1128450-001-001
+:PROPERTIES:
+:END:
+- UK :: Останнє очко, яке вирішує матч.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1128450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はマッチポイントでサーブを決めた。
+- READING :: かれはまっちぽいんとでさーぶをきめた。
+- UK :: На матчболі він виграв очко подачею.
+- FOCUS :: マッチポイント
+
+* Sense s-1128450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a2e0af4a760678758ed3dca15753b593dd05878a6be30b22e34302be9350b5d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1128450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Match-Ball
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1128450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1128450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マッチポイント

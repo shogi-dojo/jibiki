@@ -1,0 +1,129 @@
+#+TITLE: ポップアップ
+#+JMDICT_ID: 1125320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポップアップ
+#+ROMAJI: poppuappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1125320-001
+:PROPERTIES:
+:TEXT: ポップアップ
+:NO_KANJI: false
+:END:
+** Reading rd-1125320-002
+:PROPERTIES:
+:TEXT: ポップ・アップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1125320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ddf55b22c8b6745826d3adb5d243686a83987e9a8007a80b27667e25268c494
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pop-up (book, toaster, etc.)
+** Ukrainian glosses
+*** uk-s-1125320-001-001
+:PROPERTIES:
+:END:
+- text :: що вискакує; розкладний
+** Learner notes
+*** note-s-1125320-001-001
+:PROPERTIES:
+:END:
+- UK :: Про книжку з об'ємними картинками, тостер, що підкидає хліб.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1125320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 娘はポップアップの絵本が大好きだ。
+- READING :: むすめはぽっぷあっぷのえほんがだいすきだ。
+- UK :: Донька обожнює книжки з об'ємними картинками.
+- FOCUS :: ポップアップ
+
+* Sense s-1125320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 57953baa253a4c24f67de6a4bf6fefeead1ae2e8e97622e96dd0dc8801197aa8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- pop-up
+** Ukrainian glosses
+*** uk-s-1125320-002-001
+:PROPERTIES:
+:END:
+- text :: спливаюче вікно
+** Learner notes
+*** note-s-1125320-002-001
+:PROPERTIES:
+:END:
+- UK :: Вікно, що раптом з'являється на екрані.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1125320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 59774cd994345401e4448bcfa32cb4c57a7764083614ef33569f0ded5a15c23b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125320-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pop-up-Menü
+*** en-s-1125320-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pop-up-Fenster
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1125320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1125320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ポップアップ

@@ -1,0 +1,96 @@
+#+TITLE: マイコプラズマ
+#+JMDICT_ID: 1126910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マイコプラズマ
+#+ROMAJI: maikopurazuma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1126910-001
+:PROPERTIES:
+:TEXT: マイコプラズマ
+:NO_KANJI: false
+:END:
+** Reading rd-1126910-002
+:PROPERTIES:
+:TEXT: マイコプラスマ
+:NO_KANJI: false
+:END:
+
+* Sense s-1126910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0849ccb6cfc0ffc90b586fce0707c85df5f4856f5a9344057615994e71e260da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mycoplasma
+** Ukrainian glosses
+*** uk-s-1126910-001-001
+:PROPERTIES:
+:END:
+- text :: мікоплазма
+** Learner notes
+*** note-s-1126910-001-001
+:PROPERTIES:
+:END:
+- UK :: Дрібна бактерія без клітинної стінки, що спричиняє запалення легенів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1126910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもがマイコプラズマの肺炎にかかった。
+- READING :: こどもがまいこぷらずまのはいえんにかかった。
+- UK :: Дитина захворіла на мікоплазмову пневмонію.
+- FOCUS :: マイコプラズマ
+
+* Sense s-1126910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4eefeee8ea3d05adb48c37f9605c20610bdd03ba08c4ebb0b5b9e15045e6bc22
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1126910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mykoplasma
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1126910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1126910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マイコプラズマ

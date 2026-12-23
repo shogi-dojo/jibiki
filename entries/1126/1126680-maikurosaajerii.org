@@ -1,0 +1,114 @@
+#+TITLE: マイクロサージェリー
+#+JMDICT_ID: 1126680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マイクロサージェリー
+#+ROMAJI: maikurosaajerii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1126680-001
+:PROPERTIES:
+:TEXT: マイクロサージェリー
+:NO_KANJI: false
+:END:
+** Reading rd-1126680-002
+:PROPERTIES:
+:TEXT: マイクロサージャリー
+:NO_KANJI: false
+:END:
+
+* Sense s-1126680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2e6da11b749187d017988817e342c9369e09ca710137dc87fb96befabce4169
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- microsurgery
+** Ukrainian glosses
+*** uk-s-1126680-001-001
+:PROPERTIES:
+:END:
+- text :: мікрохірургія
+** Learner notes
+*** note-s-1126680-001-001
+:PROPERTIES:
+:END:
+- UK :: Операції під мікроскопом на дрібних судинах і нервах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1126680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 切れた指はマイクロサージェリーでつながった。
+- READING :: きれたゆびはまいくろさーじぇりーでつながった。
+- UK :: Відрізаний палець пришили методом мікрохірургії.
+- FOCUS :: マイクロサージェリー
+
+* Sense s-1126680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e8a6d201809613974820bdb3247a544e0237e61b127fedb8517427505ae4a13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1126680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mikrochirurgie
+** Ukrainian glosses
+
+* Sense s-1126680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 68ff565159f9ca15631f71ba67263a5858eea9c7a54dde3c49a0f367b5e3b59b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1126680-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mikrokirurgi
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1126680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1126680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マイクロサージェリー

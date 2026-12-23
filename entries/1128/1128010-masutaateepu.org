@@ -1,0 +1,96 @@
+#+TITLE: マスターテープ
+#+JMDICT_ID: 1128010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マスターテープ
+#+ROMAJI: masutaateepu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1128010-001
+:PROPERTIES:
+:TEXT: マスターテープ
+:NO_KANJI: false
+:END:
+** Reading rd-1128010-002
+:PROPERTIES:
+:TEXT: マスター・テープ
+:NO_KANJI: false
+:END:
+
+* Sense s-1128010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 70e1aa6ea3f8ca6c7379d7fe7d9ae6e71c9b533eca48b7a44a18cc28a05f29bd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- master tape
+** Ukrainian glosses
+*** uk-s-1128010-001-001
+:PROPERTIES:
+:END:
+- text :: мастер-стрічка; оригінал запису
+** Learner notes
+*** note-s-1128010-001-001
+:PROPERTIES:
+:END:
+- UK :: Остаточний оригінальний запис, з якого тиражують копії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1128010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スタジオでアルバムのマスターテープを作った。
+- READING :: すたじおであるばむのますたーてーぷをつくった。
+- UK :: У студії зробили мастер-стрічку альбому.
+- FOCUS :: マスターテープ
+
+* Sense s-1128010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7c404c1f41a77fdc1b67c68b13916630d40f8b7d14d67f2630b4d192d523dd05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1128010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Originalband
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1128010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1128010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マスターテープ

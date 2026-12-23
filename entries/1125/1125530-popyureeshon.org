@@ -1,0 +1,117 @@
+#+TITLE: ポピュレーション
+#+JMDICT_ID: 1125530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポピュレーション
+#+ROMAJI: popyureeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1125530-001
+:PROPERTIES:
+:TEXT: ポピュレーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1125530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7ae9b2fb3e28d5a34c1b82df2a1ddbda55a9c97d31d86c946b6b2c4f811fb1b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- population
+** Ukrainian glosses
+*** uk-s-1125530-001-001
+:PROPERTIES:
+:END:
+- text :: населення; популяція
+** Learner notes
+*** note-s-1125530-001-001
+:PROPERTIES:
+:END:
+- UK :: Населення регіону, а також сукупність особин чи вибірка в статистиці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1125530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この島の鳥のポピュレーションが減っている。
+- READING :: このしまのとりのぽぴゅれーしょんがへっている。
+- UK :: Популяція птахів на цьому острові скорочується.
+- FOCUS :: ポピュレーション
+
+* Sense s-1125530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8c706de82e08c37dba721df32f11d329f4b891de70841350ac225da8d1fddfd3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125530-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lakosság
+** Ukrainian glosses
+
+* Sense s-1125530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1e58364490889e1852fd448b6197867bf249ee8d58c31152914c59114ba1b285
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125530-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: befolkning
+*** en-s-1125530-003-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: population
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1125530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1125530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ポピュレーション

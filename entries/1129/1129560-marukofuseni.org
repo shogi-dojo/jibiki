@@ -1,0 +1,61 @@
+#+TITLE: マルコフ遷移
+#+JMDICT_ID: 1129560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マルコフせんい
+#+ROMAJI: marukofuseni
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1129560-001
+:PROPERTIES:
+:TEXT: マルコフ遷移
+:END:
+** Reading rd-1129560-001
+:PROPERTIES:
+:TEXT: マルコフせんい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1129560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8a961e244bae1c39f0a838454120b235640aadce1d2eacb55e6b032b4a38514d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Markov transition
+** Ukrainian glosses
+*** uk-s-1129560-001-001
+:PROPERTIES:
+:END:
+- text :: марковський перехід
+** Learner notes
+*** note-s-1129560-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехід між станами в марковському ланцюзі з певною ймовірністю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1129560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マルコフ遷移の確率を表にまとめた。
+- READING :: まるこふせんいのかくりつをひょうにまとめた。
+- UK :: Я звів імовірності марковських переходів у таблицю.
+- FOCUS :: マルコフ遷移
+

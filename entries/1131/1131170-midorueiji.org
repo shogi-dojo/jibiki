@@ -1,0 +1,130 @@
+#+TITLE: ミドルエイジ
+#+JMDICT_ID: 1131170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミドルエイジ
+#+ROMAJI: midorueiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1131170-001
+:PROPERTIES:
+:TEXT: ミドルエイジ
+:NO_KANJI: false
+:END:
+** Reading rd-1131170-002
+:PROPERTIES:
+:TEXT: ミドル・エイジ
+:NO_KANJI: false
+:END:
+** Reading rd-1131170-003
+:PROPERTIES:
+:TEXT: ミドルエージ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1131170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 552b782f1f00d4cd409360cca3d8a1bae8091a1a6b1c833f2f739792ed39cd39
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- middle age
+** Ukrainian glosses
+*** uk-s-1131170-001-001
+:PROPERTIES:
+:END:
+- text :: середній вік
+** Learner notes
+*** note-s-1131170-001-001
+:PROPERTIES:
+:END:
+- UK :: Вік приблизно від сорока до шістдесяти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1131170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この雑誌はミドルエイジの男性に人気がある。
+- READING :: このざっしはみどるえいじのだんせいににんきがある。
+- UK :: Цей журнал популярний серед чоловіків середнього віку.
+- FOCUS :: ミドルエイジ
+
+* Sense s-1131170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f9fcc9f8de2093e8c43fd9b9486dd5c9d0acdbbd8d1123b27c9d7ee2a8bfa758
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1131170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mittleres Lebensalter
+*** en-s-1131170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mittleres Alter
+** Ukrainian glosses
+
+* Sense s-1131170-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 770d0e9b40ca07d63e180f7026e0e607a732ab2036b38dccea683d008a873cbf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1131170-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medelåldern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1131170-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1131170-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ミドルエージ

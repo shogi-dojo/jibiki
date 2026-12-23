@@ -1,0 +1,127 @@
+#+TITLE: ポリューション
+#+JMDICT_ID: 1125900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポリューション
+#+ROMAJI: poryuushon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1125900-001
+:PROPERTIES:
+:TEXT: ポリューション
+:NO_KANJI: false
+:END:
+
+* Sense s-1125900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: afa06f9ea2152d1db9e2bc4bd75950f8d903e7fed135dfd1ab4e97922e62563c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pollution
+** Ukrainian glosses
+*** uk-s-1125900-001-001
+:PROPERTIES:
+:END:
+- text :: забруднення (довкілля)
+** Learner notes
+*** note-s-1125900-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайне японське — 公害 чи 汚染.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1125900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場のポリューションで川の魚が減った。
+- READING :: こうじょうのぽりゅーしょんでかわのさかながへった。
+- UK :: Через забруднення від заводу в річці поменшало риби.
+- FOCUS :: ポリューション
+
+* Sense s-1125900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1132929adc10cc77c1210fbb0b7640d254960d20e3b2ce1fb33ca34853de1282
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umweltverschmutzung
+** Ukrainian glosses
+
+* Sense s-1125900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8c5f3c9418cb2e20a7ed256a23e63f09ddd8745a78c43640e207963c1f6d91f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125900-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szennyezés
+** Ukrainian glosses
+
+* Sense s-1125900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ddccc3a3b102804e1fb120bdf91bc4a8560c83bed531aa264eaa32c9e39fa306
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1125900-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pollution
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1125900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1125900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ポリューション

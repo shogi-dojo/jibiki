@@ -1,0 +1,114 @@
+#+TITLE: マガジンラック
+#+JMDICT_ID: 1127280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マガジンラック
+#+ROMAJI: magajinrakku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1127280-001
+:PROPERTIES:
+:TEXT: マガジンラック
+:NO_KANJI: false
+:END:
+** Reading rd-1127280-002
+:PROPERTIES:
+:TEXT: マガジン・ラック
+:NO_KANJI: false
+:END:
+
+* Sense s-1127280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c399c1e80040d8db26c328b27549add52a59a660b7f494e4b428b991c1ae69c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- magazine rack
+** Ukrainian glosses
+*** uk-s-1127280-001-001
+:PROPERTIES:
+:END:
+- text :: стійка для журналів
+** Learner notes
+*** note-s-1127280-001-001
+:PROPERTIES:
+:END:
+- UK :: Підставка чи полиця для газет і журналів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1127280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 待合室のマガジンラックから雑誌を取った。
+- READING :: まちあいしつのまがじんらっくからざっしをとった。
+- UK :: Я взяв журнал зі стійки в приймальні.
+- FOCUS :: マガジンラック
+
+* Sense s-1127280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6cf7856068e7f4694d23144be224a0eb3e044a24f109f9f8a8888efcc7434dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1127280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeitschriftengestell
+** Ukrainian glosses
+
+* Sense s-1127280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a4fca227b1986cdd0f7aed246f207f2adc77038fc78379b298dbdc4cb997fdf0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1127280-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: újságtartó
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1127280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1127280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マガジンラック
