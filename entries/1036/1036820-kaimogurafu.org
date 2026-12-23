@@ -1,0 +1,109 @@
+#+TITLE: カイモグラフ
+#+JMDICT_ID: 1036820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カイモグラフ
+#+ROMAJI: kaimogurafu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1036820-001
+:PROPERTIES:
+:TEXT: カイモグラフ
+:NO_KANJI: false
+:END:
+
+* Sense s-1036820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8dbc1294a59866595b7658584e1306ea0ef945d353f28065a8a1ed8c2f4685dd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kymograph
+** Ukrainian glosses
+*** uk-s-1036820-001-001
+:PROPERTIES:
+:END:
+- text :: кімограф
+** Learner notes
+*** note-s-1036820-001-001
+:PROPERTIES:
+:END:
+- UK :: Прилад, що записує кривою на барабані пульс, дихання чи інші коливання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1036820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 実験でカイモグラフを使って筋肉の動きを記録した。
+- READING :: じっけんでかいもぐらふをつかってきんにくのうごきをきろくした。
+- UK :: На досліді ми записали рух м'язів кімографом.
+- FOCUS :: カイモグラフ
+
+* Sense s-1036820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c5a052fd651fce185b64ec0d0f945018c38f242a251bcd84352b747aa0f96957
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kymograph (Gerät zur Aufzeichnung rhythmischer Bewegungen wie des Pulsschlags)
+** Ukrainian glosses
+
+* Sense s-1036820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cafa6530b8ac3f23a8fcb20f3bfeae5abbe5bc6095c25269b3f93672cc610061
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036820-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kymograf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1036820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1036820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カイモグラフ

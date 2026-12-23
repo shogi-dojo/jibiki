@@ -1,0 +1,109 @@
+#+TITLE: オフリミット
+#+JMDICT_ID: 1034850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オフリミット
+#+ROMAJI: ofurimitto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1034850-001
+:PROPERTIES:
+:TEXT: オフリミット
+:NO_KANJI: false
+:END:
+
+* Sense s-1034850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aded2866b2bd2ddaadd3d2df920b7f51f2fd1c5518c58738b9d176d732a8fd35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- off-limits
+** Ukrainian glosses
+*** uk-s-1034850-001-001
+:PROPERTIES:
+:END:
+- text :: вхід заборонено; заборонена зона
+** Learner notes
+*** note-s-1034850-001-001
+:PROPERTIES:
+:END:
+- UK :: Про місце, куди не можна заходити; звичайніше 立入禁止.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1034850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この部屋は社員以外オフリミットだ。
+- READING :: このへやはしゃいんいがいおふりみっとだ。
+- UK :: Стороннім вхід до цієї кімнати заборонено.
+- FOCUS :: オフリミット
+
+* Sense s-1034850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fb5a74e8d12229821ab0b7f480261225d60ee670e1ffeff04e0008ee24b3f523
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sperrzone
+** Ukrainian glosses
+
+* Sense s-1034850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a8672ef9c6802c3a75dc78bded82e195bd7fbbd52938ec45322a6eac1253cd1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1034850-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((амер.) off limits) закрытый (предназначенный тк. для определённого контингента покупателей, посетителей  о магазине, кафе и т. п.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1034850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1034850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オフリミット

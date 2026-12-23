@@ -1,0 +1,193 @@
+#+TITLE: エタノール
+#+JMDICT_ID: 1028980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エタノール
+#+ROMAJI: etanooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1028980-001
+:PROPERTIES:
+:TEXT: エタノール
+:NO_KANJI: false
+:END:
+
+* Sense s-1028980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 82620e9038a57653df1b985390f8f459967d5d9c847fce894db42d37206f4ffc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1028980-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Äthanol
+** English glosses
+- ethanol
+** Ukrainian glosses
+*** uk-s-1028980-001-001
+:PROPERTIES:
+:END:
+- text :: етанол; етиловий спирт
+** Learner notes
+*** note-s-1028980-001-001
+:PROPERTIES:
+:END:
+- UK :: Застосовують для дезінфекції (消毒用エタノール) і як біопаливо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1028980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: エタノールで手を消毒した。
+- READING :: えたのーるでてをしょうどくした。
+- UK :: Я продезінфікував руки етиловим спиртом.
+- FOCUS :: エタノール
+
+* Sense s-1028980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 188716715725d9b82060c6c3d81f3431439025e2f5dca3f71486818e73cf1a8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028980-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} ethanol
+*** en-s-1028980-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ethylalcohol
+*** en-s-1028980-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: spiritus
+** Ukrainian glosses
+
+* Sense s-1028980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ed71986735fef1d0ef371bcfdf927333f0867b154646da2cd418a756aa2fdfa2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028980-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ethanol
+*** en-s-1028980-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Äthanol
+*** en-s-1028980-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Äthylalkohol
+** Ukrainian glosses
+
+* Sense s-1028980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c2765bdc299bdd9e799afdd26793df368ceb233476b141fa86ba87ecdebb4c3f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028980-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etanol
+*** en-s-1028980-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etilalkohol
+** Ukrainian glosses
+
+* Sense s-1028980-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d8a89b4f1c90cd354db0cf110c4251ec751c9dbb4eec4d5c2b9539d6241567c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028980-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etanol (ale: A"thanol)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1028980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1028980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エタノール

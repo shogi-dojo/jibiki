@@ -1,0 +1,85 @@
+#+TITLE: シンボリックリンク
+#+JMDICT_ID: 1063930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シンボリックリンク
+#+ROMAJI: shinborikkurinku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1063930-001
+:PROPERTIES:
+:TEXT: シンボリックリンク
+:NO_KANJI: false
+:END:
+** Reading rd-1063930-002
+:PROPERTIES:
+:TEXT: シンボリック・リンク
+:NO_KANJI: false
+:END:
+
+* Sense s-1063930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 91e3fc0f5d210056684acd197d770ecb83e90510a4f0b7e2b1cb44e5695849df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- symbolic link
+** Ukrainian glosses
+*** uk-s-1063930-001-001
+:PROPERTIES:
+:END:
+- text :: символьне посилання
+** Learner notes
+*** note-s-1063930-001-001
+:PROPERTIES:
+:END:
+- UK :: Файл-ярлик, що вказує на інший файл чи теку в файловій системі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1063930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 設定ファイルへのシンボリックリンクを作った。
+- READING :: せっていふぁいるへのしんぼりっくりんくをつくった。
+- UK :: Я створив символьне посилання на файл налаштувань.
+- FOCUS :: シンボリックリンク
+
+* Sense s-1063930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a6cd6367c8527a73915072c177a09467fbe9b7d14d8d0d1e4423f881be823e81
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1063930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: symbolischer Link
+*** en-s-1063930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Symlink (Verweis auf eine Datei im Dateisystem unter Unix)
+** Ukrainian glosses

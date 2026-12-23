@@ -1,0 +1,114 @@
+#+TITLE: エアドーム
+#+JMDICT_ID: 1027330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エアドーム
+#+ROMAJI: eadoomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027330-001
+:PROPERTIES:
+:TEXT: エアドーム
+:NO_KANJI: false
+:END:
+** Reading rd-1027330-002
+:PROPERTIES:
+:TEXT: エア・ドーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1027330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a0b766d7b51d206b01883160ef513479373672fca2c058b71d1397f91fe13573
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- air dome
+** Ukrainian glosses
+*** uk-s-1027330-001-001
+:PROPERTIES:
+:END:
+- text :: надувний купол; пневматична споруда
+** Learner notes
+*** note-s-1027330-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівля чи дах, форму яких тримає тиск повітря всередині, наприклад над стадіоном чи кортом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬はテニスコートがエアドームで覆われる。
+- READING :: ふゆはてにすこーとがえあどーむでおおわれる。
+- UK :: Узимку тенісні корти накривають надувним куполом.
+- FOCUS :: エアドーム
+
+* Sense s-1027330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9e0e025620956d0e5eb7a819a80f8836fcad092f8e3c192efbf7316f050fa1d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Traglufthalle
+** Ukrainian glosses
+
+* Sense s-1027330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6bd8bed2d24920534325796fa1a6a338db09037ca37aded4717cb5511ff46fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027330-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cúpula aérea
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1027330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアドーム

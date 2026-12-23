@@ -1,0 +1,185 @@
+#+TITLE: スウェット
+#+JMDICT_ID: 1067460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スウェット
+#+ROMAJI: suwetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1067460-001
+:PROPERTIES:
+:TEXT: スウェット
+:NO_KANJI: false
+:END:
+** Reading rd-1067460-002
+:PROPERTIES:
+:TEXT: スエット
+:NO_KANJI: false
+:END:
+** Reading rd-1067460-003
+:PROPERTIES:
+:TEXT: スェット
+:NO_KANJI: false
+:END:
+
+* Sense s-1067460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c390a4f89c9d9383308b776b99d16e075cedd686ee731905453225fb7058ab69
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- スウェットシャツ
+- スウェットパンツ
+** English glosses
+- sweatshirt
+- sweatpants
+- sweats
+- stretchy, absorbent fabric (used in sweatshirts and sweatpants)
+** Ukrainian glosses
+*** uk-s-1067460-001-001
+:PROPERTIES:
+:END:
+- text :: світшот; спортивні штани; трикотаж
+** Learner notes
+*** note-s-1067460-001-001
+:PROPERTIES:
+:END:
+- UK :: Про спортивний одяг з м'якої бавовняної тканини, а також саму тканину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1067460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 休みの日は一日中スウェットで過ごす。
+- READING :: やすみのひはいちにちじゅうすうぇっとですごす。
+- UK :: У вихідні я цілий день ходжу в спортивному костюмі.
+- FOCUS :: スウェット
+
+* Sense s-1067460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2059a622e42d40c6685a03a31d100066f390580d63a2990ba790b0fba108890f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 汗・1
+** English glosses
+- sweat
+** Ukrainian glosses
+*** uk-s-1067460-002-001
+:PROPERTIES:
+:END:
+- text :: піт
+** Learner notes
+*** note-s-1067460-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне значення; звичайне японське слово — 汗.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1067460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f987066b9934cd56e2272313e34e8bc1a536e3467aad59aa9a4dfab924e51ff5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067460-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zweet
+** Ukrainian glosses
+
+* Sense s-1067460-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b4889fe01e9e88948c4db7e34ab971808c906149fc76a9937fcd1f7054765952
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067460-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schweiß
+** Ukrainian glosses
+
+* Sense s-1067460-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 91fb88519fd83cf5d1fb2b284fdee37a8a4a8b2063c569ad144942437f380d72
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067460-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sudadera
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1067460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1067460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: スウェット
+** Accent accent-rd-1067460-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1067460-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: スエット

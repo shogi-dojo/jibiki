@@ -1,0 +1,132 @@
+#+TITLE: アルゴン
+#+JMDICT_ID: 1019330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アルゴン
+#+ROMAJI: arugon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1019330-001
+:PROPERTIES:
+:TEXT: アルゴン
+:NO_KANJI: false
+:END:
+** Reading rd-1019330-002
+:PROPERTIES:
+:TEXT: アーゴン
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1019330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8a2f16e897bb8bd29c9ef0fd566a10b9be1c014de781332f4980f8d158754e8f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1019330-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- argon (Ar)
+** Ukrainian glosses
+*** uk-s-1019330-001-001
+:PROPERTIES:
+:END:
+- text :: аргон
+** Learner notes
+*** note-s-1019330-001-001
+:PROPERTIES:
+:END:
+- UK :: Інертний газ Ar; ним наповнюють лампи розжарювання й використовують у зварюванні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1019330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電球の中にはアルゴンが入っている。
+- READING :: でんきゅうのなかにはあるごんがはいっている。
+- UK :: Усередині лампочки є аргон.
+- FOCUS :: アルゴン
+
+* Sense s-1019330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5be3770a4a222f1ae3864f257b5c28b3b77555960f9e598d12d9c145bf2982bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019330-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} argon
+*** en-s-1019330-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ar
+** Ukrainian glosses
+
+* Sense s-1019330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5c4cbb77d52bdda7596bc63b8e01fc34acdb88cfc61f8baebd63c2bd6964291c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019330-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: argón
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1019330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1019330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アルゴン

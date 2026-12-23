@@ -1,0 +1,106 @@
+#+TITLE: ウインドヤッケ
+#+JMDICT_ID: 1025630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウインドヤッケ
+#+ROMAJI: uindoyakke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1025630-001
+:PROPERTIES:
+:TEXT: ウインドヤッケ
+:NO_KANJI: false
+:END:
+** Reading rd-1025630-002
+:PROPERTIES:
+:TEXT: ウィンドヤッケ
+:NO_KANJI: false
+:END:
+
+* Sense s-1025630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b19221e38a93959c290c86cc41b0e4aeb3a9b700016801e7b88d9bf55994b71
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1025630-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Windjacke
+** English glosses
+- windbreaker
+- windcheater
+- wind jacket
+** Ukrainian glosses
+*** uk-s-1025630-001-001
+:PROPERTIES:
+:END:
+- text :: вітрівка; штормова куртка
+** Learner notes
+*** note-s-1025630-001-001
+:PROPERTIES:
+:END:
+- UK :: Легка куртка від вітру для походів і гір; слово з німецької.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1025630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山の上は寒いので、ウインドヤッケを着た。
+- READING :: やまのうえはさむいので、ういんどやっけをきた。
+- UK :: На вершині було холодно, тож я вдягнув вітрівку.
+- FOCUS :: ウインドヤッケ
+
+* Sense s-1025630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f06dd53dd38491670bd70367e088dc0a00e35e17160d04fafe0e97360efaff3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Windjacke
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1025630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1025630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウインドヤッケ

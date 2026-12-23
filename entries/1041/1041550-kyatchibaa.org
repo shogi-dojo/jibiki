@@ -1,0 +1,86 @@
+#+TITLE: キャッチバー
+#+JMDICT_ID: 1041550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キャッチバー
+#+ROMAJI: kyatchibaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1041550-001
+:PROPERTIES:
+:TEXT: キャッチバー
+:NO_KANJI: false
+:END:
+** Reading rd-1041550-002
+:PROPERTIES:
+:TEXT: キャッチ・バー
+:NO_KANJI: false
+:END:
+
+* Sense s-1041550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d81e79cee5b6fecbce829a46f937bd53d8addab54f324c81118a6aacd006edb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1041550-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: catch bar
+** English glosses
+- clip joint
+** Ukrainian glosses
+*** uk-s-1041550-001-001
+:PROPERTIES:
+:END:
+- text :: бар-пастка
+** Learner notes
+*** note-s-1041550-001-001
+:PROPERTIES:
+:END:
+- UK :: Заклад, куди зазивали заманюють перехожих, а потім виставляють величезний рахунок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1041550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キャッチバーで高いお金を取られた。
+- READING :: きゃっちばーでたかいおかねをとられた。
+- UK :: У барі-пастці з мене здерли купу грошей.
+- FOCUS :: キャッチバー
+
+* Pronunciation
+** Accent accent-rd-1041550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1041550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: キャッチバー

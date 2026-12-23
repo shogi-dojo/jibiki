@@ -1,0 +1,114 @@
+#+TITLE: イニシエータ
+#+JMDICT_ID: 1021550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イニシエータ
+#+ROMAJI: inishieeta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1021550-001
+:PROPERTIES:
+:TEXT: イニシエータ
+:NO_KANJI: false
+:END:
+** Reading rd-1021550-002
+:PROPERTIES:
+:TEXT: イニシエーター
+:NO_KANJI: false
+:END:
+
+* Sense s-1021550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 76f8677b4ca74cf5123eb03477b373ad88719b72db3fc8a9d8e7fa1cb82a8092
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- initiator
+** Ukrainian glosses
+*** uk-s-1021550-001-001
+:PROPERTIES:
+:END:
+- text :: ініціатор (у техніці й хімії)
+** Learner notes
+*** note-s-1021550-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій чи речовина, що запускає процес, наприклад у комп'ютерній мережі чи хімічній реакції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1021550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このシステムではイニシエータが通信を始める。
+- READING :: このしすてむではいにしえーたがつうしんをはじめる。
+- UK :: У цій системі зв'язок починає ініціатор.
+- FOCUS :: イニシエータ
+
+* Sense s-1021550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c579d0d9201050375b4d15fdccff3098f2289492fffe34c3c94ad9c0dc94f5b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Initiator
+** Ukrainian glosses
+
+* Sense s-1021550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0c2619f7c65c483c1a4c0e9874ac405cf8d0bc5fc8521d2b03d9ec740f992f7b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Initialisierungsprogramm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1021550-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1021550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イニシエーター

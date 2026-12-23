@@ -1,0 +1,205 @@
+#+TITLE: インダクション
+#+JMDICT_ID: 1023270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インダクション
+#+ROMAJI: indakushon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1023270-001
+:PROPERTIES:
+:TEXT: インダクション
+:NO_KANJI: false
+:END:
+
+* Sense s-1023270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9f4af746b1c088ec6239adaf2d1da050bb2ea6778af8bd38053dadd3c13000fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- induction
+** Ukrainian glosses
+*** uk-s-1023270-001-001
+:PROPERTIES:
+:END:
+- text :: індукція
+** Learner notes
+*** note-s-1023270-001-001
+:PROPERTIES:
+:END:
+- UK :: У фізиці — електромагнітна індукція, у логіці — висновок від окремого до загального, а також індукційне нагрівання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1023270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このコンロはインダクションで加熱する。
+- READING :: このこんろはいんだくしょんでかねつする。
+- UK :: Ця плита нагріває індукцією.
+- FOCUS :: インダクション
+
+* Sense s-1023270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 85c1a8510a5f9d991a1a6880a4424c43bb59fdb181599b815f1cc69f1087d05b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Induktion
+** Ukrainian glosses
+
+* Sense s-1023270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4491cd382d975409b874c0f64ec144202dbda0a62233ddc52a6e2a1c0e63f98e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023270-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Induktion
+** Ukrainian glosses
+
+* Sense s-1023270-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ee2800a58bc9dd2b52fbb55648b282b9cb6dbd11aae6e26f5c8abd7bd2489d46
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023270-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adatelemzés
+*** en-s-1023270-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áramgerjesztés
+*** en-s-1023270-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: indukció
+*** en-s-1023270-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rávezetés
+** Ukrainian glosses
+
+* Sense s-1023270-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 454726246c45892ca532d4bd485d99cbe4524753f80f02d305a4bf73b6e8bd2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023270-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) induction) индукция, индуктивный метод
+** Ukrainian glosses
+
+* Sense s-1023270-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: a740aa88080962ff276dfb028458fd7b79183e68960073b6d64596303ec0789b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023270-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inducción
+** Ukrainian glosses
+
+* Sense s-1023270-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: e5828567afc3dc97e6fa28b13ebcb4dc8bee9e2138f5854353e8609b548d5fe3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023270-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: induktion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1023270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1023270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インダクション

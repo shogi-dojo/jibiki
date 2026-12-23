@@ -1,0 +1,140 @@
+#+TITLE: イグニッションキー
+#+JMDICT_ID: 1021200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イグニッションキー
+#+ROMAJI: igunisshonkii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1021200-001
+:PROPERTIES:
+:TEXT: イグニッションキー
+:NO_KANJI: false
+:END:
+** Reading rd-1021200-002
+:PROPERTIES:
+:TEXT: イグニッション・キー
+:NO_KANJI: false
+:END:
+
+* Sense s-1021200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62086073a3b6ca34a7e2068a1d9e0cdb5bf7f1a3062d429cee42efc476f72021
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ignition key
+** Ukrainian glosses
+*** uk-s-1021200-001-001
+:PROPERTIES:
+:END:
+- text :: ключ запалювання
+** Learner notes
+*** note-s-1021200-001-001
+:PROPERTIES:
+:END:
+- UK :: Ключ, яким заводять двигун авто; японською також エンジンキー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1021200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イグニッションキーを回したが、エンジンがかからなかった。
+- READING :: いぐにっしょんきーをまわしたが、えんじんがかからなかった。
+- UK :: Я повернув ключ запалювання, але двигун не завівся.
+- FOCUS :: イグニッションキー
+
+* Sense s-1021200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8942553361213dbaeb34693f7f422eaa3d6f28ccfb7e5bd57789ae6ff87c7177
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021200-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: contactsleutel
+*** en-s-1021200-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: contactsleuteltje
+** Ukrainian glosses
+
+* Sense s-1021200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a343eba382e899858e799ae40928fda5e993f8a10e6592d0bebff5bce856ff11
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zündschlüssel
+** Ukrainian glosses
+
+* Sense s-1021200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: edb57a49bfba19cd32571d3cf2eb14b9e20b5d395497849ecdcbec4c9cbc8b05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021200-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: startnyckel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1021200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1021200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イグニッションキー

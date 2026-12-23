@@ -1,0 +1,132 @@
+#+TITLE: ウェアハウス
+#+JMDICT_ID: 1025980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウェアハウス
+#+ROMAJI: weahausu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1025980-001
+:PROPERTIES:
+:TEXT: ウェアハウス
+:NO_KANJI: false
+:END:
+** Reading rd-1025980-002
+:PROPERTIES:
+:TEXT: ウエアハウス
+:NO_KANJI: false
+:END:
+
+* Sense s-1025980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 79071d286a7322ca6976128ece1f039716b6acdc24431092ab15484bccedb0f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- warehouse
+** Ukrainian glosses
+*** uk-s-1025980-001-001
+:PROPERTIES:
+:END:
+- text :: склад; товарний склад
+** Learner notes
+*** note-s-1025980-001-001
+:PROPERTIES:
+:END:
+- UK :: Про великий склад, а також про магазин-склад з низькими цінами; японською також 倉庫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1025980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 商品はウェアハウスに保管されている。
+- READING :: しょうひんはうぇあはうすにほかんされている。
+- UK :: Товари зберігаються на складі.
+- FOCUS :: ウェアハウス
+
+* Sense s-1025980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7aea3c3ecf1b1b78954adf80f42d7360a475a09159b93de47632cbdc12a41275
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Warenhaus
+** Ukrainian glosses
+
+* Sense s-1025980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0540461efd48939304ddaa865f84a4afdcc452525385108495950ab602695f46
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025980-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: raktárépület
+** Ukrainian glosses
+
+* Sense s-1025980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c6f0bbfdaf8417faf62b398e53d3ab94b9a39dc5ee8573f2209a3ac9354c48ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025980-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: varumagasin
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1025980-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1025980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウエアハウス

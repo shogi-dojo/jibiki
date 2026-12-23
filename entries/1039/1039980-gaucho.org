@@ -1,0 +1,154 @@
+#+TITLE: ガウチョ
+#+JMDICT_ID: 1039980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガウチョ
+#+ROMAJI: gaucho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1039980-001
+:PROPERTIES:
+:TEXT: ガウチョ
+:NO_KANJI: false
+:END:
+
+* Sense s-1039980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c8102fdf36e6df34376143cacf772690394991854924bc12c56bf44f776d64e8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1039980-001-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- gaucho
+** Ukrainian glosses
+*** uk-s-1039980-001-001
+:PROPERTIES:
+:END:
+- text :: гаучо
+** Learner notes
+*** note-s-1039980-001-001
+:PROPERTIES:
+:END:
+- UK :: Пастух-вершник з аргентинських і уругвайських пампасів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1039980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d5aeb8eb991d87c901225fb91053817a40b583fc47d25802271e0e3106bee945
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- cloth
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- ガウチョパンツ
+** English glosses
+- gaucho pants
+** Ukrainian glosses
+*** uk-s-1039980-002-001
+:PROPERTIES:
+:END:
+- text :: штани-гаучо; широкі укорочені штани
+** Learner notes
+*** note-s-1039980-002-001
+:PROPERTIES:
+:END:
+- UK :: Модний жіночий одяг: широкі штани до середини литки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1039980-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏はガウチョをよくはいている。
+- READING :: なつはがうちょをよくはいている。
+- UK :: Улітку я часто ношу штани-гаучо.
+- FOCUS :: ガウチョ
+
+* Sense s-1039980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4303d53582bbdbd3f4c1afa530f59f379f9bfa3be1c25ad158ffe13356b175d6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1039980-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gaucho (südamerik. Viehhirt)
+** Ukrainian glosses
+
+* Sense s-1039980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 41be93bb4656ead3b1ec27cdad97c64bcc893153db41d6163be311515b8f65cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1039980-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dél-amerikai tehénpásztor
+*** en-s-1039980-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tehénpásztor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1039980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1039980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ガウチョ

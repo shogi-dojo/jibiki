@@ -1,0 +1,96 @@
+#+TITLE: ウイングカラー
+#+JMDICT_ID: 1025490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウイングカラー
+#+ROMAJI: uingukaraa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1025490-001
+:PROPERTIES:
+:TEXT: ウイングカラー
+:NO_KANJI: false
+:END:
+** Reading rd-1025490-002
+:PROPERTIES:
+:TEXT: ウイング・カラー
+:NO_KANJI: false
+:END:
+
+* Sense s-1025490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 964161a3e70621a2fc745114c6ff8ff674c6b167816cda6c8b5471d50cff383e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wing collar
+** Ukrainian glosses
+*** uk-s-1025490-001-001
+:PROPERTIES:
+:END:
+- text :: комір-стійка з відігнутими кутиками
+** Learner notes
+*** note-s-1025490-001-001
+:PROPERTIES:
+:END:
+- UK :: Високий комір смокінгової сорочки з кутиками, загнутими вперед, як крильця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1025490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はウイングカラーのシャツに蝶ネクタイをした。
+- READING :: かれはういんぐからーのしゃつにちょうねくたいをした。
+- UK :: Він одягнув сорочку з комірцем-стійкою й метелика.
+- FOCUS :: ウイングカラー
+
+* Sense s-1025490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9e05a7264cbb4a83960de811a480a519e44b60cf2c57f09a5132049413606a9d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025490-002-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snibbkrage
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1025490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1025490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウイングカラー

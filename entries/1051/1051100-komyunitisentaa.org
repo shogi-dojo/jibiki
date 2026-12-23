@@ -1,0 +1,107 @@
+#+TITLE: コミュニティセンター
+#+JMDICT_ID: 1051100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コミュニティセンター
+#+ROMAJI: komyunitisentaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1051100-001
+:PROPERTIES:
+:TEXT: コミュニティセンター
+:NO_KANJI: false
+:END:
+** Reading rd-1051100-002
+:PROPERTIES:
+:TEXT: コミュニティーセンター
+:NO_KANJI: false
+:END:
+** Reading rd-1051100-003
+:PROPERTIES:
+:TEXT: コミュニティ・センター
+:NO_KANJI: false
+:END:
+** Reading rd-1051100-004
+:PROPERTIES:
+:TEXT: コミュニティー・センター
+:NO_KANJI: false
+:END:
+
+* Sense s-1051100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 962bb1448d6b9c47ceee89d65eb32e3a15fe97c8175930c743ea5d812d31649b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- community center
+- community centre
+** Ukrainian glosses
+*** uk-s-1051100-001-001
+:PROPERTIES:
+:END:
+- text :: громадський центр; будинок громади
+** Learner notes
+*** note-s-1051100-001-001
+:PROPERTIES:
+:END:
+- UK :: Місце для зборів, гуртків і заходів мешканців району; японською також 公民館.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1051100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コミュニティセンターで料理教室がある。
+- READING :: こみゅにてぃせんたーでりょうりきょうしつがある。
+- UK :: У громадському центрі проходять кулінарні курси.
+- FOCUS :: コミュニティセンター
+
+* Sense s-1051100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6498143df56bc14b87f902be05f2726c52732b3acab9d4715566b18c76d1cde5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1051100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gemeindezentrum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1051100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1051100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コミュニティーセンター

@@ -1,0 +1,104 @@
+#+TITLE: シーバース
+#+JMDICT_ID: 1059550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シーバース
+#+ROMAJI: shiibaasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1059550-001
+:PROPERTIES:
+:TEXT: シーバース
+:NO_KANJI: false
+:END:
+** Reading rd-1059550-002
+:PROPERTIES:
+:TEXT: シー・バース
+:NO_KANJI: false
+:END:
+
+* Sense s-1059550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6e74d990f2d4d2c31557cb3e6a569f66b4be0f5a18f24c523968cb4f240b4ff8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sea berth
+** Ukrainian glosses
+*** uk-s-1059550-001-001
+:PROPERTIES:
+:END:
+- text :: морський причал (для танкерів)
+** Learner notes
+*** note-s-1059550-001-001
+:PROPERTIES:
+:END:
+- UK :: Причал у відкритому морі, де розвантажують великі танкери без заходу в порт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1059550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大型タンカーは沖のシーバースで石油を降ろす。
+- READING :: おおがたたんかーはおきのしーばーすでせきゆをおろす。
+- UK :: Великі танкери вивантажують нафту на морському причалі у відкритому морі.
+- FOCUS :: シーバース
+
+* Sense s-1059550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 26642cef26f3fca606fc62e1d12eebe6d6b4a6d350b2bd008b80a598a5a8f0fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1059550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwimmkai
+*** en-s-1059550-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwimmender Landungssteg
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1059550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1059550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シーバース

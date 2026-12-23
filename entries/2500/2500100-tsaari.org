@@ -1,0 +1,180 @@
+#+TITLE: ツァーリ
+#+JMDICT_ID: 2500100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ツァーリ
+#+ROMAJI: tsaari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2500100-001
+:PROPERTIES:
+:TEXT: ツァーリ
+:NO_KANJI: false
+:END:
+** Reading rd-2500100-002
+:PROPERTIES:
+:TEXT: ツァール
+:NO_KANJI: false
+:END:
+** Reading rd-2500100-003
+:PROPERTIES:
+:TEXT: ツァー
+:NO_KANJI: false
+:END:
+
+* Sense s-2500100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c8b6ed82c0043afa7ef5527f76f67d5b37545d7510544ea32f442b442d952cf3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2500100-001-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: full
+:WASEI: false
+:END:
+- text :: tsar'
+** English glosses
+- tsar
+- czar
+- tzar
+** Ukrainian glosses
+*** uk-s-2500100-001-001
+:PROPERTIES:
+:END:
+- text :: цар
+** Learner notes
+*** note-s-2500100-001-001
+:PROPERTIES:
+:END:
+- UK :: Титул російських монархів; про інших правителів кажуть 皇帝 або 王.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2500100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 最後のツァーリは革命で退位した。
+- READING :: さいごのつぁーりはかくめいでたいいした。
+- UK :: Останній цар зрікся престолу під час революції.
+- FOCUS :: ツァーリ
+
+* Sense s-2500100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3c7d09cc3079ce18a135881bc273c55acec60f171d75b152ed2560a56718ef99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2500100-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tsaar
+** Ukrainian glosses
+
+* Sense s-2500100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 513f3f3d70545c4eb8e9aa7c9d21c0a3cec3638e3c5c911f1d8b9a114feee3cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2500100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zar (slaw. Herrschertitel)
+** Ukrainian glosses
+
+* Sense s-2500100-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 82a56af6692122fdedfe6308afe93c0cced4be3a6436f34bc1560ee0efe883fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2500100-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) czar) (уст.) царь
+*** en-s-2500100-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: царь
+*** en-s-2500100-004-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((русск.) царь) (см.) ツァール
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2500100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2500100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ツァーリ
+** Accent accent-rd-2500100-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2500100-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ツァー

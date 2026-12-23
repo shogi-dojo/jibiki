@@ -1,0 +1,177 @@
+#+TITLE: エイリアス
+#+JMDICT_ID: 1027650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エイリアス
+#+ROMAJI: eiriasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027650-001
+:PROPERTIES:
+:TEXT: エイリアス
+:NO_KANJI: false
+:END:
+
+* Sense s-1027650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 91f7179664dc99fb6dec700c079c29bed19d1518bf681520252f8507a64586f2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- alias
+** Ukrainian glosses
+*** uk-s-1027650-001-001
+:PROPERTIES:
+:END:
+- text :: псевдонім; аліас
+** Learner notes
+*** note-s-1027650-001-001
+:PROPERTIES:
+:END:
+- UK :: Здебільшого комп'ютерний термін: додаткове ім'я файла, команди чи поштової адреси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このコマンドにエイリアスを付けた。
+- READING :: このこまんどにえいりあすをつけた。
+- UK :: Я створив аліас для цієї команди.
+- FOCUS :: エイリアス
+
+* Sense s-1027650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c27e7d882bf1450d617b709034d77a585574819b8797945afee20f2f7dba4d7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Alias (bei der Benutzeroberfläche von Computer)
+** Ukrainian glosses
+
+* Sense s-1027650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a8202db06026ab5a576d9a74ae8e0b2fcbd28e375a165510cfdd24c301012ded
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027650-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: felvett név
+*** en-s-1027650-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: más néven
+*** en-s-1027650-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: másként
+*** en-s-1027650-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: másképpen
+*** en-s-1027650-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: művésznév
+** Ukrainian glosses
+
+* Sense s-1027650-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 317f6be9f8f08a60c49a03f00fb1d01a882bda41d9d88947cc14fdcd1af325dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027650-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alias
+** Ukrainian glosses
+
+* Sense s-1027650-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 8a7c8bdbf0e87c28896b1d1f3baf7625595ba47d46956ff0bec3193ccdefd34b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027650-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alias
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1027650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エイリアス

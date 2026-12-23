@@ -1,0 +1,104 @@
+#+TITLE: カードローン
+#+JMDICT_ID: 1036420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カードローン
+#+ROMAJI: kaadoroon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1036420-001
+:PROPERTIES:
+:TEXT: カードローン
+:NO_KANJI: false
+:END:
+** Reading rd-1036420-002
+:PROPERTIES:
+:TEXT: カード・ローン
+:NO_KANJI: false
+:END:
+
+* Sense s-1036420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5eb4db24fd45364f6e2c755f7be7b3da422e81557ce749e026d7621dcb4b3a23
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1036420-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: card loan
+** English glosses
+- credit-card loan
+** Ukrainian glosses
+*** uk-s-1036420-001-001
+:PROPERTIES:
+:END:
+- text :: кредит за карткою; картковий кредит
+** Learner notes
+*** note-s-1036420-001-001
+:PROPERTIES:
+:END:
+- UK :: Позика готівкою за спеціальною карткою банку чи кредитної компанії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1036420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カードローンの返済が大変だ。
+- READING :: かーどろーんのへんさいがたいへんだ。
+- UK :: Мені важко повертати картковий кредит.
+- FOCUS :: カードローン
+
+* Sense s-1036420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ce5e777f938c8e4a44c948ab68a3ce0ad9f5619f40cb4545277098d31bc0ec88
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1036420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kredit bei Kreditkarten bzw. Überziehungskredit bei Geldautomatenkarten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1036420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1036420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カードローン

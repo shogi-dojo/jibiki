@@ -1,0 +1,126 @@
+#+TITLE: エアチェック
+#+JMDICT_ID: 1027320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エアチェック
+#+ROMAJI: eachekku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1027320-001
+:PROPERTIES:
+:TEXT: エアチェック
+:NO_KANJI: false
+:END:
+** Reading rd-1027320-002
+:PROPERTIES:
+:TEXT: エア・チェック
+:NO_KANJI: false
+:END:
+
+* Sense s-1027320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 12c39ba65e1e6e150c1f1d1ce4dc179f46debea95ab9450e2c58b37ca68ebdf4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- air check
+- aircheck
+- recording of a radio or television broadcast
+** Ukrainian glosses
+*** uk-s-1027320-001-001
+:PROPERTIES:
+:END:
+- text :: запис радіо- чи телепередачі
+** Learner notes
+*** note-s-1027320-001-001
+:PROPERTIES:
+:END:
+- UK :: Запис програми з ефіру на магнітофон чи диск; слово було популярне в епоху касет.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1027320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔はラジオの音楽をエアチェックしていた。
+- READING :: むかしはらじおのおんがくをえあちぇっくしていた。
+- UK :: Колись я записував музику з радіоефіру.
+- FOCUS :: エアチェック
+
+* Sense s-1027320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 84d2e581bbd2cbf0417f58e60925698f763ddcf206bb29d9d69d164344f06a99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sendeprüfung
+*** en-s-1027320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mitschneiden des Rundfunk- oder Fernsehprogramms (zu Prüfzwecken)
+** Ukrainian glosses
+
+* Sense s-1027320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4dfdefe820de6bff8d8925af8a2a5a3a9e20f3352da53a4ef16e0925390e9de6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1027320-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: control aéreo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1027320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1027320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エアチェック

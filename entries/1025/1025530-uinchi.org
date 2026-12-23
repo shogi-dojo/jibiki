@@ -1,0 +1,190 @@
+#+TITLE: ウインチ
+#+JMDICT_ID: 1025530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウインチ
+#+ROMAJI: uinchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1025530-001
+:PROPERTIES:
+:TEXT: ウインチ
+:NO_KANJI: false
+:END:
+** Reading rd-1025530-002
+:PROPERTIES:
+:TEXT: ウィンチ
+:NO_KANJI: false
+:END:
+
+* Sense s-1025530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: baee6db7aca702875abb3f2f0c57e08055eaaf045881981ce23d97c9ab13527b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- winch
+** Ukrainian glosses
+*** uk-s-1025530-001-001
+:PROPERTIES:
+:END:
+- text :: лебідка
+** Learner notes
+*** note-s-1025530-001-001
+:PROPERTIES:
+:END:
+- UK :: Механізм для піднімання чи підтягування вантажу тросом; японською також 巻き上げ機.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1025530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウインチで車を引き上げた。
+- READING :: ういんちでくるまをひきあげた。
+- UK :: Машину витягли лебідкою.
+- FOCUS :: ウインチ
+
+* Sense s-1025530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 934dbcc2fffda175f6f51f702f7e903ac8f7b9299c416b8fb04e28867f0b1722
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025530-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: windas
+*** en-s-1025530-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lier
+*** en-s-1025530-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wins
+*** en-s-1025530-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: winch
+** Ukrainian glosses
+
+* Sense s-1025530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: da188e45cf2d698d54aa95f48b0b099107b06b7bcbe943844faaf5acb38750ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025530-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Winde
+** Ukrainian glosses
+
+* Sense s-1025530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 82571759e0f6bdafda3670f32c2e845f7398d6494ca61393edb6a5b7dc63d4cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025530-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: emelődob
+*** en-s-1025530-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hajtókar
+*** en-s-1025530-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orsó
+** Ukrainian glosses
+
+* Sense s-1025530-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bd72c56f75d0237cac26fba8fdd5a8e14a117ce6e221f7f95354182a3703d9da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025530-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vinsch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1025530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1025530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウインチ

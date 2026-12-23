@@ -1,0 +1,104 @@
+#+TITLE: コンチネンタルプラン
+#+JMDICT_ID: 1052510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンチネンタルプラン
+#+ROMAJI: konchinentarupuran
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1052510-001
+:PROPERTIES:
+:TEXT: コンチネンタルプラン
+:NO_KANJI: false
+:END:
+** Reading rd-1052510-002
+:PROPERTIES:
+:TEXT: コンチネンタル・プラン
+:NO_KANJI: false
+:END:
+
+* Sense s-1052510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a2ea8c47471525858c47b952b1ea65006c32a9b292697f9d5f0c763b2b7a9a5b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- continental plan
+** Ukrainian glosses
+*** uk-s-1052510-001-001
+:PROPERTIES:
+:END:
+- text :: тариф із континентальним сніданком
+** Learner notes
+*** note-s-1052510-001-001
+:PROPERTIES:
+:END:
+- UK :: Система оплати готелю, коли в ціну номера входить континентальний сніданок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1052510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このホテルはコンチネンタルプランで予約した。
+- READING :: このほてるはこんちねんたるぷらんでよやくした。
+- UK :: Я забронював цей готель за тарифом із континентальним сніданком.
+- FOCUS :: コンチネンタルプラン
+
+* Sense s-1052510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77cb0a6b80f51a73b0eeda8d9e764f69451d7cba285be6b62e9a7f1c56d128dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1052510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Frühstück inbegriffen
+*** en-s-1052510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: System, dass das Frühstück im Übernachtungspreis inbegriffen ist (bei der Hotelrechnung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1052510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1052510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンチネンタルプラン

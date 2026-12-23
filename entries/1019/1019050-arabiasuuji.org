@@ -1,0 +1,133 @@
+#+TITLE: アラビア数字
+#+JMDICT_ID: 1019050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アラビアすうじ
+#+ROMAJI: arabiasuuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1019050-001
+:PROPERTIES:
+:TEXT: アラビア数字
+:END:
+** Reading rd-1019050-001
+:PROPERTIES:
+:TEXT: アラビアすうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1019050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 07482e62eaaa1ecdd32dea4a4fbe7cb2e60476a4a40c2813aaf83236f80f6e26
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Arabic numeral
+** Ukrainian glosses
+*** uk-s-1019050-001-001
+:PROPERTIES:
+:END:
+- text :: арабські цифри
+** Learner notes
+*** note-s-1019050-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайні цифри 0–9; протиставляються китайсько-японським 漢数字 і римським ローマ数字.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1019050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ここにはアラビア数字で書いてください。
+- READING :: ここにはあらびあすうじでかいてください。
+- UK :: Тут пишіть, будь ласка, арабськими цифрами.
+- FOCUS :: アラビア数字
+
+* Sense s-1019050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 021a240b7107bd79abc35fd8d569036a4417d1777c49c7d2245a6e07527691d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019050-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arabische cijfers
+** Ukrainian glosses
+
+* Sense s-1019050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6c9b85c66a9c2eaeec4774c326966e308b7bde4528f8790a6507e7e0619978b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019050-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arabische Ziffer
+** Ukrainian glosses
+
+* Sense s-1019050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2d9a0e872ef8b089303cac523e5f54e424b4553fdc12f3039ad06303b431df6d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1019050-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: números arábigos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1019050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1019050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アラビアすうじ

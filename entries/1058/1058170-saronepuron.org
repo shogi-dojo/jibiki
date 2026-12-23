@@ -1,0 +1,97 @@
+#+TITLE: サロンエプロン
+#+JMDICT_ID: 1058170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サロンエプロン
+#+ROMAJI: saronepuron
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1058170-001
+:PROPERTIES:
+:TEXT: サロンエプロン
+:NO_KANJI: false
+:END:
+** Reading rd-1058170-002
+:PROPERTIES:
+:TEXT: サロン・エプロン
+:NO_KANJI: false
+:END:
+
+* Sense s-1058170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 92470950b443da0f46c80ae45c2c735a06885953a3acc2b6054734c89893b577
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sarong apron
+- waist-down apron
+** Ukrainian glosses
+*** uk-s-1058170-001-001
+:PROPERTIES:
+:END:
+- text :: фартух на пояс; кельнерський фартух
+** Learner notes
+*** note-s-1058170-001-001
+:PROPERTIES:
+:END:
+- UK :: Фартух, що закриває тіло від пояса донизу, як у офіціантів кав'ярень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1058170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カフェの店員は黒いサロンエプロンをしていた。
+- READING :: かふぇのてんいんはくろいさろんえぷろんをしていた。
+- UK :: Працівник кав'ярні був у чорному фартусі на поясі.
+- FOCUS :: サロンエプロン
+
+* Sense s-1058170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bfe3d0f1703a9de3ae539f23fac9d6a51c74ca39be844aa66f34d0fbaa7e585f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1058170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurze Schürze (Schürze ohne Brustteil)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1058170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1058170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サロンエプロン

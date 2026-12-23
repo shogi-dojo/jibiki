@@ -1,0 +1,126 @@
+#+TITLE: オレゴン
+#+JMDICT_ID: 1035850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オレゴン
+#+ROMAJI: oregon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1035850-001
+:PROPERTIES:
+:TEXT: オレゴン
+:NO_KANJI: false
+:END:
+
+* Sense s-1035850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a966abeabfcbac325ee78bb5ff0db287caa362ab62b6655c075d70c476cffabd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Oregon
+** Ukrainian glosses
+*** uk-s-1035850-001-001
+:PROPERTIES:
+:END:
+- text :: Орегон (штат США)
+** Learner notes
+*** note-s-1035850-001-001
+:PROPERTIES:
+:END:
+- UK :: Штат на північному заході США, відомий лісами й містом Портленд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1035850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉はオレゴンの大学に留学している。
+- READING :: あねはおれごんのだいがくにりゅうがくしている。
+- UK :: Моя старша сестра навчається в університеті в Орегоні.
+- FOCUS :: オレゴン
+
+* Sense s-1035850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 189d6f7d7d7d10ad416031a26f70aa9a660cf85b31a405539fd6f1669dbb0c32
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1035850-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oregon
+** Ukrainian glosses
+
+* Sense s-1035850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b8b5706249a6e11f741709aba98645169b9893cb78d4d32efb965ce3d41f4367
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1035850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oregon (Bundesstaat der USA; Abk.: Oreg.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1035850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1035850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オレゴン
+** Accent accent-rd-1035850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1035850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オレゴン

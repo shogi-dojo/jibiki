@@ -1,0 +1,124 @@
+#+TITLE: コイントス
+#+JMDICT_ID: 1049880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コイントス
+#+ROMAJI: kointosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1049880-001
+:PROPERTIES:
+:TEXT: コイントス
+:NO_KANJI: false
+:END:
+** Reading rd-1049880-002
+:PROPERTIES:
+:TEXT: コイン・トス
+:NO_KANJI: false
+:END:
+
+* Sense s-1049880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d91d09030be7ba939b2ac96bed228629e6c1efc7e1cf7a2f684d925034dfc019
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- coin toss
+- coin flip
+- toss of a coin
+** Ukrainian glosses
+*** uk-s-1049880-001-001
+:PROPERTIES:
+:END:
+- text :: підкидання монети; жеребкування монетою
+** Learner notes
+*** note-s-1049880-001-001
+:PROPERTIES:
+:END:
+- UK :: Спосіб вирішити щось навмання; у спорті так обирають бік поля чи право першого ходу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1049880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: どちらが先に行くかコイントスで決めた。
+- READING :: どちらがさきにいくかこいんとすできめた。
+- UK :: Хто йде першим, ми вирішили, підкинувши монету.
+- FOCUS :: コイントス
+
+* Sense s-1049880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e5a05d14133c1f6ae99ff01f8a5782450129c5a00c087d2bf8851c24b5e9bf3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1049880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Losentscheidung per Münzwurf
+*** en-s-1049880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Münzlos
+** Ukrainian glosses
+
+* Sense s-1049880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 348a9bdca53ac95b22774ce4d8cfaa71285f0faaee0c2aee950026052800f2cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1049880-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: singla slant
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1049880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1049880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コイントス

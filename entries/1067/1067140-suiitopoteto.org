@@ -1,0 +1,183 @@
+#+TITLE: スイートポテト
+#+JMDICT_ID: 1067140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スイートポテト
+#+ROMAJI: suiitopoteto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1067140-001
+:PROPERTIES:
+:TEXT: スイートポテト
+:NO_KANJI: false
+:END:
+** Reading rd-1067140-002
+:PROPERTIES:
+:TEXT: スウィートポテト
+:NO_KANJI: false
+:END:
+** Reading rd-1067140-003
+:PROPERTIES:
+:TEXT: スイート・ポテト
+:NO_KANJI: false
+:END:
+** Reading rd-1067140-004
+:PROPERTIES:
+:TEXT: スウィート・ポテト
+:NO_KANJI: false
+:END:
+
+* Sense s-1067140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 082bd8f17b9ceb8774e0bf42d0ccfef667dc89b99576799db47d96fd44b476a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- small cake made from sweet potatoes
+** Ukrainian glosses
+*** uk-s-1067140-001-001
+:PROPERTIES:
+:END:
+- text :: тістечко з солодкої картоплі
+** Learner notes
+*** note-s-1067140-001-001
+:PROPERTIES:
+:END:
+- UK :: Японська випічка з батату, масла й цукру.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1067140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母がスイートポテトを焼いてくれた。
+- READING :: ははがすいーとぽてとをやいてくれた。
+- UK :: Мама спекла мені тістечка з солодкої картоплі.
+- FOCUS :: スイートポテト
+
+* Sense s-1067140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6d2f0d3d5b0ff2ae135900342a61ec1430e634290751e5b2712019b595795ffa
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- サツマイモ
+** English glosses
+- sweet potato
+** Ukrainian glosses
+*** uk-s-1067140-002-001
+:PROPERTIES:
+:END:
+- text :: батат; солодка картопля
+** Learner notes
+*** note-s-1067140-002-001
+:PROPERTIES:
+:END:
+- UK :: Сам овоч; японською частіше さつまいも.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1067140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ee96bdf148ce07cefe67c4a5a3d7a6a044a2b96119393db640015b5d9ef97e1f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Süßkartoffel
+** Ukrainian glosses
+
+* Sense s-1067140-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7a8287172332d41e157df64e7e4eef4b11471164a9445ab2ba5fc73d17f7ff3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067140-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Süßigkeit aus Süßkartoffeln
+** Ukrainian glosses
+
+* Sense s-1067140-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 27f300392ae9aae64c7c63c51c71cd208af7e5ddc7e301b9e13c9f47dda74d50
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1067140-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boniato
+*** en-s-1067140-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: batata
+*** en-s-1067140-005-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (am) papa dulce (eng: sweet potato)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1067140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1067140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: スイートポテト

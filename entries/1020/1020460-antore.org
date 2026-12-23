@@ -1,0 +1,221 @@
+#+TITLE: アントレ
+#+JMDICT_ID: 1020460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アントレ
+#+ROMAJI: antore
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1020460-001
+:PROPERTIES:
+:TEXT: アントレ
+:NO_KANJI: false
+:END:
+** Reading rd-1020460-002
+:PROPERTIES:
+:TEXT: アントレー
+:NO_KANJI: false
+:END:
+
+* Sense s-1020460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1ac898cfa34066f18c26dba70864fee724531d4790800feee25022080bf7a003
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1020460-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- entrée
+** Ukrainian glosses
+*** uk-s-1020460-001-001
+:PROPERTIES:
+:END:
+- text :: антре; гаряча страва
+** Learner notes
+*** note-s-1020460-001-001
+:PROPERTIES:
+:END:
+- UK :: Ресторанне слово: основна або перша гаряча страва в меню, залежно від традиції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1020460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日のアントレは魚料理だった。
+- READING :: きょうのあんとれはさかなりょうりだった。
+- UK :: Сьогодні гарячою стравою була риба.
+- FOCUS :: アントレ
+
+* Sense s-1020460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 17889f4c30ffa431bcee0efdcbabc225ec588e2b6784393da91bcedebbe0bc60
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- アントレ
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- entrepreneurship
+** Ukrainian glosses
+*** uk-s-1020460-002-001
+:PROPERTIES:
+:END:
+- text :: підприємництво
+** Learner notes
+*** note-s-1020460-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від アントレプレナーシップ; трапляється в назвах курсів і журналів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1020460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d5c1affc7a71a92e2dee2af06cafb833c0528bdd810d840b3f55eb56c407a075
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020460-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} entree
+*** en-s-1020460-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tussengerecht (tussen vis en gebraad)
+** Ukrainian glosses
+
+* Sense s-1020460-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 134b7b954ee3def79c195c1b78a752078a1d8ffd45ad26aba91f1e646438a813
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020460-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entree
+*** en-s-1020460-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorspeise od. Zwischengericht
+** Ukrainian glosses
+
+* Sense s-1020460-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: b4305a0c5b86b0c88eab0e6a1d7cd143e4caf6b7254f4b6120bc961850064348
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020460-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: húsos fogás
+** Ukrainian glosses
+
+* Sense s-1020460-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 0264b8bd298ec27b0e09737dd6ab0fdc2977971426612edef2f38f4bd1fe246e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020460-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: entrante (plato)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1020460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1020460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アントレ
+** Accent accent-rd-1020460-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1020460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アントレ

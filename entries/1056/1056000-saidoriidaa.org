@@ -1,0 +1,104 @@
+#+TITLE: サイドリーダー
+#+JMDICT_ID: 1056000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サイドリーダー
+#+ROMAJI: saidoriidaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056000-001
+:PROPERTIES:
+:TEXT: サイドリーダー
+:NO_KANJI: false
+:END:
+** Reading rd-1056000-002
+:PROPERTIES:
+:TEXT: サイド・リーダー
+:NO_KANJI: false
+:END:
+
+* Sense s-1056000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 42db40cc36dedf4bee26fd094dbeda2d40143b426ae4eb3923db3e2cf49e804b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1056000-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: side reader
+** English glosses
+- supplementary reader in a foreign language classroom
+** Ukrainian glosses
+*** uk-s-1056000-001-001
+:PROPERTIES:
+:END:
+- text :: додаткова книжка для читання (на уроках іноземної мови)
+** Learner notes
+*** note-s-1056000-001-001
+:PROPERTIES:
+:END:
+- UK :: Японське утворення: адаптовані тексти для позакласного читання до основного підручника.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 英語の授業でサイドリーダーを読んだ。
+- READING :: えいごのじゅぎょうでさいどりーだーをよんだ。
+- UK :: На уроці англійської ми читали додаткову книжку.
+- FOCUS :: サイドリーダー
+
+* Sense s-1056000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ecd44a2c3052f3b16f963f61a7eb3f1e4ee58e7a664c6175ef63e88096d3eaf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nebenlektüre
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1056000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サイドリーダー

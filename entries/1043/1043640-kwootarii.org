@@ -1,0 +1,163 @@
+#+TITLE: クォータリー
+#+JMDICT_ID: 1043640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クォータリー
+#+ROMAJI: kwootarii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1043640-001
+:PROPERTIES:
+:TEXT: クォータリー
+:NO_KANJI: false
+:END:
+** Reading rd-1043640-002
+:PROPERTIES:
+:TEXT: クオータリー
+:NO_KANJI: false
+:END:
+
+* Sense s-1043640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7886d4c01a9e77423d19437c08355b9acad4e79b2615e0f724fccbabc21f8ff5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- quarterly
+** Ukrainian glosses
+*** uk-s-1043640-001-001
+:PROPERTIES:
+:END:
+- text :: щоквартальник; щоквартальне видання
+** Learner notes
+*** note-s-1043640-001-001
+:PROPERTIES:
+:END:
+- UK :: Журнал, що виходить чотири рази на рік; японською також 季刊誌.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1043640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この雑誌はクォータリーで、年に四回出る。
+- READING :: このざっしはくぉーたりーで、ねんによんかいでる。
+- UK :: Цей журнал щоквартальний, виходить чотири рази на рік.
+- FOCUS :: クォータリー
+
+* Sense s-1043640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2c9d505ea7fdce97932d45a747ba20e65a7223dc7ed241186199b1e44d31862d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1043640-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: driemaandelijks tijdschrift
+*** en-s-1043640-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blad
+*** en-s-1043640-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: periodiek
+*** en-s-1043640-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Belg.N.} trimesteriële publicatie
+*** en-s-1043640-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kwartaalblad
+** Ukrainian glosses
+
+* Sense s-1043640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3f7e5294b2452b7a022d2ad3b4a4c25fcfff01ff02479ec034589a80aef4e1d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1043640-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vierteljahresschrift
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1043640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1043640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クォータリー
+** Accent accent-rd-1043640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1043640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クオータリー

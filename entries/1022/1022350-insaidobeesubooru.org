@@ -1,0 +1,96 @@
+#+TITLE: インサイドベースボール
+#+JMDICT_ID: 1022350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インサイドベースボール
+#+ROMAJI: insaidobeesubooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1022350-001
+:PROPERTIES:
+:TEXT: インサイドベースボール
+:NO_KANJI: false
+:END:
+** Reading rd-1022350-002
+:PROPERTIES:
+:TEXT: インサイド・ベースボール
+:NO_KANJI: false
+:END:
+
+* Sense s-1022350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0147686b9d069ca1c1178419417816ff2f308467e006c5a1cb94cbaa6360b80b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inside baseball
+** Ukrainian glosses
+*** uk-s-1022350-001-001
+:PROPERTIES:
+:END:
+- text :: тактичний бейсбол
+** Learner notes
+*** note-s-1022350-001-001
+:PROPERTIES:
+:END:
+- UK :: Гра, що спирається на хитрі прийоми: банти, крадіжки баз, точні удари, а не на сильні хоумрани.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1022350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの監督はインサイドベースボールが得意だ。
+- READING :: あのかんとくはいんさいどべーすぼーるがとくいだ。
+- UK :: Той тренер майстер тактичного бейсболу.
+- FOCUS :: インサイドベースボール
+
+* Sense s-1022350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 662df16bd9334666fda4859b7ba08836ac58ae9e08918492c85a64751b44f8ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1022350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dicht am Schlagmann gespielter Ball (zwischen Home-Plate und Schlagmann)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1022350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1022350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インサイドベースボール

@@ -1,0 +1,96 @@
+#+TITLE: キャピタルロス
+#+JMDICT_ID: 1041810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キャピタルロス
+#+ROMAJI: kyapitarurosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1041810-001
+:PROPERTIES:
+:TEXT: キャピタルロス
+:NO_KANJI: false
+:END:
+** Reading rd-1041810-002
+:PROPERTIES:
+:TEXT: キャピタル・ロス
+:NO_KANJI: false
+:END:
+
+* Sense s-1041810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e9c82abe0d7ad6b7ccc494d916ee19c0f56edf85898227e5030c251016fdf1cd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- capital loss
+** Ukrainian glosses
+*** uk-s-1041810-001-001
+:PROPERTIES:
+:END:
+- text :: втрата капіталу; збиток від продажу активів
+** Learner notes
+*** note-s-1041810-001-001
+:PROPERTIES:
+:END:
+- UK :: Збиток, коли акції чи нерухомість продають дешевше, ніж купили; протилежне キャピタルゲイン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1041810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 株価が下がってキャピタルロスが出た。
+- READING :: かぶかがさがってきゃぴたるろすがでた。
+- UK :: Акції подешевшали, і я зазнав збитку на капіталі.
+- FOCUS :: キャピタルロス
+
+* Sense s-1041810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 999e3e4c990ffe54b26dcda1041ffcf5c4d799e1b71ae9de9f5190e3654e5003
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1041810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kapitalverlust
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1041810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1041810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: キャピタルロス

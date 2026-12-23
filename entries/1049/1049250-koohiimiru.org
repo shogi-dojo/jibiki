@@ -1,0 +1,115 @@
+#+TITLE: コーヒーミル
+#+JMDICT_ID: 1049250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コーヒーミル
+#+ROMAJI: koohiimiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1049250-001
+:PROPERTIES:
+:TEXT: コーヒーミル
+:NO_KANJI: false
+:END:
+** Reading rd-1049250-002
+:PROPERTIES:
+:TEXT: コーヒー・ミル
+:NO_KANJI: false
+:END:
+
+* Sense s-1049250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6fbd3974891afce0cb12d198acf5341142543743b0d68317c11fc90c23f91666
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- coffee mill
+- coffee grinder
+** Ukrainian glosses
+*** uk-s-1049250-001-001
+:PROPERTIES:
+:END:
+- text :: кавомолка; млинок для кави
+** Learner notes
+*** note-s-1049250-001-001
+:PROPERTIES:
+:END:
+- UK :: Буває ручна й електрична; молоти зерна — 豆を挽く.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1049250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎朝コーヒーミルで豆を挽く。
+- READING :: まいあさこーひーみるでまめをひく。
+- UK :: Щоранку я мелю зерна в кавомолці.
+- FOCUS :: コーヒーミル
+
+* Sense s-1049250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d56b93b40d6dcb80ca0dec82ce6320cd9f417ecd60c4de8f2b7373397eac0e63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1049250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaffeemühle
+** Ukrainian glosses
+
+* Sense s-1049250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4bf67154dd7a0db461cd902da547bf967167b7fffa87d8a75e1f97a8cc9b6b02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1049250-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kávédaráló
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1049250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1049250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コーヒーミル

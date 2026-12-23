@@ -1,0 +1,222 @@
+#+TITLE: エラスティック
+#+JMDICT_ID: 1030080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エラスティック
+#+ROMAJI: erasutikku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1030080-001
+:PROPERTIES:
+:TEXT: エラスティック
+:NO_KANJI: false
+:END:
+** Reading rd-1030080-002
+:PROPERTIES:
+:TEXT: エラスチック
+:NO_KANJI: false
+:END:
+
+* Sense s-1030080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 31b54165c0a2b718ef55ed03403b6cb68a3bdb7af71fa2a5b81644124046462d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- elastic
+** Ukrainian glosses
+*** uk-s-1030080-001-001
+:PROPERTIES:
+:END:
+- text :: еластична тканина; гумка
+** Learner notes
+*** note-s-1030080-001-001
+:PROPERTIES:
+:END:
+- UK :: Про розтяжні матеріали в одязі; як прикметник — エラスティックな.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1030080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このズボンは腰がエラスティックになっている。
+- READING :: このずぼんはこしがえらすてぃっくになっている。
+- UK :: У цих штанів пояс на гумці.
+- FOCUS :: エラスティック
+
+* Sense s-1030080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d9d39fa6c41cb31eab87692d41d8f6b4d632db34fdaea36115aef95e92ac7b45
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elastischer Stoff
+** Ukrainian glosses
+
+* Sense s-1030080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 901e1300ef362ed928f9417dc9c30d03f3ae52a3de79e613fe6ca6709762a1f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030080-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gumiszalag
+*** en-s-1030080-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gumiszövet
+*** en-s-1030080-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gumizsinór
+*** en-s-1030080-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hajlítható
+*** en-s-1030080-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hamar alkalmazkodó
+*** en-s-1030080-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: könnyen hajlítható
+*** en-s-1030080-003-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: könnyen illeszkedő
+*** en-s-1030080-003-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyúlékony
+*** en-s-1030080-003-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rugalmassági
+*** en-s-1030080-003-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sokat befogadó
+** Ukrainian glosses
+
+* Sense s-1030080-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 445a154fd8424ac5a3e855a235cfdba17c2ebd89eb7cbc1342650e4930f0f25c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030080-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elástico
+** Ukrainian glosses
+
+* Sense s-1030080-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: a231ef120e499f2c0dadcf062d8c8af3927a6f1e161133be62605048db767a71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1030080-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: töjbar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1030080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1030080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エラスチック

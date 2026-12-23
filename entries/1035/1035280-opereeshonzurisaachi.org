@@ -1,0 +1,171 @@
+#+TITLE: オペレーションズリサーチ
+#+JMDICT_ID: 1035280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オペレーションズリサーチ
+#+ROMAJI: opereeshonzurisaachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1035280-001
+:PROPERTIES:
+:TEXT: オペレーションズリサーチ
+:NO_KANJI: false
+:END:
+** Reading rd-1035280-002
+:PROPERTIES:
+:TEXT: オペレーションズ・リサーチ
+:NO_KANJI: false
+:END:
+
+* Sense s-1035280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 11ad416c0da35657776a52fbcfac08d04f3efc433a973f16375ae508c84320b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- operations research
+- OR
+** Ukrainian glosses
+*** uk-s-1035280-001-001
+:PROPERTIES:
+:END:
+- text :: дослідження операцій
+** Learner notes
+*** note-s-1035280-001-001
+:PROPERTIES:
+:END:
+- UK :: Прикладна математика для пошуку оптимальних рішень в управлінні; скорочено OR.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1035280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業でオペレーションズリサーチの基本を学んだ。
+- READING :: じゅぎょうでおぺれーしょんずりさーちのきほんをまなんだ。
+- UK :: На занятті ми вивчали основи дослідження операцій.
+- FOCUS :: オペレーションズリサーチ
+
+* Sense s-1035280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 83de9a9ad05f91e78be062e92fdd540e889bfcecfe655bc28f9ebf0a07573f55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1035280-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {econ.} operationele research
+*** en-s-1035280-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: operationeel onderzoek
+*** en-s-1035280-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besliskunde
+*** en-s-1035280-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: toegepaste bedrijfsresearch
+*** en-s-1035280-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bedrijfseconometrie
+** Ukrainian glosses
+
+* Sense s-1035280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0089c553168b0d8cc124983764f75d7f1b394150beae2a17372d1cd87461a673
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1035280-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Operationsresearch
+*** en-s-1035280-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: OR
+*** en-s-1035280-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Operationsforschung
+*** en-s-1035280-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unternehmensforschung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1035280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1035280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オペレーションズリサーチ

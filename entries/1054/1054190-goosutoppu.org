@@ -1,0 +1,172 @@
+#+TITLE: ゴーストップ
+#+JMDICT_ID: 1054190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゴーストップ
+#+ROMAJI: goosutoppu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1054190-001
+:PROPERTIES:
+:TEXT: ゴーストップ
+:NO_KANJI: false
+:END:
+** Reading rd-1054190-002
+:PROPERTIES:
+:TEXT: ゴー・ストップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1054190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 876bb55d74bb8cdffa21a57ed21af9c7b945c2a44fff2a7a58fbfeb9e07ef36f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1054190-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: go stop
+** English glosses
+- traffic light
+** Ukrainian glosses
+*** uk-s-1054190-001-001
+:PROPERTIES:
+:END:
+- text :: світлофор
+** Learner notes
+*** note-s-1054190-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле японське утворення; сьогодні кажуть 信号.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1054190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 角のゴーストップで止まった。
+- READING :: かどのごーすとっぷでとまった。
+- UK :: Я зупинився на світлофорі на розі.
+- FOCUS :: ゴーストップ
+
+* Sense s-1054190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ba48af3582a0985d954e02826b48c830512cf0c5c221b23afe857d0368c36373
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1054190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ampel
+** Ukrainian glosses
+
+* Sense s-1054190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c1613682efcf4f621c729722a68008268923c7a2533c40d4f17e20973417da63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1054190-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: forgalmi jelzőlámpa
+*** en-s-1054190-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: közlekedési lámpa
+*** en-s-1054190-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: villanyrendőr
+** Ukrainian glosses
+
+* Sense s-1054190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d6845822feeb50b0170ccf986f75c58d9478426e761a7159ffb183afbe5f46c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1054190-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((от англ.) go (и) stop)
+*** en-s-1054190-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) светофор
+*** en-s-1054190-004-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (перен.) путь то свободен, то закрыт (о движении с вынужденными остановками, о развитии с препятствиями)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1054190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1054190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゴーストップ

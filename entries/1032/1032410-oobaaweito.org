@@ -1,0 +1,124 @@
+#+TITLE: オーバーウェイト
+#+JMDICT_ID: 1032410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーバーウェイト
+#+ROMAJI: oobaaweito
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1032410-001
+:PROPERTIES:
+:TEXT: オーバーウェイト
+:NO_KANJI: false
+:END:
+** Reading rd-1032410-002
+:PROPERTIES:
+:TEXT: オーバーウエイト
+:NO_KANJI: false
+:END:
+** Reading rd-1032410-003
+:PROPERTIES:
+:TEXT: オーバーウエート
+:NO_KANJI: false
+:END:
+** Reading rd-1032410-004
+:PROPERTIES:
+:TEXT: オーバーウェート
+:NO_KANJI: false
+:END:
+
+* Sense s-1032410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77b8c8ebc7c655b011b6d92b9556b893b14997a301945a341db52e3b77c84ff6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- overweight
+** Ukrainian glosses
+*** uk-s-1032410-001-001
+:PROPERTIES:
+:END:
+- text :: надмірна вага; перевищення ваги
+** Learner notes
+*** note-s-1032410-001-001
+:PROPERTIES:
+:END:
+- UK :: Про зайву вагу тіла чи багажу; в інвестиціях — збільшена частка активу в портфелі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1032410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 荷物がオーバーウェイトで追加料金を払った。
+- READING :: にもつがおーばーうぇいとでついかりょうきんをはらった。
+- UK :: Багаж перевищував норму ваги, тож я доплатив.
+- FOCUS :: オーバーウェイト
+
+* Sense s-1032410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 613202eed1d9129481b0e17f481666bd8a5812743ddc74dc483b1977d595b11e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032410-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: túlsúlyos
+** Ukrainian glosses
+
+* Sense s-1032410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b2eb67d1f343d5662dea36c570a454e768cd4770b6bcce912bc5e6455b16747d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1032410-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: övervikt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1032410-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1032410-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オーバーウエート

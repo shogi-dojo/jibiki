@@ -1,0 +1,174 @@
+#+TITLE: エンドユーザー
+#+JMDICT_ID: 1031230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エンドユーザー
+#+ROMAJI: endoyuuzaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1031230-001
+:PROPERTIES:
+:TEXT: エンドユーザー
+:NO_KANJI: false
+:END:
+** Reading rd-1031230-002
+:PROPERTIES:
+:TEXT: エンドユーザ
+:NO_KANJI: false
+:END:
+** Reading rd-1031230-003
+:PROPERTIES:
+:TEXT: エンド・ユーザー
+:NO_KANJI: false
+:END:
+** Reading rd-1031230-004
+:PROPERTIES:
+:TEXT: エンド・ユーザ
+:NO_KANJI: false
+:END:
+
+* Sense s-1031230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7650858abb4e6cd7480146b804c47485da170b45346a346081f3b15119992455
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- end user
+** Ukrainian glosses
+*** uk-s-1031230-001-001
+:PROPERTIES:
+:END:
+- text :: кінцевий користувач
+** Learner notes
+*** note-s-1031230-001-001
+:PROPERTIES:
+:END:
+- UK :: Людина, яка зрештою користується товаром чи програмою, а не продавець чи розробник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1031230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このソフトはエンドユーザーにも使いやすい。
+- READING :: このそふとはえんどゆーざーにもつかいやすい。
+- UK :: Ця програма зручна й для кінцевих користувачів.
+- FOCUS :: エンドユーザー
+
+* Sense s-1031230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb0f66917798efbdcab9660851149946f1802b6d9f33e017513ca51494cf9b6b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endverbraucher
+*** en-s-1031230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endabnehmer
+** Ukrainian glosses
+
+* Sense s-1031230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2153e2e8d9a713130dad43e198b8304c185b2e51935270f6b56f4898771d9bee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031230-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endbenutzer
+*** en-s-1031230-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endanwender
+** Ukrainian glosses
+
+* Sense s-1031230-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a5fd14603508941482a0faf8984111902b899c8bffadab1029791b582c891a22
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1031230-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: usuario final
+*** en-s-1031230-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: consumidor final
+*** en-s-1031230-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: usuario final
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1031230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1031230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エンドユーザー

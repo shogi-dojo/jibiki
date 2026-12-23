@@ -1,0 +1,114 @@
+#+TITLE: エスニシティ
+#+JMDICT_ID: 1028810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エスニシティ
+#+ROMAJI: esunishiti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1028810-001
+:PROPERTIES:
+:TEXT: エスニシティ
+:NO_KANJI: false
+:END:
+** Reading rd-1028810-002
+:PROPERTIES:
+:TEXT: エスニシティー
+:NO_KANJI: false
+:END:
+
+* Sense s-1028810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a36d0258b268464cd0ede5cc5645409cb89ca0a1c12f316b5e5756c62f227337
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ethnicity
+** Ukrainian glosses
+*** uk-s-1028810-001-001
+:PROPERTIES:
+:END:
+- text :: етнічність; етнічне походження
+** Learner notes
+*** note-s-1028810-001-001
+:PROPERTIES:
+:END:
+- UK :: Соціологічний термін про культурну спільність групи: мову, звичаї, походження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1028810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この町にはいろいろなエスニシティの人が住んでいる。
+- READING :: このまちにはいろいろなえすにしてぃのひとがすんでいる。
+- UK :: У цьому місті живуть люди різного етнічного походження.
+- FOCUS :: エスニシティ
+
+* Sense s-1028810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 327d5ed07261113e667ef613f483f4423214557d7f352f9905c2dac1d98253ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ethnizität
+** Ukrainian glosses
+
+* Sense s-1028810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 42d6a24581e1140f7e8aa668e455268363e81b04ef2088ed6fa2e7a3428d25bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1028810-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etnicidad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1028810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1028810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エスニシティー

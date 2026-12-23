@@ -1,0 +1,164 @@
+#+TITLE: カンテ
+#+JMDICT_ID: 1039400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カンテ
+#+ROMAJI: kante
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1039400-001
+:PROPERTIES:
+:TEXT: カンテ
+:NO_KANJI: false
+:END:
+
+* Sense s-1039400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5cb2c52785791a5c47d75ba64ec906b5be1050ebd3794548a5ffe82a32e6f82
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1039400-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Kante
+** English glosses
+- ridge (in mountain-climbing)
+- edge of a rock face
+** Ukrainian glosses
+*** uk-s-1039400-001-001
+:PROPERTIES:
+:END:
+- text :: гребінь; ребро скелі (в альпінізмі)
+** Learner notes
+*** note-s-1039400-001-001
+:PROPERTIES:
+:END:
+- UK :: Альпіністський термін з німецької про гострий край скелі чи гребеня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1039400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 私たちはカンテを登って頂上に着いた。
+- READING :: わたしたちはかんてをのぼってちょうじょうについた。
+- UK :: Ми піднялися гребенем і дісталися вершини.
+- FOCUS :: カンテ
+
+* Sense s-1039400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ca2bf946f823ee5f9771ab19ead13e67c532e49706a796e3d63b26c97e35e115
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- take-off point (ski-jump)
+** Ukrainian glosses
+*** uk-s-1039400-002-001
+:PROPERTIES:
+:END:
+- text :: стіл відриву (на трампліні)
+** Learner notes
+*** note-s-1039400-002-001
+:PROPERTIES:
+:END:
+- UK :: Край трампліна, з якого стрибун відштовхується.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1039400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 24115445661eec00ef05241bc04baf134130676f87f0f4f0e56843060bc24cff
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- edge of a ski
+** Ukrainian glosses
+*** uk-s-1039400-003-001
+:PROPERTIES:
+:END:
+- text :: кант лижі
+** Learner notes
+*** note-s-1039400-003-001
+:PROPERTIES:
+:END:
+- UK :: Металевий край лижі, яким тримаються на схилі під час поворотів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1039400-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 46756fa11eba38674ec28166d19e26a04565c56fbaa148e337734b3662ef7950
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1039400-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kante (einer Felswand bzw. des Schanzentisches einer Sprungschanze)
+** Ukrainian glosses
+
+* Sense s-1039400-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 1faca1633a38e26f2c1dfa2fe71995be44288810ec37d4a3b744ea69fe205a40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1039400-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: határ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1039400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1039400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カンテ

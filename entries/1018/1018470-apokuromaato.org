@@ -1,0 +1,100 @@
+#+TITLE: アポクロマート
+#+JMDICT_ID: 1018470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アポクロマート
+#+ROMAJI: apokuromaato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1018470-001
+:PROPERTIES:
+:TEXT: アポクロマート
+:NO_KANJI: false
+:END:
+
+* Sense s-1018470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ea90f7621a9a5fcbd57ebb1ca63d8309499811d6a0f12fb238e851cfef3f808
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1018470-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Apochromat
+** English glosses
+- apochromat
+- achromatic lens
+** Ukrainian glosses
+*** uk-s-1018470-001-001
+:PROPERTIES:
+:END:
+- text :: апохромат
+** Learner notes
+*** note-s-1018470-001-001
+:PROPERTIES:
+:END:
+- UK :: Об'єктив, у якому виправлено колірні спотворення для трьох кольорів, а не двох, як в ахромата.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1018470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この顕微鏡にはアポクロマートのレンズが付いている。
+- READING :: このけんびきょうにはあぽくろまーとのれんずがついている。
+- UK :: У цьому мікроскопі стоїть апохроматичний об'єктив.
+- FOCUS :: アポクロマート
+
+* Sense s-1018470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6beb9dc832cf41831ee077a42fb2a3317e27cdb010b758d388db6d28e8995848
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Apochromat (Farbfehler korrigierendes Linsensystem)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1018470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1018470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アポクロマート
