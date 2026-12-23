@@ -1,0 +1,212 @@
+#+TITLE: サーモメーター
+#+JMDICT_ID: 1055320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サーモメーター
+#+ROMAJI: saamomeetaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1055320-001
+:PROPERTIES:
+:TEXT: サーモメーター
+:NO_KANJI: false
+:END:
+** Reading rd-1055320-002
+:PROPERTIES:
+:TEXT: サーモメータ
+:NO_KANJI: false
+:END:
+
+* Sense s-1055320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ecf6b1da5e7268a0931abe0271d775b4e4ae38e6f485236854614beedcdc5ee6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 温度計・おんどけい
+** English glosses
+- thermometer
+** Ukrainian glosses
+*** uk-s-1055320-001-001
+:PROPERTIES:
+:END:
+- text :: термометр; градусник
+** Learner notes
+*** note-s-1055320-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайніше 温度計 або, для тіла, 体温計.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1055320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窓の外にサーモメーターを付けた。
+- READING :: まどのそとにさーもめーたーをつけた。
+- UK :: Я повісив термометр за вікном.
+- FOCUS :: サーモメーター
+
+* Sense s-1055320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c0d9ca47f79d67123d60c7f15037ff32c26c71087493c63b4f96ff5f79c40e12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055320-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: thermometer
+*** en-s-1055320-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: warmtemeter
+** Ukrainian glosses
+
+* Sense s-1055320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5b9b6012591825ac312c0a654bcd277ae57fd0cd7eea592fad235d42498fd127
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055320-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {fig.} graadmeter
+*** en-s-1055320-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: maatstaf
+** Ukrainian glosses
+
+* Sense s-1055320-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f1ce2e452a0a1b58cb80c3786598c02ad26ab9890ddf63c15d214def72e08e1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055320-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Thermometer
+** Ukrainian glosses
+
+* Sense s-1055320-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 3c01f6a00df0bd784acc7e6d68bf853c8960321d51527a848c82935f3cbb61c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055320-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hőmérő
+*** en-s-1055320-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lázmérő
+** Ukrainian glosses
+
+* Sense s-1055320-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 783c8e1cd761539b0b2e7a6e75dc444507cd9f55512de51a3e6dc960ad5d767a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055320-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: termómetro (eng: thermometer)
+** Ukrainian glosses
+
+* Sense s-1055320-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 5c5e0abf5071d0968d1ff2637f68ae756ab0dfdb6ee0f98d6de5f3c326415ac7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1055320-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: termometer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1055320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1055320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サーモメータ

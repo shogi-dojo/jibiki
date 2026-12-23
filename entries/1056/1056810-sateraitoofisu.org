@@ -1,0 +1,96 @@
+#+TITLE: サテライトオフィス
+#+JMDICT_ID: 1056810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サテライトオフィス
+#+ROMAJI: sateraitoofisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056810-001
+:PROPERTIES:
+:TEXT: サテライトオフィス
+:NO_KANJI: false
+:END:
+** Reading rd-1056810-002
+:PROPERTIES:
+:TEXT: サテライト・オフィス
+:NO_KANJI: false
+:END:
+
+* Sense s-1056810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7b34d1d52de69f45b7e925d09ff8396da65a4f1c325594e2331226b344b716f0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- satellite office
+** Ukrainian glosses
+*** uk-s-1056810-001-001
+:PROPERTIES:
+:END:
+- text :: сателітний офіс; віддалений офіс
+** Learner notes
+*** note-s-1056810-001-001
+:PROPERTIES:
+:END:
+- UK :: Невеликий офіс поза головним, ближче до домівок працівників чи в регіонах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社が郊外にサテライトオフィスを作った。
+- READING :: かいしゃがこうがいにさてらいとおふぃすをつくった。
+- UK :: Компанія відкрила сателітний офіс у передмісті.
+- FOCUS :: サテライトオフィス
+
+* Sense s-1056810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d622e7868f95ecd7a6dc7a05a82c221d887dce0cd35eeac6a1716cc05b308b08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: übers Datennetz angeschlossenes Zweigbüro (für Schreibarbeiten in gewisser Entfernung vom Hauptbüro)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1056810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サテライトオフィス

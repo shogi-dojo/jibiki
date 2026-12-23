@@ -1,0 +1,72 @@
+#+TITLE: サブパターン
+#+JMDICT_ID: 1057400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サブパターン
+#+ROMAJI: sabupataan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1057400-001
+:PROPERTIES:
+:TEXT: サブパターン
+:NO_KANJI: false
+:END:
+
+* Sense s-1057400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bbcad0ac71bb6a383fc62ffa2da7035090a0482b59366ae822fa86bcaae03a8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sub-pattern
+** Ukrainian glosses
+*** uk-s-1057400-001-001
+:PROPERTIES:
+:END:
+- text :: підшаблон; частковий шаблон
+** Learner notes
+*** note-s-1057400-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін: менший шаблон усередині більшого, напр. у регулярних виразах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1057400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 正規表現でサブパターンを使って文字列を取り出した。
+- READING :: せいきひょうげんでさぶぱたーんをつかってもじれつをとりだした。
+- UK :: Я витягнув рядок за допомогою підшаблону в регулярному виразі.
+- FOCUS :: サブパターン
+
+* Sense s-1057400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20df0185a1c789e5a013f404412d7eb60047f4b173c3750ceaed35376dd1645a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1057400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untermuster
+** Ukrainian glosses

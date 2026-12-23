@@ -1,0 +1,191 @@
+#+TITLE: サイネリア
+#+JMDICT_ID: 1056030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サイネリア
+#+ROMAJI: saineria
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056030-001
+:PROPERTIES:
+:TEXT: サイネリア
+:NO_KANJI: false
+:END:
+** Reading rd-1056030-002
+:PROPERTIES:
+:TEXT: シネラリア
+:NO_KANJI: false
+:END:
+** Reading rd-1056030-003
+:PROPERTIES:
+:TEXT: サイネリヤ
+:NO_KANJI: false
+:END:
+** Reading rd-1056030-004
+:PROPERTIES:
+:TEXT: シネラリヤ
+:NO_KANJI: false
+:END:
+
+* Sense s-1056030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0beec5b3407afbc6a414a6ae4eb65fa30a13dffef1cffe001a6e6e135e2b7008
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cineraria
+** Ukrainian glosses
+*** uk-s-1056030-001-001
+:PROPERTIES:
+:END:
+- text :: цинерарія
+** Learner notes
+*** note-s-1056030-001-001
+:PROPERTIES:
+:END:
+- UK :: Кімнатна рослина з яскравими квітами, схожими на ромашки, популярна взимку й навесні; також シネラリア.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 玄関にサイネリアの鉢を飾った。
+- READING :: げんかんにさいねりあのはちをかざった。
+- UK :: Я поставив у передпокої вазон із цинерарією.
+- FOCUS :: サイネリア
+
+* Sense s-1056030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63628f4f0026a1e29e21865b46c3e8a24691d68bf7994e24389424e9cdfc70ec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zinerarie
+*** en-s-1056030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zineraria
+*** en-s-1056030-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aschenpflanze (auf den Kanaren heimische Pflanze)
+** Ukrainian glosses
+
+* Sense s-1056030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e174df371d29d2ccec6374dae6caa0f280fb683ba68dc5b658c20e6c0235a198
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056030-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cineraria
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1056030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サイネリア
+** Accent accent-rd-1056030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1056030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サイネリア
+** Accent accent-rd-1056030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1056030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シネラリア
+** Accent accent-rd-1056030-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1056030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シネラリア
