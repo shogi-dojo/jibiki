@@ -115,13 +115,14 @@ module BccwjBatch
       forms.flat_map { |f| Array(f['priorities']) }.uniq
     end
 
-    def initialize(jmdict_db:, warodai_db:, entries_dir: 'entries', min_rank: 1, limit: 500, excluded_words: [],
-                   pool: :priority, jmdict: nil)
+    def initialize(jmdict_db:, warodai_db:, entries_dir: 'entries', min_rank: 1, max_rank: nil, limit: 500,
+                   excluded_words: [], pool: :priority, jmdict: nil)
       @source_name = SOURCE_NAMES.fetch(pool)
       @jmdict_db = jmdict_db
       @warodai_db = warodai_db
       @entries_dir = entries_dir
       @min_rank = min_rank.to_i
+      @max_rank = max_rank
       @limit = limit.to_i
       @excluded_words = excluded_words.to_set
       @jmdict = jmdict
@@ -135,7 +136,7 @@ module BccwjBatch
       seen_words = Set.new
       candidates = []
       ranked.each do |row|
-        break if candidates.size >= @limit
+        break if candidates.size >= @limit || (@max_rank && row.rank > @max_rank)
         next if row.rank < @min_rank || existing_ids.include?(row.id)
         next if @pool == :priority && row.tier == 5 && !everyday?(row)
         next if @excluded_words.include?(row.written)

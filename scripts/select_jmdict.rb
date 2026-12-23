@@ -32,6 +32,7 @@ parser = OptionParser.new do |cli|
   cli.on('--warodai-cache PATH', "Warodai SQLite cache (default: #{options[:warodai_cache]})") { |v| options[:warodai_cache] = v }
   cli.on('--entries-dir DIR', "Entries root to skip existing IDs (default: #{options[:entries_dir]})") { |v| options[:entries_dir] = v }
   cli.on('--min-rank N', String, 'Minimum rank in the JMdict order (inclusive, default: 1)') { |v| options[:min_rank] = Integer(v, 10) }
+  cli.on('--max-rank N', String, 'Maximum rank in the JMdict order (inclusive)') { |v| options[:max_rank] = Integer(v, 10) }
   cli.on('--limit N', String, 'Maximum candidates to select (default: 500)') { |v| options[:limit] = Integer(v, 10) }
   cli.on('--batch-size N', String, 'Entries per dossier batch (default: 10)') { |v| options[:batch_size] = Integer(v, 10) }
   cli.on('--common [JMDICT]', "Only words with a JMdict priority tag that have no entry yet, numerals and names included; read from the archive (default: #{BccwjBatch::DEFAULT_JMDICT_PATH})") do |v|
@@ -63,7 +64,7 @@ begin
   source_sha256 = jmdict_db.get_first_value("SELECT value FROM meta WHERE key = 'sha256'")
   selector = BccwjBatch::JmdictSelector.new(
     jmdict_db:, warodai_db:, entries_dir: options[:entries_dir], min_rank: options[:min_rank],
-    limit: options[:limit], excluded_words: options[:exclude],
+    max_rank: options[:max_rank], limit: options[:limit], excluded_words: options[:exclude],
     pool: options.fetch(:pool, :priority), jmdict: options[:archive] && DictionarySources::Jmdict.new(options[:archive])
   )
   candidates = selector.select(source_url: options[:source_url], source_sha256:)

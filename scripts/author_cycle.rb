@@ -14,6 +14,11 @@
 # for when the BCCWJ pool runs out; --next then takes the first N without an
 # entry. --source common selects the words with a JMdict
 # priority tag that entries/ still lacks; it always starts from the commonest.
+# --ranks FROM-TO takes exactly the unadded JMdict words in that rank range
+# (scripts/plan_ranges.rb cuts them), so several cycles can run at once: the
+# work directory and the ledgers are named after the range, and PROGRESS.md is
+# left alone.
+#
 # --source narrow selects narrow terms and names and writes them as short
 # entries, without an example.
 #
@@ -23,6 +28,9 @@
 # Everything lives in tmp/<tag>/: sources.json, batch-NN.json payloads, the
 # prompt and reply of every call, usage.tsv (one row per call),
 # reading-flags.jsonl (analyzer disagreements to review) and state.json.
+#
+# --offline calls no model: it writes the prompts that have no saved reply yet
+# and stops, for an agent to answer them (docs/adding-words.md).
 #
 # DEFAULT_AUTHOR_ID in each entry is the provider, also under --replay: name
 # the one that wrote the replies.
@@ -51,6 +59,7 @@ options = {
   batch_size: 25, parallel: 4, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
   commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
 }
+provider_given = false
 SOURCES = %w[bccwj jmdict common narrow].freeze
 OptionParser.new do |cli|
   cli.banner = 'Usage: author_cycle.rb --tag TAG (--next N | --sources FILE | --min-rank N --limit N) [options]'
@@ -60,7 +69,11 @@ OptionParser.new do |cli|
   cli.on('--sources FILE', 'Use an existing selection instead of selecting') { |v| options[:sources] = v }
   cli.on('--min-rank N', Integer, 'Selection: minimum rank in the source order') { |v| options[:min_rank] = v }
   cli.on('--limit N', Integer, 'Selection: number of words') { |v| options[:limit] = v }
-  cli.on('--provider NAME', "antigravity | claude | codex (default: #{options[:provider]})") { |v| options[:provider] = v }
+  cli.on('--ranks FROM-TO', 'Selection: every unadded word in this JMdict rank range (implies --source jmdict)') { |v| options[:ranks] = v }
+  cli.on('--provider NAME', "antigravity | claude | codex (default: #{options[:provider]})") do |v|
+    options[:provider] = v
+    provider_given = true
+  end
   cli.on('--model ID', "Model id as scripts/acp_models.rb lists it (default: #{DEFAULT_MODEL[:model]})") { |v| options[:model] = v }
   cli.on('--effort LEVEL', 'Reasoning effort (thought_level option)') { |v| options[:effort] = v }
   cli.on('--home DIR', 'Account config dir (CLAUDE_CONFIG_DIR / CODEX_HOME / GEMINI_HOME)') { |v| options[:home] = v }
@@ -74,12 +87,28 @@ OptionParser.new do |cli|
   cli.on('--max-retries N', Integer, "Retries for failing words (default: #{options[:max_retries]})") { |v| options[:max_retries] = v }
   cli.on('--timeout SEC', Integer, "Per call (default: #{options[:timeout]})") { |v| options[:timeout] = v }
   cli.on('--replay', 'Reuse saved replies in tmp/<tag>/; call the model only where none is saved') { options[:replay] = true }
+  cli.on('--offline', 'Like --replay, but write the unanswered prompts and stop instead of calling the model') do
+    options[:replay] = options[:offline] = true
+  end
   cli.on('--no-commit', 'Render into tmp/<tag>/entries and check only; no commits') { options[:commit] = false }
   cli.on('--no-checkpoint', 'Skip ledgers, PROGRESS.md and accents at the end') { options[:checkpoint] = false }
   cli.on('--date YYYY-MM-DD', 'CREATED_AT and ledger date (default: today)') { |v| options[:date] = v }
   cli.on('--data-root DIR', 'Checkout holding sources/ and tmp/ caches (default: this repo)') { |v| options[:data_root] = File.expand_path(v) }
 end.parse!
+if options[:ranks]
+  abort 'Use --ranks without --next, --sources, --min-rank or --limit.' if options.values_at(:next, :sources, :min_rank, :limit).any?
+  abort '--ranks works only with --source jmdict.' unless %w[bccwj jmdict].include?(options[:source])
+  begin
+    options[:min_rank], options[:max_rank] = Authoring::SetNames.parse_ranks(options[:ranks])
+  rescue ArgumentError => e
+    abort e.message
+  end
+  options[:source] = 'jmdict'
+  options[:tag] ||= "jmdict-#{options[:ranks]}"
+  options[:limit] = options[:max_rank] - options[:min_rank] + 1
+end
 abort 'Provide --tag.' unless options[:tag]
+abort '--offline needs --provider: name the one that writes the replies.' if options[:offline] && !provider_given
 abort '--examples must be 1 or 3.' if options[:examples] && ![1, 3].include?(options[:examples])
 options[:examples] ||= 0 if options[:source] == 'narrow'
 if options[:account]
@@ -135,6 +164,7 @@ unless File.exist?(sources_path)
   if options[:source] != 'bccwj'
     pool = options[:source] == 'common' ? ['--common', data.(BccwjBatch::DEFAULT_JMDICT_PATH)] : []
     pool = ['--narrow'] if options[:source] == 'narrow'
+    range += ['--max-rank', options[:max_rank].to_s] if options[:max_rank]
     run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *pool, *range, *caches, '--output', sources_path)
   else
     run!(RbConfig.ruby, 'scripts/select_bccwj.rb', *range, '--bccwj', data.(BccwjBatch::DEFAULT_BCCWJ_PATH), *caches,
@@ -185,6 +215,7 @@ renderer_for = ->(batch) { renderers.fetch(examples.fetch(batch - 1)) }
 
 # --- model -----------------------------------------------------------------
 call_log = Hash.new(0)
+Unanswered = Class.new(StandardError)
 CHECKS = Mutex.new
 llm = lambda do |batch|
   lambda do |system:, user:|
@@ -196,6 +227,7 @@ llm = lambda do |batch|
     if options[:replay] && File.exist?("#{stem}.txt")
       next AcpClient::Result.new(text: File.read("#{stem}.txt", encoding: 'UTF-8'), seconds: 0)
     end
+    raise Unanswered, stem if options[:offline]
 
     client = AcpClient.new(provider: options[:provider], model: options[:model], effort: options[:effort],
                            home: options[:home], timeout: options[:timeout])
@@ -239,7 +271,11 @@ author_batch = lambda do |batch, rows|
   next {} if wanted.empty?
 
   author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer: renderer_for.(batch), max_retries: options[:max_retries], analyzer:)
-  outcome = CHECKS.synchronize { author.author(wanted) }
+  begin
+    outcome = CHECKS.synchronize { author.author(wanted) }
+  rescue Unanswered => e
+    next e
+  end
   CHECKS.synchronize do
     log_attempts.(batch, outcome.attempts)
     payload = payload.merge(outcome.payload).sort_by { |n, _| n.to_i }.to_h
@@ -263,13 +299,18 @@ todo.select! { |batch, _| batch <= options[:batches] } if options[:batches]
 # failing word and commit the rest from the saved payloads.
 author_job = ->(job) { author_batch.(*job) }
 failed = {}
+unanswered = []
 Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do |(batch, rows), failures|
+  if failures.is_a?(Unanswered)
+    unanswered << failures.message
+    next
+  end
   unless failures.empty?
     failed[batch] = failures
     warn "batch #{batch}: #{failures.size} word(s) still failing after retries " \
          "(#{failures.keys.join(', ')}); see #{work}/failures-#{format('%02d', batch)}.json"
   end
-  next unless failed.empty?
+  next unless failed.empty? && unanswered.empty?
 
   payload = JSON.parse(File.read(File.join(work, format('batch-%02d.json', batch)), encoding: 'UTF-8'))
   paths = CHECKS.synchronize do
@@ -282,6 +323,11 @@ Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do
   puts "batch #{batch}/#{batches.size}: #{rows.size} words #{options[:commit] ? 'committed' : 'checked'}"
 end
 
+unless unanswered.empty?
+  puts "#{unanswered.size} prompt(s) to answer; write each reply to its file, then rerun the same command:"
+  unanswered.each { |stem| puts "  #{stem}.prompt.txt -> #{stem}.txt" }
+  exit 3
+end
 unless failed.empty?
   words = failed.values.sum(&:size)
   abort "#{words} word(s) in #{failed.size} batch(es) still failing (#{failed.keys.join(', ')}); " \
@@ -294,20 +340,29 @@ exit 0 unless finished && options[:commit] && options[:checkpoint] && !state['ch
 
 # --- checkpoint and accents ------------------------------------------------
 sets = (sources.size / 100.0).ceil
-first = Authoring::SetNames.next_set_number
-range = sets == 1 ? first.to_s : "#{first}-#{first + sets - 1}"
-ledgers = Authoring::SetNames.ledger_paths(options[:date], sets)
-names = (first...(first + sets)).map { |n| Authoring::SetNames.ordinal(n) }.join(',')
+if options[:ranks]
+  range = "JMdict ranks #{options[:ranks]}"
+  ledgers = Authoring::SetNames.range_ledger_paths(options[:ranks], sets)
+  names = Authoring::SetNames.range_set_names(options[:ranks], sets)
+  # Every cycle appends to PROGRESS.md, so parallel branches would conflict there.
+  progress = File.join(work, 'progress.md')
+else
+  first = Authoring::SetNames.next_set_number
+  range = sets == 1 ? "set #{first}" : "sets #{first}-#{first + sets - 1}"
+  ledgers = Authoring::SetNames.ledger_paths(options[:date], sets)
+  names = (first...(first + sets)).map { |n| Authoring::SetNames.ordinal(n) }
+  progress = 'PROGRESS.md'
+end
 run!(*jb_command, 'checkpoint', '--sources', sources_path, '--baseline', baseline_path,
-     *ledgers.flat_map { |l| ['--ledger', l] }, '--set-names', names, '--date', options[:date],
+     *ledgers.flat_map { |l| ['--ledger', l] }, '--set-names', names.join(','), '--progress', progress, '--date', options[:date],
      '--batch-size', options[:batch_size].to_s, '--examples-per-word', (examples.uniq.one? ? examples.first : examples.join(',')).to_s)
-run!('git', 'add', 'PROGRESS.md', *ledgers)
-run!('git', 'commit', '-q', '-m', "docs: record sets #{range} vocabulary selection and commit ledgers")
+run!('git', 'add', *([progress] unless options[:ranks]), *ledgers)
+run!('git', 'commit', '-q', '-m', "docs: record #{range} vocabulary selection and commit ledgers")
 run!(RbConfig.ruby, 'scripts/import_kanjium_accents.rb', '--accents', data.('sources/kanjium/accents.txt'))
 unless `git status --porcelain entries`.strip.empty?
   run!('git', 'add', 'entries')
-  run!('git', 'commit', '-q', '-m', "feat: import Kanjium pitch accents for sets #{range}")
+  run!('git', 'commit', '-q', '-m', "feat: import Kanjium pitch accents for #{range}")
 end
 state['checkpointed'] = true
 File.write(state_path, JSON.pretty_generate(state))
-puts "sets #{range} recorded"
+puts "#{range} recorded"

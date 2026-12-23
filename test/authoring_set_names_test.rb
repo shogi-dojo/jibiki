@@ -31,6 +31,17 @@ class AuthoringSetNamesTest < Minitest::Test
     end
   end
 
+  def test_a_rank_range_names_its_own_sets_and_ledgers
+    names = Authoring::SetNames
+    assert_equal [41_001, 41_730], names.parse_ranks('41001-41730')
+    ['41001', '0-5', '9-3', 'a-b'].each { |text| assert_raises(ArgumentError, text) { names.parse_ranks(text) } }
+    assert_equal ['JMdict ranks 41001-41730 part 1', 'JMdict ranks 41001-41730 part 2'], names.range_set_names('41001-41730', 2)
+
+    ledger = names.range_ledger_paths('41001-41730', 2).last
+    assert_equal 'docs/n10k-next100-jmdict-41001-41730-02.tsv', ledger
+    assert File.fnmatch(names::LEDGER_GLOB, ledger)
+  end
+
   def test_ledgers_skip_letters_taken_that_day
     Dir.mktmpdir do |root|
       FileUtils.mkdir_p(File.join(root, 'docs'))
