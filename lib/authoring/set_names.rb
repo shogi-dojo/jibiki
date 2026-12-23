@@ -40,7 +40,8 @@ module Authoring
     def last_bccwj_rank(root = '.') = last_rank('BCCWJ', root)
 
     # The highest rank of BccwjBatch::JmdictSelector's order in the ledgers.
-    def last_jmdict_rank(root = '.') = last_rank('JMdict', root)
+    # Its common-word selection ('JMdict Common') numbers its own rows.
+    def last_jmdict_rank(root = '.') = last_rank('JMdict Priority', root)
 
     # The highest source_order among ledger rows whose source names source.
     def last_rank(source_name, root = '.')

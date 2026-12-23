@@ -9,6 +9,7 @@
 require 'json'
 require 'optparse'
 require 'sqlite3'
+require_relative '../lib/dictionary_sources/jmdict'
 require_relative '../lib/jmdict_selector'
 require_relative 'source_cli'
 
@@ -32,6 +33,11 @@ parser = OptionParser.new do |cli|
   cli.on('--min-rank N', String, 'Minimum rank in the JMdict order (inclusive, default: 1)') { |v| options[:min_rank] = Integer(v, 10) }
   cli.on('--limit N', String, 'Maximum candidates to select (default: 500)') { |v| options[:limit] = Integer(v, 10) }
   cli.on('--batch-size N', String, 'Entries per dossier batch (default: 10)') { |v| options[:batch_size] = Integer(v, 10) }
+  cli.on('--common [JMDICT]', "Only words with a JMdict priority tag that have no entry yet, numerals and names included; read from the archive (default: #{BccwjBatch::DEFAULT_JMDICT_PATH})") do |v|
+    options[:pool] = :common
+    options[:archive] = v || BccwjBatch::DEFAULT_JMDICT_PATH
+  end
+  cli.on('--narrow', 'Only narrow terms (lib/narrow_term.rb) that have no entry yet, for short entries') { options[:pool] = :narrow }
   cli.on('--exclude WORDS', 'Comma-separated lemmas to skip') { |v| options[:exclude].concat(v.split(',')) }
   cli.on('--output PATH', 'Write selected candidate JSON array to PATH') { |v| options[:output] = v }
   cli.on('--dossier-dir DIR', 'Optional directory to write batch dossier-NN.txt files') { |v| options[:dossier_dir] = v }
@@ -53,7 +59,8 @@ begin
   source_sha256 = jmdict_db.get_first_value("SELECT value FROM meta WHERE key = 'sha256'")
   selector = BccwjBatch::JmdictSelector.new(
     jmdict_db:, warodai_db:, entries_dir: options[:entries_dir], min_rank: options[:min_rank],
-    limit: options[:limit], excluded_words: options[:exclude]
+    limit: options[:limit], excluded_words: options[:exclude],
+    pool: options.fetch(:pool, :priority), jmdict: options[:archive] && DictionarySources::Jmdict.new(options[:archive])
   )
   candidates = selector.select(source_url: options[:source_url], source_sha256:)
 ensure

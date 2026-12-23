@@ -45,6 +45,7 @@ module Exporters
         Integer :position, null: false
         Integer :source_sense_index, null: false
         String :learner_priority
+        String :superseded_by
         String :applies_to_written
         String :applies_to_readings
         String :parts_of_speech

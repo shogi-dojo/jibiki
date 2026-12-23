@@ -16,7 +16,7 @@ module JB
     #   --date YYYY-MM-DD       the date in the headings (default today)
     #   --set-size N            words per set (default 100)
     #   --batch-size N          words per batch (default 10)
-    #   --examples-per-word N   for the progress text (default 3)
+    #   --examples-per-word N   for the progress text (default 3); N,N,... gives one per batch
     #   --progress FILE         default PROGRESS.md
     #   --progress-template F   section template (default: the 100-word goal text)
     #   --state FILE            default: the sources path with -state.json
@@ -36,7 +36,7 @@ module JB
         **{done}/{set_size} committed; {remaining} remain.**
 
         {selection}
-        Entries remain learner-profile drafts pending independent linguistic review.
+        Entries remain {profiles} drafts pending independent linguistic review.
 
         [Selection and commit ledger]({ledger}).
         Completed {batches_done} batches have {examples} original examples and passed JMdict validation, Org lint,
@@ -94,7 +94,7 @@ module JB
       end
 
       def parse(args)
-        opts = { ledgers: [], set_size: 100, batch_size: 10, examples: 3, progress: 'PROGRESS.md',
+        opts = { ledgers: [], set_size: 100, batch_size: 10, examples: [3], progress: 'PROGRESS.md',
                  date: Time.now.strftime('%Y-%m-%d'), dry_run: false, set_names: nil, template: TEMPLATE }
         until args.empty?
           flag = args.shift
@@ -113,7 +113,7 @@ module JB
           when '--date' then opts[:date] = value
           when '--set-size' then opts[:set_size] = positive(flag, value)
           when '--batch-size' then opts[:batch_size] = positive(flag, value)
-          when '--examples-per-word' then opts[:examples] = positive(flag, value)
+          when '--examples-per-word' then opts[:examples] = value.split(',').map { |n| n == '0' ? 0 : positive(flag, n) }
           when '--progress' then opts[:progress] = value
           when '--progress-template' then opts[:template] = File.read(value, encoding: 'UTF-8')
           when '--state' then opts[:state] = value
@@ -122,7 +122,8 @@ module JB
         end
         raise UsageError, "usage: #{USAGE}" if opts[:sources].nil? || opts[:baseline].nil? || opts[:ledgers].empty?
 
-        opts[:state] ||= opts[:sources].sub(/-sources\.json\z/, '-state.json')
+        # Never the sources file itself, whatever it is called.
+        opts[:state] ||= "#{opts[:sources].sub(/(-sources)?(\.json)?\z/, '')}-state.json"
         opts[:helpers] = opts[:sources].sub(/-sources\.json\z/, '-*')
         opts
       end
@@ -182,15 +183,28 @@ module JB
                  else
                    "All #{NUMBER_WORDS.fetch(batches, batches.to_s)} batches are complete."
                  end
+        counts = examples_per_word(opts, set * size, set_done)
         values = {
           'name' => (opts[:set_names] || [])[set] || "Set #{set + 1}", 'date' => opts[:date],
           'set_size' => size.to_s, 'batch_size' => opts[:batch_size].to_s, 'batches' => batches.to_s,
           'baseline' => opts[:baseline], 'done' => set_done.to_s, 'remaining' => (size - set_done).to_s,
           'ledger' => opts[:ledgers][set], 'batches_done' => (set_done / opts[:batch_size]).to_s,
-          'examples' => (opts[:examples] * set_done).to_s, 'status' => status, 'helpers' => opts[:helpers],
+          'examples' => counts.sum.to_s, 'profiles' => profiles(counts), 'status' => status, 'helpers' => opts[:helpers],
           'selection' => selection(rows)
         }
         opts[:template].gsub(/\{([a-z_]+)\}/) { values.fetch(Regexp.last_match(1), Regexp.last_match(0)) }
+      end
+
+      # The example count of each committed word of a set, from its batch.
+      def examples_per_word(opts, first, count)
+        (first...(first + count)).map { |index| opts[:examples][index / opts[:batch_size]] || opts[:examples].last }
+      end
+
+      # One example makes a core entry, three a learner entry.
+      def profiles(counts)
+        return 'learner-profile' if counts.all?(3)
+
+        counts.none?(3) ? 'core-profile' : 'learner- and core-profile'
       end
 
       # Replaces the section with this heading (and everything after it, since

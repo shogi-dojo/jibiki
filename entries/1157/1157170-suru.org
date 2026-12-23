@@ -61,64 +61,45 @@
 :REVIEWED_AT:
 :END:
 - text :: виконувати
+** Learner notes
 *** note-s-1157170-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Дієслово «суру» (する — робити) є одним із найважливіших у японській мові. Воно неправильне (має особливі форми відмінювання) і часто поєднується з іменниками для утворення нових дієслів (наприклад, 勉強する — вчитися, サッカーをする — грати у футбол).
+- UK :: Одне з двох неправильних дієслів: します, して, しない. З іменниками дії утворює дієслова: 勉強する — вчитися; з грою — サッカーをする.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
 *** ex-1157170-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
+:AUTHOR_ID: claude
 :LEVEL: beginner
 :REGISTER: neutral
-:END:
-*** ex-s-1157170-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: 週末は何をしますか。
 - READING :: しゅうまつはなにをしますか。
-- ROMAJI :: Shuumatsu wa nani o shimasu ka.
-- UK :: Що ви будете робити на вихідних?
-- EN :: What will you do on the weekend?
-- FOCUS :: します
+- UK :: Що ви робитимете на вихідних?
+- FOCUS :: し
 *** ex-1157170-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1157170-001-002
-:PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 今から宿題をします。
 - READING :: いまからしゅくだいをします。
-- ROMAJI :: Ima kara shukudai o shimasu.
-- UK :: Зараз я буду робити домашнє завдання.
-- EN :: I will do my homework now.
-- FOCUS :: します
+- UK :: Зараз я робитиму уроки.
+- FOCUS :: し
 *** ex-1157170-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
+:AUTHOR_ID: claude
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-*** ex-s-1157170-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:END:
-- JA :: このレストランのスープは、いつもいい匂いがします。
-- READING :: このれすとらんのすーぷは、いつもいいにおいがします。
-- ROMAJI :: Kono resutoran no suupu wa, itsumo ii nioi ga shimasu.
-- UK :: Суп у цьому ресторані завжди пахне добре (видає приємний запах).
-- EN :: The soup at this restaurant always smells good.
-- FOCUS :: します
+- JA :: 仕事をしながら、夜は学校で英語を勉強している。
+- READING :: しごとをしながら、よるはがっこうでえいごをべんきょうしている。
+- UK :: Я працюю, а вечорами вчу англійську в школі.
+- FOCUS :: し
 
 * Sense s-1157170-002
 :PROPERTIES:
@@ -170,13 +151,24 @@
 ** Ukrainian glosses
 *** uk-s-1157170-003-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-18
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: служити
-- qualifier :: у якості
+- text :: працювати
+*** uk-s-1157170-003-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: бути (ким)
+** Learner notes
+*** note-s-1157170-003-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: З назвою професії: 医者をしている — працювати лікарем.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-1157170-004
 :PROPERTIES:
@@ -200,6 +192,14 @@
 :END:
 - text :: носити
 - qualifier :: краватку, годинник тощо
+** Learner notes
+*** note-s-1157170-004-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Про дрібні речі та вираз обличчя: ネクタイをする — носити краватку, マスクをする, 悲しい顔をする.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-1157170-005
 :PROPERTIES:
@@ -222,20 +222,16 @@
 ** Ukrainian glosses
 *** uk-s-1157170-005-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-18
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: вважати
+- text :: вважати (чимось)
 *** uk-s-1157170-005-002
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-18
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: ставитися як до
+- text :: ставитися (як до чогось)
 
 * Sense s-1157170-006
 :PROPERTIES:
@@ -269,6 +265,14 @@
 :REVIEWED_AT:
 :END:
 - text :: обирати
+** Learner notes
+*** note-s-1157170-006-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: З に: コーヒーにします — мені каву, 明日にする — відкласти на завтра.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-1157170-007
 :PROPERTIES:
@@ -295,12 +299,24 @@
 :END:
 - text :: відчуватися
 - qualifier :: про запах, звук
+** Learner notes
 *** note-s-1157170-007-001
 :PROPERTIES:
 :END:
 - UK :: Використовується зі словами, що позначають відчуття (наприклад, 匂いがする — пахне, 音がする — лунає звук, 気がする — здається).
 - LEVEL :: beginner
 - REGISTER :: neutral
+** Examples
+*** ex-1157170-007-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 台所からいい匂いがする。
+- READING :: だいどころからいいにおいがする。
+- UK :: З кухні смачно пахне.
+- FOCUS :: する
 
 * Sense s-1157170-008
 :PROPERTIES:
@@ -318,13 +334,10 @@
 ** Ukrainian glosses
 *** uk-s-1157170-008-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-18
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: бути
-- qualifier :: у стані
+- text :: бути (якимось)
 
 * Sense s-1157170-009
 :PROPERTIES:
@@ -349,12 +362,24 @@
 :REVIEWED_AT:
 :END:
 - text :: коштувати
+** Learner notes
 *** note-s-1157170-009-001
 :PROPERTIES:
 :END:
 - UK :: Використовується для позначення вартості (наприклад, 1000円する — коштує 1000 єн).
 - LEVEL :: beginner
 - REGISTER :: neutral
+** Examples
+*** ex-1157170-009-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この時計は五万円もする。
+- READING :: このとけいはごまんえんもする。
+- UK :: Цей годинник коштує аж п'ятдесят тисяч єн.
+- FOCUS :: する
 
 * Sense s-1157170-010
 :PROPERTIES:
@@ -424,16 +449,10 @@
 ** Ukrainian glosses
 *** uk-s-1157170-012-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: перетворити
-*** uk-s-1157170-012-002
-:PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
-:END:
-- text :: обміняти
+- text :: перетворювати (на щось)
 
 * Sense s-1157170-013
 :PROPERTIES:
@@ -455,22 +474,10 @@
 ** Ukrainian glosses
 *** uk-s-1157170-013-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: використати
-*** uk-s-1157170-013-002
-:PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
-:END:
-- text :: вважати
-*** uk-s-1157170-013-003
-:PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
-:END:
-- text :: поводитися як з
+- text :: використовувати (як щось)
 
 * Sense s-1157170-014
 :PROPERTIES:
@@ -490,10 +497,10 @@
 ** Ukrainian glosses
 *** uk-s-1157170-014-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: відчувати
+- text :: відчувати (до когось)
 
 * Sense s-1157170-015
 :PROPERTIES:
@@ -535,10 +542,18 @@
 ** Ukrainian glosses
 *** uk-s-1157170-016-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: утворює скромне дієслово
+- text :: утворює скромне дієслово (お～する)
+** Learner notes
+*** note-s-1157170-016-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: お待ちします — я почекаю (на вас). Лише про власні дії на користь співрозмовника.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-1157170-017
 :PROPERTIES:
@@ -563,16 +578,16 @@
 ** Ukrainian glosses
 *** uk-s-1157170-017-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: збиратися
+- text :: от-от зробити
 *** uk-s-1157170-017-002
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-08-15
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: намагатися
+- text :: намагатися (～うとする)
 
 * Pronunciation
 ** Accent accent-rd-1157170-001-001

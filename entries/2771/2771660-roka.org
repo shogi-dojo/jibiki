@@ -1,0 +1,167 @@
+#+TITLE: 炉火
+#+JMDICT_ID: 2771660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろか
+#+ROMAJI: roka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2771660-001
+:PROPERTIES:
+:TEXT: 炉火
+:END:
+** Reading rd-2771660-001
+:PROPERTIES:
+:TEXT: ろか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2771660-002
+:PROPERTIES:
+:TEXT: ろび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2771660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9db5743d60a4f18f7ee14424d802adad66abcb8fdaca02382906c818ee3c1892
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hearthfire
+- ingle
+- open fire in a fireplace
+** Ukrainian glosses
+*** uk-s-2771660-001-001
+:PROPERTIES:
+:END:
+- text :: вогонь у вогнищі; домашній вогонь
+** Learner notes
+*** note-s-2771660-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, поетичне; пов'язане із зимою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2771660-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 炉火が赤い。
+- READING :: ろかがあかい。
+- UK :: Вогонь у вогнищі червоний.
+- FOCUS :: 炉火
+*** ex-2771660-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 炉火を囲んで話をした。
+- READING :: ろかをかこんではなしをした。
+- UK :: Ми розмовляли біля вогнища.
+- FOCUS :: 炉火
+*** ex-2771660-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 雪の夜、祖父は炉火を見つめながら昔の旅の話をしてくれた。
+- READING :: ゆきのよる、そふはろかをみつめながらむかしのたびのはなしをしてくれた。
+- UK :: Сніжної ночі дідусь, дивлячись на вогонь, розповідав про давні мандри.
+- FOCUS :: 炉火
+
+* Sense s-2771660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: da9de636a5fe0f787de03c29672e826ea84565e1e71f99b29968e5995e2b1157
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2771660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Herdfeuer
+*** en-s-2771660-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in einer Feuerstelle brennendes Feuer
+** Ukrainian glosses
+
+* Sense s-2771660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8db2beae972c703473ceb136167caf382294ef9000d77522572e843178921325
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2771660-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) огонь [домашнего] очага
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2771660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2771660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ろか
+** Accent accent-rd-2771660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2771660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ろび

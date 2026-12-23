@@ -54,6 +54,8 @@ Dir.mktmpdir do |directory|
     JB::Check.includes('a running set says where to continue', progress, '**1/2 committed; 1 remain.**')
     JB::Check.includes('running set status', progress, 'Continue with batch 2.')
     first, second = progress.split('## Second')
+    JB::Check.includes('three examples a word by default', first, 'have 6 original examples')
+    JB::Check.includes('three examples make learner entries', first, 'Entries remain learner-profile drafts')
     JB::Check.includes('a BCCWJ set keeps the BCCWJ wording', first,
                        "\n#{JB::Commands::Checkpoint::SELECTION_BCCWJ}\nEntries remain")
     JB::Check.includes('a JMdict set says it came from JMdict', second,
@@ -68,6 +70,22 @@ Dir.mktmpdir do |directory|
     state = JSON.parse(File.read('tmp/t-state.json'))
     JB::Check.equal('state file', { 'total_target' => 4, 'total_completed' => 4, 'total_remaining' => 0,
                                     'current_batch' => 5 }, state)
+
+    FileUtils.cp('tmp/t-sources.json', 'tmp/sources.json')
+    JB::Check.run(*args.map { |arg| arg == 'tmp/t-sources.json' ? 'tmp/sources.json' : arg })
+    JB::Check.equal('a plain sources.json is not overwritten with the state', true,
+                    FileUtils.identical?('tmp/t-sources.json', 'tmp/sources.json') && File.exist?('tmp/sources-state.json'))
+
+    JB::Check.run(*args, '--examples-per-word', '3,3,3,1')
+    first, second = File.read('PROGRESS.md').split('## Second')
+    JB::Check.includes('a count per batch: before the switch', first, 'have 6 original examples')
+    JB::Check.includes('a count per batch: the set with the switch', second, 'have 4 original examples')
+    JB::Check.includes('a set with both profiles says so', second, 'Entries remain learner- and core-profile drafts')
+
+    JB::Check.run(*args, '--examples-per-word', '0')
+    first = File.read('PROGRESS.md')
+    JB::Check.includes('short entries have no examples', first, 'have 0 original examples')
+    JB::Check.includes('short entries are core entries', first, 'Entries remain core-profile drafts')
 
     add_entry('entries/9/9-stray.org')
     code, _out, err = JB::Check.run(*args)

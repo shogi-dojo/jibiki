@@ -1,0 +1,100 @@
+#+TITLE: ＪＡＳ
+#+JMDICT_ID: 1065200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ジャス
+#+ROMAJI: jasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1065200-001
+:PROPERTIES:
+:TEXT: ＪＡＳ
+:END:
+** Reading rd-1065200-001
+:PROPERTIES:
+:TEXT: ジャス
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- gai1
+
+* Sense s-1065200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35bd3a4585f26042d9099810b947cd2d12444602125d58fbb24062d58c8f30a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese Agricultural Standard
+- JAS
+** Ukrainian glosses
+*** uk-s-1065200-001-001
+:PROPERTIES:
+:END:
+- text :: JAS (японські сільськогосподарські стандарти)
+** Learner notes
+*** note-s-1065200-001-001
+:PROPERTIES:
+:END:
+- UK :: Стосується харчів і деревини. Зелений листок 有機JASマーク на упаковці означає перевірену органічну продукцію.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1065200-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この野菜にはJASマークがあります。
+- READING :: このやさいにはじゃすまーくがあります。
+- UK :: На цих овочах є знак JAS.
+- FOCUS :: JAS
+*** ex-1065200-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: JASのマークを見て食品を選びます。
+- READING :: じゃすのまーくをみてしょくひんをえらびます。
+- UK :: Я вибираю продукти, дивлячись на знак JAS.
+- FOCUS :: JAS
+*** ex-1065200-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 有機野菜として売るには、JASの検査に合格しなければならない。
+- READING :: ゆうきやさいとしてうるには、じゃすのけんさにごうかくしなければならない。
+- UK :: Щоб продавати овочі як органічні, треба пройти перевірку за стандартом JAS.
+- FOCUS :: JAS
+
+* Pronunciation
+** Accent accent-rd-1065200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1065200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ジャス

@@ -69,6 +69,16 @@ module DictionarySources
       results
     end
 
+    # Every entry with a priority tag (news1, ichi1, spec1, ...) whose id is
+    # not in except, parsed. Parsing is the slow part, hence the filter here.
+    def common_entries(except: [])
+      each_entry_xml.filter_map do |xml|
+        next unless xml.include?('_pri>') && !except.include?(xml[/<ent_seq>(\d+)/, 1].to_i)
+
+        parse_entry(xml)
+      end
+    end
+
     def archive_sha256
       Digest::SHA256.file(path).hexdigest
     end
@@ -267,7 +277,7 @@ module DictionarySources
     def language_sources(element)
       element.get_elements('lsource').map do |source|
         {
-          lang: source.attribute('lang', 'xml')&.value || 'eng',
+          lang: source.attributes['xml:lang'] || 'eng',
           type: source.attribute('ls_type')&.value || 'full',
           wasei: source.attribute('ls_wasei')&.value == 'y',
           text: (source.text || '').unicode_normalize(:nfc)
@@ -278,7 +288,7 @@ module DictionarySources
     def glosses(element)
       element.get_elements('gloss').map do |gloss|
         {
-          lang: gloss.attribute('lang', 'xml')&.value || 'eng',
+          lang: gloss.attributes['xml:lang'] || 'eng',
           type: gloss.attribute('g_type')&.value || 'plain',
           gender: gloss.attribute('g_gend')&.value || 'none',
           primary: !gloss.elements['pri'].nil?,

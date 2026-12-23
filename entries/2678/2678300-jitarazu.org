@@ -1,0 +1,117 @@
+#+TITLE: 字足らず
+#+JMDICT_ID: 2678300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じたらず
+#+ROMAJI: jitarazu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2678300-001
+:PROPERTIES:
+:TEXT: 字足らず
+:END:
+** Reading rd-2678300-001
+:PROPERTIES:
+:TEXT: じたらず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2678300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a115c366c8ddfef97a9bca1f1a8440f5ebfd6cf0a102468458a0373bb026ce17
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 字余り
+** English glosses
+- waka, haiku, etc. with insufficient syllables
+** Ukrainian glosses
+*** uk-s-2678300-001-001
+:PROPERTIES:
+:END:
+- text :: нестача складів у вірші
+** Learner notes
+*** note-s-2678300-001-001
+:PROPERTIES:
+:END:
+- UK :: Коли у вака чи хайку складів менше, ніж 5-7-5(-7-7); протилежність — 字余り.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2678300-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この句は字足らずだ。
+- READING :: このくはじたらずだ。
+- UK :: У цьому хайку бракує складу.
+- FOCUS :: 字足らず
+*** ex-2678300-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 字足らずの俳句は少ない。
+- READING :: じたらずのはいくはすくない。
+- UK :: Хайку з нестачею складів трапляються рідко.
+- FOCUS :: 字足らず
+*** ex-2678300-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 字足らずになっても、作者はあえてこの言葉を選んだのだろう。
+- READING :: じたらずになっても、さくしゃはあえてこのことばをえらんだのだろう。
+- UK :: Мабуть, автор свідомо вибрав це слово, хоч у вірші й забракло складу.
+- FOCUS :: 字足らず
+
+* Sense s-2678300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4f5f0ef984a053bc93c56a62416b4c448b4a4e7281a87bd04c8349f59d8748e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2678300-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: нехватка слога в стихах вака и хайку
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2678300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2678300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: じたらず

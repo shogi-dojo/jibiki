@@ -52,6 +52,7 @@ class RichSqliteExporterTest < Minitest::Test
       :SOURCE_SENSE_INDEX: 1
       :SOURCE_FINGERPRINT: 2329ffc1ac38e601148cd757a2fa0de10b12b37594f0e379b19d9d08868b96e8
       :LEARNER_PRIORITY: primary
+      :SUPERSEDED_BY: あちら
       :END:
       ** Applies to forms
       *** Written forms
@@ -127,6 +128,7 @@ class RichSqliteExporterTest < Minitest::Test
         assert_equal 's-1000320-001', sense[:id]
         assert_equal 1, sense[:source_sense_index]
         assert_equal 'primary', sense[:learner_priority]
+        assert_equal 'あちら', sense[:superseded_by]
 
         # Verify English glosses
         eg = db[:english_glosses].all

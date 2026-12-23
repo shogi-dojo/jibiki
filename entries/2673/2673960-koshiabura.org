@@ -1,0 +1,199 @@
+#+TITLE: 漉油
+#+JMDICT_ID: 2673960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こしあぶら
+#+ROMAJI: koshiabura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2673960-001
+:PROPERTIES:
+:TEXT: 漉油
+:END:
+** Written form wf-2673960-002
+:PROPERTIES:
+:TEXT: 漉し油
+:END:
+** Written form wf-2673960-003
+:PROPERTIES:
+:TEXT: 金漆
+:END:
+** Reading rd-2673960-001
+:PROPERTIES:
+:TEXT: こしあぶら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2673960-002
+:PROPERTIES:
+:TEXT: ごんぜつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 金漆
+** Reading rd-2673960-003
+:PROPERTIES:
+:TEXT: コシアブラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2673960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 360cbc79bab027eb0b6b70ba7166fa840fed4b4e7abbdfd421c1377d9b2b3592
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Acanthopanax sciadophylloides (species of flowering plant related to the aralias)
+** Ukrainian glosses
+*** uk-s-2673960-001-001
+:PROPERTIES:
+:END:
+- text :: кошіабура (деревце з їстівними бруньками)
+** Learner notes
+*** note-s-2673960-001-001
+:PROPERTIES:
+:END:
+- UK :: Весняні бруньки смажать у темпурі; колись зі смоли дерева робили лак, звідси й назва.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2673960-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: コシアブラの芽を採った。
+- READING :: こしあぶらのめをとった。
+- UK :: Я назбирав бруньок кошіабури.
+- FOCUS :: コシアブラ
+*** ex-2673960-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春はコシアブラの天ぷらがおいしい。
+- READING :: はるはこしあぶらのてんぷらがおいしい。
+- UK :: Навесні смачна темпура з бруньок кошіабури.
+- FOCUS :: コシアブラ
+*** ex-2673960-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 秋になると、コシアブラの葉は白く透き通るような色に変わる。
+- READING :: あきになると、こしあぶらのははしろくすきとおるようないろにかわる。
+- UK :: Восени листя кошіабури стає білим, майже прозорим.
+- FOCUS :: コシアブラ
+
+* Sense s-2673960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 67a63ecb1fc68b365ce7bb9ded7f0876948ba664de8cc2f30a191dbb67bad2fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2673960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Koshi-abura
+*** en-s-2673960-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Acanthopanax sciadophylloides
+** Ukrainian glosses
+
+* Sense s-2673960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8a6a59f99d8c5f5445a5fc9203d2894c90fe7b59f743fcb11bbdfc2ca4b89a3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2673960-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) いもぎ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2673960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2673960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: こしあぶら
+** Accent accent-rd-2673960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2673960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ごんぜつ
+** Accent accent-rd-2673960-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2673960-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コシアブラ

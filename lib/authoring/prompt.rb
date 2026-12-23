@@ -30,7 +30,8 @@ module Authoring
     EXAMPLE_RULES = {
       3 => ["E|...\nE|...\n",
             'Examples: exactly 3, all for sense p, graded: 1) short and simple, 2) everyday sentence, 3) longer, more complex.'],
-      1 => ['', 'Examples: exactly 1, for sense p: an everyday sentence.']
+      1 => ['', 'Examples: exactly 1, for sense p: an everyday sentence.'],
+      0 => ['', '']
     }.freeze
     EXAMPLE_COUNTS = EXAMPLE_RULES.keys.freeze
 
@@ -38,11 +39,20 @@ module Authoring
     READINGS_RULE = <<~RULE
       <reading> (required on every E line, also when <focus> is empty: E|ja|uk||reading): the whole sentence in hiragana, no spaces, same punctuation, kana in the sentence kept as they are (katakana written as hiragana).
     RULE
+    # A short entry (docs/org-format.md §19.1) has no E lines and needs no notes.
+    NOTE_OPTIONAL_RULE = <<~RULE
+      These are narrow terms: write no example sentences. Leave the note empty (G1|<gloss>|) unless the gloss alone would mislead or puzzle the reader.
+    RULE
     # One fixed system prompt per example count and reading mode, so each stays
     # cacheable. The reading field goes into the format line itself: models
     # skim past a field that only a later rule mentions.
     SYSTEM = EXAMPLE_RULES.to_h do |count, (more, rule)|
       plain = format(RULES_TEMPLATE, more_examples: more, examples_rule: rule)
+      if count.zero?
+        short = plain.lines.reject { |line| line == EXAMPLE_LINE || line.include?('<focus> is the word') }.join + NOTE_OPTIONAL_RULE
+        next [count, { false => short.freeze, true => short }.freeze]
+      end
+
       with = plain.sub(EXAMPLE_LINE, EXAMPLE_LINE.sub("\n", "|<reading>\n")) + READINGS_RULE
       [count, { false => plain.freeze, true => with.freeze }.freeze]
     end.freeze

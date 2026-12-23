@@ -1,0 +1,176 @@
+#+TITLE: 草藤
+#+JMDICT_ID: 2788270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くさふじ
+#+ROMAJI: kusafuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2788270-001
+:PROPERTIES:
+:TEXT: 草藤
+:END:
+** Reading rd-2788270-001
+:PROPERTIES:
+:TEXT: くさふじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2788270-002
+:PROPERTIES:
+:TEXT: クサフジ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2788270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eb669fe9ab88b3ae5da03e82559ee123578efa7292a3e5edefd2ee44e4a78dc8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- tufted vetch (Vicia cracca)
+- cow vetch
+** Ukrainian glosses
+*** uk-s-2788270-001-001
+:PROPERTIES:
+:END:
+- text :: горошок мишачий
+** Learner notes
+*** note-s-2788270-001-001
+:PROPERTIES:
+:END:
+- UK :: Витка лучна трава з фіолетовими китицями, схожими на гліцинію, звідси й назва.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2788270-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 野原にクサフジが咲く。
+- READING :: のはらにくさふじがさく。
+- UK :: На лузі цвіте мишачий горошок.
+- FOCUS :: クサフジ
+*** ex-2788270-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クサフジの花は紫だ。
+- READING :: くさふじのはなはむらさきだ。
+- UK :: Квіти мишачого горошку фіолетові.
+- FOCUS :: クサフジ
+*** ex-2788270-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: クサフジはほかの草に絡みつきながら、土手一面に広がっていた。
+- READING :: くさふじはほかのくさにからみつきながら、どていちめんにひろがっていた。
+- UK :: Мишачий горошок, чіпляючись за інші трави, розрісся по всьому насипу.
+- FOCUS :: クサフジ
+
+* Sense s-2788270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eaf0059edf7da7b0825bf8be927a823e5348b1aeb487a0a10152671802ccd11a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2788270-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вика, мышиный горошек, Vicia Cracca (L.) var. japonica (Miq.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2788270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2788270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: くさふじ
+** Accent accent-rd-2788270-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2788270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: くさふじ
+** Accent accent-rd-2788270-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2788270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クサフジ
+** Accent accent-rd-2788270-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2788270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クサフジ

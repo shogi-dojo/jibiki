@@ -1,0 +1,141 @@
+#+TITLE: 菊頭蝙蝠
+#+JMDICT_ID: 2754000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きくがしらこうもり
+#+ROMAJI: kikugashirakoumori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2754000-001
+:PROPERTIES:
+:TEXT: 菊頭蝙蝠
+:END:
+** Reading rd-2754000-001
+:PROPERTIES:
+:TEXT: きくがしらこうもり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2754000-002
+:PROPERTIES:
+:TEXT: キクガシラコウモリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2754000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ae7180efa9af68d34b0dffc37a65fbad7ab4c932e9fb08a26b94d50b6ebdeea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- greater horseshoe bat (Rhinolophus ferrumequinum)
+** Ukrainian glosses
+*** uk-s-2754000-001-001
+:PROPERTIES:
+:END:
+- text :: підковик великий (кажан)
+** Learner notes
+*** note-s-2754000-001-001
+:PROPERTIES:
+:END:
+- UK :: Шкірний наріст на носі нагадує квітку хризантеми, звідси й назва; живе в печерах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2754000-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 洞窟にキクガシラコウモリがいる。
+- READING :: どうくつにきくがしらこうもりがいる。
+- UK :: У печері живуть підковики.
+- FOCUS :: キクガシラコウモリ
+*** ex-2754000-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キクガシラコウモリは虫を食べる。
+- READING :: きくがしらこうもりはむしをたべる。
+- UK :: Великі підковики живляться комахами.
+- FOCUS :: キクガシラコウモリ
+*** ex-2754000-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 冬の間、キクガシラコウモリは洞窟の天井に下がって眠り続ける。
+- READING :: ふゆのあいだ、きくがしらこうもりはどうくつのてんじょうにさがってねむりつづける。
+- UK :: Усю зиму великі підковики сплять, звисаючи зі стелі печери.
+- FOCUS :: キクガシラコウモリ
+
+* Sense s-2754000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a3140064d90a5afc7b59cd5f2a8cac6edd6b72b4e247ddff079448a77efec388
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2754000-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: подковонос японский, Rhinolophus ferrum-equinum nippon (Temminck (летучая мышь)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2754000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2754000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: きくがしらこうもり
+** Accent accent-rd-2754000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2754000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: キクガシラコウモリ

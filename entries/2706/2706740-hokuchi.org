@@ -1,0 +1,152 @@
+#+TITLE: 火口
+#+JMDICT_ID: 2706740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほくち
+#+ROMAJI: hokuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2706740-001
+:PROPERTIES:
+:TEXT: 火口
+:END:
+** Reading rd-2706740-001
+:PROPERTIES:
+:TEXT: ほくち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2706740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed6029fea4f2abf8100ac0a3d644042040f6de7c4ab60b78f8a6865f4f609340
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tinder
+- touchwood
+- charcloth
+** Ukrainian glosses
+*** uk-s-2706740-001-001
+:PROPERTIES:
+:END:
+- text :: трут
+** Learner notes
+*** note-s-2706740-001-001
+:PROPERTIES:
+:END:
+- UK :: Суха речовина, що ловить іскру від кресала; у значенні «кратер» ті самі знаки читають かこう.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2706740-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 火口に火を移す。
+- READING :: ほくちにひをうつす。
+- UK :: Іскру ловлять на трут.
+- FOCUS :: 火口
+*** ex-2706740-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 火口が湿って火がつかない。
+- READING :: ほくちがしめってひがつかない。
+- UK :: Трут відвогк і не займається.
+- FOCUS :: 火口
+*** ex-2706740-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 石を打って出た火花を火口で受け、そっと息を吹きかけて炎にした。
+- READING :: いしをうってでたひばなをほくちでうけ、そっといきをふきかけてほのおにした。
+- UK :: Він упіймав викресану іскру на трут і, легенько дмухаючи, роздув полум'я.
+- FOCUS :: 火口
+
+* Sense s-2706740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9d8e8d1d2afd629a927fa92030a0ea2f5c3a265ce78aae09ff37077ad48852b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2706740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zunder
+** Ukrainian glosses
+
+* Sense s-2706740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d339d11e06a156fced7ccaccbe3fbfdc7d314299f98ade4c384baeae04f294d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2706740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: трут
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2706740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2706740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ほくち
+** Accent accent-rd-2706740-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2706740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ほくち

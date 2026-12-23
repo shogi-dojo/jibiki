@@ -88,6 +88,7 @@ module Exporters
                 position: idx + 1,
                 source_sense_index: sense.source_sense_index,
                 learner_priority: sense.learner_priority,
+                superseded_by: sense.superseded_by,
                 applies_to_written: JSON.generate(sense.applies_to_written),
                 applies_to_readings: JSON.generate(sense.applies_to_readings),
                 parts_of_speech: JSON.generate(sense.parts_of_speech),

@@ -133,7 +133,7 @@ module OrgEntry
       'Idioms and proverbs', 'Examples'
     ].freeze
 
-    attr_reader :id, :source_sense_index, :source_fingerprint, :learner_priority,
+    attr_reader :id, :source_sense_index, :source_fingerprint, :learner_priority, :superseded_by,
                 :applies_to_written, :applies_to_readings,
                 :parts_of_speech, :miscellaneous, :fields, :dialects, :sense_information,
                 :cross_references, :antonyms, :language_sources,
@@ -151,6 +151,7 @@ module OrgEntry
       @source_sense_index = node.properties['SOURCE_SENSE_INDEX'].to_i
       @source_fingerprint = node.properties['SOURCE_FINGERPRINT']
       @learner_priority = node.properties['LEARNER_PRIORITY']
+      @superseded_by = node.properties['SUPERSEDED_BY']
 
       # Applies to forms
       app_node = node.find_child('Applies to forms')

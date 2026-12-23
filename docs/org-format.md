@@ -271,6 +271,13 @@ optional; when present its only value is `primary`, marking the sense(s) a
 learner is most likely to need for a common word (see §10 for the example
 requirement this triggers). Absence means "not marked," not "not primary."
 
+`SUPERSEDED_BY` is optional and marks an outdated name: a country, city,
+occupation or illness that Japanese now officially or normally calls something
+else. Its value is the current name as usually written (`:SUPERSEDED_BY: キーウ`
+on キエフ, `看護師` on 看護婦). Leave it off a name whose referent is gone (ソ連) and
+off words that are merely old; JMdict's `dated`, `hist` and `arch` tags cover
+those.
+
 Required sense subsections, in order:
 
 ```org
@@ -570,8 +577,8 @@ Rules:
   `intermediate` example — so a learner sees a minimal case, a typical case,
   and a context-rich case. This is a structural validation requirement (§18),
   not just editorial guidance. A `core` entry (§19.1) needs only one example on
-  that sense. Examples on a sense without `LEARNER_PRIORITY`
-  remain optional at every quality profile.
+  that sense, and a short entry (§19.1) marks no such sense. Examples on a
+  sense without `LEARNER_PRIORITY` remain optional at every quality profile.
 - Corpus examples require the corpus sentence ID, URL when available, exact
   licence, and attribution. Audio licensing is tracked separately.
 - Do not assume a sentence licence also covers attached audio.
@@ -628,7 +635,8 @@ A row joins an entry reading on written form plus reading; a kana-only row
 joins on the reading alone, and is skipped when homophones leave more than one
 kana entry. An accent imported before such a homophone was added stays when the
 reading is spelled exactly like the row and the entry is normally written in
-kana. A `NO_KANJI` respelling (ヘン beside へん in 変) takes the accents of the
+kana; a word without written forms keeps it in both scripts (がりがり beside
+ガリガリ). A `NO_KANJI` respelling (ヘン beside へん in 変) takes the accents of the
 reading it respells. A drop list such as `2,0` becomes one record per distinct drop,
 numbered `-001`, `-002`, … in source order; part-of-speech prefixes such as
 `(名)` are dropped because the schema has no field for them. The importer owns
@@ -879,6 +887,11 @@ A strict validator must reject:
 - a Cyrillic letter touching kana or kanji on any line (`舌なмずり`, `про投球`):
   a mistyped letter or a missing space;
 - kanji in `- READING ::` fields (which must be kana-only furigana);
+- a space in a `READING` whose `JA` sentence has none;
+- a `SUPERSEDED_BY` value that is not one Japanese name or is a form of the
+  entry itself;
+- an example without `JA`, `READING` or `UK`;
+- a learner note or example outside its own section (§8);
 - an empty `- text ::` list item in a Ukrainian gloss block;
 - a `ROMAJI` header that does not match the computed transliteration of `PRIMARY_READING`;
 - an unrecognised `JMDICT_SOURCE_SHA256` archive hash;
@@ -887,7 +900,8 @@ A strict validator must reject:
   `intermediate` (or `neutral`-plus-`intermediate`) `LEVEL` (§10). This rule
   replaces the informal "three examples per common word" guidance with a
   structural gate; senses without `LEARNER_PRIORITY` are not held to it. In a
-  `core` entry (§19.1) that sense needs only one example, of any `LEVEL`.
+  `core` entry (§19.1) that sense needs only one example, of any `LEVEL`;
+- a `core` entry with no primary sense that is not a narrow term (§19.1).
 
 Validation should compare learner-content coverage with the declared profile.
 It must not warn that Core lacks examples or that Learner lacks audio. Content
@@ -914,6 +928,12 @@ The minimum useful dictionary entry:
   sense;
 - explicit qualifiers where otherwise identical Ukrainian glosses would be
   misleading.
+
+A **short entry** is a core entry with no `:LEARNER_PRIORITY: primary` sense and
+so no example. Only a narrow term may be one: a word without a JMdict priority
+tag whose every English sense has a field tag other than `food`, is rare or archaic, or is a name
+(`lib/narrow_term.rb`). Any other core entry without a primary sense fails
+validation.
 
 Core does not require notes, collocations, pitch accent, or audio. A sense
 marked `:LEARNER_PRIORITY: primary` needs one example of any `LEVEL`; other
