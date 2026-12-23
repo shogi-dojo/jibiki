@@ -1,0 +1,85 @@
+#+TITLE: フルパス
+#+JMDICT_ID: 1112220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フルパス
+#+ROMAJI: furupasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1112220-001
+:PROPERTIES:
+:TEXT: フルパス
+:NO_KANJI: false
+:END:
+** Reading rd-1112220-002
+:PROPERTIES:
+:TEXT: フル・パス
+:NO_KANJI: false
+:END:
+
+* Sense s-1112220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4bb9fee4c358d1628d490cf83db32ee56644839fb9d0ac7cb746f9671f24f0d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- full path
+** Ukrainian glosses
+*** uk-s-1112220-001-001
+:PROPERTIES:
+:END:
+- text :: повний шлях (до файлу)
+** Learner notes
+*** note-s-1112220-001-001
+:PROPERTIES:
+:END:
+- UK :: Шлях від кореневої теки, на противагу відносному.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1112220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 設定ファイルの場所をフルパスで書いた。
+- READING :: せっていふぁいるのばしょをふるぱすでかいた。
+- UK :: Я вказав розташування файлу налаштувань повним шляхом.
+- FOCUS :: フルパス
+
+* Sense s-1112220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 50b7b3c78ab8072175254baa5658fce08f2594c751fe9b5f9a90ffa0163541b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vollständiger Pfad
+*** en-s-1112220-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vollständiger Dateipfad (im Gegensatz zu relativem Dateipfad)
+** Ukrainian glosses
