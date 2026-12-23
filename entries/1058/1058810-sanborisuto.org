@@ -1,0 +1,117 @@
+#+TITLE: サンボリスト
+#+JMDICT_ID: 1058810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サンボリスト
+#+ROMAJI: sanborisuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1058810-001
+:PROPERTIES:
+:TEXT: サンボリスト
+:NO_KANJI: false
+:END:
+
+* Sense s-1058810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 586a6a90e2e9e83ba62523c4f77dc3661d6e692c6d93136f22749231aae00120
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1058810-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: symboliste
+** English glosses
+- symbolist
+** Ukrainian glosses
+*** uk-s-1058810-001-001
+:PROPERTIES:
+:END:
+- text :: символіст
+** Learner notes
+*** note-s-1058810-001-001
+:PROPERTIES:
+:END:
+- UK :: Поет чи художник, що належав до символізму кінця XIX століття.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1058810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その詩人はフランスのサンボリストの影響を受けた。
+- READING :: そのしじんはふらんすのさんぼりすとのえいきょうをうけた。
+- UK :: Той поет зазнав впливу французьких символістів.
+- FOCUS :: サンボリスト
+
+* Sense s-1058810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f90888abd1b7986b0ef4db8e664c3e2017cd2cd293bc62f960f2645d7eb34a56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1058810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Symbolist
+** Ukrainian glosses
+
+* Sense s-1058810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 083c749fcf18520959cf05072f37939a323d564f2de927ce8f0511e807c18414
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1058810-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: symbolist
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1058810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1058810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サンボリスト

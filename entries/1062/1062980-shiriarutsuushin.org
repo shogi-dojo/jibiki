@@ -1,0 +1,78 @@
+#+TITLE: シリアル通信
+#+JMDICT_ID: 1062980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シリアルつうしん
+#+ROMAJI: shiriarutsuushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1062980-001
+:PROPERTIES:
+:TEXT: シリアル通信
+:END:
+** Reading rd-1062980-001
+:PROPERTIES:
+:TEXT: シリアルつうしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1062980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f0215a16bf772f595493ab501c2cd1281e31da5623ce600ae6d4093bbc6919e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- serial communication
+** Ukrainian glosses
+*** uk-s-1062980-001-001
+:PROPERTIES:
+:END:
+- text :: послідовний зв'язок
+** Learner notes
+*** note-s-1062980-001-001
+:PROPERTIES:
+:END:
+- UK :: Передача даних біт за бітом одним каналом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1062980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この機械はシリアル通信でパソコンとつながる。
+- READING :: このきかいはしりあるつうしんでぱそこんとつながる。
+- UK :: Цей пристрій з'єднується з комп'ютером через послідовний порт.
+- FOCUS :: シリアル通信
+
+* Sense s-1062980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 730590d10d27a83170cd8fa2d2326d91f7c3485a008d574b1e806a27f2e760ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1062980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: serielle Datenübertragung
+** Ukrainian glosses

@@ -1,0 +1,125 @@
+#+TITLE: シロッコ
+#+JMDICT_ID: 1063340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シロッコ
+#+ROMAJI: shirokko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1063340-001
+:PROPERTIES:
+:TEXT: シロッコ
+:NO_KANJI: false
+:END:
+
+* Sense s-1063340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c829e053b2246e55953b1225b32b96d024a634f60f1a17f9e273ee5672c51131
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1063340-001-001
+:PROPERTIES:
+:LANG: ita
+:TYPE: full
+:WASEI: false
+:END:
+- text :: scirocco
+** English glosses
+- sirocco
+** Ukrainian glosses
+*** uk-s-1063340-001-001
+:PROPERTIES:
+:END:
+- text :: сироко
+** Learner notes
+*** note-s-1063340-001-001
+:PROPERTIES:
+:END:
+- UK :: Гарячий вологий вітер з Африки, що дме на південь Європи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1063340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地中海ではシロッコが吹くと暑くなる。
+- READING :: ちちゅうかいではしろっこがふくとあつくなる。
+- UK :: Коли на Середземномор'ї дме сироко, стає спекотно.
+- FOCUS :: シロッコ
+
+* Sense s-1063340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9ffa070eefe4f8846af8a2ee6ca630b5f2c7499698cebc0bd5b6c3078293549b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1063340-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sirocco
+** Ukrainian glosses
+
+* Sense s-1063340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 07e2ae01864e4639b910d846590c76b7234be0bf2c0ff9f3ff9a27c325dc7af1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1063340-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schirokko
+*** en-s-1063340-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Scirocco (warmer, oft stürmischer Mittelmeerwind)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1063340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1063340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: シロッコ
