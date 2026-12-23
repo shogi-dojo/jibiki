@@ -1,0 +1,62 @@
+#+TITLE: インテジャー
+#+JMDICT_ID: 1023390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インテジャー
+#+ROMAJI: intejaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1023390-001
+:PROPERTIES:
+:TEXT: インテジャー
+:NO_KANJI: false
+:END:
+** Reading rd-1023390-002
+:PROPERTIES:
+:TEXT: インテジャ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1023390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e8945fd8c9a93a2f0e87d004fb3a637e5deef86bf7cf29b1cd1a350db6700cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- integer
+** Ukrainian glosses
+*** uk-s-1023390-001-001
+:PROPERTIES:
+:END:
+- text :: ціле число
+** Learner notes
+*** note-s-1023390-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування про цілочисловий тип даних; у математиці кажуть 整数.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1023390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この変数にはインテジャーしか入らない。
+- READING :: このへんすうにはいんてじゃーしかはいらない。
+- UK :: У цю змінну можна записати лише ціле число.
+- FOCUS :: インテジャー
+
