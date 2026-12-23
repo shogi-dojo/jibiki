@@ -113,7 +113,7 @@ module JB
           when '--date' then opts[:date] = value
           when '--set-size' then opts[:set_size] = positive(flag, value)
           when '--batch-size' then opts[:batch_size] = positive(flag, value)
-          when '--examples-per-word' then opts[:examples] = value.split(',').map { |n| positive(flag, n) }
+          when '--examples-per-word' then opts[:examples] = value.split(',').map { |n| n == '0' ? 0 : positive(flag, n) }
           when '--progress' then opts[:progress] = value
           when '--progress-template' then opts[:template] = File.read(value, encoding: 'UTF-8')
           when '--state' then opts[:state] = value
@@ -202,9 +202,9 @@ module JB
 
       # One example makes a core entry, three a learner entry.
       def profiles(counts)
-        return 'learner-profile' unless counts.include?(1)
+        return 'learner-profile' if counts.all?(3)
 
-        counts.all?(1) ? 'core-profile' : 'learner- and core-profile'
+        counts.none?(3) ? 'core-profile' : 'learner- and core-profile'
       end
 
       # Replaces the section with this heading (and everything after it, since

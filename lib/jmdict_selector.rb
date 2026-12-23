@@ -4,6 +4,7 @@ require 'json'
 require 'set'
 require_relative 'bccwj_batch'
 require_relative 'entry_validator'
+require_relative 'narrow_term'
 
 module BccwjBatch
   # The second selection source, for when the BCCWJ pool runs dry: every JMdict
@@ -31,29 +32,27 @@ module BccwjBatch
   # JMdict rank is where the next cycle resumes. A new JMdict release can shift
   # ranks: rerun once from --min-rank 1 then (added entries are skipped).
   #
-  # With jmdict (the archive) given, it selects something else: every entry with
-  # a priority tag that entries/ still lacks, commonest first, whatever kind of
-  # word it is. That is what this order and the BCCWJ selector skip (十二,
-  # Ｔシャツ, 十四日, ベートーヴェン), so a cycle can close those gaps before rarer
-  # words. It reads the archive because the cache leaves out Latin-letter words.
-  # Its rows have their own source name and ranks (1..n within the selection).
+  # That is the :priority pool; of tier 5 it takes only words with a Warodai
+  # card and those NarrowTerm does not count (お結び has only the tag food). Two
+  # more pools have their own source name and number their own rows (1..n in the
+  # selection):
+  #   :common   every entry with a priority tag that entries/ still lacks,
+  #             commonest first, whatever kind of word it is. It closes the gaps
+  #             this order and the BCCWJ selector leave (十二, Ｔシャツ, 十四日,
+  #             ベートーヴェン). It reads jmdict, the archive, because the cache
+  #             leaves out Latin-letter words.
+  #   :narrow   NarrowTerm words, for short entries: the rest of tier 5, then the
+  #             names (6) and archaic-only words (7) the priority pool skips.
   class JmdictSelector
-    SOURCE_NAME = 'JMdict Priority'
-    COMMON_SOURCE_NAME = 'JMdict Common'
+    SOURCE_NAMES = { priority: 'JMdict Priority', common: 'JMdict Common', narrow: 'JMdict Narrow' }.freeze
     HIGH_PRIORITY = %w[news1 ichi1 spec1 spec2 gai1].freeze
     LOW_PRIORITY = %w[news2 ichi2 gai2].freeze
-    # JMnedict-style name types as JMdict tags them (not fem/male: in JMdict
-    # proper those mark female and male language, not names).
-    NAME_MISC = %w[person place surname given company organization work product station group
-                   char creat dei doc ev fict leg myth obj oth relig serv ship unclass].freeze
-    NAME_POS = %w[n-pr].freeze
-    ARCHAIC_MISC = %w[arch obs].freeze
     # Numerals and marks ("forty", "kanji repetition mark") are compositional
     # or not words at all; BccwjBatch::Selector skips 数詞 the same way.
     SKIP_HEAD_POS = %w[num unc].freeze
     DIGITS = /[0-9０-９]/
-    RARE_MISC = %w[rare].freeze
-    TIERS = { 1 => 'priority', 2 => 'priority2', 3 => 'warodai', 4 => 'other', 5 => 'marginal' }.freeze
+    TIERS = { 1 => 'priority', 2 => 'priority2', 3 => 'warodai', 4 => 'other', 5 => 'marginal',
+              6 => 'name', 7 => 'archaic' }.freeze
     NO_BAND = 99
 
     Ranked = Struct.new(:rank, :id, :tier, :written, :reading, keyword_init: true)
@@ -64,11 +63,11 @@ module BccwjBatch
       return nil if senses.empty?
       return nil if Array(senses.first['parts_of_speech']).intersect?(SKIP_HEAD_POS)
       return nil if senses.all? { |s| name_sense?(s) }
-      return nil if senses.all? { |s| (misc(s) & ARCHAIC_MISC).any? }
+      return nil if senses.all? { |s| NarrowTerm.archaic?(misc(s)) }
 
       common = common_tier(entry)
       return common if common
-      return 5 if senses.all? { |s| Array(s['fields']).any? || (misc(s) & RARE_MISC).any? }
+      return 5 if senses.all? { |s| Array(s['fields']).any? || NarrowTerm.rare?(misc(s)) }
 
       has_warodai ? 3 : 4
     end
@@ -79,6 +78,16 @@ module BccwjBatch
       return 1 if tags.intersect?(HIGH_PRIORITY)
 
       2 if tags.intersect?(LOW_PRIORITY)
+    end
+
+    # 5, 6 or 7 for a narrow term, else nil.
+    def self.narrow_tier(entry)
+      senses = english_senses(entry)
+      return nil if senses.empty? || common_tier(entry)
+      return nil unless senses.all? { |s| NarrowTerm.sense?(pos(s), misc(s), Array(s['fields'])) }
+      return 6 if senses.all? { |s| name_sense?(s) }
+
+      senses.all? { |s| NarrowTerm.archaic?(misc(s)) } ? 7 : 5
     end
 
     # Sort key within the whole order: tier, then nfXX band (lower is
@@ -96,9 +105,9 @@ module BccwjBatch
 
     def self.misc(sense) = Array(sense['miscellaneous'])
 
-    def self.name_sense?(sense)
-      Array(sense['parts_of_speech']).intersect?(NAME_POS) || misc(sense).intersect?(NAME_MISC)
-    end
+    def self.pos(sense) = Array(sense['parts_of_speech'])
+
+    def self.name_sense?(sense) = NarrowTerm.name?(pos(sense), misc(sense))
 
     def self.priority_tags(entry)
       forms = Array(entry['written_forms'] || entry['kanji']) + Array(entry['readings'])
@@ -106,7 +115,8 @@ module BccwjBatch
     end
 
     def initialize(jmdict_db:, warodai_db:, entries_dir: 'entries', min_rank: 1, limit: 500, excluded_words: [],
-                   jmdict: nil)
+                   pool: :priority, jmdict: nil)
+      @source_name = SOURCE_NAMES.fetch(pool)
       @jmdict_db = jmdict_db
       @warodai_db = warodai_db
       @entries_dir = entries_dir
@@ -114,10 +124,11 @@ module BccwjBatch
       @limit = limit.to_i
       @excluded_words = excluded_words.to_set
       @jmdict = jmdict
+      @pool = pool
     end
 
     # Every eligible entry in order, as Ranked rows (rank 1 first).
-    def ranked = @ranked ||= @jmdict ? rank_common : rank_all
+    def ranked = @ranked ||= { priority: -> { rank_all }, common: -> { rank_common }, narrow: -> { rank_narrow } }.fetch(@pool).call
 
     def select(source_url:, source_sha256:)
       seen_words = Set.new
@@ -125,6 +136,7 @@ module BccwjBatch
       ranked.each do |row|
         break if candidates.size >= @limit
         next if row.rank < @min_rank || existing_ids.include?(row.id)
+        next if @pool == :priority && row.tier == 5 && !everyday?(row)
         next if @excluded_words.include?(row.written)
         next unless seen_words.add?([row.written, row.reading])
 
@@ -167,6 +179,20 @@ module BccwjBatch
       number(keyed)
     end
 
+    def rank_narrow
+      keyed = []
+      @jmdict_db.execute('SELECT id, written, reading, entry_json FROM entries') do |id, written, reading, json|
+        next if existing_ids.include?(id) || !BccwjBatch.clean_lemma?(written, reading)
+
+        entry = JSON.parse(json)
+        tier = self.class.narrow_tier(entry)
+        next if tier == 5 && warodai?(written, reading, entry)
+
+        keyed << [self.class.sort_key(tier, entry, id), id, tier, written, reading] if tier
+      end
+      number(keyed)
+    end
+
     def number(keyed)
       keyed.sort_by(&:first).each_with_index.map do |(_, id, tier, written, reading), idx|
         Ranked.new(rank: idx + 1, id:, tier:, written:, reading:)
@@ -185,8 +211,8 @@ module BccwjBatch
       entry = @common&.fetch(row.id) ||
               JSON.parse(@jmdict_db.get_first_value('SELECT entry_json FROM entries WHERE id = ?', [row.id]))
       {
-        'level' => source_name,
-        'source_name' => source_name,
+        'level' => @source_name,
+        'source_name' => @source_name,
         'source_order' => row.rank,
         'written' => row.written,
         'raw_written' => row.written,
@@ -203,7 +229,11 @@ module BccwjBatch
       }
     end
 
-    def source_name = @jmdict ? COMMON_SOURCE_NAME : SOURCE_NAME
+    def everyday?(row)
+      json = @jmdict_db.get_first_value('SELECT entry_json FROM entries WHERE id = ?', [row.id])
+      entry = JSON.parse(json)
+      self.class.narrow_tier(entry).nil? || warodai?(row.written, row.reading, entry)
+    end
 
     def warodai?(written, reading, entry)
       forms = ([written] + Array(entry['written_forms']).map { |k| k['text'] }).compact.uniq

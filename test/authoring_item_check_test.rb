@@ -85,6 +85,23 @@ class AuthoringItemCheckTest < Minitest::Test
     assert_includes text, ":LEVEL: neutral\n"
   end
 
+  def test_no_example_renderer_writes_a_short_entry_for_a_narrow_term_only
+    renderer = BccwjBatch::Renderer.new(sources: [@row], sha256: EntryValidator::KNOWN_JMDICT_SHA256S.first,
+                                        created_at: '2026-12-23', examples: 0)
+    data = good_data.merge('examples' => [])
+    data['senses'] = data['senses'].map { |gloss, _note| [gloss, ''] }
+    everyday = Authoring::ItemCheck.run(renderer, { '1' => [@row, data] })
+    assert(everyday.fetch('1').any? { |m| m.include?('only narrow terms') }, everyday.inspect)
+
+    row = Marshal.load(Marshal.dump(@row))
+    row['entry']['senses'].each { |s| s['fields'] = ['comp'] }
+    (row['entry']['written_forms'] + row['entry']['readings']).each { |f| f['priorities'] = [] }
+    assert_equal({}, Authoring::ItemCheck.run(renderer, { '1' => [row, data] }))
+    text = renderer.render_text(row:, data:)
+    assert_includes text, "#+QUALITY_PROFILE: core\n"
+    refute_match(/LEARNER_PRIORITY|Learner notes|Examples/, text)
+  end
+
   def test_three_example_renderer_still_writes_a_learner_entry
     assert_includes @renderer.render_text(row: @row, data: good_data), "#+QUALITY_PROFILE: learner\n"
     assert_raises(ArgumentError) { BccwjBatch::Renderer.new(sources: [@row], examples: 2) }

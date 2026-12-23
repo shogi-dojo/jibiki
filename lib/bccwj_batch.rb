@@ -270,11 +270,12 @@ module BccwjBatch
     attr_reader :examples
 
     # examples: example sentences on the primary sense. Three make a graded
-    # learner entry; one makes a core entry (docs/org-format.md §19.1).
+    # learner entry; one makes a core entry; none makes a short one, a core
+    # entry without a primary sense (docs/org-format.md §19.1).
     # author_id: who writes the payload, for DEFAULT_AUTHOR_ID.
     def initialize(sources:, sha256: nil, jmdict_path: DEFAULT_JMDICT_PATH,
                    created_at: Date.today.iso8601, batch_size: 10, examples: 3, author_id: DEFAULT_AUTHOR_ID)
-      raise ArgumentError, "examples must be 1 or 3, got #{examples}" unless [1, 3].include?(examples)
+      raise ArgumentError, "examples must be 0, 1 or 3, got #{examples}" unless [0, 1, 3].include?(examples)
 
       @sources = sources
       @examples = examples
@@ -328,7 +329,7 @@ module BccwjBatch
         romaji: row.fetch('romaji'),
         sha256: resolved_sha256,
         created_at: @created_at,
-        quality_profile: @examples == 1 ? 'core' : 'learner',
+        quality_profile: @examples == 3 ? 'learner' : 'core',
         author_id: @author_id
       )
 
@@ -352,7 +353,7 @@ module BccwjBatch
 
         sid = block[/^\* Sense (\S+)/, 1]
         gloss, note = data['senses'].fetch(eng_idx)
-        is_primary = (eng_idx == primary_idx)
+        is_primary = @examples.positive? && eng_idx == primary_idx
         eng_idx += 1
 
         block = block.sub(":LEARNER_PRIORITY: primary\n", '')
@@ -372,15 +373,12 @@ module BccwjBatch
         "*** uk-#{sid}-001",
         ':PROPERTIES:',
         ':END:',
-        "- text :: #{gloss}",
-        '** Learner notes',
-        "*** note-#{sid}-001",
-        ':PROPERTIES:',
-        ':END:',
-        "- UK :: #{note}",
-        '- LEVEL :: advanced',
-        '- REGISTER :: neutral'
+        "- text :: #{gloss}"
       ]
+      unless note.to_s.empty?
+        lines.push('** Learner notes', "*** note-#{sid}-001", ':PROPERTIES:', ':END:', "- UK :: #{note}",
+                   '- LEVEL :: advanced', '- REGISTER :: neutral')
+      end
 
       if is_primary
         examples = data['examples'] || []

@@ -577,8 +577,8 @@ Rules:
   `intermediate` example — so a learner sees a minimal case, a typical case,
   and a context-rich case. This is a structural validation requirement (§18),
   not just editorial guidance. A `core` entry (§19.1) needs only one example on
-  that sense. Examples on a sense without `LEARNER_PRIORITY`
-  remain optional at every quality profile.
+  that sense, and a short entry (§19.1) marks no such sense. Examples on a
+  sense without `LEARNER_PRIORITY` remain optional at every quality profile.
 - Corpus examples require the corpus sentence ID, URL when available, exact
   licence, and attribution. Audio licensing is tracked separately.
 - Do not assume a sentence licence also covers attached audio.
@@ -900,7 +900,8 @@ A strict validator must reject:
   `intermediate` (or `neutral`-plus-`intermediate`) `LEVEL` (§10). This rule
   replaces the informal "three examples per common word" guidance with a
   structural gate; senses without `LEARNER_PRIORITY` are not held to it. In a
-  `core` entry (§19.1) that sense needs only one example, of any `LEVEL`.
+  `core` entry (§19.1) that sense needs only one example, of any `LEVEL`;
+- a `core` entry with no primary sense that is not a narrow term (§19.1).
 
 Validation should compare learner-content coverage with the declared profile.
 It must not warn that Core lacks examples or that Learner lacks audio. Content
@@ -927,6 +928,12 @@ The minimum useful dictionary entry:
   sense;
 - explicit qualifiers where otherwise identical Ukrainian glosses would be
   misleading.
+
+A **short entry** is a core entry with no `:LEARNER_PRIORITY: primary` sense and
+so no example. Only a narrow term may be one: a word without a JMdict priority
+tag whose every English sense has a field tag other than `food`, is rare or archaic, or is a name
+(`lib/narrow_term.rb`). Any other core entry without a primary sense fails
+validation.
 
 Core does not require notes, collocations, pitch accent, or audio. A sense
 marked `:LEARNER_PRIORITY: primary` needs one example of any `LEVEL`; other

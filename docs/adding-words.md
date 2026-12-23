@@ -34,10 +34,10 @@ The goal is all of JMdict, commonest words first. Work in this order:
 2. **Everything else by priority**, with `--source jmdict --next 500`; the
    BCCWJ pool is spent. Full entries, with one example each past 70,000
    entries.
-3. **Narrow terms and names last**: tier 5 (`JMdict marginal`) and the words
-   the selectors skip. The plan is short entries without an example. The
-   validator does not allow those yet, so do not start on them: that needs
-   its own PR first.
+3. **Narrow terms and names last**, with `--source narrow --next 500`: field
+   terms, rare and archaic words, names. They become short entries: a gloss for
+   every sense, a note only where the gloss would puzzle, no example
+   (`docs/org-format.md` §19.1). Start when step 2 selects nothing.
 
 Wrong entries for common words cost readers more than missing rare ones. If you
 find one while working, fix it in the same PR.
@@ -89,13 +89,18 @@ find one while working, fix it in the same PR.
 
 ## Choosing the source
 
-There are three selection sources. All write the same rows to
+There are four selection sources. All write the same rows to
 `tmp/<tag>/sources.json`, so the rest of the cycle is the same.
 
 - **`common`** (`--source common`, `scripts/select_jmdict.rb --common`): every
   word with a JMdict priority tag that has no entry, commonest first. It reads
-  the JMdict archive itself, because the other two skip numerals and names and
+  the JMdict archive itself, because the others skip numerals and names and
   the SQLite cache leaves out words in Latin letters. Usually a short cycle.
+- **`narrow`** (`--source narrow`, `scripts/select_jmdict.rb --narrow`): words
+  without a priority tag whose every sense is specialised (a field tag such as
+  comp or med, but not food), rare, archaic or a name; specialised words first,
+  then names, then archaic ones. Words with a Warodai card stay in `jmdict` and
+  get an example. It leaves out what the SQLite cache does.
 - **`bccwj`** (the default, `scripts/select_bccwj.rb`): BCCWJ frequency-list
   words, most frequent first, that have a JMdict entry and at least one
   Warodai card. Spent.
@@ -106,8 +111,7 @@ There are three selection sources. All write the same rows to
   2. words with only news2, ichi2 or gai2;
   3. words with a Warodai card;
   4. the rest;
-  5. words whose every sense is specialised (a field tag such as comp or med)
-     or rare.
+  5. specialised words with a Warodai card, and food.
 
   Ties go by JMdict id (the low ids are the original EDICT core). Names,
   archaic-only words (every sense arch or obs), numerals, marks and lemmas
