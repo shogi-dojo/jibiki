@@ -1,0 +1,133 @@
+#+TITLE: ４時
+#+JMDICT_ID: 1307230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よじ
+#+ROMAJI: yoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1307230-001
+:PROPERTIES:
+:TEXT: ４時
+:END:
+*** Priorities
+- spec1
+** Written form wf-1307230-002
+:PROPERTIES:
+:TEXT: 四時
+:END:
+*** Priorities
+- spec1
+** Reading rd-1307230-001
+:PROPERTIES:
+:TEXT: よじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- spec1
+
+* Sense s-1307230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aadc12c6053fb03c01b241ad15e8f9093fa15657540b1b20d85697ab40103900
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- four o'clock
+** Ukrainian glosses
+*** uk-s-1307230-001-001
+:PROPERTIES:
+:END:
+- text :: четверта година
+** Learner notes
+*** note-s-1307230-001-001
+:PROPERTIES:
+:END:
+- UK :: Читання особливе: よじ, а не よんじ чи しじ. Так само よ- буде в 四時間 і 四年.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1307230-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 今、四時です。
+- READING :: いま、よじです。
+- UK :: Зараз четверта година.
+- FOCUS :: 四時
+*** ex-1307230-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 授業は四時に終わります。
+- READING :: じゅぎょうはよじにおわります。
+- UK :: Заняття закінчується о четвертій.
+- FOCUS :: 四時
+*** ex-1307230-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 朝の四時に起きて、山の上から日の出を見た。
+- READING :: あさのよじにおきて、やまのうえからひのでをみた。
+- UK :: Я встав о четвертій ранку й дивився з гори, як сходить сонце.
+- FOCUS :: 四時
+
+* Sense s-1307230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c65fa824bbdf7b94b0a0b9aa761669b70f136f53c11061f0e3f1a802df80810b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1307230-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 4:00
+*** en-s-1307230-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: las cuatro en punto
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1307230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1307230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: よじ

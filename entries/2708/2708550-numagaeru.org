@@ -1,0 +1,143 @@
+#+TITLE: 沼蛙
+#+JMDICT_ID: 2708550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぬまがえる
+#+ROMAJI: numagaeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2708550-001
+:PROPERTIES:
+:TEXT: 沼蛙
+:END:
+** Reading rd-2708550-001
+:PROPERTIES:
+:TEXT: ぬまがえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2708550-002
+:PROPERTIES:
+:TEXT: ヌマガエル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2708550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5fa5a2e06fc337656a00a667e6395549818ad1ad41c2c9f157e83bb7273a52d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Asian grass frog (Fejervarya limnocharis)
+- Indian rice frog
+- cricket frog
+** Ukrainian glosses
+*** uk-s-2708550-001-001
+:PROPERTIES:
+:END:
+- text :: рисова жаба
+** Learner notes
+*** note-s-2708550-001-001
+:PROPERTIES:
+:END:
+- UK :: Маленька жабка рисових полів західної Японії; схожа на ツチガエル, але черевце біле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2708550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 田んぼでヌマガエルが鳴く。
+- READING :: たんぼでぬまがえるがなく。
+- UK :: На рисовому полі квакають жабки.
+- FOCUS :: ヌマガエル
+*** ex-2708550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヌマガエルのおなかは白い。
+- READING :: ぬまがえるのおなかはしろい。
+- UK :: Черевце в рисової жаби біле.
+- FOCUS :: ヌマガエル
+*** ex-2708550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 水の温度が高くても、ヌマガエルのオタマジャクシは元気に育つ。
+- READING :: みずのおんどがたかくても、ぬまがえるのおたまじゃくしはげんきにそだつ。
+- UK :: Навіть у дуже теплій воді пуголовки рисової жаби добре ростуть.
+- FOCUS :: ヌマガエル
+
+* Sense s-2708550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: deb832019381c710c84ad11f475512d3c0ffc32f49a505ea521f87f46f5813ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2708550-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (зоол.) болотная лягушечка, Rana limnocharis (Wiegmann.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2708550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2708550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ぬまがえる
+** Accent accent-rd-2708550-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2708550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヌマガエル

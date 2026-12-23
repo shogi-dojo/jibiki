@@ -66,6 +66,7 @@ Semantic divisions:
 - `position` (INTEGER) - 1-based order of the sense.
 - `source_sense_index` (INTEGER) - Index of the sense in the source JMdict entry.
 - `learner_priority` (TEXT) - `'primary'` or NULL.
+- `superseded_by` (TEXT) - The current Japanese name when this one is outdated (`キーウ` for キエフ), or NULL.
 - `applies_to_written` (TEXT) - JSON array of wf IDs or `['*']`.
 - `applies_to_readings` (TEXT) - JSON array of reading strings/IDs or `['*']`.
 - `parts_of_speech` (TEXT) - JSON array of POS codes.

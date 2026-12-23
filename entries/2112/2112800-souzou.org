@@ -1,0 +1,147 @@
+#+TITLE: 送像
+#+JMDICT_ID: 2112800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうぞう
+#+ROMAJI: souzou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2112800-001
+:PROPERTIES:
+:TEXT: 送像
+:END:
+** Reading rd-2112800-001
+:PROPERTIES:
+:TEXT: そうぞう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2112800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8a23bcaac73b74b5b0f55366387dec2702cf728767cfb7353eee24dbf25dd7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+*** Cross-references
+- 受像
+** English glosses
+- transmission (of a television picture)
+- sending
+** Ukrainian glosses
+*** uk-s-2112800-001-001
+:PROPERTIES:
+:END:
+- text :: передавання зображення; телетрансляція сигналу зображення
+** Learner notes
+*** note-s-2112800-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін у телебаченні та зв'язку на позначення передачі відеосигналу від камери чи студії. Антонім — 受像 («приймання зображення»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2112800-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 現場から映像を送像する。
+- READING :: げんばからえいぞうをそうぞうする。
+- UK :: Передавати відеозображення з місця події.
+- FOCUS :: 送像
+*** ex-2112800-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 悪天候の影響で、中継車からの送像が一時的に途切れてしまった。
+- READING :: あくてんこうのえいきょうで、ちゅうけいしゃからのそうぞうがいちじてきにとぎれてしまった。
+- UK :: Через негоду передавання зображення з пересувної телестанції тимчасово перервалося.
+- FOCUS :: 送像
+*** ex-2112800-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 新しい放送設備の導入により、遠隔地からでも高画質な画像を安定して送像できるようになった。
+- READING :: あたらしいほうそうせつびのどうにゅうにより、えんかくちからでもこうがしつながぞうをあんていしてそうぞうできるようになった。
+- UK :: Завдяки впровадженню нового мовного обладнання стало можливим стабільно передавати зображення високої якості навіть із віддалених місць.
+- FOCUS :: 送像
+
+* Sense s-2112800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e0bbc8710ea01321ccd29b9b83dd3a957aacd2797028e76030b54071ce530f55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2112800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bilder senden
+*** en-s-2112800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Senden (von Bildern)
+** Ukrainian glosses
+
+* Sense s-2112800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 44ee3ef3c7afa4a7948ce72879a6cc301a8bb249aaa713dee8fb587def962412
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2112800-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: передача изображения (напр. по телевидению)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2112800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2112800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: そうぞう

@@ -1,0 +1,160 @@
+#+TITLE: 転質
+#+JMDICT_ID: 2701320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんしち
+#+ROMAJI: tenshichi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2701320-001
+:PROPERTIES:
+:TEXT: 転質
+:END:
+** Reading rd-2701320-001
+:PROPERTIES:
+:TEXT: てんしち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2701320-002
+:PROPERTIES:
+:TEXT: てんじち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2701320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bfe3ce4d37ed17d9e770abcde4d9dbad3ecb82a0c8c4d0e059bbbde716d1edb8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- repledge (of collateral)
+- repledging
+- subpledge
+** Ukrainian glosses
+*** uk-s-2701320-001-001
+:PROPERTIES:
+:END:
+- text :: перезастава; повторна застава закладеного майна
+** Learner notes
+*** note-s-2701320-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний термін: кредитор сам віддає чужу заставу під свій борг. Дієслово — 転質する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2701320-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 時計を転質に入れた。
+- READING :: とけいをてんしちにいれた。
+- UK :: Годинник перезаставили.
+- FOCUS :: 転質
+*** ex-2701320-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 転質には持ち主の承諾が必要だ。
+- READING :: てんしちにはもちぬしのしょうだくがひつようだ。
+- UK :: Для перезастави потрібна згода власника.
+- FOCUS :: 転質
+*** ex-2701320-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 預かった品を勝手に転質したことが分かり、質屋は訴えられた。
+- READING :: あずかったしなをかってにてんしちしたことがわかり、しちやはうったえられた。
+- UK :: З'ясувалося, що лихвар самовільно перезаставив чужу річ, і на нього подали до суду.
+- FOCUS :: 転質
+
+* Sense s-2701320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4690f057b10422ebe1a9bd136227616c6515e46ddc0018540519973c86671949
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701320-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {jur.} herverpanding
+** Ukrainian glosses
+
+* Sense s-2701320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ddfa84f346c59b8838db209cf451b7dba068bac3fb1c29aec32080a3443a8385
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701320-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weiterverpfändung
+** Ukrainian glosses
+
+* Sense s-2701320-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7ad7041d71ab495bc75a576dc8f589dc445438211ae10e5e65b7e97d700f21a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701320-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～とする} (юр.) перезаложить
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2701320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2701320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: てんしち

@@ -17,7 +17,11 @@ require_relative '../lib/dictionary_sources/n3_queue'
 require_relative 'source_cli'
 require_relative 'validate_entry'
 
-def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, created_at:)
+# Who wrote the learner text: the provider name author_cycle.rb ran, or --author.
+DEFAULT_AUTHOR_ID = 'antigravity'
+
+def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, created_at:, quality_profile: 'learner',
+                 author_id: DEFAULT_AUTHOR_ID)
   title = jmdict_entry[:written_forms].first&.fetch(:text, nil) || primary_reading
 
   lines = []
@@ -27,10 +31,10 @@ def format_entry(ent_seq:, jmdict_entry:, primary_reading:, romaji:, sha256:, cr
   lines << "#+PRIMARY_READING: #{primary_reading}"
   lines << "#+ROMAJI: #{romaji}"
   lines << '#+ENTRY_STATUS: draft'
-  lines << '#+QUALITY_PROFILE: learner'
+  lines << "#+QUALITY_PROFILE: #{quality_profile}"
   lines << "#+JMDICT_SOURCE_SHA256: #{sha256}"
   lines << "#+CREATED_AT: #{created_at}"
-  lines << '#+DEFAULT_AUTHOR_ID: antigravity'
+  lines << "#+DEFAULT_AUTHOR_ID: #{author_id}"
   lines << '#+DEFAULT_LICENSE: CC-BY-SA-4.0'
   lines << '#+DEFAULT_SOURCE_TYPE: original'
   lines << '#+DEFAULT_STATUS: draft'
@@ -207,6 +211,7 @@ if __FILE__ == $PROGRAM_NAME
     cli.on('--entry-index NUMBER', Integer, '0-based index in queue-file to scaffold') { |value| options[:entry_index] = value }
     cli.on('--source-order NUMBER', Integer, 'Candidate queue source_order to scaffold') { |value| options[:source_order] = value }
     cli.on('--jmdict-id ENT_SEQ', 'JMdict ent_seq to scaffold directly') { |value| options[:ent_seq] = value }
+    cli.on('--author ID', "DEFAULT_AUTHOR_ID (default: #{DEFAULT_AUTHOR_ID})") { |value| options[:author] = value }
     cli.on('--romaji TEXT', 'Filename romaji (Modified Hepburn, lowercase)') { |value| options[:romaji] = value }
   end
   parser.parse!
@@ -322,7 +327,8 @@ if __FILE__ == $PROGRAM_NAME
     primary_reading:,
     romaji: options[:romaji],
     sha256: jmdict.archive_sha256,
-    created_at: Time.now.strftime('%Y-%m-%d')
+    created_at: Time.now.strftime('%Y-%m-%d'),
+    author_id: options[:author] || DEFAULT_AUTHOR_ID
   )
 
   FileUtils.mkdir_p(File.dirname(path))

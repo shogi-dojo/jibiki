@@ -1,0 +1,135 @@
+#+TITLE: 武蔵
+#+JMDICT_ID: 2785510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むさし
+#+ROMAJI: musashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2785510-001
+:PROPERTIES:
+:TEXT: 武蔵
+:END:
+** Reading rd-2785510-001
+:PROPERTIES:
+:TEXT: むさし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2785510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4b98807fd65ff153b0ba04844cbe0248c84e4b036af4a9447d050002e8278de1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- Musashi (former province located in parts of present-day Tokyo, Kanagawa and Saitama prefectures)
+** Ukrainian glosses
+*** uk-s-2785510-001-001
+:PROPERTIES:
+:END:
+- text :: Мусаші (історична провінція)
+** Learner notes
+*** note-s-2785510-001-001
+:PROPERTIES:
+:END:
+- UK :: Нинішні Токіо, Сайтама та північний схід Канаґави; звідси й назва рівнини 武蔵野.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2785510-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 江戸は武蔵にあった。
+- READING :: えどはむさしにあった。
+- UK :: Едо лежало в провінції Мусаші.
+- FOCUS :: 武蔵
+*** ex-2785510-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 武蔵の野には草が広がっていた。
+- READING :: むさしののにはくさがひろがっていた。
+- UK :: Рівнини Мусаші вкривали трави.
+- FOCUS :: 武蔵
+*** ex-2785510-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 当時の武蔵は、月が草から出て草に沈むと言われるほど広い野だった。
+- READING :: とうじのむさしは、つきがくさからでてくさにしずむといわれるほどひろいのだった。
+- UK :: Тодішня Мусаші була такою просторою, що, казали, місяць там сходить із трав і в трави сідає.
+- FOCUS :: 武蔵
+
+* Sense s-2785510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 12331afd0ce37b5c38ea3f8a4913afe9cf74c4a69a12324cb51d5cb015b967b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2785510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Musashi (ehem. Prov.; auf dem Gebiet der heutigen Präf. Saitama und der Stadt Tōkyō)
+** Ukrainian glosses
+
+* Sense s-2785510-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bd76c6d5ccacd10ac2d921c25ccbb3e3391cdd23112f99a1f99ccd8b7e96c511
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2785510-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ист. пров.) Мусаси (входит в преф. Токио, Канагава, Сайтама).)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2785510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2785510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: むさし

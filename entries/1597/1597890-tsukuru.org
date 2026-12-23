@@ -89,6 +89,7 @@
 :REVIEWED_AT:
 :END:
 - text :: будувати
+** Learner notes
 *** note-s-1597890-001-001
 :PROPERTIES:
 :END:
@@ -98,15 +99,8 @@
 ** Examples
 *** ex-1597890-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: ane ga kēki o tsukurimashita.
-:END:
-*** ex-s-1597890-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: 姉がケーキを作りました。
 - READING :: あねがけーきをつくりました。
@@ -116,15 +110,8 @@
 - FOCUS :: ケーキを作りました
 *** ex-1597890-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: kore wa kami de tsukutta hako desu.
-:END:
-*** ex-s-1597890-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: これは紙で作った箱です。
 - READING :: これはかみでつくったはこです。
@@ -134,15 +121,8 @@
 - FOCUS :: 紙で作った
 *** ex-1597890-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: jibun de yūshoku o tsukuru no ga suki desu.
-:END:
-*** ex-s-1597890-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 自分で夕食を作るのが好きです。
 - READING :: じぶんでゆうしょくをつくるのがすきです。
@@ -287,10 +267,20 @@
 ** Ukrainian glosses
 *** uk-s-1597890-007-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-18
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: створювати (вислів)
+*** uk-s-1597890-007-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: організовувати
+*** uk-s-1597890-007-003
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
 - text :: засновувати
 
@@ -440,13 +430,16 @@
 ** Ukrainian glosses
 *** uk-s-1597890-014-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-18
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: робити
-- qualifier :: гріх
+- text :: чинити (гріх)
+*** uk-s-1597890-014-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: наживати (борги)
 
 * Pronunciation
 ** Accent accent-rd-1597890-001-001

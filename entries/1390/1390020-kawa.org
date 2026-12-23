@@ -67,26 +67,24 @@
 ** Ukrainian glosses
 *** uk-s-1390020-001-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-17
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
 - text :: річка
 *** uk-s-1390020-001-002
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-17
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: потік
+- text :: ріка
 ** Russian reference
 - 7 :: река
+** Learner notes
 *** note-s-1390020-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Річка. У назвах річок зазвичай читається одзвінчено як 〜がわ (-gawa), наприклад: ナイル川 (nairu-gawa - річка Ніл).
+- UK :: У назвах річок зазвичай звучить がわ: 隅田川 (すみだがわ). Велику річку іноді пишуть 河.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -95,10 +93,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1390020-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: この川はきれいです。
 - READING :: このかわはきれいです。
 - UK :: Ця річка чиста.
@@ -106,12 +100,8 @@
 - FOCUS :: 川
 *** ex-1390020-001-002
 :PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1390020-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 川で泳ぎます。
 - READING :: かわでおよぎます。
@@ -122,10 +112,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1390020-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 大きな川を渡りました。
 - READING :: おおきなかわをわたりました。
@@ -149,22 +135,15 @@
 ** Ukrainian glosses
 *** uk-s-1390020-002-001
 :PROPERTIES:
-:TRANSLATOR_ID: antigravity
-:TRANSLATED_AT: 2026-07-17
-:REVIEWER_ID:
-:REVIEWED_AT:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: ріка
-- qualifier :: суфікс у назвах річок
+- text :: річка (у назвах)
 ** Examples
 *** ex-1390020-002-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1390020-002-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: アマゾン川。
 - READING :: あまぞんがわ。

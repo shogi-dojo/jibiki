@@ -85,6 +85,7 @@
 :REVIEWED_AT:
 :END:
 - text :: шия
+** Learner notes
 *** note-s-1592270-001-001
 :PROPERTIES:
 :END:
@@ -97,10 +98,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1592270-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: キリンは首が長い。
 - READING :: きりんはくびがながい。
 - UK :: У жирафа довга шия.
@@ -111,10 +108,6 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-*** ex-s-1592270-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:END:
 - JA :: 彼は寒そうに首をすくめた。
 - READING :: かれはさむそうにくびをすくめた。
 - UK :: Він щулився від холоду, втягнувши шию.
@@ -124,10 +117,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1592270-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 彼女は賛成の意を表して、静かに首を縦に振った。
 - READING :: かのじょはさんせいのいをあらわして、しずかにくびをたてにふった。
@@ -736,3 +725,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: くび
+** Accent accent-rd-1592270-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1592270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クビ

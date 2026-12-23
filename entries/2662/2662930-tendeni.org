@@ -1,0 +1,179 @@
+#+TITLE: てんでに
+#+JMDICT_ID: 2662930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんでに
+#+ROMAJI: tendeni
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2662930-001
+:PROPERTIES:
+:TEXT: てんでに
+:NO_KANJI: false
+:END:
+
+* Sense s-2662930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d55eb9f32b4d681099a16c8b3d879ace643b73ab487c61b03fe00e3266dda90c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+** English glosses
+- each
+- respectively
+- individually
+- separately
+** Ukrainian glosses
+*** uk-s-2662930-001-001
+:PROPERTIES:
+:END:
+- text :: кожен по-своєму; кожен окремо
+** Learner notes
+*** note-s-2662930-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне; підкреслює, що люди діють нарізно, без спільного ладу. Близьке до めいめいに та 各自.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2662930-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: みんなてんでに歌い出した。
+- READING :: みんなてんでにうたいだした。
+- UK :: Усі заспівали, хто що хотів.
+- FOCUS :: てんでに
+*** ex-2662930-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子供たちはてんでに好きなお菓子を選んだ。
+- READING :: こどもたちはてんでにすきなおかしをえらんだ。
+- UK :: Діти вибрали кожне свої улюблені солодощі.
+- FOCUS :: てんでに
+*** ex-2662930-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 会議では皆がてんでに意見を言うので、話がまとまらなかった。
+- READING :: かいぎではみながてんでにいけんをいうので、はなしがまとまらなかった。
+- UK :: На нараді кожен правив своє, тож ні до чого не домовилися.
+- FOCUS :: てんでに
+
+* Sense s-2662930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d3ee63c8b27aa86af2392c1a6ec0b0c410fcf39b547a6003fb8c690476b43e75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2662930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jeder
+*** en-s-2662930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jeder einzelne
+*** en-s-2662930-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: individuell
+** Ukrainian glosses
+
+* Sense s-2662930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b947d9ee4450400370e3e80bf8afba0930a6400c28676de5cece3272497bbc6e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2662930-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (прост.)
+*** en-s-2662930-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) каждый
+*** en-s-2662930-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) отдельно, каждый в отдельности
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2662930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2662930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: てんでに
+** Accent accent-rd-2662930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2662930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: てんでに

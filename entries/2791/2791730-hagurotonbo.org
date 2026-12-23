@@ -1,0 +1,171 @@
+#+TITLE: 羽黒蜻蛉
+#+JMDICT_ID: 2791730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はぐろとんぼ
+#+ROMAJI: hagurotonbo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2791730-001
+:PROPERTIES:
+:TEXT: 羽黒蜻蛉
+:END:
+** Written form wf-2791730-002
+:PROPERTIES:
+:TEXT: 鉄漿蜻蛉
+:END:
+** Reading rd-2791730-001
+:PROPERTIES:
+:TEXT: はぐろとんぼ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2791730-002
+:PROPERTIES:
+:TEXT: ハグロトンボ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2791730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2df0603f9ab336ca5552a3405967504e99aa243e1a3fcb7460d42de7fc15786b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Calopteryx atrata (species of damselfly)
+** Ukrainian glosses
+*** uk-s-2791730-001-001
+:PROPERTIES:
+:END:
+- text :: чорнокрила красуня (бабка)
+** Learner notes
+*** note-s-2791730-001-001
+:PROPERTIES:
+:END:
+- UK :: Тонка бабка з чорними крилами; літає повільно, мов метелик, біля спокійних струмків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2791730-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ハグロトンボの羽は黒い。
+- READING :: はぐろとんぼのはねはくろい。
+- UK :: Крила в цієї бабки чорні.
+- FOCUS :: ハグロトンボ
+*** ex-2791730-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小川にハグロトンボがいた。
+- READING :: おがわにはぐろとんぼがいた。
+- UK :: Біля струмка була чорнокрила бабка.
+- FOCUS :: ハグロトンボ
+*** ex-2791730-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 木陰の流れの上を、ハグロトンボがひらひらと飛んでいった。
+- READING :: こかげのながれのうえを、はぐろとんぼがひらひらととんでいった。
+- UK :: Над затіненим струмком пурхнула чорнокрила бабка.
+- FOCUS :: ハグロトンボ
+
+* Sense s-2791730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2c33736ae6f08322ae0bff1cda487d2408886efe3b7adf60e56b0c43f11cbba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2791730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haguro-Libelle
+*** en-s-2791730-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Calopteryx atrata
+** Ukrainian glosses
+
+* Sense s-2791730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f4ad634f104bb4316074ffba43ee139605329c8d29b51369b7889638c4d6f047
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2791730-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: лютка, Calopteryx atrata (стрекоза)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2791730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2791730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: はぐろとんぼ
+** Accent accent-rd-2791730-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2791730-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ハグロトンボ

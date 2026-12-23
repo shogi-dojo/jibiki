@@ -73,7 +73,7 @@
 *** note-s-2261490-001-001
 :PROPERTIES:
 :END:
-- UK :: Зазвичай ~おじさん~. ~伯父さん~ — старший за одного з батьків, ~叔父さん~ — молодший; вимова однакова. Родинне шанобливе слово.
+- UK :: Зазвичай おじさん. 伯父さん — старший за одного з батьків, 叔父さん — молодший; вимова однакова. Родинне шанобливе слово.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -133,7 +133,7 @@
 *** note-s-2261490-002-001
 :PROPERTIES:
 :END:
-- UK :: Зазвичай ~おじさん~ або ~小父さん~. Фамільярне звертання чи назва; не обов’язково родич.
+- UK :: Зазвичай おじさん або 小父さん. Фамільярне звертання чи назва; не обов’язково родич.
 - LEVEL :: beginner
 - REGISTER :: neutral
 
@@ -160,7 +160,7 @@
 *** note-s-2261490-003-001
 :PROPERTIES:
 :END:
-- UK :: Зазвичай ~オジサン~. Зоологічне значення, не назва родича або звертання до людини.
+- UK :: Зазвичай オジサン. Зоологічне значення, не назва родича або звертання до людини.
 - LEVEL :: beginner
 - REGISTER :: neutral
 
@@ -554,3 +554,37 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: おじさん
+** Accent accent-rd-2261490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2261490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オジサン
+** Accent accent-rd-2261490-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2261490-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: オジさん

@@ -1,0 +1,132 @@
+#+TITLE: 無効電力
+#+JMDICT_ID: 2830025
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むこうでんりょく
+#+ROMAJI: mukoudenryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2830025-001
+:PROPERTIES:
+:TEXT: 無効電力
+:END:
+** Reading rd-2830025-001
+:PROPERTIES:
+:TEXT: むこうでんりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2830025-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba6c593dc09528743e246d2ce1e997b40baf19799cfb3e8dfeec74c104049acf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reactive power
+** Ukrainian glosses
+*** uk-s-2830025-001-001
+:PROPERTIES:
+:END:
+- text :: реактивна потужність
+** Learner notes
+*** note-s-2830025-001-001
+:PROPERTIES:
+:END:
+- UK :: Не виконує роботи, а коливається між джерелом і навантаженням; одиниця — вар. Активна — 有効電力.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2830025-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 無効電力を減らす。
+- READING :: むこうでんりょくをへらす。
+- UK :: Зменшують реактивну потужність.
+- FOCUS :: 無効電力
+*** ex-2830025-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 無効電力は仕事をしない。
+- READING :: むこうでんりょくはしごとをしない。
+- UK :: Реактивна потужність не виконує роботи.
+- FOCUS :: 無効電力
+*** ex-2830025-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 無効電力が増えると、送電線に無駄な電流が流れてしまう。
+- READING :: むこうでんりょくがふえると、そうでんせんにむだなでんりゅうがながれてしまう。
+- UK :: Коли реактивна потужність зростає, лініями тече зайвий струм.
+- FOCUS :: 無効電力
+
+* Sense s-2830025-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8cbcd063115803f5cd054ef08f15571c2ed59c7c65731cf297c37c3b08e4c4c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2830025-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blindleistung
+** Ukrainian glosses
+
+* Sense s-2830025-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d56fff557f7e30f200f2078fdefe9d549dfb8c7bfa482f5e9fc598744d955e75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2830025-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nem hasznos teljesítmény
+** Ukrainian glosses
+
+* Sense s-2830025-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b594853071420e3004fc0df54786eff83339f4ff47a61a12e33dfc79a0027ae1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2830025-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (эл.) реактивная мощность
+** Ukrainian glosses

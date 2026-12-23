@@ -1,0 +1,173 @@
+#+TITLE: 夏藤
+#+JMDICT_ID: 2768010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なつふじ
+#+ROMAJI: natsufuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2768010-001
+:PROPERTIES:
+:TEXT: 夏藤
+:END:
+** Reading rd-2768010-001
+:PROPERTIES:
+:TEXT: なつふじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2768010-002
+:PROPERTIES:
+:TEXT: ナツフジ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2768010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24a86160cef3c7507e798dfbe2b9f47ed9493cdfbda8ef7e06733c9a59d72499
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Millettia japonica (species of flowering plant)
+** Ukrainian glosses
+*** uk-s-2768010-001-001
+:PROPERTIES:
+:END:
+- text :: літня гліцинія; мілетія японська
+** Learner notes
+*** note-s-2768010-001-001
+:PROPERTIES:
+:END:
+- UK :: Ліана з кремово-білими гронами, цвіте в розпал літа, коли звичайна 藤 уже відцвіла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2768010-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 夏藤が咲いた。
+- READING :: なつふじがさいた。
+- UK :: Зацвіла літня гліцинія.
+- FOCUS :: 夏藤
+*** ex-2768010-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏藤の花は白い。
+- READING :: なつふじのはなはしろい。
+- UK :: Квіти літньої гліцинії білі.
+- FOCUS :: 夏藤
+*** ex-2768010-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 林の縁では、木に巻き付いた夏藤が白い花房を垂らしていた。
+- READING :: はやしのふちでは、きにまきついたなつふじがしろいはなぶさをたらしていた。
+- UK :: На узліссі з дерева, обвитого літньою гліцинією, звисали білі грона.
+- FOCUS :: 夏藤
+
+* Sense s-2768010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4aea6103afb9f03c0f43733a09f210bf7ab7390862714326db1294f42f682303
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2768010-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (бот.) вистария японская, Milletia japonica (A. Gray)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2768010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2768010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: なつふじ
+** Accent accent-rd-2768010-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2768010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: なつふじ
+** Accent accent-rd-2768010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2768010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ナツフジ
+** Accent accent-rd-2768010-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2768010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ナツフジ

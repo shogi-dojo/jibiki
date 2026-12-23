@@ -1,0 +1,196 @@
+#+TITLE: 神亀
+#+JMDICT_ID: 2089950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じんき
+#+ROMAJI: jinki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2089950-001
+:PROPERTIES:
+:TEXT: 神亀
+:END:
+** Reading rd-2089950-001
+:PROPERTIES:
+:TEXT: じんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2089950-002
+:PROPERTIES:
+:TEXT: しんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2089950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b8b14a56b3e7a0fbba2686dcc6c8b243574d99f7d80c5d0f015775fe90d2fa51
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- しんき
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+** English glosses
+- mysterious turtle (an omen of good luck)
+** Ukrainian glosses
+*** uk-s-2089950-001-001
+:PROPERTIES:
+:END:
+- text :: священна черепаха; дивовижна черепаха
+** Learner notes
+*** note-s-2089950-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне слово на позначення чарівної тварини з панциром, що в давній традиції віщувала щастя й мирне правління. Стало джерелом для назви ненґо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2089950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63118db08aeac3ebe0eeb0ec765cdab92e9be15a28991dfcc48cc5af3618df1a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Jinki era (724.2.4-729.8.5)
+- Shinki era
+** Ukrainian glosses
+*** uk-s-2089950-002-001
+:PROPERTIES:
+:END:
+- text :: епоха Джінкі; доба Джінкі
+** Learner notes
+*** note-s-2089950-002-001
+:PROPERTIES:
+:END:
+- UK :: Девіз правління 724–729 років, проголошений на честь знайденої білої черепахи. Зрідка в історичних джерелах трапляється читання Шінкі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2089950-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 神亀は五年ほど続いた。
+- READING :: じんきはごねんほどつづいた。
+- UK :: Епоха Джінкі тривала близько п'яти років.
+- FOCUS :: 神亀
+*** ex-2089950-002-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 神亀年間の資料が寺の蔵で見つかった。
+- READING :: じんきねんかんのしりょうがてらのくらでみつかった。
+- UK :: У монастирській коморі знайшли документи років Джінкі.
+- FOCUS :: 神亀
+*** ex-2089950-002-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 白い亀の出現を瑞兆として始まった神亀の世には、貴族文化が華やかに花開き、多くの詩歌が詠まれた。
+- READING :: しろいかめのしゅつげんをずいちょうとしてはじまったじんきのよには、きぞくぶんかがはなやかにはなひらき、おおくのしいかがよまれた。
+- UK :: У добу Джінкі, що почалася зі сприятливого знаку появи білої черепахи, розквітла аристократична культура й складалися численні вірші.
+- FOCUS :: 神亀
+
+* Sense s-2089950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6898b73e312f2cbe36cd09049cb6e483b0eab6960ba87781c5fed8ca2cf91bdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089950-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jinki (Nebenlesung: Shinki; Ärabez.: 4.2.724-5.8.729)
+** Ukrainian glosses
+
+* Sense s-2089950-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 45595e0e57bd3148d8cf75efa4e90cecfc60c842d814d1ac6bfd50e4ea217cbb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089950-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) じんぎ
+*** en-s-2089950-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 724.II  729.VIII
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2089950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2089950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: じんき
+** Accent accent-rd-2089950-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2089950-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: しんき

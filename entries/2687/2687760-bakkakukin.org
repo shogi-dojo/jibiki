@@ -1,0 +1,141 @@
+#+TITLE: 麦角菌
+#+JMDICT_ID: 2687760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばっかくきん
+#+ROMAJI: bakkakukin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2687760-001
+:PROPERTIES:
+:TEXT: 麦角菌
+:END:
+** Reading rd-2687760-001
+:PROPERTIES:
+:TEXT: ばっかくきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2687760-002
+:PROPERTIES:
+:TEXT: バッカクキン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2687760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d400121651ca87fd32240797dfaabd4dce754557fd5a56fc784414cd4e09fd40
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- ergot fungus (Claviceps purpurea)
+** Ukrainian glosses
+*** uk-s-2687760-001-001
+:PROPERTIES:
+:END:
+- text :: ріжки (паразитичний гриб); маткові ріжки
+** Learner notes
+*** note-s-2687760-001-001
+:PROPERTIES:
+:END:
+- UK :: Уражує жито та інші злаки; отруйні алкалоїди спричиняють марення й судоми.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2687760-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: バッカクキンは毒を持つ。
+- READING :: ばっかくきんはどくをもつ。
+- UK :: Маткові ріжки отруйні.
+- FOCUS :: バッカクキン
+*** ex-2687760-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ライ麦にバッカクキンが付いた。
+- READING :: らいむぎにばっかくきんがついた。
+- UK :: Жито вразили ріжки.
+- FOCUS :: バッカクキン
+*** ex-2687760-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 中世には、バッカクキンの付いた麦を食べて多くの人が苦しんだ。
+- READING :: ちゅうせいには、ばっかくきんのついたむぎをたべておおくのひとがくるしんだ。
+- UK :: У середні віки багато людей страждало, поївши зерна, ураженого ріжками.
+- FOCUS :: バッカクキン
+
+* Sense s-2687760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cefb06b10fbfd17eec4fedf2b91e02a37abfba9f1c485e305e1cfa182baf01d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2687760-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: спорынья, рожки, Claviceps purpurea (Fries. (болезнь растений)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2687760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2687760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ばっかくきん
+** Accent accent-rd-2687760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2687760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: バッカクキン

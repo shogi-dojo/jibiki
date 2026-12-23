@@ -1,0 +1,149 @@
+#+TITLE: 閑文字
+#+JMDICT_ID: 2714420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんもじ
+#+ROMAJI: kanmoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2714420-001
+:PROPERTIES:
+:TEXT: 閑文字
+:END:
+** Reading rd-2714420-001
+:PROPERTIES:
+:TEXT: かんもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2714420-002
+:PROPERTIES:
+:TEXT: かんもんじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2714420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5330e47009302f142a26aea66ef357b9898effa8b8682ff9103de958231ac8a1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- idle words (in a written passage)
+- useless words
+- empty words
+** Ukrainian glosses
+*** uk-s-2714420-001-001
+:PROPERTIES:
+:END:
+- text :: пусті слова; зайва писанина
+** Learner notes
+*** note-s-2714420-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; також かんもんじ. Про фрази, які нічого не додають до змісту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2714420-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: この文は閑文字ばかりだ。
+- READING :: このぶんはかんもじばかりだ。
+- UK :: У цьому тексті самі пусті слова.
+- FOCUS :: 閑文字
+*** ex-2714420-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 閑文字を削って短くした。
+- READING :: かんもじをけずってみじかくした。
+- UK :: Я викреслив зайві слова й скоротив текст.
+- FOCUS :: 閑文字
+*** ex-2714420-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 彼は自分の随筆を閑文字と呼んだが、今も多くの人に読まれている。
+- READING :: かれはじぶんのずいひつをかんもじとよんだが、いまもおおくのひとによまれている。
+- UK :: Він звав свої есеї пустою писаниною, але їх і досі читає багато людей.
+- FOCUS :: 閑文字
+
+* Sense s-2714420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f3d8072828b314444e8a3bec051ddf64fa156a8f1e002933d4f9f1c4bdaa31d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2714420-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) бесполезная писанина; праздные слова
+*** en-s-2714420-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) かんもじ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2714420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2714420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: かんもじ
+** Accent accent-rd-2714420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2714420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: かんもんじ

@@ -1,0 +1,142 @@
+#+TITLE: 為替平価
+#+JMDICT_ID: 1971110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かわせへいか
+#+ROMAJI: kawaseheika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1971110-001
+:PROPERTIES:
+:TEXT: 為替平価
+:END:
+** Reading rd-1971110-001
+:PROPERTIES:
+:TEXT: かわせへいか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1971110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f3fbe03503fcd1f63de6b05c55ef33bb7a0d85c044586bc612a055c827191354
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- par value
+- exchange parity
+** Ukrainian glosses
+*** uk-s-1971110-001-001
+:PROPERTIES:
+:END:
+- text :: валютний паритет
+** Learner notes
+*** note-s-1971110-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансовий термін для зафіксованого співвідношення між двома грошовими одиницями, зазвичай через їхній золотий вміст або в системі фіксованих курсів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1971110-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 為替平価を決める。
+- READING :: かわせへいかをきめる。
+- UK :: Встановлювати валютний паритет.
+- FOCUS :: 為替平価
+*** ex-1971110-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国際会議の場で、主要国間の新たな為替平価が合意された。
+- READING :: こくさいかいぎのばで、しゅようこくかんのあらたなかわせへいかがごういされた。
+- UK :: На міжнародній конференції було погоджено новий валютний паритет між провідними країнами.
+- FOCUS :: 為替平価
+*** ex-1971110-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 固定相場制のもとでは、実際の相場が為替平価から大きく外れないよう政府や中央銀行が市場で調整を行う。
+- READING :: こていそうばせいのもとでは、じっさいのそうばがかわせへいかからおおきくはずれないようせいふやちゅうおうぎんこうがしじょうでちょうせいをおこなう。
+- UK :: За режиму фіксованого валютного курсу уряд або центральний банк проводять інтервенції на ринку, щоб реальний курс суттєво не відхилявся від валютного паритету.
+- FOCUS :: 為替平価
+
+* Sense s-1971110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: effaf05f22887005d16efafe1884e590a0ac27a9ca23b532427580599ff304df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1971110-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: интервалютарный (валютный, вексельный) паритет
+** Ukrainian glosses
+
+* Sense s-1971110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 66c2bbd2db77746f9ff48619a1f166eb9aa8e3aeb11c1b4e44c2db17d39c6f0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1971110-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: valor de cambio
+*** en-s-1971110-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: paridad de cambio
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1971110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1971110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: かわせへいか

@@ -23,6 +23,25 @@ yourself**; run the script and review what it reports.
 - MeCab (`brew install mecab mecab-ipadic`) cross-checks example readings.
 - Run Ruby with `LANG=en_US.UTF-8`.
 
+## What to add next
+
+The goal is all of JMdict, commonest words first. Work in this order:
+
+1. **Common words that are missing.** Start every session with
+   `--source common --next 500`. It selects each word with a JMdict priority
+   tag that has no entry, numerals, dates, Latin-letter words and names
+   included. `Nothing to add from this source.` means go to step 2.
+2. **Everything else by priority**, with `--source jmdict --next 500`; the
+   BCCWJ pool is spent. Full entries, with one example each past 70,000
+   entries.
+3. **Narrow terms and names last**, with `--source narrow --next 500`: field
+   terms, rare and archaic words, names. They become short entries: a gloss for
+   every sense, a note only where the gloss would puzzle, no example
+   (`docs/org-format.md` §19.1). Start when step 2 selects nothing.
+
+Wrong entries for common words cost readers more than missing rare ones. If you
+find one while working, fix it in the same PR.
+
 ## The cycle
 
 1. Branch from `main`: `feat/add-500-words-sets-<first>-<last>`. The first
@@ -30,16 +49,21 @@ yourself**; run the script and review what it reports.
 2. Run the cycle in the background:
 
    ```sh
-   LANG=en_US.UTF-8 ruby scripts/author_cycle.rb --tag <branch-or-date> --next 500
+   LANG=en_US.UTF-8 ruby scripts/author_cycle.rb --tag <branch-or-date> --source common --next 500
    ```
 
    It sends four model calls at once (`--parallel`, default 4) and still
    commits in source order. One call at a time took about 50 minutes per 500
    words; parallel calls use the same quota, only sooner.
-   `--next 500` continues from the highest BCCWJ rank in the ledgers. Keep
-   the same `--tag` to resume: rerunning the same command picks up where it
-   stopped. Once the BCCWJ pool is spent, add `--source jmdict` (see
-   [Choosing the source](#choosing-the-source)).
+   Pick `--source` as [What to add next](#what-to-add-next) says; `bccwj` and
+   `jmdict` continue from their highest rank in the ledgers. Keep the same
+   `--tag` to resume: rerunning the same command picks up where it stopped.
+
+   Each word gets three graded examples until `entries/` holds 70,000
+   entries, then one everyday example, written as a `core` entry
+   (`docs/org-format.md` §19.1). The count is decided per batch, so a cycle
+   that crosses 70,000 switches at the next batch by itself; `--examples 1|3`
+   overrides it for a whole new cycle.
 3. If it stops with words still failing, read
    `tmp/<tag>/failures-NN.json`. Rerun to retry, or fix that word in
    `tmp/<tag>/batch-NN.json` and rerun.
@@ -65,12 +89,21 @@ yourself**; run the script and review what it reports.
 
 ## Choosing the source
 
-There are two selection sources. Both write the same rows to
+There are four selection sources. All write the same rows to
 `tmp/<tag>/sources.json`, so the rest of the cycle is the same.
 
+- **`common`** (`--source common`, `scripts/select_jmdict.rb --common`): every
+  word with a JMdict priority tag that has no entry, commonest first. It reads
+  the JMdict archive itself, because the others skip numerals and names and
+  the SQLite cache leaves out words in Latin letters. Usually a short cycle.
+- **`narrow`** (`--source narrow`, `scripts/select_jmdict.rb --narrow`): words
+  without a priority tag whose every sense is specialised (a field tag such as
+  comp or med, but not food), rare, archaic or a name; specialised words first,
+  then names, then archaic ones. Words with a Warodai card stay in `jmdict` and
+  get an example. It leaves out what the SQLite cache does.
 - **`bccwj`** (the default, `scripts/select_bccwj.rb`): BCCWJ frequency-list
   words, most frequent first, that have a JMdict entry and at least one
-  Warodai card. Use it while it lasts; frequency is the better order.
+  Warodai card. Spent.
 - **`jmdict`** (`--source jmdict`, `scripts/select_jmdict.rb`): every JMdict
   entry not yet in `entries/`, in a fixed order:
   1. words with a JMdict priority tag (news1, ichi1, spec1/2, gai1), by
@@ -78,19 +111,15 @@ There are two selection sources. Both write the same rows to
   2. words with only news2, ichi2 or gai2;
   3. words with a Warodai card;
   4. the rest;
-  5. words whose every sense is specialised (a field tag such as comp or med)
-     or rare.
+  5. specialised words with a Warodai card, and food.
 
   Ties go by JMdict id (the low ids are the original EDICT core). Names,
   archaic-only words (every sense arch or obs), numerals, marks and lemmas
   with digits are skipped. The `source_tags` ledger column records the tier
   (`JMdict priority`, `JMdict warodai`, …).
 
-**When to switch:** when a BCCWJ cycle selects fewer words than `--next`
-asked for (`select_bccwj.rb` prints `Selected N candidates`, and
-`tmp/<tag>/sources.json` holds N rows), the BCCWJ pool is spent. Finish that
-short cycle as it is, then run every later cycle with `--source jmdict`.
-Until then, do not mix sources in one cycle.
+The BCCWJ pool is spent: `--source bccwj --next 500` now selects nothing. Do not
+mix sources in one cycle.
 
 `--source jmdict --next 500` continues from the highest JMdict rank in the
 ledgers (ranks are over the whole of JMdict, added words included, so they do

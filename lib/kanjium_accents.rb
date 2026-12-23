@@ -12,6 +12,8 @@ require_relative 'pitch_accent'
 #   parse_line   -> Line (word, reading, drop positions)
 #   read_forms   -> Forms (the written forms and readings of one entry)
 #   Index#match  -> the entry readings a Line describes
+#   Index#spelled -> the readings whose earlier accent a kana Line still backs
+#   share_spellings -> one word's accents copied to its kana-only spellings
 #   merge        -> the entry text with its Kanjium accent blocks rewritten
 #
 # Blocks the importer owns are Kanjium blocks still `STATUS: imported` whose
@@ -67,7 +69,8 @@ module KanjiumAccents
     end
   end
 
-  Forms = Data.define(:ent_seq, :written, :readings)
+  # usually_kana: a sense carries JMdict's `uk` tag.
+  Forms = Data.define(:ent_seq, :written, :readings, :usually_kana)
 
   # Reads the `* Forms` section of an entry.
   def read_forms(text)
@@ -112,6 +115,7 @@ module KanjiumAccents
     Forms.new(
       ent_seq: ent_seq,
       written: written,
+      usually_kana: text.match?(/^- uk$/),
       readings: readings.map do |r|
         applies = r[:applies_to]
         Reading.new(id: r[:id], text: r[:text], no_kanji: r[:no_kanji] || false,
@@ -161,6 +165,25 @@ module KanjiumAccents
       Match.new(status: :matched, targets: targets)
     end
 
+    # Readings that keep an accent an earlier import gave them although a kana
+    # row no longer lands on them (a homophone entry was added since): spelled
+    # exactly like the row, in an entry normally written in kana. An entry with
+    # no written forms is one word, so its other script goes along (がりがり
+    # beside ガリガリ). コレラ says nothing about これら, nor やす (簎) about 安.
+    def spelled(line)
+      return [] unless line.kana_only?
+
+      targets = @by_reading.fetch(KanjiumAccents.normalize_reading(line.word), []).uniq
+      exact = targets.select do |target|
+        KanjiumAccents.normalize_written(target.reading.text) == KanjiumAccents.normalize_written(line.word)
+      end
+      kana_words = exact.select { |target| target.forms.written.empty? }.map(&:key)
+      targets.select do |target|
+        kana_words.include?(target.key) ||
+          (exact.include?(target) && (target.reading.no_kanji || target.forms.usually_kana))
+      end
+    end
+
     private
 
     def pair_targets(line)
@@ -179,6 +202,18 @@ module KanjiumAccents
       return :ambiguous if kana_headed.map(&:key).uniq.length != 1
 
       kana_headed
+    end
+  end
+
+  # A NO_KANJI reading that respells another reading of the same entry (ヘン
+  # beside へん in 変) is the same word, so it takes the accents that reading
+  # got from rows matched on the written form. `pair_drops` and `drops` map
+  # Readings to drop positions; returns `drops` with those readings replaced.
+  def share_spellings(readings, pair_drops, drops)
+    readings.select(&:no_kanji).each_with_object(drops.dup) do |reading, out|
+      kana = normalize_reading(reading.text)
+      twin = readings.find { |other| pair_drops[other]&.any? && normalize_reading(other.text) == kana }
+      out[reading] = pair_drops[twin] if twin
     end
   end
 
@@ -219,7 +254,11 @@ module KanjiumAccents
   # readings get none, so stale imported blocks are removed). An unchanged
   # block keeps its VERIFIED_AT and its ID, so a re-run is a no-op; a new drop
   # takes the next number after every accent ID the reading has had.
-  def merge(text, drops_by_reading, verified_at:)
+  #
+  # `retained` maps Readings to drops (Index#spelled) that keep a block the
+  # entry already has but never add one; it only counts for a reading with no
+  # drops of its own.
+  def merge(text, drops_by_reading, verified_at:, retained: {})
     lines = text.split("\n", -1)
     trailing_newline = lines.last == ''
     lines.pop if trailing_newline
@@ -241,7 +280,9 @@ module KanjiumAccents
 
     generated = []
     invalid = 0
-    drops_by_reading.each do |reading, drops|
+    (drops_by_reading.keys | retained.keys).each do |reading|
+      drops = drops_by_reading[reading] || []
+      drops = (retained[reading] || []).uniq.select { |drop| owned_by_key.key?([reading.id, drop.to_s]) } if drops.empty?
       drops.each do |drop|
         key = [reading.id, drop.to_s]
         next if kept_keys.include?(key)

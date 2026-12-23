@@ -1,0 +1,142 @@
+#+TITLE: 蓬莱竹
+#+JMDICT_ID: 2685280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうらいちく
+#+ROMAJI: houraichiku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2685280-001
+:PROPERTIES:
+:TEXT: 蓬莱竹
+:END:
+** Reading rd-2685280-001
+:PROPERTIES:
+:TEXT: ほうらいちく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2685280-002
+:PROPERTIES:
+:TEXT: ホウライチク
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2685280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d3994f9d3b0ec068f91e7aadf2b3d31597bf3e00fc31e29ffcf42681fba175c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- hedge bamboo (Bambusa multiplex)
+- golden goddess bamboo
+** Ukrainian glosses
+*** uk-s-2685280-001-001
+:PROPERTIES:
+:END:
+- text :: бамбук багатопагоновий (для живоплотів)
+** Learner notes
+*** note-s-2685280-001-001
+:PROPERTIES:
+:END:
+- UK :: Росте щільними кущами, не розповзаючись, тож придатний для огорож.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2685280-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ホウライチクで垣根を作る。
+- READING :: ほうらいちくでかきねをつくる。
+- UK :: З цього бамбука роблять живопліт.
+- FOCUS :: ホウライチク
+*** ex-2685280-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホウライチクは暖かい所で育つ。
+- READING :: ほうらいちくはあたたかいところでそだつ。
+- UK :: Цей бамбук росте в теплих краях.
+- FOCUS :: ホウライチク
+*** ex-2685280-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 昔、ホウライチクの繊維は火縄銃の縄の材料にもなった。
+- READING :: むかし、ほうらいちくのせんいはひなわじゅうのなわのざいりょうにもなった。
+- UK :: Колись із волокон цього бамбука робили й ґноти до рушниць.
+- FOCUS :: ホウライチク
+
+* Sense s-2685280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fb460a6523a73b6b38c8b5787aaa79c261877884991a0d522dd0c2c3a706f71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2685280-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: бамбук низкий, Bambusa nana (Roxb.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2685280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2685280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ほうらいちく
+** Accent accent-rd-2685280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2685280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ホウライチク

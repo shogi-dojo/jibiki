@@ -85,12 +85,13 @@
 - FOCUS :: 鱒
 *** ex-1524900-001-003
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-- JA :: 美しい自然が残る北アルプスの清らかな雪解け水で育った上質な鱒を炭火でじっくり焼き上げた伝統の郷土料理を堪能した。
-- READING :: うつくしいしぜんがのこるきたアルプスのきよらかなゆきどけみずでそだったじょうしつなますをすみびでじっくりやきあげたでんとうのきょうどりょうりをたんのうした。
-- UK :: Ми скуштували традиційну місцеву страву — добірну форель, вирощену в кришталевих талих водах Північних Альп, яку повільно запекли на деревному вугіллі.
+- JA :: 兄は湖で釣った鱒を、塩をふって焼いてくれた。
+- READING :: あにはみずうみでつったますを、しおをふってやいてくれた。
+- UK :: Брат посолив і засмажив для нас форель, яку впіймав в озері.
 - FOCUS :: 鱒
 
 * Sense s-1524900-002
@@ -278,3 +279,37 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ます
+** Accent accent-rd-1524900-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1524900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マス
+** Accent accent-rd-1524900-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1524900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マス

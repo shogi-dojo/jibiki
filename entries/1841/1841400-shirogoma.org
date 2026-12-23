@@ -1,0 +1,149 @@
+#+TITLE: 白ごま
+#+JMDICT_ID: 1841400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろごま
+#+ROMAJI: shirogoma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1841400-001
+:PROPERTIES:
+:TEXT: 白ごま
+:END:
+** Written form wf-1841400-002
+:PROPERTIES:
+:TEXT: 白ゴマ
+:END:
+** Written form wf-1841400-003
+:PROPERTIES:
+:TEXT: 白胡麻
+:END:
+** Reading rd-1841400-001
+:PROPERTIES:
+:TEXT: しろごま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 白ごま
+- 白胡麻
+** Reading rd-1841400-002
+:PROPERTIES:
+:TEXT: しろゴマ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 白ゴマ
+
+* Sense s-1841400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01c818583ef6909879f8ddb51179575e29fbc8125e6c5531256568a505b90595
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- white sesame seeds
+** Ukrainian glosses
+*** uk-s-1841400-001-001
+:PROPERTIES:
+:END:
+- text :: білий кунжут
+** Learner notes
+*** note-s-1841400-001-001
+:PROPERTIES:
+:END:
+- UK :: Насіння кунжуту світлого кольору з ніжнішим і м'якшим смаком, ніж у чорного кунжуту (黒ごま). Широко використовується в салатах, соусах і випічці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1841400-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 料理に白ごまを振る。
+- READING :: りょうりにしろごまをふる。
+- UK :: Посипати страву білим кунжутом.
+- FOCUS :: 白ごま
+*** ex-1841400-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ほうれん草のおひたしに、すった白ごまをたっぷり混ぜた。
+- READING :: ほうれんそうのおひたしに、すったしろごまをたっぷりまぜた。
+- UK :: У відварений шпинат я щедро додав меленого білого кунжуту.
+- FOCUS :: 白ごま
+*** ex-1841400-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 香ばしさを引き立てるために、食べる直前にフライパンで白ごまを軽く煎ってから使った。
+- READING :: こうばしさをひきたてるために、たべるちょくぜんにふらいぱんでしろごまをかるくいってからつかった。
+- UK :: Щоб розкрити аромат, перед самим подаванням я злегка підсмажив білий кунжут на сковороді.
+- FOCUS :: 白ごま
+
+* Sense s-1841400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: efdf50eabead27cc8cefa4ee0c2e8ea5e439cd6236e25b61e1d353e11ebaab37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1841400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weißer Sesam
+** Ukrainian glosses
+
+* Sense s-1841400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 940af4494df2f0c567a0f1e539ae05cd6e402165ceb5b451f5b21348e9db8256
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1841400-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: белосемянный кунжут
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1841400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1841400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: しろごま

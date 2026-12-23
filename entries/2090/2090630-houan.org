@@ -1,0 +1,177 @@
+#+TITLE: 保安
+#+JMDICT_ID: 2090630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうあん
+#+ROMAJI: houan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2090630-001
+:PROPERTIES:
+:TEXT: 保安
+:END:
+** Reading rd-2090630-001
+:PROPERTIES:
+:TEXT: ほうあん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2090630-002
+:PROPERTIES:
+:TEXT: ほあん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2090630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb1fe6b0a0dbc96d9c23e9f7b69f0304d803214a20e9735fba5ac0833f5b9803
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- Hōan era (1120.4.10-1124.4.3)
+** Ukrainian glosses
+*** uk-s-2090630-001-001
+:PROPERTIES:
+:END:
+- text :: період Хоан (1120–1124); девіз правління Хоан
+** Learner notes
+*** note-s-2090630-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжний історичний термін доби пізнього Хейану. Не плутати зі збіжним за написанням і звучанням словом 保安 («безпека, охорона»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2090630-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 保安は平安後期の年号です。
+- READING :: ほうあんはへいあんこうきのねんごうです。
+- UK :: Хоан — це назва епохи пізнього періоду Хейан.
+- FOCUS :: 保安
+*** ex-2090630-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この書物は保安の終わりにまとめられた。
+- READING :: このしょもつはほうあんのおわりにまとめられた。
+- UK :: Цю книгу уклали наприкінці періоду Хоан.
+- FOCUS :: 保安
+*** ex-2090630-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 保安という元号は現代の「安全」を意味する言葉と同じ漢字なので、歴史の本を読むときは文脈で区別する必要がある。
+- READING :: ほうあんというげんごうはげんだいの「あんぜん」をいみすることばとおなじかんじなので、れきしのほんをよむときはぶんみゃくでくべつするひつようがある。
+- UK :: Оскільки назва періоду Хоан записується тими самими ієрогліфами, що й сучасне слово зі значенням «безпека», у книжках з історії їх слід розрізняти за контекстом.
+- FOCUS :: 保安
+
+* Sense s-2090630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cd0319a2ae6d49142e2d7d73b5f37dba840b10d35baa87c3b89298e99836b171
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2090630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hōan (Ärabez.: 10.4.1120-3.4.1124)
+** Ukrainian glosses
+
+* Sense s-2090630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4166c48e300889c04bdb1773b8989376b269d5d45a038ce41c8f48e893355402
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2090630-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1120.IV  1124.IV
+** Ukrainian glosses
+
+* Sense s-2090630-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f057189addcd49e7a080cb7a6f99f27c6dfa322b2dfedb9028081dca9bb18f61
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2090630-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: periodo Hoan (1120-1124)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2090630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2090630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: ほうあん
+** Accent accent-rd-2090630-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2090630-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: ほあん

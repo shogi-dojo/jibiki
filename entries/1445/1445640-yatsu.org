@@ -86,24 +86,24 @@
 - FOCUS :: いい奴だ
 *** ex-1445640-001-002
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: 口数は少ないが一見ぶっきらぼうに見える彼は、困っている仲間を放っておけない実に情に厚いいい奴だ。
-- READING :: くちかずはすくないがいっけんぶっきらぼうにみえるかれは、こまっているなかまをほうっておけないじつにじょうにあついいいやつだ。
-- UK :: Хоч він і небагатослівний та на перший погляд здається грубуватим, насправді він чуйний і чудовий хлопець, який ніколи не кине друга в біді.
-- EN :: Although he is taciturn and looks blunt at first glance, he is truly a good guy with a warm heart who cannot leave a troubled peer alone.
-- FOCUS :: 厚いいい奴だ
+- JA :: あいつは面白い奴だよ。
+- READING :: あいつはおもしろいやつだよ。
+- UK :: Він кумедний тип.
+- FOCUS :: 奴
 *** ex-1445640-001-003
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-- JA :: 他人の努力や成功を陰で妬んで悪口ばかり言いふらすような嫌な奴とは、できるだけ距離を置いて付き合わないようにしている。
-- READING :: たにんのどりょくやせいこうをかげでねたんでわるぐちばかりいいふらすようないやなやつとは、できるだけきょりをおいてつきあわないようにしている。
-- UK :: З такими неприємними типами, які за спиною заздрять чужим успіхам і розпускають плітки, я намагаюся тримати дистанцію й не спілкуватися.
-- EN :: I try to keep my distance as much as possible and avoid associating with such unpleasant fellows who envy others' efforts and successes behind their backs and spread only slander.
-- FOCUS :: ような嫌な奴とは
+- JA :: 約束を守らない奴とは、もう一緒に仕事をしたくない。
+- READING :: やくそくをまもらないやつとは、もういっしょにしごとをしたくない。
+- UK :: Не хочу більше працювати з типом, який не дотримує слова.
+- FOCUS :: 奴
 
 * Sense s-1445640-002
 :PROPERTIES:
@@ -738,3 +738,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: やつ
+** Accent accent-rd-1445640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1445640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヤツ

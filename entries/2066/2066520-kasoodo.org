@@ -1,0 +1,145 @@
+#+TITLE: カソード
+#+JMDICT_ID: 2066520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カソード
+#+ROMAJI: kasoodo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2066520-001
+:PROPERTIES:
+:TEXT: カソード
+:NO_KANJI: false
+:END:
+
+* Sense s-2066520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54c91b2f96837e3063d2561d162e9edb4ce2860a74d7e5243f5cd46b79173aea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cathode
+** Ukrainian glosses
+*** uk-s-2066520-001-001
+:PROPERTIES:
+:END:
+- text :: катод
+** Learner notes
+*** note-s-2066520-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізичний і технічний термін з англійської мови для позначення негативного електрода. У широкому вжитку частіше трапляється синонім 陰極.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2066520-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: カソードを接続する。
+- READING :: かそーどをせつぞくする。
+- UK :: Під'єднати катод.
+- FOCUS :: カソード
+*** ex-2066520-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この電池の内部では、リチウムイオンがカソードへ向かって移動する。
+- READING :: このでんちのないぶでは、りちうむいおんがかそーどへむかっていどうする。
+- UK :: Усередині цієї батареї йони літію рухаються до катода.
+- FOCUS :: カソード
+*** ex-2066520-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 実験装置が正常に動作しないため、カソードとアノードの配線に誤りがないかもう一度確認した。
+- READING :: じっけんそうちがせいじょうにどうさしないため、かそーどとあのーどのはいせんにあやまりがないかもういちどかくにんした。
+- UK :: Оскільки експериментальний прилад не працював належно, ми ще раз перевірили, чи немає помилки у з'єднанні катода й анода.
+- FOCUS :: カソード
+
+* Sense s-2066520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2101f0fb24ce7ad15cd2809f5bb8838b1aa166d92c534d4c81e433dfbde62063
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2066520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kathode (negative Elektrode)
+** Ukrainian glosses
+
+* Sense s-2066520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bf5d03c7f58f52830da19b569a5102a5b09b90bcda0603d122bfb35c02046efe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2066520-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: katód
+** Ukrainian glosses
+
+* Sense s-2066520-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a626d2fde2d9c59974076e6b895b759bfa277a7790eb09984c141b31639fa1ec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2066520-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) cathode) (эл.) катод
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2066520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2066520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: カソード

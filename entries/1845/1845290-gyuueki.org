@@ -1,0 +1,141 @@
+#+TITLE: 牛疫
+#+JMDICT_ID: 1845290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎゅうえき
+#+ROMAJI: gyuueki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1845290-001
+:PROPERTIES:
+:TEXT: 牛疫
+:END:
+** Reading rd-1845290-001
+:PROPERTIES:
+:TEXT: ぎゅうえき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1845290-002
+:PROPERTIES:
+:TEXT: うしやみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1845290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd3a8fe7d50b61dcb6d000c36374dbe4b496e16d3d3c2987d97103f05062a7bb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cattle plague
+- rinderpest
+** Ukrainian glosses
+*** uk-s-1845290-001-001
+:PROPERTIES:
+:END:
+- text :: чума великої рогатої худоби
+** Learner notes
+*** note-s-1845290-001-001
+:PROPERTIES:
+:END:
+- UK :: Ветеринарний термін на позначення небезпечного вірусного захворювання корів і биків. Сьогодні трапляється в історичному або науковому контексті, бо хворобу викорінено.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1845290-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 牛疫は恐ろしい病気だった。
+- READING :: ぎゅうえきはおそろしいびょうきだった。
+- UK :: Чума великої рогатої худоби була страшною хворобою.
+- FOCUS :: 牛疫
+*** ex-1845290-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: かつて牛疫の流行は各地の農業に大きな打撃を与えた。
+- READING :: かつてぎゅうえきのりゅうこうはかくちののうぎょうにおおきなだげきをあたえた。
+- UK :: Колись спалахи чуми великої рогатої худоби завдавали великих збитків сільському господарству в різних регіонах.
+- FOCUS :: 牛疫
+*** ex-1845290-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 長年にわたる国際的な取り組みの結果、牛疫は世界で完全に根絶されたと宣言された。
+- READING :: ながねんにわたるこくさいてきなとりくみのけっか、ぎゅうえきはせかいでかんぜんにこんぜつされたとせんげんされた。
+- UK :: У результаті багаторічних міжнародних зусиль було оголошено, що чуму великої рогатої худоби в світі повністю викорінено.
+- FOCUS :: 牛疫
+
+* Sense s-1845290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 120587e660a9030214971c3571f7d47ce58157f703fdc1bd8efb836c568af75f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1845290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rinderpest
+** Ukrainian glosses
+
+* Sense s-1845290-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8fb4a1eb57a952d8237fb198ba5bacbc56ebe2994cb6ff0ace4aacd8a0a1d4b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1845290-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: эпизоотическое заболевание рогатого скота
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1845290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1845290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: ぎゅうえき

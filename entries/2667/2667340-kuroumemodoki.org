@@ -1,0 +1,149 @@
+#+TITLE: 黒梅擬
+#+JMDICT_ID: 2667340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くろうめもどき
+#+ROMAJI: kuroumemodoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2667340-001
+:PROPERTIES:
+:TEXT: 黒梅擬
+:END:
+** Written form wf-2667340-002
+:PROPERTIES:
+:TEXT: 黒梅擬き
+:END:
+** Written form wf-2667340-003
+:PROPERTIES:
+:TEXT: 鼠李
+:END:
+** Reading rd-2667340-001
+:PROPERTIES:
+:TEXT: くろうめもどき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2667340-002
+:PROPERTIES:
+:TEXT: クロウメモドキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2667340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 226a2289d6cd7ca958a4feb0224ab8530fa4fc815d9798f066cc8880e14fb948
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese buckthorn (Rhamnus japonica var. decipiens)
+** Ukrainian glosses
+*** uk-s-2667340-001-001
+:PROPERTIES:
+:END:
+- text :: жостір японський
+** Learner notes
+*** note-s-2667340-001-001
+:PROPERTIES:
+:END:
+- UK :: Колючий кущ із чорними плодами; назва означає «схожий на クロウメ».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2667340-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: クロウメモドキの実は黒い。
+- READING :: くろうめもどきのみはくろい。
+- UK :: Плоди жостеру чорні.
+- FOCUS :: クロウメモドキ
+*** ex-2667340-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山でクロウメモドキの枝に触った。
+- READING :: やまでくろうめもどきのえだにさわった。
+- UK :: У горах я зачепив гілку жостеру.
+- FOCUS :: クロウメモドキ
+*** ex-2667340-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: クロウメモドキは枝の先がとげになるので、触るときは気をつけたほうがいい。
+- READING :: くろうめもどきはえだのさきがとげになるので、さわるときはきをつけたほうがいい。
+- UK :: Кінчики гілок у жостеру перетворюються на колючки, тож торкатися його слід обережно.
+- FOCUS :: クロウメモドキ
+
+* Sense s-2667340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c21b543d4bc5e9bc3218a93f024a18a8fa97d7b6d3d602b79630df8342b9c765
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2667340-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: крушина японская, Rhamnus japonica (Maxim.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2667340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2667340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: くろうめもどき
+** Accent accent-rd-2667340-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2667340-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クロウメモドキ

@@ -1,0 +1,114 @@
+#+TITLE: ＳＷＩＦＴ
+#+JMDICT_ID: 2863352
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スウィフト
+#+ROMAJI: suwifuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2863352-001
+:PROPERTIES:
+:TEXT: ＳＷＩＦＴ
+:END:
+** Reading rd-2863352-001
+:PROPERTIES:
+:TEXT: スウィフト
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- spec1
+** Reading rd-2863352-002
+:PROPERTIES:
+:TEXT: スイフト
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2863352-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a9a24494f17c6333161df2666ee2d9e68d26f77a2afdab8ac780af9e949b7318
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Society for Worldwide Interbank Financial Telecommunication
+- SWIFT
+** Ukrainian glosses
+*** uk-s-2863352-001-001
+:PROPERTIES:
+:END:
+- text :: SWIFT (Спільнота всесвітніх міжбанківських фінансових телекомунікацій)
+** Learner notes
+*** note-s-2863352-001-001
+:PROPERTIES:
+:END:
+- UK :: Міжнародна мережа повідомлень між банками, штаб-квартира в Бельгії. Самих грошей не переказує. Японською — 国際銀行間通信協会.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2863352-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: SWIFTは銀行のための組織です。
+- READING :: すうぃふとはぎんこうのためのそしきです。
+- UK :: SWIFT — це організація для банків.
+- FOCUS :: SWIFT
+*** ex-2863352-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 世界の多くの銀行がSWIFTに入っている。
+- READING :: せかいのおおくのぎんこうがすうぃふとにはいっている。
+- UK :: Членами SWIFT є багато банків світу.
+- FOCUS :: SWIFT
+*** ex-2863352-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: SWIFTから外された銀行は、外国との取引が難しくなる。
+- READING :: すうぃふとからはずされたぎんこうは、がいこくとのとりひきがむずかしくなる。
+- UK :: Банкам, відключеним від SWIFT, важко вести справи із закордоном.
+- FOCUS :: SWIFT
+
+* Sense s-2863352-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 00c6dd7a0ec454e80b1414c3f15f70d01a4d431cb53ed70111199de821579ba6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- finc
+** English glosses
+- SWIFT code
+** Ukrainian glosses
+*** uk-s-2863352-002-001
+:PROPERTIES:
+:END:
+- text :: SWIFT-код
+** Learner notes
+*** note-s-2863352-002-001
+:PROPERTIES:
+:END:
+- UK :: Міжнародний код банку з 8 або 11 знаків, потрібний для переказів за кордон. Те саме, що BICコード.
+- LEVEL :: advanced
+- REGISTER :: neutral
+

@@ -5,6 +5,7 @@ require 'json'
 require 'fileutils'
 require 'tmpdir'
 require_relative 'dictionary_sources/jmdict_index'
+require_relative 'narrow_term'
 require_relative 'org_entry'
 require_relative 'reading_alignment'
 require_relative 'romaji'
@@ -45,6 +46,35 @@ module EntryValidator
 
   STABLE_ID_PATTERN = /(?:\A|\s)(?<id>(?:(?:wf|rd|s|ru-ref)-\d+-\d{3}|(?:en-s|uk-s|note-s|col-s|con-s|rel-s|idiom-s|ex|accent-rd|audio-rd)-\d+-\d{3}-\d{3}))\z/
 
+  # NarrowTerm's rule over an entry's lines. German, Spanish... senses keep their
+  # glosses under the same heading, with a LANG each, and are not counted.
+  def narrow_term?(lines)
+    return false if lines.include?('*** Priorities')
+
+    narrow = []
+    tags = {}
+    heading = ''
+    english = false
+    (lines + ['* End']).each do |line|
+      if line.start_with?('* ')
+        if english
+          narrow << NarrowTerm.sense?(tags['*** Parts of speech'] || [], tags['*** Miscellaneous and register'] || [],
+                                      tags['*** Fields'] || [])
+        end
+        tags = {}
+        english = false
+      end
+      if line.start_with?('*')
+        heading = line
+      elsif line == ':LANG: eng'
+        english = true
+      elsif line.start_with?('- ')
+        english = true if heading == '** English glosses'
+        tags[heading] = (tags[heading] || []) + [line.delete_prefix('- ').strip]
+      end
+    end
+    !narrow.empty? && narrow.all?
+  end
 
   # Romaji rendering follows the yanagi gem, which owns the kana->Hepburn
   # rules shared with the meijin repo; lib/romaji.rb restates it without the
@@ -52,6 +82,11 @@ module EntryValidator
   def to_romaji(str)
     Romaji.call(str).gsub('jiぇ', 'je').gsub('cheぇ', 'che').gsub('sheぇ', 'she').gsub('tiぃ', 'ti').gsub('diぃ', 'di').gsub('iぇ', 'ye')
   end
+
+  KANA = /[\u{3041}-\u{3096}\u{30A1}-\u{30FC}]/
+
+  def cyrillic?(char) = UnicodeScripts::CYRILLIC.match?(char)
+  def japanese?(char) = KANA.match?(char) || UnicodeScripts::HAN.match?(char)
 
   def romaji_matches?(reading, romaji)
     expected = to_romaji(reading)
@@ -198,6 +233,18 @@ module EntryValidator
         errors << "Line #{line_num} contains Cyrillic text in a Japanese field"
       end
 
+      # A Cyrillic letter glued to kana or kanji is a slip (舌なмずり) or a
+      # missing space (про投球), whichever field it is in.
+      if UnicodeScripts::CYRILLIC.match?(line)
+        chars = line.chars
+        chars.each_cons(2) do |left, right|
+          next unless (cyrillic?(left) && japanese?(right)) || (japanese?(left) && cyrillic?(right))
+
+          errors << "Line #{line_num} has a Cyrillic letter touching Japanese text: #{left}#{right}"
+          break
+        end
+      end
+
       if line =~ /^- READING :: (.*)$/
         reading_val = $1
         reading_without_ruby = reading_val.gsub(/\[.*?\]/, '')
@@ -210,6 +257,9 @@ module EntryValidator
         if previous.start_with?('- JA :: ') && !ReadingAlignment.matches?(previous[8..], reading_val)
           errors << "Line #{line_num} READING does not spell out the JA sentence above it " \
                     "(missing, extra or changed kana): #{reading_val}"
+        end
+        if previous.start_with?('- JA :: ') && reading_val.match?(/[ \u3000]/) && !previous[8..].match?(/[ \u3000]/)
+          errors << "Line #{line_num} READING has a space the JA sentence does not: #{reading_val}"
         end
       end
 
@@ -405,9 +455,46 @@ module EntryValidator
       end
     end
 
+    # An outdated name points at the current one (§8).
+    own_forms = lines.filter_map { |line| line[/^:TEXT:\s*(\S.*)$/, 1] }
+    sense_starts.each do |(s_id, _)|
+      next unless senses[s_id].key?('SUPERSEDED_BY')
+
+      name = senses[s_id]['SUPERSEDED_BY'].to_s
+      if !name.match?(/\A[ぁ-ゖァ-ヺー・々一-鿿㐀-䶿]+\z/)
+        errors << "Sense #{s_id} SUPERSEDED_BY must be one Japanese name, got '#{name}'"
+      elsif own_forms.include?(name)
+        errors << "Sense #{s_id} SUPERSEDED_BY '#{name}' is a form of the entry itself"
+      end
+    end
+
+    # Notes and examples sit in their own section, and an example is complete.
+    section = nil
+    lines.each_with_index do |line, idx|
+      section = line[/^\*\* (.*)$/, 1] if line.start_with?('* ', '** ')
+      next unless line.start_with?('*** ex-', '*** note-')
+
+      home = line.start_with?('*** ex-') ? 'Examples' : 'Learner notes'
+      id = line.delete_prefix('*** ')
+      errors << "Line #{idx + 1} #{id} is outside '#{home}'" unless section == home
+      next unless home == 'Examples'
+
+      offset = idx + 1
+      labels = []
+      while lines[offset] && !lines[offset].start_with?('*')
+        label = lines[offset][/^- ([A-Z]+) :: \S/, 1]
+        labels << label if label
+        offset += 1
+      end
+      missing = %w[JA READING UK] - labels
+      errors << "Line #{idx + 1} #{id} has no #{missing.join(', ')}" unless missing.empty?
+    end
+
     # Schema v2 LEARNER_PRIORITY example requirement (§10/§18): a sense marked
     # primary needs at least 3 examples with a graded LEVEL mix, replacing the
     # old informal "3 examples per common word" guidance with a structural gate.
+    # A core entry (§19.1) only promises one example on that sense.
+    core = quality_profile == 'core'
     sense_starts.each_with_index do |(s_id, start_idx), sense_index|
       next unless senses[s_id]['LEARNER_PRIORITY'] == 'primary'
 
@@ -426,11 +513,21 @@ module EntryValidator
         levels << (level || 'beginner')
       end
 
-      if levels.length < 3
+      if core
+        if levels.empty?
+          errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has no example; a core entry needs at least 1"
+        end
+      elsif levels.length < 3
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has only #{levels.length} example(s); at least 3 are required"
       elsif !levels.include?('beginner') || !(levels.include?('intermediate') || levels.include?('neutral'))
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but its examples are not graded (need at least one beginner and one neutral/intermediate LEVEL); got #{levels.inspect}"
       end
+    end
+
+    # A core entry without a primary sense is a short entry: no example at all,
+    # which only a narrow term may have (§19.1).
+    if core && senses.values.none? { |properties| properties['LEARNER_PRIORITY'] == 'primary' } && !narrow_term?(lines)
+      errors << 'A core entry needs a LEARNER_PRIORITY primary sense with an example; only narrow terms (NarrowTerm) may have none'
     end
 
     if senses.empty?

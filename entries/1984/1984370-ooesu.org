@@ -1,0 +1,179 @@
+#+TITLE: オーエス
+#+JMDICT_ID: 1984370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーエス
+#+ROMAJI: ooesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1984370-001
+:PROPERTIES:
+:TEXT: オーエス
+:NO_KANJI: false
+:END:
+
+* Sense s-1984370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e392b54373a00036121db12fac24f35450e01adb77588a68c2a60556beaeddc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+*** Language sources
+**** Language source ls-s-1984370-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: oh hisse
+** English glosses
+- heave!
+- heave-ho
+** Ukrainian glosses
+*** uk-s-1984370-001-001
+:PROPERTIES:
+:END:
+- text :: разом; узяли; гей-гоп
+** Learner notes
+*** note-s-1984370-001-001
+:PROPERTIES:
+:END:
+- UK :: Вигук, яким задають спільний ритм під час перетягування каната або підняття чогось важкого гуртом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1984370-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: みんなで「オーエス」と叫んだ。
+- READING :: みんなで「おーえす」とさけんだ。
+- UK :: Усі разом гукнули: «Узяли!».
+- FOCUS :: オーエス
+*** ex-1984370-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 綱引きが始まると、子どもたちは「オーエス、オーエス」と元気よく声を合わせた。
+- READING :: つなひきがはじまると、こどもたちは「おーえす、おーえす」とげんきよくこえをあわせた。
+- UK :: Щойно почалося перетягування каната, діти дружно й бадьоро підхопили: «Разом, разом!».
+- FOCUS :: オーエス
+*** ex-1984370-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 大きな丸太を全員で持ち上げるため、掛け声に合わせて「オーエス」と力を込めた。
+- READING :: おおきなまるたをぜんいんでもちあげるため、かけごえにあわせて「おーえす」とちからをこめた。
+- UK :: Щоб усім разом підняти велику колоду, ми налягли на неї під спільний вигук «Узяли!».
+- FOCUS :: オーエス
+
+* Sense s-1984370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 08ad8a079f546118e82c1dcb1f168721043351624d6e63606c21e19a716cc487
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1984370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hauruck! (Ruf beim Tauziehen)
+** Ukrainian glosses
+
+* Sense s-1984370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 301097a48d17216a2816feb7c5b079bdb1252133319c09ab668b95b6bd0dd698
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1984370-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hó-rukk!
+** Ukrainian glosses
+
+* Sense s-1984370-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c50d2a14f75bdb3c6aac028e7819c2f58274000a7222feb803733347a29a4c4e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1984370-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) oh (и) yes) разом!, дружно!, взяли!
+*** en-s-1984370-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) OS) (вчт.) операционная система
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1984370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1984370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: オーエス
+** Accent accent-rd-1984370-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1984370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: オーエス

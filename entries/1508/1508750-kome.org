@@ -57,7 +57,7 @@
 *** note-s-1508750-001-001
 :PROPERTIES:
 :END:
-- UK :: Іменник 米 (こめ / kome) позначає сирий рис у зернах (крупу). На відміну від 稲 (ine — рослина рису в полі) та ご飯 (gohan — варений рис, їжа), 米 вказує саме на сухе зерно: お米をとぐ (промивати рис), 白米 (білий рис), 玄米 (неполірований рис). В інтернет-сленгу コメ (kome) є скороченням від コメント (коментар).
+- UK :: Іменник 米 (こめ) позначає сирий рис у зернах (крупу). На відміну від 稲 (いね — рослина рису в полі) та ご飯 (ごはん — варений рис, їжа), 米 вказує саме на сухе зерно: お米をとぐ (промивати рис), 白米 (білий рис), 玄米 (неполірований рис). В інтернет-сленгу コメ є скороченням від コメント (коментар).
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -354,3 +354,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: こめ
+** Accent accent-rd-1508750-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1508750-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コメ

@@ -60,67 +60,48 @@
 :REVIEWED_AT:
 :END:
 - text :: що
+** Learner notes
 *** note-s-1577100-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Одне з найосновніших питальних слів. Зверніть увагу, що воно вимовляється як «nan» перед словами, що починаються на t, d, n, і перед деякими лічильними суфіксами.
+- UK :: Перед звуками т, д, н і перед лічильниками читається なん: 何ですか, 何時, 何人. Перед が, を, も — なに: 何が, 何を.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
 *** ex-1577100-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: Kore wa nan desu ka.
-:END:
-*** ex-s-1577100-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: これは何ですか。
-- READING ::
+- READING :: これはなんですか。
 - ROMAJI :: Kore wa nan desu ka.
 - UK :: Що це?
 - EN :: What is this?
-- FOCUS ::
+- FOCUS :: 何
 *** ex-1577100-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: Asagohan ni nani o tabemashita ka.
-:END:
-*** ex-s-1577100-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 朝ごはんに何を食べましたか。
-- READING ::
+- READING :: あさごはんになにをたべましたか。
 - ROMAJI :: Asagohan ni nani o tabemashita ka.
 - UK :: Що ти їв на сніданок?
 - EN :: What did you eat for breakfast?
-- FOCUS ::
+- FOCUS :: 何
 *** ex-1577100-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: Kare ga nani o iitai no ka, mattaku rikai dekinakatta.
-:END:
-*** ex-s-1577100-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 彼が何を言いたいのか、全く理解できなかった。
-- READING ::
+- READING :: かれがなにをいいたいのか、まったくりかいできなかった。
 - ROMAJI :: Kare ga nani o iitai no ka, mattaku rikai dekinakatta.
 - UK :: Я зовсім не зміг зрозуміти, що він хотів сказати.
 - EN :: I couldn't understand at all what he wanted to say.
-- FOCUS ::
+- FOCUS :: 何
 
 * Sense s-1577100-002
 :PROPERTIES:
@@ -325,3 +306,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: なに
+** Accent accent-rd-1577100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1577100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ナニ

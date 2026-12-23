@@ -1,0 +1,134 @@
+#+TITLE: 種差
+#+JMDICT_ID: 2160860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅさ
+#+ROMAJI: shusa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-13
+#+DEFAULT_AUTHOR_ID: antigravity
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2160860-001
+:PROPERTIES:
+:TEXT: 種差
+:END:
+** Reading rd-2160860-001
+:PROPERTIES:
+:TEXT: しゅさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2160860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba8c9f4af9d744e476a7ce612f7afd2ecea3698eacd2248de5440204176a2c77
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- specific difference
+- difference between species (i.e. logical species, biological species, etc.)
+** Ukrainian glosses
+*** uk-s-2160860-001-001
+:PROPERTIES:
+:END:
+- text :: видова відмінність
+** Learner notes
+*** note-s-2160860-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін логіки й біології: ознака, що вирізняє певний тип з-поміж інших у межах того самого роду. Часто протиставляється поняттю 類 («рід»).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2160860-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 定義には種差が要る。
+- READING :: ていぎにはしゅさがいる。
+- UK :: Для визначення потрібна видова відмінність.
+- FOCUS :: 種差
+*** ex-2160860-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近い二種類の鳥でも、鳴き声に明確な種差が見られる。
+- READING :: ちかいにしゅるいのとりでも、なきごえにめいかくなしゅさがみられる。
+- UK :: Навіть у двох близьких видів птахів помітна чітка видова відмінність у співі.
+- FOCUS :: 種差
+*** ex-2160860-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: アリストテレスの論理学では、上位の類に種差を加えることで事物の本質的な定義が成り立つとされる。
+- READING :: ありすとてれすのろんりがくでは、じょういのるいにしゅさをくわえることでじぶつのほんしつてきなていぎがなりたつとされる。
+- UK :: У логіці Арістотеля вважається, що сутнісне визначення речі утворюється додаванням видової відмінності до ширшого роду.
+- FOCUS :: 種差
+
+* Sense s-2160860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b28cb99a602f68f7392c6c9fb27ede1d7ea93eb475a24652de4ad7a9577cf481
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: artbildende Unterschied (lat.)Differentia specifica
+** Ukrainian glosses
+
+* Sense s-2160860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 298aba3abcdd80fd83d4fedf983130202a74418874abded9cc4a0f16f14c9a61
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160860-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: отличительное свойство вида (класса); специфическое различие
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2160860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2160860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-13
+:END:
+- reading :: しゅさ

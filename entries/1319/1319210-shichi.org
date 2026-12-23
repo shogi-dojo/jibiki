@@ -109,10 +109,12 @@
 - text :: сім
 ** Russian reference
 - 6 :: семь
+** Learner notes
 *** note-s-1319210-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Числівник «сім». Читається як shichi (наприклад, у shichigatsu — липень, shichiji — сьома година) або nana (для уникнення плутанини з ichi).
+- UK :: Зазвичай なな; しち — у 七月 (しちがつ), 七時 (しちじ) та лічбі вголос. しち легко сплутати з いち, тому в телефонних номерах кажуть なな.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -121,10 +123,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1319210-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 七時に起きます。
 - READING :: しちじにおきます。
 - UK :: Я прокидаюся о сьомій годині.
@@ -132,12 +130,8 @@
 - FOCUS :: 七
 *** ex-1319210-001-002
 :PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1319210-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: みかんが七つあります。
 - READING :: みかんがななつあります。
@@ -148,10 +142,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1319210-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 彼女の誕生日は七月です。
 - READING :: かのじょのたんじょうびはしちがつです。
@@ -194,23 +184,6 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: なな
-** Accent accent-rd-1319210-003-001
-:PROPERTIES:
-:TARGET_ID: rd-1319210-003
-:SYSTEM: Tokyo
-:MORA_COUNT: 2
-:DROP_AFTER: 1
-:PATTERN: atamadaka
-:MORA_PATTERN: HL
-:CONTEXT: lexical
-:SOURCE_ID: kanjium
-:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
-:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
-:LICENSE: CC-BY-SA-4.0
-:STATUS: imported
-:VERIFIED_AT: 2026-11-19
-:END:
-- reading :: なあ
 ** Accent accent-rd-1319210-005-001
 :PROPERTIES:
 :TARGET_ID: rd-1319210-005

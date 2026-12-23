@@ -73,6 +73,7 @@
 - 12 :: 1) повозка; экипаж; [ручная] тележка; [ломовая] телега; воз; фургон; [авто]машина; такси; вагон
 - 12 :: 2) ((уст.) 俥) коляска рикши, рикша
 - 12 :: 3) колесо
+** Learner notes
 *** note-s-1323080-001-001
 :PROPERTIES:
 :END:
@@ -85,10 +86,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1323080-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 車を買います。
 - READING :: くるまをかいます。
 - UK :: Я купую машину.
@@ -96,12 +93,8 @@
 - FOCUS :: 車
 *** ex-1323080-001-002
 :PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1323080-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 彼の車は速いです。
 - READING :: かれのくるまははやいです。
@@ -112,10 +105,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1323080-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 車を運転することができますか。
 - READING :: くるまをうんてんすることができますか。
@@ -147,12 +136,8 @@
 ** Examples
 *** ex-1323080-002-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1323080-002-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 車が回る。
 - READING :: くるまがまわる。
@@ -178,3 +163,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: くるま
+** Accent accent-rd-1323080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1323080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クルマ

@@ -1,0 +1,171 @@
+#+TITLE: ぺんぺん草
+#+JMDICT_ID: 2717330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぺんぺんぐさ
+#+ROMAJI: penpengusa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2717330-001
+:PROPERTIES:
+:TEXT: ぺんぺん草
+:END:
+** Written form wf-2717330-002
+:PROPERTIES:
+:TEXT: ペンペン草
+:END:
+** Reading rd-2717330-001
+:PROPERTIES:
+:TEXT: ぺんぺんぐさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2717330-002
+:PROPERTIES:
+:TEXT: ペンペングサ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2717330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 234606b54ff58f157656b7f2655121ad6adcfca45f3d39c26b2f6eaf5241ce9a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- なずな
+** English glosses
+- shepherd's purse (Capsella bursa-pastoris)
+** Ukrainian glosses
+*** uk-s-2717330-001-001
+:PROPERTIES:
+:END:
+- text :: грицики
+** Learner notes
+*** note-s-2717330-001-001
+:PROPERTIES:
+:END:
+- UK :: Народна назва ナズナ: стручки схожі на плектр сямісена, а «пен-пен» — його звук.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2717330-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ぺんぺん草で遊んだ。
+- READING :: ぺんぺんぐさであそんだ。
+- UK :: Ми бавилися грициками.
+- FOCUS :: ぺんぺん草
+*** ex-2717330-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭にぺんぺん草が生えている。
+- READING :: にわにぺんぺんぐさがはえている。
+- UK :: У дворі ростуть грицики.
+- FOCUS :: ぺんぺん草
+*** ex-2717330-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 住む人のいなくなった家の屋根には、ぺんぺん草が生えていた。
+- READING :: すむひとのいなくなったいえのやねには、ぺんぺんぐさがはえていた。
+- UK :: На даху покинутої оселі росли грицики.
+- FOCUS :: ぺんぺん草
+
+* Sense s-2717330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 94b9d228c08dbd115187e4daf56ee972befb8eab051a0863754038013ce5db18
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2717330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hirtentäschel
+*** en-s-2717330-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Capsella bursa-pastoris
+** Ukrainian glosses
+
+* Sense s-2717330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ee7f737eeb7f5d9985510543f2bbe4dcad359a9f14e6cd5d47d1c4ab605fc4c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2717330-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) なずな
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2717330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2717330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ぺんぺんぐさ
+** Accent accent-rd-2717330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2717330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ペンペングサ

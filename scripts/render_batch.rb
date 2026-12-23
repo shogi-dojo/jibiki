@@ -22,6 +22,7 @@ parser = OptionParser.new do |cli|
   cli.on('--sha256 HASH', 'JMdict archive SHA-256 hex digest') { |v| options[:sha256] = v }
   cli.on('--sha256-file FILE', 'File containing JMdict archive SHA-256 hex digest') { |v| options[:sha256_file] = v }
   cli.on('--jmdict PATH', "JMdict archive for SHA-256 fallback (default: #{options[:jmdict]})") { |v| options[:jmdict] = v }
+  cli.on('--author ID', "Who wrote the payload (default: #{DEFAULT_AUTHOR_ID})") { |v| options[:author] = v }
   cli.on('--date YYYY-MM-DD', "CREATED_AT header value (default: #{options[:date]})") { |v| options[:date] = v }
 end
 parser.parse!
@@ -47,7 +48,8 @@ renderer = BccwjBatch::Renderer.new(
   sha256:,
   jmdict_path: options[:jmdict],
   created_at: options[:date],
-  batch_size: options[:batch_size]
+  batch_size: options[:batch_size],
+  author_id: options[:author] || DEFAULT_AUTHOR_ID
 )
 
 rendered = renderer.render_batch(batch_num: options[:batch], payload:)

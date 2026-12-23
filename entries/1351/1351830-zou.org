@@ -60,7 +60,7 @@
 *** note-s-1351830-001-001
 :PROPERTIES:
 :END:
-- UK :: Позначає тварину слона. Часто записується катаканою як =ゾウ=. Лічильне слово для великих ссавців — =頭= (とう).
+- UK :: Позначає тварину слона. Часто записується катаканою як ゾウ. Лічильне слово для великих ссавців — 頭 (とう).
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -70,7 +70,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 動物園で大きな象を見た。
-- READING :: どうぶつえん で おおきな ぞう を みた。
+- READING :: どうぶつえんでおおきなぞうをみた。
 - UK :: Я бачив великого слона в зоопарку.
 - EN :: I saw a big elephant at the zoo.
 - FOCUS :: 象
@@ -80,7 +80,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 象はとても鼻が長くて賢い動物だ。
-- READING :: ぞう は とても はな が ながくて かしこい どうぶつ だ。
+- READING :: ぞうはとてもはながながくてかしこいどうぶつだ。
 - UK :: Слон — дуже розумна тварина з довгим хоботом.
 - EN :: Elephants are clever animals with very long trunks.
 - FOCUS :: 象
@@ -90,7 +90,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 野生の象を守るために国際的な協力が必要だ。
-- READING :: やせい の ぞう を まもる ため に こくさいてき な きょうりょく が ひつよう だ。
+- READING :: やせいのぞうをまもるためにこくさいてきなきょうりょくがひつようだ。
 - UK :: Для захисту диких слонів потрібна міжнародна співпраця.
 - EN :: International cooperation is necessary to protect wild elephants.
 - FOCUS :: 象
@@ -345,3 +345,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ぞう
+** Accent accent-rd-1351830-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1351830-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゾウ

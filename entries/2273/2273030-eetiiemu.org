@@ -1,0 +1,344 @@
+#+TITLE: ＡＴＭ
+#+JMDICT_ID: 2273030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エーティーエム
+#+ROMAJI: eetiiemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2273030-001
+:PROPERTIES:
+:TEXT: ＡＴＭ
+:END:
+*** Priorities
+- spec1
+** Reading rd-2273030-001
+:PROPERTIES:
+:TEXT: エー・ティー・エム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- spec1
+** Reading rd-2273030-002
+:PROPERTIES:
+:TEXT: エーティーエム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-2273030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1e6933e086fb69ebd92a21aea1b12753112ca491c4dcc915b1f85bf0f553db76
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- automated teller machine
+- automatic teller machine
+- ATM
+- cash machine
+** Ukrainian glosses
+*** uk-s-2273030-001-001
+:PROPERTIES:
+:END:
+- text :: банкомат
+** Learner notes
+*** note-s-2273030-001-001
+:PROPERTIES:
+:END:
+- UK :: У Японії через нього також кладуть готівку, переказують гроші, оновлюють ощадну книжку. Багато стоїть у コンビニ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2273030-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ATMでお金を下ろします。
+- READING :: えーてぃーえむでおかねをおろします。
+- UK :: Я зніму гроші в банкоматі.
+- FOCUS :: ATM
+*** ex-2273030-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近くにATMはありますか。
+- READING :: ちかくにえーてぃーえむはありますか。
+- UK :: Чи є поблизу банкомат?
+- FOCUS :: ATM
+*** ex-2273030-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 夜遅くATMを使うと、手数料がかかることがある。
+- READING :: よるおそくえーてぃーえむをつかうと、てすうりょうがかかることがある。
+- UK :: Якщо користуватися банкоматом пізно ввечері, можуть зняти комісію.
+- FOCUS :: ATM
+
+* Sense s-2273030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7a815257887cac3f6e6d3347f3e047fb8cc6ef261bccb1915ee608a3b6036689
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- telec
+*** Cross-references
+- 非同期転送モード
+** English glosses
+- asynchronous transfer mode
+- ATM
+** Ukrainian glosses
+*** uk-s-2273030-002-001
+:PROPERTIES:
+:END:
+- text :: асинхронний режим передавання (ATM)
+** Learner notes
+*** note-s-2273030-002-001
+:PROPERTIES:
+:END:
+- UK :: Технологія мереж 1990-х: дані йдуть короткими пакетами однакової довжини. Повна назва — 非同期転送モード.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2273030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 06dc85a16974ba815b0894b569f742249542d87eea4e00bef6692167d1438f01
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 対戦車ミサイル
+** English glosses
+- anti-tank missile
+** Ukrainian glosses
+*** uk-s-2273030-003-001
+:PROPERTIES:
+:END:
+- text :: протитанкова ракета
+** Learner notes
+*** note-s-2273030-003-001
+:PROPERTIES:
+:END:
+- UK :: Від anti-tank missile. У японських текстах звичайніше 対戦車ミサイル.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2273030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 27d4a10adf549986f608904dbe7f492b65baa973c9209cb71f5cc443a3e3b7f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273030-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geldautomaat
+*** en-s-2273030-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bankautomaat
+*** en-s-2273030-004-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bancomat
+*** en-s-2273030-004-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geldrobot
+*** en-s-2273030-004-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± giromaat
+*** en-s-2273030-004-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± pinautomaat
+*** en-s-2273030-004-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {inf.} flappentap
+** Ukrainian glosses
+
+* Sense s-2273030-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: aac578645f67c93c75ce5f37b82589d3ba6dc8cba6480d135ee902aec9361841
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273030-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geldautomat
+*** en-s-2273030-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: asynchrone Datenübertragung
+** Ukrainian glosses
+
+* Sense s-2273030-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 586682f1011b0d6dfc53d9fcfe9715c0fd7f16401057373776e6cba29e991280
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273030-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cajero automático
+*** en-s-2273030-006-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ATM
+*** en-s-2273030-006-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cajero automatizado
+** Ukrainian glosses
+
+* Sense s-2273030-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 8fe694610d623a32797e92c3a5d6377a227899e09857de3970941af3ae7bc09b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273030-007-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: modo de transferencia asíncrona
+*** en-s-2273030-007-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ATM
+** Ukrainian glosses
+
+* Sense s-2273030-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 70a110659f87beb51e76b2116e101f927ac387bfa897632deb7be367e304fb04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273030-008-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: misil antitanques
+*** en-s-2273030-008-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ATM
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2273030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2273030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エーティーエム

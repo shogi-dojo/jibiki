@@ -1,0 +1,133 @@
+#+TITLE: 字彙
+#+JMDICT_ID: 2798210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じい
+#+ROMAJI: jii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2798210-001
+:PROPERTIES:
+:TEXT: 字彙
+:END:
+** Reading rd-2798210-001
+:PROPERTIES:
+:TEXT: じい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2798210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 05496ba16a8439a58b8f151b557ecc77d8b3a8ac8acaa5a49ccb2e0a66a338f4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dictionary of Chinese characters
+** Ukrainian glosses
+*** uk-s-2798210-001-001
+:PROPERTIES:
+:END:
+- text :: словник ієрогліфів
+** Learner notes
+*** note-s-2798210-001-001
+:PROPERTIES:
+:END:
+- UK :: Від назви китайського словника 1615 року; застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2798210-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 字彙で字を調べる。
+- READING :: じいでじをしらべる。
+- UK :: Знаки шукають у словнику ієрогліфів.
+- FOCUS :: 字彙
+*** ex-2798210-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父の机に古い字彙がある。
+- READING :: ちちのつくえにふるいじいがある。
+- UK :: На батьковому столі лежить старий словник ієрогліфів.
+- FOCUS :: 字彙
+*** ex-2798210-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: この字彙は、漢字を画数の順に並べた最初のころのものだ。
+- READING :: このじいは、かんじをかくすうのじゅんにならべたさいしょのころのものだ。
+- UK :: Це один із перших словників, де ієрогліфи розташовано за кількістю рисок.
+- FOCUS :: 字彙
+
+* Sense s-2798210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4c8796c902d69f4fa78aab7c42c4717b71040e064d5e6d04129b6a22004a0cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2798210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeichen-Wörterbuch
+** Ukrainian glosses
+
+* Sense s-2798210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4d107d16f3c1c5b1c73593932298789fcb91a51029fe8d4e6164be333d6e8f5f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2798210-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: словарь, глоссарий
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2798210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2798210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: じい

@@ -88,24 +88,18 @@
 :REVIEWED_AT:
 :END:
 - text :: трохи
+** Learner notes
 *** note-s-1163940-001-001
 :PROPERTIES:
 :END:
-- UK :: Прислівник ちょっと (chotto) означає «трохи» або «на хвилинку». Воно часто використовується для пом'якшення висловлювань або для ввічливої, непрямої відмови (наприклад, коли фразу залишають недомовленою: «Сьогодні я трохи...»), щоб уникнути прямого «ні».
+- UK :: Прислівник ちょっと означає «трохи» або «на хвилинку». Воно часто використовується для пом'якшення висловлювань або для ввічливої, непрямої відмови (наприклад, коли фразу залишають недомовленою: «Сьогодні я трохи...»), щоб уникнути прямого «ні».
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
 *** ex-1163940-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: Chotto matte kudasai.
-:END:
-*** ex-s-1163940-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: ちょっと待ってください。
 - READING :: ちょっとまってください。
@@ -115,15 +109,8 @@
 - FOCUS :: ちょっと
 *** ex-1163940-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: Nihongo ga chotto wakarimasu.
-:END:
-*** ex-s-1163940-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 日本語がちょっと分かります。
 - READING :: にほんごがちょっとわかります。
@@ -133,15 +120,8 @@
 - FOCUS :: ちょっと
 *** ex-1163940-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: Ashita wa chotto youji ga aru node, paatii ni wa ikemasen.
-:END:
-*** ex-s-1163940-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 明日はちょっと用事があるので、パーティーには行けません。
 - READING :: あしたはちょっとようじがあるので、ぱーてぃーにはいけません。
@@ -373,6 +353,40 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ちょっと
+** Accent accent-rd-1163940-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1163940-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: チョット
+** Accent accent-rd-1163940-003-002
+:PROPERTIES:
+:TARGET_ID: rd-1163940-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: チョット
 ** Accent accent-rd-1163940-004-001
 :PROPERTIES:
 :TARGET_ID: rd-1163940-004
@@ -407,3 +421,37 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ちょいと
+** Accent accent-rd-1163940-005-001
+:PROPERTIES:
+:TARGET_ID: rd-1163940-005
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: チョッと
+** Accent accent-rd-1163940-005-002
+:PROPERTIES:
+:TARGET_ID: rd-1163940-005
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: チョッと
