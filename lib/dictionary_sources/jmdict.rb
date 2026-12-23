@@ -69,6 +69,16 @@ module DictionarySources
       results
     end
 
+    # Every entry with a priority tag (news1, ichi1, spec1, ...) whose id is
+    # not in except, parsed. Parsing is the slow part, hence the filter here.
+    def common_entries(except: [])
+      each_entry_xml.filter_map do |xml|
+        next unless xml.include?('_pri>') && !except.include?(xml[/<ent_seq>(\d+)/, 1].to_i)
+
+        parse_entry(xml)
+      end
+    end
+
     def archive_sha256
       Digest::SHA256.file(path).hexdigest
     end

@@ -7,6 +7,8 @@ require 'open3'
 require 'rbconfig'
 require 'sqlite3'
 require 'tmpdir'
+require 'zlib'
+require_relative '../lib/dictionary_sources/jmdict'
 require_relative '../lib/jmdict_selector'
 
 class JmdictSelectorTest < Minitest::Test
@@ -95,6 +97,61 @@ class JmdictSelectorTest < Minitest::Test
       excluded = Selector.new(jmdict_db:, warodai_db:, entries_dir:, limit: 2, excluded_words: ['学校'])
                          .select(source_url: 'x', source_sha256: 'y')
       assert_equal %w[げんご あどけない], excluded.map { |r| r['written'] }
+    ensure
+      jmdict_db&.close
+      warodai_db&.close
+    end
+  end
+
+  # --- common words ------------------------------------------------------------
+
+  COMMON_XML = <<~XML
+    <!DOCTYPE JMdict [<!ENTITY n "noun"><!ENTITY num "numeric">]>
+    <JMdict>
+    <entry>
+    <ent_seq>1000101</ent_seq>
+    <k_ele><keb>十二</keb><ke_pri>news1</ke_pri><ke_pri>nf01</ke_pri></k_ele>
+    <r_ele><reb>じゅうに</reb></r_ele>
+    <sense><pos>&num;</pos><gloss>twelve</gloss></sense>
+    <sense><gloss xml:lang="ger">zwölf</gloss></sense>
+    </entry>
+    <entry>
+    <ent_seq>1000102</ent_seq>
+    <k_ele><keb>ＣＭ</keb></k_ele>
+    <r_ele><reb>シー・エム</reb></r_ele>
+    <r_ele><reb>シーエム</reb><re_pri>spec1</re_pri></r_ele>
+    <sense><pos>&n;</pos><gloss>commercial</gloss></sense>
+    </entry>
+    <entry>
+    <ent_seq>1000103</ent_seq>
+    <r_ele><reb>デュオ</reb><re_pri>gai2</re_pri></r_ele>
+    <sense><pos>&n;</pos><gloss>duo</gloss></sense>
+    </entry>
+    <entry>
+    <ent_seq>1000104</ent_seq>
+    <r_ele><reb>まれ</reb></r_ele>
+    <sense><pos>&n;</pos><gloss>untagged</gloss></sense>
+    </entry>
+    <entry>
+    <ent_seq>1000002</ent_seq>
+    <r_ele><reb>せんせい</reb><re_pri>ichi1</re_pri></r_ele>
+    <sense><pos>&n;</pos><gloss>already added</gloss></sense>
+    </entry>
+    </JMdict>
+  XML
+
+  def test_common_selects_every_tagged_word_without_an_entry
+    Dir.mktmpdir do |dir|
+      entries_dir, jmdict_db, warodai_db = build_fixture(dir)
+      archive = File.join(dir, 'JMdict.xml.gz')
+      Zlib::GzipWriter.open(archive) { |gz| gz.write(COMMON_XML) }
+      rows = Selector.new(jmdict_db:, warodai_db:, entries_dir:, jmdict: DictionarySources::Jmdict.new(archive))
+                     .select(source_url: 'x', source_sha256: 'y')
+
+      assert_equal %w[十二 ＣＭ デュオ], rows.map { |r| r['written'] }
+      assert_equal %w[1000101-juuni.org 1000102-shiiemu.org 1000103-dyuo.org], rows.map { |r| File.basename(r['path']) }
+      assert_equal ['JMdict Common'], rows.map { |r| r['source_name'] }.uniq
+      assert_equal %w[eng ger], rows.first['entry']['senses'].map { |s| s['glosses'].first['lang'] }
     ensure
       jmdict_db&.close
       warodai_db&.close

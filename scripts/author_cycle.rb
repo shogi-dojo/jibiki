@@ -12,7 +12,8 @@
 # --min-rank/--limit pick the range by hand. --source jmdict selects from the
 # whole of JMdict in learner priority order instead (scripts/select_jmdict.rb),
 # for when the BCCWJ pool runs out; --next then continues from the highest
-# JMdict rank in the ledgers.
+# JMdict rank in the ledgers. --source common selects the words with a JMdict
+# priority tag that entries/ still lacks; it always starts from the commonest.
 #
 # The model defaults to Gemini 4 Hydrogen (high) through Antigravity; pick
 # another with --provider/--model (scripts/acp_models.rb lists them).
@@ -50,7 +51,7 @@ options = {
   batch_size: 25, parallel: 4, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
   commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
 }
-SOURCES = %w[bccwj jmdict].freeze
+SOURCES = %w[bccwj jmdict common].freeze
 OptionParser.new do |cli|
   cli.banner = 'Usage: author_cycle.rb --tag TAG (--next N | --sources FILE | --min-rank N --limit N) [options]'
   cli.on('--tag TAG', 'Work directory name under tmp/') { |v| options[:tag] = v }
@@ -98,7 +99,9 @@ if options[:next]
   # BCCWJ ranks tie (one rank, several lemmas), so that resume is inclusive;
   # JMdict ranks are unique. Selectors skip words that already have entries.
   options[:min_rank] ||=
-    if options[:source] == 'jmdict'
+    case options[:source]
+    when 'common' then 1
+    when 'jmdict'
       Authoring::SetNames.last_jmdict_rank.to_i + 1
     else
       Authoring::SetNames.last_bccwj_rank || abort('No BCCWJ ledger found; use --min-rank.')
@@ -130,14 +133,20 @@ unless File.exist?(sources_path)
   abort 'Provide --next, --sources or --min-rank and --limit.' unless options[:min_rank] && options[:limit]
   range = ['--min-rank', options[:min_rank].to_s, '--limit', options[:limit].to_s]
   caches = ['--jmdict-cache', data.(BccwjBatch::DEFAULT_JMDICT_CACHE), '--warodai-cache', data.(BccwjBatch::DEFAULT_WARODAI_CACHE)]
-  if options[:source] == 'jmdict'
-    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *range, *caches, '--output', sources_path)
+  if options[:source] != 'bccwj'
+    common = options[:source] == 'common' ? ['--common', data.(BccwjBatch::DEFAULT_JMDICT_PATH)] : []
+    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *common, *range, *caches, '--output', sources_path)
   else
     run!(RbConfig.ruby, 'scripts/select_bccwj.rb', *range, '--bccwj', data.(BccwjBatch::DEFAULT_BCCWJ_PATH), *caches,
          '--output', sources_path)
   end
 end
 sources = JSON.parse(File.read(sources_path, encoding: 'UTF-8'))
+if sources.empty?
+  FileUtils.rm_f(sources_path) unless options[:sources]
+  puts 'Nothing to add from this source.'
+  exit 0
+end
 unless options[:commit]
   # Trial runs render beside the work files, never into entries/.
   sources.each { |row| row['path'] = File.join(work, row['path']) }

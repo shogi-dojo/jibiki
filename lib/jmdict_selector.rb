@@ -30,8 +30,16 @@ module BccwjBatch
   # word's rank does not move as the dictionary grows; the ledgers' highest
   # JMdict rank is where the next cycle resumes. A new JMdict release can shift
   # ranks: rerun once from --min-rank 1 then (added entries are skipped).
+  #
+  # With jmdict (the archive) given, it selects something else: every entry with
+  # a priority tag that entries/ still lacks, commonest first, whatever kind of
+  # word it is. That is what this order and the BCCWJ selector skip (十二,
+  # Ｔシャツ, 十四日, ベートーヴェン), so a cycle can close those gaps before rarer
+  # words. It reads the archive because the cache leaves out Latin-letter words.
+  # Its rows have their own source name and ranks (1..n within the selection).
   class JmdictSelector
     SOURCE_NAME = 'JMdict Priority'
+    COMMON_SOURCE_NAME = 'JMdict Common'
     HIGH_PRIORITY = %w[news1 ichi1 spec1 spec2 gai1].freeze
     LOW_PRIORITY = %w[news2 ichi2 gai2].freeze
     # JMnedict-style name types as JMdict tags them (not fem/male: in JMdict
@@ -58,12 +66,19 @@ module BccwjBatch
       return nil if senses.all? { |s| name_sense?(s) }
       return nil if senses.all? { |s| (misc(s) & ARCHAIC_MISC).any? }
 
-      tags = priority_tags(entry)
-      return 1 if tags.intersect?(HIGH_PRIORITY)
-      return 2 if tags.intersect?(LOW_PRIORITY)
+      common = common_tier(entry)
+      return common if common
       return 5 if senses.all? { |s| Array(s['fields']).any? || (misc(s) & RARE_MISC).any? }
 
       has_warodai ? 3 : 4
+    end
+
+    # 1 or 2 for an entry with a priority tag, else nil.
+    def self.common_tier(entry)
+      tags = priority_tags(entry)
+      return 1 if tags.intersect?(HIGH_PRIORITY)
+
+      2 if tags.intersect?(LOW_PRIORITY)
     end
 
     # Sort key within the whole order: tier, then nfXX band (lower is
@@ -90,35 +105,21 @@ module BccwjBatch
       forms.flat_map { |f| Array(f['priorities']) }.uniq
     end
 
-    def initialize(jmdict_db:, warodai_db:, entries_dir: 'entries', min_rank: 1, limit: 500, excluded_words: [])
+    def initialize(jmdict_db:, warodai_db:, entries_dir: 'entries', min_rank: 1, limit: 500, excluded_words: [],
+                   jmdict: nil)
       @jmdict_db = jmdict_db
       @warodai_db = warodai_db
       @entries_dir = entries_dir
       @min_rank = min_rank.to_i
       @limit = limit.to_i
       @excluded_words = excluded_words.to_set
+      @jmdict = jmdict
     end
 
     # Every eligible entry in order, as Ranked rows (rank 1 first).
-    def ranked
-      @ranked ||= begin
-        keyed = []
-        @jmdict_db.execute('SELECT id, written, reading, entry_json FROM entries') do |id, written, reading, json|
-          next unless BccwjBatch.clean_lemma?(written, reading) && !written.match?(DIGITS)
-
-          entry = JSON.parse(json)
-          tier = self.class.tier(entry, has_warodai: warodai?(written, reading, entry))
-          keyed << [self.class.sort_key(tier, entry, id), id, tier, written, reading] if tier
-        end
-        keyed.sort_by!(&:first)
-        keyed.each_with_index.map do |(_, id, tier, written, reading), idx|
-          Ranked.new(rank: idx + 1, id:, tier:, written:, reading:)
-        end
-      end
-    end
+    def ranked = @ranked ||= @jmdict ? rank_common : rank_all
 
     def select(source_url:, source_sha256:)
-      existing_ids = Dir.glob(File.join(@entries_dir, '*', '*.org')).to_set { |p| File.basename(p).to_i }
       seen_words = Set.new
       candidates = []
       ranked.each do |row|
@@ -135,15 +136,57 @@ module BccwjBatch
 
     private
 
+    def rank_all
+      keyed = []
+      @jmdict_db.execute('SELECT id, written, reading, entry_json FROM entries') do |id, written, reading, json|
+        next unless BccwjBatch.clean_lemma?(written, reading) && !written.match?(DIGITS)
+
+        entry = JSON.parse(json)
+        tier = self.class.tier(entry, has_warodai: warodai?(written, reading, entry))
+        keyed << [self.class.sort_key(tier, entry, id), id, tier, written, reading] if tier
+      end
+      number(keyed)
+    end
+
+    # Added entries are left out before ranking: the ranks only order this
+    # selection, nothing resumes from them.
+    def rank_common
+      @common = {}
+      keyed = @jmdict.common_entries(except: existing_ids).filter_map do |parsed|
+        entry = JSON.parse(JSON.generate(parsed))
+        next if self.class.english_senses(entry).empty?
+
+        # シー・エム and シーエム are one reading; file names need the plain one.
+        readings = entry['readings'].map { |r| r['text'] }
+        reading = readings.find { |r| EntryValidator.to_romaji(r).match?(/\A[a-z0-9_-]+\z/) } or next
+        id = entry['ent_seq'].to_i
+        @common[id] = entry
+        tier = self.class.common_tier(entry)
+        [self.class.sort_key(tier, entry, id), id, tier, entry['written_forms'].first&.fetch('text') || reading, reading]
+      end
+      number(keyed)
+    end
+
+    def number(keyed)
+      keyed.sort_by(&:first).each_with_index.map do |(_, id, tier, written, reading), idx|
+        Ranked.new(rank: idx + 1, id:, tier:, written:, reading:)
+      end
+    end
+
+    def existing_ids
+      @existing_ids ||= Dir.glob(File.join(@entries_dir, '*', '*.org')).to_set { |p| File.basename(p).to_i }
+    end
+
     def build_candidate(row, source_url:, source_sha256:)
       romaji = EntryValidator.to_romaji(row.reading)
       path = File.join(@entries_dir, (row.id / 1000).to_s, "#{row.id}-#{romaji}.org")
       return nil if File.exist?(path)
 
-      entry = JSON.parse(@jmdict_db.get_first_value('SELECT entry_json FROM entries WHERE id = ?', [row.id]))
+      entry = @common&.fetch(row.id) ||
+              JSON.parse(@jmdict_db.get_first_value('SELECT entry_json FROM entries WHERE id = ?', [row.id]))
       {
-        'level' => SOURCE_NAME,
-        'source_name' => SOURCE_NAME,
+        'level' => source_name,
+        'source_name' => source_name,
         'source_order' => row.rank,
         'written' => row.written,
         'raw_written' => row.written,
@@ -159,6 +202,8 @@ module BccwjBatch
         'warodai_cards' => BccwjBatch.warodai_cards(@warodai_db, row.written, row.reading, entry)
       }
     end
+
+    def source_name = @jmdict ? COMMON_SOURCE_NAME : SOURCE_NAME
 
     def warodai?(written, reading, entry)
       forms = ([written] + Array(entry['written_forms']).map { |k| k['text'] }).compact.uniq
