@@ -1,0 +1,198 @@
+#+TITLE: ネスティング
+#+JMDICT_ID: 1092910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ネスティング
+#+ROMAJI: nesutingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1092910-001
+:PROPERTIES:
+:TEXT: ネスティング
+:NO_KANJI: false
+:END:
+
+* Sense s-1092910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3d4636d407a60ca74f892895f082e4b9f78710d019df4e66f890f67fb6443d86
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nesting
+- nest-building
+** Ukrainian glosses
+*** uk-s-1092910-001-001
+:PROPERTIES:
+:END:
+- text :: гніздування
+** Learner notes
+*** note-s-1092910-001-001
+:PROPERTIES:
+:END:
+- UK :: Будування гнізда птахами чи підготовка житла перед народженням дитини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1092910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 68f3da9c7e30a754b19be2b96365996c40f47e4acb05f47a7cfdc3407b87717a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- nesting (of data structures, control structures, etc.)
+** Ukrainian glosses
+*** uk-s-1092910-002-001
+:PROPERTIES:
+:END:
+- text :: вкладення (структур)
+** Learner notes
+*** note-s-1092910-002-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні — розміщення одних структур чи блоків усередині інших.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1092910-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ループのネスティングが深すぎて読みにくい。
+- READING :: るーぷのねすてぃんぐがふかすぎてよみにくい。
+- UK :: Цикли вкладено надто глибоко, і код важко читати.
+- FOCUS :: ネスティング
+
+* Sense s-1092910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b87df1ad1ffaa5670f994a34e82fb87fb0b4c5d2ccc50ae267361b50c344b825
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nestbau
+*** en-s-1092910-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nisten
+** Ukrainian glosses
+
+* Sense s-1092910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: be277bccddb5b6d7d9c037232f30033507142d0e91d4cfa476e559ffae3eff0e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092910-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verschachtelung
+*** en-s-1092910-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schachtelung
+** Ukrainian glosses
+
+* Sense s-1092910-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 5ad60cfa5df03d35970a5102ea9375e004755a6f197e7143728ddc6271254a55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1092910-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beillesztés helye
+*** en-s-1092910-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: egymásba illesztés
+*** en-s-1092910-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fészekrakó
+*** en-s-1092910-005-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fészkelés
+*** en-s-1092910-005-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fészkelő
+*** en-s-1092910-005-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fészken ülő
+*** en-s-1092910-005-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kotlás
+** Ukrainian glosses

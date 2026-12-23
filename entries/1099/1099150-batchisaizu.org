@@ -1,0 +1,60 @@
+#+TITLE: バッチサイズ
+#+JMDICT_ID: 1099150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: バッチサイズ
+#+ROMAJI: batchisaizu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1099150-001
+:PROPERTIES:
+:TEXT: バッチサイズ
+:NO_KANJI: false
+:END:
+** Reading rd-1099150-002
+:PROPERTIES:
+:TEXT: バッチ・サイズ
+:NO_KANJI: false
+:END:
+
+* Sense s-1099150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 51f80f583f0ac9a195372b90fbb378547c741ba06ee9c0c1c4486598a01a082e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- batch size
+** Ukrainian glosses
+*** uk-s-1099150-001-001
+:PROPERTIES:
+:END:
+- text :: розмір партії; розмір батча
+** Learner notes
+*** note-s-1099150-001-001
+:PROPERTIES:
+:END:
+- UK :: Кількість одиниць в одній партії, зокрема зразків при навчанні нейромережі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1099150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 学習のときはバッチサイズを三十二にした。
+- READING :: がくしゅうのときはばっちさいずをさんじゅうににした。
+- UK :: Для навчання я встановив розмір батча тридцять два.
+- FOCUS :: バッチサイズ
+
