@@ -1,0 +1,148 @@
+#+TITLE: イージーオーダー
+#+JMDICT_ID: 1020820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イージーオーダー
+#+ROMAJI: iijiioodaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1020820-001
+:PROPERTIES:
+:TEXT: イージーオーダー
+:NO_KANJI: false
+:END:
+** Reading rd-1020820-002
+:PROPERTIES:
+:TEXT: イージー・オーダー
+:NO_KANJI: false
+:END:
+
+* Sense s-1020820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 74cc01d1b53cb1b58a5ed49645dfbd3000ebf7fdb2aff56f4f5ef51b3fb7e4a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1020820-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: easy order
+** English glosses
+- semi-custom-made suit
+** Ukrainian glosses
+*** uk-s-1020820-001-001
+:PROPERTIES:
+:END:
+- text :: костюм напівіндивідуального пошиття
+** Learner notes
+*** note-s-1020820-001-001
+:PROPERTIES:
+:END:
+- UK :: Костюм за готовими лекалами з підгонкою під розміри клієнта; слово утворене в Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1020820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: デパートでスーツをイージーオーダーした。
+- READING :: でぱーとですーつをいーじーおーだーした。
+- UK :: В універмазі я замовив костюм напівіндивідуального пошиття.
+- FOCUS :: イージーオーダー
+
+* Sense s-1020820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b8a6ce5b862dee37da088cbd17e91200abed5a0af9fc9bb0df29facb2e3d47a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020820-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: op bestelling gemaakt pak
+*** en-s-1020820-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kledingstuk zonder pasbeurt
+** Ukrainian glosses
+
+* Sense s-1020820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 528b85e5e7834de850922b2b942904ee837a53d6a2d54f1e63444263f97a17d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bestellung von Kleidung als Halbprodukt
+** Ukrainian glosses
+
+* Sense s-1020820-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ea5fe2b50c7332a4ee7de4fda675405f75963d8de49ce1f5b273739114edc3d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020820-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((амер.) easy order) готовое платье (европейского покроя), требующее небольшой доделки (по фигуре)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1020820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1020820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イージーオーダー

@@ -1,0 +1,114 @@
+#+TITLE: インフィールドフライ
+#+JMDICT_ID: 1024100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インフィールドフライ
+#+ROMAJI: infiirudofurai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1024100-001
+:PROPERTIES:
+:TEXT: インフィールドフライ
+:NO_KANJI: false
+:END:
+** Reading rd-1024100-002
+:PROPERTIES:
+:TEXT: インフィールド・フライ
+:NO_KANJI: false
+:END:
+
+* Sense s-1024100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eb84151de59aed36f57c66ccb0c0deed58d8dcfff05a3af8c5e75e7b0540a569
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- infield fly
+** Ukrainian glosses
+*** uk-s-1024100-001-001
+:PROPERTIES:
+:END:
+- text :: інфілд-флай (бейсбол)
+** Learner notes
+*** note-s-1024100-001-001
+:PROPERTIES:
+:END:
+- UK :: Правило, за яким легкий високий м'яч над внутрішнім полем зараховують як аут навіть без ловлі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1024100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 審判がインフィールドフライを宣告した。
+- READING :: しんぱんがいんふぃーるどふらいをせんこくした。
+- UK :: Суддя оголосив інфілд-флай.
+- FOCUS :: インフィールドフライ
+
+* Sense s-1024100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 05176f9b73333634f141a37884529d5805944525235d5dd28a4520a3d2998be6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1024100-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {honkb.} infield fly
+** Ukrainian glosses
+
+* Sense s-1024100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 885ff1860bb2f1e4ff1de10428612c332f3e8a25ed3c756e3298f981d5757c70
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1024100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Infield-Fly
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1024100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1024100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インフィールドフライ

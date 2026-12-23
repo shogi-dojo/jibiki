@@ -1,0 +1,169 @@
+#+TITLE: アフレコ
+#+JMDICT_ID: 1018060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アフレコ
+#+ROMAJI: afureko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1018060-001
+:PROPERTIES:
+:TEXT: アフレコ
+:NO_KANJI: false
+:END:
+
+* Sense s-1018060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bc60f928920f740ce9b6cc28f1bd1a4888a8ddce5b3a5e9b95eab673d8c2af7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- アフターレコーディング
+** English glosses
+- postrecording (dialogue or sounds)
+- post-synchronization
+- dubbing
+- automated dialogue replacement
+- ADR
+** Ukrainian glosses
+*** uk-s-1018060-001-001
+:PROPERTIES:
+:END:
+- text :: озвучення; дубляж після зйомки
+** Learner notes
+*** note-s-1018060-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне скорочення від アフターレコーディング; так кажуть про роботу сейю над аніме.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1018060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 声優はスタジオでアフレコをしている。
+- READING :: せいゆうはすたじおであふれこをしている。
+- UK :: Актори озвучення записують голоси в студії.
+- FOCUS :: アフレコ
+
+* Sense s-1018060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 857c4878c8062189562617b5908be06dceb225c943dbbe5f68f4e0b06c8e7193
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018060-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nasynchronisatie
+*** en-s-1018060-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dubbing
+** Ukrainian glosses
+
+* Sense s-1018060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 81914976983af61cb117354301832ab06f5c7c2330480001c5bec15765fe6390
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018060-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachvertonung
+** Ukrainian glosses
+
+* Sense s-1018060-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2660dcf164d9d3a1ec5611b8e739e3516ee23c1fe5d68d050f59fed81fcf3b73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018060-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((сокр. амер.) after-recording) озвучивание кинофильма (заснятого в немом варианте)
+** Ukrainian glosses
+
+* Sense s-1018060-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 67115b92beb93c327beed2c784710a7c4a9aee77b0e148777db412ff2b5ad45e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018060-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sincronización posterior
+*** en-s-1018060-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: imágenes con sonido)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1018060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1018060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アフレコ

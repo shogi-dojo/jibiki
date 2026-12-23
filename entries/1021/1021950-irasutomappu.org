@@ -1,0 +1,96 @@
+#+TITLE: イラストマップ
+#+JMDICT_ID: 1021950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イラストマップ
+#+ROMAJI: irasutomappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1021950-001
+:PROPERTIES:
+:TEXT: イラストマップ
+:NO_KANJI: false
+:END:
+** Reading rd-1021950-002
+:PROPERTIES:
+:TEXT: イラスト・マップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1021950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca6d689311a881e52e78120741b170c022f009d553e93eeee49208dca0da3661
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- illustrated map
+** Ukrainian glosses
+*** uk-s-1021950-001-001
+:PROPERTIES:
+:END:
+- text :: ілюстрована мапа
+** Learner notes
+*** note-s-1021950-001-001
+:PROPERTIES:
+:END:
+- UK :: Мапа з малюнками пам'яток і крамниць, яку роздають туристам; слово утворене в Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1021950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅で町のイラストマップをもらった。
+- READING :: えきでまちのいらすとまっぷをもらった。
+- UK :: На вокзалі мені дали ілюстровану мапу міста.
+- FOCUS :: イラストマップ
+
+* Sense s-1021950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3f23818941da56f78aacdcfd7838ad81b90f55cd163046a83688314933ec2c74
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1021950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bebilderte Landkarte
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1021950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1021950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イラストマップ

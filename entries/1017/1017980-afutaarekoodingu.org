@@ -1,0 +1,110 @@
+#+TITLE: アフターレコーディング
+#+JMDICT_ID: 1017980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アフターレコーディング
+#+ROMAJI: afutaarekoodingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1017980-001
+:PROPERTIES:
+:TEXT: アフターレコーディング
+:NO_KANJI: false
+:END:
+** Reading rd-1017980-002
+:PROPERTIES:
+:TEXT: アフター・レコーディング
+:NO_KANJI: false
+:END:
+
+* Sense s-1017980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e114a3c9b4cea01b2044eda52226ed1999b43af68e15b0397fb4a5b6cb18371
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- アフレコ
+*** Language sources
+**** Language source ls-s-1017980-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: after recording
+** English glosses
+- postrecording (dialogue or sounds)
+- post-synchronization
+- dubbing
+- automated dialogue replacement
+- ADR
+** Ukrainian glosses
+*** uk-s-1017980-001-001
+:PROPERTIES:
+:END:
+- text :: озвучення після зйомки; постсинхронізація
+** Learner notes
+*** note-s-1017980-001-001
+:PROPERTIES:
+:END:
+- UK :: Повна форма; звичайно кажуть скорочено アフレコ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1017980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この映画の声はアフターレコーディングで入れた。
+- READING :: このえいがのこえはあふたーれこーでぃんぐでいれた。
+- UK :: Голоси в цьому фільмі записали вже після зйомки.
+- FOCUS :: アフターレコーディング
+
+* Sense s-1017980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b51a897999bec77e47c591a0640636df45bda3c1bd91062a4ecef002cd6246c0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1017980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachvertonung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1017980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1017980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アフターレコーディング

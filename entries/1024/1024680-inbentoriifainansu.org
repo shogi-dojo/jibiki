@@ -1,0 +1,96 @@
+#+TITLE: インベントリーファイナンス
+#+JMDICT_ID: 1024680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インベントリーファイナンス
+#+ROMAJI: inbentoriifainansu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1024680-001
+:PROPERTIES:
+:TEXT: インベントリーファイナンス
+:NO_KANJI: false
+:END:
+** Reading rd-1024680-002
+:PROPERTIES:
+:TEXT: インベントリー・ファイナンス
+:NO_KANJI: false
+:END:
+
+* Sense s-1024680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f81171ae3a100253594d8ad16aa311c7a9fb00a90e640c1a8da71897d4e2d56
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inventory finance
+** Ukrainian glosses
+*** uk-s-1024680-001-001
+:PROPERTIES:
+:END:
+- text :: кредитування під товарні запаси
+** Learner notes
+*** note-s-1024680-001-001
+:PROPERTIES:
+:END:
+- UK :: Позика, забезпечена товарами на складі компанії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1024680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社はインベントリーファイナンスで資金を借りた。
+- READING :: かいしゃはいんべんとりーふぁいなんすでしきんをかりた。
+- UK :: Компанія позичила гроші під заставу товарних запасів.
+- FOCUS :: インベントリーファイナンス
+
+* Sense s-1024680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8aa38d5c70b75219c8888f6434da2c8ce08d3810d7c4a719a0f822b9a24d0426
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1024680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inventarfinanzierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1024680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1024680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インベントリーファイナンス

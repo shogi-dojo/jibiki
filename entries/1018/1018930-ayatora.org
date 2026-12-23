@@ -1,0 +1,191 @@
+#+TITLE: アヤトラ
+#+JMDICT_ID: 1018930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アヤトラ
+#+ROMAJI: ayatora
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1018930-001
+:PROPERTIES:
+:TEXT: アヤトラ
+:NO_KANJI: false
+:END:
+** Reading rd-1018930-002
+:PROPERTIES:
+:TEXT: アーヤトッラー
+:NO_KANJI: false
+:END:
+
+* Sense s-1018930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 44c7fa584dbe719022ec5a289e1f19f6278a0011b1d4da812dfd60a58fae3b8b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1018930-001-001
+:PROPERTIES:
+:LANG: per
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- ayatollah
+** Ukrainian glosses
+*** uk-s-1018930-001-001
+:PROPERTIES:
+:END:
+- text :: аятола
+** Learner notes
+*** note-s-1018930-001-001
+:PROPERTIES:
+:END:
+- UK :: Високий духовний титул у шиїтському ісламі; трапляється переважно в новинах про Іран.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1018930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ニュースでアヤトラの演説が紹介された。
+- READING :: にゅーすであやとらのえんぜつがしょうかいされた。
+- UK :: У новинах показали промову аятоли.
+- FOCUS :: アヤトラ
+
+* Sense s-1018930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a185972b75df6145ebc44435d89226b1efc9213b07e130dafc4f4a1ea70c0f69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018930-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ayatollah
+** Ukrainian glosses
+
+* Sense s-1018930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 50c94ec322ff89cc1e03e94be59dcacff6e1a065f7c406ce84e422211c2f6a2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ayatollah (schiitischer Ehrentitel)
+*** en-s-1018930-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ayatollah
+*** en-s-1018930-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ajatollah (Ehrentitel für geistliche Würdenträger im schiitischen Islam)
+** Ukrainian glosses
+
+* Sense s-1018930-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4637aea15b021d6b70afc298555cda842fb0b96e87392a560a0f2dabb82cbac5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018930-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ayatolá
+** Ukrainian glosses
+
+* Sense s-1018930-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 22380c7fb9f406355493fb2e0625db3695c45f09edb8bda90707bfb4da8acb8f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1018930-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ayatolla
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1018930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1018930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アヤトラ
+** Accent accent-rd-1018930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1018930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アヤトラ

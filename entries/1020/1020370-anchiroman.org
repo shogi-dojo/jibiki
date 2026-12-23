@@ -1,0 +1,125 @@
+#+TITLE: アンチロマン
+#+JMDICT_ID: 1020370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アンチロマン
+#+ROMAJI: anchiroman
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1020370-001
+:PROPERTIES:
+:TEXT: アンチロマン
+:NO_KANJI: false
+:END:
+
+* Sense s-1020370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9bbc11626143b35d83ad93cc0794731c188f2deec186e62899f76a56f7210e19
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1020370-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- anti-roman
+** Ukrainian glosses
+*** uk-s-1020370-001-001
+:PROPERTIES:
+:END:
+- text :: антироман
+** Learner notes
+*** note-s-1020370-001-001
+:PROPERTIES:
+:END:
+- UK :: Напрям французької прози середини XX століття, що відкидав звичний сюжет і героя; японською також 反小説.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1020370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大学でアンチロマンの作品を読んだ。
+- READING :: だいがくであんちろまんのさくひんをよんだ。
+- UK :: В університеті ми читали твори антироману.
+- FOCUS :: アンチロマン
+
+* Sense s-1020370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2e475af9f8310d723c663e268040cdf7b46f764c4b0b066152e396e0a0f18f5f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020370-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {lett.} antiroman
+** Ukrainian glosses
+
+* Sense s-1020370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9ea9b304d33e377f4b879cc2933e279f1ebdf5fffc9ed68820d9ada56c644073
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020370-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antiroman
+*** en-s-1020370-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nouveau Roman (experimentelle Form des Romans; erstmals von J.-P. Sartre für die Romane von N. Sarraute benutzt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1020370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1020370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アンチロマン

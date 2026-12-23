@@ -1,0 +1,172 @@
+#+TITLE: ウォームギヤ
+#+JMDICT_ID: 1026580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウォームギヤ
+#+ROMAJI: woomugiya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1026580-001
+:PROPERTIES:
+:TEXT: ウォームギヤ
+:NO_KANJI: false
+:END:
+** Reading rd-1026580-002
+:PROPERTIES:
+:TEXT: ウォームギア
+:NO_KANJI: false
+:END:
+** Reading rd-1026580-003
+:PROPERTIES:
+:TEXT: ウォーム・ギヤ
+:NO_KANJI: false
+:END:
+** Reading rd-1026580-004
+:PROPERTIES:
+:TEXT: ウォーム・ギア
+:NO_KANJI: false
+:END:
+** Reading rd-1026580-005
+:PROPERTIES:
+:TEXT: ウオームギヤ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1026580-006
+:PROPERTIES:
+:TEXT: ウオームギア
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1026580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 832597373da7e7f3ae988ccab66d80d068d554a854d61db4c028e0cd2a87a0aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- worm gear
+** Ukrainian glosses
+*** uk-s-1026580-001-001
+:PROPERTIES:
+:END:
+- text :: черв'ячна передача
+** Learner notes
+*** note-s-1026580-001-001
+:PROPERTIES:
+:END:
+- UK :: Механічна передача з гвинтом-черв'яком і зубчастим колесом, що різко знижує швидкість обертання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1026580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この機械にはウォームギヤが使われている。
+- READING :: このきかいにはうぉーむぎやがつかわれている。
+- UK :: У цьому механізмі використано черв'ячну передачу.
+- FOCUS :: ウォームギヤ
+
+* Sense s-1026580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cf1369f70a27ee8382e9de46bd93f27d79232e829da7b495822bcb622797ebcd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneckenrad
+*** en-s-1026580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneckengetriebe
+** Ukrainian glosses
+
+* Sense s-1026580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 34f379fd1a993d05a01e24894bc7a3be272c6f81ddf02ecf76f92dcc604675c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026580-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csigahajtás
+** Ukrainian glosses
+
+* Sense s-1026580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7791eac2c6406f0c831fe481ccf1582b238c533681d417c37e8fa5c82a8a3b58
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026580-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snäckdrev
+*** en-s-1026580-004-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snäckväxel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1026580-006-001
+:PROPERTIES:
+:TARGET_ID: rd-1026580-006
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウオームギア

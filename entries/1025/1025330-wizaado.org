@@ -1,0 +1,184 @@
+#+TITLE: ウィザード
+#+JMDICT_ID: 1025330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウィザード
+#+ROMAJI: wizaado
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1025330-001
+:PROPERTIES:
+:TEXT: ウィザード
+:NO_KANJI: false
+:END:
+** Reading rd-1025330-002
+:PROPERTIES:
+:TEXT: ウイザード
+:NO_KANJI: false
+:END:
+
+* Sense s-1025330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 36615fa927f1d0b4bc6b9602eeb4bf2c14368333c69b83d91824aabfce7fdcf2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wizard
+** Ukrainian glosses
+*** uk-s-1025330-001-001
+:PROPERTIES:
+:END:
+- text :: чарівник; маг
+** Learner notes
+*** note-s-1025330-001-001
+:PROPERTIES:
+:END:
+- UK :: Про чаклуна з казок і фентезі, а переносно — про видатного майстра своєї справи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1025330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この本にはウィザードがたくさん出てくる。
+- READING :: このほんにはうぃざーどがたくさんでてくる。
+- UK :: У цій книжці багато чарівників.
+- FOCUS :: ウィザード
+
+* Sense s-1025330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 92adccf2f39a08bf36bdd76c0e3d04c1ab592d7f994bc3d74d294a30649efa0b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- wizard (software)
+- setup assistant
+** Ukrainian glosses
+*** uk-s-1025330-002-001
+:PROPERTIES:
+:END:
+- text :: майстер налаштування (програма)
+** Learner notes
+*** note-s-1025330-002-001
+:PROPERTIES:
+:END:
+- UK :: Програма-помічник, що крок за кроком веде користувача через встановлення чи налаштування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1025330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4408bba214916267ccf714bc15370dca84c23a2ccc82545fee576aabf16919f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025330-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Assistent
+*** en-s-1025330-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wizard
+** Ukrainian glosses
+
+* Sense s-1025330-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 460f56342facdc173be05988cbe932e0160d1f969082c4e8639a25e69a78931b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025330-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: varázsló
+** Ukrainian glosses
+
+* Sense s-1025330-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ea17264bd54e1ee0c1335f3fb0fde76e5e81f3daf72f78a4e64981e92bd270cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025330-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) wizard) (вчт.) модуль оперативной помощи
+** Ukrainian glosses
+
+* Sense s-1025330-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: cb66419381b75b54aab7cb42b4ba576df92971678792e6bed5015b89278d0bfb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025330-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: häxmästare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1025330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1025330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウィザード

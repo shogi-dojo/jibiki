@@ -1,0 +1,98 @@
+#+TITLE: イージーリスニング
+#+JMDICT_ID: 1020860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イージーリスニング
+#+ROMAJI: iijiirisuningu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1020860-001
+:PROPERTIES:
+:TEXT: イージーリスニング
+:NO_KANJI: false
+:END:
+** Reading rd-1020860-002
+:PROPERTIES:
+:TEXT: イージー・リスニング
+:NO_KANJI: false
+:END:
+
+* Sense s-1020860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f873886c300b55a6f9c1fc147eaa68e8df0c343650a911fc5877d36984cadc1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- easy listening music
+** Ukrainian glosses
+*** uk-s-1020860-001-001
+:PROPERTIES:
+:END:
+- text :: легка музика; музика для релаксу
+** Learner notes
+*** note-s-1020860-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від イージーリスニングミュージック: спокійна інструментальна музика для фону.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1020860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カフェでイージーリスニングが流れていた。
+- READING :: かふぇでいーじーりすにんぐがながれていた。
+- UK :: У кав'ярні грала легка музика.
+- FOCUS :: イージーリスニング
+
+* Sense s-1020860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 64e9825f8f6330241cd6df0d6e0c5c181380ed0493d318f854db29ae72ae3b5e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1020860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leichte Musik
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1020860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1020860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イージーリスニング

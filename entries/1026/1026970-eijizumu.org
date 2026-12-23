@@ -1,0 +1,168 @@
+#+TITLE: エイジズム
+#+JMDICT_ID: 1026970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エイジズム
+#+ROMAJI: eijizumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1026970-001
+:PROPERTIES:
+:TEXT: エイジズム
+:NO_KANJI: false
+:END:
+** Reading rd-1026970-002
+:PROPERTIES:
+:TEXT: エージズム
+:NO_KANJI: false
+:END:
+
+* Sense s-1026970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 17ce7c57c076307e560d9e32d70a02ae1354813e4d4d9f21d3e59a0df7d17088
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 年齢差別
+** English glosses
+- agism
+- ageism
+** Ukrainian glosses
+*** uk-s-1026970-001-001
+:PROPERTIES:
+:END:
+- text :: ейджизм; дискримінація за віком
+** Learner notes
+*** note-s-1026970-001-001
+:PROPERTIES:
+:END:
+- UK :: Упереджене ставлення до людей через їхній вік, особливо до літніх; японською також 年齢差別.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1026970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社でのエイジズムが問題になっている。
+- READING :: かいしゃでのえいじずむがもんだいになっている。
+- UK :: Дискримінація за віком на роботі стала проблемою.
+- FOCUS :: エイジズム
+
+* Sense s-1026970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a151948733a28d88274024a303243a63ae1fbfe6efe5b9fb9c7921e55d0835c2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026970-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leeftijdsdiscriminatie
+** Ukrainian glosses
+
+* Sense s-1026970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 733bdbfc9c09a139009e55cae31176522ab487538e610fc2fe7eb9e12c874e9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026970-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ageism
+*** en-s-1026970-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Altersdiskriminierung
+** Ukrainian glosses
+
+* Sense s-1026970-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 694d0088d2b016d70478eb44922a18f5223ed34a79cc9cdc20ce345ee76aef50
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1026970-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: agism
+*** en-s-1026970-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ageism
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1026970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1026970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エイジズム
+** Accent accent-rd-1026970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1026970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: エージズム

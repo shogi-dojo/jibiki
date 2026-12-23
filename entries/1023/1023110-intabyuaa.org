@@ -1,0 +1,206 @@
+#+TITLE: インタビュアー
+#+JMDICT_ID: 1023110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インタビュアー
+#+ROMAJI: intabyuaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1023110-001
+:PROPERTIES:
+:TEXT: インタビュアー
+:NO_KANJI: false
+:END:
+** Reading rd-1023110-002
+:PROPERTIES:
+:TEXT: インタヴュアー
+:NO_KANJI: false
+:END:
+** Reading rd-1023110-003
+:PROPERTIES:
+:TEXT: インタビューアー
+:NO_KANJI: false
+:END:
+
+* Sense s-1023110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 545c443ee0cd4d8f0767f536c00506f2bc721e961d221c25c189e18770b4c3d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- interviewer
+** Ukrainian glosses
+*** uk-s-1023110-001-001
+:PROPERTIES:
+:END:
+- text :: інтерв'юер; той, хто бере інтерв'ю
+** Learner notes
+*** note-s-1023110-001-001
+:PROPERTIES:
+:END:
+- UK :: Журналіст чи працівник, що ставить запитання; співрозмовника називають インタビュイー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1023110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: インタビュアーの質問に丁寧に答えた。
+- READING :: いんたびゅあーのしつもんにていねいにこたえた。
+- UK :: Я ввічливо відповідав на запитання інтерв'юера.
+- FOCUS :: インタビュアー
+
+* Sense s-1023110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 98729d65183848fc17a7b72dcb42636e195a19ec07568a1e7186ea430400660d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023110-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: interviewer
+*** en-s-1023110-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vragensteller
+** Ukrainian glosses
+
+* Sense s-1023110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8712e5e045257438d3e9755e2190564e2f52f98c1714ebddb5ec15b3b719e470
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023110-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Interviewer
+** Ukrainian glosses
+
+* Sense s-1023110-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4d16fea55eee089d829b880d03c5b74b00ad0b863c9d94360986dc6b43aa47a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023110-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: interjúvoló
+*** en-s-1023110-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kikérdező
+** Ukrainian glosses
+
+* Sense s-1023110-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4e4d0e48772177a29309cbddb8ca2b50e6c33ca6eb6c819563623a736f3b99a5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023110-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: entrevistador (eng: interviewer)
+** Ukrainian glosses
+
+* Sense s-1023110-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 2f2871166dbe17935a57883b54776100800bf28f07a74dbe6c048fb78b161451
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023110-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: intervjuare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1023110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1023110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インタビュアー
+** Accent accent-rd-1023110-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1023110-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インタビューアー

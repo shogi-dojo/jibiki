@@ -1,0 +1,91 @@
+#+TITLE: インテグレート
+#+JMDICT_ID: 1023380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インテグレート
+#+ROMAJI: integureeto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1023380-001
+:PROPERTIES:
+:TEXT: インテグレート
+:NO_KANJI: false
+:END:
+
+* Sense s-1023380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 583a48084bf97a70dd8a14cfbf02c97c752d07aa7643bff9f295e60e827e1361
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- integrate
+** Ukrainian glosses
+*** uk-s-1023380-001-001
+:PROPERTIES:
+:END:
+- text :: інтегрувати; об'єднувати
+** Learner notes
+*** note-s-1023380-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне чи ділове слово: インテグレートする — поєднати системи в одне ціле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1023380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二つのシステムをインテグレートした。
+- READING :: ふたつのしすてむをいんてぐれーとした。
+- UK :: Ми інтегрували дві системи.
+- FOCUS :: インテグレート
+
+* Sense s-1023380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cd02acea26c4a6fbab9efbff69818172dd7681f23acf3589e53776675b59ef34
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1023380-002-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: integrera
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1023380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1023380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: インテグレート

@@ -1,0 +1,199 @@
+#+TITLE: ウェディング
+#+JMDICT_ID: 1025800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウェディング
+#+ROMAJI: wedingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1025800-001
+:PROPERTIES:
+:TEXT: ウェディング
+:NO_KANJI: false
+:END:
+** Reading rd-1025800-002
+:PROPERTIES:
+:TEXT: ウエディング
+:NO_KANJI: false
+:END:
+
+* Sense s-1025800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83e4c3ea0b9170065cd3be65a3c386474e3e3302b000d1a0c10656ccc00145f7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wedding
+** Ukrainian glosses
+*** uk-s-1025800-001-001
+:PROPERTIES:
+:END:
+- text :: весілля; весільний
+** Learner notes
+*** note-s-1025800-001-001
+:PROPERTIES:
+:END:
+- UK :: Здебільшого як перша частина слова: ウェディングドレス, ウェディングケーキ; саме весілля — 結婚式.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1025800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 友達のウェディングに招待された。
+- READING :: ともだちのうぇでぃんぐにしょうたいされた。
+- UK :: Мене запросили на весілля подруги.
+- FOCUS :: ウェディング
+
+* Sense s-1025800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7cdd11ec041be930b9956a8e2a8bca6c997244fd10e4144b5d0fda978ce5a2e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025800-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: huwelijksplechtigheid
+*** en-s-1025800-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: huwelijk
+*** en-s-1025800-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bruiloft
+*** en-s-1025800-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trouwerij
+** Ukrainian glosses
+
+* Sense s-1025800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2508638a565cb8f99d7e12c8efe393c76bc775f58188363f894aa0f64f719d2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heiraten
+*** en-s-1025800-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hochzeit
+** Ukrainian glosses
+
+* Sense s-1025800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 16b40a0c6ed57c47d57fe64bb0b5e8e05d9c8842e21d7b687e89604b6262469c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025800-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: esküvő
+** Ukrainian glosses
+
+* Sense s-1025800-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: e99b457f0b94be2c9ee6c1d53d7e2ffb9b244b4019468b232f2ed88b170b9f8f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1025800-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bröllop
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1025800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1025800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウェディング
+** Accent accent-rd-1025800-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1025800-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ウエディング
