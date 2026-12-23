@@ -228,6 +228,9 @@ module EntryValidator
           errors << "Line #{line_num} READING does not spell out the JA sentence above it " \
                     "(missing, extra or changed kana): #{reading_val}"
         end
+        if previous.start_with?('- JA :: ') && reading_val.match?(/[ \u3000]/) && !previous[8..].match?(/[ \u3000]/)
+          errors << "Line #{line_num} READING has a space the JA sentence does not: #{reading_val}"
+        end
       end
 
       if line =~ /^- text ::\s*$/ && current_heading&.start_with?('uk-s-')
@@ -420,6 +423,28 @@ module EntryValidator
           end
         end
       end
+    end
+
+    # Notes and examples sit in their own section, and an example is complete.
+    section = nil
+    lines.each_with_index do |line, idx|
+      section = line[/^\*\* (.*)$/, 1] if line.start_with?('* ', '** ')
+      next unless line.start_with?('*** ex-', '*** note-')
+
+      home = line.start_with?('*** ex-') ? 'Examples' : 'Learner notes'
+      id = line.delete_prefix('*** ')
+      errors << "Line #{idx + 1} #{id} is outside '#{home}'" unless section == home
+      next unless home == 'Examples'
+
+      offset = idx + 1
+      labels = []
+      while lines[offset] && !lines[offset].start_with?('*')
+        label = lines[offset][/^- ([A-Z]+) :: \S/, 1]
+        labels << label if label
+        offset += 1
+      end
+      missing = %w[JA READING UK] - labels
+      errors << "Line #{idx + 1} #{id} has no #{missing.join(', ')}" unless missing.empty?
     end
 
     # Schema v2 LEARNER_PRIORITY example requirement (§10/§18): a sense marked

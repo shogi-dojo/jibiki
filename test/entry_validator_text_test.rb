@@ -34,6 +34,21 @@ class EntryValidatorTextTest < Minitest::Test
     assert(errors.any? { |error| error.include?('does not spell out the JA sentence') }, errors.inspect)
   end
 
+  def test_rejects_an_example_without_its_text_and_blocks_outside_their_section
+    empty = AO.sub(/^(\*\*\* ex-[^\n]*\n:PROPERTIES:\n.*?:END:\n)(?:- .*\n)+/m, '\\1')
+    assert(EntryValidator.validate_text(empty).any? { |error| error.include?('has no JA, READING, UK') })
+
+    loose = AO.sub("** Learner notes\n", '')
+    assert(EntryValidator.validate_text(loose).any? { |error| error.include?("is outside 'Learner notes'") })
+  end
+
+  def test_rejects_a_space_the_sentence_does_not_have_in_its_reading
+    line = AO.lines.find { |l| l.start_with?('- READING :: ') }
+    errors = EntryValidator.validate_text(AO.sub(line, line.sub(/(.)。/, ' \\1。')))
+
+    assert(errors.any? { |error| error.include?('READING has a space') }, errors.inspect)
+  end
+
   def test_run_reports_json_and_fails_the_batch
     io = StringIO.new
     code = EntryValidator.run([File.join(ROOT, 'entries/does-not-exist.org')], io: io, json: true)

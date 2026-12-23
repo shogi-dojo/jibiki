@@ -880,6 +880,9 @@ A strict validator must reject:
 - a Cyrillic letter touching kana or kanji on any line (`舌なмずり`, `про投球`):
   a mistyped letter or a missing space;
 - kanji in `- READING ::` fields (which must be kana-only furigana);
+- a space in a `READING` whose `JA` sentence has none;
+- an example without `JA`, `READING` or `UK`;
+- a learner note or example outside its own section (§8);
 - an empty `- text ::` list item in a Ukrainian gloss block;
 - a `ROMAJI` header that does not match the computed transliteration of `PRIMARY_READING`;
 - an unrecognised `JMDICT_SOURCE_SHA256` archive hash;
