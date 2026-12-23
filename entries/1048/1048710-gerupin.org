@@ -1,0 +1,124 @@
+#+TITLE: ゲルピン
+#+JMDICT_ID: 1048710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲルピン
+#+ROMAJI: gerupin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048710-001
+:PROPERTIES:
+:TEXT: ゲルピン
+:NO_KANJI: false
+:END:
+
+* Sense s-1048710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c0f04f484b790aef4fd63951df269070a2a8b25b741129c5a572bbb10b33c83
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Language sources
+**** Language source ls-s-1048710-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Geld
+**** Language source ls-s-1048710-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: false
+:END:
+- text :: pinch
+** English glosses
+- money-shortage crisis
+** Ukrainian glosses
+*** uk-s-1048710-001-001
+:PROPERTIES:
+:END:
+- text :: безгрошів'я; грошова скрута
+** Learner notes
+*** note-s-1048710-001-001
+:PROPERTIES:
+:END:
+- UK :: Застарілий студентський жаргон: ゲルト «гроші» + ピンチ «скрута».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 給料日前でゲルピンだ。
+- READING :: きゅうりょうびまえでげるぴんだ。
+- UK :: Перед зарплатою в мене повне безгрошів'я.
+- FOCUS :: ゲルピン
+
+* Sense s-1048710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 225d9ca5dc5a1b03c492f468b22cbe6c8c82cee91ef7e7d4d3fccb171dfce4f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geldknappheit
+*** en-s-1048710-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abgebranntheit
+*** en-s-1048710-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pleite-Sein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゲルピン

@@ -1,0 +1,96 @@
+#+TITLE: サインプレー
+#+JMDICT_ID: 1056250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サインプレー
+#+ROMAJI: sainpuree
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056250-001
+:PROPERTIES:
+:TEXT: サインプレー
+:NO_KANJI: false
+:END:
+** Reading rd-1056250-002
+:PROPERTIES:
+:TEXT: サイン・プレー
+:NO_KANJI: false
+:END:
+
+* Sense s-1056250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 67d66634df8a7b20d014240da6b8f413bef6ba705524726d8295d7068993a52c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sign play
+** Ukrainian glosses
+*** uk-s-1056250-001-001
+:PROPERTIES:
+:END:
+- text :: розіграш за умовним знаком
+** Learner notes
+*** note-s-1056250-001-001
+:PROPERTIES:
+:END:
+- UK :: У бейсболі, волейболі: заздалегідь домовлена комбінація, яку починають за таємним знаком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 監督の指示でサインプレーが成功した。
+- READING :: かんとくのしじでさいんぷれーがせいこうした。
+- UK :: За вказівкою тренера розіграш за умовним знаком вдався.
+- FOCUS :: サインプレー
+
+* Sense s-1056250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f548cbea9d11ab507a12b5ed4e1f6605a09c80dba139fda1c0e45f19c100fb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spiel, bei dem man sich mit Zeichen verständigt, die der Gegner nicht bemerkt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1056250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サインプレー

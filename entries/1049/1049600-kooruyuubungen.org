@@ -1,0 +1,99 @@
+#+TITLE: コールユーブンゲン
+#+JMDICT_ID: 1049600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コールユーブンゲン
+#+ROMAJI: kooruyuubungen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1049600-001
+:PROPERTIES:
+:TEXT: コールユーブンゲン
+:NO_KANJI: false
+:END:
+
+* Sense s-1049600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6710c87ac6c890bec1364efe288578fa5a993c606c5ba10dd4345c0d46d9c87
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1049600-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Chorübungen
+** English glosses
+- choir exercises
+** Ukrainian glosses
+*** uk-s-1049600-001-001
+:PROPERTIES:
+:END:
+- text :: хорові вправи (збірник сольфеджіо)
+** Learner notes
+*** note-s-1049600-001-001
+:PROPERTIES:
+:END:
+- UK :: Відомий у Японії збірник вокальних вправ Ф. Вюльнера, за яким вчать сольфеджіо в музичних школах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1049600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 音大の受験のためにコールユーブンゲンを練習している。
+- READING :: おんだいのじゅけんのためにこーるゆーぶんげんをれんしゅうしている。
+- UK :: Готуючись до вступу в музичний виш, я вправляюся за збірником хорових вправ.
+- FOCUS :: コールユーブンゲン
+
+* Sense s-1049600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77fabcb66a37d1d8ab1ed9c3137f8819580cc47290d7eebed7367113cd42335d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1049600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chorübungen (Liedsammlung von Franz Wüllner; 3 Bd.; 1876)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1049600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1049600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コールユーブンゲン

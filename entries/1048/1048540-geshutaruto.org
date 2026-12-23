@@ -1,0 +1,99 @@
+#+TITLE: ゲシュタルト
+#+JMDICT_ID: 1048540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲシュタルト
+#+ROMAJI: geshutaruto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048540-001
+:PROPERTIES:
+:TEXT: ゲシュタルト
+:NO_KANJI: false
+:END:
+
+* Sense s-1048540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 015aa5be412e1d7f5379335a8af63c237c60dbf9ee5a4d5b84b8e33736a4d9a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1048540-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- gestalt
+** Ukrainian glosses
+*** uk-s-1048540-001-001
+:PROPERTIES:
+:END:
+- text :: гештальт; цілісний образ
+** Learner notes
+*** note-s-1048540-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін психології: ціле, яке сприймають як щось більше за суму частин; відомий вислів ゲシュタルト崩壊.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 人は形をゲシュタルトとしてとらえる。
+- READING :: ひとはかたちをげしゅたるととしてとらえる。
+- UK :: Людина сприймає форми як гештальт, тобто цілісно.
+- FOCUS :: ゲシュタルト
+
+* Sense s-1048540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ca6a895482422ac21fa0fb246b02cb9afc2f5cbbf5a65e6a353ce3503208e28
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gestalt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゲシュタルト

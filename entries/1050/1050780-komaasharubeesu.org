@@ -1,0 +1,96 @@
+#+TITLE: コマーシャルベース
+#+JMDICT_ID: 1050780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コマーシャルベース
+#+ROMAJI: komaasharubeesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1050780-001
+:PROPERTIES:
+:TEXT: コマーシャルベース
+:NO_KANJI: false
+:END:
+** Reading rd-1050780-002
+:PROPERTIES:
+:TEXT: コマーシャル・ベース
+:NO_KANJI: false
+:END:
+
+* Sense s-1050780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 908ba28a0be943821d61be57f338fc7bfdd368890803427aa557082f7ce6ce35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- commercial base
+** Ukrainian glosses
+*** uk-s-1050780-001-001
+:PROPERTIES:
+:END:
+- text :: комерційна основа; комерційна вигідність
+** Learner notes
+*** note-s-1050780-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай у виразі コマーシャルベースに乗る — «стати прибутковим, вийти на ринок».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1050780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この技術はまだコマーシャルベースに乗っていない。
+- READING :: このぎじゅつはまだこまーしゃるべーすにのっていない。
+- UK :: Ця технологія ще не стала комерційно вигідною.
+- FOCUS :: コマーシャルベース
+
+* Sense s-1050780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d583bb1e0adee648103e107ac30d53cf5cd49e857c70e742783798d401f3cf66
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1050780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kommerzielle Basis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1050780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1050780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コマーシャルベース

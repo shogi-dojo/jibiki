@@ -1,0 +1,117 @@
+#+TITLE: ゲルマニウム
+#+JMDICT_ID: 1048720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲルマニウム
+#+ROMAJI: gerumaniumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1048720-001
+:PROPERTIES:
+:TEXT: ゲルマニウム
+:NO_KANJI: false
+:END:
+
+* Sense s-1048720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 43690c43dfa1034ba1703e6e47c388e93fb8d82f0477ad5cc10082c6fbb16447
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1048720-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- germanium (Ge)
+** Ukrainian glosses
+*** uk-s-1048720-001-001
+:PROPERTIES:
+:END:
+- text :: германій
+** Learner notes
+*** note-s-1048720-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімічний елемент Ge, напівпровідник; в Японії відомий і з «лікувальних» браслетів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1048720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゲルマニウムは半導体の材料になる。
+- READING :: げるまにうむははんどうたいのざいりょうになる。
+- UK :: Германій використовують як матеріал для напівпровідників.
+- FOCUS :: ゲルマニウム
+
+* Sense s-1048720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c47b315c4e57107235d608ad660d505f98463ee977daa454daf90f7c58ad5e94
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048720-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) germanium) (хим.) германий
+** Ukrainian glosses
+
+* Sense s-1048720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d4b3971320ae13a805e0187c32c8b998d20110cf6e97285fbfb588282a5a17c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1048720-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: germanio
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1048720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1048720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゲルマニウム

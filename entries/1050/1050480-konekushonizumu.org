@@ -1,0 +1,91 @@
+#+TITLE: コネクショニズム
+#+JMDICT_ID: 1050480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コネクショニズム
+#+ROMAJI: konekushonizumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1050480-001
+:PROPERTIES:
+:TEXT: コネクショニズム
+:NO_KANJI: false
+:END:
+
+* Sense s-1050480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 81b359a7c4617a49ed01128633ebf5c0e87f268fda0dd3e8df98854e8a43c5df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- connectionism
+** Ukrainian glosses
+*** uk-s-1050480-001-001
+:PROPERTIES:
+:END:
+- text :: конекціонізм
+** Learner notes
+*** note-s-1050480-001-001
+:PROPERTIES:
+:END:
+- UK :: Напрям когнітивної науки, що моделює мислення за допомогою нейронних мереж.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1050480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コネクショニズムは人工知能の研究に大きな影響を与えた。
+- READING :: こねくしょにずむはじんこうちのうのけんきゅうにおおきなえいきょうをあたえた。
+- UK :: Конекціонізм дуже вплинув на дослідження штучного інтелекту.
+- FOCUS :: コネクショニズム
+
+* Sense s-1050480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6e3200efa1e92f36398f8950ab93dec7d30672322f74bdd3772d6ad7b17706e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1050480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konnektionismus (befasst sich mit der Entwicklung neuronaler Netzwerke)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1050480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1050480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コネクショニズム

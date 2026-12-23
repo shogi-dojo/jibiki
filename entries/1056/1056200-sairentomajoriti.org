@@ -1,0 +1,124 @@
+#+TITLE: サイレントマジョリティ
+#+JMDICT_ID: 1056200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サイレントマジョリティ
+#+ROMAJI: sairentomajoriti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1056200-001
+:PROPERTIES:
+:TEXT: サイレントマジョリティ
+:NO_KANJI: false
+:END:
+** Reading rd-1056200-002
+:PROPERTIES:
+:TEXT: サイレントマジョリティー
+:NO_KANJI: false
+:END:
+** Reading rd-1056200-003
+:PROPERTIES:
+:TEXT: サイレント・マジョリティ
+:NO_KANJI: false
+:END:
+** Reading rd-1056200-004
+:PROPERTIES:
+:TEXT: サイレント・マジョリティー
+:NO_KANJI: false
+:END:
+
+* Sense s-1056200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85ef0d09085cc864b2d2e26b96c12707dce268cdac1506522cd095503bf66f1e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- silent majority
+** Ukrainian glosses
+*** uk-s-1056200-001-001
+:PROPERTIES:
+:END:
+- text :: мовчазна більшість
+** Learner notes
+*** note-s-1056200-001-001
+:PROPERTIES:
+:END:
+- UK :: Люди, які не висловлюють своєї думки публічно; протилежне поняття — ノイジーマイノリティ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1056200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 選挙ではサイレントマジョリティの声が大切だ。
+- READING :: せんきょではさいれんとまじょりてぃのこえがたいせつだ。
+- UK :: На виборах важливий голос мовчазної більшості.
+- FOCUS :: サイレントマジョリティ
+
+* Sense s-1056200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 71422c2177486dd31b6c64aabf5231434e020bc086e160d4acf738858315e4f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schweigende Mehrheit
+** Ukrainian glosses
+
+* Sense s-1056200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 164485479f74fae782b0041df44f7cb0d041017621a35537aa5431712926629f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1056200-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mayoría silenciosa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1056200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1056200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サイレントマジョリティー

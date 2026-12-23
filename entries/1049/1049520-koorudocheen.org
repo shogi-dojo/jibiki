@@ -1,0 +1,112 @@
+#+TITLE: コールドチェーン
+#+JMDICT_ID: 1049520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コールドチェーン
+#+ROMAJI: koorudocheen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1049520-001
+:PROPERTIES:
+:TEXT: コールドチェーン
+:NO_KANJI: false
+:END:
+** Reading rd-1049520-002
+:PROPERTIES:
+:TEXT: コールド・チェーン
+:NO_KANJI: false
+:END:
+
+* Sense s-1049520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5860a0ed9b017cd919c2d8d1f6489889cd6f78194c020055db88455b3fe78c9c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cold chain
+** Ukrainian glosses
+*** uk-s-1049520-001-001
+:PROPERTIES:
+:END:
+- text :: холодовий ланцюг; ланцюг постачання з охолодженням
+** Learner notes
+*** note-s-1049520-001-001
+:PROPERTIES:
+:END:
+- UK :: Безперервне охолодження продуктів чи ліків від виробника до покупця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1049520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ワクチンはコールドチェーンで運ばれる。
+- READING :: わくちんはこーるどちぇーんではこばれる。
+- UK :: Вакцини перевозять холодовим ланцюгом.
+- FOCUS :: コールドチェーン
+
+* Sense s-1049520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 048c52381b87e87cd065efaea6e42a835c1d61870da8677074def7350b07ccbd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1049520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kühlkette
+*** en-s-1049520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tiefkühlkette
+*** en-s-1049520-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gefrierkette
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1049520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1049520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コールドチェーン

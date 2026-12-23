@@ -1,0 +1,101 @@
+#+TITLE: コンク
+#+JMDICT_ID: 1051830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンク
+#+ROMAJI: konku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1051830-001
+:PROPERTIES:
+:TEXT: コンク
+:NO_KANJI: false
+:END:
+
+* Sense s-1051830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54863e72971a932c0d14798c4e45ff5c7a81a233a3f2c5946b22bcc080f4b541
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-f
+*** Miscellaneous and register
+- abbr
+** English glosses
+- concentrated
+** Ukrainian glosses
+*** uk-s-1051830-001-001
+:PROPERTIES:
+:END:
+- text :: концентрований
+** Learner notes
+*** note-s-1051830-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від コンセントレート; про напої й соуси, які розводять водою: コンクジュース.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1051830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このジュースはコンクなので、水で薄めて飲む。
+- READING :: このじゅーすはこんくなので、みずでうすめてのむ。
+- UK :: Цей сік концентрований, тож його п'ють, розвівши водою.
+- FOCUS :: コンク
+
+* Sense s-1051830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ce602c97fa9c5f4ea4e4ba374d8fc24c187f84c06906037c235efdff4a03c958
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1051830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: konzentriert
+*** en-s-1051830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: angereichert
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1051830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1051830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: コンク
