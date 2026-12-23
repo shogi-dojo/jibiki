@@ -62,7 +62,7 @@
 *** note-s-1216250-001-001
 :PROPERTIES:
 :END:
-- UK :: ~丸を描く~ — малювати коло. Кружечок також може позначати правильну відповідь або позитивну оцінку.
+- UK :: 丸を描く — малювати коло. Кружечок також може позначати правильну відповідь або позитивну оцінку.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -120,7 +120,7 @@
 *** note-s-1216250-002-001
 :PROPERTIES:
 :END:
-- UK :: Іменник або префікс: ~丸一日~ — цілий день. Підкреслює повну тривалість чи цілісність.
+- UK :: Іменник або префікс: 丸一日 — цілий день. Підкреслює повну тривалість чи цілісність.
 - LEVEL :: beginner
 - REGISTER :: neutral
 
@@ -172,7 +172,7 @@
 *** note-s-1216250-004-001
 :PROPERTIES:
 :END:
-- UK :: У назвах на кшталт ~本丸~ — центральна частина замку. Зазвичай пишуть ~丸~.
+- UK :: У назвах на кшталт 本丸 — центральна частина замку. Зазвичай пишуть 丸.
 - LEVEL :: beginner
 - REGISTER :: neutral
 
@@ -199,7 +199,7 @@
 *** note-s-1216250-005-001
 :PROPERTIES:
 :END:
-- UK :: Окреме значення назви тварини. Поза відповідним контекстом ~まる~ звичайно не означає черепаху.
+- UK :: Окреме значення назви тварини. Поза відповідним контекстом まる звичайно не означає черепаху.
 - LEVEL :: beginner
 - REGISTER :: neutral
 
@@ -229,7 +229,7 @@
 *** note-s-1216250-006-001
 :PROPERTIES:
 :END:
-- UK :: ~丸~ — традиційний елемент деяких власних назв, особливо суден. Не перекладається щоразу окремим словом «коло».
+- UK :: 丸 — традиційний елемент деяких власних назв, особливо суден. Не перекладається щоразу окремим словом «коло».
 - LEVEL :: beginner
 - REGISTER :: neutral
 
@@ -927,3 +927,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: まる
+** Accent accent-rd-1216250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1216250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: マル

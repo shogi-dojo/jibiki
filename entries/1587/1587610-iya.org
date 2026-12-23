@@ -95,6 +95,7 @@
 :END:
 - text :: неохочий
 - qualifier :: до якоїсь дії
+** Learner notes
 *** note-s-1587610-001-001
 :PROPERTIES:
 :END:
@@ -107,10 +108,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1587610-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 野菜は嫌です。
 - READING :: やさいはいやです。
 - UK :: Я не хочу овочі.
@@ -118,12 +115,8 @@
 - FOCUS :: 嫌
 *** ex-1587610-001-002
 :PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1587610-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 雨の日は嫌です。
 - READING :: あめのひはいやです。
@@ -134,10 +127,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1587610-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 嫌な予感がします。
 - READING :: いやなよかんがします。
@@ -189,12 +178,8 @@
 ** Examples
 *** ex-1587610-002-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1587610-002-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 嫌なにおい。
 - READING :: いやなにおい。
@@ -244,12 +229,8 @@
 ** Examples
 *** ex-1587610-003-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1587610-003-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 嫌だ！
 - READING :: いやだ!
@@ -292,3 +273,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: や
+** Accent accent-rd-1587610-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1587610-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イヤ

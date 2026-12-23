@@ -66,6 +66,7 @@
 :REVIEWED_AT:
 :END:
 - text :: хтось
+** Learner notes
 *** note-s-1580640-001-001
 :PROPERTIES:
 :END:
@@ -75,54 +76,33 @@
 ** Examples
 *** ex-1580640-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: Asoko ni hito ga takusan imasu.
-:END:
-*** ex-s-1580640-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: あそこに人がたくさんいます。
-- READING :: あそこ に ひと が たくさん います。
+- READING :: あそこにひとがたくさんいます。
 - ROMAJI :: Asoko ni hito ga takusan imasu.
 - UK :: Там багато людей.
 - EN :: There are many people over there.
 - FOCUS :: 人
 *** ex-1580640-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: Ano hito wa dare desu ka.
-:END:
-*** ex-s-1580640-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: あの人は誰ですか。
-- READING :: あの ひと は だれ です か。
+- READING :: あのひとはだれですか。
 - ROMAJI :: Ano hito wa dare desu ka.
 - UK :: Хто та людина?
 - EN :: Who is that person?
 - FOCUS :: 人
 *** ex-1580640-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: Kare wa itsumo yasashii node, minna kara ii hito da to omowarete imasu.
-:END:
-*** ex-s-1580640-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 彼はいつも優しいので、みんなからいい人だと思われています。
-- READING :: かれ は いつも やさしい ので、みんな から いい ひと だ と おもわれて います。
+- READING :: かれはいつもやさしいので、みんなからいいひとだとおもわれています。
 - ROMAJI :: Kare wa itsumo yasashii node, minna kara ii hito da to omowarete imasu.
 - UK :: Оскільки він завжди добрий, усі вважають його хорошою людиною.
 - EN :: Because he is always kind, everyone thinks of him as a good person.
@@ -354,3 +334,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ひと
+** Accent accent-rd-1580640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1580640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヒト

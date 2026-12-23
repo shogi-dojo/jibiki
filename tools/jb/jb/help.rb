@@ -176,11 +176,11 @@ module JB
           --date YYYY-MM-DD        the date in the headings (default today)
           --set-size N             rows per set (default 100)
           --batch-size N           rows per batch (default 10)
-          --examples-per-word N    for the progress text (default 3)
+          --examples-per-word N    for the progress text (default 3); N,N,... one per batch
           --progress FILE          default PROGRESS.md
           --progress-template FILE the section text; placeholders {name} {date} {set_size}
                                    {batch_size} {batches} {baseline} {done} {remaining} {ledger}
-                                   {batches_done} {examples} {status} {helpers} {selection}
+                                   {batches_done} {examples} {profiles} {status} {helpers} {selection}
                                    (the BCCWJ or JMdict source paragraph); its first line
                                    is the heading that identifies the section
           --state FILE             default: the sources path with -sources.json -> -state.json

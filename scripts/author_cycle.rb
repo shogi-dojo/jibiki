@@ -12,7 +12,10 @@
 # --min-rank/--limit pick the range by hand. --source jmdict selects from the
 # whole of JMdict in learner priority order instead (scripts/select_jmdict.rb),
 # for when the BCCWJ pool runs out; --next then continues from the highest
-# JMdict rank in the ledgers.
+# JMdict rank in the ledgers. --source common selects the words with a JMdict
+# priority tag that entries/ still lacks; it always starts from the commonest.
+# --source narrow selects narrow terms and names and writes them as short
+# entries, without an example.
 #
 # The model defaults to Gemini 4 Hydrogen (high) through Antigravity; pick
 # another with --provider/--model (scripts/acp_models.rb lists them).
@@ -21,9 +24,13 @@
 # prompt and reply of every call, usage.tsv (one row per call),
 # reading-flags.jsonl (analyzer disagreements to review) and state.json.
 #
+# DEFAULT_AUTHOR_ID in each entry is the provider, also under --replay: name
+# the one that wrote the replies.
+#
 # Each word gets 3 graded examples until entries/ holds 70,000 entries, then
-# 1 (a core entry; Authoring::ExamplePolicy). --examples overrides that. The
-# count is fixed in state.json when a cycle starts, so a rerun keeps it.
+# 1 (a core entry; Authoring::ExamplePolicy), decided per batch, so a cycle may
+# cross the line. --examples overrides that for the whole cycle. state.json
+# keeps the starting entry count or the override, so a rerun decides the same.
 
 require 'date'
 require 'fileutils'
@@ -46,7 +53,7 @@ options = {
   batch_size: 25, parallel: 4, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
   commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
 }
-SOURCES = %w[bccwj jmdict].freeze
+SOURCES = %w[bccwj jmdict common narrow].freeze
 OptionParser.new do |cli|
   cli.banner = 'Usage: author_cycle.rb --tag TAG (--next N | --sources FILE | --min-rank N --limit N) [options]'
   cli.on('--tag TAG', 'Work directory name under tmp/') { |v| options[:tag] = v }
@@ -63,7 +70,7 @@ OptionParser.new do |cli|
   cli.on('--batch-size N', Integer, "Words per model call (default: #{options[:batch_size]})") { |v| options[:batch_size] = v }
   cli.on('--batches N', Integer, 'Stop after N batches (trial runs)') { |v| options[:batches] = v }
   cli.on('--parallel N', Integer, "Model calls at once (default: #{options[:parallel]})") { |v| options[:parallel] = v }
-  cli.on('--examples N', Integer, 'Examples per word: 3 or 1 (default: 3 below 70,000 entries, then 1)') do |v|
+  cli.on('--examples N', Integer, 'Examples per word: 3 or 1 (default: 3 below 70,000 entries, then 1; none with --source narrow)') do |v|
     options[:examples] = v
   end
   cli.on('--max-retries N', Integer, "Retries for failing words (default: #{options[:max_retries]})") { |v| options[:max_retries] = v }
@@ -76,6 +83,7 @@ OptionParser.new do |cli|
 end.parse!
 abort 'Provide --tag.' unless options[:tag]
 abort '--examples must be 1 or 3.' if options[:examples] && ![1, 3].include?(options[:examples])
+options[:examples] ||= 0 if options[:source] == 'narrow'
 if options[:account]
   abort 'Use --account or --home, not both.' if options[:home]
   begin
@@ -94,7 +102,9 @@ if options[:next]
   # BCCWJ ranks tie (one rank, several lemmas), so that resume is inclusive;
   # JMdict ranks are unique. Selectors skip words that already have entries.
   options[:min_rank] ||=
-    if options[:source] == 'jmdict'
+    case options[:source]
+    when 'common', 'narrow' then 1
+    when 'jmdict'
       Authoring::SetNames.last_jmdict_rank.to_i + 1
     else
       Authoring::SetNames.last_bccwj_rank || abort('No BCCWJ ledger found; use --min-rank.')
@@ -126,14 +136,21 @@ unless File.exist?(sources_path)
   abort 'Provide --next, --sources or --min-rank and --limit.' unless options[:min_rank] && options[:limit]
   range = ['--min-rank', options[:min_rank].to_s, '--limit', options[:limit].to_s]
   caches = ['--jmdict-cache', data.(BccwjBatch::DEFAULT_JMDICT_CACHE), '--warodai-cache', data.(BccwjBatch::DEFAULT_WARODAI_CACHE)]
-  if options[:source] == 'jmdict'
-    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *range, *caches, '--output', sources_path)
+  if options[:source] != 'bccwj'
+    pool = options[:source] == 'common' ? ['--common', data.(BccwjBatch::DEFAULT_JMDICT_PATH)] : []
+    pool = ['--narrow'] if options[:source] == 'narrow'
+    run!(RbConfig.ruby, 'scripts/select_jmdict.rb', *pool, *range, *caches, '--output', sources_path)
   else
     run!(RbConfig.ruby, 'scripts/select_bccwj.rb', *range, '--bccwj', data.(BccwjBatch::DEFAULT_BCCWJ_PATH), *caches,
          '--output', sources_path)
   end
 end
 sources = JSON.parse(File.read(sources_path, encoding: 'UTF-8'))
+if sources.empty?
+  FileUtils.rm_f(sources_path) unless options[:sources]
+  puts 'Nothing to add from this source.'
+  exit 0
+end
 unless options[:commit]
   # Trial runs render beside the work files, never into entries/.
   sources.each { |row| row['path'] = File.join(work, row['path']) }
@@ -145,17 +162,30 @@ unless File.exist?(sha_path)
 end
 state_path = File.join(work, 'state.json')
 state = File.exist?(state_path) ? JSON.parse(File.read(state_path)) : { 'done' => [] }
-unless state['examples']
-  entries = Authoring::ExamplePolicy.entry_count
-  state['examples'] = options[:examples] || Authoring::ExamplePolicy.count(entries)
+unless state['examples'] || state['entries']
+  if options[:examples]
+    state['examples'] = options[:examples]
+  else
+    state['entries'] = Authoring::ExamplePolicy.entry_count
+  end
   File.write(state_path, JSON.pretty_generate(state))
-  puts "examples per word: #{state['examples']} (#{entries} entries)"
 end
 if options[:examples] && options[:examples] != state['examples']
-  abort "This cycle started with #{state['examples']} example(s) per word; rerun it without --examples."
+  abort "This cycle started with #{state['examples'] || 'automatic'} example(s) per word; rerun it without --examples."
 end
-examples = state['examples']
-renderer = BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date], examples:)
+batches = sources.each_slice(options[:batch_size]).to_a
+# Example sentences per word, one count per batch.
+examples = if state['examples']
+             batches.map { state['examples'] }
+           else
+             Authoring::ExamplePolicy.per_batch(state['entries'], words: sources.size, batch_size: options[:batch_size])
+           end
+puts "examples per word: #{examples.tally.map { |count, n| "#{count} in #{n} batch(es)" }.join(', ')}"
+renderers = examples.uniq.to_h do |count|
+  [count, BccwjBatch::Renderer.new(sources:, sha256: File.read(sha_path).strip, created_at: options[:date],
+                                   examples: count, author_id: options[:provider])]
+end
+renderer_for = ->(batch) { renderers.fetch(examples.fetch(batch - 1)) }
 
 # --- model -----------------------------------------------------------------
 call_log = Hash.new(0)
@@ -203,8 +233,6 @@ log_attempts = lambda do |batch, attempts|
 end
 
 # --- batches ---------------------------------------------------------------
-batches = sources.each_slice(options[:batch_size]).to_a
-
 # Authors one batch (in a worker thread) and saves its payload, usage and
 # reading flags as soon as it is done, so a later stop loses no finished call.
 # Returns the words still failing.
@@ -214,7 +242,7 @@ author_batch = lambda do |batch, rows|
   wanted = rows.each_with_index.to_h { |row, i| [(i + 1).to_s, row] }.reject { |n, _| payload.key?(n) }
   next {} if wanted.empty?
 
-  author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer:, max_retries: options[:max_retries], analyzer:)
+  author = Authoring::BatchAuthor.new(llm: llm.(batch), renderer: renderer_for.(batch), max_retries: options[:max_retries], analyzer:)
   outcome = CHECKS.synchronize { author.author(wanted) }
   CHECKS.synchronize do
     log_attempts.(batch, outcome.attempts)
@@ -249,7 +277,7 @@ Authoring::OrderedPool.each(todo, size: options[:parallel], work: author_job) do
 
   payload = JSON.parse(File.read(File.join(work, format('batch-%02d.json', batch)), encoding: 'UTF-8'))
   paths = CHECKS.synchronize do
-    rows.each_with_index.map { |row, i| renderer.render_item(row:, data: payload.fetch((i + 1).to_s)) }
+    rows.each_with_index.map { |row, i| renderer_for.(batch).render_item(row:, data: payload.fetch((i + 1).to_s)) }
   end
   run!(*jb_command, 'check', '--yanagi', '--emacs', *paths)
   run!(*jb_command, 'commit', *paths) if options[:commit]
@@ -276,7 +304,7 @@ ledgers = Authoring::SetNames.ledger_paths(options[:date], sets)
 names = (first...(first + sets)).map { |n| Authoring::SetNames.ordinal(n) }.join(',')
 run!(*jb_command, 'checkpoint', '--sources', sources_path, '--baseline', baseline_path,
      *ledgers.flat_map { |l| ['--ledger', l] }, '--set-names', names, '--date', options[:date],
-     '--batch-size', options[:batch_size].to_s, '--examples-per-word', examples.to_s)
+     '--batch-size', options[:batch_size].to_s, '--examples-per-word', (examples.uniq.one? ? examples.first : examples.join(',')).to_s)
 run!('git', 'add', 'PROGRESS.md', *ledgers)
 run!('git', 'commit', '-q', '-m', "docs: record sets #{range} vocabulary selection and commit ledgers")
 run!(RbConfig.ruby, 'scripts/import_kanjium_accents.rb', '--accents', data.('sources/kanjium/accents.txt'))

@@ -80,6 +80,7 @@
 :REVIEWED_AT:
 :END:
 - text :: спускатися; знижуватися; падати; опускатися
+** Learner notes
 *** note-s-1184160-001-001
 :PROPERTIES:
 :END:
@@ -92,12 +93,8 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1184160-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 熱が下がりました。
-- READING :: ねつ が さがりました。
+- READING :: ねつがさがりました。
 - UK :: Температура знизилася.
 - EN :: My fever has gone down.
 - FOCUS :: 下がりました
@@ -106,12 +103,8 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-*** ex-s-1184160-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:END:
 - JA :: 物価が下がることを期待している。
-- READING :: ぶっか が さがる こと を きたい している。
+- READING :: ぶっかがさがることをきたいしている。
 - UK :: Я сподіваюся, що ціни знизяться.
 - EN :: I expect that prices will go down.
 - FOCUS :: 下がる
@@ -120,12 +113,8 @@
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-*** ex-s-1184160-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:END:
 - JA :: 成績が下がったので、もっと勉強しなければならない。
-- READING :: せいせき が さがった ので、 もっと べんきょう しなければ ならない。
+- READING :: せいせきがさがったので、もっとべんきょうしなければならない。
 - UK :: Мої оцінки знизилися, тому я маю більше вчитися.
 - EN :: My grades have dropped, so I have to study more.
 - FOCUS :: 下がった
@@ -151,6 +140,7 @@
 :REVIEWED_AT:
 :END:
 - text :: висіти; звисати
+** Learner notes
 *** note-s-1184160-002-001
 :PROPERTIES:
 :END:
@@ -181,6 +171,7 @@
 :REVIEWED_AT:
 :END:
 - text :: відступати; відходити назад; робити крок назад
+** Learner notes
 *** note-s-1184160-003-001
 :PROPERTIES:
 :END:
@@ -210,6 +201,7 @@
 :REVIEWED_AT:
 :END:
 - text :: погіршуватися; знижуватися (про якість)
+** Learner notes
 *** note-s-1184160-004-001
 :PROPERTIES:
 :END:
@@ -237,6 +229,7 @@
 :REVIEWED_AT:
 :END:
 - text :: наближатися до наших днів
+** Learner notes
 *** note-s-1184160-005-001
 :PROPERTIES:
 :END:
@@ -273,6 +266,7 @@
 :REVIEWED_AT:
 :END:
 - text :: зіграти саґарі; продовжити лінію вниз (у грі ґо)
+** Learner notes
 *** note-s-1184160-006-001
 :PROPERTIES:
 :END:
@@ -1022,3 +1016,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: さがる
+** Accent accent-rd-1184160-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1184160-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: サガる

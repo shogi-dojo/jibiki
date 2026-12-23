@@ -1,0 +1,141 @@
+#+TITLE: 迷子札
+#+JMDICT_ID: 2732520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まいごふだ
+#+ROMAJI: maigofuda
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2732520-001
+:PROPERTIES:
+:TEXT: 迷子札
+:END:
+** Reading rd-2732520-001
+:PROPERTIES:
+:TEXT: まいごふだ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2732520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 718012b0f0c16a6ab0f8067f8cc8fe141af5006c4a0575a1fedc04a2bd017bd3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- child's identification tag
+** Ukrainian glosses
+*** uk-s-2732520-001-001
+:PROPERTIES:
+:END:
+- text :: бирка з ім'ям та адресою (на випадок, якщо дитина загубиться)
+** Learner notes
+*** note-s-2732520-001-001
+:PROPERTIES:
+:END:
+- UK :: Нині такі чіпляють і на нашийники котам та собакам.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2732520-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 子供に迷子札を付けた。
+- READING :: こどもにまいごふだをつけた。
+- UK :: Дитині почепили бирку з адресою.
+- FOCUS :: 迷子札
+*** ex-2732520-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 猫の首輪に迷子札が付いている。
+- READING :: ねこのくびわにまいごふだがついている。
+- UK :: На нашийнику в кота — бирка з адресою.
+- FOCUS :: 迷子札
+*** ex-2732520-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 迷子札に電話番号が書いてあったので、その日のうちに犬は家に帰れた。
+- READING :: まいごふだにでんわばんごうがかいてあったので、そのひのうちにいぬはいえにかえれた。
+- UK :: На бирці був номер телефону, тож пес того ж дня повернувся додому.
+- FOCUS :: 迷子札
+
+* Sense s-2732520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 09a7c9777b4c2397c648775c810e73918586fde229a565ea12f980b78a56221a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2732520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erkennungsmarke für Kinder
+*** en-s-2732520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kindererkennungskarte (enthält Anschrift und Wohnort und wird den Kindern um die Hüfte gebunden)
+** Ukrainian glosses
+
+* Sense s-2732520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 67490960f19a7515b45d22862d8dff21d603fd1fdbeb88633120cd31415ce26a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2732520-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: метка на одежде ребёнка (с фамилией и адресом)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2732520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2732520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: まいごふだ

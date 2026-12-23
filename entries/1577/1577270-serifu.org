@@ -80,7 +80,7 @@
 *** note-s-1577270-001-001
 :PROPERTIES:
 :END:
-- UK :: =台詞=, також =せりふ= або =セリフ=, — те, що говорить персонаж: =台詞を覚える=. =脚本= — увесь сценарій; =台詞= його мовленнєва частина. Не обов'язково усний звук: у коміксі репліка надрукована.
+- UK :: 台詞, також せりふ або セリフ, — те, що говорить персонаж: 台詞を覚える. 脚本 — увесь сценарій; 台詞 його мовленнєва частина. Не обов'язково усний звук: у коміксі репліка надрукована.
 - LEVEL :: intermediate
 - REGISTER :: neutral
 ** Examples
@@ -143,7 +143,7 @@
 *** note-s-1577270-002-001
 :PROPERTIES:
 :END:
-- UK :: =そんな台詞は聞きたくない= — не хочу чути таких слів. Перенесення з акторської ролі на звичайне мовлення може мати критичний відтінок, ніби слова готові або нещирі. =発言= нейтральніше.
+- UK :: そんな台詞は聞きたくない — не хочу чути таких слів. Перенесення з акторської ролі на звичайне мовлення може мати критичний відтінок, ніби слова готові або нещирі. 発言 нейтральніше.
 - LEVEL :: intermediate
 - REGISTER :: neutral
 
@@ -175,7 +175,7 @@
 *** note-s-1577270-003-001
 :PROPERTIES:
 :END:
-- UK :: =決まり文句= близьке за змістом; =同じ台詞ばかり= — повторювати ту саму готову фразу. Не всі акторські репліки є кліше: контекст повторюваності чи шаблонності визначає цей відтінок.
+- UK :: 決まり文句 близьке за змістом; 同じ台詞ばかり — повторювати ту саму готову фразу. Не всі акторські репліки є кліше: контекст повторюваності чи шаблонності визначає цей відтінок.
 - LEVEL :: intermediate
 - REGISTER :: neutral
 
@@ -566,20 +566,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: せりふ
-** Accent accent-rd-1577270-003-001
+** Accent accent-rd-1577270-003-002
 :PROPERTIES:
 :TARGET_ID: rd-1577270-003
 :SYSTEM: Tokyo
 :MORA_COUNT: 3
-:DROP_AFTER: 1
-:PATTERN: atamadaka
-:MORA_PATTERN: HLL
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
 :CONTEXT: lexical
 :SOURCE_ID: kanjium
 :SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
 :SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
 :LICENSE: CC-BY-SA-4.0
 :STATUS: imported
-:VERIFIED_AT: 2026-11-19
+:VERIFIED_AT: 2026-12-23
 :END:
 - reading :: セリフ

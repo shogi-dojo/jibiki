@@ -16,6 +16,12 @@ class AuthoringExamplePolicyTest < Minitest::Test
     assert_equal 1, Authoring::ExamplePolicy.count(80_000)
   end
 
+  def test_a_cycle_that_crosses_the_line_switches_at_the_next_batch
+    assert_equal [3, 3, 1, 1], Authoring::ExamplePolicy.per_batch(69_960, words: 90, batch_size: 25)
+    assert_equal [3, 3], Authoring::ExamplePolicy.per_batch(0, words: 50, batch_size: 25)
+    assert_equal [1], Authoring::ExamplePolicy.per_batch(70_000, words: 3, batch_size: 25)
+  end
+
   def test_entry_count_counts_org_files_in_entry_buckets
     Dir.mktmpdir do |dir|
       FileUtils.mkdir_p(File.join(dir, '1381'))

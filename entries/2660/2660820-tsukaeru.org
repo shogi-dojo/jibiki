@@ -1,0 +1,204 @@
+#+TITLE: 痞える
+#+JMDICT_ID: 2660820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つかえる
+#+ROMAJI: tsukaeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-22
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2660820-001
+:PROPERTIES:
+:TEXT: 痞える
+:END:
+** Reading rd-2660820-001
+:PROPERTIES:
+:TEXT: つかえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2660820-002
+:PROPERTIES:
+:TEXT: つっかえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2660820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bbc6028f359726c739557aef2ae9796c4aa0e77cb518de4eda516346ff9b3ef6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 閊える・5
+** English glosses
+- to feel blocked (of one's chest or throat, due to grief, anxiety, illness, etc.)
+- to feel pressure
+- to feel pain
+** Ukrainian glosses
+*** uk-s-2660820-001-001
+:PROPERTIES:
+:END:
+- text :: стискати (груди, горло); давити в грудях
+** Learner notes
+*** note-s-2660820-001-001
+:PROPERTIES:
+:END:
+- UK :: Від горя, хвилювання чи хвороби; про затори та черги пишуть 支える.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2660820-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 悲しくて胸がつかえる。
+- READING :: かなしくてむねがつかえる。
+- UK :: Від смутку стискає в грудях.
+- FOCUS :: つかえる
+*** ex-2660820-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 胸がつかえて、ご飯が食べられない。
+- READING :: むねがつかえて、ごはんがたべられない。
+- UK :: У грудях давить, і я не можу їсти.
+- FOCUS :: つかえて
+*** ex-2660820-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 言いたいことを全部話したら、胸のつかえた感じが消えた。
+- READING :: いいたいことをぜんぶはなしたら、むねのつかえたかんじがきえた。
+- UK :: Коли я виговорився, тягар у грудях зник.
+- FOCUS :: つかえた
+
+* Sense s-2660820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f59bbcfbc971149fa3d26abb615972f372fd534d46c7f4f0bc77965a8424e902
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2660820-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: estar bloqueado
+*** en-s-2660820-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: estar atascado
+*** en-s-2660820-002-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: estar obstruido
+*** en-s-2660820-002-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sentir una presión en el pecho
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2660820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2660820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: つかえる
+** Accent accent-rd-2660820-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2660820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: つかえる
+** Accent accent-rd-2660820-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2660820-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: つっかえる
+** Accent accent-rd-2660820-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2660820-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: つっかえる

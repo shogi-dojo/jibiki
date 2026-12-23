@@ -27,7 +27,7 @@ class AuthoringSetNamesTest < Minitest::Test
       assert_nil Authoring::SetNames.last_jmdict_rank(root)
 
       File.write(File.join(root, 'docs/n10k-next100-2026-12-01a.tsv'),
-                 "#{header}1\tJMdict Priority\t412\t告別\n1\tJMdict Priority\t388\t喪主\n")
+                 "#{header}1\tJMdict Priority\t412\t告別\n1\tJMdict Priority\t388\t喪主\n1\tJMdict Common\t900\t十二\n")
       assert_equal 412, Authoring::SetNames.last_jmdict_rank(root)
       assert_equal 86_332, Authoring::SetNames.last_bccwj_rank(root)
     end

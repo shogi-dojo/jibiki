@@ -70,6 +70,7 @@
 :REVIEWED_AT:
 :END:
 - text :: ковзати, кататися (на ковзанах, лижах)
+** Learner notes
 *** note-s-1208640-001-001
 :PROPERTIES:
 :END:
@@ -82,12 +83,8 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1208640-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 子供が氷の上で滑っています。
-- READING :: こども が こおり の うえ で すべっています。
+- READING :: こどもがこおりのうえですべっています。
 - UK :: Дитина ковзає по льоду.
 - EN :: The child is sliding on the ice.
 - FOCUS :: 滑っています
@@ -96,12 +93,8 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-*** ex-s-1208640-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:END:
 - JA :: 彼はスキーで山を滑って降りた。
-- READING :: かれ は スキー で やま を すべって おりた。
+- READING :: かれはスキーでやまをすべっておりた。
 - UK :: Він спустився з гори на лижах.
 - EN :: He glided down the mountain on skis.
 - FOCUS :: 滑って
@@ -110,12 +103,8 @@
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-*** ex-s-1208640-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:END:
 - JA :: もっと上手に滑れるようになりたい。
-- READING :: もっと じょうず に すべれる よう に なりたい。
+- READING :: もっとじょうずにすべれるようになりたい。
 - UK :: Я хочу навчитися ковзати краще.
 - EN :: I want to become able to glide better.
 - FOCUS :: 滑れる
@@ -937,3 +926,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: すべる
+** Accent accent-rd-1208640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1208640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: スベる

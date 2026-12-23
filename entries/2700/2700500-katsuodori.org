@@ -1,0 +1,168 @@
+#+TITLE: 鰹鳥
+#+JMDICT_ID: 2700500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かつおどり
+#+ROMAJI: katsuodori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2700500-001
+:PROPERTIES:
+:TEXT: 鰹鳥
+:END:
+** Reading rd-2700500-001
+:PROPERTIES:
+:TEXT: かつおどり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2700500-002
+:PROPERTIES:
+:TEXT: カツオドリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2700500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d8f29f87940a7e00761f6c1d7b92ea0970c855aa7049c647cbe54c9f99fb976a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- booby (esp. the brown booby, Sula leucogaster)
+- gannet
+** Ukrainian glosses
+*** uk-s-2700500-001-001
+:PROPERTIES:
+:END:
+- text :: сула бура; олуша
+** Learner notes
+*** note-s-2700500-001-001
+:PROPERTIES:
+:END:
+- UK :: Морський птах, що пірнає по рибу з висоти; рибалки за ним шукали косяки тунця かつお, звідси й назва.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2700500-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: カツオドリが海に飛び込んだ。
+- READING :: かつおどりがうみにとびこんだ。
+- UK :: Сула шугнула в море.
+- FOCUS :: カツオドリ
+*** ex-2700500-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船の周りをカツオドリが飛んでいる。
+- READING :: ふねのまわりをかつおどりがとんでいる。
+- UK :: Навколо корабля кружляють сули.
+- FOCUS :: カツオドリ
+*** ex-2700500-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 漁師たちはカツオドリの群れを目印にして、魚のいる場所を探した。
+- READING :: りょうしたちはかつおどりのむれをめじるしにして、さかなのいるばしょをさがした。
+- UK :: Рибалки шукали рибні місця, орієнтуючись на зграї сул.
+- FOCUS :: カツオドリ
+
+* Sense s-2700500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: af7dc30b6b72d0b60fec39d7469adbc7cacbf25703cc0b9d002f09bfc5e149b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2700500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weißbauchtöpel
+*** en-s-2700500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sula leucogaster
+** Ukrainian glosses
+
+* Sense s-2700500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 118972c16b5592a94f3e7e20c9c055085dc956d752222648c0fb36458fefc6a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2700500-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (орнит.) белобрюхая олуша, Sula leucogaster ploteus (Forster.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2700500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2700500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: かつおどり
+** Accent accent-rd-2700500-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2700500-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カツオドリ

@@ -72,7 +72,7 @@
 *** note-s-1478550-001-001
 :PROPERTIES:
 :END:
-- UK :: Особиста або службова печатка, що традиційно використовується в Японії замість власноручного підпису для підтвердження документів чи отримання посилок. Часто пишеться каною або катаканою (~ハンコ~). Пов'язане дієслово: ~判子を押す~ (ставити печатку).
+- UK :: Особиста або службова печатка, що традиційно використовується в Японії замість власноручного підпису для підтвердження документів чи отримання посилок. Часто пишеться каною або катаканою (ハンコ). Пов'язане дієслово: 判子を押す (ставити печатку).
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -82,7 +82,7 @@
 :REGISTER: neutral
 :END:
 - JA :: ここに判子を押してください。
-- READING :: ここに はんこを おしてください。
+- READING :: ここにはんこをおしてください。
 - UK :: Будь ласка, поставте тут печатку.
 - EN :: Please stamp your seal here.
 - FOCUS :: 判子
@@ -92,7 +92,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 荷物を受け取るときに判子が必要だと言われた。
-- READING :: にもつを うけとるときに はんこが ひつようだと いわれた。
+- READING :: にもつをうけとるときにはんこがひつようだといわれた。
 - UK :: Мені сказали, що для отримання посилки потрібна печатка.
 - EN :: I was told that a seal is required when receiving the package.
 - FOCUS :: 判子
@@ -102,7 +102,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 銀行で口座を開設するため、新しい判子を作った。
-- READING :: ぎんこうで こうざを かいせつするため、あたらしい はんこを つくった。
+- READING :: ぎんこうでこうざをかいせつするため、あたらしいはんこをつくった。
 - UK :: Щоб відкрити рахунок у банку, я зробив нову особисту печатку.
 - EN :: I had a new personal seal made in order to open a bank account.
 - FOCUS :: 判子
@@ -323,3 +323,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: はんこ
+** Accent accent-rd-1478550-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1478550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ハンコ

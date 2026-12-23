@@ -75,6 +75,7 @@
 :REVIEWED_AT:
 :END:
 - text :: незграбний
+** Learner notes
 *** note-s-1185200-001-001
 :PROPERTIES:
 :END:
@@ -84,15 +85,8 @@
 ** Examples
 *** ex-1185200-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: watashi wa uta ga heta desu.
-:END:
-*** ex-s-1185200-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: 私は歌が下手です。
 - READING :: わたしはうたがへたです。
@@ -102,15 +96,8 @@
 - FOCUS :: 下手
 *** ex-1185200-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: kare wa e ga heta de wa arimasen.
-:END:
-*** ex-s-1185200-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 彼は絵が下手ではありません。
 - READING :: かれはえがへたではありません。
@@ -120,15 +107,8 @@
 - FOCUS :: 下手
 *** ex-1185200-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: hetana nihongo desu ga, ganbatte hanashimasu.
-:END:
-*** ex-s-1185200-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 下手な日本語ですが、頑張って話します。
 - READING :: へたなにほんごですが、がんばってはなします。
@@ -177,3 +157,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: へた
+** Accent accent-rd-1185200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1185200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヘタ

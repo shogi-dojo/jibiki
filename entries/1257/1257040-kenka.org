@@ -73,10 +73,11 @@
 :TRANSLATED_AT: 2026-08-16
 :END:
 - text :: сварка, бійка, суперечка
+** Learner notes
 *** note-s-1257040-001-001
 :PROPERTIES:
 :END:
-- UK :: Слово `けんか` означає "сварка" або "бійка", використовується як для словесних суперечок, так і для фізичних сутичок.
+- UK :: Слово けんか означає "сварка" або "бійка", використовується як для словесних суперечок, так і для фізичних сутичок.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -84,10 +85,6 @@
 :PROPERTIES:
 :LEVEL: beginner
 :REGISTER: neutral
-:END:
-*** ex-s-1257040-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: 昨日、弟と喧嘩しました。
 - READING :: きのう、おとうととけんかしました。
@@ -99,10 +96,6 @@
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-*** ex-s-1257040-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:END:
 - JA :: 友達と喧嘩して、今は話していません。
 - READING :: ともだちとけんかして、いまははなしていません。
 - UK :: Я посварився з другом і зараз ми не розмовляємо.
@@ -112,10 +105,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1257040-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: ささいなことで喧嘩になることが多い。
 - READING :: ささいなことでけんかになることがおおい。
@@ -877,3 +866,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: けんか
+** Accent accent-rd-1257040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1257040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ケンカ

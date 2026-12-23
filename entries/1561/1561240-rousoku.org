@@ -75,7 +75,7 @@
 *** note-s-1561240-001-001
 :PROPERTIES:
 :END:
-- UK :: Зазвичай =ろうそく= або =ロウソク=; ієрогліфічний запис =蝋燭= складніший. =ろうそくに火をつける= — запалити свічку, =火を消す= — загасити. Саме слово називає предмет, а не полум'я (=炎=).
+- UK :: Зазвичай ろうそく або ロウソク; ієрогліфічний запис 蝋燭 складніший. ろうそくに火をつける — запалити свічку, 火を消す — загасити. Саме слово називає предмет, а не полум'я (炎).
 - LEVEL :: intermediate
 - REGISTER :: neutral
 ** Examples
@@ -277,3 +277,37 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ろうそく
+** Accent accent-rd-1561240-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1561240-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロウソク
+** Accent accent-rd-1561240-003-002
+:PROPERTIES:
+:TARGET_ID: rd-1561240-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロウソク

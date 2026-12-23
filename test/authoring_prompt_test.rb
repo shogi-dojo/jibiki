@@ -5,6 +5,13 @@ require_relative '../lib/authoring/prompt'
 require_relative 'support/authoring_rows'
 
 class AuthoringPromptTest < Minitest::Test
+  def test_a_short_entry_prompt_asks_for_no_examples
+    system = Authoring::Prompt.build([AuthoringRows.ao], readings: true, examples: 0)[:system]
+
+    refute_match(/^E\||<focus>|<reading>/, system)
+    assert_includes system, 'write no example sentences'
+  end
+
   def test_word_lines_carry_senses_and_trimmed_warodai
     user = Authoring::Prompt.build([AuthoringRows.ao, AuthoringRows.shiraburu])[:user]
 

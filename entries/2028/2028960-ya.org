@@ -48,48 +48,42 @@
 ** Learner notes
 *** note-s-2028960-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Багатозначна граматична частка та зв'язка:
-  1. Сполучна частка невичерпного переліку (AやB): 本やペン (книжки, ручки тощо), часто вживається у парі з など (本やペンなど). На відміну від と (вичерпний перелік), частка や наводить лише приклади.
-  2. Частка миттєвості після словникової форми (значення 2: 〜や / 〜や否や — щойно, тільки-но).
-  3. Зв'язка (копула) у кансайському діалекті (значення 3, еквівалент だ): そうや (так і є), ほんまや (справді).
-  4. Розділове поетичне слово (кіреджі) в поезії хайку (значення 4: 古池や).
+- UK :: Неповний перелік: названо лише приклади, є й інше, тому часто додають など. Повний перелік з'єднує と.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
 *** ex-2028960-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
 - JA :: 机の上に本やノートがあります。
 - READING :: つくえのうえにほんやのーとがあります。
-- ROMAJI :: Tsukue no ue ni hon ya notebook ga arimasu.
-- UK :: На столі лежать книжки, зошити тощо.
-- EN :: There are books, notebooks, and other things on the desk.
-- FOCUS :: 本やノート
+- UK :: На столі книжки, зошити та інше.
+- FOCUS :: や
 *** ex-2028960-001-002
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: 週末の市場には、採れたての新鮮な野菜や果物、地元の特産品などが所狭しと並び、多くの買い物客で賑わっています。
-- READING :: しゅうまつのいちばには、とれたてのしんせんなやさいやくだもの、じもとのとくさんひんなどがところせましとならび、おおくのかいものきゃくでにぎわっています。
-- ROMAJI :: Shuumatsu no ichiba ni wa, toretate no shinsen na yasai ya kudamono, jimoto no tokusanhin nado ga tokorosemashi to narabi, ooku no kaimonokyaku de nigiwatte imasu.
-- UK :: На ринку у вихідні дні щільно розкладені свіжі овочі, фрукти та місцеві продукти, і там завжди вирує натовп покупців.
-- EN :: At the weekend market, freshly harvested vegetables, fruits, and local specialties are packed tightly, bustling with many shoppers.
-- FOCUS :: 野菜や果物
+- JA :: 朝はパンや果物を食べます。
+- READING :: あさはぱんやくだものをたべます。
+- UK :: Уранці я їм хліб, фрукти й таке інше.
+- FOCUS :: や
 *** ex-2028960-001-003
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-- JA :: チャイムの鐘が鳴るや否や、生徒たちは一斉に教室を飛び出し、待ちに待った昼休みを楽しむために校庭へと駆け出していきました。
-- READING :: ちゃいむのかねがなるやいなや、せいとたちはいっせいにきょうしつをとびだし、まちにまったひるやすみをたのしむためにこうていへとかけだしていきました。
-- ROMAJI :: Chime no kane ga naru ya inaya, seitotachi wa issei ni kyoushitsu o tobidashi, machinimatta hiruyasumi o tanoshimu tame ni koutei e to kakedashite ikimashita.
-- UK :: Щойно пролунав дзвінок, як учні миттю вибігли з класу на шкільне подвір'я, радіючи довгоочікуваній обідній перерві.
-- EN :: The moment the chime rang, the students rushed out of the classroom all at once and dashed toward the schoolyard to enjoy the lunch break.
-- FOCUS :: 鳴るや否や
+- JA :: 祭りの日は、焼きそばやたこ焼きなどの店が道に並ぶ。
+- READING :: まつりのひは、やきそばやたこやきなどのみせがみちにならぶ。
+- UK :: У день свята вздовж вулиці стоять ятки з якісобою, такоякі та іншими смаколиками.
+- FOCUS :: や
 
 * Sense s-2028960-002
 :PROPERTIES:
@@ -113,6 +107,14 @@
 :END:
 - text :: щойно, тільки-но, як тільки
 - qualifier :: після словникової форми дієслова (наприклад, 〜や / 〜や否や)
+** Learner notes
+*** note-s-2028960-002-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Після словникової форми, книжне; часто や否や: 家に着くや — щойно діставшись додому.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-003
 :PROPERTIES:
@@ -135,6 +137,14 @@
 :END:
 - text :: є, бути
 - qualifier :: діалект Кансай, еквівалент зв'язки だ (наприклад, そうや — саме так)
+** Learner notes
+*** note-s-2028960-003-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Говірка Кансаю замість だ: そうや — так і є.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-004
 :PROPERTIES:
@@ -155,6 +165,14 @@
 :END:
 - text :: о, ой
 - qualifier :: розділовий вигук (кіреджі) у поезії хайку (наприклад, 古池や)
+** Learner notes
+*** note-s-2028960-004-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Поетичне звертання або вигук; у хайку позначає паузу: 古池や — старий ставок!
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-005
 :PROPERTIES:
@@ -175,6 +193,14 @@
 :END:
 - text :: га?, що?
 - qualifier :: вигук здивування
+** Learner notes
+*** note-s-2028960-005-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Вигук здивування, коли раптом щось помітили.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-006
 :PROPERTIES:
@@ -194,6 +220,14 @@
 :END:
 - text :: гей, привіт
 - qualifier :: фамільярне звертання
+** Learner notes
+*** note-s-2028960-006-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Невимушене чоловіче вітання: やあ.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-007
 :PROPERTIES:
@@ -214,6 +248,14 @@
 :END:
 - text :: так?, що таке?
 - qualifier :: застарілий вигук-відповідь на поклик
+** Learner notes
+*** note-s-2028960-007-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: Старий відгук на поклик.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-008
 :PROPERTIES:
@@ -238,6 +280,14 @@
 :END:
 - text :: чи, хіба
 - qualifier :: застаріла питальна частка
+** Learner notes
+*** note-s-2028960-008-001
+:PROPERTIES:
+:AUTHOR_ID: claude
+:END:
+- UK :: У старій мові — питання або риторичне заперечення.
+- LEVEL :: beginner
+- REGISTER :: neutral
 
 * Sense s-2028960-009
 :PROPERTIES:

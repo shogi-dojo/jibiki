@@ -68,7 +68,7 @@
 *** note-s-1487380-001-001
 :PROPERTIES:
 :END:
-- UK :: Анатомічна частина тіла: лікоть. Поширені вирази: ~肘をつく~ (спиратися на лікті), ~肘を曲げる~ (згинати лікоть), ~肘をぶつける~ (ударитися ліктем).
+- UK :: Анатомічна частина тіла: лікоть. Поширені вирази: 肘をつく (спиратися на лікті), 肘を曲げる (згинати лікоть), 肘をぶつける (ударитися ліктем).
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
@@ -78,7 +78,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 机の上に肘をついてはいけません。
-- READING :: つくえの うえに ひじを ついては いけません。
+- READING :: つくえのうえにひじをついてはいけません。
 - UK :: Не можна спиратися ліктями на стіл.
 - EN :: You should not rest your elbows on the table.
 - FOCUS :: 肘
@@ -88,7 +88,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 転んだときに肘を強く打ってしまった。
-- READING :: ころんだ ときに ひじを つよく うって しまった。
+- READING :: ころんだときにひじをつよくうってしまった。
 - UK :: Коли я впав, то сильно забився ліктем.
 - EN :: I hit my elbow hard when I fell down.
 - FOCUS :: 肘
@@ -98,7 +98,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 長時間のデスクワークで肘や肩に痛みを感じるようになったので、椅子の高さを調節した。
-- READING :: ちょうじかんの デスクワークで ひじや かたに いたみを かんじるように なったので、いすの たかさを ちょうせつ した。
+- READING :: ちょうじかんのデスクワークでひじやかたにいたみをかんじるようになったので、いすのたかさをちょうせつした。
 - UK :: Через тривалу сидячу роботу в мене почали боліти лікті й плечі, тому я відрегулював висоту стільця.
 - EN :: Since I started feeling pain in my elbows and shoulders from working long hours at a desk, I adjusted the height of my chair.
 - FOCUS :: 肘
@@ -279,3 +279,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ひじ
+** Accent accent-rd-1487380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1487380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヒジ

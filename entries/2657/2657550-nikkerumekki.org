@@ -1,0 +1,170 @@
+#+TITLE: ニッケル鍍金
+#+JMDICT_ID: 2657550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ニッケルめっき
+#+ROMAJI: nikkerumekki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-22
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2657550-001
+:PROPERTIES:
+:TEXT: ニッケル鍍金
+:END:
+** Reading rd-2657550-001
+:PROPERTIES:
+:TEXT: ニッケルめっき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2657550-002
+:PROPERTIES:
+:TEXT: ニッケルメッキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2657550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 73cf1eca957683a818fd06f68d6bd36e373485bcb5b8e03bb0b683584dae0e42
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+- vs
+*** Miscellaneous and register
+- uk
+** English glosses
+- nickel plate
+- nickel plating
+** Ukrainian glosses
+*** uk-s-2657550-001-001
+:PROPERTIES:
+:END:
+- text :: нікелювання; нікелеве покриття
+** Learner notes
+*** note-s-2657550-001-001
+:PROPERTIES:
+:END:
+- UK :: Захищає залізо від іржі й надає блиску; めっき нині пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2657550-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ニッケルめっきは錆びにくい。
+- READING :: にっけるめっきはさびにくい。
+- UK :: Нікельована поверхня не так іржавіє.
+- FOCUS :: ニッケルめっき
+*** ex-2657550-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部品にニッケルめっきをする。
+- READING :: ぶひんににっけるめっきをする。
+- UK :: Деталі нікелюють.
+- FOCUS :: ニッケルめっき
+*** ex-2657550-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 古い自転車のニッケルめっきがはがれて、下の鉄が見えている。
+- READING :: ふるいじてんしゃのにっけるめっきがはがれて、したのてつがみえている。
+- UK :: На старому велосипеді злізло нікелювання, і видно залізо.
+- FOCUS :: ニッケルめっき
+
+* Sense s-2657550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fe33b458f1f257df6abdfad3a4841d8f5f51096406cb65b801e008b2d343c43a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657550-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nikkelezés
+** Ukrainian glosses
+
+* Sense s-2657550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 19ed31695cc4c9f2f5af963ada3ed1756603020d6af61ff95d57adadbfad5805
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657550-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: никелирование, никелировка
+*** en-s-2657550-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～の} никелированный
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2657550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2657550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: ニッケルめっき
+** Accent accent-rd-2657550-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2657550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ニッケルメッキ

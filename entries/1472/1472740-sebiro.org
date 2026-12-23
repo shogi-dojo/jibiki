@@ -72,24 +72,18 @@
 :END:
 - text :: чоловічий костюм
 - qualifier :: діловий костюм
+** Learner notes
 *** note-s-1472740-001-001
 :PROPERTIES:
 :END:
-- UK :: Чоловічий діловий костюм (піджак та штани з однієї тканини). Часто використовується в контексті офісної роботи, хоча сьогодні частіше кажуть スーツ (suutsu).
+- UK :: Чоловічий діловий костюм (піджак та штани з однієї тканини). Часто використовується в контексті офісної роботи, хоча сьогодні частіше кажуть スーツ.
 - LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
 *** ex-1472740-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: atarashii sebiro o kaimashita.
-:END:
-*** ex-s-1472740-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: 新しい背広を買いました。
 - READING :: あたらしいせびろをかいました。
@@ -99,15 +93,8 @@
 - FOCUS :: 背広
 *** ex-1472740-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: chichi wa mainichi sebiro o kite shigoto ni ikimasu.
-:END:
-*** ex-s-1472740-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 父は毎日背広を着て仕事に行きます。
 - READING :: ちちはまいにちせびろをきてしごとにいきます。
@@ -117,15 +104,8 @@
 - FOCUS :: 背広
 *** ex-1472740-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: kono sebiro wa saizu ga sukoshi awanai kamo shiremasen.
-:END:
-*** ex-s-1472740-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: この背広はサイズが少し合わないかもしれません。
 - READING :: このせびろはさいずがすこしあわないかもしれません。
@@ -152,3 +132,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: せびろ
+** Accent accent-rd-1472740-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1472740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: セビロ

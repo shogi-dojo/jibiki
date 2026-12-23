@@ -1,0 +1,143 @@
+#+TITLE: 天竺鯛
+#+JMDICT_ID: 2642660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんじくだい
+#+ROMAJI: tenjikudai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-22
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2642660-001
+:PROPERTIES:
+:TEXT: 天竺鯛
+:END:
+** Reading rd-2642660-001
+:PROPERTIES:
+:TEXT: てんじくだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2642660-002
+:PROPERTIES:
+:TEXT: テンジクダイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2642660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a6ed1c9f09f31962b4fd3e6d6ff51559088fc5951abf04d1375975e41011e16
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- vertical-striped cardinalfish (Apogon lineatus)
+- Indian perch
+- coral fish
+** Ukrainian glosses
+*** uk-s-2642660-001-001
+:PROPERTIES:
+:END:
+- text :: тенджікудай; апогон смугастий
+** Learner notes
+*** note-s-2642660-001-001
+:PROPERTIES:
+:END:
+- UK :: Дрібна морська рибка з поперечними смугами; самець виношує ікру в роті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2642660-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 網にテンジクダイがかかった。
+- READING :: あみにてんじくだいがかかった。
+- UK :: У сітку потрапив апогон.
+- FOCUS :: テンジクダイ
+*** ex-2642660-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: テンジクダイは小さな魚だ。
+- READING :: てんじくだいはちいさなさかなだ。
+- UK :: Апогон — маленька риба.
+- FOCUS :: テンジクダイ
+*** ex-2642660-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: テンジクダイの雄は、口の中で卵を守ることで知られる。
+- READING :: てんじくだいのおすは、くちのなかでたまごをまもることでしられる。
+- UK :: Самець апогона відомий тим, що оберігає ікру в роті.
+- FOCUS :: テンジクダイ
+
+* Sense s-2642660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f85fd74d1330407fff9273e43026a7815d3afc4c604beccdf96ac36076bfb2f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2642660-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ихт.) апогон, Apogon lineatus (Temm. et Schl.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2642660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2642660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: てんじくだい
+** Accent accent-rd-2642660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2642660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: テンジクダイ

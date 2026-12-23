@@ -22,10 +22,18 @@ class RomajiTest < Minitest::Test
     end
   end
 
+  def test_renders_loanword_morae_yanagi_has_no_rule_for
+    { 'デュエット' => 'dyuetto', 'プロデューサー' => 'purodyuusaa', 'フュージョン' => 'fyuujon',
+      'カンツォーネ' => 'kantsoone', 'クォーター' => 'kwootaa', 'インタヴュー' => 'intavyuu' }.each do |reading, romaji|
+      assert_equal romaji, Romaji.call(reading)
+    end
+  end
+
   def test_matches_yanagi_on_every_corpus_reading
     readings = Dir[File.join(ROOT, 'entries', '*', '*.org')].filter_map do |path|
       File.read(path, 512, encoding: 'UTF-8')[/^#\+PRIMARY_READING: (.*)$/, 1]
     end.uniq
+    readings.reject! { |reading| Romaji.tokenize(reading).any? { |mora| loanword?(mora.kana) } }
     skip 'no corpus entries' if readings.empty?
 
     mismatches = readings.reject { |reading| Yanagi.romaji(reading) == Romaji.call(reading) }
@@ -38,4 +46,8 @@ class RomajiTest < Minitest::Test
     assert_equal YanagiTables.source, current,
                  'lib/generated/romaji_table.rb is stale: rerun scripts/gen_yanagi_tables.rb'
   end
+
+  private
+
+  def loanword?(kana) = Romaji::LOANWORD.key?(kana) && !Romaji::TABLE.key?(kana)
 end

@@ -96,6 +96,7 @@
 - 16 :: 2): {～な} (прям. и перен.) чистый, опрятный
 - 16 :: {～にする} держать в чистоте (в порядке)
 - 16 :: 3): {～に} начисто, полностью
+** Learner notes
 *** note-s-1591900-001-001
 :PROPERTIES:
 :END:
@@ -108,10 +109,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1591900-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 綺麗な花ですね。
 - READING :: きれいなはなですね。
 - UK :: Яка гарна квітка.
@@ -119,12 +116,8 @@
 - FOCUS :: 綺麗な
 *** ex-1591900-001-002
 :PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1591900-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 部屋を綺麗にします。
 - READING :: へやをきれいにします。
@@ -135,10 +128,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1591900-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 彼女はとても綺麗です。
 - READING :: かのじょはとてもきれいです。
@@ -182,12 +171,8 @@
 ** Examples
 *** ex-1591900-002-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1591900-002-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 綺麗な水。
 - READING :: きれいなみず。
@@ -230,12 +215,8 @@
 ** Examples
 *** ex-1591900-003-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1591900-003-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 綺麗に忘れた。
 - READING :: きれいにわすれた。
@@ -261,3 +242,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: きれい
+** Accent accent-rd-1591900-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1591900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: キレイ

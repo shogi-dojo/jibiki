@@ -1,0 +1,146 @@
+#+TITLE: Γ
+#+JMDICT_ID: 1040640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガンマ
+#+ROMAJI: ganma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1040640-001
+:PROPERTIES:
+:TEXT: Γ
+:END:
+** Written form wf-1040640-002
+:PROPERTIES:
+:TEXT: γ
+:END:
+** Reading rd-1040640-001
+:PROPERTIES:
+:TEXT: ガンマ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- gai1
+** Reading rd-1040640-002
+:PROPERTIES:
+:TEXT: ガンマー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1040640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 319d63a7f1ef3c54f02f9da8e71b78eb81e2af59983eccc9480d9d375258648d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gamma
+** Ukrainian glosses
+*** uk-s-1040640-001-001
+:PROPERTIES:
+:END:
+- text :: гамма (третя літера грецької абетки)
+** Learner notes
+*** note-s-1040640-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше трапляється в термінах: ガンマ線 — гамма-промені, ガンマ値 — гамма-корекція екрана.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1040640-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ガンマはギリシャ文字です。
+- READING :: がんまはぎりしゃもじです。
+- UK :: Гамма — це грецька літера.
+- FOCUS :: ガンマ
+*** ex-1040640-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アルファ、ベータの次はガンマです。
+- READING :: あるふぁ、べーたのつぎはがんまです。
+- UK :: Після альфи й бети йде гамма.
+- FOCUS :: ガンマ
+*** ex-1040640-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 放射線にはアルファ線、ベータ線、ガンマ線などの種類がある。
+- READING :: ほうしゃせんにはあるふぁせん、べーたせん、がんませんなどのしゅるいがある。
+- UK :: Радіоактивне випромінювання буває різним: альфа-, бета-, гамма-промені тощо.
+- FOCUS :: ガンマ
+
+* Sense s-1040640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4514dbfef8323a80788bf05067d6abb7f1de7e3d7350c6a94f0effa220cd7302
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gamma (dritter Buchstabe des griech. Alphabets)
+** Ukrainian glosses
+
+* Sense s-1040640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 683bb93a546d9426e3960dae1a17be18d2c5d7f956dcfed0973af641a9328dda
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1040640-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einheit für ein Millionstel Gramm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1040640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1040640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ガンマ

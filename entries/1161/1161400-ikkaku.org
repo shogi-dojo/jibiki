@@ -189,9 +189,10 @@
 ** Learner notes
 *** note-s-1161400-004-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Спеціальне значення в описі траси перегонів означає перший поворот. Поле JMdict обмежує його кінним спортом; у звичайній міській навігації не слід автоматично вживати цей термін замість 最初の角.
-- LEVEL :: intermediate
+- UK :: Перший поворот на іподромі; лише про кінні перегони.
+- LEVEL :: beginner
 - REGISTER :: neutral
 
 * Sense s-1161400-005
@@ -218,9 +219,10 @@
 ** Learner notes
 *** note-s-1161400-005-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Назва морського ссавця Monodon monoceros, зазвичай записувана каною, як указує JMdict. Це окрема зоологічна назва, а не будь-яка тварина з одним рогом; написання й читання треба враховувати разом.
-- LEVEL :: intermediate
+- UK :: Нарвал, арктичний кит із довгим бивнем; зазвичай пишуть イッカク.
+- LEVEL :: beginner
 - REGISTER :: neutral
 
 * Sense s-1161400-006
@@ -686,3 +688,37 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: いっかく
+** Accent accent-rd-1161400-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1161400-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イッカク
+** Accent accent-rd-1161400-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1161400-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イッカク

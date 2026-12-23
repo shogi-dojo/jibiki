@@ -81,7 +81,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 箱の中は空でした。
-- READING :: はこ の なか は から でした。
+- READING :: はこのなかはからでした。
 - UK :: Всередині коробки було порожньо.
 - EN :: The inside of the box was empty.
 - FOCUS :: 空
@@ -91,7 +91,7 @@
 :REGISTER: neutral
 :END:
 - JA :: 喉が渇いたので、コップの水を一気に飲んで空にしました。
-- READING :: のど が かわいた ので、 コップ の みず を いっき に のんで から に しました。
+- READING :: のどがかわいたので、コップのみずをいっきにのんでからにしました。
 - UK :: Я хотів пити, тому залпом випив воду зі склянки, спустошивши її.
 - EN :: Because I was thirsty, I drank the water from the cup in one gulp and emptied it.
 - FOCUS :: 空
@@ -101,7 +101,7 @@
 :REGISTER: neutral
 :END:
 - JA :: スーツケースを空にしてから、旅行の荷物を詰め始めました。
-- READING :: スーツケース を から に してから、 りょこう の にもつ を つめはじめました。
+- READING :: スーツケースをからにしてから、りょこうのにもつをつめはじめました。
 - UK :: Спорожнивши валізу, я почав пакувати речі для подорожі.
 - EN :: After emptying my suitcase, I started packing my luggage for the trip.
 - FOCUS :: 空
@@ -527,3 +527,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: から
+** Accent accent-rd-1245280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1245280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: カラ

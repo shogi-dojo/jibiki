@@ -1,0 +1,179 @@
+#+TITLE: 岩檜葉
+#+JMDICT_ID: 2742970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いわひば
+#+ROMAJI: iwahiba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2742970-001
+:PROPERTIES:
+:TEXT: 岩檜葉
+:END:
+** Written form wf-2742970-002
+:PROPERTIES:
+:TEXT: 巻柏
+:END:
+** Reading rd-2742970-001
+:PROPERTIES:
+:TEXT: いわひば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2742970-002
+:PROPERTIES:
+:TEXT: イワヒバ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2742970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cf1649fdc7992aa0190a4fcaca064193ff2f0357ea514182b8d16bb410ce2068
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Selaginella tamariscina (species of spikemoss)
+** Ukrainian glosses
+*** uk-s-2742970-001-001
+:PROPERTIES:
+:END:
+- text :: плаунок тамарисковий (скельна рослина)
+** Learner notes
+*** note-s-2742970-001-001
+:PROPERTIES:
+:END:
+- UK :: У посуху скручується клубком, а після дощу розгортається; популярний у бонсай.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2742970-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: イワヒバを鉢に植えた。
+- READING :: いわひばをはちにうえた。
+- UK :: Я посадив плаунок у горщик.
+- FOCUS :: イワヒバ
+*** ex-2742970-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 乾くとイワヒバの葉は丸くなる。
+- READING :: かわくといわひばのははまるくなる。
+- UK :: Засихаючи, листя плаунка скручується.
+- FOCUS :: イワヒバ
+*** ex-2742970-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 岩の割れ目に生えたイワヒバが、雨を受けて鮮やかな緑に戻った。
+- READING :: いわのわれめにはえたいわひばが、あめをうけてあざやかなみどりにもどった。
+- UK :: Плаунок у щілині скелі після дощу знову яскраво зазеленів.
+- FOCUS :: イワヒバ
+
+* Sense s-2742970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa3209bc9fe48f4e8ae2cbfdf5028f7fdd1b081ae8c843bcc9c4e9158362714f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2742970-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: селагинелла, Selaginella involvens (Spring. (моховидное ковровое растение)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2742970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2742970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いわひば
+** Accent accent-rd-2742970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2742970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いわひば
+** Accent accent-rd-2742970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2742970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イワヒバ
+** Accent accent-rd-2742970-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2742970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: イワヒバ

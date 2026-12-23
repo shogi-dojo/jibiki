@@ -1,0 +1,175 @@
+#+TITLE: ＲＯＭ
+#+JMDICT_ID: 1148050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロム
+#+ROMAJI: romu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1148050-001
+:PROPERTIES:
+:TEXT: ＲＯＭ
+:END:
+*** Priorities
+- gai1
+** Reading rd-1148050-001
+:PROPERTIES:
+:TEXT: ロム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- gai1
+
+* Sense s-1148050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 89df23058bf9fcaee416ffc60ac1fb980c052f653e31b7528117fd4f0541fe17
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- read-only memory
+- ROM
+** Ukrainian glosses
+*** uk-s-1148050-001-001
+:PROPERTIES:
+:END:
+- text :: ПЗП; пам'ять лише для читання (ROM)
+** Learner notes
+*** note-s-1148050-001-001
+:PROPERTIES:
+:END:
+- UK :: Дані в ній зберігаються й без живлення. Пам'ять для запису й читання — RAM (ラム). Входить у слово CD-ROM.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1148050-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: ROMのデータは消えません。
+- READING :: ろむのでーたはきえません。
+- UK :: Дані в постійній пам'яті не зникають.
+- FOCUS :: ROM
+*** ex-1148050-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古いゲームのソフトはROMに入っている。
+- READING :: ふるいげーむのそふとはろむにはいっている。
+- UK :: Старі ігри записано в постійній пам'яті.
+- FOCUS :: ROM
+*** ex-1148050-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 電源を切ってもROMの中身は残るが、RAMの中身は消えてしまう。
+- READING :: でんげんをきってもろむのなかみはのこるが、らむのなかみはきえてしまう。
+- UK :: Коли вимкнути живлення, вміст ПЗП лишається, а вміст оперативної пам'яті зникає.
+- FOCUS :: ROM
+
+* Sense s-1148050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0449b57cc0d4fafdfbd510d38eba27ea56d43784d103e56d951d6a3df90110c8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- internet
+*** Sense information
+- abbr. of "read-only member"
+** English glosses
+- lurker (in an online community)
+** Ukrainian glosses
+*** uk-s-1148050-002-001
+:PROPERTIES:
+:END:
+- text :: мовчазний читач (у чаті, на форумі)
+** Learner notes
+*** note-s-1148050-002-001
+:PROPERTIES:
+:END:
+- UK :: Від read-only member. Звідси дієслово ROMる: читати, але нічого не писати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1148050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f95dd0e8e73a5d672bb23eea916872e11de0fb1d309345655beb171c4d066e6a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1148050-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ROM (Datenspeicher, dessen Daten nach dem Beschreiben nur noch abgerufen, aber nicht mehr verändert werden können)
+** Ukrainian glosses
+
+* Sense s-1148050-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 02ce0c811ec0edd2601dcc05c8d88e3b7b5c148eb3c5a1c543579ee933c6f2a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1148050-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Memoria de sólo lectura
+*** en-s-1148050-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ROM
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1148050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1148050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロム

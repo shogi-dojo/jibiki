@@ -38,42 +38,60 @@
 ** Ukrainian glosses
 *** uk-s-2028980-001-001
 :PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: у (в, на — показник місця дії)
+- text :: у
+*** uk-s-2028980-001-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: в
+*** uk-s-2028980-001-003
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: на (місце дії)
 ** Learner notes
 *** note-s-2028980-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Граматична частка на позначення конкретного місця або простору, де безпосередньо відбувається певна динамічна дія чи подія.
-- LEVEL :: advanced
+- UK :: Місце, де відбувається дія: 図書館で勉強する. Місце, де хтось чи щось просто перебуває, позначає に: 図書館にいる.
+- LEVEL :: beginner
 - REGISTER :: neutral
 ** Examples
 *** ex-2028980-001-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-- JA :: 部屋で本を読む。
-- READING :: へやでほんをよむ。
-- UK :: Я читаю книжку в кімнаті.
+- JA :: 図書館で勉強します。
+- READING :: としょかんでべんきょうします。
+- UK :: Я вчуся в бібліотеці.
 - FOCUS :: で
 *** ex-2028980-001-002
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: neutral
 :REGISTER: neutral
 :END:
-- JA :: 図書館で静かに試験の勉強をした。
-- READING :: としょかんでしずかにしけんのべんきょうをした。
-- UK :: Я спокійно займався підготовкою до іспитів у бібліотеці.
+- JA :: 駅の前で友達を待っています。
+- READING :: えきのまえでともだちをまっています。
+- UK :: Я чекаю на друга перед станцією.
 - FOCUS :: で
 *** ex-2028980-001-003
 :PROPERTIES:
+:AUTHOR_ID: claude
 :LEVEL: intermediate
 :REGISTER: neutral
 :END:
-- JA :: 放課後に学校の図書室の窓際の席で夕暮れの静かな光を浴びながら難解な歴史の専門書を集中して熱心に読み耽った。
-- READING :: ほうかごにがっこうのとしょしつのまどぎわのせきでゆうぐれのしずかなひかりをあびながらなんかいなれきしのせんもんしょをしゅうちゅうしてねっしんによみふけった。
-- UK :: Після уроків за столиком біля вікна в шкільній бібліотеці я захоплено й зосереджено читав складну історичну книгу в тихих променях заходу сонця.
+- JA :: 祖母が生まれた町で、来月大きな祭りがある。
+- READING :: そぼがうまれたまちで、らいげつおおきなまつりがある。
+- UK :: У місті, де народилася бабуся, наступного місяця буде велике свято.
 - FOCUS :: で
 
 * Sense s-2028980-002
@@ -92,14 +110,23 @@
 ** Ukrainian glosses
 *** uk-s-2028980-002-001
 :PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: у (коли — показник часу дії)
+- text :: за
+*** uk-s-2028980-002-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: у (межа або момент часу)
 ** Learner notes
 *** note-s-2028980-002-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Показник часової межі, віку, моменту або періоду здійснення дії чи досягнення певного життєвого етапу.
-- LEVEL :: advanced
+- UK :: Скільки часу забирає дія або коли вона закінчується: 一時間で終わる — закінчиться за годину; 五時で閉まる — зачиняється о п'ятій.
+- LEVEL :: beginner
 - REGISTER :: neutral
 
 * Sense s-2028980-003
@@ -118,14 +145,23 @@
 ** Ukrainian glosses
 *** uk-s-2028980-003-001
 :PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: за допомогою (чим — показник засобу)
+- text :: чим
+*** uk-s-2028980-003-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: за допомогою (засіб, матеріал)
 ** Learner notes
 *** note-s-2028980-003-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Показник засобу пересування, знаряддя праці, матеріалу або інструмента, за допомогою якого виконується дія.
-- LEVEL :: advanced
+- UK :: Знаряддя, матеріал або транспорт: 箸で食べる — їсти паличками, バスで行く — їхати автобусом, 木で作る — робити з дерева.
+- LEVEL :: beginner
 - REGISTER :: neutral
 
 * Sense s-2028980-004
@@ -148,14 +184,29 @@
 ** Ukrainian glosses
 *** uk-s-2028980-004-001
 :PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: отже (і тому, відповідно — сполучник наслідку)
+- text :: тож
+*** uk-s-2028980-004-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: отже
+*** uk-s-2028980-004-003
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: і тоді
 ** Learner notes
 *** note-s-2028980-004-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Розмовний сполучник на початку речення, що поєднує попереднє висловлювання з логічним висновком чи наступною дією.
-- LEVEL :: advanced
+- UK :: Розмовне скорочення それで на початку речення: повертає до розповіді або питає про продовження: で、どうした？ — ну, і що далі?
+- LEVEL :: beginner
 - REGISTER :: neutral
 
 * Sense s-2028980-005
@@ -178,13 +229,28 @@
 ** Ukrainian glosses
 *** uk-s-2028980-005-001
 :PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
 :END:
-- text :: до речі (між іншим — сполучник зміни теми)
+- text :: до речі
+*** uk-s-2028980-005-002
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: отож
+*** uk-s-2028980-005-003
+:PROPERTIES:
+:TRANSLATOR_ID: claude
+:TRANSLATED_AT: 2026-12-23
+:END:
+- text :: ну то
 ** Learner notes
 *** note-s-2028980-005-001
 :PROPERTIES:
+:AUTHOR_ID: claude
 :END:
-- UK :: Вставне слово для невимушеної зміни теми розмови, переходу до нового питання або повернення до головної думки.
-- LEVEL :: advanced
+- UK :: На початку речення переходить до головної теми або змінює її.
+- LEVEL :: beginner
 - REGISTER :: neutral
 

@@ -1,0 +1,166 @@
+#+TITLE: 空き店
+#+JMDICT_ID: 2647660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あきだな
+#+ROMAJI: akidana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-22
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2647660-001
+:PROPERTIES:
+:TEXT: 空き店
+:END:
+** Written form wf-2647660-002
+:PROPERTIES:
+:TEXT: 明き店
+:END:
+*** Information
+- rK
+** Written form wf-2647660-003
+:PROPERTIES:
+:TEXT: 空きだな
+:END:
+*** Information
+- sK
+** Written form wf-2647660-004
+:PROPERTIES:
+:TEXT: 空店
+:END:
+*** Information
+- sK
+** Written form wf-2647660-005
+:PROPERTIES:
+:TEXT: 明店
+:END:
+*** Information
+- sK
+** Reading rd-2647660-001
+:PROPERTIES:
+:TEXT: あきだな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2647660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a3ee253ebbc9df235284532f488ca238fc385018217cddf57e88a3a509db7547
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- empty house
+- vacant house
+** Ukrainian glosses
+*** uk-s-2647660-001-001
+:PROPERTIES:
+:END:
+- text :: порожній дім; незайняте орендне житло
+** Learner notes
+*** note-s-2647660-001-001
+:PROPERTIES:
+:END:
+- UK :: За читання あきだな — слово часів Едо; あきてん нині означає зачинену крамницю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2647660-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 隣は長い間、空き店だ。
+- READING :: となりはながいあいだ、あきだなだ。
+- UK :: Сусідній дім давно стоїть порожній.
+- FOCUS :: 空き店
+*** ex-2647660-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大家は空き店に人を入れた。
+- READING :: おおやはあきだなにひとをいれた。
+- UK :: Господар пустив людей у порожнє помешкання.
+- FOCUS :: 空き店
+*** ex-2647660-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 火事の後、町には空き店が目立つようになった。
+- READING :: かじのあと、まちにはあきだながめだつようになった。
+- UK :: Після пожежі в місті стало помітно більше порожніх будинків.
+- FOCUS :: 空き店
+
+* Sense s-2647660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a8993502d38c2642245eb55669122a9c5537a27ec412ce54b3d8a1d67572d88
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2647660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leeres Haus
+*** en-s-2647660-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leer stehendes Haus
+** Ukrainian glosses
+
+* Sense s-2647660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 88239878f2afbcaaed6c1cc3eefb246ce29fedc3df567141c7897fd6a7d5a2ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2647660-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пустая лавка, пустой магазин
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2647660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2647660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-22
+:END:
+- reading :: あきだな

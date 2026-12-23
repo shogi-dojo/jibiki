@@ -80,6 +80,7 @@
 - 18 :: 3) глазурь
 - 18 :: 4) (перен.) порох
 - 18 :: 5) крошка
+** Learner notes
 *** note-s-1538160-001-001
 :PROPERTIES:
 :END:
@@ -92,10 +93,6 @@
 :LEVEL: beginner
 :REGISTER: neutral
 :END:
-*** ex-s-1538160-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:END:
 - JA :: 薬を飲みます。
 - READING :: くすりをのみます。
 - UK :: Я приймаю ліки.
@@ -103,12 +100,8 @@
 - FOCUS :: 薬
 *** ex-1538160-001-002
 :PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-*** ex-s-1538160-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: この薬はよく効きます。
 - READING :: このくすりはよくききます。
@@ -119,10 +112,6 @@
 :PROPERTIES:
 :LEVEL: intermediate
 :REGISTER: neutral
-:END:
-*** ex-s-1538160-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 病院で薬をもらいました。
 - READING :: びょういんでくすりをもらいました。
@@ -152,12 +141,8 @@
 ** Examples
 *** ex-1538160-002-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1538160-002-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 畑に薬をまく。
 - READING :: はたけにくすりをまく。
@@ -188,12 +173,8 @@
 ** Examples
 *** ex-1538160-003-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1538160-003-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 陶器に薬をかける。
 - READING :: とうきにくすりをかける。
@@ -228,12 +209,8 @@
 ** Examples
 *** ex-1538160-004-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1538160-004-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 薬に手を出す。
 - READING :: くすりにてをだす。
@@ -265,12 +242,8 @@
 ** Examples
 *** ex-1538160-005-001
 :PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-*** ex-s-1538160-005-001
-:PROPERTIES:
 :LEVEL: beginner
+:REGISTER: neutral
 :END:
 - JA :: 役人に薬をきかせる。
 - READING :: やくにんにくすりをきかせる。
@@ -296,3 +269,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: くすり
+** Accent accent-rd-1538160-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1538160-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クスリ

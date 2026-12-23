@@ -95,6 +95,7 @@
 :REVIEWED_AT:
 :END:
 - text :: коробка
+** Learner notes
 *** note-s-1585650-001-001
 :PROPERTIES:
 :END:
@@ -104,54 +105,33 @@
 ** Examples
 *** ex-1585650-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: Kono hako wa omoi desu.
-:END:
-*** ex-s-1585650-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: この箱は重いです。
-- READING :: この はこは おもいです。
+- READING :: このはこはおもいです。
 - ROMAJI :: Kono hako wa omoi desu.
 - UK :: Ця коробка важка.
 - EN :: This box is heavy.
 - FOCUS :: 箱
 *** ex-1585650-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: Hako o akete kudasai.
-:END:
-*** ex-s-1585650-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 箱を開けてください。
-- READING :: はこを あけて ください。
+- READING :: はこをあけてください。
 - ROMAJI :: Hako o akete kudasai.
 - UK :: Будь ласка, відкрийте коробку.
 - EN :: Please open the box.
 - FOCUS :: 箱
 *** ex-1585650-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: Hikkoshi no tame ni, hon o zenbu danbooru no hako ni iremashita.
-:END:
-*** ex-s-1585650-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 引っ越しのために、本を全部段ボールの箱に入れました。
-- READING :: ひっこしの ために、ほんを ぜんぶ だんぼーるの はこに いれました。
+- READING :: ひっこしのために、ほんをぜんぶだんぼーるのはこにいれました。
 - ROMAJI :: Hikkoshi no tame ni, hon o zenbu danbooru no hako ni iremashita.
 - UK :: Для переїзду я поклав усі книги в картонні коробки.
 - EN :: For moving, I put all the books in cardboard boxes.
@@ -312,3 +292,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: はこ
+** Accent accent-rd-1585650-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1585650-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ハコ

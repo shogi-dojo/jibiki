@@ -1,0 +1,180 @@
+#+TITLE: ＧＯサイン
+#+JMDICT_ID: 1054140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゴーサイン
+#+ROMAJI: goosain
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1054140-001
+:PROPERTIES:
+:TEXT: ＧＯサイン
+:END:
+** Reading rd-1054140-001
+:PROPERTIES:
+:TEXT: ゴーサイン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Priorities
+- gai1
+** Reading rd-1054140-002
+:PROPERTIES:
+:TEXT: ゴー・サイン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1054140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ffc6c4fa4febb2c277dd41e69ca683c3c85483b71a3fab81481357d76314774
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-1054140-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: go sign
+** English glosses
+- green light
+- (giving) permission
+- OK
+** Ukrainian glosses
+*** uk-s-1054140-001-001
+:PROPERTIES:
+:END:
+- text :: «зелене світло»; дозвіл діяти
+** Learner notes
+*** note-s-1054140-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово створене в Японії з go і sign. Дають його керівники: ゴーサインを出す, отримують — ゴーサインが出る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1054140-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 社長がゴーサインを出した。
+- READING :: しゃちょうがごーさいんをだした。
+- UK :: Директор дав зелене світло.
+- FOCUS :: ゴーサイン
+*** ex-1054140-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: やっと計画にゴーサインが出ました。
+- READING :: やっとけいかくにごーさいんがでました。
+- UK :: Нарешті план схвалили.
+- FOCUS :: ゴーサイン
+*** ex-1054140-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 安全が確認されるまでは、工事のゴーサインを出すわけにはいかない。
+- READING :: あんぜんがかくにんされるまでは、こうじのごーさいんをだすわけにはいかない。
+- UK :: Доки безпеку не підтверджено, ми не можемо дати дозвіл на будівельні роботи.
+- FOCUS :: ゴーサイン
+
+* Sense s-1054140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0be7130fb12e2b1099c2775dd2f9930f3efd373e1f70a83ae9ce172caff8497c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1054140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Startzeichen
+*** en-s-1054140-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grünes Licht
+*** en-s-1054140-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Genehmigung
+** Ukrainian glosses
+
+* Sense s-1054140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: aacd56f789537340e1499bcde06f24a03e0b8baa931b182169bb79e800bd2ae7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1054140-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: engedély vmi megtételére
+*** en-s-1054140-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zöld út
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1054140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1054140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ゴーサイン

@@ -68,6 +68,7 @@
 :REVIEWED_AT:
 :END:
 - text :: вільний час
+** Learner notes
 *** note-s-1577280-001-001
 :PROPERTIES:
 :END:
@@ -77,54 +78,33 @@
 ** Examples
 *** ex-1577280-001-001
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: beginner
 :REGISTER: neutral
-:ROMAJI: Ashita wa hima desu ka.
-:END:
-*** ex-s-1577280-001-001
-:PROPERTIES:
-:LEVEL: beginner
 :END:
 - JA :: 明日は暇ですか。
-- READING :: あした は ひま です か。
+- READING :: あしたはひまですか。
 - ROMAJI :: Ashita wa hima desu ka.
 - UK :: Ти завтра вільний?
 - EN :: Are you free tomorrow?
 - FOCUS :: 暇
 *** ex-1577280-001-002
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
-:LEVEL: beginner
-:REGISTER: neutral
-:ROMAJI: Hima na toki, hon o yomimasu.
-:END:
-*** ex-s-1577280-001-002
-:PROPERTIES:
 :LEVEL: neutral
+:REGISTER: neutral
 :END:
 - JA :: 暇な時、本を読みます。
-- READING :: ひま な とき、ほん を よみます。
+- READING :: ひまなとき、ほんをよみます。
 - ROMAJI :: Hima na toki, hon o yomimasu.
 - UK :: У вільний час я читаю книги.
 - EN :: I read books when I am free.
 - FOCUS :: 暇
 *** ex-1577280-001-003
 :PROPERTIES:
-:SOURCE_ID:
-:SOURCE_URL:
 :LEVEL: intermediate
 :REGISTER: neutral
-:ROMAJI: Kyou wa shigoto ga sukunakute hima datta node, hayaku kaeru koto ga dekimashita.
-:END:
-*** ex-s-1577280-001-003
-:PROPERTIES:
-:LEVEL: intermediate
 :END:
 - JA :: 今日は仕事が少なくて暇だったので、早く帰ることができました。
-- READING :: きょう は しごと が すくなくて ひま だった ので、はやく かえる こと が できました。
+- READING :: きょうはしごとがすくなくてひまだったので、はやくかえることができました。
 - ROMAJI :: Kyou wa shigoto ga sukunakute hima datta node, hayaku kaeru koto ga dekimashita.
 - UK :: Оскільки сьогодні було мало роботи і вільний час, я зміг повернутися додому раніше.
 - EN :: Since there was little work today and I was free, I was able to go home early.
@@ -337,3 +317,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ひま
+** Accent accent-rd-1577280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1577280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヒマ

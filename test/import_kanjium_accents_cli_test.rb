@@ -52,7 +52,29 @@ class ImportKanjiumAccentsCliTest < Minitest::Test
     end
   end
 
+  def test_a_new_homophone_does_not_take_a_kana_word_its_accent
+    in_repo("ナノ\t\t1\n") do |root, accents|
+      kana = File.join(root, 'entries', '1464', '1464531-nano.org')
+      File.write(kana, kana_entry('1464531', 'ナノ'))
+      assert run_cli(root, accents, '--allow-unpinned').last.success?
+      with_accent = File.read(kana)
+      assert_includes with_accent, ':DROP_AFTER: 1'
+
+      homophone = File.join(root, 'entries', '1464', '1464532-nano.org')
+      File.write(homophone, kana_entry('1464532', 'なの'))
+      out, err, status = run_cli(root, accents, '--allow-unpinned')
+      assert status.success?, err
+      assert_includes out, 'ambiguous  1'
+      assert_equal with_accent, File.read(kana)
+      refute_includes File.read(homophone), '* Pronunciation'
+    end
+  end
+
   private
+
+  def kana_entry(id, reading)
+    ENTRY.gsub('1464530', id).sub(/^\*\* Written form.*?:END:\n/m, '').sub('にほんご', reading).sub(/^\*\*\* Applies.*?- \*\n/m, '')
+  end
 
   def run_cli(root, accents, *extra, date: '2026-11-19')
     Open3.capture3(RbConfig.ruby, SCRIPT, '--root', root, '--accents', accents, '--date', date, *extra)

@@ -82,7 +82,7 @@
 *** note-s-1204540-001-001
 :PROPERTIES:
 :END:
-- UK :: Кришка від каструлі, пляшки, коробки, смітника тощо. Часто записується кана (`ふた` або `フタ`). Поширені вирази: `蓋をする` (накривати кришкою), `蓋を開ける` (відкривати кришку), `蓋を取る` (знімати кришку).
+- UK :: Кришка від каструлі, пляшки, коробки, смітника тощо. Часто записується кана (ふた або フタ). Поширені вирази: 蓋をする (накривати кришкою), 蓋を開ける (відкривати кришку), 蓋を取る (знімати кришку).
 - LEVEL :: intermediate
 - REGISTER :: neutral
 ** Examples
@@ -429,3 +429,20 @@
 :VERIFIED_AT: 2026-11-19
 :END:
 - reading :: ふた
+** Accent accent-rd-1204540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1204540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フタ

@@ -1,0 +1,142 @@
+#+TITLE: 熊葛
+#+JMDICT_ID: 2667370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くまつづら
+#+ROMAJI: kumatsuzura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2667370-001
+:PROPERTIES:
+:TEXT: 熊葛
+:END:
+** Reading rd-2667370-001
+:PROPERTIES:
+:TEXT: くまつづら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2667370-002
+:PROPERTIES:
+:TEXT: クマツヅラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2667370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9c9a6586c33cbc10bfe85cbb6d6260d1034c185da967d2487b2e94b84dc43625
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common vervain (Verbena officinalis)
+- common verbena
+** Ukrainian glosses
+*** uk-s-2667370-001-001
+:PROPERTIES:
+:END:
+- text :: вербена лікарська
+** Learner notes
+*** note-s-2667370-001-001
+:PROPERTIES:
+:END:
+- UK :: Польова трава з дрібними бузковими квітами на довгих колосках; у народній медицині — 馬鞭草.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2667370-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: クマツヅラが咲いた。
+- READING :: くまつづらがさいた。
+- UK :: Зацвіла вербена.
+- FOCUS :: クマツヅラ
+*** ex-2667370-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クマツヅラは昔から薬に使われる。
+- READING :: くまつづらはむかしからくすりにつかわれる。
+- UK :: Вербену здавна вживають як ліки.
+- FOCUS :: クマツヅラ
+*** ex-2667370-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 川の土手に、薄紫の小さな花をつけたクマツヅラが何本も立っていた。
+- READING :: かわのどてに、うすむらさきのちいさなはなをつけたくまつづらがなんぼんもたっていた。
+- UK :: На березі річки стояло кілька стебел вербени з дрібними бузковими квітами.
+- FOCUS :: クマツヅラ
+
+* Sense s-2667370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0cd11d43173eadf2eb47d1e3e292920ab4f6a2cd3f3efffd8576585247e28dc2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2667370-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вербена аптечная (лекарственная), Verbena officinalis (L.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2667370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2667370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: くまつづら
+** Accent accent-rd-2667370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2667370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: クマツヅラ

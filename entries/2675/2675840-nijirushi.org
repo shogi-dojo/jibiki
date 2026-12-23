@@ -1,0 +1,116 @@
+#+TITLE: 荷印
+#+JMDICT_ID: 2675840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にじるし
+#+ROMAJI: nijirushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: learner
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2675840-001
+:PROPERTIES:
+:TEXT: 荷印
+:END:
+** Reading rd-2675840-001
+:PROPERTIES:
+:TEXT: にじるし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2675840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 44941f8824f4aa7329699614302ef172b7d8204d49ec07df4ffdced2963affed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cargo mark
+- shipping mark
+** Ukrainian glosses
+*** uk-s-2675840-001-001
+:PROPERTIES:
+:END:
+- text :: вантажне маркування; знак на вантажі
+** Learner notes
+*** note-s-2675840-001-001
+:PROPERTIES:
+:END:
+- UK :: Напис чи символ на ящиках у перевезеннях: отримувач, порт, номер місця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2675840-001-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 箱に荷印を付ける。
+- READING :: はこににじるしをつける。
+- UK :: На ящик наносять маркування.
+- FOCUS :: 荷印
+*** ex-2675840-001-002
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 荷印が消えて、送り先が分からない。
+- READING :: にじるしがきえて、おくりさきがわからない。
+- UK :: Маркування стерлося, і невідомо, куди відправляти.
+- FOCUS :: 荷印
+*** ex-2675840-001-003
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 港では、荷印を見ながら貨物を船ごとに分けている。
+- READING :: みなとでは、にじるしをみながらかもつをふねごとにわけている。
+- UK :: У порту вантажі розподіляють між суднами за маркуванням.
+- FOCUS :: 荷印
+
+* Sense s-2675840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7e71951d1cb6961fe082adf024bdfa7c698068d5e66d83fb2472fdc5cd71001
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2675840-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: товарный ярлык
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2675840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2675840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: にじるし
