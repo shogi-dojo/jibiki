@@ -267,7 +267,7 @@ module DictionarySources
     def language_sources(element)
       element.get_elements('lsource').map do |source|
         {
-          lang: source.attribute('lang', 'xml')&.value || 'eng',
+          lang: source.attributes['xml:lang'] || 'eng',
           type: source.attribute('ls_type')&.value || 'full',
           wasei: source.attribute('ls_wasei')&.value == 'y',
           text: (source.text || '').unicode_normalize(:nfc)
@@ -278,7 +278,7 @@ module DictionarySources
     def glosses(element)
       element.get_elements('gloss').map do |gloss|
         {
-          lang: gloss.attribute('lang', 'xml')&.value || 'eng',
+          lang: gloss.attributes['xml:lang'] || 'eng',
           type: gloss.attribute('g_type')&.value || 'plain',
           gender: gloss.attribute('g_gend')&.value || 'none',
           primary: !gloss.elements['pri'].nil?,
