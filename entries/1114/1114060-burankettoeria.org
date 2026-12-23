@@ -1,0 +1,114 @@
+#+TITLE: ブランケットエリア
+#+JMDICT_ID: 1114060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブランケットエリア
+#+ROMAJI: burankettoeria
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1114060-001
+:PROPERTIES:
+:TEXT: ブランケットエリア
+:NO_KANJI: false
+:END:
+** Reading rd-1114060-002
+:PROPERTIES:
+:TEXT: ブランケット・エリア
+:NO_KANJI: false
+:END:
+
+* Sense s-1114060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed67c33df1b3e8998f964533f3ad8e8a3982f1531b8521a98e8ced8899560a47
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- blanket area
+** Ukrainian glosses
+*** uk-s-1114060-001-001
+:PROPERTIES:
+:END:
+- text :: зона поганого прийому
+** Learner notes
+*** note-s-1114060-001-001
+:PROPERTIES:
+:END:
+- UK :: Місцевість біля потужного передавача, де через його сигнал погано ловлять інші станції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1114060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地域はブランケットエリアで、ほかの局が聞きにくい。
+- READING :: このちいきはぶらんけっとえりあで、ほかのきょくがききにくい。
+- UK :: Ця місцевість — зона поганого прийому, тож інші станції чути погано.
+- FOCUS :: ブランケットエリア
+
+* Sense s-1114060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0faed80afc9f83aadfe42dd49d294597b83bf03e5bc6c291728f3baea6127330
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1114060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gebiet mit schlechtem Rundfunkempfang aufgrund von Signalüberlagerungen
+** Ukrainian glosses
+
+* Sense s-1114060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2da5ace0fcee49e5dd43dccde9f2bd057327a60a14c9313bbd8506e8f9588172
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1114060-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) blanket area) (радио) мёртвая зона, зона молчания
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1114060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1114060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ブランケットエリア

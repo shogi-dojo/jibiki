@@ -1,0 +1,188 @@
+#+TITLE: ブースター
+#+JMDICT_ID: 1113110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブースター
+#+ROMAJI: buusutaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1113110-001
+:PROPERTIES:
+:TEXT: ブースター
+:NO_KANJI: false
+:END:
+** Reading rd-1113110-002
+:PROPERTIES:
+:TEXT: ブースタ
+:NO_KANJI: false
+:END:
+
+* Sense s-1113110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9fd8e886a9dc8d6f5bea07c54f6e93418cb174479954c172d05bd93ff30b338f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- booster
+** Ukrainian glosses
+*** uk-s-1113110-001-001
+:PROPERTIES:
+:END:
+- text :: підсилювач; бустер
+** Learner notes
+*** note-s-1113110-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій для підсилення сигналу, ступінь ракети або дитяче крісло-бустер.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1113110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: テレビの映りが悪いので、ブースターを付けた。
+- READING :: てれびのうつりがわるいので、ぶーすたーをつけた。
+- UK :: Телевізор погано показував, тож я поставив підсилювач сигналу.
+- FOCUS :: ブースター
+
+* Sense s-1113110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77eb788789e22582af103bde9c6bcf4062001724d26826739c1390188b09fa0d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113110-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {techn.} aanjager
+*** en-s-1113110-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: booster
+*** en-s-1113110-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boosterpomp
+*** en-s-1113110-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: opjager
+** Ukrainian glosses
+
+* Sense s-1113110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bc6cc10fa678ef15251c2dd3a2d3c7d666e364cab8531accea25718d71787a64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113110-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Booster
+** Ukrainian glosses
+
+* Sense s-1113110-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c1ad041b6b1f3c7be054a5cf80c4381f6393fb66e78bb667b99de38c766f0c75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113110-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áruházi tolvaj
+*** en-s-1113110-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: feszültségnövelő autótranszformátor
+*** en-s-1113110-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hírverő
+*** en-s-1113110-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reklámcsináló
+*** en-s-1113110-004-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reklámozó
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1113110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1113110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ブースター

@@ -1,0 +1,142 @@
+#+TITLE: フレキシビリティ
+#+JMDICT_ID: 1112430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フレキシビリティ
+#+ROMAJI: furekishibiriti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1112430-001
+:PROPERTIES:
+:TEXT: フレキシビリティ
+:NO_KANJI: false
+:END:
+** Reading rd-1112430-002
+:PROPERTIES:
+:TEXT: フレキシビリティー
+:NO_KANJI: false
+:END:
+** Reading rd-1112430-003
+:PROPERTIES:
+:TEXT: フレクシビリティ
+:NO_KANJI: false
+:END:
+** Reading rd-1112430-004
+:PROPERTIES:
+:TEXT: フレクシビリティー
+:NO_KANJI: false
+:END:
+
+* Sense s-1112430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 17c6aedab9b724db5fef50531bdd2aee82000ad570ce091c1b558b3f678ef40f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- flexibility
+** Ukrainian glosses
+*** uk-s-1112430-001-001
+:PROPERTIES:
+:END:
+- text :: гнучкість
+** Learner notes
+*** note-s-1112430-001-001
+:PROPERTIES:
+:END:
+- UK :: Також пишуть フレキシビリティー; звичайно 柔軟性.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1112430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この仕事にはフレキシビリティが求められる。
+- READING :: このしごとにはふれきしびりてぃがもとめられる。
+- UK :: Ця робота вимагає гнучкості.
+- FOCUS :: フレキシビリティ
+
+* Sense s-1112430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 86cbfc29a66f6704ac1bd776ed5c23b36c2d888bccb679db957bc511ed33f758
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flexibilität
+** Ukrainian glosses
+
+* Sense s-1112430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 048e92c4fc3581e1e1ecb878225f519fa88b5826b57b72de66b182438206e8d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112430-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hajlíthatóság
+** Ukrainian glosses
+
+* Sense s-1112430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6c21d1aedc8ca7af7394402a1246daff0337388253697a431f4e1497050ecadb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112430-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: smidighet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1112430-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1112430-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フレキシビリティー

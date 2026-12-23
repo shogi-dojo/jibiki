@@ -1,0 +1,100 @@
+#+TITLE: ブルーチップ
+#+JMDICT_ID: 1114370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブルーチップ
+#+ROMAJI: buruuchippu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1114370-001
+:PROPERTIES:
+:TEXT: ブルーチップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1114370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f3331889168a9732a51fc995bbc490f9fb620b9468446fa5d2785d33948fc468
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+** English glosses
+- blue-chip
+** Ukrainian glosses
+*** uk-s-1114370-001-001
+:PROPERTIES:
+:END:
+- text :: першокласний; «блакитна фішка»
+** Learner notes
+*** note-s-1114370-001-001
+:PROPERTIES:
+:END:
+- UK :: Про акції великих надійних компаній.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1114370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父はブルーチップの株だけを買っている。
+- READING :: ちちはぶるーちっぷのかぶだけをかっている。
+- UK :: Батько купує тільки акції «блакитних фішок».
+- FOCUS :: ブルーチップ
+
+* Sense s-1114370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cec70fc833c50d147563685cae8c68fe547fe55dcce93e7ddefb89cd0488110c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1114370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erstklassiges Wertpapier
+*** en-s-1114370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bluechip
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1114370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1114370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ブルーチップ

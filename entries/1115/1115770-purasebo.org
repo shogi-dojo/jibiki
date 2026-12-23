@@ -1,0 +1,113 @@
+#+TITLE: プラセボ
+#+JMDICT_ID: 1115770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: プラセボ
+#+ROMAJI: purasebo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1115770-001
+:PROPERTIES:
+:TEXT: プラセボ
+:NO_KANJI: false
+:END:
+** Reading rd-1115770-002
+:PROPERTIES:
+:TEXT: プラシーボ
+:NO_KANJI: false
+:END:
+
+* Sense s-1115770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 65b2c70a628395a1aa74e314e813602eebc2444455ebca6392dde858411139af
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- placebo
+** Ukrainian glosses
+*** uk-s-1115770-001-001
+:PROPERTIES:
+:END:
+- text :: плацебо
+** Learner notes
+*** note-s-1115770-001-001
+:PROPERTIES:
+:END:
+- UK :: Препарат без лікувальної речовини; японською 偽薬.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1115770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 実験では半分の人にプラセボを飲ませた。
+- READING :: じっけんではんぶんのひとにぷらせぼをのませた。
+- UK :: У досліді половині учасників дали плацебо.
+- FOCUS :: プラセボ
+
+* Sense s-1115770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ba58441acdec1452a1967fa133548ad6b24ce9a1598eb56110875f5ba9931ad1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1115770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Placebo (Scheinmedikament ohne Wirkstoffe)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1115770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1115770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: プラセボ
+** Accent accent-rd-1115770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1115770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: プラシーボ

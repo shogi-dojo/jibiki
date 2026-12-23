@@ -1,0 +1,153 @@
+#+TITLE: ブラックリスト
+#+JMDICT_ID: 1113980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブラックリスト
+#+ROMAJI: burakkurisuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1113980-001
+:PROPERTIES:
+:TEXT: ブラックリスト
+:NO_KANJI: false
+:END:
+
+* Sense s-1113980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06dbca5da70b361d5fab196a4a564d325811ebd19b427172518c76ee7fac315d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- blacklist
+** Ukrainian glosses
+*** uk-s-1113980-001-001
+:PROPERTIES:
+:END:
+- text :: чорний список
+** Learner notes
+*** note-s-1113980-001-001
+:PROPERTIES:
+:END:
+- UK :: Перелік людей чи компаній, з якими не мають справ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1113980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その客は店のブラックリストに載っている。
+- READING :: そのきゃくはみせのぶらっくりすとにのっている。
+- UK :: Той клієнт у чорному списку крамниці.
+- FOCUS :: ブラックリスト
+
+* Sense s-1113980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9fba586bbd9b31466b8dab3301d5c0687239e7f87a3c9e8478cb651de9e05474
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwarze Liste
+** Ukrainian glosses
+
+* Sense s-1113980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 30a2c9e9076eb2102d2313395352aceeba69e712e52b2f2f6279e39ad93aee9a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113980-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bűnügyi nyilvántartó
+*** en-s-1113980-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: feketelista
+** Ukrainian glosses
+
+* Sense s-1113980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5d3bee3daec1db7870e11553a5c54dac1e5a33acc98ff2d2221de11a7b4e2680
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113980-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) black list) чёрный список
+** Ukrainian glosses
+
+* Sense s-1113980-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ccadcfa7e074efbf980fcfe0c785f51acdfa39694a5e346bcef6e488975b9beb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1113980-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: svartlista
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1113980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1113980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ブラックリスト

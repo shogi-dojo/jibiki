@@ -1,0 +1,173 @@
+#+TITLE: プロテクト
+#+JMDICT_ID: 1117570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: プロテクト
+#+ROMAJI: purotekuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1117570-001
+:PROPERTIES:
+:TEXT: プロテクト
+:NO_KANJI: false
+:END:
+
+* Sense s-1117570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a3aa198455305b1b04b95a56006bbf6b0d6946111303ed6a215766dfae8f38f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- protection
+** Ukrainian glosses
+*** uk-s-1117570-001-001
+:PROPERTIES:
+:END:
+- text :: захист
+** Learner notes
+*** note-s-1117570-001-001
+:PROPERTIES:
+:END:
+- UK :: Захист загалом; у спорті — захист гравця від переходу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1117570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 459376ed67c84d1c0875c8aa775d76e0edce3cc85fb89c696b839b3a32645c34
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- comp
+** English glosses
+- copy protection
+** Ukrainian glosses
+*** uk-s-1117570-002-001
+:PROPERTIES:
+:END:
+- text :: захист від копіювання
+** Learner notes
+*** note-s-1117570-002-001
+:PROPERTIES:
+:END:
+- UK :: Технічний захист диска чи програми від копіювання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1117570-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このソフトにはプロテクトがかかっていて、コピーできない。
+- READING :: このそふとにはぷろてくとがかかっていて、こぴーできない。
+- UK :: Ця програма має захист від копіювання, тож скопіювати її не можна.
+- FOCUS :: プロテクト
+
+* Sense s-1117570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 34e502420094c09b2808df9235fa1ae5ead39a5f5ec281c700e68eedfae5af74
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Fields
+- comp
+** English glosses
+- write protection
+** Ukrainian glosses
+*** uk-s-1117570-003-001
+:PROPERTIES:
+:END:
+- text :: захист від запису
+** Learner notes
+*** note-s-1117570-003-001
+:PROPERTIES:
+:END:
+- UK :: Блокування змін на диску чи у файлі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1117570-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 793763629d273fb76e9b102e13aab50638e871ea5733a4cca61b0bc62108f3b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1117570-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schutz
+*** en-s-1117570-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kopierschutz
+** Ukrainian glosses
+
+* Sense s-1117570-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 0924172790d2fae8ccdd47e0495b7e987abb9eaa14dc5a5266e040f95db33eb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1117570-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: freda
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1117570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1117570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: プロテクト

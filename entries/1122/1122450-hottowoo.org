@@ -1,0 +1,105 @@
+#+TITLE: ホットウォー
+#+JMDICT_ID: 1122450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホットウォー
+#+ROMAJI: hottowoo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1122450-001
+:PROPERTIES:
+:TEXT: ホットウォー
+:NO_KANJI: false
+:END:
+** Reading rd-1122450-002
+:PROPERTIES:
+:TEXT: ホット・ウォー
+:NO_KANJI: false
+:END:
+** Reading rd-1122450-003
+:PROPERTIES:
+:TEXT: ホットウオー
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1122450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35e2e6c4aa8f98754461e7b89b58c31eac507cc976dae74f5a78d9033e75fa44
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 熱い戦争
+** English glosses
+- hot war
+** Ukrainian glosses
+*** uk-s-1122450-001-001
+:PROPERTIES:
+:END:
+- text :: «гаряча» війна
+** Learner notes
+*** note-s-1122450-001-001
+:PROPERTIES:
+:END:
+- UK :: Відкрита збройна війна, на противагу холодній.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1122450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冷戦がホットウォーにならなかったのは幸いだった。
+- READING :: れいせんがほっとうぉーにならなかったのはさいわいだった。
+- UK :: На щастя, холодна війна не переросла в «гарячу».
+- FOCUS :: ホットウォー
+
+* Sense s-1122450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ea9ab76e216ab23ba9f0e098e4c4991c7cb941adae75450f202218c34a2c2cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1122450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heißer Krieg
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1122450-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1122450-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ホットウオー

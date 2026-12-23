@@ -1,0 +1,132 @@
+#+TITLE: ホモエレクトス
+#+JMDICT_ID: 1122720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホモエレクトス
+#+ROMAJI: homoerekutosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1122720-001
+:PROPERTIES:
+:TEXT: ホモエレクトス
+:NO_KANJI: false
+:END:
+** Reading rd-1122720-002
+:PROPERTIES:
+:TEXT: ホモエレクトゥス
+:NO_KANJI: false
+:END:
+** Reading rd-1122720-003
+:PROPERTIES:
+:TEXT: ホモ・エレクトス
+:NO_KANJI: false
+:END:
+** Reading rd-1122720-004
+:PROPERTIES:
+:TEXT: ホモ・エレクトゥス
+:NO_KANJI: false
+:END:
+
+* Sense s-1122720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1bd321c626dd171ba796cb19cb49163301c2e342ee2381e50a4958a2a5546a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1122720-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Homo erectus
+** Ukrainian glosses
+*** uk-s-1122720-001-001
+:PROPERTIES:
+:END:
+- text :: людина прямоходяча; Homo erectus
+** Learner notes
+*** note-s-1122720-001-001
+:PROPERTIES:
+:END:
+- UK :: Вимерлий вид людей, що вмів користуватися вогнем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1122720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホモエレクトスは火を使っていたと考えられている。
+- READING :: ほもえれくとすはひをつかっていたとかんがえられている。
+- UK :: Вважають, що людина прямоходяча вже користувалася вогнем.
+- FOCUS :: ホモエレクトス
+
+* Sense s-1122720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ab0c55e71bc216f84022a6c2f4c7db96240aaa4fe518ba92c17c6875f8e5f07
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1122720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Homo erectus (ausgestorbener Vorläufer des heutigen Menschen)
+** Ukrainian glosses
+
+* Sense s-1122720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2b7061e6a989d4d8877bf3f595099e8f40a8252838b1bdd1b414e9ed8772a452
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1122720-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: homo erectus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1122720-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1122720-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ホモエレクトゥス

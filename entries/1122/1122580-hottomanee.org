@@ -1,0 +1,96 @@
+#+TITLE: ホットマネー
+#+JMDICT_ID: 1122580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホットマネー
+#+ROMAJI: hottomanee
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1122580-001
+:PROPERTIES:
+:TEXT: ホットマネー
+:NO_KANJI: false
+:END:
+** Reading rd-1122580-002
+:PROPERTIES:
+:TEXT: ホット・マネー
+:NO_KANJI: false
+:END:
+
+* Sense s-1122580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3781095cf436868cf28785ad1118c76e7cca5e1d137b2cfad61aa886acb8a4e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hot money
+** Ukrainian glosses
+*** uk-s-1122580-001-001
+:PROPERTIES:
+:END:
+- text :: «гарячі» гроші
+** Learner notes
+*** note-s-1122580-001-001
+:PROPERTIES:
+:END:
+- UK :: Спекулятивний капітал, що швидко переходить між ринками.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1122580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホットマネーが流れ込んで株価が急に上がった。
+- READING :: ほっとまねーがながれこんでかぶかがきゅうにあがった。
+- UK :: Через приплив спекулятивного капіталу курс акцій різко зріс.
+- FOCUS :: ホットマネー
+
+* Sense s-1122580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a5e1c4d914d64e35c9ef5cea86a7c1e523186d15e1ec7475c13abc36bba29ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1122580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heißes Geld
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1122580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1122580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ホットマネー

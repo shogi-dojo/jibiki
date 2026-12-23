@@ -1,0 +1,201 @@
+#+TITLE: ヘテロ
+#+JMDICT_ID: 1118530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヘテロ
+#+ROMAJI: hetero
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1118530-001
+:PROPERTIES:
+:TEXT: ヘテロ
+:NO_KANJI: false
+:END:
+
+* Sense s-1118530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eaad366d1ef6b456120493e59969924aa59afc74965d83c010c645c1ebe99c20
+:END:
+** JMdict metadata
+*** Parts of speech
+- pref
+*** Cross-references
+- ホモ・1
+** English glosses
+- hetero-
+** Ukrainian glosses
+*** uk-s-1118530-001-001
+:PROPERTIES:
+:END:
+- text :: гетеро-
+** Learner notes
+*** note-s-1118530-001-001
+:PROPERTIES:
+:END:
+- UK :: Префікс «інший, різний».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1118530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0030eac53db74215151aec1dcc2a15bb3f6aa4993f5ad194dbb2490b798aff02
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- ヘテロセクシュアル
+** English glosses
+- heterosexual
+- hetero
+** Ukrainian glosses
+*** uk-s-1118530-002-001
+:PROPERTIES:
+:END:
+- text :: гетеросексуал
+** Learner notes
+*** note-s-1118530-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1118530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 094e72915d9153cd6386f68480b22f9ee46e5466309db8638bc0aab8aa1a50e5
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- genet
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- ヘテロ接合体
+** English glosses
+- heterozygote
+** Ukrainian glosses
+*** uk-s-1118530-003-001
+:PROPERTIES:
+:END:
+- text :: гетерозигота
+** Learner notes
+*** note-s-1118530-003-001
+:PROPERTIES:
+:END:
+- UK :: Організм із різними алелями гена.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1118530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a3d9ad3a46870be286cab8870180d366dfa6a8fd1fa914e5a35ae232e6c1e704
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+*** Fields
+- genet
+** English glosses
+- heterozygous
+** Ukrainian glosses
+*** uk-s-1118530-004-001
+:PROPERTIES:
+:END:
+- text :: гетерозиготний
+** Learner notes
+*** note-s-1118530-004-001
+:PROPERTIES:
+:END:
+- UK :: У генетиці — з двома різними алелями гена.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1118530-004-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この変異がヘテロなら、症状は出ないことが多い。
+- READING :: このへんいがへてろなら、しょうじょうはでないことがおおい。
+- UK :: Якщо ця мутація гетерозиготна, симптоми часто не проявляються.
+- FOCUS :: ヘテロ
+
+* Sense s-1118530-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 552a72d6c3471d5bb6f156518ebfd19eef2bcc813e0783bf9342ed31979269e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1118530-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fremd
+*** en-s-1118530-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verschieden
+** Ukrainian glosses
+
+* Sense s-1118530-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 7019c92ffeee4bd61eab32fc164b3fa238bd738d3cd06ebe0a75dc8e81ac0016
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1118530-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heterosexualität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1118530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1118530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヘテロ

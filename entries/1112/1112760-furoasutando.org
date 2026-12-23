@@ -1,0 +1,123 @@
+#+TITLE: フロアスタンド
+#+JMDICT_ID: 1112760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フロアスタンド
+#+ROMAJI: furoasutando
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1112760-001
+:PROPERTIES:
+:TEXT: フロアスタンド
+:NO_KANJI: false
+:END:
+** Reading rd-1112760-002
+:PROPERTIES:
+:TEXT: フロア・スタンド
+:NO_KANJI: false
+:END:
+
+* Sense s-1112760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7271fdf140e5bc8e2b079c4899005dba256c4c6c80d3d58c7a573971d4a4a46
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1112760-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: floor stand
+** English glosses
+- floor lamp
+- standard lamp
+** Ukrainian glosses
+*** uk-s-1112760-001-001
+:PROPERTIES:
+:END:
+- text :: торшер
+** Learner notes
+*** note-s-1112760-001-001
+:PROPERTIES:
+:END:
+- UK :: Високий світильник, що стоїть на підлозі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1112760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ソファの横にフロアスタンドを置いた。
+- READING :: そふぁのよこにふろあすたんどをおいた。
+- UK :: Я поставив біля дивана торшер.
+- FOCUS :: フロアスタンド
+
+* Sense s-1112760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 987df30a8f47dba18d1f3fe0e6bbf022efcada5c413b25e0eb32ee089af52459
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stehlampe
+** Ukrainian glosses
+
+* Sense s-1112760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4e117a54c5f05be9cace3c40179a917434782a37eb6c12150eb918dc23276ade
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112760-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) floor stand) торшер
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1112760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1112760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フロアスタンド

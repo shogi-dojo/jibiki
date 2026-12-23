@@ -1,0 +1,104 @@
+#+TITLE: ヘアピンカーブ
+#+JMDICT_ID: 1118220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヘアピンカーブ
+#+ROMAJI: heapinkaabu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1118220-001
+:PROPERTIES:
+:TEXT: ヘアピンカーブ
+:NO_KANJI: false
+:END:
+** Reading rd-1118220-002
+:PROPERTIES:
+:TEXT: ヘアピン・カーブ
+:NO_KANJI: false
+:END:
+
+* Sense s-1118220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5bae8e0f7abef93a5d9bfe1e19e5166471c84487f15be2e77af0e560c07ac259
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hairpin curve
+** Ukrainian glosses
+*** uk-s-1118220-001-001
+:PROPERTIES:
+:END:
+- text :: крутий поворот; поворот-шпилька
+** Learner notes
+*** note-s-1118220-001-001
+:PROPERTIES:
+:END:
+- UK :: Поворот дороги майже на 180 градусів, як шпилька.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1118220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山道にはヘアピンカーブが続いている。
+- READING :: やまみちにはへあぴんかーぶがつづいている。
+- UK :: Гірська дорога петляє крутими поворотами.
+- FOCUS :: ヘアピンカーブ
+
+* Sense s-1118220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d1f9a1426e865ad7d2adeb6c4aa2d203b14414015c709e174f93d6553f9d5ad6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1118220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spitzkurve
+*** en-s-1118220-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haarnadelkurve
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1118220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1118220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヘアピンカーブ

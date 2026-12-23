@@ -1,0 +1,145 @@
+#+TITLE: ベビーブーム
+#+JMDICT_ID: 1119900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベビーブーム
+#+ROMAJI: bebiibuumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1119900-001
+:PROPERTIES:
+:TEXT: ベビーブーム
+:NO_KANJI: false
+:END:
+** Reading rd-1119900-002
+:PROPERTIES:
+:TEXT: ベビー・ブーム
+:NO_KANJI: false
+:END:
+** Reading rd-1119900-003
+:PROPERTIES:
+:TEXT: ベイビーブーム
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1119900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c178c016b26cab5719aa2c305706a1193be7362ab9ec5cf0c06773d9d98a598e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- baby boom
+** Ukrainian glosses
+*** uk-s-1119900-001-001
+:PROPERTIES:
+:END:
+- text :: бебі-бум
+** Learner notes
+*** note-s-1119900-001-001
+:PROPERTIES:
+:END:
+- UK :: Різке зростання народжуваності, напр. після Другої світової.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1119900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦後のベビーブームで子どもの数が急に増えた。
+- READING :: せんごのべびーぶーむでこどものかずがきゅうにふえた。
+- UK :: Через повоєнний бебі-бум кількість дітей різко зросла.
+- FOCUS :: ベビーブーム
+
+* Sense s-1119900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 93d52591e12ae0d2e99e0e2b500ac03dc96e21a07f7503de74eb68675ffdef6f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Babyboom
+** Ukrainian glosses
+
+* Sense s-1119900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f8b2ea6fa2fe3db66527c0f6431c94cbfd79d3222c4eddb65a0a3c41e766915d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119900-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: baby boom (eng:)
+*** en-s-1119900-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: explosión de natalidad
+*** en-s-1119900-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: explosión demográfica
+*** en-s-1119900-003-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: periodo de explosión de la natalidad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1119900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1119900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ベビーブーム

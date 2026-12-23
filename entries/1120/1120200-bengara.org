@@ -1,0 +1,182 @@
+#+TITLE: 弁柄
+#+JMDICT_ID: 1120200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベンガラ
+#+ROMAJI: bengara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1120200-001
+:PROPERTIES:
+:TEXT: 弁柄
+:END:
+*** Information
+- ateji
+** Written form wf-1120200-002
+:PROPERTIES:
+:TEXT: 紅殻
+:END:
+*** Information
+- ateji
+** Written form wf-1120200-003
+:PROPERTIES:
+:TEXT: 紅柄
+:END:
+*** Information
+- ateji
+** Reading rd-1120200-001
+:PROPERTIES:
+:TEXT: ベンガラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1120200-002
+:PROPERTIES:
+:TEXT: べんがら
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1120200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: badb63968ff1dd369b2e82de4497ed05c7ce6f4399f9d57d57012b7b18a044e3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-1120200-001-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Bengala
+** English glosses
+- red iron oxide
+- red ocher
+** Ukrainian glosses
+*** uk-s-1120200-001-001
+:PROPERTIES:
+:END:
+- text :: оксид заліза; червона охра
+** Learner notes
+*** note-s-1120200-001-001
+:PROPERTIES:
+:END:
+- UK :: Червоно-коричневий пігмент; у Японії ним фарбували стіни й решітки старих будинків; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1120200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 京都の古い町家には弁柄で赤く塗った格子が多い。
+- READING :: きょうとのふるいまちやにはべんがらであかくぬったこうしがおおい。
+- UK :: У старих будинках Кьото багато решіток, пофарбованих червоною охрою.
+- FOCUS :: 弁柄
+
+* Sense s-1120200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c443c1ab04ca88e79bde6225f0ae4d30e79f7efa250641289f87e5a4de253cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bengala (rotes Pigment; rotes Eisenoxid)
+** Ukrainian glosses
+
+* Sense s-1120200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 670d28945835ab1f7a59c028d3876004f5189ed8df8c2ad0c1151ee4a6dcade1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bengala-Stoff (Abk.)
+** Ukrainian glosses
+
+* Sense s-1120200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0362ab6fa96f1a0d21989150c16ac5f1dc506a44f64957b648d8da37160c72dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120200-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) べにがら
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1120200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1120200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ベンガラ
+** Accent accent-rd-1120200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1120200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: べんがら

@@ -1,0 +1,139 @@
+#+TITLE: ベッドイン
+#+JMDICT_ID: 1119660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベッドイン
+#+ROMAJI: beddoin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1119660-001
+:PROPERTIES:
+:TEXT: ベッドイン
+:NO_KANJI: false
+:END:
+** Reading rd-1119660-002
+:PROPERTIES:
+:TEXT: ベッド・イン
+:NO_KANJI: false
+:END:
+** Reading rd-1119660-003
+:PROPERTIES:
+:TEXT: ベットイン
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1119660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 58307f1dae83ebfd2726ed1fbdc6223385f9e694d84b2d55d49059bc26916553
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Language sources
+**** Language source ls-s-1119660-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: bed in
+** English glosses
+- going to bed (usu. with someone)
+** Ukrainian glosses
+*** uk-s-1119660-001-001
+:PROPERTIES:
+:END:
+- text :: лягти в ліжко (разом)
+** Learner notes
+*** note-s-1119660-001-001
+:PROPERTIES:
+:END:
+- UK :: Евфемізм про інтимну близькість; відомий також з акції Джона Леннона й Йоко Оно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1119660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ジョンとヨーコは平和を訴えてベッドインした。
+- READING :: じょんとよーこはへいわをうったえてべっどいんした。
+- UK :: Джон і Йоко влаштували «ліжковий протест» за мир.
+- FOCUS :: ベッドインした
+
+* Sense s-1119660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4b0505ccb3cce82eb5336f7cf108c1682761b23d66173b554be8900b55297d70
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit jmdm. ins Bett gehen
+*** en-s-1119660-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mit-jmdm.-ins-Bett-Gehen
+** Ukrainian glosses
+
+* Sense s-1119660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b4c7a974010835e71f501e97030cd02f8eb85fa65af2adb9718afa2d4bdcae7f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1119660-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bed-in (Im-Bett-Bleiben als Form des politischen Protestes; insbes. von John Lennon und Yōko Ono)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1119660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1119660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ベッドイン

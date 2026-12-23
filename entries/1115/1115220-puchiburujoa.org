@@ -1,0 +1,172 @@
+#+TITLE: プチブルジョア
+#+JMDICT_ID: 1115220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: プチブルジョア
+#+ROMAJI: puchiburujoa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1115220-001
+:PROPERTIES:
+:TEXT: プチブルジョア
+:NO_KANJI: false
+:END:
+** Reading rd-1115220-002
+:PROPERTIES:
+:TEXT: プチ・ブルジョア
+:NO_KANJI: false
+:END:
+
+* Sense s-1115220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b2a9c8452be02e2537f59386ce28d0e7a4afbfc5f4436acb87cee855c4b57214
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1115220-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- petit bourgeois
+** Ukrainian glosses
+*** uk-s-1115220-001-001
+:PROPERTIES:
+:END:
+- text :: дрібний буржуа
+** Learner notes
+*** note-s-1115220-001-001
+:PROPERTIES:
+:END:
+- UK :: З французької; у марксистській термінології.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1115220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小説の主人公はプチブルジョアの家に生まれた。
+- READING :: しょうせつのしゅじんこうはぷちぶるじょあのいえにうまれた。
+- UK :: Головний герой роману народився в дрібнобуржуазній родині.
+- FOCUS :: プチブルジョア
+
+* Sense s-1115220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ae57cf175ea09a621392e9eb127c4073951f4d91ed553f46e015028368961da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1115220-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kleine burgerman
+*** en-s-1115220-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kleinburgerlijke man
+*** en-s-1115220-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lagere middenstander
+*** en-s-1115220-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {verzameln.} kleine burgerij
+*** en-s-1115220-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lagere middenstand
+** Ukrainian glosses
+
+* Sense s-1115220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e1328199d3aa404984e83e2697597fb07f7ec1a272cfbcd8dda27a011f717481
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1115220-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kleinbürger
+** Ukrainian glosses
+
+* Sense s-1115220-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: bf761c920ec34b9e54080461568879afd001b595a0d9c9cc2c09592f219086b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1115220-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((фр.) petit bourgeois) мелкая буржуазия
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1115220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1115220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: プチブルジョア

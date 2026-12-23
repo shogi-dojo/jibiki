@@ -1,0 +1,104 @@
+#+TITLE: フルーツパーラー
+#+JMDICT_ID: 1112080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フルーツパーラー
+#+ROMAJI: furuutsupaaraa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1112080-001
+:PROPERTIES:
+:TEXT: フルーツパーラー
+:NO_KANJI: false
+:END:
+** Reading rd-1112080-002
+:PROPERTIES:
+:TEXT: フルーツ・パーラー
+:NO_KANJI: false
+:END:
+
+* Sense s-1112080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1dafd374001bceb571f1dd46af80cb7e19974a433dd01b8d64499651f05a950f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1112080-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: fruit parlor
+** English glosses
+- teahouse that sells fruit (or serves fruitcake, etc.)
+** Ukrainian glosses
+*** uk-s-1112080-001-001
+:PROPERTIES:
+:END:
+- text :: фруктове кафе
+** Learner notes
+*** note-s-1112080-001-001
+:PROPERTIES:
+:END:
+- UK :: Заклад, що продає свіжі фрукти й подає фруктові десерти та парфе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1112080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: デパートのフルーツパーラーでパフェを食べた。
+- READING :: でぱーとのふるーつぱーらーでぱふぇをたべた。
+- UK :: У фруктовому кафе в універмазі я з'їла парфе.
+- FOCUS :: フルーツパーラー
+
+* Sense s-1112080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b59cadff83f74a1fa2fd85a17cee07f0e8a5e73734e291d2f7d97d07850ab4a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: an einen Obstladen angeschlossenes Café
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1112080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1112080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フルーツパーラー

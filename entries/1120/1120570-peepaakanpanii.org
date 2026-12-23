@@ -1,0 +1,122 @@
+#+TITLE: ペーパーカンパニー
+#+JMDICT_ID: 1120570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペーパーカンパニー
+#+ROMAJI: peepaakanpanii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1120570-001
+:PROPERTIES:
+:TEXT: ペーパーカンパニー
+:NO_KANJI: false
+:END:
+** Reading rd-1120570-002
+:PROPERTIES:
+:TEXT: ペーパー・カンパニー
+:NO_KANJI: false
+:END:
+
+* Sense s-1120570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d878bb59726fbe0d36b225c4cdaa52a70bc9d970b7a24512bcc82188dadb0ff8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1120570-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: paper company
+** English glosses
+- bogus company
+- dummy corporation
+- shell company
+** Ukrainian glosses
+*** uk-s-1120570-001-001
+:PROPERTIES:
+:END:
+- text :: фіктивна компанія; компанія-оболонка
+** Learner notes
+*** note-s-1120570-001-001
+:PROPERTIES:
+:END:
+- UK :: Компанія, що існує лише на папері, часто для ухиляння від податків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1120570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼らはペーパーカンパニーを使って税金を逃れていた。
+- READING :: かれらはぺーぱーかんぱにーをつかってぜいきんをのがれていた。
+- UK :: Вони ухилялися від податків через фіктивну компанію.
+- FOCUS :: ペーパーカンパニー
+
+* Sense s-1120570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6dc0a9b727262f906dc7170f4aac4605c16b3abe18b9949b2f38e1a50ee693f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Scheinfirma
+*** en-s-1120570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Briefkastenfirma
+*** en-s-1120570-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorratsgesellschaft
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1120570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1120570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ペーパーカンパニー

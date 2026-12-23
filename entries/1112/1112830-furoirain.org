@@ -1,0 +1,174 @@
+#+TITLE: フロイライン
+#+JMDICT_ID: 1112830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フロイライン
+#+ROMAJI: furoirain
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1112830-001
+:PROPERTIES:
+:TEXT: フロイライン
+:NO_KANJI: false
+:END:
+
+* Sense s-1112830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 56be1fd19aee6520ef39338f59fcce29492d8cfa7bf927b149ec0a6013f3a1a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1112830-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Fräulein
+** English glosses
+- miss
+** Ukrainian glosses
+*** uk-s-1112830-001-001
+:PROPERTIES:
+:END:
+- text :: фройляйн; панночка
+** Learner notes
+*** note-s-1112830-001-001
+:PROPERTIES:
+:END:
+- UK :: З німецької Fräulein; застаріле звертання до молодої незаміжньої жінки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1112830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の小説では若い女性をフロイラインと呼んでいる。
+- READING :: むかしのしょうせつではわかいじょせいをふろいらいんとよんでいる。
+- UK :: У старих романах молодих жінок називають «фройляйн».
+- FOCUS :: フロイライン
+
+* Sense s-1112830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc6a94436c673980c6984132580e1b18190ac82f30dbb6bdddbffc6758f3529c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fräulein
+** Ukrainian glosses
+
+* Sense s-1112830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4237b108f54737953450a76e929e8b37864426ec33edfd1e4a5d699b54546246
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112830-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elhibázás
+*** en-s-1112830-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eltévesztés
+*** en-s-1112830-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elvétés
+*** en-s-1112830-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ifjú hölgy
+*** en-s-1112830-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kisasszony
+*** en-s-1112830-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: veszteség
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1112830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1112830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フロイライン
+** Accent accent-rd-1112830-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1112830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フロイライン

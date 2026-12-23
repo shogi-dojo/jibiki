@@ -1,0 +1,105 @@
+#+TITLE: ホームオートメーション
+#+JMDICT_ID: 1121800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホームオートメーション
+#+ROMAJI: hoomuootomeeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1121800-001
+:PROPERTIES:
+:TEXT: ホームオートメーション
+:NO_KANJI: false
+:END:
+** Reading rd-1121800-002
+:PROPERTIES:
+:TEXT: ホーム・オートメーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1121800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4493fd88d36aa882a3e8308ef02afe23719dda010184b909ab8409349cd04537
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- home automation
+- HA
+** Ukrainian glosses
+*** uk-s-1121800-001-001
+:PROPERTIES:
+:END:
+- text :: автоматизація дому; «розумний дім»
+** Learner notes
+*** note-s-1121800-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочено HA; автоматичне керування світлом, опаленням тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1121800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホームオートメーションで外から照明を消せる。
+- READING :: ほーむおーとめーしょんでそとからしょうめいをけせる。
+- UK :: Завдяки «розумному дому» світло можна вимкнути, перебуваючи деінде.
+- FOCUS :: ホームオートメーション
+
+* Sense s-1121800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 019623bc9dc01242c207a42d775a29d0ac7650ad3fc47dec0f1c2bfa79396961
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1121800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Austattung der Wohnung mit Maschinen
+*** en-s-1121800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haushaltsautomation
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1121800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1121800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ホームオートメーション

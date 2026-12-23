@@ -1,0 +1,99 @@
+#+TITLE: ペトリ皿
+#+JMDICT_ID: 1121070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペトリざら
+#+ROMAJI: petorizara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1121070-001
+:PROPERTIES:
+:TEXT: ペトリ皿
+:END:
+** Reading rd-1121070-001
+:PROPERTIES:
+:TEXT: ペトリざら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1121070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 96340d87c756cf84d6e6862aecc5cc81f946c64b64e08b8f094561473fd8e97e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- シャーレ
+** English glosses
+- Petri dish
+** Ukrainian glosses
+*** uk-s-1121070-001-001
+:PROPERTIES:
+:END:
+- text :: чашка Петрі
+** Learner notes
+*** note-s-1121070-001-001
+:PROPERTIES:
+:END:
+- UK :: Пласка скляна чи пластикова чашка для вирощування мікроорганізмів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1121070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 細菌をペトリ皿で培養した。
+- READING :: さいきんをぺとりざらでばいようした。
+- UK :: Бактерії виростили в чашці Петрі.
+- FOCUS :: ペトリ皿
+
+* Sense s-1121070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 29e4ede04007aab9abb60df625c0fed61ced6f26ee35e1f1df0f33879d5edeed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1121070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Petri-Schale
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1121070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1121070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ペトリざら

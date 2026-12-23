@@ -1,0 +1,185 @@
+#+TITLE: ペイメント
+#+JMDICT_ID: 1120800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペイメント
+#+ROMAJI: peimento
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1120800-001
+:PROPERTIES:
+:TEXT: ペイメント
+:NO_KANJI: false
+:END:
+
+* Sense s-1120800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ad56abc11aad1ac8adb4d0f269c5a9f4c9b4f9341950cbbbab469d12a0331228
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- payment
+** Ukrainian glosses
+*** uk-s-1120800-001-001
+:PROPERTIES:
+:END:
+- text :: оплата; платіж
+** Learner notes
+*** note-s-1120800-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно про електронні платежі: スマホペイメント.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1120800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店はいろいろなペイメントに対応している。
+- READING :: このみせはいろいろなぺいめんとにたいおうしている。
+- UK :: Ця крамниця приймає різні способи оплати.
+- FOCUS :: ペイメント
+
+* Sense s-1120800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 19315507784e26dae3986ef05d65f98f2ce0405fea1ee181ab68778d39a3ab2f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bezahlung
+** Ukrainian glosses
+
+* Sense s-1120800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2dedc8c59447daa56b5568922e72a03f5a939d7811f2aa645f7a7e507a66d498
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120800-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bér
+*** en-s-1120800-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fizetség
+*** en-s-1120800-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tiszteletdíj
+** Ukrainian glosses
+
+* Sense s-1120800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 42678a9b17605f087d3fb5a8d38cc9c9cb6ff50e96a34fa689cca66738a91bdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120800-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pago (eng: payment)
+** Ukrainian glosses
+
+* Sense s-1120800-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 5a55efa362a7a31652452362e5b8eb12dff900345b2dfc55b35b9b38fef31ce1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120800-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: betalning
+*** en-s-1120800-005-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erläggande
+*** en-s-1120800-005-003
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inbetalning
+*** en-s-1120800-005-004
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: likvid
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1120800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1120800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ペイメント

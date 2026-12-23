@@ -1,0 +1,136 @@
+#+TITLE: フルコース
+#+JMDICT_ID: 1112130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フルコース
+#+ROMAJI: furukoosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1112130-001
+:PROPERTIES:
+:TEXT: フルコース
+:NO_KANJI: false
+:END:
+** Reading rd-1112130-002
+:PROPERTIES:
+:TEXT: フル・コース
+:NO_KANJI: false
+:END:
+
+* Sense s-1112130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2c0c58f9d81b55c1dcf3ae40a56460e655b2953bac981385896df7272d290767
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1112130-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: false
+:END:
+- text :: full course
+** English glosses
+- full-course dinner
+- multicourse meal
+** Ukrainian glosses
+*** uk-s-1112130-001-001
+:PROPERTIES:
+:END:
+- text :: повний обід із кількох страв
+** Learner notes
+*** note-s-1112130-001-001
+:PROPERTIES:
+:END:
+- UK :: Обід від закуски до десерту в ресторані.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1112130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 記念日にフランス料理のフルコースを食べた。
+- READING :: きねんびにふらんすりょうりのふるこーすをたべた。
+- UK :: На річницю ми скуштували повний французький обід з усіма стравами.
+- FOCUS :: フルコース
+
+* Sense s-1112130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 43127a3f1dcb4c9de1ad501c46c8c9eaee94c50cb7d3a884a8c746bedae97733
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- full (educational) course
+** Ukrainian glosses
+*** uk-s-1112130-002-001
+:PROPERTIES:
+:END:
+- text :: повний курс (навчання)
+** Learner notes
+*** note-s-1112130-002-001
+:PROPERTIES:
+:END:
+- UK :: Програма навчання від початку до кінця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1112130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b76416ce7c79884afdc927352b8ba37208e8d074cf209156e88201f462dd8eac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1112130-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: volle Mahlzeit
+*** en-s-1112130-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alle Gänge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1112130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1112130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フルコース

@@ -1,0 +1,105 @@
+#+TITLE: フリートーキング
+#+JMDICT_ID: 1114170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フリートーキング
+#+ROMAJI: furiitookingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1114170-001
+:PROPERTIES:
+:TEXT: フリートーキング
+:NO_KANJI: false
+:END:
+** Reading rd-1114170-002
+:PROPERTIES:
+:TEXT: フリー・トーキング
+:NO_KANJI: false
+:END:
+
+* Sense s-1114170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ed23885bdd4f117421311dac2794e77612eda0fb75226302b2e1addf539730c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1114170-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: free talking
+** English glosses
+- unstructured conversation
+- free conversation
+** Ukrainian glosses
+*** uk-s-1114170-001-001
+:PROPERTIES:
+:END:
+- text :: вільна розмова
+** Learner notes
+*** note-s-1114170-001-001
+:PROPERTIES:
+:END:
+- UK :: Невимушене обговорення без порядку денного, напр. на уроках мови.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1114170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 英語の授業でフリートーキングの時間がある。
+- READING :: えいごのじゅぎょうでふりーとーきんぐのじかんがある。
+- UK :: На уроках англійської є час для вільної розмови.
+- FOCUS :: フリートーキング
+
+* Sense s-1114170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 42f616486f617953c2c7a3cc6844ccbd1f1433a353efbd0b9ee7559096eb1252
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1114170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unstrukturiertes Gespräch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1114170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1114170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: フリートーキング

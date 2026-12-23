@@ -1,0 +1,157 @@
+#+TITLE: プラスドライバー
+#+JMDICT_ID: 1115710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: プラスドライバー
+#+ROMAJI: purasudoraibaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1115710-001
+:PROPERTIES:
+:TEXT: プラスドライバー
+:NO_KANJI: false
+:END:
+** Reading rd-1115710-002
+:PROPERTIES:
+:TEXT: プラスドライバ
+:NO_KANJI: false
+:END:
+** Reading rd-1115710-003
+:PROPERTIES:
+:TEXT: プラス・ドライバー
+:NO_KANJI: false
+:END:
+** Reading rd-1115710-004
+:PROPERTIES:
+:TEXT: プラス・ドライバ
+:NO_KANJI: false
+:END:
+
+* Sense s-1115710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c6d0620956264360bb2e0fdd8e991f31c33223eea1f30c7328c0bcfb5919da1b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1115710-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: plus driver
+** English glosses
+- Phillips screwdriver
+- Phillips-head screwdriver
+** Ukrainian glosses
+*** uk-s-1115710-001-001
+:PROPERTIES:
+:END:
+- text :: хрестова викрутка
+** Learner notes
+*** note-s-1115710-001-001
+:PROPERTIES:
+:END:
+- UK :: Псевдоанглійське слово; протилежне マイナスドライバー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1115710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ネジを外すのにプラスドライバーを使った。
+- READING :: ねじをはずすのにぷらすどらいばーをつかった。
+- UK :: Щоб відкрутити гвинт, я взяв хрестову викрутку.
+- FOCUS :: プラスドライバー
+
+* Sense s-1115710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 585adba5e82bf9752ef0e09a818d66cd9d544d6579e9ed09b6b1330ee7e3400e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1115710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreuzschlitzschraubenzieher
+*** en-s-1115710-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreuzschlitz-Schraubendreher
+** Ukrainian glosses
+
+* Sense s-1115710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 04b2b2272e2c2d23588b8f00773bbb6b38a441be59b771248705736a34e96c26
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1115710-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keresztfejű csavarhúzó
+*** en-s-1115710-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keresztcsavarhúzó
+*** en-s-1115710-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csillagcsavarhúzó
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1115710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1115710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: プラスドライバー

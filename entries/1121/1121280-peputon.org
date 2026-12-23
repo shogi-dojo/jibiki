@@ -1,0 +1,109 @@
+#+TITLE: ペプトン
+#+JMDICT_ID: 1121280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペプトン
+#+ROMAJI: peputon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1121280-001
+:PROPERTIES:
+:TEXT: ペプトン
+:NO_KANJI: false
+:END:
+
+* Sense s-1121280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 78bbcaf7a2af5d9d16849527f7c85b3989671a0744bd0ff736a30b77f837f3c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- peptone
+** Ukrainian glosses
+*** uk-s-1121280-001-001
+:PROPERTIES:
+:END:
+- text :: пептон
+** Learner notes
+*** note-s-1121280-001-001
+:PROPERTIES:
+:END:
+- UK :: Продукт розщеплення білка, поживне середовище для бактерій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1121280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 培地にペプトンを加えて細菌を育てた。
+- READING :: ばいちにぺぷとんをくわえてさいきんをそだてた。
+- UK :: Ми додали в поживне середовище пептон і виростили бактерії.
+- FOCUS :: ペプトン
+
+* Sense s-1121280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4f28d9d1610bf139a73a312d665f271268d78df3bdcf99ad6816a3f471546af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1121280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pepton
+** Ukrainian glosses
+
+* Sense s-1121280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7d2aa24e25d54c65b7d90bb7c9da6de0b08eb71407c2de23a95314d0d03d22bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1121280-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pepton
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1121280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1121280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ペプトン

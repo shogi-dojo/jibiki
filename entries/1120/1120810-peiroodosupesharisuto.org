@@ -1,0 +1,96 @@
+#+TITLE: ペイロードスペシャリスト
+#+JMDICT_ID: 1120810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペイロードスペシャリスト
+#+ROMAJI: peiroodosupesharisuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1120810-001
+:PROPERTIES:
+:TEXT: ペイロードスペシャリスト
+:NO_KANJI: false
+:END:
+** Reading rd-1120810-002
+:PROPERTIES:
+:TEXT: ペイロード・スペシャリスト
+:NO_KANJI: false
+:END:
+
+* Sense s-1120810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c962a6c7a8fb746869c9e6fe291dd42915c482b018573b38371c50f9c635ee16
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- payload specialist
+** Ukrainian glosses
+*** uk-s-1120810-001-001
+:PROPERTIES:
+:END:
+- text :: фахівець із корисного навантаження
+** Learner notes
+*** note-s-1120810-001-001
+:PROPERTIES:
+:END:
+- UK :: Член екіпажу космічного корабля, що проводить наукові досліди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1120810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女はスペースシャトルのペイロードスペシャリストだった。
+- READING :: かのじょはすぺーすしゃとるのぺいろーどすぺしゃりすとだった。
+- UK :: Вона була фахівцем із корисного навантаження на шатлі.
+- FOCUS :: ペイロードスペシャリスト
+
+* Sense s-1120810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b6d50741030814e9569f4b8274c0ff912eb253927ac2198feeaa8c936ea2211
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1120810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nutzlastspezialist
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1120810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1120810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ペイロードスペシャリスト
