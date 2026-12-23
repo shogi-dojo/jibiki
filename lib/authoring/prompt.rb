@@ -23,7 +23,7 @@ module Authoring
 
       Glosses: original, idiomatic Ukrainian equivalents (synonyms separated by "; "), matching that sense only.
       Notes: 1–2 sentences, at most #{NOTE_MAX_CHARS} characters, adding something the gloss does not say (usage, register, typical collocation, nuance vs. near-synonyms). Never repeat the gloss.
-      %<examples_rule>s Natural modern Japanese. The sentence must contain the word: <focus> is the word exactly as it appears in the sentence (an inflected form such as 食べた for 食べる); leave <focus> empty when the word appears unchanged.
+      %<examples_rule>s Natural modern Japanese. When the word's spelling has a commoner reading than the one in 【】 (大酒【たいしゅ】 is usually read おおざけ), write a sentence where a reader would use the given one: its register, field, period or a set phrase. The sentence must contain the word: <focus> is the word exactly as it appears in the sentence (an inflected form such as 食べた for 食べる); leave <focus> empty when the word appears unchanged.
       Ukrainian: natural modern Ukrainian, no Russianisms or calques; keep euphony (у/в, з/із/зі, і/й); straight apostrophe '. Avoid Japanese personal and place names; if one is unavoidable, transliterate it with the NJS system (ші, чі, джі, ґ, дз, шьо — never сі, ті, дзі, г).
     RULES
 
