@@ -1,0 +1,234 @@
+#+TITLE: ハッシュ
+#+JMDICT_ID: 1095950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハッシュ
+#+ROMAJI: hasshu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1095950-001
+:PROPERTIES:
+:TEXT: ハッシュ
+:NO_KANJI: false
+:END:
+
+* Sense s-1095950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1936140901ac2323d84c912d565c0fc6fcebddf46e57652d9492f136a8bd6902
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- hash (function, table, etc.)
+** Ukrainian glosses
+*** uk-s-1095950-001-001
+:PROPERTIES:
+:END:
+- text :: хеш; хеш-функція
+** Learner notes
+*** note-s-1095950-001-001
+:PROPERTIES:
+:END:
+- UK :: Значення, обчислене з даних для швидкого пошуку чи перевірки цілісності.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1095950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パスワードはハッシュにして保存する。
+- READING :: ぱすわーどははっしゅにしてほぞんする。
+- UK :: Паролі зберігають у вигляді хешу.
+- FOCUS :: ハッシュ
+
+* Sense s-1095950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa3251f44ed013d77e6a5dd207e026d9dfc0a933e8f2d1dd5031d538cd5e9751
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+** English glosses
+- hash
+** Ukrainian glosses
+*** uk-s-1095950-002-001
+:PROPERTIES:
+:END:
+- text :: хаш (страва)
+** Learner notes
+*** note-s-1095950-002-001
+:PROPERTIES:
+:END:
+- UK :: Страва з дрібно порізаного м'яса й картоплі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1095950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b764ac91de50b2edb5cb0ec1819df5061b6133ecc753e6756a12634f22906a1a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ハッシュマーク
+** English glosses
+- hash (sign)
+** Ukrainian glosses
+*** uk-s-1095950-003-001
+:PROPERTIES:
+:END:
+- text :: решітка (знак #)
+** Learner notes
+*** note-s-1095950-003-001
+:PROPERTIES:
+:END:
+- UK :: Символ #; японською також シャープ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1095950-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e2d76c3059b69d03bf9c8a578d7a3a947972d11d0de19ceb859e8bc516d28386
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1095950-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} hash
+** Ukrainian glosses
+
+* Sense s-1095950-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 8e26475ab518db5a71845630ca67b194c7ee545c628ba096f14dea7bdef10faa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1095950-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hash (bestimmte Art von Datenfeldern)
+** Ukrainian glosses
+
+* Sense s-1095950-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 0c557d9035a7ec523305ae2985c7a59c71714749dc57e353ae8c696e7c750cfa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1095950-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fasírozott
+*** en-s-1095950-006-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: felmelegített dolog
+*** en-s-1095950-006-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: frekvenciazavar
+*** en-s-1095950-006-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hasis
+*** en-s-1095950-006-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: papírhulladék
+*** en-s-1095950-006-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: újra előszedett ósdi dolog
+*** en-s-1095950-006-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vagdalt hús és burgonya
+*** en-s-1095950-006-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vibrátorzörej
+** Ukrainian glosses
+
+* Sense s-1095950-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 576cb3cc513b4907d47bf9cda8eee7ce281a6805aa629a16e00ceea4455c65cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1095950-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hasch
+** Ukrainian glosses
