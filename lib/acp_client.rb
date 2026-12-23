@@ -36,6 +36,10 @@ class AcpClient
     'gemini' => { command: %w[gemini --acp], home_env: 'GEMINI_CLI_HOME', auth: 'oauth-personal' }
   }.freeze
 
+  # Won docs/authoring-model-benchmark.md: no retries, the fastest and among
+  # the cheapest runs, and the style the corpus is written in.
+  DEFAULT_MODEL = { provider: 'antigravity', model: 'gemini-4-hydrogen', effort: 'high' }.freeze
+
   STDERR_READER = 'acp-stderr'
 
   # Named Antigravity accounts: 'main' is the server's default (~/.gemini,

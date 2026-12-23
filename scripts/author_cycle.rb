@@ -46,9 +46,7 @@ require_relative '../lib/authoring/ordered_pool'
 require_relative '../lib/authoring/set_names'
 
 ROOT = File.expand_path('..', __dir__)
-# The default model won docs/authoring-model-benchmark.md: no retries, the
-# fastest and among the cheapest runs, and the style the corpus is written in.
-DEFAULT_MODEL = { provider: 'antigravity', model: 'gemini-4-hydrogen', effort: 'high' }.freeze
+DEFAULT_MODEL = AcpClient::DEFAULT_MODEL
 options = {
   batch_size: 25, parallel: 4, max_retries: 2, timeout: 1800, data_root: ROOT, date: Date.today.iso8601,
   commit: true, checkpoint: true, provider: DEFAULT_MODEL[:provider], source: 'bccwj'
