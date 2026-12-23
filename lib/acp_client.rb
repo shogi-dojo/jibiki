@@ -147,10 +147,15 @@ class AcpClient
   # A host agent (e.g. Claude Code running this script) exports its own
   # session and auth variables; an adapter that inherits them talks to the
   # host's endpoint instead of the account it should use. Unset them all.
+  # A credential meant for the adapter is passed on from AUTHOR_<name>, such
+  # as AUTHOR_CLAUDE_CODE_OAUTH_TOKEN or AUTHOR_ANTHROPIC_API_KEY.
   HOST_ENV = /\A(CLAUDE|ANTHROPIC)/
+  AUTHOR_ENV = /\AAUTHOR_(?=CLAUDE|ANTHROPIC)/
 
   def clean_env
+    own = ENV.keys.grep(AUTHOR_ENV)
     ENV.keys.grep(HOST_ENV).to_h { |key| [key, nil] }
+       .merge(own.to_h { |key| [key, nil] }, own.to_h { |key| [key.sub(AUTHOR_ENV, ''), ENV.fetch(key)] })
   end
 
   def open_session(cwd, system, init)
