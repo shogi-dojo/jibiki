@@ -1,0 +1,150 @@
+#+TITLE: リコメンデーション
+#+JMDICT_ID: 1141300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リコメンデーション
+#+ROMAJI: rikomendeeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1141300-001
+:PROPERTIES:
+:TEXT: リコメンデーション
+:NO_KANJI: false
+:END:
+** Reading rd-1141300-002
+:PROPERTIES:
+:TEXT: レコメンデーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1141300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 979bfb8e7e990ebe77a5f072a0ea361e75b0d20862ac8604343dcbc6e4191d52
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- recommendation
+** Ukrainian glosses
+*** uk-s-1141300-001-001
+:PROPERTIES:
+:END:
+- text :: рекомендація
+** Learner notes
+*** note-s-1141300-001-001
+:PROPERTIES:
+:END:
+- UK :: Порада, а також рекомендації товарів на сайтах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1141300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サイトのリコメンデーションで面白い本を見つけた。
+- READING :: さいとのりこめんでーしょんでおもしろいほんをみつけた。
+- UK :: Завдяки рекомендаціям сайту я знайшов цікаву книжку.
+- FOCUS :: リコメンデーション
+
+* Sense s-1141300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1be38f9a237b8818db1d25164004f9389d1af1ef4af01a1b2ac3f15610fdee9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Empfehlung
+** Ukrainian glosses
+
+* Sense s-1141300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b1a1b03683e779a2b074332ea562c4ea54a9e258a99ee420e684de932465875d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141300-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: javaslat
+** Ukrainian glosses
+
+* Sense s-1141300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6f41e1f90222e8e46ad8c880cd6890cfa6a0f1738fe8a8245bb604314e15be73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141300-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: recomendación (eng: recommendation)
+** Ukrainian glosses
+
+* Sense s-1141300-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 95d09afbb2cb0929c3a2dca101be1bda084993f60d11579a63c698a352c407ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141300-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tillstyrkan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1141300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1141300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リコメンデーション

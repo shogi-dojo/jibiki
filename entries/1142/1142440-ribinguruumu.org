@@ -1,0 +1,174 @@
+#+TITLE: リビングルーム
+#+JMDICT_ID: 1142440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リビングルーム
+#+ROMAJI: ribinguruumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1142440-001
+:PROPERTIES:
+:TEXT: リビングルーム
+:NO_KANJI: false
+:END:
+** Reading rd-1142440-002
+:PROPERTIES:
+:TEXT: リビング・ルーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1142440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 00effb173abd61545f08e058214b969bd714a0e7e3290391b283dc43f1507ee2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- living room
+** Ukrainian glosses
+*** uk-s-1142440-001-001
+:PROPERTIES:
+:END:
+- text :: вітальня
+** Learner notes
+*** note-s-1142440-001-001
+:PROPERTIES:
+:END:
+- UK :: Кімната для відпочинку родини; скорочено リビング.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1142440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 家族はリビングルームでテレビを見ている。
+- READING :: かぞくはりびんぐるーむでてれびをみている。
+- UK :: Родина дивиться телевізор у вітальні.
+- FOCUS :: リビングルーム
+
+* Sense s-1142440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 121d5d505fb6242f73adf2a854a9c21f3786ab76365e1bc48ae80289b1a96ee1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wohnzimmer
+** Ukrainian glosses
+
+* Sense s-1142440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3a1f27dd8417ed9be191a84d693d60e32e96db0ba1859efc9620a01e9f1b58e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nappali
+** Ukrainian glosses
+
+* Sense s-1142440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a60ae070b10a59b3ba09a3e31744c00e5acee81dfb6bed9bb11633c233b03048
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142440-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sala de estar (eng: living room)
+*** en-s-1142440-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: salón
+*** en-s-1142440-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (am) living
+** Ukrainian glosses
+
+* Sense s-1142440-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: cc185882a64905b9d2989890120107dfb89e55f4d82237c119ddb380f2cf30ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142440-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vardagsrum
+*** en-s-1142440-005-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: allrum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1142440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1142440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リビングルーム

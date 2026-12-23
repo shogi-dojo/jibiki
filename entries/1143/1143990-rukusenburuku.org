@@ -1,0 +1,156 @@
+#+TITLE: ルクセンブルク
+#+JMDICT_ID: 1143990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ルクセンブルク
+#+ROMAJI: rukusenburuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1143990-001
+:PROPERTIES:
+:TEXT: ルクセンブルク
+:NO_KANJI: false
+:END:
+** Reading rd-1143990-002
+:PROPERTIES:
+:TEXT: ルクセンブルグ
+:NO_KANJI: false
+:END:
+
+* Sense s-1143990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: de0dbeda57937eb86897ceb416e8db8dad4b9fb54555fd75657769a198b4d766
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1143990-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Luxemburg
+** English glosses
+- Luxembourg
+** Ukrainian glosses
+*** uk-s-1143990-001-001
+:PROPERTIES:
+:END:
+- text :: Люксембург
+** Learner notes
+*** note-s-1143990-001-001
+:PROPERTIES:
+:END:
+- UK :: Невелика держава в Західній Європі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1143990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ルクセンブルクはヨーロッパの小さな国だ。
+- READING :: るくせんぶるくはよーろっぱのちいさなくにだ。
+- UK :: Люксембург — невелика країна в Європі.
+- FOCUS :: ルクセンブルク
+
+* Sense s-1143990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 967204e55f06ee4601fd4d56d7e8f79c44a1301b9d353cb082c8d50a4bc52129
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1143990-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luxemburg
+** Ukrainian glosses
+
+* Sense s-1143990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3dd6b4dfdf21f7f58e92319863f8327332b7963d4ad4cecb5c22c55cf773b727
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1143990-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luxemburg
+*** en-s-1143990-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luxembourg (Stadt und Staat Mitteleuropa bzw. belgische Prov.)
+*** en-s-1143990-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rosa Luxemburg (in Polen geborene Politikerin; 1870-1919)
+** Ukrainian glosses
+
+* Sense s-1143990-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: cebedad474bc64711c828ecd0b32a9cf7c4536852b9f9fbe091d497c0a77f625
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1143990-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (гос-во, г.) Люксембург
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1143990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1143990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ルクセンブルク

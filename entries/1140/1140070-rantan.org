@@ -1,0 +1,178 @@
+#+TITLE: ランタン
+#+JMDICT_ID: 1140070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ランタン
+#+ROMAJI: rantan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1140070-001
+:PROPERTIES:
+:TEXT: ランタン
+:NO_KANJI: false
+:END:
+
+* Sense s-1140070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eed20a41e99180723d059eec5a6f3a8f497e27655a1a375a2be71921265de5a9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lantern
+** Ukrainian glosses
+*** uk-s-1140070-001-001
+:PROPERTIES:
+:END:
+- text :: ліхтар
+** Learner notes
+*** note-s-1140070-001-001
+:PROPERTIES:
+:END:
+- UK :: Переносний ліхтар, особливо туристичний.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1140070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キャンプでランタンの明かりの下で夕食を食べた。
+- READING :: きゃんぷでらんたんのあかりのしたでゆうしょくをたべた。
+- UK :: У таборі ми вечеряли при світлі ліхтаря.
+- FOCUS :: ランタン
+
+* Sense s-1140070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 33ad6e1715e21f47017fb37a194b876f5ee941c3acdc1425aebdb9f4275ecdce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1140070-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lantaarn
+** Ukrainian glosses
+
+* Sense s-1140070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ba46e09fe15c30ab61ecd5513c9c1a2952bfc4951794a43b349cba8636b30904
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1140070-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} lanthaan
+*** en-s-1140070-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lanthanium
+*** en-s-1140070-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {afk.} La
+** Ukrainian glosses
+
+* Sense s-1140070-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ce407820d895b290c9a973cecb94cfc2d74840b45054c0acb572b77951e2decc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1140070-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Laterne
+** Ukrainian glosses
+
+* Sense s-1140070-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 884f8f0cf6e1cc375aa93c942fdbc8f1f643b12e2451d2912b218f32e1c1bf51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1140070-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lámpa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1140070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1140070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ランタン
+** Accent accent-rd-1140070-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1140070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ランタン

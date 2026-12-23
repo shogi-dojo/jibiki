@@ -1,0 +1,96 @@
+#+TITLE: ヨーロピアンプラン
+#+JMDICT_ID: 1137580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヨーロピアンプラン
+#+ROMAJI: yooropianpuran
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1137580-001
+:PROPERTIES:
+:TEXT: ヨーロピアンプラン
+:NO_KANJI: false
+:END:
+** Reading rd-1137580-002
+:PROPERTIES:
+:TEXT: ヨーロピアン・プラン
+:NO_KANJI: false
+:END:
+
+* Sense s-1137580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f8266ed122314f443c406fb2d90bf988f118ded1c1bb3da7dd564e241015d6f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- European plan
+** Ukrainian glosses
+*** uk-s-1137580-001-001
+:PROPERTIES:
+:END:
+- text :: європейський план (у готелі)
+** Learner notes
+*** note-s-1137580-001-001
+:PROPERTIES:
+:END:
+- UK :: Тариф, що включає лише номер, без харчування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1137580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このホテルはヨーロピアンプランなので食事は別料金だ。
+- READING :: このほてるはよーろぴあんぷらんなのでしょくじはべつりょうきんだ。
+- UK :: У цьому готелі оплата лише за номер, а харчування окремо.
+- FOCUS :: ヨーロピアンプラン
+
+* Sense s-1137580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f0c2d7a941b68321696bb374f68577c534eca781fadc0509026fb26829614ff3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1137580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterkunft ohne Verpflegung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1137580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1137580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ヨーロピアンプラン

@@ -1,0 +1,78 @@
+#+TITLE: ランスル
+#+JMDICT_ID: 1140040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ランスル
+#+ROMAJI: ransuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1140040-001
+:PROPERTIES:
+:TEXT: ランスル
+:NO_KANJI: false
+:END:
+** Reading rd-1140040-002
+:PROPERTIES:
+:TEXT: ランスルー
+:NO_KANJI: false
+:END:
+
+* Sense s-1140040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1efbc783a739281f3a64cd80d7f3ff105716b0555edb3666c10dd41430f3f0ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- run-through
+** Ukrainian glosses
+*** uk-s-1140040-001-001
+:PROPERTIES:
+:END:
+- text :: прогін; генеральна репетиція
+** Learner notes
+*** note-s-1140040-001-001
+:PROPERTIES:
+:END:
+- UK :: Репетиція телепрограми чи вистави від початку до кінця без зупинок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1140040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本番の前にスタジオでランスルを行った。
+- READING :: ほんばんのまえにすたじおでらんするをおこなった。
+- UK :: Перед ефіром у студії провели прогін програми.
+- FOCUS :: ランスル
+
+* Pronunciation
+** Accent accent-rd-1140040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1140040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ランスルー

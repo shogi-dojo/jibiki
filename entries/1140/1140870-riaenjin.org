@@ -1,0 +1,114 @@
+#+TITLE: リアエンジン
+#+JMDICT_ID: 1140870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リアエンジン
+#+ROMAJI: riaenjin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1140870-001
+:PROPERTIES:
+:TEXT: リアエンジン
+:NO_KANJI: false
+:END:
+** Reading rd-1140870-002
+:PROPERTIES:
+:TEXT: リア・エンジン
+:NO_KANJI: false
+:END:
+
+* Sense s-1140870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e80efa8540b2227301ffbe8cd9361dda68598d7f51b90c2c7ee26b8e374cb717
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rear engine
+** Ukrainian glosses
+*** uk-s-1140870-001-001
+:PROPERTIES:
+:END:
+- text :: задньомоторний; двигун ззаду
+** Learner notes
+*** note-s-1140870-001-001
+:PROPERTIES:
+:END:
+- UK :: Компонування авто з двигуном позаду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1140870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この車はリアエンジンで、トランクは前にある。
+- READING :: このくるまはりあえんじんで、とらんくはまえにある。
+- UK :: У цієї машини двигун ззаду, а багажник спереду.
+- FOCUS :: リアエンジン
+
+* Sense s-1140870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 25547866ccc8ffc70f1ad0ed2a7b637b774bf7adf3c03bb034544a82e33c6573
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1140870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heckmotor
+** Ukrainian glosses
+
+* Sense s-1140870-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 57db1545ac3fbf8625155b50cd9c658ce4215d4370646be74c4e8fa2f3f6fc18
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1140870-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: svansmotor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1140870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1140870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リアエンジン

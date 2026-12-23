@@ -1,0 +1,97 @@
+#+TITLE: レアメタル
+#+JMDICT_ID: 1144520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レアメタル
+#+ROMAJI: reametaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1144520-001
+:PROPERTIES:
+:TEXT: レアメタル
+:NO_KANJI: false
+:END:
+** Reading rd-1144520-002
+:PROPERTIES:
+:TEXT: レア・メタル
+:NO_KANJI: false
+:END:
+
+* Sense s-1144520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 15b082b2ab1f6312e4312087024332810afc7e61d61d348be8d6240fd96df64e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rare metal
+- minor metal
+** Ukrainian glosses
+*** uk-s-1144520-001-001
+:PROPERTIES:
+:END:
+- text :: рідкісні метали
+** Learner notes
+*** note-s-1144520-001-001
+:PROPERTIES:
+:END:
+- UK :: Метали, яких мало в природі, але вони важливі для електроніки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1144520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スマホにはレアメタルがたくさん使われている。
+- READING :: すまほにはれあめたるがたくさんつかわれている。
+- UK :: У смартфонах використано багато рідкісних металів.
+- FOCUS :: レアメタル
+
+* Sense s-1144520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3496ab238942efd9a01e58c2d1e2cf5a228c9e42808e58491b7c9cdcf41c9c00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1144520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seltenerdmetall
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1144520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1144520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レアメタル

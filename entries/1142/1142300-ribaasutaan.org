@@ -1,0 +1,104 @@
+#+TITLE: リバースターン
+#+JMDICT_ID: 1142300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リバースターン
+#+ROMAJI: ribaasutaan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1142300-001
+:PROPERTIES:
+:TEXT: リバースターン
+:NO_KANJI: false
+:END:
+** Reading rd-1142300-002
+:PROPERTIES:
+:TEXT: リバース・ターン
+:NO_KANJI: false
+:END:
+
+* Sense s-1142300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce72fe6e7001aa0c118bad06562b822dedfd98f7cc931f46c47f285f77bfdbb8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reverse turn
+** Ukrainian glosses
+*** uk-s-1142300-001-001
+:PROPERTIES:
+:END:
+- text :: лівий поворот (у танцях)
+** Learner notes
+*** note-s-1142300-001-001
+:PROPERTIES:
+:END:
+- UK :: У бальних танцях — поворот проти годинникової стрілки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1142300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ワルツのリバースターンを練習した。
+- READING :: わるつのりばーすたーんをれんしゅうした。
+- UK :: Я відпрацьовував лівий поворот у вальсі.
+- FOCUS :: リバースターン
+
+* Sense s-1142300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d71aa7e1d73d1a5bb28bab1925f2729a7dd2085f38603439ff963cd895f0773b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Linksdrehung
+*** en-s-1142300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reverse Turn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1142300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1142300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リバースターン

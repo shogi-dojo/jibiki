@@ -1,0 +1,132 @@
+#+TITLE: レディーファースト
+#+JMDICT_ID: 1145610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レディーファースト
+#+ROMAJI: rediifaasuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1145610-001
+:PROPERTIES:
+:TEXT: レディーファースト
+:NO_KANJI: false
+:END:
+** Reading rd-1145610-002
+:PROPERTIES:
+:TEXT: レディファスト
+:NO_KANJI: false
+:END:
+** Reading rd-1145610-003
+:PROPERTIES:
+:TEXT: レディー・ファースト
+:NO_KANJI: false
+:END:
+** Reading rd-1145610-004
+:PROPERTIES:
+:TEXT: レディ・ファスト
+:NO_KANJI: false
+:END:
+
+* Sense s-1145610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3274126c7399cc1e0b6be2366b88b0ee35bfe19fcb2791fe9a22628882b7cb16
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Language sources
+**** Language source ls-s-1145610-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: lady first
+** English glosses
+- ladies first
+** Ukrainian glosses
+*** uk-s-1145610-001-001
+:PROPERTIES:
+:END:
+- text :: спершу дами
+** Learner notes
+*** note-s-1145610-001-001
+:PROPERTIES:
+:END:
+- UK :: Правило ввічливості: жінок пропускати вперед.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1145610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はレディーファーストでドアを開けてくれた。
+- READING :: かれはれでぃーふぁーすとでどあをあけてくれた。
+- UK :: Він галантно відчинив переді мною двері.
+- FOCUS :: レディーファースト
+
+* Sense s-1145610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 78def03c88aa9b3dc24f02c97926761c0be3cc7a911c5f9119aec8d70dbf3b3b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1145610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ladies first!
+** Ukrainian glosses
+
+* Sense s-1145610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 414b891bc6175bc7158a3fdaf4c7a3e706a2fa53cfa23c8f6765547f04d2557f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1145610-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: den Damen der Vortritt!
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1145610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1145610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レディーファースト

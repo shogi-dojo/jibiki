@@ -1,0 +1,96 @@
+#+TITLE: レールバス
+#+JMDICT_ID: 1146090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レールバス
+#+ROMAJI: reerubasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1146090-001
+:PROPERTIES:
+:TEXT: レールバス
+:NO_KANJI: false
+:END:
+** Reading rd-1146090-002
+:PROPERTIES:
+:TEXT: レール・バス
+:NO_KANJI: false
+:END:
+
+* Sense s-1146090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ad672d22f306a5647c6515eb033b78af054dbbab7bfee8b72e7c1eb8ff64546
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rail bus
+** Ukrainian glosses
+*** uk-s-1146090-001-001
+:PROPERTIES:
+:END:
+- text :: рейковий автобус
+** Learner notes
+*** note-s-1146090-001-001
+:PROPERTIES:
+:END:
+- UK :: Невеликий легкий дизельний вагон для місцевих залізниць.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1146090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田舎の線路をレールバスがゆっくり走っている。
+- READING :: いなかのせんろをれーるばすがゆっくりはしっている。
+- UK :: Сільською колією повільно їде рейковий автобус.
+- FOCUS :: レールバス
+
+* Sense s-1146090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d8c256d69fbf0d865410dcc9762fed8cc9cf9f6ded72bffc278c7c9181e97d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schienenbus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1146090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1146090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レールバス

@@ -1,0 +1,108 @@
+#+TITLE: レオポン
+#+JMDICT_ID: 1144750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レオポン
+#+ROMAJI: reopon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1144750-001
+:PROPERTIES:
+:TEXT: レオポン
+:NO_KANJI: false
+:END:
+
+* Sense s-1144750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 418459c576bbbdf9465a6fb2e5883389350b2e86361dcc3bff6a95cdf1e420be
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- leopon (offspring born of a male leopard and a female lion)
+** Ukrainian glosses
+*** uk-s-1144750-001-001
+:PROPERTIES:
+:END:
+- text :: леопон (гібрид леопарда й левиці)
+** Learner notes
+*** note-s-1144750-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина, яку вперше вивели в Японії, у зоопарку Кошіен.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1144750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、甲子園の動物園でレオポンが生まれた。
+- READING :: むかし、こうしえんのどうぶつえんでれおぽんがうまれた。
+- UK :: Колись у зоопарку Кошіен народився леопон.
+- FOCUS :: レオポン
+
+* Sense s-1144750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dbd6f0806199a463f458ba593d154beddc570a6a7239c145f6093a9add90b1a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1144750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leopon (Kreuzung aus Leopardenmännchen und Löwenweibchen; weltweit erstmals 1959 im Hanshin-Park, Präf. Hyōgo, gezüchtet)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1144750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1144750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レオポン
+** Accent accent-rd-1144750-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1144750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レオポン

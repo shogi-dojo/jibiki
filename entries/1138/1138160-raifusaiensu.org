@@ -1,0 +1,112 @@
+#+TITLE: ライフサイエンス
+#+JMDICT_ID: 1138160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ライフサイエンス
+#+ROMAJI: raifusaiensu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1138160-001
+:PROPERTIES:
+:TEXT: ライフサイエンス
+:NO_KANJI: false
+:END:
+** Reading rd-1138160-002
+:PROPERTIES:
+:TEXT: ライフ・サイエンス
+:NO_KANJI: false
+:END:
+
+* Sense s-1138160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 04907ccfc8c058d7a1d60ede68e9d1ba4bc0f17e057612d1ea40aa159d4c6b12
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- life science
+** Ukrainian glosses
+*** uk-s-1138160-001-001
+:PROPERTIES:
+:END:
+- text :: науки про життя
+** Learner notes
+*** note-s-1138160-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологія, медицина та суміжні науки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1138160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は大学でライフサイエンスを研究している。
+- READING :: あねはだいがくでらいふさいえんすをけんきゅうしている。
+- UK :: Сестра займається науками про життя в університеті.
+- FOCUS :: ライフサイエンス
+
+* Sense s-1138160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f7237a163272d9b68ac0d016e7d7c8069c6bb1ab58c44f045898c2f45f06f737
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1138160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Biowissenschaften
+*** en-s-1138160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lebenswissenschaften
+*** en-s-1138160-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (engl.)Lifesciences (Oberbegriff für Biologie, Medizin, Physik, Chemie, Ingenieurwissenschaften etc.; im Gegensatz zu den Geisteswissenschaften)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1138160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1138160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ライフサイエンス

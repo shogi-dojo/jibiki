@@ -1,0 +1,207 @@
+#+TITLE: リミッター
+#+JMDICT_ID: 1142950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リミッター
+#+ROMAJI: rimittaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1142950-001
+:PROPERTIES:
+:TEXT: リミッター
+:NO_KANJI: false
+:END:
+** Reading rd-1142950-002
+:PROPERTIES:
+:TEXT: リミッタ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1142950-003
+:PROPERTIES:
+:TEXT: リミター
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1142950-004
+:PROPERTIES:
+:TEXT: リミタ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1142950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9b826c490e40591b70cfe4368c6395dd831cd08e33b6b5897f1a01af10c891d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- electr
+** English glosses
+- limiter
+** Ukrainian glosses
+*** uk-s-1142950-001-001
+:PROPERTIES:
+:END:
+- text :: обмежувач (сигналу)
+** Learner notes
+*** note-s-1142950-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій, що не дає сигналу перевищити певний рівень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1142950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 録音のときはリミッターで音が割れないようにした。
+- READING :: ろくおんのときはりみったーでおとがわれないようにした。
+- UK :: Під час запису я ввімкнув обмежувач, щоб звук не спотворювався.
+- FOCUS :: リミッター
+
+* Sense s-1142950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 44d739013f852cc577c073fa061dcde4ce1e0f04f18f228a8a418bbe6b7c7710
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (speed) limiter
+** Ukrainian glosses
+*** uk-s-1142950-002-001
+:PROPERTIES:
+:END:
+- text :: обмежувач швидкості
+** Learner notes
+*** note-s-1142950-002-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій, що не дає авто їхати швидше заданої межі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1142950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 92fb81f7f3ced6a59f3b87ffbc1898b7d2a5ef100f6127e37befcd91fe3d8c36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142950-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {auto} snelheidsbegrenzer
+** Ukrainian glosses
+
+* Sense s-1142950-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1347ccbe62f51447876f872d865f7a0fa9ceddb0961a1b147fb33846386719de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142950-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {radio} limiter
+*** en-s-1142950-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: signaalbegrenzer
+** Ukrainian glosses
+
+* Sense s-1142950-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 31a38fb36ec6285ea40842a3f109337bdc0aaae03321138ca16a9b9703bc0263
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142950-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: remittent
+*** en-s-1142950-005-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: afzender
+** Ukrainian glosses
+
+* Sense s-1142950-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 3e78d799a0359f1a4b879da02fdb361dfad94f65dbd4ea50760109570fe045cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1142950-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Begrenzer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1142950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1142950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リミッター

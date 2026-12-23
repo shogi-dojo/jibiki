@@ -1,0 +1,61 @@
+#+TITLE: モードライン
+#+JMDICT_ID: 1134630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: モードライン
+#+ROMAJI: moodorain
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1134630-001
+:PROPERTIES:
+:TEXT: モードライン
+:NO_KANJI: false
+:END:
+** Reading rd-1134630-002
+:PROPERTIES:
+:TEXT: モード・ライン
+:NO_KANJI: false
+:END:
+
+* Sense s-1134630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e9cde0dbbca0033edaad6ceb7845f6ccd1fbbfc2f78444413d01d3cb0b61e2bf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mode-line
+- mode line
+** Ukrainian glosses
+*** uk-s-1134630-001-001
+:PROPERTIES:
+:END:
+- text :: рядок режиму
+** Learner notes
+*** note-s-1134630-001-001
+:PROPERTIES:
+:END:
+- UK :: Рядок у текстовому редакторі, наприклад в Emacs, що показує стан буфера.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1134630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: Ｅｍａｃｓのモードラインにファイル名が出ている。
+- READING :: いーまっくすのもーどらいんにふぁいるめいがでている。
+- UK :: У рядку режиму Emacs показано назву файлу.
+- FOCUS :: モードライン
+

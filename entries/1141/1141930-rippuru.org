@@ -1,0 +1,140 @@
+#+TITLE: リップル
+#+JMDICT_ID: 1141930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リップル
+#+ROMAJI: rippuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1141930-001
+:PROPERTIES:
+:TEXT: リップル
+:NO_KANJI: false
+:END:
+** Reading rd-1141930-002
+:PROPERTIES:
+:TEXT: リプル
+:NO_KANJI: false
+:END:
+
+* Sense s-1141930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c44e4fd4110c399060f135a3dd245337cb3e96e27988b9ce090ff712c4576bc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ripple
+** Ukrainian glosses
+*** uk-s-1141930-001-001
+:PROPERTIES:
+:END:
+- text :: брижі; пульсації
+** Learner notes
+*** note-s-1141930-001-001
+:PROPERTIES:
+:END:
+- UK :: Невеликі хвилі на воді, а також пульсації напруги в електроніці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1141930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電源のリップルが大きいと雑音が出る。
+- READING :: でんげんのりっぷるがおおきいとざつおんがでる。
+- UK :: Якщо пульсації джерела живлення великі, з'являється шум.
+- FOCUS :: リップル
+
+* Sense s-1141930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: db5048df897955283788a650576aa8cf1ee1d9f50e5f32eb9811bf7a77c79b04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kleine Welle
+*** en-s-1141930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kräuselung
+** Ukrainian glosses
+
+* Sense s-1141930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2fc6ee35c628679ccde599760dfb64f6b9e090c9a3beb22065e8f6a5ee51dd99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141930-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hajfodor
+** Ukrainian glosses
+
+* Sense s-1141930-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 30b299bb4c52be7b127f8a14186b34fde5831f310235fbed29db4717e48bbc82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1141930-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: krusning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1141930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1141930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リップル

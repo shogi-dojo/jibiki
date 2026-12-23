@@ -1,0 +1,117 @@
+#+TITLE: リレーション
+#+JMDICT_ID: 1143340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リレーション
+#+ROMAJI: rireeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1143340-001
+:PROPERTIES:
+:TEXT: リレーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1143340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2753562a97c32880d46541cb8cf6334929956553cc68a55778d07c795d91eb91
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- relation
+** Ukrainian glosses
+*** uk-s-1143340-001-001
+:PROPERTIES:
+:END:
+- text :: відносини; зв'язки
+** Learner notes
+*** note-s-1143340-001-001
+:PROPERTIES:
+:END:
+- UK :: Стосунки з клієнтами чи партнерами: パブリックリレーション.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1143340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 取引先とのリレーションを大切にしている。
+- READING :: とりひきさきとのりれーしょんをたいせつにしている。
+- UK :: Ми дорожимо стосунками з діловими партнерами.
+- FOCUS :: リレーション
+
+* Sense s-1143340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1acec00bbf52482abeb239091a6d4c2a5e8139d196373a3670a636cb5edc6c27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1143340-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rokon
+*** en-s-1143340-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vonatkozás
+** Ukrainian glosses
+
+* Sense s-1143340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 47c074abdb08dd5644873eb56030a8d8db3effed61d7d33640deca5d2d81da0e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1143340-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anförvant
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1143340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1143340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: リレーション

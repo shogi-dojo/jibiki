@@ -1,0 +1,159 @@
+#+TITLE: レキシコン
+#+JMDICT_ID: 1144780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レキシコン
+#+ROMAJI: rekishikon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1144780-001
+:PROPERTIES:
+:TEXT: レキシコン
+:NO_KANJI: false
+:END:
+
+* Sense s-1144780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 706ce2b21b212f8805184170b1c2f345578c435a2045754328466ad05e9dec7b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lexicon (of a person, branch of knowledge, etc.)
+- vocabulary
+** Ukrainian glosses
+*** uk-s-1144780-001-001
+:PROPERTIES:
+:END:
+- text :: лексикон; словниковий запас
+** Learner notes
+*** note-s-1144780-001-001
+:PROPERTIES:
+:END:
+- UK :: Сукупність слів людини чи галузі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1144780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもはたくさん本を読んでレキシコンを広げる。
+- READING :: こどもはたくさんほんをよんでれきしこんをひろげる。
+- UK :: Діти розширюють словниковий запас, багато читаючи.
+- FOCUS :: レキシコン
+
+* Sense s-1144780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8ac9d619b0304782481e8f66e6b2a0c0de876f97a1547aa59957cb6a4a9c976d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lexicon
+- dictionary (esp. of ancient Greek, Latin, Hebrew, etc.)
+** Ukrainian glosses
+*** uk-s-1144780-002-001
+:PROPERTIES:
+:END:
+- text :: словник (давніх мов)
+** Learner notes
+*** note-s-1144780-002-001
+:PROPERTIES:
+:END:
+- UK :: Словник грецької, латини, івриту тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1144780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8e0ee2aefc328a8635a59e007282f47ce9a14de2aa7163317116f66d8551a952
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1144780-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (altsprachliches)Wörterbuch
+*** en-s-1144780-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lexikon
+** Ukrainian glosses
+
+* Sense s-1144780-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 020f076f6c2dfacaba6ce9809f657866d16d542b77b7af5ab148e68b6ad1f09d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1144780-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wortschatz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1144780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1144780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レキシコン
+** Accent accent-rd-1144780-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1144780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: レキシコン
