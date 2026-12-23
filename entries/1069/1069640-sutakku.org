@@ -1,0 +1,299 @@
+#+TITLE: スタック
+#+JMDICT_ID: 1069640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スタック
+#+ROMAJI: sutakku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1069640-001
+:PROPERTIES:
+:TEXT: スタック
+:NO_KANJI: false
+:END:
+
+* Sense s-1069640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f654e0fc3dabc79e707ab035050e779e250be3e8b822235d58c330af72b4037
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stack
+** Ukrainian glosses
+*** uk-s-1069640-001-001
+:PROPERTIES:
+:END:
+- text :: стос; штабель
+** Learner notes
+*** note-s-1069640-001-001
+:PROPERTIES:
+:END:
+- UK :: Речі, складені одна на одну: スタックできる椅子 — стільці, які ставлять один на одний. Не плутати зі スタックする «застрягнути».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1069640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2838f6c63b68032c728d57ec1ba02d55bcec5604b2b2ec26532a9591218c7926
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- stack (data structure)
+** Ukrainian glosses
+*** uk-s-1069640-002-001
+:PROPERTIES:
+:END:
+- text :: стек (структура даних)
+** Learner notes
+*** note-s-1069640-002-001
+:PROPERTIES:
+:END:
+- UK :: Структура «останнім прийшов — першим пішов»; також стек викликів у програмі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1069640-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この関数はスタックにデータを積む。
+- READING :: このかんすうはすたっくにでーたをつむ。
+- UK :: Ця функція кладе дані в стек.
+- FOCUS :: スタック
+
+* Sense s-1069640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 02c6ff18784b081db39d33c92981534a71d279efa3be263721128dae8f40e72c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069640-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stapel
+*** en-s-1069640-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hoop
+** Ukrainian glosses
+
+* Sense s-1069640-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8bebd27eaac52fed1a66c548bc2930e1d67c7d6aab514903603f42708b7351ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069640-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} stack
+*** en-s-1069640-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stapelgeheugen
+** Ukrainian glosses
+
+* Sense s-1069640-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9838a5e9e37908d0e00e7103790ca9ef4525a7d662307852c8604c3bedc98ccb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069640-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stoß
+*** en-s-1069640-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stapel
+** Ukrainian glosses
+
+* Sense s-1069640-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: b43ab9fcf29d180dd5312cee7a062212ccdb34506ea2ad65a66551a587a7bd67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069640-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stack
+*** en-s-1069640-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stapelspeicher
+*** en-s-1069640-006-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kellerspeicher
+** Ukrainian glosses
+
+* Sense s-1069640-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 80760907379a8577988c7ffce8d1cc15d6e65f3969a62522a5607c8f11d5f9ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069640-007-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 108 köbláb
+*** en-s-1069640-007-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: asztag
+*** en-s-1069640-007-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boglya
+*** en-s-1069640-007-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: halmozás
+*** en-s-1069640-007-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kazal
+*** en-s-1069640-007-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kéménysor
+*** en-s-1069640-007-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kipufogócső-kémény
+*** en-s-1069640-007-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: magas magányos szikla
+*** en-s-1069640-007-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: máglya
+*** en-s-1069640-007-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: várakozás repülőtér légterében
+** Ukrainian glosses
+
+* Sense s-1069640-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: bfc2faa8af5042e984e9e4e4c2ac6f53774f2425b52c9f957e8390b73c945cdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1069640-008-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stacka
+** Ukrainian glosses
