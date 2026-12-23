@@ -1,0 +1,102 @@
+#+TITLE: ステップ関数
+#+JMDICT_ID: 1070600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ステップかんすう
+#+ROMAJI: suteppukansuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1070600-001
+:PROPERTIES:
+:TEXT: ステップ関数
+:END:
+** Reading rd-1070600-001
+:PROPERTIES:
+:TEXT: ステップかんすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1070600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9fca9021bff0dd6784c6e25e3586b9b84d51214308ea0b14036d7baa44a25658
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- step function
+** Ukrainian glosses
+*** uk-s-1070600-001-001
+:PROPERTIES:
+:END:
+- text :: ступінчаста функція; функція Хевісайда
+** Learner notes
+*** note-s-1070600-001-001
+:PROPERTIES:
+:END:
+- UK :: Функція, що стрибком змінює значення, напр. з 0 на 1; використовується і в нейромережах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1070600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: グラフにステップ関数を描いた。
+- READING :: ぐらふにすてっぷかんすうをかいた。
+- UK :: Я накреслив на графіку ступінчасту функцію.
+- FOCUS :: ステップ関数
+
+* Sense s-1070600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: faa04fcdf517cde8056fd0176c251b62eb7c82ee5d848f8d166acf0765068cb6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1070600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stufenfunktion
+*** en-s-1070600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sprungfunktion
+*** en-s-1070600-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Treppenfunktion
+*** en-s-1070600-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schrittfunktion
+** Ukrainian glosses

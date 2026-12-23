@@ -1,0 +1,137 @@
+#+TITLE: セマフォ
+#+JMDICT_ID: 1074650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: セマフォ
+#+ROMAJI: semafo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1074650-001
+:PROPERTIES:
+:TEXT: セマフォ
+:NO_KANJI: false
+:END:
+** Reading rd-1074650-002
+:PROPERTIES:
+:TEXT: セマフォア
+:NO_KANJI: false
+:END:
+
+* Sense s-1074650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d04e3d55c1e4760e0b899608e880fd69d6862415f138efdac2fe34cdccf48c7c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- semaphore
+** Ukrainian glosses
+*** uk-s-1074650-001-001
+:PROPERTIES:
+:END:
+- text :: семафор
+** Learner notes
+*** note-s-1074650-001-001
+:PROPERTIES:
+:END:
+- UK :: У програмуванні — механізм синхронізації потоків; також сигналізація прапорцями (手旗信号).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1074650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スレッドの同期にセマフォを使った。
+- READING :: すれっどのどうきにせまふぉをつかった。
+- UK :: Для синхронізації потоків я використав семафор.
+- FOCUS :: セマフォ
+
+* Sense s-1074650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7429d37bb5bddfa1a7a4a40299772d4bae7206631043eaa0d27aeb4b4f23705a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1074650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Semaphor
+** Ukrainian glosses
+
+* Sense s-1074650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 825c0ffaa742941f97e7baf878e2ced9e11011942f81779faf84a9bc25c51601
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1074650-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fényjeladó készülék
+*** en-s-1074650-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fényjelző
+** Ukrainian glosses
+
+* Sense s-1074650-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 568b7d9e568b40544fef9ea745162c2407697b8c3e2eae6cd9b02148f58b0d3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1074650-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: semafor
+*** en-s-1074650-004-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: semaforera
+*** en-s-1074650-004-003
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: semaforering
+** Ukrainian glosses
