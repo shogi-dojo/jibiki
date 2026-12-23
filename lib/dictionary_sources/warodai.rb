@@ -75,6 +75,23 @@ module DictionarySources
       results
     end
 
+    # Every card, parsed, in card ID order.
+    def each_card
+      return enum_for(__method__) unless block_given?
+
+      candidate_paths(nil).each { |path| yield parse_file(path) }
+    end
+
+    # One digest over every card file, to tell one Warodai revision from another.
+    def cards_sha256
+      digest = Digest::SHA256.new
+      candidate_paths(nil).each { |path| digest << "#{File.basename(path)}\0" << File.binread(path) << "\0" }
+      digest.hexdigest
+    end
+
+    # A form as it is looked up: ミルII is searched as ミル.
+    def self.searchable_form(value) = value.sub(/[IV]+\z/, '')
+
     def parse_file(path)
       content = File.binread(path).force_encoding(Encoding::UTF_8)
       raise ArgumentError, "invalid UTF-8 in #{path}" unless content.valid_encoding?
@@ -149,8 +166,6 @@ module DictionarySources
       value.split(separator).map(&:strip).reject(&:empty?)
     end
 
-    def searchable_form(value)
-      value.sub(/[IV]+\z/, '')
-    end
+    def searchable_form(value) = self.class.searchable_form(value)
   end
 end
