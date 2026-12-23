@@ -35,7 +35,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 33ca6e3226db5fdff8be266816078f6d2e3382f1b9e4da7937a662f348312e0a
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -59,15 +58,6 @@
 - LEVEL :: advanced
 - REGISTER :: neutral
 ** Examples
-*** ex-1229490-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: リーダーの求心力がチームを支えている。
-- READING :: りーだーのきゅうしんりょくがちーむをささえている。
-- UK :: Авторитет і об'єднавча сила лідера підтримують команду.
-- FOCUS :: 求心力
 *** ex-1229490-001-002
 :PROPERTIES:
 :LEVEL: neutral
@@ -77,20 +67,12 @@
 - READING :: ちきゅうがたいようのまわりをまわりつづけるのは、たいようとのあいだにはたらくきゅうしんりょくのおかげだ。
 - UK :: Земля не сходить з орбіти навколо Сонця завдяки доцентровій силі, що діє між ними.
 - FOCUS :: 求心力
-*** ex-1229490-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: 相次ぐ不祥事によって政権の求心力が低下すれば、重要法案の審議も思うように進まなくなる。
-- READING :: あいつぐふしょうじによってせいけんのきゅうしんりょくがていかすれば、じゅうようほうあんのしんぎもおもうようにすすまなくなる。
-- UK :: Якщо через низку скандалів об'єднавча сила уряду ослабне, розгляд важливих законопроєктів також не просуватиметься так, як планувалося.
-- FOCUS :: 求心力
 
 * Sense s-1229490-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 46af2e2b58ddada5002fb4e0ad17765fe0f199f08f0a9b53ff42a71d46550dfb
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -110,6 +92,34 @@
 - UK :: У суспільно-політичному чи управлінському вжитку позначає здатність лідера, ідеї або центру гуртувати людей навколо себе й утримувати єдність.
 - LEVEL :: advanced
 - REGISTER :: neutral
+** Examples
+*** ex-1229490-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: リーダーの求心力がチームを支えている。
+- READING :: りーだーのきゅうしんりょくがちーむをささえている。
+- UK :: Авторитет і об'єднавча сила лідера підтримують команду.
+- FOCUS :: 求心力
+*** ex-1229490-002-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 相次ぐ不祥事によって政権の求心力が低下すれば、重要法案の審議も思うように進まなくなる。
+- READING :: あいつぐふしょうじによってせいけんのきゅうしんりょくがていかすれば、じゅうようほうあんのしんぎもおもうようにすすまなくなる。
+- UK :: Якщо через низку скандалів об'єднавча сила уряду ослабне, розгляд важливих законопроєктів також не просуватиметься так, як планувалося.
+- FOCUS :: 求心力
+*** ex-1229490-002-003
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい社長には求心力がある。
+- READING :: あたらしいしゃちょうにはきゅうしんりょくがある。
+- UK :: Новий директор уміє гуртувати людей навколо себе.
+- FOCUS :: 求心力
 
 * Sense s-1229490-003
 :PROPERTIES:

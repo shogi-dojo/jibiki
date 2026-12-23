@@ -35,7 +35,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 493f1a18564f05ca1384497f62187ef987a0ca8b2e74d903fbf35ed855c59445
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -68,29 +67,12 @@
 - READING :: えきまでのみちすじをおしえてください。
 - UK :: Поясніть, будь ласка, шлях до станції.
 - FOCUS :: 道筋
-*** ex-1454170-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 問題を解決する道筋が見えてきました。
-- READING :: もんだいをかいけつするみちすじがみえてきました。
-- UK :: Почав вимальовуватися шлях до розв’язання проблеми.
-- FOCUS :: 道筋
-*** ex-1454170-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: 結論だけを伝えるのではなく、そこに至る道筋を順番に説明したことで、会議に参加した人たちも提案の理由を理解しやすくなった。
-- READING :: けつろんだけをつたえるのではなく、そこにいたるみちすじをじゅんばんにせつめいしたことで、かいぎにさんかしたひとたちもていあんのりゆうをりかいしやすくなった。
-- UK :: Коли замість самого висновку послідовно пояснили хід міркування, який до нього привів, учасникам наради стало легше зрозуміти підстави пропозиції.
-- FOCUS :: 道筋
 
 * Sense s-1454170-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 319eb52030fc0a5093664d8b507b984d23c2ebbdb9dc173be539dd7ec1f4b299
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -111,6 +93,34 @@
 - UK :: Переносно про послідовність подій або шлях до мети; 解決への道筋 — шлях до розв’язання.
 - LEVEL :: advanced
 - REGISTER :: neutral
+** Examples
+*** ex-1454170-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 問題を解決する道筋が見えてきました。
+- READING :: もんだいをかいけつするみちすじがみえてきました。
+- UK :: Почав вимальовуватися шлях до розв’язання проблеми.
+- FOCUS :: 道筋
+*** ex-1454170-002-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 結論だけを伝えるのではなく、そこに至る道筋を順番に説明したことで、会議に参加した人たちも提案の理由を理解しやすくなった。
+- READING :: けつろんだけをつたえるのではなく、そこにいたるみちすじをじゅんばんにせつめいしたことで、かいぎにさんかしたひとたちもていあんのりゆうをりかいしやすくなった。
+- UK :: Коли замість самого висновку послідовно пояснили хід міркування, який до нього привів, учасникам наради стало легше зрозуміти підстави пропозиції.
+- FOCUS :: 道筋
+*** ex-1454170-002-003
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 成功への道筋を考えます。
+- READING :: せいこうへのみちすじをかんがえます。
+- UK :: Я обмірковую шлях до успіху.
+- FOCUS :: 道筋
 
 * Sense s-1454170-003
 :PROPERTIES:

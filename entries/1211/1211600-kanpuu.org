@@ -35,7 +35,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 12f83655fa0377599c4a64fb215b574cf46c43f6a569aab98f6ce1cc247f8cd8
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -59,15 +58,6 @@
 - LEVEL :: advanced
 - REGISTER :: neutral
 ** Examples
-*** ex-1211600-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 相手チームを完封して勝った。
-- READING :: あいてちーむをかんぷうしてかった。
-- UK :: Ми перемогли, здолавши команду суперника всуху.
-- FOCUS :: 完封
 *** ex-1211600-001-002
 :PROPERTIES:
 :LEVEL: neutral
@@ -77,20 +67,12 @@
 - READING :: しゅびじんのかたいれんけいであいてのこうげきをかんぷうした。
 - UK :: Завдяки злагодженій грі захисту атаку суперників повністю заблокували.
 - FOCUS :: 完封
-*** ex-1211600-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: エース投手が九回まで一人で投げ抜き、見事な完封勝利を収めた。
-- READING :: えーすとうしゅがきゅうかいまでひとりでなげぬき、みごとなかんぷうしょうりをおさめた。
-- UK :: Провідний пітчер відпрацював сам усі дев'ять іннінгів і здобув блискучу «суху» перемогу.
-- FOCUS :: 完封
 
 * Sense s-1211600-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 3c6f1adb79fae35d76429e4339e6e0aa55667464c30113646d4d43762eceb302
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -113,6 +95,34 @@
 - UK :: Поширений спортивний (зокрема бейсбольний) термін, коли пітчер проводить увесь матч (完投) і не дозволяє команді-суперниці заробити жодного очка. Часто входить до складених слів 完封負け («поразка всуху») та 完封勝利 («перемога всуху»).
 - LEVEL :: advanced
 - REGISTER :: neutral
+** Examples
+*** ex-1211600-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 相手チームを完封して勝った。
+- READING :: あいてちーむをかんぷうしてかった。
+- UK :: Ми перемогли, здолавши команду суперника всуху.
+- FOCUS :: 完封
+*** ex-1211600-002-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: エース投手が九回まで一人で投げ抜き、見事な完封勝利を収めた。
+- READING :: えーすとうしゅがきゅうかいまでひとりでなげぬき、みごとなかんぷうしょうりをおさめた。
+- UK :: Провідний пітчер відпрацював сам усі дев'ять іннінгів і здобув блискучу «суху» перемогу.
+- FOCUS :: 完封
+*** ex-1211600-002-003
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新人の投手が強いチームを完封した。
+- READING :: しんじんのとうしゅがつよいちーむをかんぷうした。
+- UK :: Пітчер-новачок не дав сильній команді здобути жодного очка.
+- FOCUS :: 完封した
 
 * Sense s-1211600-003
 :PROPERTIES:

@@ -47,7 +47,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: bd3b404f709c6d95fee49b4fffea275f0216ef5d9634898142207979fc11e4b8
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -76,40 +75,6 @@
   3. Числове значення, величина (значення 3, математика та програмування: Xの値を求める — знайти значення X, 戻り値 — повернене значення функції).
 - LEVEL :: beginner
 - REGISTER :: neutral
-** Examples
-*** ex-1581630-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 数学のテストでエックスの値を正しく計算しました。
-- READING :: すうがくのてすとでえっくすのあたいをただしくけいさんしました。
-- ROMAJI :: Suugaku no test de ekkusu no atai o tadashiku keisan shimashita.
-- UK :: На тесті з математики я правильно обчислив значення x.
-- EN :: I correctly calculated the value of x on the math test.
-- FOCUS :: エックスの値を
-*** ex-1581630-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 困難な状況でも諦めずに仲間を支え続けた彼の誠実な行動は、誰にとっても深く尊敬するに値する素晴らしいものです。
-- READING :: こんなんなじょうきょうでもあきらめずになかまをささえつづけたかれのせいじつなこうどうは、だれにとってもふかくそんけいするにあたいするすばらしいものです。
-- ROMAJI :: Konnan na joukyou demo akiramezu ni nakama o sasaetsuzuketa kare no seijitsu na koudou wa, dare ni totte mo fukaku sonkei suru ni atai suru subarashii mono desu.
-- UK :: Його вчинок — не здаватися у скрутні часи й підтримувати товаришів — заслуговує на щиру повагу від кожного.
-- EN :: His honest action of supporting teammates without giving up even in difficult situations is truly worthy of deep respect.
-- FOCUS :: 尊敬するに値する
-*** ex-1581630-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: formal
-:END:
-- JA :: センサーから送られてくる膨大な計測データから異常な値を瞬時に検出するアルゴリズムを開発したことで、生産ラインにおける製品の品質管理が劇的に向上しました。
-- READING :: せんさーからおくられてくるぼうだいなけいそくでーたからいじょうなあたいをしゅんじにけんしゅつするあるごりずむをかいはつしたことで、せいさんらいんにおけるせいひんのひんしつかんりがげきてきにこうじょうしました。
-- ROMAJI :: Sensor kara okurarete kuru boudai na keisoku data kara ijou na atai o shunji ni kenshutsu suru algorithm o kaihatsu shita koto de, seisan line ni okeru seihin no hinshitsu kanri ga gekiteki ni koujou shimashita.
-- UK :: Завдяки створенню алгоритму для миттєвого виявлення аномальних значень у великому масиві даних із датчиків якість продукції на виробничій лінії значно покращилася.
-- EN :: Developing an algorithm that instantly detects abnormal values from huge streams of sensor measurement data dramatically improved product quality control on the production line.
-- FOCUS :: 異常な値を瞬時に
 
 * Sense s-1581630-002
 :PROPERTIES:
@@ -133,11 +98,24 @@
 :END:
 - text :: цінність, гідність, заслуга
 - qualifier :: особливо 値, у виразі 〜に値する
+** Examples
+*** ex-1581630-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 困難な状況でも諦めずに仲間を支え続けた彼の誠実な行動は、誰にとっても深く尊敬するに値する素晴らしいものです。
+- READING :: こんなんなじょうきょうでもあきらめずになかまをささえつづけたかれのせいじつなこうどうは、だれにとってもふかくそんけいするにあたいするすばらしいものです。
+- ROMAJI :: Konnan na joukyou demo akiramezu ni nakama o sasaetsuzuketa kare no seijitsu na koudou wa, dare ni totte mo fukaku sonkei suru ni atai suru subarashii mono desu.
+- UK :: Його вчинок — не здаватися у скрутні часи й підтримувати товаришів — заслуговує на щиру повагу від кожного.
+- EN :: His honest action of supporting teammates without giving up even in difficult situations is truly worthy of deep respect.
+- FOCUS :: 尊敬するに値する
 
 * Sense s-1581630-003
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 3
 :SOURCE_FINGERPRINT: c9f1ce27f87cc0feaf82fcdc85786e8211ad92d7c68b7c6bee80fc54ac8421e8
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -155,6 +133,45 @@
 :END:
 - text :: значення, величина
 - qualifier :: мат., комп., особливо 値
+** Learner notes
+*** note-s-1581630-003-001
+:PROPERTIES:
+:END:
+- UK :: У математиці та програмуванні 値 (читається あたい або ち) — це значення змінної чи величини: エックスの値, 値を入れる.
+- LEVEL :: beginner
+- REGISTER :: neutral
+** Examples
+*** ex-1581630-003-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 数学のテストでエックスの値を正しく計算しました。
+- READING :: すうがくのてすとでえっくすのあたいをただしくけいさんしました。
+- ROMAJI :: Suugaku no test de ekkusu no atai o tadashiku keisan shimashita.
+- UK :: На тесті з математики я правильно обчислив значення x.
+- EN :: I correctly calculated the value of x on the math test.
+- FOCUS :: エックスの値を
+*** ex-1581630-003-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: formal
+:END:
+- JA :: センサーから送られてくる膨大な計測データから異常な値を瞬時に検出するアルゴリズムを開発したことで、生産ラインにおける製品の品質管理が劇的に向上しました。
+- READING :: せんさーからおくられてくるぼうだいなけいそくでーたからいじょうなあたいをしゅんじにけんしゅつするあるごりずむをかいはつしたことで、せいさんらいんにおけるせいひんのひんしつかんりがげきてきにこうじょうしました。
+- ROMAJI :: Sensor kara okurarete kuru boudai na keisoku data kara ijou na atai o shunji ni kenshutsu suru algorithm o kaihatsu shita koto de, seisan line ni okeru seihin no hinshitsu kanri ga gekiteki ni koujou shimashita.
+- UK :: Завдяки створенню алгоритму для миттєвого виявлення аномальних значень у великому масиві даних із датчиків якість продукції на виробничій лінії значно покращилася.
+- EN :: Developing an algorithm that instantly detects abnormal values from huge streams of sensor measurement data dramatically improved product quality control on the production line.
+- FOCUS :: 異常な値を瞬時に
+*** ex-1581630-003-003
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 式にエックスの値を入れて計算した。
+- READING :: しきにえっくすのあたいをいれてけいさんした。
+- UK :: Я підставив у формулу значення ікса й обчислив.
+- FOCUS :: 値
 
 * Sense s-1581630-004
 :PROPERTIES:
