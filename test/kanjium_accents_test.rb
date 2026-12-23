@@ -106,6 +106,25 @@ class KanjiumAccentsTest < Minitest::Test
     assert_equal :ambiguous, index.match(K.parse_line("はし\t\t1")).status
   end
 
+  def test_a_kana_row_still_backs_entries_written_in_kana_and_spelled_like_it
+    index = index_of('nano' => entry(id: 1, written: [], readings: [['ナノ', nil]]),
+                     'nanoo' => entry(id: 2, written: [], readings: [['なの', nil]]),
+                     'field' => entry(id: 3, written: %w[菜野], readings: [['ナノ', nil]]),
+                     'dollar' => entry(id: 4, written: %w[弗], readings: [['ナノ', nil]], usually_kana: true))
+    line = K.parse_line("ナノ\t\t1")
+    assert_equal :ambiguous, index.match(line).status
+    assert_equal %w[nano dollar], index.spelled(line).map(&:key)
+    assert_empty index.spelled(K.parse_line("菜野\tなの\t1"))
+  end
+
+  def test_a_no_kanji_respelling_takes_the_accents_of_its_twin
+    readings = K.read_forms(entry(written: %w[変], readings: [['へん', nil], ['ヘン', :no_kanji], ['べつ', :no_kanji]])).readings
+    hen, katakana, other = readings
+    drops = { hen => [1], katakana => [0], other => [2] }
+    assert_equal({ hen => [1], katakana => [1], other => [2] }, K.share_spellings(readings, { hen => [1] }, drops))
+    assert_equal drops, K.share_spellings(readings, {}, drops)
+  end
+
   # --- render / merge -----------------------------------------------------
 
   def test_renders_the_section_eleven_block
@@ -172,6 +191,17 @@ class KanjiumAccentsTest < Minitest::Test
     assert_equal plain, merge(merge(plain, 0 => [0]).text, {}).text
   end
 
+  def test_a_retained_drop_keeps_a_block_but_never_adds_one
+    plain = entry(written: [], readings: [['ナノ', nil]])
+    once = merge(plain, 0 => [1]).text
+    reading = K.read_forms(plain).readings.first
+    keep = ->(text, drops, retained) { K.merge(text, { reading => drops }, verified_at: DAY, retained: { reading => retained }).text }
+    assert_equal once, keep.(once, [], [1])
+    assert_equal plain, keep.(plain, [], [1])
+    assert_equal plain, keep.(once, [], [0])
+    refute_includes keep.(once, [0], [1]), ':DROP_AFTER: 1'
+  end
+
   def test_hand_authored_accents_are_kept_and_not_duplicated
     text = entry(written: %w[日本語], readings: [['にほんご', nil], ['にっぽんご', nil]], media: true)
     hand = merge(text, 0 => [0]).text.sub("- reading :: にほんご\n", "- reading :: にほんご\n- explanation-uk :: Хейбан.\n")
@@ -211,7 +241,7 @@ class KanjiumAccentsTest < Minitest::Test
 
   # readings: [[text, restriction]] where restriction is nil (`- *`), an
   # array of written forms, or :no_kanji.
-  def entry(written:, readings:, id: 1, media: false)
+  def entry(written:, readings:, id: 1, media: false, usually_kana: false)
     ent = 1_000_000 + id
     out = +"#+TITLE: x\n#+JMDICT_ID: #{ent}\n\n* Forms\n"
     written.each_with_index do |text, i|
@@ -225,7 +255,7 @@ class KanjiumAccentsTest < Minitest::Test
       out << "*** Applies to written forms\n"
       (restriction || ['*']).each { |form| out << "- #{form}\n" }
     end
-    out << "\n* Sense s-#{ent}-001\n** Ukrainian glosses\n- uk-text :: x\n"
+    out << "\n* Sense s-#{ent}-001\n#{"** JMdict metadata\n*** Miscellaneous and register\n- uk\n" if usually_kana}** Ukrainian glosses\n- uk-text :: x\n"
     out << "\n* Media\n** Audio audio-rd-#{ent}-001-001\n" if media
     out
   end

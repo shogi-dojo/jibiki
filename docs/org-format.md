@@ -623,7 +623,10 @@ provisional record must be checked against an accent source before promotion.
 these records from Kanjium at commit `8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6`.
 A row joins an entry reading on written form plus reading; a kana-only row
 joins on the reading alone, and is skipped when homophones leave more than one
-kana entry. A drop list such as `2,0` becomes one record per distinct drop,
+kana entry. An accent imported before such a homophone was added stays when the
+reading is spelled exactly like the row and the entry is normally written in
+kana. A `NO_KANJI` respelling (ヘン beside へん in 変) takes the accents of the
+reading it respells. A drop list such as `2,0` becomes one record per distinct drop,
 numbered `-001`, `-002`, … in source order; part-of-speech prefixes such as
 `(名)` are dropped because the schema has no field for them. The importer owns
 only Kanjium blocks still `STATUS: imported` whose sole item is `- reading ::`;

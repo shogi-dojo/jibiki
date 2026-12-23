@@ -12,7 +12,8 @@
 #   curl -sSfL -o sources/kanjium/accents.txt <KanjiumAccents::RAW_URL>
 #
 # Re-running is safe: unchanged blocks are left as they are, stale imported
-# blocks are removed, and hand-authored accents are never touched.
+# blocks are removed, and hand-authored accents are never touched. A word that
+# is normally written in kana keeps its accent when a homophone entry arrives.
 
 require 'date'
 require 'digest'
@@ -57,7 +58,9 @@ forms.each { |path, entry_forms| index.add(path, entry_forms) }
 
 counts = %i[rows malformed pos_tagged matched unmatched ambiguous multi_entry].to_h { |key| [key, 0] }
 # path => { Reading => [drops] }, in accents.txt order.
-drops = Hash.new { |hash, path| hash[path] = Hash.new { |inner, reading| inner[reading] = [] } }
+drops, pair_drops, retained = Array.new(3) do
+  Hash.new { |hash, path| hash[path] = Hash.new { |inner, reading| inner[reading] = [] } }
+end
 
 File.foreach(accents, encoding: 'UTF-8') do |raw|
   counts[:rows] += 1
@@ -69,12 +72,14 @@ File.foreach(accents, encoding: 'UTF-8') do |raw|
   counts[:pos_tagged] += 1 if line.pos_tagged
   match = index.match(line)
   counts[match.status] += 1
+  index.spelled(line).each { |target| retained[target.key][target.reading].concat(line.drops) }
   next unless match.status == :matched
 
   counts[:multi_entry] += 1 if match.targets.map(&:key).uniq.length > 1
   match.targets.each do |target|
-    list = drops[target.key][target.reading]
-    line.drops.each { |drop| list << drop unless list.include?(drop) }
+    lists = [drops]
+    lists << pair_drops unless line.kana_only?
+    lists.each { |list| list[target.key][target.reading] |= line.drops }
   end
 end
 
@@ -83,8 +88,10 @@ totals = %i[blocks kept invalid entries].to_h { |key| [key, 0] }
 paths.each do |path|
   text = texts.fetch(path)
   # Keep entry reading order so accent IDs follow rd- order.
-  by_reading = forms.fetch(path).readings.to_h { |reading| [reading, drops.dig(path, reading) || []] }
-  result = KanjiumAccents.merge(text, by_reading, verified_at: options[:date])
+  readings = forms.fetch(path).readings
+  by_reading = readings.to_h { |reading| [reading, drops.dig(path, reading) || []] }
+  by_reading = KanjiumAccents.share_spellings(readings, pair_drops.fetch(path, {}), by_reading)
+  result = KanjiumAccents.merge(text, by_reading, verified_at: options[:date], retained: retained.fetch(path, {}))
   totals[:blocks] += result.written
   totals[:kept] += result.kept
   totals[:invalid] += result.invalid
