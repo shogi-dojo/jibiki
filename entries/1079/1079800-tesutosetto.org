@@ -1,0 +1,72 @@
+#+TITLE: テストセット
+#+JMDICT_ID: 1079800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: テストセット
+#+ROMAJI: tesutosetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1079800-001
+:PROPERTIES:
+:TEXT: テストセット
+:NO_KANJI: false
+:END:
+
+* Sense s-1079800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1e0d06ea00feacb60509327e5455d7bbac40db0f0f7283b17f513b1aa6dfba1d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- test-set
+** Ukrainian glosses
+*** uk-s-1079800-001-001
+:PROPERTIES:
+:END:
+- text :: тестовий набір (даних)
+** Learner notes
+*** note-s-1079800-001-001
+:PROPERTIES:
+:END:
+- UK :: У машинному навчанні — дані, на яких перевіряють модель після навчання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1079800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: モデルの精度をテストセットで確かめた。
+- READING :: もでるのせいどをてすとせっとでたしかめた。
+- UK :: Точність моделі ми перевірили на тестовому наборі.
+- FOCUS :: テストセット
+
+* Sense s-1079800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f93d69b18bef2a5805f6e70aaacd89814c6cad5bfc6689d751a9b0cc365d57e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1079800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Testset
+** Ukrainian glosses
