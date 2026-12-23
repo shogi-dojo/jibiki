@@ -1,0 +1,479 @@
+#+TITLE: ポインタ
+#+JMDICT_ID: 1124830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポインタ
+#+ROMAJI: pointa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1124830-001
+:PROPERTIES:
+:TEXT: ポインタ
+:NO_KANJI: false
+:END:
+** Reading rd-1124830-002
+:PROPERTIES:
+:TEXT: ポインター
+:NO_KANJI: false
+:END:
+
+* Sense s-1124830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19fcdfeb36402dd11b86451b69461ee9a5ceec6786a5aadeb0c431c620850b03
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- esp. ポインター
+** English glosses
+- pointer (dog breed)
+- English pointer
+** Ukrainian glosses
+*** uk-s-1124830-001-001
+:PROPERTIES:
+:END:
+- text :: пойнтер (порода собак)
+** Learner notes
+*** note-s-1124830-001-001
+:PROPERTIES:
+:END:
+- UK :: Мисливський собака, що завмирає, вказуючи на дичину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1124830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 61733e627578d40851c56fe50c1fef841e710f22a8a9096880b995994fc7f3b2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pointer (rod)
+- pointing stick
+** Ukrainian glosses
+*** uk-s-1124830-002-001
+:PROPERTIES:
+:END:
+- text :: указка
+** Learner notes
+*** note-s-1124830-002-001
+:PROPERTIES:
+:END:
+- UK :: Паличка, якою показують на дошці чи карті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1124830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e153ea6f0074c889c7c6fba09aa77f60fab2a4a899954d7b3bdae8a8dd0f84fd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+*** Sense information
+- esp. ポインタ
+** English glosses
+- (mouse) pointer
+- mouse cursor
+** Ukrainian glosses
+*** uk-s-1124830-003-001
+:PROPERTIES:
+:END:
+- text :: вказівник миші; курсор
+** Learner notes
+*** note-s-1124830-003-001
+:PROPERTIES:
+:END:
+- UK :: Стрілка на екрані, яку рухають мишею.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1124830-003-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 画面のポインタをボタンの上に動かした。
+- READING :: がめんのぽいんたをぼたんのうえにうごかした。
+- UK :: Я навів вказівник миші на кнопку.
+- FOCUS :: ポインタ
+
+* Sense s-1124830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b03d8637e18f2341789e8b0913ac6a1d64c7b7e3520b0db3eb07e106f2372a2e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+*** Sense information
+- esp. ポインタ
+** English glosses
+- pointer (programming)
+** Ukrainian glosses
+*** uk-s-1124830-004-001
+:PROPERTIES:
+:END:
+- text :: вказівник (у програмуванні)
+** Learner notes
+*** note-s-1124830-004-001
+:PROPERTIES:
+:END:
+- UK :: Змінна, що зберігає адресу в пам'яті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1124830-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bd68a583ad6fd3b04406bd48f557905866bfd3d22cdb10cf42101e902300da97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {jachtt.} pointer
+*** en-s-1124830-005-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: staande hond
+** Ukrainian glosses
+
+* Sense s-1124830-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: a3543eb0869e471fcb48a6587a3da75cb3d00419f02a0caa24a01638ee1cd973
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-006-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} pointer
+** Ukrainian glosses
+
+* Sense s-1124830-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 899a0a8624912e08af7f6b571b47ed86e0c32e456160f60e489d0a8e56234750
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-007-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aanwijsstok
+** Ukrainian glosses
+
+* Sense s-1124830-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: 1d30103e17579a5a9d305c524dd117aa474d4a76a34930f697d19cfbe582bf35
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-008-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Poynter
+** Ukrainian glosses
+
+* Sense s-1124830-009
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 9
+:SOURCE_FINGERPRINT: 5d811e34432f44a2b8d4a826f44e02371eb1ee1d557b8e8931b0b3b03990018a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-009-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeiger
+*** en-s-1124830-009-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pointer (z.B. MauszeigerLaserpointer)
+*** en-s-1124830-009-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pointer (gescheckter Vorsteh- od. Hühnerhund)
+*** en-s-1124830-009-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeiger
+*** en-s-1124830-009-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pointer (z.B. MauszeigerLaserpointer)
+** Ukrainian glosses
+
+* Sense s-1124830-010
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 10
+:SOURCE_FINGERPRINT: 1bdf6409db943aed2cb52f8c16dbb25254d43772f1918d2281972154f12c3187
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-010-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: előfogatba fogott ökör
+*** en-s-1124830-010-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fugázó
+*** en-s-1124830-010-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hézagoló szerszám
+*** en-s-1124830-010-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: index
+*** en-s-1124830-010-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: irányzó személy
+*** en-s-1124830-010-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: irányzó
+*** en-s-1124830-010-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kihézagolás
+*** en-s-1124830-010-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mérlegnyelv
+*** en-s-1124830-010-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mutatópálca
+*** en-s-1124830-010-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pontozó
+*** en-s-1124830-010-011
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rövidszőrű angol vizsla
+*** en-s-1124830-010-012
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: simaszőrű angol vizsla
+*** en-s-1124830-010-013
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szoborfaragó
+*** en-s-1124830-010-014
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vadászvizsla
+*** en-s-1124830-010-015
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: váltókar
+*** en-s-1124830-010-016
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vésőtű
+*** en-s-1124830-010-017
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vizsla
+** Ukrainian glosses
+
+* Sense s-1124830-011
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 11
+:SOURCE_FINGERPRINT: ba5072cbfae29d5480a9a2a8c77236bdac98bef0324e8ee61460730bdfec7f57
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-011-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) pointer) пойнтер
+** Ukrainian glosses
+
+* Sense s-1124830-012
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 12
+:SOURCE_FINGERPRINT: fed91a70cdacfde4842c32dbe740727c7ca5878fa85e64b619be64085c5158ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-012-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pointer (raza de perro)
+** Ukrainian glosses
+
+* Sense s-1124830-013
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 13
+:SOURCE_FINGERPRINT: bf3a00fffd3ed46439ab353d083f31cfe99d2f6ffc3625894fab90ac5dee969a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1124830-013-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pekpinne
+*** en-s-1124830-013-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pointer
+** Ukrainian glosses
