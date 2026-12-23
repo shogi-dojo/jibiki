@@ -36,6 +36,15 @@ class JmdictCacheTest < Minitest::Test
     end
   end
 
+  def test_a_cache_from_before_a_romaji_change_is_out_of_date
+    build do |db, _|
+      db.execute("UPDATE meta SET value = '2' WHERE key = 'format'")
+      refute JmdictCache.current?(db)
+      db.execute("UPDATE meta SET value = '2-000000000000' WHERE key = 'format'")
+      refute JmdictCache.current?(db)
+    end
+  end
+
   def test_a_failed_build_keeps_the_old_cache
     Dir.mktmpdir do |dir|
       path = File.join(dir, 'cache.sqlite')

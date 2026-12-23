@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require 'digest'
 require 'fileutils'
 require 'json'
 require 'sqlite3'
@@ -12,12 +13,23 @@ require_relative 'entry_validator'
 # written is the first spelling, reading the first one that gives plain romaji
 # (シーエム rather than シー・エム).
 module JmdictCache
-  # Bump when the contents change, so an older cache is refused. 2: Latin-letter
+  # Bump when the contents change for any reason but romaji, so an older cache is refused. 2: Latin-letter
   # words, readings with ・ or 、 and JMdict's proper names (ids from 5,000,000).
   FORMAT = '2'
   PLAIN_ROMAJI = /\A[a-z0-9_-]+\z/
+  MORAE = ('ぁ'..'ゖ').to_a + ('ァ'..'ヺ').to_a
+  MODIFIERS = %w[ぁ ぃ ぅ ぇ ぉ っ ゃ ゅ ょ ァ ィ ゥ ェ ォ ッ ャ ュ ョ ー ・ 、].push('').freeze
 
   module_function
+
+  # FORMAT and a digest of how each mora is romanised: readings are chosen by
+  # their romaji, so a cache built before a romaji change lacks words.
+  def format_key
+    @format_key ||= begin
+      romaji = MORAE.product(MODIFIERS).map { |pair| EntryValidator.to_romaji(pair.join) }
+      "#{FORMAT}-#{Digest::SHA256.hexdigest(romaji.join(' '))[0, 12]}"
+    end
+  end
 
   # Builds the cache at path (replacing it only when complete) and returns the
   # number of entries. Parsing takes nearly all the time, so it is split over
@@ -52,7 +64,7 @@ module JmdictCache
         end
       end
       insert.each_value(&:close)
-      db.execute('INSERT INTO meta VALUES (?, ?), (?, ?)', ['sha256', sha256, 'format', FORMAT])
+      db.execute('INSERT INTO meta VALUES (?, ?), (?, ?)', ['sha256', sha256, 'format', format_key])
     end
     db.execute_batch(<<~SQL)
       CREATE INDEX idx_keb_reb ON keb_reb (written, reading);
@@ -84,7 +96,7 @@ module JmdictCache
     parts
   end
 
-  def current?(db) = db.get_first_value("SELECT value FROM meta WHERE key = 'format'") == FORMAT
+  def current?(db) = db.get_first_value("SELECT value FROM meta WHERE key = 'format'") == format_key
 
   # What the tables need of one entry, or nil when no reading gives plain romaji.
   def row_for(entry)

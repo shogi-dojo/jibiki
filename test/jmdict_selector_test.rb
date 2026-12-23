@@ -260,7 +260,7 @@ class JmdictSelectorTest < Minitest::Test
 
     jmdict_db = SQLite3::Database.new(File.join(dir, 'jmdict.sqlite'))
     jmdict_db.execute('CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT)')
-    jmdict_db.execute("INSERT INTO meta VALUES ('sha256', 'sha-of-archive'), ('format', '#{JmdictCache::FORMAT}')")
+    jmdict_db.execute("INSERT INTO meta VALUES ('sha256', 'sha-of-archive'), ('format', '#{JmdictCache.format_key}')")
     jmdict_db.execute('CREATE TABLE entries (id INTEGER PRIMARY KEY, written TEXT, reading TEXT, romaji TEXT, entry_json TEXT)')
     warodai_db = SQLite3::Database.new(File.join(dir, 'warodai.sqlite'))
     warodai_db.execute('CREATE TABLE cards (card_id TEXT PRIMARY KEY, polivanov TEXT, kana_raw TEXT, written_raw TEXT, body TEXT)')
