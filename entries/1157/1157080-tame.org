@@ -49,7 +49,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: a9c1cdefeb1445abe26b28cee36cfd9f490d5338166e133e43e71bc16480c8cf
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -88,42 +87,12 @@
 - UK :: Використовується для позначення мети («для», «заради») або причини («через», «тому що»). З іменниками вживається через частку の (наприклад, 家族のため — заради сім'ї).
 - LEVEL :: beginner
 - REGISTER :: neutral
-** Examples
-*** ex-1157080-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 健康のために、毎日歩いている。
-- READING :: けんこうのために、まいにちあるいている。
-- UK :: Заради здоров'я я щодня ходжу пішки.
-- EN :: I walk every day for the sake of my health.
-- FOCUS :: ため
-*** ex-1157080-001-002
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 雨が降ったため、試合は中止になった。
-- READING :: あめがふったため、しあいはちゅうしになった。
-- UK :: Через те, що пішов дощ, матч було скасовано.
-- EN :: Because it rained, the match was canceled.
-- FOCUS :: ため
-*** ex-1157080-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: 彼は家族を養うために、一生懸命働いている。
-- READING :: かれはかぞくをやしなうために、いっしょうけんめいはたらいている。
-- UK :: Він наполегливо працює, щоб забезпечити свою сім'ю.
-- EN :: He works hard in order to provide for his family.
-- FOCUS :: ため
 
 * Sense s-1157080-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 3f3b1765d6915dac9a1dcd85de13409a269ea4827433938af81625b7bb4a3c4c
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -161,6 +130,43 @@
 :REVIEWED_AT:
 :END:
 - text :: ціль
+** Learner notes
+*** note-s-1157080-002-001
+:PROPERTIES:
+:END:
+- UK :: Мета дії: іменник + のために (健康のために — заради здоров’я) або дієслово у словниковій формі + ために (家族を養うために — щоб утримувати родину). Зазвичай пишеться каною: ため.
+- LEVEL :: beginner
+- REGISTER :: neutral
+** Examples
+*** ex-1157080-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 健康のために、毎日歩いている。
+- READING :: けんこうのために、まいにちあるいている。
+- UK :: Заради здоров'я я щодня ходжу пішки.
+- EN :: I walk every day for the sake of my health.
+- FOCUS :: ため
+*** ex-1157080-002-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 彼は家族を養うために、一生懸命働いている。
+- READING :: かれはかぞくをやしなうために、いっしょうけんめいはたらいている。
+- UK :: Він наполегливо працює, щоб забезпечити свою сім'ю.
+- EN :: He works hard in order to provide for his family.
+- FOCUS :: ため
+*** ex-1157080-002-003
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 将来のために貯金している。
+- READING :: しょうらいのためにちょきんしている。
+- UK :: Я відкладаю гроші на майбутнє.
+- FOCUS :: ために
 
 * Sense s-1157080-003
 :PROPERTIES:
@@ -194,6 +200,17 @@
 :REVIEWED_AT:
 :END:
 - text :: результат
+** Examples
+*** ex-1157080-003-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨が降ったため、試合は中止になった。
+- READING :: あめがふったため、しあいはちゅうしになった。
+- UK :: Через те, що пішов дощ, матч було скасовано.
+- EN :: Because it rained, the match was canceled.
+- FOCUS :: ため
 
 * Sense s-1157080-004
 :PROPERTIES:

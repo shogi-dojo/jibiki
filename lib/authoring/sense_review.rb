@@ -20,6 +20,9 @@ module Authoring
     RULES
     ANSWER = /\A@(\d+)\s+E(\d+)\s*=\s*S?(\d+(?:\s*,\s*S?\d+)*)\s*\z/
 
+    # A reply without a single answer, such as a usage-limit notice.
+    class NoAnswers < StandardError; end
+
     module_function
 
     # A word to review: a selection row (what Prompt.word_block reads) and its
@@ -62,6 +65,13 @@ module Authoring
       text.each_line.filter_map { |line| ANSWER.match(line.strip) }.to_h do |m|
         [[m[1], m[2].to_i - 1], m[3].scan(/\d+/).map(&:to_i)]
       end
+    end
+
+    # The text itself if it answers anything, so that only answers are saved.
+    def check(text)
+      raise NoAnswers, "the model gave no answers: #{text.strip[0, 200]}" if parse(text).empty?
+
+      text
     end
 
     # One flag per sentence that does not show its sense, or that the reply left

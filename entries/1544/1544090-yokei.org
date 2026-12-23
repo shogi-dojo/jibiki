@@ -37,7 +37,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 0368dd59706cfc9f73cfe54a6bcad7a8d7697bdf20fb5420d17d146e70337a29
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -68,16 +67,6 @@
 - LEVEL :: intermediate
 - REGISTER :: neutral
 ** Examples
-*** ex-1544090-001-001
-:PROPERTIES:
-:LEVEL: beginner
-:REGISTER: neutral
-:END:
-- JA :: 余計な荷物は置いていこう。
-- READING :: よけいなにもつはおいていこう。
-- UK :: Залишмо зайвий багаж.
-- EN :: Let's leave the unnecessary luggage behind.
-- FOCUS :: 余計
 *** ex-1544090-001-002
 :PROPERTIES:
 :LEVEL: neutral
@@ -88,21 +77,12 @@
 - UK :: Через помилку в маршруті ми витратили зайву годину.
 - EN :: Taking the wrong route cost us an extra hour.
 - FOCUS :: 余計
-*** ex-1544090-001-003
-:PROPERTIES:
-:LEVEL: intermediate
-:REGISTER: neutral
-:END:
-- JA :: 必要以上に材料を買うと余計な費用がかかるため、数量を計算した。
-- READING :: ひつよういじょうにざいりょうをかうとよけいなひようがかかるため、すうりょうをけいさんした。
-- UK :: Закупівля надлишкових матеріалів спричиняє зайві витрати, тож я розрахував кількість.
-- EN :: I calculated the quantities because buying excess material incurs unnecessary costs.
-- FOCUS :: 余計
 
 * Sense s-1544090-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 173f197e828c3a0ee98a76395b5e71e3b96d34fabbd71b6d185d16950bee749b
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -129,6 +109,36 @@
 - UK :: 余計なお世話 — непрохана опіка, 余計なことを言う — сказати зайве. Часто різкий відтінок втручання; фраза 余計なお世話だ може образити співрозмовника.
 - LEVEL :: intermediate
 - REGISTER :: neutral
+** Examples
+*** ex-1544090-002-001
+:PROPERTIES:
+:LEVEL: beginner
+:REGISTER: neutral
+:END:
+- JA :: 余計な荷物は置いていこう。
+- READING :: よけいなにもつはおいていこう。
+- UK :: Залишмо зайвий багаж.
+- EN :: Let's leave the unnecessary luggage behind.
+- FOCUS :: 余計
+*** ex-1544090-002-002
+:PROPERTIES:
+:LEVEL: intermediate
+:REGISTER: neutral
+:END:
+- JA :: 必要以上に材料を買うと余計な費用がかかるため、数量を計算した。
+- READING :: ひつよういじょうにざいりょうをかうとよけいなひようがかかるため、すうりょうをけいさんした。
+- UK :: Закупівля надлишкових матеріалів спричиняє зайві витрати, тож я розрахував кількість.
+- EN :: I calculated the quantities because buying excess material incurs unnecessary costs.
+- FOCUS :: 余計
+*** ex-1544090-002-003
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 余計なことを言って、友人を怒らせた。
+- READING :: よけいなことをいって、ゆうじんをおこらせた。
+- UK :: Я бовкнув зайве й розсердив друга.
+- FOCUS :: 余計な
 
 * Sense s-1544090-003
 :PROPERTIES:
