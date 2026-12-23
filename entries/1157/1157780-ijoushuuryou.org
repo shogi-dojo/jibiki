@@ -1,0 +1,132 @@
+#+TITLE: 異常終了
+#+JMDICT_ID: 1157780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いじょうしゅうりょう
+#+ROMAJI: ijoushuuryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1157780-001
+:PROPERTIES:
+:TEXT: 異常終了
+:END:
+** Reading rd-1157780-001
+:PROPERTIES:
+:TEXT: いじょうしゅうりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1157780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 613872335af23466732ce5718ff43d6d48507fb53dbc8b8fc44ea2e940e84a5b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- abnormal termination (e.g. of a program)
+- ABnormal END
+- ABEND
+** Ukrainian glosses
+*** uk-s-1157780-001-001
+:PROPERTIES:
+:END:
+- text :: аварійне завершення (програми)
+** Learner notes
+*** note-s-1157780-001-001
+:PROPERTIES:
+:END:
+- UK :: Неочікуване припинення роботи програми через помилку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1157780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: プログラムが異常終了して、データが消えた。
+- READING :: ぷろぐらむがいじょうしゅうりょうして、でーたがきえた。
+- UK :: Програма аварійно завершилася, і дані зникли.
+- FOCUS :: 異常終了して
+
+* Sense s-1157780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5dce5083af82722671721e0bd71d25eccf51287bf0e78a624c6b6203ff3ac7ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157780-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {comp.} abnormaal einde
+*** en-s-1157780-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: abend
+** Ukrainian glosses
+
+* Sense s-1157780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e8ef5f4fe04c8a8068d217767be27ddd42fa4abcc27d0367edf05e6292e296df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157780-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unerwartete Beendigung (eines Programms)
+** Ukrainian glosses
+
+* Sense s-1157780-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6a3ded6076400c2d93c7448e4a524602e2720edff0045ae84a5cae8905284f00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157780-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ABEND (ABnormal END)
+*** en-s-1157780-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: terminación anormal (ej. de un programa)
+** Ukrainian glosses
