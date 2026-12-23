@@ -1,0 +1,60 @@
+#+TITLE: ランゲージプロセッサー
+#+JMDICT_ID: 1139990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ランゲージプロセッサー
+#+ROMAJI: rangeejipurosessaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1139990-001
+:PROPERTIES:
+:TEXT: ランゲージプロセッサー
+:NO_KANJI: false
+:END:
+** Reading rd-1139990-002
+:PROPERTIES:
+:TEXT: ランゲージ・プロセッサー
+:NO_KANJI: false
+:END:
+
+* Sense s-1139990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b32f7d1be3f6f0dfb19a60bc6e12657aefc4774b4f86150ab16ecfc02aa33e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- language processor
+** Ukrainian glosses
+*** uk-s-1139990-001-001
+:PROPERTIES:
+:END:
+- text :: мовний процесор; транслятор
+** Learner notes
+*** note-s-1139990-001-001
+:PROPERTIES:
+:END:
+- UK :: Програма, що перекладає вихідний код на машинну мову: компілятор чи інтерпретатор.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1139990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このランゲージプロセッサーはプログラムを機械語に変える。
+- READING :: このらんげーじぷろせっさーはぷろぐらむをきかいごにかえる。
+- UK :: Цей мовний процесор перетворює програму на машинний код.
+- FOCUS :: ランゲージプロセッサー
+
