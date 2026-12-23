@@ -82,13 +82,17 @@ ask = lambda do |slice|
   reply = reply_path.(question)
   unless File.exist?(reply)
     client = AcpClient.new(provider: options[:provider], model: options[:model], effort: options[:effort], home: options[:home])
-    File.write(reply, client.prompt(**question).text)
+    File.write(reply, review.check(client.prompt(**question).text))
   end
   answers = review.parse(File.read(reply, encoding: 'UTF-8'))
   review.flags(numbered, answers).map { |f| f.merge('number' => slice[f['number'].to_i - 1].first) }
 end
-flags = Authoring::OrderedPool.each(slices, size: options[:parallel], work: ask)
-                              .flat_map { |_, found| found }
+begin
+  flags = Authoring::OrderedPool.each(slices, size: options[:parallel], work: ask)
+                                .flat_map { |_, found| found }
+rescue Authoring::SenseReview::NoAnswers => e
+  abort "#{e.message}\nReplies so far are kept; rerun the same command to go on."
+end
 
 File.write(File.join(work, 'sense-flags.jsonl'), flags.map { |f| "#{f.to_json}\n" }.join)
 flags.each do |f|

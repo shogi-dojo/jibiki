@@ -42,6 +42,12 @@ class AuthoringSenseReviewTest < Minitest::Test
     assert_equal({ ['1', 0] => [2], ['1', 1] => [1, 3], ['2', 0] => [1], ['2', 1] => [0] }, Review.parse(text))
   end
 
+  def test_a_reply_without_answers_is_refused
+    assert_equal "@1 E1=2\n", Review.check("@1 E1=2\n")
+    error = assert_raises(Review::NoAnswers) { Review.check("Usage Limit Reached\n\nTry later.") }
+    assert_includes error.message, 'Usage Limit Reached'
+  end
+
   def test_flags_sentences_that_miss_the_main_sense_or_got_no_answer
     assert_empty Review.flags(@items, { ['1', 0] => [2], ['1', 1] => [1, 2] })
 
