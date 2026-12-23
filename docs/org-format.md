@@ -628,7 +628,8 @@ A row joins an entry reading on written form plus reading; a kana-only row
 joins on the reading alone, and is skipped when homophones leave more than one
 kana entry. An accent imported before such a homophone was added stays when the
 reading is spelled exactly like the row and the entry is normally written in
-kana. A `NO_KANJI` respelling (ヘン beside へん in 変) takes the accents of the
+kana; a word without written forms keeps it in both scripts (がりがり beside
+ガリガリ). A `NO_KANJI` respelling (ヘン beside へん in 変) takes the accents of the
 reading it respells. A drop list such as `2,0` becomes one record per distinct drop,
 numbered `-001`, `-002`, … in source order; part-of-speech prefixes such as
 `(名)` are dropped because the schema has no field for them. The importer owns

@@ -117,6 +117,12 @@ class KanjiumAccentsTest < Minitest::Test
     assert_empty index.spelled(K.parse_line("菜野\tなの\t1"))
   end
 
+  def test_a_kana_row_backs_both_scripts_of_a_word_without_written_forms
+    index = index_of('crunch' => entry(id: 1, written: [], readings: [['がりがり', nil], ['ガリガリ', nil]]),
+                     'greedy' => entry(id: 2, written: %w[我利我利], readings: [['がりがり', nil], ['ガリガリ', nil]]))
+    assert_equal %w[がりがり ガリガリ], index.spelled(K.parse_line("ガリガリ\t\t1")).map { |target| target.reading.text }
+  end
+
   def test_a_no_kanji_respelling_takes_the_accents_of_its_twin
     readings = K.read_forms(entry(written: %w[変], readings: [['へん', nil], ['ヘン', :no_kanji], ['べつ', :no_kanji]])).readings
     hen, katakana, other = readings
@@ -197,6 +203,7 @@ class KanjiumAccentsTest < Minitest::Test
     reading = K.read_forms(plain).readings.first
     keep = ->(text, drops, retained) { K.merge(text, { reading => drops }, verified_at: DAY, retained: { reading => retained }).text }
     assert_equal once, keep.(once, [], [1])
+    assert_equal once, keep.(once, [], [1, 1])
     assert_equal plain, keep.(plain, [], [1])
     assert_equal plain, keep.(once, [], [0])
     refute_includes keep.(once, [0], [1]), ':DROP_AFTER: 1'

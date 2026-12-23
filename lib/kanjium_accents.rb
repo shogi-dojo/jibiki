@@ -167,14 +167,20 @@ module KanjiumAccents
 
     # Readings that keep an accent an earlier import gave them although a kana
     # row no longer lands on them (a homophone entry was added since): spelled
-    # exactly like the row, in an entry normally written in kana. コレラ says
-    # nothing about これら, nor やす (簎) about 安.
+    # exactly like the row, in an entry normally written in kana. An entry with
+    # no written forms is one word, so its other script goes along (がりがり
+    # beside ガリガリ). コレラ says nothing about これら, nor やす (簎) about 安.
     def spelled(line)
       return [] unless line.kana_only?
 
-      @by_reading.fetch(KanjiumAccents.normalize_reading(line.word), []).uniq.select do |target|
-        KanjiumAccents.normalize_written(target.reading.text) == KanjiumAccents.normalize_written(line.word) &&
-          (target.forms.written.empty? || target.reading.no_kanji || target.forms.usually_kana)
+      targets = @by_reading.fetch(KanjiumAccents.normalize_reading(line.word), []).uniq
+      exact = targets.select do |target|
+        KanjiumAccents.normalize_written(target.reading.text) == KanjiumAccents.normalize_written(line.word)
+      end
+      kana_words = exact.select { |target| target.forms.written.empty? }.map(&:key)
+      targets.select do |target|
+        kana_words.include?(target.key) ||
+          (exact.include?(target) && (target.reading.no_kanji || target.forms.usually_kana))
       end
     end
 
@@ -276,7 +282,7 @@ module KanjiumAccents
     invalid = 0
     (drops_by_reading.keys | retained.keys).each do |reading|
       drops = drops_by_reading[reading] || []
-      drops = (retained[reading] || []).select { |drop| owned_by_key.key?([reading.id, drop.to_s]) } if drops.empty?
+      drops = (retained[reading] || []).uniq.select { |drop| owned_by_key.key?([reading.id, drop.to_s]) } if drops.empty?
       drops.each do |drop|
         key = [reading.id, drop.to_s]
         next if kept_keys.include?(key)
