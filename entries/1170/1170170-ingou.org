@@ -1,0 +1,177 @@
+#+TITLE: 院号
+#+JMDICT_ID: 1170170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんごう
+#+ROMAJI: ingou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1170170-001
+:PROPERTIES:
+:TEXT: 院号
+:END:
+** Reading rd-1170170-001
+:PROPERTIES:
+:TEXT: いんごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1170170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 75d482c44df775a15ad82b153782408924473181c7fee955f4c4fdeefc7dfa70
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+** English glosses
+- former emperor (or his empress, imperial princesses, etc.)
+** Ukrainian glosses
+*** uk-s-1170170-001-001
+:PROPERTIES:
+:END:
+- text :: титул колишнього імператора
+** Learner notes
+*** note-s-1170170-001-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливий титул, що закінчується на 院; так називали й імператриць та принцес.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1170170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c30a6359f6ec11fad4e1c64398f0274a4c57307b5978cbb356d82d29f82629cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 院・7
+** English glosses
+- posthumous Buddhist name containing the character "in"
+** Ukrainian glosses
+*** uk-s-1170170-002-001
+:PROPERTIES:
+:END:
+- text :: посмертне буддійське ім'я з 院
+** Learner notes
+*** note-s-1170170-002-001
+:PROPERTIES:
+:END:
+- UK :: Почесне посмертне ім'я найвищого рангу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1170170-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父の墓には院号の付いた戒名が刻まれている。
+- READING :: そふのはかにはいんごうのついたかいみょうがきざまれている。
+- UK :: На могилі дідуся вирізано посмертне ім'я з почесним «ін».
+- FOCUS :: 院号
+
+* Sense s-1170170-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a13871251d6134db9043fe66b2134daa0bef71dfba9f0c73072ac05d1a62f02d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170170-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ehrentitel für vergangene Kaiser und Kaiserinnen
+** Ukrainian glosses
+
+* Sense s-1170170-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ac2e1b2ebef395597d768169cf41504fc9c63ab446731d31d501f37781b57a17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170170-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: im postumen Namen eines Kaisers verwendetes Wort
+** Ukrainian glosses
+
+* Sense s-1170170-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 07cfa06e3f7d4c172c5fb1bd739b2f181458b3f0427181012fc1bc80816431f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170170-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ex-emperador
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1170170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1170170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんごう
+** Accent accent-rd-1170170-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1170170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんごう

@@ -1,0 +1,97 @@
+#+TITLE: 欧露
+#+JMDICT_ID: 1181320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おうろ
+#+ROMAJI: ouro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1181320-001
+:PROPERTIES:
+:TEXT: 欧露
+:END:
+** Reading rd-1181320-001
+:PROPERTIES:
+:TEXT: おうろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1181320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28fb87ac5b3d9483a62a1120dcb25a498805db8faab4cc2d05c22ee6c2c4827e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- European Russia
+** Ukrainian glosses
+*** uk-s-1181320-001-001
+:PROPERTIES:
+:END:
+- text :: європейська частина Росії
+** Learner notes
+*** note-s-1181320-001-001
+:PROPERTIES:
+:END:
+- UK :: Частина Росії на захід від Уралу; історична назва.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1181320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: モスクワは欧露にある。
+- READING :: もすくわはおうろにある。
+- UK :: Москва розташована в європейській частині Росії.
+- FOCUS :: 欧露
+
+* Sense s-1181320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 18a80c123bd7c572e1e4f66d9f92f33bae201e96504eb4959dddcf33b8a421c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1181320-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rusia europea
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1181320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1181320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おうろ

@@ -1,0 +1,116 @@
+#+TITLE: 印環
+#+JMDICT_ID: 1168110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんかん
+#+ROMAJI: inkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1168110-001
+:PROPERTIES:
+:TEXT: 印環
+:END:
+** Reading rd-1168110-001
+:PROPERTIES:
+:TEXT: いんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1168110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 75814bada9ac12de70c2c2f9556ff5654574c2670494890d82f64c83560e6626
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 印環細胞
+** English glosses
+- signet ring (in medical contexts, e.g. signet ring cell)
+** Ukrainian glosses
+*** uk-s-1168110-001-001
+:PROPERTIES:
+:END:
+- text :: перснеподібна (клітина)
+** Learner notes
+*** note-s-1168110-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичне: клітина з ядром, відтиснутим до краю, як у персні-печатці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1168110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検査で印環細胞が見つかった。
+- READING :: けんさでいんかんさいぼうがみつかった。
+- UK :: Під час обстеження виявили перснеподібні клітини.
+- FOCUS :: 印環
+
+* Sense s-1168110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 728a8c6e53e4ff362c260d70a226ade85d9ba587a679799f91b3fb97241d3c69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1168110-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sortija de sello
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1168110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1168110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんかん
+** Accent accent-rd-1168110-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1168110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんかん

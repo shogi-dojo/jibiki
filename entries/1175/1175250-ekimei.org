@@ -1,0 +1,149 @@
+#+TITLE: 駅名
+#+JMDICT_ID: 1175250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えきめい
+#+ROMAJI: ekimei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1175250-001
+:PROPERTIES:
+:TEXT: 駅名
+:END:
+** Reading rd-1175250-001
+:PROPERTIES:
+:TEXT: えきめい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1175250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba103a1dadb289defce2d98f2cea2b2422838d7b8611ae3b2a6f34f54d852622
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- station name
+** Ukrainian glosses
+*** uk-s-1175250-001-001
+:PROPERTIES:
+:END:
+- text :: назва станції
+** Learner notes
+*** note-s-1175250-001-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, табличка з назвою на пероні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1175250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 次の駅名がアナウンスされた。
+- READING :: つぎのえきめいがあなうんすされた。
+- UK :: Оголосили назву наступної станції.
+- FOCUS :: 駅名
+
+* Sense s-1175250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 09387387c5a1a1f6c9759ed8481b21e629e6a31c6f5c883fa1786abb94f71c05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175250-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stationsnaam
+*** en-s-1175250-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: naam van een station
+** Ukrainian glosses
+
+* Sense s-1175250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0b2a5f55a98befa51a96e2c40065983c5422a7701ddce6e06986daf31fe67894
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175250-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bahnhofsname
+*** en-s-1175250-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stationsname
+** Ukrainian glosses
+
+* Sense s-1175250-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3fb7bf813bd2b72850d0da5ca77e130c31e6549c295f30dc5385032464ea5361
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175250-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nombre de estación
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1175250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1175250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: えきめい

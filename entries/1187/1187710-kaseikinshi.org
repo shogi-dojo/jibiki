@@ -1,0 +1,98 @@
+#+TITLE: 仮性近視
+#+JMDICT_ID: 1187710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かせいきんし
+#+ROMAJI: kaseikinshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1187710-001
+:PROPERTIES:
+:TEXT: 仮性近視
+:END:
+** Reading rd-1187710-001
+:PROPERTIES:
+:TEXT: かせいきんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1187710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35f669ef2b629762b37ef53a66fc460ea848156d09255af6f114af0104a65107
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- false shortsightedness
+- pseudomyopia
+** Ukrainian glosses
+*** uk-s-1187710-001-001
+:PROPERTIES:
+:END:
+- text :: псевдоміопія; несправжня короткозорість
+** Learner notes
+*** note-s-1187710-001-001
+:PROPERTIES:
+:END:
+- UK :: Тимчасове погіршення зору від перевтоми очей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1187710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 息子は仮性近視なので、目を休めるように言われた。
+- READING :: むすこはかせいきんしなので、めをやすめるようにいわれた。
+- UK :: У сина несправжня короткозорість, і йому порадили давати очам відпочинок.
+- FOCUS :: 仮性近視
+
+* Sense s-1187710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb579b04130635ce88a6174bbe383451393177bb6a8b9b70fefc0f369cb945e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1187710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pseudomyopia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1187710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1187710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かせいきんし

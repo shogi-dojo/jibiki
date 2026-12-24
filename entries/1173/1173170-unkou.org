@@ -1,0 +1,105 @@
+#+TITLE: 雲高
+#+JMDICT_ID: 1173170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うんこう
+#+ROMAJI: unkou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1173170-001
+:PROPERTIES:
+:TEXT: 雲高
+:END:
+** Reading rd-1173170-001
+:PROPERTIES:
+:TEXT: うんこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1173170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9f6546670ca8ad69fabe8d145af366ac3be5ebb89e097eff7f381a7f574e515a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- height of clouds
+** Ukrainian glosses
+*** uk-s-1173170-001-001
+:PROPERTIES:
+:END:
+- text :: висота хмар
+** Learner notes
+*** note-s-1173170-001-001
+:PROPERTIES:
+:END:
+- UK :: Висота нижньої межі хмар над землею.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1173170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雲高が低くて飛行機が着陸できなかった。
+- READING :: うんこうがひくくてひこうきがちゃくりくできなかった。
+- UK :: Хмари були надто низько, і літак не зміг сісти.
+- FOCUS :: 雲高
+
+* Sense s-1173170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 466ade51a0dbb7b0e21bf7e14dc4d219d8f48ad3f0700aec5c5da41b056acd1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1173170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wolkenhöhe
+*** en-s-1173170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höhe der Wolken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1173170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1173170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うんこう

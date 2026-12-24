@@ -1,0 +1,148 @@
+#+TITLE: 院宣
+#+JMDICT_ID: 1170200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんぜん
+#+ROMAJI: inzen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1170200-001
+:PROPERTIES:
+:TEXT: 院宣
+:END:
+** Reading rd-1170200-001
+:PROPERTIES:
+:TEXT: いんぜん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1170200-002
+:PROPERTIES:
+:TEXT: いんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1170200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5c61476ed4aa6e224ba02c667438f50bb2587efab30378ecddfe39e795862caf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- imperial command (decree)
+- decree of cloistered emperor
+** Ukrainian glosses
+*** uk-s-1170200-001-001
+:PROPERTIES:
+:END:
+- text :: указ імператора-ченця
+** Learner notes
+*** note-s-1170200-001-001
+:PROPERTIES:
+:END:
+- UK :: Розпорядження імператора, що зрікся престолу (період Хейан).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1170200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平安時代には院宣が大きな力を持っていた。
+- READING :: へいあんじだいにはいんぜんがおおきなちからをもっていた。
+- UK :: У період Хейан укази імператора-ченця мали велику силу.
+- FOCUS :: 院宣
+
+* Sense s-1170200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8c2a8d92f742823fcc329d7dedd0fd4dcb205d2c35da21474692ccb9adf319c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserlicher Erlass eines abgedankten Kaisers
+** Ukrainian glosses
+
+* Sense s-1170200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0655e164ddb0eef8dc3b6a465c8e7d086ab92622eaa6f7625b94b6226b5a8b04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170200-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orden imperial (decreto)
+*** en-s-1170200-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: decreto del emperador claustro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1170200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1170200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんぜん
+** Accent accent-rd-1170200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1170200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんせん

@@ -1,0 +1,168 @@
+#+TITLE: 一くさり
+#+JMDICT_ID: 1167580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとくさり
+#+ROMAJI: hitokusari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1167580-001
+:PROPERTIES:
+:TEXT: 一くさり
+:END:
+** Written form wf-1167580-002
+:PROPERTIES:
+:TEXT: 一齣
+:END:
+** Written form wf-1167580-003
+:PROPERTIES:
+:TEXT: 一闋
+:END:
+** Reading rd-1167580-001
+:PROPERTIES:
+:TEXT: ひとくさり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1167580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 74b6c3646b5cd9b4470e5f997d1ecd014f0da7adc6f1c55860e7b23abf2c90ce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- passage in a discourse
+- one section
+- one scene
+** Ukrainian glosses
+*** uk-s-1167580-001-001
+:PROPERTIES:
+:END:
+- text :: уривок; одна частина розповіді
+** Learner notes
+*** note-s-1167580-001-001
+:PROPERTIES:
+:END:
+- UK :: Один фрагмент мови, пісні чи оповіді.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1167580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は昔話を一くさり語ってくれた。
+- READING :: そふはむかしばなしをひとくさりかたってくれた。
+- UK :: Дідусь розповів нам уривок старої історії.
+- FOCUS :: 一くさり
+
+* Sense s-1167580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c607dfc4f44dee4d038d66586a11830465ca855e3583cd352b4accab1389affa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1167580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abschnitt eines Liedes
+** Ukrainian glosses
+
+* Sense s-1167580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 484367007841eb732ee8fcec336014f77c556bccc990ec3ebb277188c84e1a1c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1167580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erzählen einer längeren Geschichte
+** Ukrainian glosses
+
+* Sense s-1167580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d99cf74c3d5a0f924ed5141959cecdbd7ae98f528b56e0ec8d8a13118bda1d04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1167580-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: una pasaje en un discurso
+*** en-s-1167580-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: una escena
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1167580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1167580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひとくさり
+** Accent accent-rd-1167580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1167580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひとくさり

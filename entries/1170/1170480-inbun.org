@@ -1,0 +1,123 @@
+#+TITLE: 陰文
+#+JMDICT_ID: 1170480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんぶん
+#+ROMAJI: inbun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1170480-001
+:PROPERTIES:
+:TEXT: 陰文
+:END:
+** Reading rd-1170480-001
+:PROPERTIES:
+:TEXT: いんぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1170480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 378dab79a6fc2b45f8e9c6cce1ebf920639f3de392b87395fb1d1c5dae609b4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lettering of an engraving
+** Ukrainian glosses
+*** uk-s-1170480-001-001
+:PROPERTIES:
+:END:
+- text :: заглиблений напис
+** Learner notes
+*** note-s-1170480-001-001
+:PROPERTIES:
+:END:
+- UK :: Напис, вирізаний углиб на печатці чи камені; протилежне — 陽文.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1170480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この印は陰文で名前が彫ってある。
+- READING :: このいんはいんぶんでなまえがほってある。
+- UK :: На цій печатці ім'я вирізано заглибленими знаками.
+- FOCUS :: 陰文
+
+* Sense s-1170480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 95d8a89544665dc0ba6ca788774f5e17346ac082fbc704e370fe481fe6753866
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gravur
+*** en-s-1170480-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eingravierte Schrift
+** Ukrainian glosses
+
+* Sense s-1170480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 591f364a175e0abeea8233dff5bf35c2234aadfdac46ada64831931725373ff9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170480-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rótulo de un grabado
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1170480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1170480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんぶん

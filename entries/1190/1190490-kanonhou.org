@@ -1,0 +1,162 @@
+#+TITLE: カノン砲
+#+JMDICT_ID: 1190490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カノンほう
+#+ROMAJI: kanonhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1190490-001
+:PROPERTIES:
+:TEXT: カノン砲
+:END:
+** Written form wf-1190490-002
+:PROPERTIES:
+:TEXT: 加農砲
+:END:
+** Reading rd-1190490-001
+:PROPERTIES:
+:TEXT: カノンほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1190490-002
+:PROPERTIES:
+:TEXT: かのうほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 加農砲
+
+* Sense s-1190490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 98cbcf56462c3341b60714839923dd7111e3d7f76726192f5f61ad55dbd3b619
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- キャノン砲
+** English glosses
+- cannon (esp. high-velocity artillery)
+** Ukrainian glosses
+*** uk-s-1190490-001-001
+:PROPERTIES:
+:END:
+- text :: далекобійна гармата
+** Learner notes
+*** note-s-1190490-001-001
+:PROPERTIES:
+:END:
+- UK :: Гармата з довгим стволом і високою швидкістю снаряда.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1190490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館に古いカノン砲が展示されている。
+- READING :: はくぶつかんにふるいかのんほうがてんじされている。
+- UK :: У музеї виставлено стару далекобійну гармату.
+- FOCUS :: カノン砲
+
+* Sense s-1190490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 36936e2fb8c0fdaff7ebc8d0592c70e5235d7be849a4718e116dce68c638b475
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kanone
+** Ukrainian glosses
+
+* Sense s-1190490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b9d8b45a5f62ec6799e853023c92e2b1e0c4d6a78a487da309e80e92635ca77d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190490-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: karambol
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1190490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1190490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: カノンほう
+** Accent accent-rd-1190490-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1190490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: カノンほう
+** Accent accent-rd-1190490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1190490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かのうほう

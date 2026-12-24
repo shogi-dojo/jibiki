@@ -1,0 +1,105 @@
+#+TITLE: 化学戦
+#+JMDICT_ID: 1186870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かがくせん
+#+ROMAJI: kagakusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1186870-001
+:PROPERTIES:
+:TEXT: 化学戦
+:END:
+** Reading rd-1186870-001
+:PROPERTIES:
+:TEXT: かがくせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1186870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 98bd3a9d7fe7cec38a1e5ef6bf264d359e34ad9f490b799ff79eef9326a22108
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chemical warfare
+** Ukrainian glosses
+*** uk-s-1186870-001-001
+:PROPERTIES:
+:END:
+- text :: хімічна війна
+** Learner notes
+*** note-s-1186870-001-001
+:PROPERTIES:
+:END:
+- UK :: Війна із застосуванням отруйних речовин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1186870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 第一次世界大戦では化学戦が行われた。
+- READING :: だいいちじせかいたいせんではかがくせんがおこなわれた。
+- UK :: Під час Першої світової війни вели хімічну війну.
+- FOCUS :: 化学戦
+
+* Sense s-1186870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b456c996abd2624855e2154b05e5b06d285d5171e0fd2950478e5e6377e5ce1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1186870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: chemischer Krieg
+*** en-s-1186870-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: chemische Kriegsführung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1186870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1186870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かがくせん

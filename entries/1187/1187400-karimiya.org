@@ -1,0 +1,97 @@
+#+TITLE: 仮宮
+#+JMDICT_ID: 1187400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かりみや
+#+ROMAJI: karimiya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1187400-001
+:PROPERTIES:
+:TEXT: 仮宮
+:END:
+** Reading rd-1187400-001
+:PROPERTIES:
+:TEXT: かりみや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1187400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6a3ae3fca72e278957e8b87f137e32c755c097147890c62f356be1d2d660cbbf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- temporary shrine
+** Ukrainian glosses
+*** uk-s-1187400-001-001
+:PROPERTIES:
+:END:
+- text :: тимчасове святилище
+** Learner notes
+*** note-s-1187400-001-001
+:PROPERTIES:
+:END:
+- UK :: Місце, куди на час свята переносять божество.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1187400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祭りの間、神様は仮宮に移される。
+- READING :: まつりのあいだ、かみさまはかりみやにうつされる。
+- UK :: На час свята божество переносять до тимчасового святилища.
+- FOCUS :: 仮宮
+
+* Sense s-1187400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9fe517224e635ab8857910175c7c13b8bd11effe6233ac30f206863a827103fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1187400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: provisorischer Schrein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1187400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1187400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かりみや

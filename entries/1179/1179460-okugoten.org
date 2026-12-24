@@ -1,0 +1,97 @@
+#+TITLE: 奥御殿
+#+JMDICT_ID: 1179460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おくごてん
+#+ROMAJI: okugoten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1179460-001
+:PROPERTIES:
+:TEXT: 奥御殿
+:END:
+** Reading rd-1179460-001
+:PROPERTIES:
+:TEXT: おくごてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1179460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c8c4a26aa50adaf0867c44db8a465c1d2e7572a8f4eeb96b924ff3817463fea0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- noble's private quarters
+** Ukrainian glosses
+*** uk-s-1179460-001-001
+:PROPERTIES:
+:END:
+- text :: внутрішні покої (палацу)
+** Learner notes
+*** note-s-1179460-001-001
+:PROPERTIES:
+:END:
+- UK :: Приватні покої, де жили дружини й родина знатного володаря.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1179460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 城の奥御殿には大名の家族が住んでいた。
+- READING :: しろのおくごてんにはだいみょうのかぞくがすんでいた。
+- UK :: У внутрішніх покоях замку жила родина даймьо.
+- FOCUS :: 奥御殿
+
+* Sense s-1179460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e1f847831409d6954ee65e43df3708446efc3a6849ef9b749ff9d1c205b3870
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1179460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nach hinten gelegener Palast
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1179460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1179460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おくごてん

@@ -1,0 +1,118 @@
+#+TITLE: 下達
+#+JMDICT_ID: 1185880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かたつ
+#+ROMAJI: katatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1185880-001
+:PROPERTIES:
+:TEXT: 下達
+:END:
+** Reading rd-1185880-001
+:PROPERTIES:
+:TEXT: かたつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1185880-002
+:PROPERTIES:
+:TEXT: げたつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ik
+
+* Sense s-1185880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1ab2b4eb8350cd1cb65eed62f3bb10bede365295d0b70f5d4f73a5f19af42d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Antonyms
+- 上達・2
+** English glosses
+- commanding a subordinate
+** Ukrainian glosses
+*** uk-s-1185880-001-001
+:PROPERTIES:
+:END:
+- text :: передавання наказів униз
+** Learner notes
+*** note-s-1185880-001-001
+:PROPERTIES:
+:END:
+- UK :: Доведення рішень керівництва до підлеглих; як дієслово — 下達する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1185880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 社長の方針が全社員に下達された。
+- READING :: しゃちょうのほうしんがぜんしゃいんにかたつされた。
+- UK :: Рішення директора довели до всіх працівників.
+- FOCUS :: 下達
+
+* Sense s-1185880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ace4555f5932e7689e4086f355a4da23fbb6f10132c0869268eaf11eaabfabc4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1185880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übermittlung der Wünsche der Autoritäten an die Untertanen
+*** en-s-1185880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Top-Down-Kommunikation
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1185880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1185880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かたつ

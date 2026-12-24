@@ -1,0 +1,143 @@
+#+TITLE: 何とはなしに
+#+JMDICT_ID: 1188440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なんとはなしに
+#+ROMAJI: nantohanashini
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1188440-001
+:PROPERTIES:
+:TEXT: 何とはなしに
+:END:
+** Written form wf-1188440-002
+:PROPERTIES:
+:TEXT: 何とは無しに
+:END:
+** Written form wf-1188440-003
+:PROPERTIES:
+:TEXT: なんとは無しに
+:END:
+*** Information
+- sK
+** Reading rd-1188440-001
+:PROPERTIES:
+:TEXT: なんとはなしに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1188440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 285681e231c0570198aac7f2cc6ccd99d909424380a7a1830b61db1be6bee347
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+** English glosses
+- for no particular reason
+- for some reason or other
+- somehow or other
+** Ukrainian glosses
+*** uk-s-1188440-001-001
+:PROPERTIES:
+:END:
+- text :: сам не знаю чому; чомусь
+** Learner notes
+*** note-s-1188440-001-001
+:PROPERTIES:
+:END:
+- UK :: Близьке до 何となく.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1188440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 何とはなしに昔の友達に電話をかけた。
+- READING :: なんとはなしにむかしのともだちにでんわをかけた。
+- UK :: Сам не знаю чому, я подзвонив давньому другові.
+- FOCUS :: 何とはなしに
+
+* Sense s-1188440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9003112feba81b4e8386ffc11d625100bf55d0d65cc6a61e3833fb1e83acac8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: irgendwie
+*** en-s-1188440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: der Himmel weiß wie
+** Ukrainian glosses
+
+* Sense s-1188440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3f92e12634380c4f28ce3f91b9e39ed5c886369bb2d6a3726b3155a6d7fdcd7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: isten tudja hogyan
+*** en-s-1188440-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: valahogy majd csak
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1188440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1188440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なんとはなしに

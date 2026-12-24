@@ -1,0 +1,79 @@
+#+TITLE: 右縁
+#+JMDICT_ID: 1171040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うえん
+#+ROMAJI: uen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1171040-001
+:PROPERTIES:
+:TEXT: 右縁
+:END:
+** Reading rd-1171040-001
+:PROPERTIES:
+:TEXT: うえん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1171040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd2d1920598892912a5390b3c3b538d21f0fa0e339bd41beaa47f75d82dca1c0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- right margin
+** Ukrainian glosses
+*** uk-s-1171040-001-001
+:PROPERTIES:
+:END:
+- text :: правий край; праве поле
+** Learner notes
+*** note-s-1171040-001-001
+:PROPERTIES:
+:END:
+- UK :: Поле праворуч на сторінці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1171040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 右縁を少し広くして印刷した。
+- READING :: うえんをすこしひろくしていんさつした。
+- UK :: Я надрукував, зробивши праве поле трохи ширшим.
+- FOCUS :: 右縁
+
+* Pronunciation
+** Accent accent-rd-1171040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1171040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うえん

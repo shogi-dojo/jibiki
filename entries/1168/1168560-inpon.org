@@ -1,0 +1,115 @@
+#+TITLE: 印本
+#+JMDICT_ID: 1168560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんぽん
+#+ROMAJI: inpon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1168560-001
+:PROPERTIES:
+:TEXT: 印本
+:END:
+** Reading rd-1168560-001
+:PROPERTIES:
+:TEXT: いんぽん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1168560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2493080af4cefbe3b5d0a5faed7db2a566b90cf1080cb917b074073b07bf1802
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- printed book
+** Ukrainian glosses
+*** uk-s-1168560-001-001
+:PROPERTIES:
+:END:
+- text :: друкована книжка
+** Learner notes
+*** note-s-1168560-001-001
+:PROPERTIES:
+:END:
+- UK :: На відміну від рукопису; книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1168560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館には写本と印本の両方がある。
+- READING :: としょかんにはしゃほんといんぽんのりょうほうがある。
+- UK :: У бібліотеці є і рукописи, і друковані книжки.
+- FOCUS :: 印本
+
+* Sense s-1168560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fc22622ff852331a9a3984f2072a878d7ee7cbbe6445f6890acbf0dea0ab4bd8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1168560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedrucktes Buch
+** Ukrainian glosses
+
+* Sense s-1168560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 49e9bf068e02ff9eb3e1d9c6aab41149de79faeff3a8973640b5a13e7fb9b6fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1168560-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: libro impreso
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1168560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1168560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんぽん

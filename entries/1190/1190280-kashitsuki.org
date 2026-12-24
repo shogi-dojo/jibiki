@@ -1,0 +1,121 @@
+#+TITLE: 加湿器
+#+JMDICT_ID: 1190280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かしつき
+#+ROMAJI: kashitsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1190280-001
+:PROPERTIES:
+:TEXT: 加湿器
+:END:
+** Written form wf-1190280-002
+:PROPERTIES:
+:TEXT: 加湿機
+:END:
+*** Information
+- rK
+** Reading rd-1190280-001
+:PROPERTIES:
+:TEXT: かしつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1190280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5049859ea430f08a9402bc278671539b0d9734287ad2a8697e200aec2124ad0d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- humidifier
+** Ukrainian glosses
+*** uk-s-1190280-001-001
+:PROPERTIES:
+:END:
+- text :: зволожувач повітря
+** Learner notes
+*** note-s-1190280-001-001
+:PROPERTIES:
+:END:
+- UK :: Прилад, що додає вологи в сухе повітря.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1190280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬は部屋が乾くので加湿器を使う。
+- READING :: ふゆはへやがかわくのでかしつきをつかう。
+- UK :: Узимку в кімнаті сухо, тож я вмикаю зволожувач.
+- FOCUS :: 加湿器
+
+* Sense s-1190280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9f3a9a640b54668f44611a58356bfbf5840db64c0630e1252ba0030f195a7572
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Befeuchter
+** Ukrainian glosses
+
+* Sense s-1190280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ca246b22bf2b8204a184892c8fcc58a770bd352fce355ed6a9114e97d9e4703b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190280-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: párásító
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1190280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1190280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かしつき

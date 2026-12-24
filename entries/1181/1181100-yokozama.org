@@ -1,0 +1,216 @@
+#+TITLE: 横様
+#+JMDICT_ID: 1181100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よこざま
+#+ROMAJI: yokozama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1181100-001
+:PROPERTIES:
+:TEXT: 横様
+:END:
+** Written form wf-1181100-002
+:PROPERTIES:
+:TEXT: 横ざま
+:END:
+*** Information
+- sK
+** Reading rd-1181100-001
+:PROPERTIES:
+:TEXT: よこざま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1181100-002
+:PROPERTIES:
+:TEXT: よこさま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1181100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3bb0cd8e2febdff3deca00ac224c8b71260003be964d46a7e8b03bd8f2622799
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- n
+** English glosses
+- wickedness
+- sideways
+- unreasonable
+** Ukrainian glosses
+*** uk-s-1181100-001-001
+:PROPERTIES:
+:END:
+- text :: збочений; несправедливий; вбік
+** Learner notes
+*** note-s-1181100-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне: неправедний, а також навскіс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1181100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は横様な理由で仕事を断られた。
+- READING :: かれはよこざまなりゆうでしごとをことわられた。
+- UK :: Йому відмовили в роботі з несправедливої причини.
+- FOCUS :: 横様
+
+* Sense s-1181100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b99e6690da64f2bf7a384d1688cf633dd3c1b32048d649ed964b8bc43737b32c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1181100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: horizontale Richtung
+** Ukrainian glosses
+
+* Sense s-1181100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 90347a2c9706942fc8ffd94eb5a2236df8d09062f5420f4af42b1beea8267eb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1181100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unvernünftigkeit
+*** en-s-1181100-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Falschheit
+** Ukrainian glosses
+
+* Sense s-1181100-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: efed2d49ce52587be6c7a6ae4cb7121823de5b1e8926238278ad6b3e92c74cd7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1181100-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bűn
+*** en-s-1181100-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csintalanság
+*** en-s-1181100-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oldalról
+** Ukrainian glosses
+
+* Sense s-1181100-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c966f14eae43ccb800b96c3c8e584e6a145c9ff40658a6be558f6c3de3a70ff0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1181100-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1): {～に} набок, вкось, в сторону
+*** en-s-1181100-005-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2): {～の} дурной
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1181100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1181100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: よこざま
+** Accent accent-rd-1181100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1181100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: よこさま

@@ -1,0 +1,130 @@
+#+TITLE: 烏野豌豆
+#+JMDICT_ID: 1171610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カラスノエンドウ
+#+ROMAJI: karasunoendou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1171610-001
+:PROPERTIES:
+:TEXT: 烏野豌豆
+:END:
+** Written form wf-1171610-002
+:PROPERTIES:
+:TEXT: 烏の豌豆
+:END:
+*** Information
+- sK
+** Reading rd-1171610-001
+:PROPERTIES:
+:TEXT: カラスノエンドウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1171610-002
+:PROPERTIES:
+:TEXT: からすのえんどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1171610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 158180a4ccdef52ac1dc2947329ff31f5f9152ba263b2373782e5a6b1430ecda
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common vetch (Vicia sativa)
+- tare
+** Ukrainian glosses
+*** uk-s-1171610-001-001
+:PROPERTIES:
+:END:
+- text :: горошок посівний; вика
+** Learner notes
+*** note-s-1171610-001-001
+:PROPERTIES:
+:END:
+- UK :: Бур'ян з бобовими стручками; зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1171610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春の道ばたにカラスノエンドウが咲いている。
+- READING :: はるのみちばたにからすのえんどうがさいている。
+- UK :: Навесні при дорозі цвіте горошок.
+- FOCUS :: カラスノエンドウ
+
+* Sense s-1171610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2d5977435b0d60946a7672655d7b102b064a65d02ccc56e89d91337f58887803
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1171610-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bükköny
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1171610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1171610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: カラスノエンドウ
+** Accent accent-rd-1171610-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1171610-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: からすのえんどう

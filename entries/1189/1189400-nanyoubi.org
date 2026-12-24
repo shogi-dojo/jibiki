@@ -1,0 +1,160 @@
+#+TITLE: 何曜日
+#+JMDICT_ID: 1189400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なんようび
+#+ROMAJI: nanyoubi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1189400-001
+:PROPERTIES:
+:TEXT: 何曜日
+:END:
+** Reading rd-1189400-001
+:PROPERTIES:
+:TEXT: なんようび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1189400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d86fa1a2c079b91b5bc5929853b83ad5e99800a0221852bf74fbcf5c7a6b19a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- what day?
+- what day of the week?
+** Ukrainian glosses
+*** uk-s-1189400-001-001
+:PROPERTIES:
+:END:
+- text :: який день тижня
+** Learner notes
+*** note-s-1189400-001-001
+:PROPERTIES:
+:END:
+- UK :: Питальне слово для днів тижня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1189400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日は何曜日ですか。
+- READING :: きょうはなんようびですか。
+- UK :: Який сьогодні день тижня?
+- FOCUS :: 何曜日
+
+* Sense s-1189400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a089a0eea2f61218e18cc2a6a2a169d0f885a178408f0a002f1a6fe7f8856e3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1189400-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: welke dag
+*** en-s-1189400-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: welke dag van de week
+** Ukrainian glosses
+
+* Sense s-1189400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1bc5f11ff08e892dc406c1f34d77b716592578fba27f3ee5efeb0c579280c552
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1189400-003-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: quel jour de la semaine ?
+** Ukrainian glosses
+
+* Sense s-1189400-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3b053d9e64e6a5944ee47b15d12d414b840c110ac9332f7bc7816cbfadb814d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1189400-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: welcher Wochentag
+** Ukrainian glosses
+
+* Sense s-1189400-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 0fd569482c12a99bbdf2ddc08cb5069cfdd114a7d02c1ce9dde0df37e68eec4e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1189400-005-001
+:PROPERTIES:
+:LANG: slv
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kateri dan v tednu
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1189400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1189400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なんようび

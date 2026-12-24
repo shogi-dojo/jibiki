@@ -1,0 +1,232 @@
+#+TITLE: 嘘っぱち
+#+JMDICT_ID: 1172410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うそっぱち
+#+ROMAJI: usoppachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1172410-001
+:PROPERTIES:
+:TEXT: 嘘っぱち
+:END:
+** Written form wf-1172410-002
+:PROPERTIES:
+:TEXT: 嘘っ八
+:END:
+*** Information
+- rK
+** Reading rd-1172410-001
+:PROPERTIES:
+:TEXT: うそっぱち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1172410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db33489f17f99baa5e0e35fba322a04af8d78d634f37ff789f6317796156b1f7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+** English glosses
+- total lie
+- downright lie
+** Ukrainian glosses
+*** uk-s-1172410-001-001
+:PROPERTIES:
+:END:
+- text :: чиста брехня
+** Learner notes
+*** note-s-1172410-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне: цілковита неправда.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1172410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの話は全部うそっぱちだった。
+- READING :: あのはなしはぜんぶうそっぱちだった。
+- UK :: Та історія виявилася суцільною брехнею.
+- FOCUS :: うそっぱち
+
+* Sense s-1172410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6709c7c19a2ed1a3ba47f545da85b9ddfab8d46df862aaf465e7ca9bef52107d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1172410-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schaamteloze
+*** en-s-1172410-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brutale
+*** en-s-1172410-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grove
+*** en-s-1172410-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stinkende leugen
+*** en-s-1172410-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kletsverhaal
+*** en-s-1172410-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: flauwekul
+*** en-s-1172410-002-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: larie en apekool
+** Ukrainian glosses
+
+* Sense s-1172410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 42e1ebacaa8210e688ab206d48a69ddb8dc547b76a61c97c5d39eba6acbca352
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1172410-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blanke Lüge
+*** en-s-1172410-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eine Mordslüge
+** Ukrainian glosses
+
+* Sense s-1172410-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d133a94f9fba686e3c73d01373d295d88640437d92e39a64150e7beb2cf8eab6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1172410-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arcátlan hazugság
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1172410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1172410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うそっぱち
+** Accent accent-rd-1172410-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1172410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うそっぱち
+** Accent accent-rd-1172410-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1172410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うそっぱち

@@ -1,0 +1,105 @@
+#+TITLE: 加役
+#+JMDICT_ID: 1190620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かやく
+#+ROMAJI: kayaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1190620-001
+:PROPERTIES:
+:TEXT: 加役
+:END:
+** Reading rd-1190620-001
+:PROPERTIES:
+:TEXT: かやく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1190620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e864c1377af82fe9111905a297c26674a61ef8f615bf3f76090f26f5ebd55086
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- temporary extra work
+** Ukrainian glosses
+*** uk-s-1190620-001-001
+:PROPERTIES:
+:END:
+- text :: тимчасова додаткова робота
+** Learner notes
+*** note-s-1190620-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: додаткове доручення до основної посади.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1190620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 侍は加役として町の見回りを命じられた。
+- READING :: さむらいはかやくとしてまちのみまわりをめいじられた。
+- UK :: Самураєві як додаткове доручення наказали обходити місто.
+- FOCUS :: 加役
+
+* Sense s-1190620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 42e06cbfd2fa9412e7e667f094a6f28b8e06e04331ce644a15ff976ae62a0e03
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1190620-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tarea adicional
+*** en-s-1190620-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: labor adicional
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1190620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1190620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かやく

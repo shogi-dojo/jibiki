@@ -1,0 +1,153 @@
+#+TITLE: からす貝
+#+JMDICT_ID: 1171500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カラスガイ
+#+ROMAJI: karasugai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1171500-001
+:PROPERTIES:
+:TEXT: からす貝
+:END:
+** Written form wf-1171500-002
+:PROPERTIES:
+:TEXT: 烏貝
+:END:
+** Reading rd-1171500-001
+:PROPERTIES:
+:TEXT: カラスガイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1171500-002
+:PROPERTIES:
+:TEXT: からすがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1171500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f06a9780eb9ab8b1d1f611fcd4be9776dd8ed949d51b53fdacadb7862652561d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- cockscomb pearl mussel (Cristaria plicata)
+** Ukrainian glosses
+*** uk-s-1171500-001-001
+:PROPERTIES:
+:END:
+- text :: перлівниця гребінчаста
+** Learner notes
+*** note-s-1171500-001-001
+:PROPERTIES:
+:END:
+- UK :: Велика прісноводна мушля; зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1171500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 池の底でカラスガイを見つけた。
+- READING :: いけのそこでからすがいをみつけた。
+- UK :: На дні ставка я знайшов велику прісноводну мушлю.
+- FOCUS :: カラスガイ
+
+* Sense s-1171500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b88a215334f2b67ac7fec108847fb29a34e2e7e15396ad1ce42c3faa08f2cb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1171500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teichmuschel
+*** en-s-1171500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cristaria plicata spatiosa
+** Ukrainian glosses
+
+* Sense s-1171500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8dabd7ebcb8a0d4919783f7b51f86dfe196a5127d42a6469ad2eeb51fda4e121
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1171500-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: гребенчатка складчатая, Cristaria plicata (Leach. (моллюск)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1171500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1171500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: カラスガイ
+** Accent accent-rd-1171500-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1171500-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: からすがい

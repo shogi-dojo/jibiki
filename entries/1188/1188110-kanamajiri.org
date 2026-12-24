@@ -1,0 +1,136 @@
+#+TITLE: 仮名交じり
+#+JMDICT_ID: 1188110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かなまじり
+#+ROMAJI: kanamajiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1188110-001
+:PROPERTIES:
+:TEXT: 仮名交じり
+:END:
+** Written form wf-1188110-002
+:PROPERTIES:
+:TEXT: かな交じり
+:END:
+** Reading rd-1188110-001
+:PROPERTIES:
+:TEXT: かなまじり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1188110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3d4be18352726320fca8b31282e95fff45e820e1e13035b8eb4b92ede42f90d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mixed writing (kanji and kana)
+** Ukrainian glosses
+*** uk-s-1188110-001-001
+:PROPERTIES:
+:END:
+- text :: змішане письмо (кандзі й кана)
+** Learner notes
+*** note-s-1188110-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайний японський текст, де ієрогліфи поєднано з каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1188110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の文書は漢文だったが、後に仮名交じりの文になった。
+- READING :: むかしのぶんしょはかんぶんだったが、のちにかなまじりのぶんになった。
+- UK :: Давні документи писали китайською, а згодом — змішаним письмом з каною.
+- FOCUS :: 仮名交じり
+
+* Sense s-1188110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 352cbe63027d80825761a94e7f03ea2b05d83ca066e2a69f3e190f9d904dff4f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mischschreibung aus Kana und Kanji
+** Ukrainian glosses
+
+* Sense s-1188110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 83a18d6bb1792f8388141543678135d137f64acaa545085348b1d1e2741aff9e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188110-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Text in Mischschreibung aus Kana und Kanji
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1188110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1188110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かなまじり
+** Accent accent-rd-1188110-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1188110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かなまじり

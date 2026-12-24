@@ -1,0 +1,127 @@
+#+TITLE: 何食わぬ顔
+#+JMDICT_ID: 1189080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なにくわぬかお
+#+ROMAJI: nanikuwanukao
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1189080-001
+:PROPERTIES:
+:TEXT: 何食わぬ顔
+:END:
+** Written form wf-1189080-002
+:PROPERTIES:
+:TEXT: なに食わぬ顔
+:END:
+*** Information
+- sK
+** Written form wf-1189080-003
+:PROPERTIES:
+:TEXT: 何喰わぬ顔
+:END:
+*** Information
+- sK
+** Written form wf-1189080-004
+:PROPERTIES:
+:TEXT: なに喰わぬ顔
+:END:
+*** Information
+- sK
+** Reading rd-1189080-001
+:PROPERTIES:
+:TEXT: なにくわぬかお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1189080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3b33a9d02993030d9c31076082cb0720aedabc637f997172323498888713128e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+** English glosses
+- innocent look
+- nonchalant look
+- look of ignorance
+- air of innocence
+** Ukrainian glosses
+*** uk-s-1189080-001-001
+:PROPERTIES:
+:END:
+- text :: невинний вигляд; байдужий вигляд
+** Learner notes
+*** note-s-1189080-001-001
+:PROPERTIES:
+:END:
+- UK :: Наче нічого не сталося, хоча винен.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1189080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弟はケーキを食べたのに、何食わぬ顔をしている。
+- READING :: おとうとはけーきをたべたのに、なにくわぬかおをしている。
+- UK :: Молодший брат з'їв тістечко, а вдає, ніби нічого не сталося.
+- FOCUS :: 何食わぬ顔
+
+* Sense s-1189080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 62964a3a56ddd37532f7c06d75984e500b96e8a4d988498cfea5cb7b67cd5b10
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1189080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unschuldige Miene
+*** en-s-1189080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unschuldiges Gesicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1189080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1189080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なにくわぬかお

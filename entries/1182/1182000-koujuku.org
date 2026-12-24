@@ -1,0 +1,139 @@
+#+TITLE: 黄熟
+#+JMDICT_ID: 1182000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうじゅく
+#+ROMAJI: koujuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1182000-001
+:PROPERTIES:
+:TEXT: 黄熟
+:END:
+** Reading rd-1182000-001
+:PROPERTIES:
+:TEXT: こうじゅく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1182000-002
+:PROPERTIES:
+:TEXT: おうじゅく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1182000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a477b6442ae9b17972f10094f22cac83cb47009149762f7c2179c94a9c516ebd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- ripening and turning yellow
+** Ukrainian glosses
+*** uk-s-1182000-001-001
+:PROPERTIES:
+:END:
+- text :: достигання (з пожовтінням)
+** Learner notes
+*** note-s-1182000-001-001
+:PROPERTIES:
+:END:
+- UK :: Коли рис чи плоди дозрівають і жовтіють; як дієслово — 黄熟する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1182000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田んぼの稲が黄熟して、もうすぐ稲刈りだ。
+- READING :: たんぼのいねがこうじゅくして、もうすぐいねかりだ。
+- UK :: Рис на полях дозрів і пожовтів, скоро жнива.
+- FOCUS :: 黄熟
+
+* Sense s-1182000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2b89d46172ab79bedfb1b3162a5b13c41089b38e156e5b68804d63ead704c7cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1182000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reifen und gelb werden
+*** en-s-1182000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reifen und Gelb-Werden (von Getreide)
+*** en-s-1182000-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reifen und Gelb-Werden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1182000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1182000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こうじゅく
+** Accent accent-rd-1182000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1182000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おうじゅく

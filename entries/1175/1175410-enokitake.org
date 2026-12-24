@@ -1,0 +1,231 @@
+#+TITLE: えのき茸
+#+JMDICT_ID: 1175410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えのきたけ
+#+ROMAJI: enokitake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1175410-001
+:PROPERTIES:
+:TEXT: えのき茸
+:END:
+** Written form wf-1175410-002
+:PROPERTIES:
+:TEXT: 榎茸
+:END:
+** Reading rd-1175410-001
+:PROPERTIES:
+:TEXT: えのきたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1175410-002
+:PROPERTIES:
+:TEXT: えのきだけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1175410-003
+:PROPERTIES:
+:TEXT: エノキタケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1175410-004
+:PROPERTIES:
+:TEXT: エノキダケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1175410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e8534aa001bd38168ad53c1f72d34443003dc21eff5a3fce3637070a08470ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- enoki mushroom (Flammulina velutipes)
+- winter mushroom
+- velvet shank
+- enokitake
+- enokidake
+** Ukrainian glosses
+*** uk-s-1175410-001-001
+:PROPERTIES:
+:END:
+- text :: еноки (гриби)
+** Learner notes
+*** note-s-1175410-001-001
+:PROPERTIES:
+:END:
+- UK :: Довгі тонкі білі гриби; зазвичай пишуть えのき.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1175410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鍋にえのきだけを入れた。
+- READING :: なべにえのきだけをいれた。
+- UK :: Я поклав у юшку гриби еноки.
+- FOCUS :: えのきだけ
+
+* Sense s-1175410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2f122c74507393e7d4df869e94eb2a87302ee04c7fb12afedbf680a71e6dcbf0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175410-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {myc.} fluweelpootje
+*** en-s-1175410-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flammulina velutipes
+** Ukrainian glosses
+
+* Sense s-1175410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9842d88af2042e2d56c2b5f3e3399325da5b1989df5a5fbb21b40370f5957d8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175410-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Enokitake-Pilz
+*** en-s-1175410-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flammulina velutipes
+** Ukrainian glosses
+
+* Sense s-1175410-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 062c26d6b55096f5b61b673457a1358f4680e4f34d7d3b93b3e1cc62fdf944ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1175410-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: seta "enokitake" (hongo)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1175410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1175410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: えのきたけ
+** Accent accent-rd-1175410-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1175410-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: えのきだけ
+** Accent accent-rd-1175410-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1175410-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: エノキタケ
+** Accent accent-rd-1175410-004-001
+:PROPERTIES:
+:TARGET_ID: rd-1175410-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: エノキダケ

@@ -1,0 +1,115 @@
+#+TITLE: 仮渡し
+#+JMDICT_ID: 1187930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かりわたし
+#+ROMAJI: kariwatashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1187930-001
+:PROPERTIES:
+:TEXT: 仮渡し
+:END:
+** Reading rd-1187930-001
+:PROPERTIES:
+:TEXT: かりわたし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1187930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2e6051a29e3b464a71a3b03622177f77f4400d36b39a2bc04b85f04219caf3b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- temporary approximate payment
+** Ukrainian glosses
+*** uk-s-1187930-001-001
+:PROPERTIES:
+:END:
+- text :: попередня виплата
+** Learner notes
+*** note-s-1187930-001-001
+:PROPERTIES:
+:END:
+- UK :: Виплата приблизної суми до остаточного розрахунку; як дієслово — 仮渡しする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1187930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 保険会社は治療費の一部を仮渡しした。
+- READING :: ほけんがいしゃはちりょうひのいちぶをかりわたしした。
+- UK :: Страхова компанія попередньо виплатила частину вартості лікування.
+- FOCUS :: 仮渡し
+
+* Sense s-1187930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 11f3770e5c77cf881b7b1da643c2f7107a8fa3e1c50b1933182622e456b0816e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1187930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorläufige, überschlägige Bezahlung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1187930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1187930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かりわたし
+** Accent accent-rd-1187930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1187930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かりわたし

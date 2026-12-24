@@ -1,0 +1,133 @@
+#+TITLE: 黄雀
+#+JMDICT_ID: 1182100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうじゃく
+#+ROMAJI: koujaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1182100-001
+:PROPERTIES:
+:TEXT: 黄雀
+:END:
+** Reading rd-1182100-001
+:PROPERTIES:
+:TEXT: こうじゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1182100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 441b5a93a1b62e664f4e614b86f34b9502f6931c61e68c1fc60b1dc8429bc65f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 雀・1
+** English glosses
+- tree sparrow (Passer montanus)
+** Ukrainian glosses
+*** uk-s-1182100-001-001
+:PROPERTIES:
+:END:
+- text :: польовий горобець
+** Learner notes
+*** note-s-1182100-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжна назва; звичайно スズメ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1182100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の木に黄雀が数羽とまっている。
+- READING :: にわのきにこうじゃくがすうわとまっている。
+- UK :: На дереві в саду сидять кілька польових горобців.
+- FOCUS :: 黄雀
+
+* Sense s-1182100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cecb82477d6d1bb74a8788e32dc46c14988c2200db391f144df807e960068900
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1182100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spatz
+*** en-s-1182100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sperling
+*** en-s-1182100-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Passer montanus
+** Ukrainian glosses
+
+* Sense s-1182100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f9ae0ae52318c00d6c19ace7fd7bc70a7f113d6a33b2cdc1d372b7911cb73b7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1182100-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sparv
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1182100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1182100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こうじゃく

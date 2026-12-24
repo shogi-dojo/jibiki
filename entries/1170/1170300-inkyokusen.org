@@ -1,0 +1,158 @@
+#+TITLE: 陰極線
+#+JMDICT_ID: 1170300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんきょくせん
+#+ROMAJI: inkyokusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1170300-001
+:PROPERTIES:
+:TEXT: 陰極線
+:END:
+** Reading rd-1170300-001
+:PROPERTIES:
+:TEXT: いんきょくせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1170300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80b3d292de206838b447abeb7b4a66210f74f8d637433cf04e2fbf2dd02934b6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cathode ray
+** Ukrainian glosses
+*** uk-s-1170300-001-001
+:PROPERTIES:
+:END:
+- text :: катодні промені
+** Learner notes
+*** note-s-1170300-001-001
+:PROPERTIES:
+:END:
+- UK :: Потік електронів від катода у вакуумній трубці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1170300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔のテレビは陰極線を使っていた。
+- READING :: むかしのてれびはいんきょくせんをつかっていた。
+- UK :: Старі телевізори працювали на катодних променях.
+- FOCUS :: 陰極線
+
+* Sense s-1170300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a44a5c7f78f4c980603059dd1311f0525490aef06ebb0dabfbc365b436415ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170300-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kathodestraal
+*** en-s-1170300-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektronenstraal
+** Ukrainian glosses
+
+* Sense s-1170300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ced5ec3eef2c8c59d2591e0a21a74d6406a46362e3d35a7032556c5fcd49f5e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kathodenstrahl
+** Ukrainian glosses
+
+* Sense s-1170300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7c6df994bd36ffbad2bbd7397ac6dbaaf4dccfe2891f89f89a4ef271b7856526
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1170300-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rayos catódicos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1170300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1170300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんきょくせん
+** Accent accent-rd-1170300-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1170300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんきょくせん

@@ -1,0 +1,115 @@
+#+TITLE: 卸売物価指数
+#+JMDICT_ID: 1183080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おろしうりぶっかしすう
+#+ROMAJI: oroshiuribukkashisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1183080-001
+:PROPERTIES:
+:TEXT: 卸売物価指数
+:END:
+** Reading rd-1183080-001
+:PROPERTIES:
+:TEXT: おろしうりぶっかしすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1183080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 76aef57e30b90fc9411a0b85bad0868320465a1167f56ce6d8c87cfaa82825f8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wholesale price index
+- WPI
+** Ukrainian glosses
+*** uk-s-1183080-001-001
+:PROPERTIES:
+:END:
+- text :: індекс оптових цін
+** Learner notes
+*** note-s-1183080-001-001
+:PROPERTIES:
+:END:
+- UK :: Показник зміни цін між підприємствами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1183080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今月は卸売物価指数が上がった。
+- READING :: こんげつはおろしうりぶっかしすうがあがった。
+- UK :: Цього місяця індекс оптових цін зріс.
+- FOCUS :: 卸売物価指数
+
+* Sense s-1183080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fc6b10a8ae1bc2833aa55cd023b47661f551636135dddc923c2687f5a0f46079
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1183080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Großhandelspreisindex
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1183080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1183080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 10
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おろしうりぶっかしすう
+** Accent accent-rd-1183080-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1183080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おろしうりぶっかしすう

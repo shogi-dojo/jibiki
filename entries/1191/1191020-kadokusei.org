@@ -1,0 +1,116 @@
+#+TITLE: 可読性
+#+JMDICT_ID: 1191020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かどくせい
+#+ROMAJI: kadokusei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1191020-001
+:PROPERTIES:
+:TEXT: 可読性
+:END:
+** Reading rd-1191020-001
+:PROPERTIES:
+:TEXT: かどくせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1191020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9c15f5eabb37716fa3a02c77d7e8b0c8642d7bb9a542828b475ad27ffbb4d434
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- readability
+- legibility
+** Ukrainian glosses
+*** uk-s-1191020-001-001
+:PROPERTIES:
+:END:
+- text :: читабельність; розбірливість
+** Learner notes
+*** note-s-1191020-001-001
+:PROPERTIES:
+:END:
+- UK :: Наскільки легко читати текст чи код.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1191020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コードの可読性を上げるためにコメントを書いた。
+- READING :: こーどのかどくせいをあげるためにこめんとをかいた。
+- UK :: Я написав коментарі, щоб код було легше читати.
+- FOCUS :: 可読性
+
+* Sense s-1191020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 216eb25380580ce051d119953b85ec293e63be8a095b1d1d22c62a2ec26b78aa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1191020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lesbarkeit
+** Ukrainian glosses
+
+* Sense s-1191020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a27d010109732fb325db482e63e00dff997329d196b5605ae88916b70b56ac27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1191020-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: olvashatóság
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1191020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1191020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かどくせい

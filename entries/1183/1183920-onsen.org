@@ -1,0 +1,123 @@
+#+TITLE: 音栓
+#+JMDICT_ID: 1183920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おんせん
+#+ROMAJI: onsen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1183920-001
+:PROPERTIES:
+:TEXT: 音栓
+:END:
+** Reading rd-1183920-001
+:PROPERTIES:
+:TEXT: おんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1183920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6df867cc5d8d7405f749b008d5204dd1e643a74afa3d525d75766e1cb32742e4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- organ stop
+** Ukrainian glosses
+*** uk-s-1183920-001-001
+:PROPERTIES:
+:END:
+- text :: регістр органа
+** Learner notes
+*** note-s-1183920-001-001
+:PROPERTIES:
+:END:
+- UK :: Важіль, що вмикає певний ряд труб органа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1183920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オルガン奏者は音栓を引いて音色を変えた。
+- READING :: おるがんそうしゃはおんせんをひいてねいろをかえた。
+- UK :: Органіст витягнув регістр і змінив тембр.
+- FOCUS :: 音栓
+
+* Sense s-1183920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa31ccbf195584eacdfcfb76253149deb7a7956ea9f8ba1927d021de16b1859a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1183920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Orgelregister
+*** en-s-1183920-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Registerzug
+** Ukrainian glosses
+
+* Sense s-1183920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 169d09a70a7a0855e60df2940968d966e723e7a63aa9c7337faace932ea7ed7e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1183920-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orgelregister
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1183920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1183920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おんせん

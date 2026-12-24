@@ -1,0 +1,123 @@
+#+TITLE: 黄鯛
+#+JMDICT_ID: 1182150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きだい
+#+ROMAJI: kidai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1182150-001
+:PROPERTIES:
+:TEXT: 黄鯛
+:END:
+** Reading rd-1182150-001
+:PROPERTIES:
+:TEXT: きだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1182150-002
+:PROPERTIES:
+:TEXT: キダイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1182150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f424d684e5547da44fc5fa3cee964197a1a16436279a7c8c8ce0e08caffa4aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- yellowback sea bream (Dentex tumifrons)
+** Ukrainian glosses
+*** uk-s-1182150-001-001
+:PROPERTIES:
+:END:
+- text :: кідай (жовтоспинний морський лящ)
+** Learner notes
+*** note-s-1182150-001-001
+:PROPERTIES:
+:END:
+- UK :: Морська риба, споріднена з тай; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1182150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 魚屋でキダイを買って塩焼きにした。
+- READING :: さかなやできだいをかってしおやきにした。
+- UK :: Я купив у рибній крамниці кідай і засмажив його з сіллю.
+- FOCUS :: キダイ
+
+* Sense s-1182150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3df8dfa38ea3ac99b877466a336a534e2e651f1d5d83f3e31205e9297e5c0b6f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1182150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gelbe Meerbrasse
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1182150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1182150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きだい
+** Accent accent-rd-1182150-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1182150-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: キダイ

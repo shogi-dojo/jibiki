@@ -1,0 +1,101 @@
+#+TITLE: 塩風呂
+#+JMDICT_ID: 1178850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しおぶろ
+#+ROMAJI: shioburo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1178850-001
+:PROPERTIES:
+:TEXT: 塩風呂
+:END:
+** Written form wf-1178850-002
+:PROPERTIES:
+:TEXT: 潮風呂
+:END:
+** Reading rd-1178850-001
+:PROPERTIES:
+:TEXT: しおぶろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1178850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ba962ea07f989e5688d4d1f7cd5080a17ba58c444af13c3518a0211c126a790
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (hot) saltwater bath
+** Ukrainian glosses
+*** uk-s-1178850-001-001
+:PROPERTIES:
+:END:
+- text :: солона ванна
+** Learner notes
+*** note-s-1178850-001-001
+:PROPERTIES:
+:END:
+- UK :: Гаряча ванна з морською водою чи сіллю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1178850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 旅館で温かい塩風呂に入った。
+- READING :: りょかんであたたかいしおぶろにはいった。
+- UK :: У готелі я прийняв гарячу солону ванну.
+- FOCUS :: 塩風呂
+
+* Sense s-1178850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2b0f9c106c8c1b0d230f9ff416fd5575f3d7e597142371455fe77da9880748b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1178850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Salzwasserbad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1178850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1178850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しおぶろ

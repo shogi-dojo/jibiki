@@ -1,0 +1,142 @@
+#+TITLE: 音容
+#+JMDICT_ID: 1184100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おんよう
+#+ROMAJI: onyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1184100-001
+:PROPERTIES:
+:TEXT: 音容
+:END:
+** Reading rd-1184100-001
+:PROPERTIES:
+:TEXT: おんよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1184100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 560cb6a6eb0d86c4cfb04dac87d3f4bf3c6a9b1d5ebfa046bdb585593e6757c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- visage
+- voice and countenance
+** Ukrainian glosses
+*** uk-s-1184100-001-001
+:PROPERTIES:
+:END:
+- text :: голос і обличчя
+** Learner notes
+*** note-s-1184100-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне: як людина виглядала й говорила, часто про покійного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1184100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 亡き祖父の音容が今も目に浮かぶ。
+- READING :: なきそふのおんようがいまもめにうかぶ。
+- UK :: Я досі бачу перед собою обличчя й чую голос покійного дідуся.
+- FOCUS :: 音容
+
+* Sense s-1184100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea9d90e30fc6191ea784a8e378961d0fc95adb88b42c0941f7c733f3eae14f61
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1184100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stimme und Miene
+** Ukrainian glosses
+
+* Sense s-1184100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 38796a6fadd1ba27a7ebe623d742e77d0cf3df109b4c0bf621cddf620c6c161e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1184100-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arc
+*** en-s-1184100-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tekintet
+** Ukrainian glosses
+
+* Sense s-1184100-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 28c266658cac4b77c6308a023770e511044bc42cbe6741a7dbbf89fe04c53f81
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1184100-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anlete
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1184100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1184100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おんよう

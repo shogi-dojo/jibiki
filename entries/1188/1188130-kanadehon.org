@@ -1,0 +1,115 @@
+#+TITLE: 仮名手本
+#+JMDICT_ID: 1188130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かなでほん
+#+ROMAJI: kanadehon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1188130-001
+:PROPERTIES:
+:TEXT: 仮名手本
+:END:
+** Reading rd-1188130-001
+:PROPERTIES:
+:TEXT: かなでほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1188130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 88c0e54d3dd59ab3ce7e729d412f55451a72a40442113abc4dbb7b4aac4f50f4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese kana copybook
+** Ukrainian glosses
+*** uk-s-1188130-001-001
+:PROPERTIES:
+:END:
+- text :: прописи кани
+** Learner notes
+*** note-s-1188130-001-001
+:PROPERTIES:
+:END:
+- UK :: Зразки знаків кани для навчання письма.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1188130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は仮名手本を見て字の練習をした。
+- READING :: そぼはかなでほんをみてじのれんしゅうをした。
+- UK :: Бабуся тренувалася писати за прописами кани.
+- FOCUS :: 仮名手本
+
+* Sense s-1188130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 917b15db51429adb16a4586dd2629449c279fc6ddf02621032acd5911f67f0fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übungsbuch für Hiragana (mit dem Iroha-Gedicht als Vorlage)
+** Ukrainian glosses
+
+* Sense s-1188130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: acda9517803f88688d633f4afcea495995d4417541ee7927e79092276b12a73a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188130-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Iroha-Gedicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1188130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1188130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かなでほん

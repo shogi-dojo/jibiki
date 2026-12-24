@@ -1,0 +1,141 @@
+#+TITLE: 塩化水素
+#+JMDICT_ID: 1178650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんかすいそ
+#+ROMAJI: enkasuiso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1178650-001
+:PROPERTIES:
+:TEXT: 塩化水素
+:END:
+** Reading rd-1178650-001
+:PROPERTIES:
+:TEXT: えんかすいそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1178650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37dace8e985b88ea0ff2ca5afe02f4064458c4e83b3eeb7e0cc443d2c10d611d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+** English glosses
+- hydrogen chloride
+** Ukrainian glosses
+*** uk-s-1178650-001-001
+:PROPERTIES:
+:END:
+- text :: хлороводень
+** Learner notes
+*** note-s-1178650-001-001
+:PROPERTIES:
+:END:
+- UK :: Газ HCl; його розчин у воді — соляна кислота.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1178650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 塩化水素を水に溶かすと塩酸になる。
+- READING :: えんかすいそをみずにとかすとえんさんになる。
+- UK :: Якщо розчинити хлороводень у воді, вийде соляна кислота.
+- FOCUS :: 塩化水素
+
+* Sense s-1178650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 554a8817d3d1ea4ad8c18c3c4b07c516244e0a601d6e2f027912c93d2c409fc3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1178650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chlorwasserstoff
+** Ukrainian glosses
+
+* Sense s-1178650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 970f4c77b20f649cc2c24fb44c7a9a51f62cdb0735adefa68354be8044aa4bc4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1178650-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cloruro de hidrógeno
+*** en-s-1178650-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ácido clorhídrico
+** Ukrainian glosses
+
+* Sense s-1178650-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 65fd9d76a975f28a38dc5e8d47012cd63217ac235d564f6b9905bf7c2d8f8b6c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1178650-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: klorväte
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1178650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1178650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: えんかすいそ

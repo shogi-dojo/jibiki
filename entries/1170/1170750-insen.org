@@ -1,0 +1,79 @@
+#+TITLE: 隠線
+#+JMDICT_ID: 1170750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんせん
+#+ROMAJI: insen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1170750-001
+:PROPERTIES:
+:TEXT: 隠線
+:END:
+** Reading rd-1170750-001
+:PROPERTIES:
+:TEXT: いんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1170750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 51dfe7a4f7722eb007f424e5b0e147e554f8617d7604c693459137758a53325c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hidden line
+** Ukrainian glosses
+*** uk-s-1170750-001-001
+:PROPERTIES:
+:END:
+- text :: невидима лінія
+** Learner notes
+*** note-s-1170750-001-001
+:PROPERTIES:
+:END:
+- UK :: У кресленні й комп'ютерній графіці — лінія, закрита іншими частинами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1170750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図面では隠線を点線で描く。
+- READING :: ずめんではいんせんをてんせんでかく。
+- UK :: На кресленні невидимі лінії позначають пунктиром.
+- FOCUS :: 隠線
+
+* Pronunciation
+** Accent accent-rd-1170750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1170750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いんせん

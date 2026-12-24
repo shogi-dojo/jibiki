@@ -1,0 +1,107 @@
+#+TITLE: 仮払い
+#+JMDICT_ID: 1188030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かりばらい
+#+ROMAJI: karibarai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1188030-001
+:PROPERTIES:
+:TEXT: 仮払い
+:END:
+** Reading rd-1188030-001
+:PROPERTIES:
+:TEXT: かりばらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1188030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f27a78ca987f182c9f962bb96985f5ab4749ff7e8b91047148122a5fa652d3b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- temporary advance (of money)
+** Ukrainian glosses
+*** uk-s-1188030-001-001
+:PROPERTIES:
+:END:
+- text :: аванс; підзвітні гроші
+** Learner notes
+*** note-s-1188030-001-001
+:PROPERTIES:
+:END:
+- UK :: Гроші, видані наперед, з остаточним розрахунком пізніше; як дієслово — 仮払いする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1188030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 出張の前に会社から旅費を仮払いしてもらった。
+- READING :: しゅっちょうのまえにかいしゃからりょひをかりばらいしてもらった。
+- UK :: Перед відрядженням фірма видала мені аванс на дорогу.
+- FOCUS :: 仮払い
+
+* Sense s-1188030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6dd1aa26ce5f52b79e35b83df19c0cb01a49c6034d95addbec6c32803ddfd799
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1188030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anzahlung
+*** en-s-1188030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorläufige Zahlung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1188030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1188030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かりばらい

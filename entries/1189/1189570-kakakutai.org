@@ -1,0 +1,113 @@
+#+TITLE: 価格帯
+#+JMDICT_ID: 1189570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かかくたい
+#+ROMAJI: kakakutai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1189570-001
+:PROPERTIES:
+:TEXT: 価格帯
+:END:
+** Reading rd-1189570-001
+:PROPERTIES:
+:TEXT: かかくたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1189570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 34e50850f2f5a4eedd8795be95bb4c0edc8d5e042b0aeb68daa01876e3d7df12
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- price range
+** Ukrainian glosses
+*** uk-s-1189570-001-001
+:PROPERTIES:
+:END:
+- text :: ціновий діапазон
+** Learner notes
+*** note-s-1189570-001-001
+:PROPERTIES:
+:END:
+- UK :: Від найнижчої до найвищої ціни в групі товарів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1189570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店は手ごろな価格帯の服が多い。
+- READING :: このみせはてごろなかかくたいのふくがおおい。
+- UK :: У цій крамниці багато одягу в доступному ціновому діапазоні.
+- FOCUS :: 価格帯
+
+* Sense s-1189570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 13a4087aadabf4a7b3e4e3ea72029f9167781b2eb1c3b11a98c1fa325b4112ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1189570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Preisbereich
+*** en-s-1189570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Preisklasse
+*** en-s-1189570-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Preisspanne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1189570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1189570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かかくたい
