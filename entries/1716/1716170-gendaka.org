@@ -1,0 +1,131 @@
+#+TITLE: 現高
+#+JMDICT_ID: 1716170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんだか
+#+ROMAJI: gendaka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1716170-001
+:PROPERTIES:
+:TEXT: 現高
+:END:
+** Reading rd-1716170-001
+:PROPERTIES:
+:TEXT: げんだか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1716170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 79a5c1263cf9d9de533853b80232ced7262e4bd3220720cfcc77053784986e80
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- the present amount
+- amount on hand
+** Ukrainian glosses
+*** uk-s-1716170-001-001
+:PROPERTIES:
+:END:
+- text :: наявна кількість; залишок
+** Learner notes
+*** note-s-1716170-001-001
+:PROPERTIES:
+:END:
+- UK :: Те, що є на руках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1716170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 在庫の現高を調べた。
+- READING :: ざいこのげんだかをしらべた。
+- UK :: Я перевірив наявний залишок на складі.
+- FOCUS :: 現高
+
+* Sense s-1716170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7b7a39e518bc6c3e79da92843b537951c950dac633f4d2faa1cf265854c03b42
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gegenwärtige Höhe
+*** en-s-1716170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gegenwärtiger Stand
+*** en-s-1716170-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gegenwärtiger Wert
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1716170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1716170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんだか
+** Accent accent-rd-1716170-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1716170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんだか

@@ -1,0 +1,97 @@
+#+TITLE: 仲裁裁定
+#+JMDICT_ID: 1695950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうさいさいてい
+#+ROMAJI: chuusaisaitei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1695950-001
+:PROPERTIES:
+:TEXT: 仲裁裁定
+:END:
+** Reading rd-1695950-001
+:PROPERTIES:
+:TEXT: ちゅうさいさいてい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1695950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 97ea20e7571cad0b2f5025e6caa2d7f4bde0a1229a5fb8ef50ee4f654c1228a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- settlement by arbitration
+** Ukrainian glosses
+*** uk-s-1695950-001-001
+:PROPERTIES:
+:END:
+- text :: арбітражне рішення
+** Learner notes
+*** note-s-1695950-001-001
+:PROPERTIES:
+:END:
+- UK :: Врегулювання суперечки третейським судом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1695950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 労使は仲裁裁定に従うことにした。
+- READING :: ろうしはちゅうさいさいていにしたがうことにした。
+- UK :: Профспілка й керівництво погодилися виконати арбітражне рішення.
+- FOCUS :: 仲裁裁定
+
+* Sense s-1695950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2bfc2167fc6a00333ba8a6185b3784c13b97249db36126d68ff517d6dde34ba8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1695950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schiedsspruch eines Vermittlers
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1695950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1695950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちゅうさいさいてい

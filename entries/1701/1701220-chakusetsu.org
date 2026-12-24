@@ -1,0 +1,100 @@
+#+TITLE: 着雪
+#+JMDICT_ID: 1701220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゃくせつ
+#+ROMAJI: chakusetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1701220-001
+:PROPERTIES:
+:TEXT: 着雪
+:END:
+** Reading rd-1701220-001
+:PROPERTIES:
+:TEXT: ちゃくせつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1701220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 20d0d7167461bb085db49cc23c72ae596940208f99da53e57e8041c0aca6129b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- accretion of snow (on power lines, tree branches, etc.)
+- snow sticking to surfaces
+** Ukrainian glosses
+*** uk-s-1701220-001-001
+:PROPERTIES:
+:END:
+- text :: налипання снігу
+** Learner notes
+*** note-s-1701220-001-001
+:PROPERTIES:
+:END:
+- UK :: На дротах, гілках тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1701220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電線に着雪して、停電が起きた。
+- READING :: でんせんにちゃくせつして、ていでんがおきた。
+- UK :: На проводах налип сніг, і зникло світло.
+- FOCUS :: 着雪
+
+* Sense s-1701220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b94f5020eb831d0381d1b8194446d2c2545e4185e196d0f7d81d0719e8321c8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1701220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anhäufung von Schnee (z.B. auf Ästen od. elektr. Leitungen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1701220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1701220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちゃくせつ

@@ -1,0 +1,114 @@
+#+TITLE: 夏風邪
+#+JMDICT_ID: 1719070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なつかぜ
+#+ROMAJI: natsukaze
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1719070-001
+:PROPERTIES:
+:TEXT: 夏風邪
+:END:
+** Written form wf-1719070-002
+:PROPERTIES:
+:TEXT: 夏かぜ
+:END:
+*** Information
+- sK
+** Reading rd-1719070-001
+:PROPERTIES:
+:TEXT: なつかぜ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1719070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7b2d18cef8d608254ead9811c2d44d12b47b19a6fdd4c3024450ffa5cc5cf3e4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 風邪
+** English glosses
+- summer cold (illness)
+- summer flu
+** Ukrainian glosses
+*** uk-s-1719070-001-001
+:PROPERTIES:
+:END:
+- text :: літня застуда
+** Learner notes
+*** note-s-1719070-001-001
+:PROPERTIES:
+:END:
+- UK :: Застуда влітку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1719070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏風邪をひいて、なかなか治らない。
+- READING :: なつかぜをひいて、なかなかなおらない。
+- UK :: Я підхопив літню застуду, і вона ніяк не минає.
+- FOCUS :: 夏風邪
+
+* Sense s-1719070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a55fdfc79b4a62a301169403644947d3e44699cdf732581bf9c092187c9b58bc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1719070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sommerliche Erkältung
+*** en-s-1719070-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sommererkältung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1719070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1719070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なつかぜ

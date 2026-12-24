@@ -1,0 +1,131 @@
+#+TITLE: 嵩上げ
+#+JMDICT_ID: 1709820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かさあげ
+#+ROMAJI: kasaage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1709820-001
+:PROPERTIES:
+:TEXT: 嵩上げ
+:END:
+** Written form wf-1709820-002
+:PROPERTIES:
+:TEXT: かさ上げ
+:END:
+** Reading rd-1709820-001
+:PROPERTIES:
+:TEXT: かさあげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1709820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 901218a99ac7f12ce476618b9780f1ebcda6b49de1d43e02ca057b5c9fcdcfdc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- raising (an embankment, levee, etc.)
+** Ukrainian glosses
+*** uk-s-1709820-001-001
+:PROPERTIES:
+:END:
+- text :: нарощування
+** Learner notes
+*** note-s-1709820-001-001
+:PROPERTIES:
+:END:
+- UK :: Підвищення дамби чи насипу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1709820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 洪水に備えて堤防の嵩上げが行われた。
+- READING :: こうずいにそなえてていぼうのかさあげがおこなわれた。
+- UK :: На випадок повені дамбу наростили.
+- FOCUS :: 嵩上げ
+
+* Sense s-1709820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c3d8ebcb2d16a6c6a6c984850d8d02f3335c49b640b7f3b58bf8e09e59480555
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- increasing (a budget, fees, etc.)
+- raising
+- inflating (figures)
+- padding (an expense account, bill, etc.)
+** Ukrainian glosses
+*** uk-s-1709820-002-001
+:PROPERTIES:
+:END:
+- text :: збільшення; роздування
+** Learner notes
+*** note-s-1709820-002-001
+:PROPERTIES:
+:END:
+- UK :: Про бюджет, плату, цифри.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1709820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cead4fb562e5ec9188ebb1ba581ed9be48798f5435cefc59a8cd45de2ad42230
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1709820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erhöhung (eines Dammes, einer Forderung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1709820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1709820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かさあげ

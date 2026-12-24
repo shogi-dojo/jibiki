@@ -1,0 +1,137 @@
+#+TITLE: 炊さん
+#+JMDICT_ID: 1713630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すいさん
+#+ROMAJI: suisan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1713630-001
+:PROPERTIES:
+:TEXT: 炊さん
+:END:
+** Written form wf-1713630-002
+:PROPERTIES:
+:TEXT: 炊爨
+:END:
+** Reading rd-1713630-001
+:PROPERTIES:
+:TEXT: すいさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1713630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3f0d9a3bb846dc07ea5844735f9621593eb461187a0ede5e2776f301fba2c8ae
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- cooking (rice, grains)
+** Ukrainian glosses
+*** uk-s-1713630-001-001
+:PROPERTIES:
+:END:
+- text :: варіння рису
+** Learner notes
+*** note-s-1713630-001-001
+:PROPERTIES:
+:END:
+- UK :: Приготування крупи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1713630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 避難所で炊さんの手伝いをした。
+- READING :: ひなんじょですいさんのてつだいをした。
+- UK :: У притулку для евакуйованих я допомагав варити рис.
+- FOCUS :: 炊さん
+
+* Sense s-1713630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 707073c8251e845626eea686f290be0770ceb654a3c9cbc318e5a54027cdd9b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (Reis) kochen
+*** en-s-1713630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reiskochen
+*** en-s-1713630-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kochen
+** Ukrainian glosses
+
+* Sense s-1713630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f2cadf85e6a19eb05ab45847212cac42df398e5c222df94b383763dc5a83b06f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713630-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sütés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1713630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1713630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: すいさん

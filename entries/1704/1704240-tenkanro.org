@@ -1,0 +1,97 @@
+#+TITLE: 転換炉
+#+JMDICT_ID: 1704240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんかんろ
+#+ROMAJI: tenkanro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1704240-001
+:PROPERTIES:
+:TEXT: 転換炉
+:END:
+** Reading rd-1704240-001
+:PROPERTIES:
+:TEXT: てんかんろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1704240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9915adeb33e035ae1d23134d273df947a9bdd89f8071f5583f183b1bbf47e66
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- converter reactor
+** Ukrainian glosses
+*** uk-s-1704240-001-001
+:PROPERTIES:
+:END:
+- text :: реактор-конвертер
+** Learner notes
+*** note-s-1704240-001-001
+:PROPERTIES:
+:END:
+- UK :: Ядерний реактор, що перетворює сировину на паливо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1704240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 研究所では新型の転換炉を開発していた。
+- READING :: けんきゅうじょではしんがたのてんかんろをかいはつしていた。
+- UK :: У дослідному інституті розробляли реактор-конвертер нового типу.
+- FOCUS :: 転換炉
+
+* Sense s-1704240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e84cb3d0eb0d827e78c63fb43f6dadc11feda215eced35f702d24b9b0fda53b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1704240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konverterreaktor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1704240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1704240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: てんかんろ

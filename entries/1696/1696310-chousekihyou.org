@@ -1,0 +1,98 @@
+#+TITLE: 潮汐表
+#+JMDICT_ID: 1696310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうせきひょう
+#+ROMAJI: chousekihyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1696310-001
+:PROPERTIES:
+:TEXT: 潮汐表
+:END:
+** Reading rd-1696310-001
+:PROPERTIES:
+:TEXT: ちょうせきひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1696310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c535fc047ec5ad45825882c86a47b9c6369cd8418fc3004cc07c7e04edcf4d55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tide table
+- tide charts
+** Ukrainian glosses
+*** uk-s-1696310-001-001
+:PROPERTIES:
+:END:
+- text :: таблиця припливів
+** Learner notes
+*** note-s-1696310-001-001
+:PROPERTIES:
+:END:
+- UK :: Розклад припливів і відпливів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1696310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 釣りに行く前に潮汐表を確認した。
+- READING :: つりにいくまえにちょうせきひょうをかくにんした。
+- UK :: Перед риболовлею я перевірив таблицю припливів.
+- FOCUS :: 潮汐表
+
+* Sense s-1696310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d2a2490c5c6a02f4222f95e1337644e6996b81593899c84caa2b409c5e436892
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1696310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gezeitentafel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1696310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1696310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちょうせきひょう

@@ -1,0 +1,114 @@
+#+TITLE: 年金基金
+#+JMDICT_ID: 1731130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねんきんききん
+#+ROMAJI: nenkinkikin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1731130-001
+:PROPERTIES:
+:TEXT: 年金基金
+:END:
+** Reading rd-1731130-001
+:PROPERTIES:
+:TEXT: ねんきんききん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1731130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 450a27dcb327d7ef1a33a7e160b94b8192c0e07e296c5daf11ea7acc1cc57826
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pension fund
+** Ukrainian glosses
+*** uk-s-1731130-001-001
+:PROPERTIES:
+:END:
+- text :: пенсійний фонд
+** Learner notes
+*** note-s-1731130-001-001
+:PROPERTIES:
+:END:
+- UK :: Фонд для виплати пенсій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1731130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社には独自の年金基金がある。
+- READING :: かいしゃにはどくじのねんきんききんがある。
+- UK :: У компанії є власний пенсійний фонд.
+- FOCUS :: 年金基金
+
+* Sense s-1731130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 477a603b308a566c914f04f41ff0ea34d1274b96e3bcabb264b43b623a0724ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1731130-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pensioenfonds
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1731130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1731130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ねんきんききん
+** Accent accent-rd-1731130-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1731130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ねんきんききん

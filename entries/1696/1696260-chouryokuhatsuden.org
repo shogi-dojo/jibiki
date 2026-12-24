@@ -1,0 +1,97 @@
+#+TITLE: 潮力発電
+#+JMDICT_ID: 1696260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうりょくはつでん
+#+ROMAJI: chouryokuhatsuden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1696260-001
+:PROPERTIES:
+:TEXT: 潮力発電
+:END:
+** Reading rd-1696260-001
+:PROPERTIES:
+:TEXT: ちょうりょくはつでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1696260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 11249235b9f1fc6d033121d670af06d1dab9110aafe956cc572ef861d64a367d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tidal power generation
+** Ukrainian glosses
+*** uk-s-1696260-001-001
+:PROPERTIES:
+:END:
+- text :: припливна енергетика
+** Learner notes
+*** note-s-1696260-001-001
+:PROPERTIES:
+:END:
+- UK :: Отримання електрики з енергії припливів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1696260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 潮力発電は月の力を利用する。
+- READING :: ちょうりょくはつでんはつきのちからをりようする。
+- UK :: Припливна енергетика використовує силу тяжіння Місяця.
+- FOCUS :: 潮力発電
+
+* Sense s-1696260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0e63d6889f9fedd69853a7a0fffc84c38415652c9fc94bc6c103acf63b6edf1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1696260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stromerzeugung aus Gezeitenkraft
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1696260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1696260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちょうりょくはつでん

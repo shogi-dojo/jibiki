@@ -1,0 +1,134 @@
+#+TITLE: 石粉
+#+JMDICT_ID: 1703190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いしこ
+#+ROMAJI: ishiko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1703190-001
+:PROPERTIES:
+:TEXT: 石粉
+:END:
+** Reading rd-1703190-001
+:PROPERTIES:
+:TEXT: いしこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1703190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 352745b2a470ca0460671b266d714ece78582cb3e9bd1944957dcf9b496de87e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stone dust
+- feldspar dust
+- limestone powder
+** Ukrainian glosses
+*** uk-s-1703190-001-001
+:PROPERTIES:
+:END:
+- text :: кам'яний порошок
+** Learner notes
+*** note-s-1703190-001-001
+:PROPERTIES:
+:END:
+- UK :: Подрібнений польовий шпат чи вапняк.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1703190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 石粉は粘土に混ぜて使う。
+- READING :: いしこはねんどにまぜてつかう。
+- UK :: Кам'яний порошок додають до глини.
+- FOCUS :: 石粉
+
+* Sense s-1703190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c41aadd8d63f37b89837389434194dea0a19e10f1392f3f8bb18fce434309ba4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steinstaub
+** Ukrainian glosses
+
+* Sense s-1703190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f2565fc7fcf01410a9dc4d9f1a938300ee265500b6b52e6b8b09e25b3bbb037a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703190-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feldspat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1703190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1703190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いしこ
+** Accent accent-rd-1703190-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1703190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いしこ

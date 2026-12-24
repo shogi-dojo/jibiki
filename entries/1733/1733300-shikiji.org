@@ -1,0 +1,106 @@
+#+TITLE: 式次
+#+JMDICT_ID: 1733300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しきじ
+#+ROMAJI: shikiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1733300-001
+:PROPERTIES:
+:TEXT: 式次
+:END:
+** Reading rd-1733300-001
+:PROPERTIES:
+:TEXT: しきじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1733300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19bd16a17158d9b5aa4249d07b1f8bdc7426cabd81f7a8614694a191842bd080
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- program of a ceremony
+- programme of a ceremony
+** Ukrainian glosses
+*** uk-s-1733300-001-001
+:PROPERTIES:
+:END:
+- text :: програма церемонії
+** Learner notes
+*** note-s-1733300-001-001
+:PROPERTIES:
+:END:
+- UK :: Порядок проведення урочистостей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1733300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 卒業式の式次が配られた。
+- READING :: そつぎょうしきのしきじがくばられた。
+- UK :: Роздали програму випускної церемонії.
+- FOCUS :: 式次
+
+* Sense s-1733300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d28edaf0badaf561c6cbed8ef73b70e5cdf0847d3461d51d86f5b2e613eb15d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1733300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ablauf einer Zeremonie
+*** en-s-1733300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Programm einer Feier
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1733300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1733300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しきじ

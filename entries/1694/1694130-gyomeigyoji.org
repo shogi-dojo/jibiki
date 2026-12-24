@@ -1,0 +1,98 @@
+#+TITLE: 御名御璽
+#+JMDICT_ID: 1694130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎょめいぎょじ
+#+ROMAJI: gyomeigyoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1694130-001
+:PROPERTIES:
+:TEXT: 御名御璽
+:END:
+** Reading rd-1694130-001
+:PROPERTIES:
+:TEXT: ぎょめいぎょじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1694130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e33c802e670d803ce3a980ac9b39621133a2eec7c204ed62c5ae74e1eab74b4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- privy seal
+- imperial seal
+** Ukrainian glosses
+*** uk-s-1694130-001-001
+:PROPERTIES:
+:END:
+- text :: ім'я та печатка імператора
+** Learner notes
+*** note-s-1694130-001-001
+:PROPERTIES:
+:END:
+- UK :: Підпис і печатка на офіційних документах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1694130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 詔書の最後には御名御璽が記されている。
+- READING :: しょうしょのさいごにはぎょめいぎょじがしるされている。
+- UK :: Наприкінці імператорського рескрипту стоять ім'я та печатка імператора.
+- FOCUS :: 御名御璽
+
+* Sense s-1694130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a77b97dc3ea740af0dd79b2f49a36689a79b1ad0acc7197e65f9b5e00723c9ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1694130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterschrift und Siegel des Kaisers
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1694130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1694130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぎょめいぎょじ

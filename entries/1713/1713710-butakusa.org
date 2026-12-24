@@ -1,0 +1,173 @@
+#+TITLE: 豚草
+#+JMDICT_ID: 1713710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶたくさ
+#+ROMAJI: butakusa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1713710-001
+:PROPERTIES:
+:TEXT: 豚草
+:END:
+** Reading rd-1713710-001
+:PROPERTIES:
+:TEXT: ぶたくさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1713710-002
+:PROPERTIES:
+:TEXT: ブタクサ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1713710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b0248e105c059f609a9b826083872265e000e0eb3e977785ea3574d7b1073cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- ragweed (Ambrosia artemisiifolia)
+** Ukrainian glosses
+*** uk-s-1713710-001-001
+:PROPERTIES:
+:END:
+- text :: амброзія полинолиста
+** Learner notes
+*** note-s-1713710-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина Ambrosia artemisiifolia; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1713710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋になると豚草の花粉で鼻がむずむずする。
+- READING :: あきになるとぶたくさのかふんではながむずむずする。
+- UK :: Восени від пилку амброзії свербить у носі.
+- FOCUS :: 豚草
+
+* Sense s-1713710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3cb1192869efeaa7239e9f3a779aed3cf3c7e9455437fa52a9473e9f900fbca0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: echtes Traubenkraut
+*** en-s-1713710-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ambrosia artemisiaefolia var. elatior
+** Ukrainian glosses
+
+* Sense s-1713710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4a64ecdd3b5d02bcc3b4247f48b025d65ecc7339c92723da36ce614c276e4132
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1713710-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aggófű
+*** en-s-1713710-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ambrózia
+*** en-s-1713710-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parlagfű
+*** en-s-1713710-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Szent Jakab füve
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1713710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1713710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶたくさ
+** Accent accent-rd-1713710-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1713710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ブタクサ

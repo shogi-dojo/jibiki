@@ -1,0 +1,157 @@
+#+TITLE: 石鯛
+#+JMDICT_ID: 1703320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いしだい
+#+ROMAJI: ishidai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1703320-001
+:PROPERTIES:
+:TEXT: 石鯛
+:END:
+** Reading rd-1703320-001
+:PROPERTIES:
+:TEXT: いしだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1703320-002
+:PROPERTIES:
+:TEXT: イシダイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1703320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 38afd5c6ad2b88294223d754122ba44aff7714141e6b1291c676bbd61a78c508
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- striped beakfish (Oplegnathus fasciatus)
+** Ukrainian glosses
+*** uk-s-1703320-001-001
+:PROPERTIES:
+:END:
+- text :: смугастий оплегнат
+** Learner notes
+*** note-s-1703320-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба Oplegnathus fasciatus; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1703320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 磯で大きな石鯛を釣った。
+- READING :: いそでおおきないしだいをつった。
+- UK :: На скелястому березі я впіймав великого смугастого оплегната.
+- FOCUS :: 石鯛
+
+* Sense s-1703320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d67dc7f8fe6c8cc073340d60497fa18da8cc0bb345971c56246fd1f48a689e88
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Papageienfisch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1703320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1703320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いしだい
+** Accent accent-rd-1703320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1703320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いしだい
+** Accent accent-rd-1703320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1703320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: イシダイ
+** Accent accent-rd-1703320-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1703320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: イシダイ

@@ -1,0 +1,133 @@
+#+TITLE: 人間疎外
+#+JMDICT_ID: 1730920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にんげんそがい
+#+ROMAJI: ningensogai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1730920-001
+:PROPERTIES:
+:TEXT: 人間疎外
+:END:
+** Reading rd-1730920-001
+:PROPERTIES:
+:TEXT: にんげんそがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1730920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dec49d48928717a4085fd412121376e4acddd2997ab3eebc6788c35ae3e745a0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dehumanization
+- dehumanisation
+** Ukrainian glosses
+*** uk-s-1730920-001-001
+:PROPERTIES:
+:END:
+- text :: дегуманізація; відчуження людини
+** Learner notes
+*** note-s-1730920-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1730920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 機械化が人間疎外を生むと言われた。
+- READING :: きかいかがにんげんそがいをうむといわれた。
+- UK :: Казали, що механізація породжує відчуження людини.
+- FOCUS :: 人間疎外
+
+* Sense s-1730920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea9fe7037c6b7b8ae5b7cbb1205fc0e02258b1a13fc51a2defc18dcfbf182b88
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: menschliche Entfremdung
+** Ukrainian glosses
+
+* Sense s-1730920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 507b36c901063514b518448771d86e41104a7f1203d662ca66387c3236c6ebec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730920-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: avhumanisering
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1730920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1730920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にんげんそがい
+** Accent accent-rd-1730920-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1730920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にんげんそがい

@@ -1,0 +1,101 @@
+#+TITLE: 終発
+#+JMDICT_ID: 1698260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅうはつ
+#+ROMAJI: shuuhatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1698260-001
+:PROPERTIES:
+:TEXT: 終発
+:END:
+** Reading rd-1698260-001
+:PROPERTIES:
+:TEXT: しゅうはつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1698260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a3e3c43ca6f3ac2febe4f12ee029aba80e801d8f0ef1410420fe18ec9ec4754f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 始発・1
+** English glosses
+- last departure (of the day)
+- last train
+- last bus
+** Ukrainian glosses
+*** uk-s-1698260-001-001
+:PROPERTIES:
+:END:
+- text :: останній рейс
+** Learner notes
+*** note-s-1698260-001-001
+:PROPERTIES:
+:END:
+- UK :: Останнє відправлення за день.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1698260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 終発は夜十一時半だ。
+- READING :: しゅうはつはよるじゅういちじはんだ。
+- UK :: Останній рейс — о пів на дванадцяту ночі.
+- FOCUS :: 終発
+
+* Sense s-1698260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bb1e6b8839b217bbec933c6e129c0f2d3269876ea6ceacc5c315ffa655b6d362
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1698260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: der letzte Zug
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1698260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1698260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゅうはつ

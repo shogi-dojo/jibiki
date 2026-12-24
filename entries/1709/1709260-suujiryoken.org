@@ -1,0 +1,97 @@
+#+TITLE: 数次旅券
+#+JMDICT_ID: 1709260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すうじりょけん
+#+ROMAJI: suujiryoken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1709260-001
+:PROPERTIES:
+:TEXT: 数次旅券
+:END:
+** Reading rd-1709260-001
+:PROPERTIES:
+:TEXT: すうじりょけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1709260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b93f105226e74f4ae2d38f124d85f048599d870ab442b94aa6d983738c1bd32d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- passport valid for multiple journeys
+** Ukrainian glosses
+*** uk-s-1709260-001-001
+:PROPERTIES:
+:END:
+- text :: багаторазовий паспорт
+** Learner notes
+*** note-s-1709260-001-001
+:PROPERTIES:
+:END:
+- UK :: Паспорт для кількох поїздок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1709260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 出張が多いので数次旅券を作った。
+- READING :: しゅっちょうがおおいのですうじりょけんをつくった。
+- UK :: Через часті відрядження я оформив багаторазовий паспорт.
+- FOCUS :: 数次旅券
+
+* Sense s-1709260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a25fbf7b64c6c5261722cbf8f50704bcc2e8df0567d04177db4d29f2a3f4bde4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1709260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reisepass für mehrfache Reisen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1709260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1709260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: すうじりょけん

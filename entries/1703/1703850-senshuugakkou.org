@@ -1,0 +1,116 @@
+#+TITLE: 専修学校
+#+JMDICT_ID: 1703850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんしゅうがっこう
+#+ROMAJI: senshuugakkou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1703850-001
+:PROPERTIES:
+:TEXT: 専修学校
+:END:
+** Reading rd-1703850-001
+:PROPERTIES:
+:TEXT: せんしゅうがっこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1703850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b42fe999b94591b78c7653ce115240e1c02773f57ac4174590ba08e7eccfc038
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- specialized training college
+- advanced vocational school
+** Ukrainian glosses
+*** uk-s-1703850-001-001
+:PROPERTIES:
+:END:
+- text :: професійний коледж
+** Learner notes
+*** note-s-1703850-001-001
+:PROPERTIES:
+:END:
+- UK :: Спеціалізований навчальний заклад.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1703850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兄は専修学校で調理を学んだ。
+- READING :: あにはせんしゅうがっこうでちょうりをまなんだ。
+- UK :: Брат вивчав кулінарію в професійному коледжі.
+- FOCUS :: 専修学校
+
+* Sense s-1703850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 117c21459f8cd4b23aeb7d39ff49675d5eee6e15b75d58f18e27eedfc1caea29
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fachschule
+** Ukrainian glosses
+
+* Sense s-1703850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c62694c2c203386c2c3ca0c3b4e01519574ab5311b8d286418946bfc5c6787b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703850-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: yrkesskola
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1703850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1703850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せんしゅうがっこう

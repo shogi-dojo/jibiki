@@ -1,0 +1,117 @@
+#+TITLE: 文語文
+#+JMDICT_ID: 1723520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんごぶん
+#+ROMAJI: bungobun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1723520-001
+:PROPERTIES:
+:TEXT: 文語文
+:END:
+** Reading rd-1723520-001
+:PROPERTIES:
+:TEXT: ぶんごぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1723520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0e9ffd995b2442b36e68af183507957f7138f0faa98b6c92ad51e1a8b60ee696
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 口語文
+** English glosses
+- text written in literary style
+** Ukrainian glosses
+*** uk-s-1723520-001-001
+:PROPERTIES:
+:END:
+- text :: текст класичною писемною мовою
+** Learner notes
+*** note-s-1723520-001-001
+:PROPERTIES:
+:END:
+- UK :: Стиль бунґо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1723520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 明治時代の法律は文語文で書かれている。
+- READING :: めいじじだいのほうりつはぶんごぶんでかかれている。
+- UK :: Закони доби Мейдзі написано класичною писемною мовою.
+- FOCUS :: 文語文
+
+* Sense s-1723520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3c89d011817d378e73792bb41179c364ada35896f41760d4720e64d7cda0050d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1723520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Text in klassischem Japanisch
+** Ukrainian glosses
+
+* Sense s-1723520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 07aa0e74a10e5bb83d6c8692300f480dce542bae66eaf911e49e05a5d34a69cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1723520-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: irodalmi nyelv
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1723520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1723520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶんごぶん

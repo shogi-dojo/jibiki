@@ -1,0 +1,115 @@
+#+TITLE: 題簽
+#+JMDICT_ID: 1734880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいせん
+#+ROMAJI: daisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1734880-001
+:PROPERTIES:
+:TEXT: 題簽
+:END:
+** Reading rd-1734880-001
+:PROPERTIES:
+:TEXT: だいせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1734880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 08b88414d2c6f7db08f2325992a172fdd4b556e5625f861acafeecc4ed06dcb2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- slip of paper bearing a book's title (pasted inside the book)
+** Ukrainian glosses
+*** uk-s-1734880-001-001
+:PROPERTIES:
+:END:
+- text :: наклейка з назвою книжки
+** Learner notes
+*** note-s-1734880-001-001
+:PROPERTIES:
+:END:
+- UK :: Папірець із заголовком на обкладинці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1734880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い和本の題簽がはがれかけている。
+- READING :: ふるいわほんのだいせんがはがれかけている。
+- UK :: Наклейка з назвою на старій японській книжці відклеюється.
+- FOCUS :: 題簽
+
+* Sense s-1734880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 65747fbce0e1603c0550ae8b5b37954baff5ce1d798d40f77cea86ce5904b7a4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1734880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Papier oder Stoff mit dem Buchtitel auf dem Buch
+** Ukrainian glosses
+
+* Sense s-1734880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 94d209d57d1e64ab57aec5607f7c9f245da4e850f24cf4859853f2ebff3c6068
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1734880-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Titel eines Buches
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1734880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1734880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: だいせん

@@ -1,0 +1,105 @@
+#+TITLE: 斜光
+#+JMDICT_ID: 1711280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃこう
+#+ROMAJI: shakou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1711280-001
+:PROPERTIES:
+:TEXT: 斜光
+:END:
+** Reading rd-1711280-001
+:PROPERTIES:
+:TEXT: しゃこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1711280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fef4a085ac92f9c81e41f840d9baadac594632407606f7279f47c31bf5a14307
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- slanting rays of light
+** Ukrainian glosses
+*** uk-s-1711280-001-001
+:PROPERTIES:
+:END:
+- text :: косі промені
+** Learner notes
+*** note-s-1711280-001-001
+:PROPERTIES:
+:END:
+- UK :: Світло, що падає під кутом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1711280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夕方の斜光が部屋に差し込んだ。
+- READING :: ゆうがたのしゃこうがへやにさしこんだ。
+- UK :: Косі вечірні промені проникли в кімнату.
+- FOCUS :: 斜光
+
+* Sense s-1711280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d48b92e8845d81218801289752e59903ee7a84e4e36d740361f98e750843c7c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1711280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schräges Licht
+*** en-s-1711280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schräg fallende Strahlen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1711280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1711280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゃこう

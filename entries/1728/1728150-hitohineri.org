@@ -1,0 +1,209 @@
+#+TITLE: 一ひねり
+#+JMDICT_ID: 1728150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとひねり
+#+ROMAJI: hitohineri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1728150-001
+:PROPERTIES:
+:TEXT: 一ひねり
+:END:
+** Written form wf-1728150-002
+:PROPERTIES:
+:TEXT: 一捻り
+:END:
+** Reading rd-1728150-001
+:PROPERTIES:
+:TEXT: ひとひねり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1728150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fa4c2eba5f3eb4e3854c40481febdbc55cac0a99da31b5c41eb732337d76763c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- (one small) fine-tuning
+- reworking
+** Ukrainian glosses
+*** uk-s-1728150-001-001
+:PROPERTIES:
+:END:
+- text :: невелика доробка
+** Learner notes
+*** note-s-1728150-001-001
+:PROPERTIES:
+:END:
+- UK :: Ще трохи переробити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1728150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この企画にはもう一ひねり必要だ。
+- READING :: このきかくにはもうひとひねりひつようだ。
+- UK :: Цей проєкт треба ще трохи доробити.
+- FOCUS :: 一ひねり
+
+* Sense s-1728150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d4faf1c0c1f8ec3d147154834320b7273890d3c51508a0918d95a2b11c3dfc79
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- easily beating
+- easily defeating
+** Ukrainian glosses
+*** uk-s-1728150-002-001
+:PROPERTIES:
+:END:
+- text :: легко перемогти
+** Learner notes
+*** note-s-1728150-002-001
+:PROPERTIES:
+:END:
+- UK :: Покласти на лопатки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1728150-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b5fa795d5fe67df95cb792008478f0be26d6435164dd5ce2539560c9b5cddfd4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728150-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nochmalige Drehung
+** Ukrainian glosses
+
+* Sense s-1728150-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2a3f83290042d54bdb684322eb03a07d6dbc955281fd86aa1eb93fa85b466e38
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728150-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leichter Sieg über einen Gegner
+** Ukrainian glosses
+
+* Sense s-1728150-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9e78d1d3f190fa61fe63a45d35c3ec8f88bd6d1f6524c56b6d6d8ea395b35773
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728150-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausdenken einer Methode
+** Ukrainian glosses
+
+* Sense s-1728150-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 34fb6d7607f8b23d8acf12f90a40eb6b0a5ecc7600f3ecf24660643db7e07974
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1728150-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: una revisión
+*** en-s-1728150-006-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: una ganga
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1728150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1728150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひとひねり
+** Accent accent-rd-1728150-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1728150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひとひねり

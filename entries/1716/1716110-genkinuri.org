@@ -1,0 +1,105 @@
+#+TITLE: 現金売り
+#+JMDICT_ID: 1716110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんきんうり
+#+ROMAJI: genkinuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1716110-001
+:PROPERTIES:
+:TEXT: 現金売り
+:END:
+** Reading rd-1716110-001
+:PROPERTIES:
+:TEXT: げんきんうり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1716110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f1b55358a6ae910c2d21b8710b234ee4944675e40dd121057cfcd38a93564eb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cash sales
+** Ukrainian glosses
+*** uk-s-1716110-001-001
+:PROPERTIES:
+:END:
+- text :: продаж за готівку
+** Learner notes
+*** note-s-1716110-001-001
+:PROPERTIES:
+:END:
+- UK :: Без кредиту й карток.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1716110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店は現金売りだけで、カードは使えない。
+- READING :: このみせはげんきんうりだけで、かーどはつかえない。
+- UK :: Ця крамниця продає лише за готівку, картки не приймає.
+- FOCUS :: 現金売り
+
+* Sense s-1716110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c07201a7c274b012e48c334373e77425461282fd188370f0fa69fa02c943fe81
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kassaverkauf
+*** en-s-1716110-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Barverkauf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1716110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1716110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんきんうり

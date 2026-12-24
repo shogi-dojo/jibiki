@@ -1,0 +1,118 @@
+#+TITLE: 詰碁
+#+JMDICT_ID: 1727660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つめご
+#+ROMAJI: tsumego
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1727660-001
+:PROPERTIES:
+:TEXT: 詰碁
+:END:
+** Written form wf-1727660-002
+:PROPERTIES:
+:TEXT: 詰め碁
+:END:
+** Reading rd-1727660-001
+:PROPERTIES:
+:TEXT: つめご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1727660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0bc6d4acbbf5ad16bb40ceee6159693df282bd5ed029986ea570d755451c4c3a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- composed go problem
+** Ukrainian glosses
+*** uk-s-1727660-001-001
+:PROPERTIES:
+:END:
+- text :: задача ґо; цумеґо
+** Learner notes
+*** note-s-1727660-001-001
+:PROPERTIES:
+:END:
+- UK :: Складена задача на дошці ґо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1727660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎朝、詰碁を一問解いている。
+- READING :: まいあさ、つめごをいちもんといている。
+- UK :: Щоранку я розв'язую одну задачу з ґо.
+- FOCUS :: 詰碁
+
+* Sense s-1727660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9fdfcc245d124188cd1a60e81981baf7c9b84c9aad1dfc4f61361043984fff37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1727660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Go-Problem
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1727660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1727660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つめご
+** Accent accent-rd-1727660-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1727660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つめご

@@ -1,0 +1,109 @@
+#+TITLE: 並行輸入
+#+JMDICT_ID: 1711000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいこうゆにゅう
+#+ROMAJI: heikouyunyuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1711000-001
+:PROPERTIES:
+:TEXT: 並行輸入
+:END:
+** Reading rd-1711000-001
+:PROPERTIES:
+:TEXT: へいこうゆにゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1711000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a96cbefcb3cd4d8d12ca3f5880f37b09fd0ab9327a8834f77cd4a44a29a2f883
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- parallel importing
+- grey importing
+- gray importing
+** Ukrainian glosses
+*** uk-s-1711000-001-001
+:PROPERTIES:
+:END:
+- text :: паралельний імпорт
+** Learner notes
+*** note-s-1711000-001-001
+:PROPERTIES:
+:END:
+- UK :: Ввезення товарів не через офіційного дистриб'ютора.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1711000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このブランドの時計は並行輸入で安く買える。
+- READING :: このぶらんどのとけいはへいこうゆにゅうでやすくかえる。
+- UK :: Годинники цієї марки можна дешево купити через паралельний імпорт.
+- FOCUS :: 並行輸入
+
+* Sense s-1711000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f4a9c2e00a95b0996b3108a9bbabf7974ce54cbb20a14aaaef970338f2b9d45d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1711000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Parallelimport
+*** en-s-1711000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etw. auf als Parallelimport einführen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1711000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1711000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へいこうゆにゅう

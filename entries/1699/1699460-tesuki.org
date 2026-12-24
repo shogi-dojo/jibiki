@@ -1,0 +1,204 @@
+#+TITLE: 手漉き
+#+JMDICT_ID: 1699460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てすき
+#+ROMAJI: tesuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1699460-001
+:PROPERTIES:
+:TEXT: 手漉き
+:END:
+** Written form wf-1699460-002
+:PROPERTIES:
+:TEXT: 手すき
+:END:
+** Written form wf-1699460-003
+:PROPERTIES:
+:TEXT: 手漉
+:END:
+*** Information
+- io
+** Reading rd-1699460-001
+:PROPERTIES:
+:TEXT: てすき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1699460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5bc888a244af2552aa73157817137787529ab34d533b011920c8ed02f7b60650
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- hand paper-making
+- handmade paper
+** Ukrainian glosses
+*** uk-s-1699460-001-001
+:PROPERTIES:
+:END:
+- text :: ручне виготовлення паперу; ручний папір
+** Learner notes
+*** note-s-1699460-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційне ремесло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1699460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この村では今も手漉きの和紙が作られている。
+- READING :: このむらではいまもてすきのわしがつくられている。
+- UK :: У цьому селі досі виготовляють японський папір вручну.
+- FOCUS :: 手漉き
+
+* Sense s-1699460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 763492a6a16f67429797b9939a4b9d6cd443d7926f66debcde77fbf96fdb724d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699460-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: papier maken
+*** en-s-1699460-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: scheppen met de hand
+** Ukrainian glosses
+
+* Sense s-1699460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 93bd6924e11f23945b72dd37ac1da08acbafc87a0270dbc0c49b7d6d5d9e1b55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699460-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handgeschept papier
+** Ukrainian glosses
+
+* Sense s-1699460-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ef3a9e31e7ebec82da78c98a7bcc4a3a024099f15e98c7136a915e8d7c79af5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699460-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handgearbeitet
+*** en-s-1699460-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handgemacht
+*** en-s-1699460-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mit-der-Hand-Schöpfen
+** Ukrainian glosses
+
+* Sense s-1699460-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: defdc18d96ebddebcba2f878b15839f745d8fe25bd9352216eb9fe33b6680a0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1699460-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handgeschöpftes Papier
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1699460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1699460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: てすき
+** Accent accent-rd-1699460-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1699460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: てすき

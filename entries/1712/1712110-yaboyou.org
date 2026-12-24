@@ -1,0 +1,107 @@
+#+TITLE: 野暮用
+#+JMDICT_ID: 1712110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やぼよう
+#+ROMAJI: yaboyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1712110-001
+:PROPERTIES:
+:TEXT: 野暮用
+:END:
+** Written form wf-1712110-002
+:PROPERTIES:
+:TEXT: ヤボ用
+:END:
+** Written form wf-1712110-003
+:PROPERTIES:
+:TEXT: やぼ用
+:END:
+*** Information
+- sK
+** Reading rd-1712110-001
+:PROPERTIES:
+:TEXT: やぼよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1712110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 073a86992965a0c82f840e5385e38b95c4dfd1f9e080036643669fd80662ca11
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- minor business
+** Ukrainian glosses
+*** uk-s-1712110-001-001
+:PROPERTIES:
+:END:
+- text :: дрібна справа
+** Learner notes
+*** note-s-1712110-001-001
+:PROPERTIES:
+:END:
+- UK :: Справа, про яку не хочуть розповідати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1712110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日はちょっと野暮用があって、早く帰ります。
+- READING :: きょうはちょっとやぼようがあって、はやくかえります。
+- UK :: Сьогодні в мене дрібна справа, тож піду раніше.
+- FOCUS :: 野暮用
+
+* Sense s-1712110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c516f176be1b8e19f2234f192dcc474c2bd70a8cfb6e431e46d73f6fd06c9f94
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1712110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: triviale Angelegenheit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1712110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1712110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: やぼよう

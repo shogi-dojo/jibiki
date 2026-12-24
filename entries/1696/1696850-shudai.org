@@ -1,0 +1,128 @@
+#+TITLE: 首題
+#+JMDICT_ID: 1696850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅだい
+#+ROMAJI: shudai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1696850-001
+:PROPERTIES:
+:TEXT: 首題
+:END:
+** Reading rd-1696850-001
+:PROPERTIES:
+:TEXT: しゅだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1696850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6dc274017401d11d491a77e8857674bb69ec20d1d1278285e77fb05fa8bb7c5e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- heading of a document (letter, notice, etc.)
+** Ukrainian glosses
+*** uk-s-1696850-001-001
+:PROPERTIES:
+:END:
+- text :: заголовок документа
+** Learner notes
+*** note-s-1696850-001-001
+:PROPERTIES:
+:END:
+- UK :: Тема листа чи повідомлення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1696850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 首題の件について、ご報告いたします。
+- READING :: しゅだいのけんについて、ごほうこくいたします。
+- UK :: Доповідаю щодо питання, зазначеного в заголовку.
+- FOCUS :: 首題
+
+* Sense s-1696850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3208f6c8b9be9a800fdb778a6bcdd8fc038481a89bd870fa5939415d4e891bd0
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- opening phrase of a sutra
+** Ukrainian glosses
+*** uk-s-1696850-002-001
+:PROPERTIES:
+:END:
+- text :: початкова фраза сутри
+** Learner notes
+*** note-s-1696850-002-001
+:PROPERTIES:
+:END:
+- UK :: Буддійське.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1696850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 53bf053803738cbebcdc34803072d40c27a6ca3bf7552eac4aa76b6e8f4c2f0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1696850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erstes Thema
+*** en-s-1696850-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zuerst behandeltes Thema
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1696850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1696850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゅだい

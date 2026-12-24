@@ -1,0 +1,116 @@
+#+TITLE: 人口統計
+#+JMDICT_ID: 1730660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じんこうとうけい
+#+ROMAJI: jinkoutoukei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1730660-001
+:PROPERTIES:
+:TEXT: 人口統計
+:END:
+** Reading rd-1730660-001
+:PROPERTIES:
+:TEXT: じんこうとうけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1730660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 316c819a2644b5ad33869be78de195ef6c5fcdec307135669a3e6de154b0d2de
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- population statistics
+- demographics
+** Ukrainian glosses
+*** uk-s-1730660-001-001
+:PROPERTIES:
+:END:
+- text :: демографічна статистика
+** Learner notes
+*** note-s-1730660-001-001
+:PROPERTIES:
+:END:
+- UK :: Статистика населення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1730660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 人口統計によると、高齢者が増えている。
+- READING :: じんこうとうけいによると、こうれいしゃがふえている。
+- UK :: За демографічною статистикою, кількість літніх людей зростає.
+- FOCUS :: 人口統計
+
+* Sense s-1730660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bcc0f359841a004f082af218d5dfc0e9382e85f413d3688fab15fa1285b4cf56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bevölkerungsstatistik
+** Ukrainian glosses
+
+* Sense s-1730660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0c14cbc829aeb91b7021899dbb5b53b6a36a5b8fbbf86cf52754228d5a678bae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1730660-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: népességi statisztika
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1730660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1730660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じんこうとうけい

@@ -1,0 +1,131 @@
+#+TITLE: 等深線
+#+JMDICT_ID: 1733610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうしんせん
+#+ROMAJI: toushinsen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1733610-001
+:PROPERTIES:
+:TEXT: 等深線
+:END:
+** Reading rd-1733610-001
+:PROPERTIES:
+:TEXT: とうしんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1733610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1eab7b37c29171ebcf81a20f5c37da5edca2866b3a672a784c3279d09f75cf32
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- isobath
+** Ukrainian glosses
+*** uk-s-1733610-001-001
+:PROPERTIES:
+:END:
+- text :: ізобата
+** Learner notes
+*** note-s-1733610-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінія однакових глибин на карті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1733610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海図には等深線が引かれている。
+- READING :: かいずにはとうしんせんがひかれている。
+- UK :: На морській карті нанесено ізобати.
+- FOCUS :: 等深線
+
+* Sense s-1733610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9ef18c15e1ca1d85410afc3af83c82aeb628f4b53701177b1b5d4ea37e539b3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1733610-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: isobaat
+*** en-s-1733610-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dieptelijn
+** Ukrainian glosses
+
+* Sense s-1733610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f5ac1ae86942b34ad17dc3a18d9c0a7a18a3d58ae40a0f9b303113e8af5764dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1733610-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höhenlinie
+*** en-s-1733610-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höhenschichtlinie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1733610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1733610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうしんせん

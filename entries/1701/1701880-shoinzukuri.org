@@ -1,0 +1,109 @@
+#+TITLE: 書院造り
+#+JMDICT_ID: 1701880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょいんづくり
+#+ROMAJI: shoinzukuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1701880-001
+:PROPERTIES:
+:TEXT: 書院造り
+:END:
+** Written form wf-1701880-002
+:PROPERTIES:
+:TEXT: 書院造
+:END:
+** Reading rd-1701880-001
+:PROPERTIES:
+:TEXT: しょいんづくり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1701880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: be511b16435db828e4f75c87e777bcdf309f1597055359c6bf1c8da039542a9d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- traditional style of Japanese residential architecture
+** Ukrainian glosses
+*** uk-s-1701880-001-001
+:PROPERTIES:
+:END:
+- text :: стиль сьоїн-дзукурі
+** Learner notes
+*** note-s-1701880-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційна японська архітектура житла з токономою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1701880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このお寺は書院造りの建物で有名だ。
+- READING :: このおてらはしょいんづくりのたてものでゆうめいだ。
+- UK :: Цей храм відомий будівлями в стилі сьоїн-дзукурі.
+- FOCUS :: 書院造り
+
+* Sense s-1701880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3d1e7ff7445dd05ff1c2e8bfd14a3dc35b5999ea809e28639cc37e9e6232c2a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1701880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shoin-Stil
+*** en-s-1701880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Samuraiwohnhaus-Stil (in der Muromachi-Zeit aufgekommen und in der Momoyama-Zeit weiterentwickelt; geprägt von Tokonoma, Regal, Shōji etc.; heute bei Zimmern im japanischen Stil vorherrschend)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1701880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1701880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょいんづくり

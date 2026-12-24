@@ -1,0 +1,98 @@
+#+TITLE: 見舞い状
+#+JMDICT_ID: 1715880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みまいじょう
+#+ROMAJI: mimaijou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1715880-001
+:PROPERTIES:
+:TEXT: 見舞い状
+:END:
+** Reading rd-1715880-001
+:PROPERTIES:
+:TEXT: みまいじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1715880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 973aa6dc0829d14dea0bbd2d940bafb2b707fbfdc3ab566c5ca04e7da037bd13
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- get-well card
+- sympathy letter
+** Ukrainian glosses
+*** uk-s-1715880-001-001
+:PROPERTIES:
+:END:
+- text :: лист із побажанням одужання
+** Learner notes
+*** note-s-1715880-001-001
+:PROPERTIES:
+:END:
+- UK :: Також лист співчуття.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1715880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 入院した先生に見舞い状を送った。
+- READING :: にゅういんしたせんせいにみまいじょうをおくった。
+- UK :: Я надіслав учителеві, що потрапив до лікарні, листа з побажанням одужання.
+- FOCUS :: 見舞い状
+
+* Sense s-1715880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f8c0f866914f28e497ece550f43a4266ac87531d0c973f5582a9fbe0c441b539
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1715880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Karte zur Nachfrage nach der Gesundheit und zum Zeichen der persönlichen Anteilnahmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1715880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1715880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みまいじょう

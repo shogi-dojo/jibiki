@@ -1,0 +1,178 @@
+#+TITLE: 茶目っ気
+#+JMDICT_ID: 1711440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゃめっけ
+#+ROMAJI: chamekke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1711440-001
+:PROPERTIES:
+:TEXT: 茶目っ気
+:END:
+** Written form wf-1711440-002
+:PROPERTIES:
+:TEXT: ちゃめっ気
+:END:
+*** Information
+- sK
+** Written form wf-1711440-003
+:PROPERTIES:
+:TEXT: 茶目っけ
+:END:
+*** Information
+- sK
+** Written form wf-1711440-004
+:PROPERTIES:
+:TEXT: 茶めっけ
+:END:
+*** Information
+- sK
+** Reading rd-1711440-001
+:PROPERTIES:
+:TEXT: ちゃめっけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1711440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66be0ce0143dcd11b0f85c95bc1b4180550701517739eaab15f1b35505798954
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- playfulness
+- mischivousness
+- naughtiness
+** Ukrainian glosses
+*** uk-s-1711440-001-001
+:PROPERTIES:
+:END:
+- text :: пустотливість; грайливість
+** Learner notes
+*** note-s-1711440-001-001
+:PROPERTIES:
+:END:
+- UK :: Любов до жартів і витівок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1711440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は茶目っ気があって、よく冗談を言う。
+- READING :: そふはちゃめっけがあって、よくじょうだんをいう。
+- UK :: Дідусь пустотливий і часто жартує.
+- FOCUS :: 茶目っ気
+
+* Sense s-1711440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ca6e93d72658a79440d3eaa1ee22563e6cef2d90911e5e0f633291953d403c5f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1711440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Neckerei
+*** en-s-1711440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schelmerei
+** Ukrainian glosses
+
+* Sense s-1711440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a4829b646d5e7792bbfcbea2452dc807e43eef40806f7f385d8da87d405df8b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1711440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: játékosság
+** Ukrainian glosses
+
+* Sense s-1711440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: df818e4184ff83233ef1365ca62b14469a7376c5f1607d165cbb16347d988e5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1711440-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: skämtsamhet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1711440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1711440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちゃめっけ
+** Accent accent-rd-1711440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1711440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちゃめっけ

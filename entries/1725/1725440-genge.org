@@ -1,0 +1,155 @@
+#+TITLE: 紫雲英
+#+JMDICT_ID: 1725440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲンゲ
+#+ROMAJI: genge
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1725440-001
+:PROPERTIES:
+:TEXT: 紫雲英
+:END:
+** Written form wf-1725440-002
+:PROPERTIES:
+:TEXT: 翹揺
+:END:
+*** Information
+- rK
+** Reading rd-1725440-001
+:PROPERTIES:
+:TEXT: ゲンゲ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1725440-002
+:PROPERTIES:
+:TEXT: げんげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1725440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b81b7dfa79dea6ae51c2aa0596059aef801e716a387efdb19a90138e8665cd8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Chinese milk vetch (Astragalus sinicus)
+** Ukrainian glosses
+*** uk-s-1725440-001-001
+:PROPERTIES:
+:END:
+- text :: астрагал китайський
+** Learner notes
+*** note-s-1725440-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина Astragalus sinicus; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1725440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春の田んぼに紫雲英が咲いている。
+- READING :: はるのたんぼにげんげがさいている。
+- UK :: Навесні на рисових полях цвіте китайський астрагал.
+- FOCUS :: 紫雲英
+
+* Sense s-1725440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bd9084062bb6861482431c3f768132901f9930731af9c4d6671ba2a4f4b2ebdd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1725440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: chinesischer Tragant
+*** en-s-1725440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Astragalus sinicus
+** Ukrainian glosses
+
+* Sense s-1725440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ed661860d17945f589a79fd2b9c1d68c832683e940d32198163b1db863cf1979
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1725440-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vicia lechosa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1725440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1725440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゲンゲ
+** Accent accent-rd-1725440-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1725440-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんげ

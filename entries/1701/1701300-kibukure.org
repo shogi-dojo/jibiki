@@ -1,0 +1,134 @@
+#+TITLE: 着膨れ
+#+JMDICT_ID: 1701300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きぶくれ
+#+ROMAJI: kibukure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1701300-001
+:PROPERTIES:
+:TEXT: 着膨れ
+:END:
+** Written form wf-1701300-002
+:PROPERTIES:
+:TEXT: 着ぶくれ
+:END:
+** Written form wf-1701300-003
+:PROPERTIES:
+:TEXT: 着脹れ
+:END:
+*** Information
+- rK
+** Reading rd-1701300-001
+:PROPERTIES:
+:TEXT: きぶくれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1701300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c08406fcf5dd17273d5e7c9d26d6bfbcc623baa32080f6bbf14cd2b4e39189e9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- bundling up (in layers of clothes)
+** Ukrainian glosses
+*** uk-s-1701300-001-001
+:PROPERTIES:
+:END:
+- text :: закутаність у багато одягу
+** Learner notes
+*** note-s-1701300-001-001
+:PROPERTIES:
+:END:
+- UK :: Коли вдягнено кілька шарів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1701300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒くて着膨れした子どもたちが学校へ向かった。
+- READING :: さむくてきぶくれしたこどもたちががっこうへむかった。
+- UK :: Закутані від холоду діти йшли до школи.
+- FOCUS :: 着膨れ
+
+* Sense s-1701300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e2c82e183b06cf8244b8ca293b077f60fe453829c5dc259e27b0bd037a6050f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1701300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich dick anziehen
+*** en-s-1701300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dicke Kleidung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1701300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1701300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きぶくれ
+** Accent accent-rd-1701300-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1701300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きぶくれ

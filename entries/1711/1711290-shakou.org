@@ -1,0 +1,105 @@
+#+TITLE: 斜坑
+#+JMDICT_ID: 1711290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃこう
+#+ROMAJI: shakou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1711290-001
+:PROPERTIES:
+:TEXT: 斜坑
+:END:
+** Reading rd-1711290-001
+:PROPERTIES:
+:TEXT: しゃこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1711290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 282b1dc66c1773a1e708dd5e7e46513a0d046413ba177a737d8e33fa0605e2dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inclined shaft
+** Ukrainian glosses
+*** uk-s-1711290-001-001
+:PROPERTIES:
+:END:
+- text :: похила виробка
+** Learner notes
+*** note-s-1711290-001-001
+:PROPERTIES:
+:END:
+- UK :: Похилий ствол шахти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1711290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 炭鉱の斜坑を通って地下へ下りた。
+- READING :: たんこうのしゃこうをとおってちかへおりた。
+- UK :: Похилою виробкою шахти ми спустилися під землю.
+- FOCUS :: 斜坑
+
+* Sense s-1711290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ebc396673a140b63a7b7222586ef2dbc6e1d77c5a6edcb8a59a867d05971a1f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1711290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geneigter Schacht
+*** en-s-1711290-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schrägschacht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1711290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1711290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゃこう

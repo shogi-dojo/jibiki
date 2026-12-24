@@ -1,0 +1,122 @@
+#+TITLE: 油圧器
+#+JMDICT_ID: 1695030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆあつき
+#+ROMAJI: yuatsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1695030-001
+:PROPERTIES:
+:TEXT: 油圧器
+:END:
+** Reading rd-1695030-001
+:PROPERTIES:
+:TEXT: ゆあつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1695030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 600a93a125bb4c723f13255491a45e89584e7a7fbdb895febc5bac599fac09e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hydraulic equipment
+** Ukrainian glosses
+*** uk-s-1695030-001-001
+:PROPERTIES:
+:END:
+- text :: гідравлічне обладнання
+** Learner notes
+*** note-s-1695030-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрої на тиску рідини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1695030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場の油圧器が故障した。
+- READING :: こうじょうのゆあつきがこしょうした。
+- UK :: На заводі зламалося гідравлічне обладнання.
+- FOCUS :: 油圧器
+
+* Sense s-1695030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc9e43662bc76629d5b05916a4fde2ebd378a3bb029d68221b5757e294a173fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1695030-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brazo hidráulico
+*** en-s-1695030-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: émbolo hidráulico
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1695030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1695030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆあつき
+** Accent accent-rd-1695030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1695030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆあつき

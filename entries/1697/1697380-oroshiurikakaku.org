@@ -1,0 +1,97 @@
+#+TITLE: 卸売り価格
+#+JMDICT_ID: 1697380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おろしうりかかく
+#+ROMAJI: oroshiurikakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1697380-001
+:PROPERTIES:
+:TEXT: 卸売り価格
+:END:
+** Reading rd-1697380-001
+:PROPERTIES:
+:TEXT: おろしうりかかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1697380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 799c3d665878c8e8619f241512fcc67f5739c2b20b66fca07494c9fb2408416f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wholesale price
+** Ukrainian glosses
+*** uk-s-1697380-001-001
+:PROPERTIES:
+:END:
+- text :: оптова ціна
+** Learner notes
+*** note-s-1697380-001-001
+:PROPERTIES:
+:END:
+- UK :: Ціна для перепродавців.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1697380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 野菜の卸売り価格が下がった。
+- READING :: やさいのおろしうりかかくがさがった。
+- UK :: Оптові ціни на овочі знизилися.
+- FOCUS :: 卸売り価格
+
+* Sense s-1697380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1671e43a3ed1512059b22ffad327313e8f4e92a22ad8f53a5b613d3136b6d7fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1697380-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: precio al por mayor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1697380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1697380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おろしうりかかく

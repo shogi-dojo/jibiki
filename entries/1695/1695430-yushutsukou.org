@@ -1,0 +1,105 @@
+#+TITLE: 輸出港
+#+JMDICT_ID: 1695430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆしゅつこう
+#+ROMAJI: yushutsukou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1695430-001
+:PROPERTIES:
+:TEXT: 輸出港
+:END:
+** Reading rd-1695430-001
+:PROPERTIES:
+:TEXT: ゆしゅつこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1695430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af6c696ec279d88c612c6e89ad0524f5bb72762819d2426b5d4a52730cedc4d0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- export port
+** Ukrainian glosses
+*** uk-s-1695430-001-001
+:PROPERTIES:
+:END:
+- text :: експортний порт
+** Learner notes
+*** note-s-1695430-001-001
+:PROPERTIES:
+:END:
+- UK :: Порт, через який вивозять товари.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1695430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 横浜は昔、生糸の輸出港として栄えた。
+- READING :: よこはまはむかし、きいとのゆしゅつこうとしてさかえた。
+- UK :: Колись Йокогама процвітала як порт експорту шовку-сирцю.
+- FOCUS :: 輸出港
+
+* Sense s-1695430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0234df39357801c8002b8eb1c3f3d7887ea75c732c91eb9ccfad09f8ac09123e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1695430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Exporthafen
+*** en-s-1695430-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausfuhrhafen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1695430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1695430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆしゅつこう

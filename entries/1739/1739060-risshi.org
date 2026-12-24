@@ -1,0 +1,156 @@
+#+TITLE: 律詩
+#+JMDICT_ID: 1739060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りっし
+#+ROMAJI: risshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1739060-001
+:PROPERTIES:
+:TEXT: 律詩
+:END:
+** Reading rd-1739060-001
+:PROPERTIES:
+:TEXT: りっし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1739060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bae08a8f637783596ab1fb88b88d35eaae0d8b98c6737505abccabd3f1536537
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lüshi
+*** en-s-1739060-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: form of Chinese poetry with eight lines of seven or five characters
+** Ukrainian glosses
+*** uk-s-1739060-001-001
+:PROPERTIES:
+:END:
+- text :: люйші; восьмирядковий вірш
+** Learner notes
+*** note-s-1739060-001-001
+:PROPERTIES:
+:END:
+- UK :: Форма китайської поезії з рядками по п'ять чи сім ієрогліфів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1739060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 杜甫は多くの律詩を残した。
+- READING :: とほはおおくのりっしをのこした。
+- UK :: Ду Фу залишив багато восьмирядкових віршів.
+- FOCUS :: 律詩
+
+* Sense s-1739060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f15cebd6093a0316bbaf4327d20c7855c0510f1c21f9ff63bebc9379e1271e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1739060-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Chin.lett.} lǜshī {= Chinese versvorm bestaande uit acht regels van telkens zeven of vijf karakters
+*** en-s-1739060-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: waarbij regels 3-4 en 5-6 een parallellisme vormen}
+** Ukrainian glosses
+
+* Sense s-1739060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 182d8f9a9e2c08196eaffefe0951cab5985f87fe83fe44bfcd78242dfdf1707f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1739060-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lüshi
+*** en-s-1739060-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (japan.)Risshi (eine klassische chinesische Versform; Gedichte mit acht gereimten Zeilen zu je fünf od. sieben Schriftzeichen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1739060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1739060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りっし
+** Accent accent-rd-1739060-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1739060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りっし

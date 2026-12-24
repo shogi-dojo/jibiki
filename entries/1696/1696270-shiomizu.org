@@ -1,0 +1,105 @@
+#+TITLE: 潮水
+#+JMDICT_ID: 1696270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しおみず
+#+ROMAJI: shiomizu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1696270-001
+:PROPERTIES:
+:TEXT: 潮水
+:END:
+** Reading rd-1696270-001
+:PROPERTIES:
+:TEXT: しおみず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1696270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 398544ca153a62cb119ff8ddc6a0f51cd30418c17d97194c7a32029f53733840
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- seawater
+** Ukrainian glosses
+*** uk-s-1696270-001-001
+:PROPERTIES:
+:END:
+- text :: морська вода
+** Learner notes
+*** note-s-1696270-001-001
+:PROPERTIES:
+:END:
+- UK :: Солона вода моря.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1696270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 潮水で手を洗ったら、しょっぱかった。
+- READING :: しおみずでてをあらったら、しょっぱかった。
+- UK :: Я помив руки морською водою, і вони стали солоні.
+- FOCUS :: 潮水
+
+* Sense s-1696270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8096b207cbe7a75fe12f7dcac9b17a388f91699c6cfde2fe86add05ba7db8457
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1696270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Meerwasser
+*** en-s-1696270-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Salzwasser
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1696270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1696270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しおみず

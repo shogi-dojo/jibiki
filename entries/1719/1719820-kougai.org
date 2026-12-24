@@ -1,0 +1,97 @@
+#+TITLE: 鉱害
+#+JMDICT_ID: 1719820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうがい
+#+ROMAJI: kougai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1719820-001
+:PROPERTIES:
+:TEXT: 鉱害
+:END:
+** Reading rd-1719820-001
+:PROPERTIES:
+:TEXT: こうがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1719820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ebbc823fde23347f1fd84e4adbd8e74d82d27db1489a7a51ffc24624d1af83e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pollution or environmental damage due to mining
+** Ukrainian glosses
+*** uk-s-1719820-001-001
+:PROPERTIES:
+:END:
+- text :: шкода від гірничих робіт
+** Learner notes
+*** note-s-1719820-001-001
+:PROPERTIES:
+:END:
+- UK :: Забруднення довкілля через копальні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1719820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 足尾銅山の鉱害は大きな社会問題になった。
+- READING :: あしおどうざんのこうがいはおおきなしゃかいもんだいになった。
+- UK :: Шкода довкіллю від мідних копалень Асіо стала великою суспільною проблемою.
+- FOCUS :: 鉱害
+
+* Sense s-1719820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b2fab83f38a56e9269e634922bcd4f2e19e892ec7a241763334f4c4999ffefcc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1719820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umweltzerstörung durch Bergbau
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1719820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1719820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こうがい

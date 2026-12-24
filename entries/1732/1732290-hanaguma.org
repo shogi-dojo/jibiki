@@ -1,0 +1,140 @@
+#+TITLE: 鼻熊
+#+JMDICT_ID: 1732290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなぐま
+#+ROMAJI: hanaguma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1732290-001
+:PROPERTIES:
+:TEXT: 鼻熊
+:END:
+** Reading rd-1732290-001
+:PROPERTIES:
+:TEXT: はなぐま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1732290-002
+:PROPERTIES:
+:TEXT: ハナグマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1732290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 13e352746e0f613835b34d6dc51e63e317c79910eff7b0e5c650c16cfe43af79
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- coati
+- coatimundi
+** Ukrainian glosses
+*** uk-s-1732290-001-001
+:PROPERTIES:
+:END:
+- text :: носуха; коаті
+** Learner notes
+*** note-s-1732290-001-001
+:PROPERTIES:
+:END:
+- UK :: Ссавець родини єнотових; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1732290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動物園で鼻熊が木に登っていた。
+- READING :: どうぶつえんではなぐまがきにのぼっていた。
+- UK :: У зоопарку носуха лізла на дерево.
+- FOCUS :: 鼻熊
+
+* Sense s-1732290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 11a5da21e1d14377bd229ada16cbaf2c986c4d36f60f75eb23d91bf10f077b38
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1732290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nasenbär
+*** en-s-1732290-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Coati
+*** en-s-1732290-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nasua
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1732290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1732290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなぐま
+** Accent accent-rd-1732290-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1732290-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ハナグマ

@@ -1,0 +1,97 @@
+#+TITLE: 数理言語学
+#+JMDICT_ID: 1709320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すうりげんごがく
+#+ROMAJI: suurigengogaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1709320-001
+:PROPERTIES:
+:TEXT: 数理言語学
+:END:
+** Reading rd-1709320-001
+:PROPERTIES:
+:TEXT: すうりげんごがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1709320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f588252ebebfc1010d327b9d09dd1227c2709f58a166afcfd51e73663e63d014
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mathematical linguistics
+** Ukrainian glosses
+*** uk-s-1709320-001-001
+:PROPERTIES:
+:END:
+- text :: математична лінгвістика
+** Learner notes
+*** note-s-1709320-001-001
+:PROPERTIES:
+:END:
+- UK :: Галузь мовознавства.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1709320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兄は数理言語学を研究している。
+- READING :: あにはすうりげんごがくをけんきゅうしている。
+- UK :: Брат досліджує математичну лінгвістику.
+- FOCUS :: 数理言語学
+
+* Sense s-1709320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c20cf75d57985f77e1d5c6a088ba27ea651f5e306dbb94584852263b11cf60c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1709320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mathematische Linguistik
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1709320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1709320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: すうりげんごがく

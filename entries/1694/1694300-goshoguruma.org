@@ -1,0 +1,101 @@
+#+TITLE: 御所車
+#+JMDICT_ID: 1694300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごしょぐるま
+#+ROMAJI: goshoguruma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1694300-001
+:PROPERTIES:
+:TEXT: 御所車
+:END:
+** Written form wf-1694300-002
+:PROPERTIES:
+:TEXT: ご所車
+:END:
+** Reading rd-1694300-001
+:PROPERTIES:
+:TEXT: ごしょぐるま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1694300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a87ef3192f9475fa8f024a23ccc19e74039177c976027b039d7fd8e53de0b5b8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ox-drawn coach
+** Ukrainian glosses
+*** uk-s-1694300-001-001
+:PROPERTIES:
+:END:
+- text :: придворний віз
+** Learner notes
+*** note-s-1694300-001-001
+:PROPERTIES:
+:END:
+- UK :: Віз, запряжений волом, для знаті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1694300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祭りの行列で御所車が通った。
+- READING :: まつりのぎょうれつでごしょぐるまがとおった。
+- UK :: Святковою процесією проїхав придворний віз, запряжений волом.
+- FOCUS :: 御所車
+
+* Sense s-1694300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03e3391a6f178207088abe764df6df970e62dc63cc28ca73b1a7c9bcaa79e5db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1694300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ochsenwagen (der Adligen in der Heian-Zeit)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1694300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1694300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ごしょぐるま

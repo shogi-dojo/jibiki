@@ -1,0 +1,105 @@
+#+TITLE: 誘導尋問
+#+JMDICT_ID: 1696580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうどうじんもん
+#+ROMAJI: yuudoujinmon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1696580-001
+:PROPERTIES:
+:TEXT: 誘導尋問
+:END:
+** Reading rd-1696580-001
+:PROPERTIES:
+:TEXT: ゆうどうじんもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1696580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a088583c066f0e72cabc2c83f3088147808b015d2bb50df1c5e2e61191e66b4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- leading question
+** Ukrainian glosses
+*** uk-s-1696580-001-001
+:PROPERTIES:
+:END:
+- text :: навідне питання
+** Learner notes
+*** note-s-1696580-001-001
+:PROPERTIES:
+:END:
+- UK :: Питання, що підказує бажану відповідь.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1696580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弁護士は検事の誘導尋問に異議を唱えた。
+- READING :: べんごしはけんじのゆうどうじんもんにいぎをとなえた。
+- UK :: Адвокат заперечив проти навідних питань прокурора.
+- FOCUS :: 誘導尋問
+
+* Sense s-1696580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 96d38b88b97a69a2b77f7be3d7e24e38f48bf4d8abcba63fd683b8664bddce5b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1696580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Suggestivfrage
+*** en-s-1696580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fangfrage
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1696580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1696580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆうどうじんもん

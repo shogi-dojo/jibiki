@@ -1,0 +1,123 @@
+#+TITLE: 蒸気圧
+#+JMDICT_ID: 1707200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうきあつ
+#+ROMAJI: joukiatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1707200-001
+:PROPERTIES:
+:TEXT: 蒸気圧
+:END:
+** Reading rd-1707200-001
+:PROPERTIES:
+:TEXT: じょうきあつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1707200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e7bf1beab1ea0a2bbd07a193d5680ed374af2dae23cef7aedcbb0d6e4d03cba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- steam pressure
+** Ukrainian glosses
+*** uk-s-1707200-001-001
+:PROPERTIES:
+:END:
+- text :: тиск пари
+** Learner notes
+*** note-s-1707200-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1707200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 温度が上がると蒸気圧も高くなる。
+- READING :: おんどがあがるとじょうきあつもたかくなる。
+- UK :: Із підвищенням температури тиск пари зростає.
+- FOCUS :: 蒸気圧
+
+* Sense s-1707200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa6aed797e11c99a959046b88f60919272cfb90fddf2f5af9bd1e700d5b9e12c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1707200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dampfdruck
+*** en-s-1707200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verdampfungsdruck
+** Ukrainian glosses
+
+* Sense s-1707200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7ee67fb6105a66baaba26330f96353dc47254a3c3f219953a258a22cebf3277d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1707200-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: presión de vapor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1707200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1707200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょうきあつ

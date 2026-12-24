@@ -1,0 +1,116 @@
+#+TITLE: 図書券
+#+JMDICT_ID: 1703430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: としょけん
+#+ROMAJI: toshoken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1703430-001
+:PROPERTIES:
+:TEXT: 図書券
+:END:
+** Reading rd-1703430-001
+:PROPERTIES:
+:TEXT: としょけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1703430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 40b61326516b480e8743fdb7e1897d1afe9860104bf05ab5e9207bf98cc7e49a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gift certificate for books
+- book token
+** Ukrainian glosses
+*** uk-s-1703430-001-001
+:PROPERTIES:
+:END:
+- text :: подарунковий сертифікат на книжки
+** Learner notes
+*** note-s-1703430-001-001
+:PROPERTIES:
+:END:
+- UK :: Купон для купівлі книжок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1703430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 誕生日に図書券をもらった。
+- READING :: たんじょうびにとしょけんをもらった。
+- UK :: На день народження мені подарували сертифікат на книжки.
+- FOCUS :: 図書券
+
+* Sense s-1703430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d618652a3c2d985bc1b3f00151cd032685e8d3e694f1939995d2cdf94aab2f57
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703430-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boekenbon
+** Ukrainian glosses
+
+* Sense s-1703430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5ca4155098ce1451f548ee7c2713e5af5491973751f990e283f53a5bc983d68b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703430-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Büchergutschein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1703430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1703430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: としょけん

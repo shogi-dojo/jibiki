@@ -1,0 +1,114 @@
+#+TITLE: ねずみ花火
+#+JMDICT_ID: 1703640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねずみはなび
+#+ROMAJI: nezumihanabi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1703640-001
+:PROPERTIES:
+:TEXT: ねずみ花火
+:END:
+** Written form wf-1703640-002
+:PROPERTIES:
+:TEXT: ネズミ花火
+:END:
+** Written form wf-1703640-003
+:PROPERTIES:
+:TEXT: 鼠花火
+:END:
+** Reading rd-1703640-001
+:PROPERTIES:
+:TEXT: ねずみはなび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ねずみ花火
+- 鼠花火
+** Reading rd-1703640-002
+:PROPERTIES:
+:TEXT: ネズミはなび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ネズミ花火
+
+* Sense s-1703640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae08487b2790b508cc2a8ae4ea9f98b95c95fd6a7ee09a638119539028270f1c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Catherine wheel (firework)
+- pinwheel
+** Ukrainian glosses
+*** uk-s-1703640-001-001
+:PROPERTIES:
+:END:
+- text :: вогняне колесо
+** Learner notes
+*** note-s-1703640-001-001
+:PROPERTIES:
+:END:
+- UK :: Феєрверк, що крутиться по землі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1703640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ねずみ花火が地面をくるくる回った。
+- READING :: ねずみはなびがじめんをくるくるまわった。
+- UK :: Вогняне колесо закрутилося по землі.
+- FOCUS :: ねずみ花火
+
+* Sense s-1703640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14ddcdfe4bd4bea183f880130eec7880e78783ea34276bab8e9fede02f815d54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1703640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuerrad (Feuerwerk)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1703640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1703640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ねずみはなび

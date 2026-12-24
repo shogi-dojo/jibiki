@@ -1,0 +1,164 @@
+#+TITLE: 防食
+#+JMDICT_ID: 1710060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぼうしょく
+#+ROMAJI: boushoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1710060-001
+:PROPERTIES:
+:TEXT: 防食
+:END:
+** Written form wf-1710060-002
+:PROPERTIES:
+:TEXT: 防蝕
+:END:
+** Reading rd-1710060-001
+:PROPERTIES:
+:TEXT: ぼうしょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1710060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 847f897a47491c59cb8b0a0a9c696bd08ed65a9b1c92f06edb488e8ddb14fa6e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- protection against corrosion
+- prevention of corrosion
+** Ukrainian glosses
+*** uk-s-1710060-001-001
+:PROPERTIES:
+:END:
+- text :: захист від корозії
+** Learner notes
+*** note-s-1710060-001-001
+:PROPERTIES:
+:END:
+- UK :: Запобігання іржі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1710060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鉄の橋は防食のために塗装されている。
+- READING :: てつのはしはぼうしょくのためにとそうされている。
+- UK :: Залізний міст пофарбовано для захисту від корозії.
+- FOCUS :: 防食
+
+* Sense s-1710060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e6501e1752e9020802e704ea98ab59a085938852edecf36a5ba77778eae602d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1710060-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bescherming tegen corrosie
+*** en-s-1710060-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～の} corrosiebestendig
+*** en-s-1710060-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: corrosievrij
+*** en-s-1710060-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anticorrosief
+** Ukrainian glosses
+
+* Sense s-1710060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c4196166e152230a2ee892f4b87e1610794afe1cd14bd7b63e39db61ff426ee3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1710060-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Korrosionsschutz
+** Ukrainian glosses
+
+* Sense s-1710060-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 17043281f79860b43847eaffd6ce586f8edbe9f99e8a7dd0c7d79d0c3c1377ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1710060-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: korrózióvédelem
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1710060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1710060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぼうしょく

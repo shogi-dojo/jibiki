@@ -1,0 +1,106 @@
+#+TITLE: 転げ込む
+#+JMDICT_ID: 1704080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ころげこむ
+#+ROMAJI: korogekomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1704080-001
+:PROPERTIES:
+:TEXT: 転げ込む
+:END:
+** Reading rd-1704080-001
+:PROPERTIES:
+:TEXT: ころげこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1704080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd891af1740bdb1432ed1490141e201b65efb99613c475775bc81d034533cc7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vi
+** English glosses
+- to roll or tumble into
+** Ukrainian glosses
+*** uk-s-1704080-001-001
+:PROPERTIES:
+:END:
+- text :: закотитися; ввалитися
+** Learner notes
+*** note-s-1704080-001-001
+:PROPERTIES:
+:END:
+- UK :: Котячись, потрапити кудись.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1704080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ボールが溝に転げ込んだ。
+- READING :: ぼーるがみぞにころげこんだ。
+- UK :: М'яч закотився в канаву.
+- FOCUS :: 転げ込んだ
+
+* Sense s-1704080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 44656b30104e34c310a7cc7c5bb7d9b05ef5b6ab40d5f9c7276ed24b8d9668a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1704080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineinrollen
+*** en-s-1704080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hineinfallen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1704080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1704080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ころげこむ

@@ -1,0 +1,115 @@
+#+TITLE: 輸入港
+#+JMDICT_ID: 1695320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆにゅうこう
+#+ROMAJI: yunyuukou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1695320-001
+:PROPERTIES:
+:TEXT: 輸入港
+:END:
+** Reading rd-1695320-001
+:PROPERTIES:
+:TEXT: ゆにゅうこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1695320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 20755db7bb7e70ea097a13c28ec44940d6c22b45ed17d2741f080aaa39aed958
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- port of entry
+** Ukrainian glosses
+*** uk-s-1695320-001-001
+:PROPERTIES:
+:END:
+- text :: порт ввезення
+** Learner notes
+*** note-s-1695320-001-001
+:PROPERTIES:
+:END:
+- UK :: Порт, через який ввозять товари.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1695320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この港は果物の主な輸入港だ。
+- READING :: このみなとはくだもののおもなゆにゅうこうだ。
+- UK :: Цей порт — головний пункт ввезення фруктів.
+- FOCUS :: 輸入港
+
+* Sense s-1695320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6f6f35624d26f01cccd5858f5f7ced81d51881fb9ca0468a8c6f2cf4cbfb16c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1695320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einfuhrhafen
+** Ukrainian glosses
+
+* Sense s-1695320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 57663ada33deeb92e60bf0bfdb6dcb63108c7eeb989c405b7dbd2cdb83e5b762
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1695320-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: belépő kikötő
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1695320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1695320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆにゅうこう

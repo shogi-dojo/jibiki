@@ -1,0 +1,141 @@
+#+TITLE: 割引歩合
+#+JMDICT_ID: 1716500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わりびきぶあい
+#+ROMAJI: waribikibuai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1716500-001
+:PROPERTIES:
+:TEXT: 割引歩合
+:END:
+** Reading rd-1716500-001
+:PROPERTIES:
+:TEXT: わりびきぶあい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1716500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed7d290096f98bccadd9cac8c75c8b6a9b2892cf220e1765dbe2835cfbbf5fba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- discount rate
+** Ukrainian glosses
+*** uk-s-1716500-001-001
+:PROPERTIES:
+:END:
+- text :: облікова ставка
+** Learner notes
+*** note-s-1716500-001-001
+:PROPERTIES:
+:END:
+- UK :: Ставка дисконту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1716500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 割引歩合が上がると、借り入れが難しくなる。
+- READING :: わりびきぶあいがあがると、かりいれがむずかしくなる。
+- UK :: Коли облікова ставка зростає, позичати стає важче.
+- FOCUS :: 割引歩合
+
+* Sense s-1716500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 42e56f254b724d532445e5a45dc34a34fcb12141a41d513c7b25fbce4fba8899
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Diskontsatz
+** Ukrainian glosses
+
+* Sense s-1716500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 34aa40db3361beed4ee48ea2ac2a84d27e878ae3073700ba359a844f32e0ae3b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716500-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leszámítolási kamatláb
+** Ukrainian glosses
+
+* Sense s-1716500-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e4946bdb6b6dac83f031e6ff4ea9071f24f0d8ad82c00cf433fde4c6303f4027
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1716500-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diskontränta
+*** en-s-1716500-004-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diskontsats
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1716500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1716500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わりびきぶあい

@@ -1,0 +1,166 @@
+#+TITLE: 手巻き
+#+JMDICT_ID: 1698850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てまき
+#+ROMAJI: temaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1698850-001
+:PROPERTIES:
+:TEXT: 手巻き
+:END:
+** Written form wf-1698850-002
+:PROPERTIES:
+:TEXT: 手巻
+:END:
+** Reading rd-1698850-001
+:PROPERTIES:
+:TEXT: てまき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1698850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7b3d6ca664740222af4af40c7e8114ad07fdf03a7d2768a920682dfc8c93284
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- rolling by hand (e.g. sushi roll, cigarette)
+- winding by hand (e.g. watch)
+** Ukrainian glosses
+*** uk-s-1698850-001-001
+:PROPERTIES:
+:END:
+- text :: ручне скручування; ручний завод
+** Learner notes
+*** note-s-1698850-001-001
+:PROPERTIES:
+:END:
+- UK :: Про суші, цигарки, годинник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1698850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この時計は手巻きなので、毎朝ねじを巻く。
+- READING :: このとけいはてまきなので、まいあさねじをまく。
+- UK :: Цей годинник має ручний завод, тож щоранку я його заводжу.
+- FOCUS :: 手巻き
+
+* Sense s-1698850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5d0ba309ffa18d32883e11b2ef318dea851cad1b706bff857d478f9d6e6260bf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 手巻き寿司
+** English glosses
+- hand-rolled sushi (usu. cone-shaped)
+** Ukrainian glosses
+*** uk-s-1698850-002-001
+:PROPERTIES:
+:END:
+- text :: суші ручного згортання
+** Learner notes
+*** note-s-1698850-002-001
+:PROPERTIES:
+:END:
+- UK :: Звичайно у формі ріжка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1698850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e7c55913191adee08f64526656bf1208d330f2604eb09bb0a40b815a4e50326
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- windup watch
+- mechanical watch
+** Ukrainian glosses
+*** uk-s-1698850-003-001
+:PROPERTIES:
+:END:
+- text :: механічний годинник
+** Learner notes
+*** note-s-1698850-003-001
+:PROPERTIES:
+:END:
+- UK :: Годинник із ручним заводом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1698850-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 28d0e6e52f6e79e5a88aa7f0d87cdc4cdfbfb9d1db654c73436a785ff5a74543
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1698850-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handgerollt
+*** en-s-1698850-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rollen mit der Hand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1698850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1698850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: てまき

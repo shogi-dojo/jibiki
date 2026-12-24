@@ -1,0 +1,115 @@
+#+TITLE: 間接撮影
+#+JMDICT_ID: 1715320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんせつさつえい
+#+ROMAJI: kansetsusatsuei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1715320-001
+:PROPERTIES:
+:TEXT: 間接撮影
+:END:
+** Reading rd-1715320-001
+:PROPERTIES:
+:TEXT: かんせつさつえい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1715320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f995758e9d1d109ae940e1392750e7dc7f3485f15d0bd84de76c45be4a9e3593
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fluoroscopy
+** Ukrainian glosses
+*** uk-s-1715320-001-001
+:PROPERTIES:
+:END:
+- text :: флюорографія
+** Learner notes
+*** note-s-1715320-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1715320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 健康診断で胸の間接撮影を受けた。
+- READING :: けんこうしんだんでむねのかんせつさつえいをうけた。
+- UK :: Під час медогляду мені зробили флюорографію грудної клітки.
+- FOCUS :: 間接撮影
+
+* Sense s-1715320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 85526af87646c9a684758d80a202c65647092b885ea76bc46c51ed3fe45d3757
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1715320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: indirekte Radiographie
+** Ukrainian glosses
+
+* Sense s-1715320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d6c3bb3693437218a7661504977c1f2cffed78a36a16d646343db48cfbd4781
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1715320-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: genomlysning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1715320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1715320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんせつさつえい
