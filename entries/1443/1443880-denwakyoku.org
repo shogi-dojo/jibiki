@@ -1,0 +1,97 @@
+#+TITLE: 電話局
+#+JMDICT_ID: 1443880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんわきょく
+#+ROMAJI: denwakyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1443880-001
+:PROPERTIES:
+:TEXT: 電話局
+:END:
+** Reading rd-1443880-001
+:PROPERTIES:
+:TEXT: でんわきょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1443880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9668e2037cae34b36ed586668dd890ba6c70f18dc5117eb806937ff4a725d4b9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- telephone company
+** Ukrainian glosses
+*** uk-s-1443880-001-001
+:PROPERTIES:
+:END:
+- text :: телефонна станція
+** Learner notes
+*** note-s-1443880-001-001
+:PROPERTIES:
+:END:
+- UK :: Місце, де колись працювали телефоністки, а нині стоїть обладнання зв'язку. Компанію-оператора називають 電話会社.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1443880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は若いころ、電話局で働いていた。
+- READING :: そぼはわかいころ、でんわきょくではたらいていた。
+- UK :: Бабуся замолоду працювала на телефонній станції.
+- FOCUS :: 電話局
+
+* Sense s-1443880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1db980f01de4cd5039b7c10578beb3553e00e9d2663c45af87858d1ab15043a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Telefonamt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1443880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1443880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんわきょく

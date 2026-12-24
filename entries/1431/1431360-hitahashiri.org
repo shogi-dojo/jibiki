@@ -1,0 +1,146 @@
+#+TITLE: ひた走り
+#+JMDICT_ID: 1431360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひたはしり
+#+ROMAJI: hitahashiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1431360-001
+:PROPERTIES:
+:TEXT: ひた走り
+:END:
+** Written form wf-1431360-002
+:PROPERTIES:
+:TEXT: 直走り
+:END:
+*** Information
+- rK
+** Reading rd-1431360-001
+:PROPERTIES:
+:TEXT: ひたはしり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1431360-002
+:PROPERTIES:
+:TEXT: ひたばしり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1431360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 55f495b651adb0f549eba00bbdf3d1c0cb21f06810af8c663cf3b4ef01bffa94
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- running swiftly
+- running at full speed
+** Ukrainian glosses
+*** uk-s-1431360-001-001
+:PROPERTIES:
+:END:
+- text :: біг щодуху; нестримний біг
+** Learner notes
+*** note-s-1431360-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто у формі ひた走りに走る; є також дієслово ひた走る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1431360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅までひた走りに走って、電車に間に合った。
+- READING :: えきまでひたはしりにはしって、でんしゃにまにあった。
+- UK :: Я щодуху мчав до станції і встиг на поїзд.
+- FOCUS :: ひた走り
+
+* Sense s-1431360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b1110bb344d73131a231f8bf23f6c6cc8c4f1c2962b497fe6e9e1e145b6472bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1431360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Laufen ohne Anhalten
+** Ukrainian glosses
+
+* Sense s-1431360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e8013d39ae937fc0ecbbf6473c83b4f52ec97e6bcf6f7ef5534d9e7e567a95ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1431360-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (связ.:) ひた走りに走る бежать сломя голову
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1431360-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1431360-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひたばしり
+** Accent accent-rd-1431360-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1431360-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひたばしり

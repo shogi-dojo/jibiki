@@ -1,0 +1,62 @@
+#+TITLE: 伝送終了
+#+JMDICT_ID: 1442190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんそうしゅうりょう
+#+ROMAJI: densoushuuryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1442190-001
+:PROPERTIES:
+:TEXT: 伝送終了
+:END:
+** Reading rd-1442190-001
+:PROPERTIES:
+:TEXT: でんそうしゅうりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1442190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 165bf28de4c45d8e108834abfb23bb956cb0adc6ff0af0da522676b58c386567
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- end of transmission
+- EOT
+** Ukrainian glosses
+*** uk-s-1442190-001-001
+:PROPERTIES:
+:END:
+- text :: кінець передавання; EOT
+** Learner notes
+*** note-s-1442190-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва керівного символу ASCII; ним пристрій повідомляє, що більше нічого не надсилатиме.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1442190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 伝送終了の信号を受けて、機械が止まった。
+- READING :: でんそうしゅうりょうのしんごうをうけて、きかいがとまった。
+- UK :: Отримавши сигнал кінця передавання, пристрій зупинився.
+- FOCUS :: 伝送終了
+

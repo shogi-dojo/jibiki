@@ -1,0 +1,129 @@
+#+TITLE: 定形郵便物
+#+JMDICT_ID: 1435570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていけいゆうびんぶつ
+#+ROMAJI: teikeiyuubinbutsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1435570-001
+:PROPERTIES:
+:TEXT: 定形郵便物
+:END:
+** Written form wf-1435570-002
+:PROPERTIES:
+:TEXT: 定型郵便物
+:END:
+*** Information
+- sK
+** Reading rd-1435570-001
+:PROPERTIES:
+:TEXT: ていけいゆうびんぶつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1435570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f45572e593a191042eb04b3057ff45fced200c89f57d4b1fca580182a4979dc9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- standard-size mail
+** Ukrainian glosses
+*** uk-s-1435570-001-001
+:PROPERTIES:
+:END:
+- text :: лист стандартного розміру
+** Learner notes
+*** note-s-1435570-001-001
+:PROPERTIES:
+:END:
+- UK :: Поштовий термін для листів у межах установлених розмірів і ваги; решта — 定形外郵便物.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1435570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この封筒は定形郵便物として送れる。
+- READING :: このふうとうはていけいゆうびんぶつとしておくれる。
+- UK :: Цей конверт можна надіслати як лист стандартного розміру.
+- FOCUS :: 定形郵便物
+
+* Sense s-1435570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4a515e53da593ce998331e5fe0ec126350c2aa5f7a702ae6b17d226c76bc48d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435570-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: genormaliseerde zending
+*** en-s-1435570-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: post
+** Ukrainian glosses
+
+* Sense s-1435570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a98a879b1c8c6bcebd01a383283e6cc8e96d0c8c03b9e0399228ad2338c34065
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1435570-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Standardbriefsendung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1435570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1435570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ていけいゆうびんぶつ

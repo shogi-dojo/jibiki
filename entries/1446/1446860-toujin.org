@@ -1,0 +1,104 @@
+#+TITLE: 島人
+#+JMDICT_ID: 1446860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうじん
+#+ROMAJI: toujin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1446860-001
+:PROPERTIES:
+:TEXT: 島人
+:END:
+** Reading rd-1446860-001
+:PROPERTIES:
+:TEXT: とうじん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1446860-002
+:PROPERTIES:
+:TEXT: しまびと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1446860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 388d32a0bf15049a6309dfee23231f51e9fd1307f39f0770dcd30269fedbf507
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- islander
+** Ukrainian glosses
+*** uk-s-1446860-001-001
+:PROPERTIES:
+:END:
+- text :: остров'янин; житель острова
+** Learner notes
+*** note-s-1446860-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне читання; у звичайному мовленні кажуть 島の人 або 島民. Читання しまんちゅ — окінавське.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1446860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い旅行記は、島人の暮らしを詳しく伝えている。
+- READING :: ふるいりょこうきは、とうじんのくらしをくわしくつたえている。
+- UK :: Старі подорожні нотатки докладно розповідають про життя остров'ян.
+- FOCUS :: 島人
+
+* Sense s-1446860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f2c663931fb143ae87a69cb208b9637b1de094bc8d8529c920618adca88cc2c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inselbewohner
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1446860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1446860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうじん

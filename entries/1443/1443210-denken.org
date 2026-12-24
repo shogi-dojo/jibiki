@@ -1,0 +1,98 @@
+#+TITLE: 電顕
+#+JMDICT_ID: 1443210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんけん
+#+ROMAJI: denken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1443210-001
+:PROPERTIES:
+:TEXT: 電顕
+:END:
+** Reading rd-1443210-001
+:PROPERTIES:
+:TEXT: でんけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1443210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cf2ace71a5f89b09c604232e06c5fab682a40bc73ddb4846f8f96faad010b563
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+** English glosses
+- electron microscope
+** Ukrainian glosses
+*** uk-s-1443210-001-001
+:PROPERTIES:
+:END:
+- text :: електронний мікроскоп
+** Learner notes
+*** note-s-1443210-001-001
+:PROPERTIES:
+:END:
+- UK :: Лабораторне скорочення від 電子顕微鏡; поширене серед біологів, лікарів і матеріалознавців.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1443210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電顕でウイルスの形を観察した。
+- READING :: でんけんでういるすのかたちをかんさつした。
+- UK :: Форму вірусу розглянули під електронним мікроскопом.
+- FOCUS :: 電顕
+
+* Sense s-1443210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59dd81bce46d85cbdeaf9fdd425fce949ede82dc8100c06b335b6707b05214ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Elektronenmikroskop (Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1443210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1443210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんけん

@@ -1,0 +1,98 @@
+#+TITLE: 東遷
+#+JMDICT_ID: 1447940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうせん
+#+ROMAJI: tousen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1447940-001
+:PROPERTIES:
+:TEXT: 東遷
+:END:
+** Reading rd-1447940-001
+:PROPERTIES:
+:TEXT: とうせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1447940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b90ee6305ba76bf80508a9586987bec47b4e4b5e7cc7e3375991488178983be
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- moving (the capital) east
+** Ukrainian glosses
+*** uk-s-1447940-001-001
+:PROPERTIES:
+:END:
+- text :: перенесення на схід (столиці)
+** Learner notes
+*** note-s-1447940-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін: так кажуть про столиці, двори й племена, а не про звичайний переїзд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1447940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 周の東遷のあと、王の力は弱くなった。
+- READING :: しゅうのとうせんのあと、おうのちからはよわくなった。
+- UK :: Після перенесення столиці Чжоу на схід влада вана послабшала.
+- FOCUS :: 東遷
+
+* Sense s-1447940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4fe1581f575cbc1e5761f9993bc7d775197a52a557f98e07933f150ccd8d689
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1447940-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umzug nach Osten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1447940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1447940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうせん

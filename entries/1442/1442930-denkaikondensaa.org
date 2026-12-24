@@ -1,0 +1,97 @@
+#+TITLE: 電解コンデンサー
+#+JMDICT_ID: 1442930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんかいコンデンサー
+#+ROMAJI: denkaikondensaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1442930-001
+:PROPERTIES:
+:TEXT: 電解コンデンサー
+:END:
+** Reading rd-1442930-001
+:PROPERTIES:
+:TEXT: でんかいコンデンサー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1442930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b3c28b5df5909169c4b4de434b49e668c7f22c6982ba6205355447889a9da223
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- electrolytic capacitor
+** Ukrainian glosses
+*** uk-s-1442930-001-001
+:PROPERTIES:
+:END:
+- text :: електролітичний конденсатор
+** Learner notes
+*** note-s-1442930-001-001
+:PROPERTIES:
+:END:
+- UK :: Деталь електронних схем; зазвичай має полярність, тож під час паяння важливо не сплутати виводи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1442930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い電解コンデンサーを新しい物に交換した。
+- READING :: ふるいでんかいこんでんさーをあたらしいものにこうかんした。
+- UK :: Я замінив старий електролітичний конденсатор на новий.
+- FOCUS :: 電解コンデンサー
+
+* Sense s-1442930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aafa422f4d24f3b598e22727902cc542cef29e83577b0a5c264ef2d42a9a609a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1442930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Elektrolytkondensator
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1442930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1442930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんかいコンデンサー

@@ -1,0 +1,97 @@
+#+TITLE: 動滑車
+#+JMDICT_ID: 1451300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうかっしゃ
+#+ROMAJI: doukassha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1451300-001
+:PROPERTIES:
+:TEXT: 動滑車
+:END:
+** Reading rd-1451300-001
+:PROPERTIES:
+:TEXT: どうかっしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1451300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1b03d834cdf688e0f8b13726d017a62835d0984fa7852bdba71b877e4a8328aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- movable pulley
+** Ukrainian glosses
+*** uk-s-1451300-001-001
+:PROPERTIES:
+:END:
+- text :: рухомий блок
+** Learner notes
+*** note-s-1451300-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін шкільної фізики: дає виграш у силі вдвічі. Нерухомий блок — 定滑車.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1451300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動滑車を使うと、半分の力で荷物を上げられる。
+- READING :: どうかっしゃをつかうと、はんぶんのちからでにもつをあげられる。
+- UK :: З рухомим блоком вантаж можна підняти, приклавши вдвічі меншу силу.
+- FOCUS :: 動滑車
+
+* Sense s-1451300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a5b136f6af8c43757b9c525abd08eef8a85badaff1f336a33e3530a13df8bb06
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1451300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bewegliche Rolle (eines Flaschenzuges)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1451300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1451300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: どうかっしゃ

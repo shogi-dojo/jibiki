@@ -1,0 +1,115 @@
+#+TITLE: 電気抵抗
+#+JMDICT_ID: 1443130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんきていこう
+#+ROMAJI: denkiteikou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1443130-001
+:PROPERTIES:
+:TEXT: 電気抵抗
+:END:
+** Reading rd-1443130-001
+:PROPERTIES:
+:TEXT: でんきていこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1443130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 423e6253b8f9861992b7a01c85179fcddec9b96daa9c2b4b740b7c75a5ee9981
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- electrical resistance
+** Ukrainian glosses
+*** uk-s-1443130-001-001
+:PROPERTIES:
+:END:
+- text :: електричний опір
+** Learner notes
+*** note-s-1443130-001-001
+:PROPERTIES:
+:END:
+- UK :: Вимірюють в омах (オーム). У фізиці й техніці часто скорочують до 抵抗.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1443130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 長い電線ほど電気抵抗が大きくなる。
+- READING :: ながいでんせんほどでんきていこうがおおきくなる。
+- UK :: Що довший дріт, то більший його електричний опір.
+- FOCUS :: 電気抵抗
+
+* Sense s-1443130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9d128271b2658deba1ce3b22dc41b241d30ad8ba65d39a938db46b1863f8e6e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443130-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrische weerstand
+** Ukrainian glosses
+
+* Sense s-1443130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 253eff31706346f2c7d5e37c4cf52f7eeb606675d36dc4c234d737d56e7ecc05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443130-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrischer Widerstand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1443130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1443130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんきていこう

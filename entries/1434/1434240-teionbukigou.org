@@ -1,0 +1,167 @@
+#+TITLE: 低音部記号
+#+JMDICT_ID: 1434240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていおんぶきごう
+#+ROMAJI: teionbukigou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1434240-001
+:PROPERTIES:
+:TEXT: 低音部記号
+:END:
+** Reading rd-1434240-001
+:PROPERTIES:
+:TEXT: ていおんぶきごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1434240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c0d73ad70856d4e530f3fd5a7c1054e7ac7783f85c8c5d9bd1821f8f75e08ac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bass clef
+** Ukrainian glosses
+*** uk-s-1434240-001-001
+:PROPERTIES:
+:END:
+- text :: басовий ключ
+** Learner notes
+*** note-s-1434240-001-001
+:PROPERTIES:
+:END:
+- UK :: Музичний термін; інша назва — ヘ音記号, бо ключ позначає ноту фа. Скрипковий ключ — 高音部記号.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1434240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 左手の楽譜には低音部記号が付いている。
+- READING :: ひだりてのがくふにはていおんぶきごうがついている。
+- UK :: У нотах для лівої руки стоїть басовий ключ.
+- FOCUS :: 低音部記号
+
+* Sense s-1434240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1747300793d851bd9a568775849483b41e05cc36d26a9a9392e67a30f48b3f81
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434240-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {muz.} bassleutel
+*** en-s-1434240-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: f-sleutel
+** Ukrainian glosses
+
+* Sense s-1434240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d930ba596e309f0b8268fe54292b7d13430d97e0105639519d0e28a8ff50bb44
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434240-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bassschlüssel
+*** en-s-1434240-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: F-Schlüssel
+** Ukrainian glosses
+
+* Sense s-1434240-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3b19fb2db4f3803120bb9f7bdbc04f1804e67c44e93c43d74ecebbd9677af14f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434240-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: basszuskulcs
+** Ukrainian glosses
+
+* Sense s-1434240-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2ed6a80cf7e7cad2ac0fe26a3d502e3b6e23da5464965e6b1a4310856cc35f49
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434240-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: basklav
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1434240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1434240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ていおんぶきごう

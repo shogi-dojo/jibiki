@@ -1,0 +1,132 @@
+#+TITLE: 通用期間
+#+JMDICT_ID: 1433580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つうようきかん
+#+ROMAJI: tsuuyoukikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1433580-001
+:PROPERTIES:
+:TEXT: 通用期間
+:END:
+** Reading rd-1433580-001
+:PROPERTIES:
+:TEXT: つうようきかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1433580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f4cff17a9cf5844d9d31777b7a0cb2c665ace0c1799f35795f5ec2d111c3c9a0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- period of validity
+** Ukrainian glosses
+*** uk-s-1433580-001-001
+:PROPERTIES:
+:END:
+- text :: термін дії; строк чинності
+** Learner notes
+*** note-s-1433580-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово правил про квитки й перепустки; загальніше й частіше — 有効期間.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1433580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この切符の通用期間は二日です。
+- READING :: このきっぷのつうようきかんはふつかです。
+- UK :: Термін дії цього квитка — два дні.
+- FOCUS :: 通用期間
+
+* Sense s-1433580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 717349ef7b6d025417de82b43fbdabbb5c70874cf13c220d1819942341bde659
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1433580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gültigkeitsdauer
+** Ukrainian glosses
+
+* Sense s-1433580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1ea6db92500f617ff8c88baca4b3031c39236723dd110f4bd6590dc07fe0ac24
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1433580-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: giltighetstid
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1433580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1433580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つうようきかん
+** Accent accent-rd-1433580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1433580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つうようきかん

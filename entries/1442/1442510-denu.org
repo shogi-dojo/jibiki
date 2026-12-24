@@ -1,0 +1,105 @@
+#+TITLE: 殿宇
+#+JMDICT_ID: 1442510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんう
+#+ROMAJI: denu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1442510-001
+:PROPERTIES:
+:TEXT: 殿宇
+:END:
+** Reading rd-1442510-001
+:PROPERTIES:
+:TEXT: でんう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1442510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6acfec7db678eeb072c9a5bd018ca2c60d4e5da799f7af09b78a580fe25e091
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- shrine building
+** Ukrainian glosses
+*** uk-s-1442510-001-001
+:PROPERTIES:
+:END:
+- text :: будівля святилища або палацу; храмова споруда
+** Learner notes
+*** note-s-1442510-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово про величні будівлі; трапляється в описах старовинної архітектури.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1442510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山の中に古い殿宇が残っている。
+- READING :: やまのなかにふるいでんうがのこっている。
+- UK :: У горах збереглася старовинна споруда святилища.
+- FOCUS :: 殿宇
+
+* Sense s-1442510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b103670ca5d82995b5059c9c435b1d5b42f6910600fce58d2aa564f2db922d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1442510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Palast
+*** en-s-1442510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schloss
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1442510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1442510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんう

@@ -1,0 +1,123 @@
+#+TITLE: 電子素子
+#+JMDICT_ID: 1443480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんしそし
+#+ROMAJI: denshisoshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1443480-001
+:PROPERTIES:
+:TEXT: 電子素子
+:END:
+** Reading rd-1443480-001
+:PROPERTIES:
+:TEXT: でんしそし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1443480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ff9e8205c547d31788501e1c66e3d9731a0803c93781790156c0c78b3da5975
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (electronic) element
+** Ukrainian glosses
+*** uk-s-1443480-001-001
+:PROPERTIES:
+:END:
+- text :: електронний компонент; елемент електронної схеми
+** Learner notes
+*** note-s-1443480-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне слово про транзистори, діоди тощо; у ширшому значенні кажуть 電子部品.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1443480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この電子素子は熱に弱い。
+- READING :: このでんしそしはねつによわい。
+- UK :: Цей електронний компонент чутливий до нагрівання.
+- FOCUS :: 電子素子
+
+* Sense s-1443480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9f505f4aeab23356c90f351154d1a94ce6b38a7826f1931b90d9429cb7e49f1f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektronisches Bauteil
+*** en-s-1443480-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektronische Komponente
+** Ukrainian glosses
+
+* Sense s-1443480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bd7be7f6dabbf4871f75af8d7ae85934830633600cca3f1be8c3841231463c78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1443480-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elem
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1443480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1443480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんしそし

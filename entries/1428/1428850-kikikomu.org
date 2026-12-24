@@ -1,0 +1,85 @@
+#+TITLE: 聴き込む
+#+JMDICT_ID: 1428850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ききこむ
+#+ROMAJI: kikikomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1428850-001
+:PROPERTIES:
+:TEXT: 聴き込む
+:END:
+** Written form wf-1428850-002
+:PROPERTIES:
+:TEXT: 聴きこむ
+:END:
+** Reading rd-1428850-001
+:PROPERTIES:
+:TEXT: ききこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1428850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f78c694de97663135d1a04972dd32053fae2e8c2aeaf1a53a160b85738141d0a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vt
+** English glosses
+- to listen intently
+- to focus on (music, speech, etc.)
+** Ukrainian glosses
+*** uk-s-1428850-001-001
+:PROPERTIES:
+:END:
+- text :: уважно вслухатися; заслуховуватися
+** Learner notes
+*** note-s-1428850-001-001
+:PROPERTIES:
+:END:
+- UK :: Про музику чи мовлення, які слухають довго й зосереджено; омонім 聞き込む означає збирати відомості.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1428850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 好きな曲を何度も聴き込んだ。
+- READING :: すきなきょくをなんどもききこんだ。
+- UK :: Я багато разів уважно слухав улюблену пісню.
+- FOCUS :: 聴き込んだ
+
+* Pronunciation
+** Accent accent-rd-1428850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1428850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ききこむ

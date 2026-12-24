@@ -1,0 +1,116 @@
+#+TITLE: 凍瘡
+#+JMDICT_ID: 1446410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうそう
+#+ROMAJI: tousou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1446410-001
+:PROPERTIES:
+:TEXT: 凍瘡
+:END:
+** Reading rd-1446410-001
+:PROPERTIES:
+:TEXT: とうそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1446410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1b436d1ce27f8b9355e7393dff49a12b94ed4c94b6122f5ea52a48e514c2df36
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chilblains
+- frostbite
+** Ukrainian glosses
+*** uk-s-1446410-001-001
+:PROPERTIES:
+:END:
+- text :: припухлість шкіри від холоду; перніо
+** Learner notes
+*** note-s-1446410-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичний термін; у побуті кажуть しもやけ. Важче ушкодження із замерзанням тканин — 凍傷.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1446410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬になると、足の指に凍瘡ができる。
+- READING :: ふゆになると、あしのゆびにとうそうができる。
+- UK :: Узимку пальці ніг у мене червоніють і набрякають від холоду.
+- FOCUS :: 凍瘡
+
+* Sense s-1446410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fae286089de6d3164b387aaefb7842121d27e04d24080dc0ede1d61fa75faf47
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erfrierung ersten Grades
+** Ukrainian glosses
+
+* Sense s-1446410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1817619166adab7de068716ca92ebf04ba3c2b4f6dddf01c0e48221e8d785990
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1446410-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fagyás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1446410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1446410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうそう

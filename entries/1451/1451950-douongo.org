@@ -1,0 +1,97 @@
+#+TITLE: 同音語
+#+JMDICT_ID: 1451950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうおんご
+#+ROMAJI: douongo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1451950-001
+:PROPERTIES:
+:TEXT: 同音語
+:END:
+** Reading rd-1451950-001
+:PROPERTIES:
+:TEXT: どうおんご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1451950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6bbf1b42c417ae414d9b68e8ac5446a384fcaca0337b35fa29c00bccae91861f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- homophone
+** Ukrainian glosses
+*** uk-s-1451950-001-001
+:PROPERTIES:
+:END:
+- text :: омофон
+** Learner notes
+*** note-s-1451950-001-001
+:PROPERTIES:
+:END:
+- UK :: Слова, що звучать однаково, але різняться значенням: 橋 і 箸 мають ті самі звуки, хоча наголос інший.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1451950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本語には「機会」と「機械」のような同音語が多い。
+- READING :: にほんごには「きかい」と「きかい」のようなどうおんごがおおい。
+- UK :: У японській мові багато омофонів, як-от «нагода» й «машина».
+- FOCUS :: 同音語
+
+* Sense s-1451950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0038c97d3c2282d55cb3dfdf1d9c90c2e5fd925815cf843cd02de9e6cd7571c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1451950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Homophon
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1451950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1451950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: どうおんご

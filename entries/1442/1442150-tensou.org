@@ -1,0 +1,124 @@
+#+TITLE: 伝奏
+#+JMDICT_ID: 1442150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんそう
+#+ROMAJI: tensou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1442150-001
+:PROPERTIES:
+:TEXT: 伝奏
+:END:
+** Reading rd-1442150-001
+:PROPERTIES:
+:TEXT: てんそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1442150-002
+:PROPERTIES:
+:TEXT: でんそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1442150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95d4e07d16bd31a1de1458a4eb236dfcb7133d3d60439bf152ffbc5ee1333b65
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- delivering a message to the emperor
+** Ukrainian glosses
+*** uk-s-1442150-001-001
+:PROPERTIES:
+:END:
+- text :: передавання повідомлення імператорові
+** Learner notes
+*** note-s-1442150-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне слово; ним називали й придворного, який доповідав імператорові чужі прохання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1442150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、武家の願いは公家が天皇に伝奏した。
+- READING :: むかし、ぶけのねがいはくげがてんのうにてんそうした。
+- UK :: Колись прохання воїнських родів передавали імператорові придворні аристократи.
+- FOCUS :: 伝奏
+
+* Sense s-1442150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63032bb9965a3f8426e75fac12ec8274211d2a18f402740ea2f6aeb9b8005614
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1442150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übermittlung einer Nachricht an den Tennō oder eine hochgestellte Persönlichkeit
+** Ukrainian glosses
+
+* Sense s-1442150-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8b62c9eba3ef003cfc31a0a775edfba5622afcaffca67c987f63562f885d7231
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1442150-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～する} (кн.) докладывать
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1442150-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1442150-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: でんそう

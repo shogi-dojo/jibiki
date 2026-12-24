@@ -1,0 +1,125 @@
+#+TITLE: 低層
+#+JMDICT_ID: 1434550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていそう
+#+ROMAJI: teisou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1434550-001
+:PROPERTIES:
+:TEXT: 低層
+:END:
+** Reading rd-1434550-001
+:PROPERTIES:
+:TEXT: ていそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1434550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0745075a5e26e34472cde346429afeaff2d3c531fc4ecadeb1c2f1fd7fd6c190
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+*** Antonyms
+- 高層・1
+** English glosses
+- low-rise (architecture)
+** Ukrainian glosses
+*** uk-s-1434550-001-001
+:PROPERTIES:
+:END:
+- text :: малоповерховий
+** Learner notes
+*** note-s-1434550-001-001
+:PROPERTIES:
+:END:
+- UK :: Про будівлі приблизно до трьох поверхів: 低層住宅, 低層マンション. Протилежне — 高層.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1434550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この辺りには低層の住宅が多い。
+- READING :: このあたりにはていそうのじゅうたくがおおい。
+- UK :: У цій місцевості багато малоповерхових будинків.
+- FOCUS :: 低層
+
+* Sense s-1434550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fd99b00b68d330ff677c4a6c07628e2a07f5abf2655e9ed27833a3b3fb1cbca4
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+** English glosses
+- low-level
+- low-class
+** Ukrainian glosses
+*** uk-s-1434550-002-001
+:PROPERTIES:
+:END:
+- text :: нижній; нижчого рівня; нижчих верств
+** Learner notes
+*** note-s-1434550-002-001
+:PROPERTIES:
+:END:
+- UK :: Про шари, наприклад повітря чи хмар; у значенні суспільного стану частіше вживають 下層.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1434550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8cfccf15fe82a81121577bbf1f073e5e3b80623a9e5b1eb4c672261d8234732e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1434550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niedrige Höhe (z. B. eines Gebäudes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1434550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1434550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ていそう
