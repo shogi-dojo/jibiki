@@ -1,0 +1,208 @@
+#+TITLE: 冴え渡る
+#+JMDICT_ID: 1297090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さえわたる
+#+ROMAJI: saewataru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1297090-001
+:PROPERTIES:
+:TEXT: 冴え渡る
+:END:
+** Written form wf-1297090-002
+:PROPERTIES:
+:TEXT: 冴えわたる
+:END:
+** Written form wf-1297090-003
+:PROPERTIES:
+:TEXT: さえ渡る
+:END:
+*** Information
+- sK
+** Written form wf-1297090-004
+:PROPERTIES:
+:TEXT: 冴渡る
+:END:
+*** Information
+- sK
+** Reading rd-1297090-001
+:PROPERTIES:
+:TEXT: さえわたる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1297090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 793c461fdb63c3d98d06b84518bd8fe8f3a88746fb3ea5c0ae974510c5a16a46
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to be clear
+- to be distinct
+- to be precise
+** Ukrainian glosses
+*** uk-s-1297090-001-001
+:PROPERTIES:
+:END:
+- text :: бути ясним і чистим
+** Learner notes
+*** note-s-1297090-001-001
+:PROPERTIES:
+:END:
+- UK :: Про небо, місяць, звук або думку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1297090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冴え渡った夜空に、星がたくさん見える。
+- READING :: さえわたったよぞらに、ほしがたくさんみえる。
+- UK :: На ясному нічному небі видно безліч зірок.
+- FOCUS :: 冴え渡った
+
+* Sense s-1297090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d82afae4e5ec54aa23252a8360964d5e91e3d8f53dd684d8f1a10463a1d298de
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to be skillful
+- to be skilful
+- to be deft
+** Ukrainian glosses
+*** uk-s-1297090-002-001
+:PROPERTIES:
+:END:
+- text :: виявляти блискучу майстерність
+** Learner notes
+*** note-s-1297090-002-001
+:PROPERTIES:
+:END:
+- UK :: Про руку чи техніку майстра.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1297090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 027042ce08e72b07846487efc9d87988b7cd97e2072659484c230d31ca35411d
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to be well-executed
+** Ukrainian glosses
+*** uk-s-1297090-003-001
+:PROPERTIES:
+:END:
+- text :: бути виконаним довершено
+** Learner notes
+*** note-s-1297090-003-001
+:PROPERTIES:
+:END:
+- UK :: Про гру, танець чи прийом, які вдалися бездоганно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1297090-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a6d8a408f9bf84ddea1dd45fcc76797f7526720b330201f96d4af9c97d09d03e
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to get cold
+- to freeze over
+** Ukrainian glosses
+*** uk-s-1297090-004-001
+:PROPERTIES:
+:END:
+- text :: пройматися холодом; замерзати
+** Learner notes
+*** note-s-1297090-004-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, про зимове повітря й ніч.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1297090-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 695b29e3b7f355a977fa2f37df26b979015d49f57da82d9d33a060b2b04f6a90
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1297090-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: strahlend klar sein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1297090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1297090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さえわたる
+** Accent accent-rd-1297090-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1297090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さえわたる

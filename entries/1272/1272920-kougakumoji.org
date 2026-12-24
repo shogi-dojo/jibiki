@@ -1,0 +1,61 @@
+#+TITLE: 光学文字
+#+JMDICT_ID: 1272920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうがくもじ
+#+ROMAJI: kougakumoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1272920-001
+:PROPERTIES:
+:TEXT: 光学文字
+:END:
+** Reading rd-1272920-001
+:PROPERTIES:
+:TEXT: こうがくもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1272920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 58d896a720f466f0c959d9bf7d2e4eba1236fabdcf48b6eeed7a1f65f386310e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- optical character
+** Ukrainian glosses
+*** uk-s-1272920-001-001
+:PROPERTIES:
+:END:
+- text :: оптичний знак; символ для оптичного розпізнавання
+** Learner notes
+*** note-s-1272920-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін обробки даних: такі знаки машина зчитує світлом. Типове сполучення: 光学文字認識 (OCR).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1272920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この機械は用紙の光学文字を自動で読み取る。
+- READING :: このきかいはようしのこうがくもじをじどうでよみとる。
+- UK :: Ця машина автоматично зчитує з бланка оптичні знаки.
+- FOCUS :: 光学文字
+

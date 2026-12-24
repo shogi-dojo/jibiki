@@ -1,0 +1,123 @@
+#+TITLE: 左脳
+#+JMDICT_ID: 1291020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さのう
+#+ROMAJI: sanou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1291020-001
+:PROPERTIES:
+:TEXT: 左脳
+:END:
+** Reading rd-1291020-001
+:PROPERTIES:
+:TEXT: さのう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1291020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b5ba7ba9d9564aae864791f3e136a19703a51bcc99dfc4fa760d1c9d0643f2c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- left brain
+** Ukrainian glosses
+*** uk-s-1291020-001-001
+:PROPERTIES:
+:END:
+- text :: ліва півкуля мозку
+** Learner notes
+*** note-s-1291020-001-001
+:PROPERTIES:
+:END:
+- UK :: Її популярно пов'язують із мовою та логікою; права — 右脳.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1291020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 言葉を話すとき、左脳がよく働く。
+- READING :: ことばをはなすとき、さのうがよくはたらく。
+- UK :: Коли ми говоримо, активно працює ліва півкуля мозку.
+- FOCUS :: 左脳
+
+* Sense s-1291020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea4de231e4e871e47320d3644019de732eacec7d5bb6cae62659aa4d82358428
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1291020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: linke Hirnhälfte
+*** en-s-1291020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: linke Gehirnhälfte
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1291020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1291020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さのう
+** Accent accent-rd-1291020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1291020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さのう

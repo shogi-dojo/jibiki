@@ -1,0 +1,97 @@
+#+TITLE: 公有地
+#+JMDICT_ID: 1274910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうゆうち
+#+ROMAJI: kouyuuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1274910-001
+:PROPERTIES:
+:TEXT: 公有地
+:END:
+** Reading rd-1274910-001
+:PROPERTIES:
+:TEXT: こうゆうち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1274910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c7a9732a4cb2e777971e564a0e62de9b9ac5b9be25006f6b5aec1d883ac0fa3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- public land
+** Ukrainian glosses
+*** uk-s-1274910-001-001
+:PROPERTIES:
+:END:
+- text :: земля в державній або комунальній власності
+** Learner notes
+*** note-s-1274910-001-001
+:PROPERTIES:
+:END:
+- UK :: Належить державі чи громаді; антонім — 私有地.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1274910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この空き地は公有地なので、勝手に使えない。
+- READING :: このあきちはこうゆうちなので、かってにつかえない。
+- UK :: Цей пустир — комунальна земля, тож самовільно користуватися ним не можна.
+- FOCUS :: 公有地
+
+* Sense s-1274910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9031379bb6043673a5d794c9b5d67d91a17b83f6a9d7aa2618dbbd9681a6f5b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1274910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Land in öffentlichem Besitz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1274910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1274910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こうゆうち

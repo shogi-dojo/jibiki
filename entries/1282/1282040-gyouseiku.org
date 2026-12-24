@@ -1,0 +1,100 @@
+#+TITLE: 行政区
+#+JMDICT_ID: 1282040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎょうせいく
+#+ROMAJI: gyouseiku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1282040-001
+:PROPERTIES:
+:TEXT: 行政区
+:END:
+** Reading rd-1282040-001
+:PROPERTIES:
+:TEXT: ぎょうせいく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1282040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6e8552ae72790c49774d4669213aa841349d356673ae676e8541c461ba2b225
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 自治区
+** English glosses
+- administrative district
+- ward
+** Ukrainian glosses
+*** uk-s-1282040-001-001
+:PROPERTIES:
+:END:
+- text :: адміністративний район міста
+** Learner notes
+*** note-s-1282040-001-001
+:PROPERTIES:
+:END:
+- UK :: Ідеться про райони великих міст, без виборного мера; на відміну від 特別区 у Токіо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1282040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この市は七つの行政区に分かれている。
+- READING :: このしはななつのぎょうせいくにわかれている。
+- UK :: Це місто поділене на сім адміністративних районів.
+- FOCUS :: 行政区
+
+* Sense s-1282040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8b4dd11293ccad2cb330a1c85f605aaf118b189f95c995915ce0a7d2bbbac47f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1282040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verwaltungsbezirk
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1282040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1282040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぎょうせいく

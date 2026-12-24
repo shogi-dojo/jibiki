@@ -1,0 +1,115 @@
+#+TITLE: 座標変換
+#+JMDICT_ID: 1291970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざひょうへんかん
+#+ROMAJI: zahyouhenkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1291970-001
+:PROPERTIES:
+:TEXT: 座標変換
+:END:
+** Reading rd-1291970-001
+:PROPERTIES:
+:TEXT: ざひょうへんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1291970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c1413c038a4cd1a9fc59d7a004b802fe4db3053bef0bec4cae339e2ef81da78
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- coordinate transformation
+** Ukrainian glosses
+*** uk-s-1291970-001-001
+:PROPERTIES:
+:END:
+- text :: перетворення координат
+** Learner notes
+*** note-s-1291970-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехід від однієї системи координат до іншої; математика, графіка, фізика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1291970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 座標変換をすると、この問題は簡単になる。
+- READING :: ざひょうへんかんをすると、このもんだいはかんたんになる。
+- UK :: Якщо перетворити координати, ця задача спрощується.
+- FOCUS :: 座標変換
+
+* Sense s-1291970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ebe59e94855abd400593f6774bc7faeca8102167d0a8aa157c46f9e76fce522
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1291970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Koordinatentransformation
+** Ukrainian glosses
+
+* Sense s-1291970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 21e230beb04f833208e7fd7526d880d7c87692d2a392d33b50fcb766f11764cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1291970-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: koordinátatranszformáció
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1291970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1291970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ざひょうへんかん

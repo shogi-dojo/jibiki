@@ -1,0 +1,135 @@
+#+TITLE: 口言葉
+#+JMDICT_ID: 1276060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くちことば
+#+ROMAJI: kuchikotoba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1276060-001
+:PROPERTIES:
+:TEXT: 口言葉
+:END:
+** Written form wf-1276060-002
+:PROPERTIES:
+:TEXT: 口詞
+:END:
+** Reading rd-1276060-001
+:PROPERTIES:
+:TEXT: くちことば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1276060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5624fbeed5fafa209a8ef36aab83d4af96bb3a16afb59d5ec8bdb7b9e1fc284e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 口頭語
+** English glosses
+- spoken language
+- spoken words
+** Ukrainian glosses
+*** uk-s-1276060-001-001
+:PROPERTIES:
+:END:
+- text :: усне мовлення; розмовна мова
+** Learner notes
+*** note-s-1276060-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле; тепер кажуть 話し言葉. Протиставляється писемній мові 書き言葉.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1276060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この小説は口言葉で書かれていて、読みやすい。
+- READING :: このしょうせつはくちことばでかかれていて、よみやすい。
+- UK :: Цей роман написано розмовною мовою, тож він легко читається.
+- FOCUS :: 口言葉
+
+* Sense s-1276060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: da9a968b742e7ce71816cde0aca7e2f7a5216a0c0a22e69d99bf2124c96a8244
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- language
+** Ukrainian glosses
+*** uk-s-1276060-002-001
+:PROPERTIES:
+:END:
+- text :: мова; слова
+** Learner notes
+*** note-s-1276060-002-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчний, ширший ужиток, без протиставлення письму.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1276060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dbd963064d27e6ff7bc8146f77b1ae2231584d0007a75654d5ec06b6aba0301e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1276060-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umgangssprache
+*** en-s-1276060-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gesprochene Sprache
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1276060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1276060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くちことば

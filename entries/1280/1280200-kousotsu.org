@@ -1,0 +1,80 @@
+#+TITLE: 甲卒
+#+JMDICT_ID: 1280200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうそつ
+#+ROMAJI: kousotsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1280200-001
+:PROPERTIES:
+:TEXT: 甲卒
+:END:
+** Reading rd-1280200-001
+:PROPERTIES:
+:TEXT: こうそつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1280200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: df29dfc434a325de705baced878f4b95b0e7f37e8a2aade40e6aa52cb67d025b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- armored warrior
+- armoured warrior
+** Ukrainian glosses
+*** uk-s-1280200-001-001
+:PROPERTIES:
+:END:
+- text :: воїн в обладунках; латник
+** Learner notes
+*** note-s-1280200-001-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчне слово з воєнних хронік.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1280200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 城の門には甲卒が並んでいた。
+- READING :: しろのもんにはこうそつがならんでいた。
+- UK :: Біля замкової брами шикувалися воїни в обладунках.
+- FOCUS :: 甲卒
+
+* Pronunciation
+** Accent accent-rd-1280200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1280200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こうそつ

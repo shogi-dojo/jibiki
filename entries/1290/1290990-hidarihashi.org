@@ -1,0 +1,195 @@
+#+TITLE: 左端
+#+JMDICT_ID: 1290990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひだりはし
+#+ROMAJI: hidarihashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1290990-001
+:PROPERTIES:
+:TEXT: 左端
+:END:
+** Written form wf-1290990-002
+:PROPERTIES:
+:TEXT: 左はし
+:END:
+** Reading rd-1290990-001
+:PROPERTIES:
+:TEXT: ひだりはし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1290990-002
+:PROPERTIES:
+:TEXT: さたん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 左端
+
+* Sense s-1290990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a6c9bad5b2d5bb358eebb60e0d99e059898a5f0d99039046ab81a6889903be7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- left end
+- left edge
+** Ukrainian glosses
+*** uk-s-1290990-001-001
+:PROPERTIES:
+:END:
+- text :: лівий край; крайній зліва
+** Learner notes
+*** note-s-1290990-001-001
+:PROPERTIES:
+:END:
+- UK :: Про ряд людей, полицю, екран; протилежне — 右端.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1290990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 写真の左端に立っているのが私です。
+- READING :: しゃしんのひだりはしにたっているのがわたしです。
+- UK :: Крайня зліва на світлині — це я.
+- FOCUS :: 左端
+
+* Sense s-1290990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 189e03c8179a764ef2ae66f5792ca307193a8f6c2495c21d4244994ac6ae3371
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290990-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: linkereinde
+** Ukrainian glosses
+
+* Sense s-1290990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6a012704c2a106230f375e466d82003db6974c671c260d23e367f2a321e41fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290990-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: links außen
+*** en-s-1290990-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ganz links
+*** en-s-1290990-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: linkes Ende
+*** en-s-1290990-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: linker Rand
+*** en-s-1290990-003-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: linkes Ende
+** Ukrainian glosses
+
+* Sense s-1290990-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 68712414679b85017b2c1c5225979fe01d88a4cef19f7d2578bd31cf9545ab47
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290990-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: balszélső
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1290990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1290990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さたん
+** Accent accent-rd-1290990-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1290990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さたん

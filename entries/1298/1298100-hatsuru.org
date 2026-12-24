@@ -1,0 +1,143 @@
+#+TITLE: 削る
+#+JMDICT_ID: 1298100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はつる
+#+ROMAJI: hatsuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1298100-001
+:PROPERTIES:
+:TEXT: 削る
+:END:
+** Written form wf-1298100-002
+:PROPERTIES:
+:TEXT: 斫る
+:END:
+** Written form wf-1298100-003
+:PROPERTIES:
+:TEXT: 砕る
+:END:
+** Reading rd-1298100-001
+:PROPERTIES:
+:TEXT: はつる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1298100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 755d4210566410404c3a43ffc637175ebfc2e7c53c193c0ef3b6f313985044d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to shave off (esp. concrete)
+** Ukrainian glosses
+*** uk-s-1298100-001-001
+:PROPERTIES:
+:END:
+- text :: сколювати; обтісувати (бетон)
+** Learner notes
+*** note-s-1298100-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівельне слово, пишеться зазвичай はつる; звичайне читання ієрогліфа — けずる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1298100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工事の人が、余分なコンクリートをはつっている。
+- READING :: こうじのひとが、よぶんなこんくりーとをはつっている。
+- UK :: Будівельники сколюють зайвий бетон.
+- FOCUS :: はつって
+
+* Sense s-1298100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e40e10f9439f88cf07f9ab193f3ae8d8434e25fa0c6875e33040065d66176d6b
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to take a percentage
+- to take a cut
+** Ukrainian glosses
+*** uk-s-1298100-002-001
+:PROPERTIES:
+:END:
+- text :: брати собі частку; привласнювати відсоток
+** Learner notes
+*** note-s-1298100-002-001
+:PROPERTIES:
+:END:
+- UK :: Старе розмовне значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1298100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cf6d69fe678175740cca6a5c179b336a2afb04021d256c701d064a1010d2f3e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1298100-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vékony réteget levág
+*** en-s-1298100-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lehámoz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1298100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1298100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はつる

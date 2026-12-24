@@ -1,0 +1,115 @@
+#+TITLE: 高値引け
+#+JMDICT_ID: 1283770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たかねびけ
+#+ROMAJI: takanebike
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1283770-001
+:PROPERTIES:
+:TEXT: 高値引け
+:END:
+** Reading rd-1283770-001
+:PROPERTIES:
+:TEXT: たかねびけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1283770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: efb888fc673076f9c341290a2be894550617b6380e16d839265412a4e6126e38
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- closure at a high price
+- closing higher
+** Ukrainian glosses
+*** uk-s-1283770-001-001
+:PROPERTIES:
+:END:
+- text :: закриття торгів на денному максимумі
+** Learner notes
+*** note-s-1283770-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржовий термін; протилежне — 安値引け.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1283770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日の株は高値引けで終わった。
+- READING :: きょうのかぶはたかねびけでおわった。
+- UK :: Сьогодні акції закрилися на денному максимумі.
+- FOCUS :: 高値引け
+
+* Sense s-1283770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 216155a4dbf7eaa5f55f35ba74fd07da1f62c018b2f2b452aaceca19612aa1ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1283770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Börsenschluss mit hohem Kurs
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1283770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1283770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たかねびけ
+** Accent accent-rd-1283770-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1283770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たかねびけ

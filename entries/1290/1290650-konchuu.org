@@ -1,0 +1,97 @@
+#+TITLE: 魂柱
+#+JMDICT_ID: 1290650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こんちゅう
+#+ROMAJI: konchuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1290650-001
+:PROPERTIES:
+:TEXT: 魂柱
+:END:
+** Reading rd-1290650-001
+:PROPERTIES:
+:TEXT: こんちゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1290650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4043bbc8068eb61076ae44e241ce1e616f9705f956d1446f59160aff3cce5922
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sound post (e.g. of a violin)
+** Ukrainian glosses
+*** uk-s-1290650-001-001
+:PROPERTIES:
+:END:
+- text :: душка (у скрипці)
+** Learner notes
+*** note-s-1290650-001-001
+:PROPERTIES:
+:END:
+- UK :: Маленька паличка всередині корпусу, що передає коливання; від її місця залежить звук.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1290650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: バイオリンの魂柱が倒れて、音が出なくなった。
+- READING :: ばいおりんのこんちゅうがたおれて、おとがでなくなった。
+- UK :: У скрипці впала душка, і звук зник.
+- FOCUS :: 魂柱
+
+* Sense s-1290650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2751172d4e5b36c8bd5a70114d8168848e6e7a6b1d5ed5ad0e45b31896eb3ce0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1290650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stimmstock
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1290650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1290650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こんちゅう
