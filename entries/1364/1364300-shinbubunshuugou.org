@@ -1,0 +1,86 @@
+#+TITLE: 真部分集合
+#+JMDICT_ID: 1364300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんぶぶんしゅうごう
+#+ROMAJI: shinbubunshuugou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1364300-001
+:PROPERTIES:
+:TEXT: 真部分集合
+:END:
+** Reading rd-1364300-001
+:PROPERTIES:
+:TEXT: しんぶぶんしゅうごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1364300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6e067ae39ca3ac0e5c9ef3bcfa45ceb59100b309d9ad96f59c6bae108ac6c79d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- proper subset
+** Ukrainian glosses
+*** uk-s-1364300-001-001
+:PROPERTIES:
+:END:
+- text :: власна підмножина
+** Learner notes
+*** note-s-1364300-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін теорії множин: підмножина, що не збігається з усією множиною; звичайна підмножина — 部分集合.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1364300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 偶数の集合は整数の集合の真部分集合だ。
+- READING :: ぐうすうのしゅうごうはせいすうのしゅうごうのしんぶぶんしゅうごうだ。
+- UK :: Множина парних чисел — власна підмножина множини цілих чисел.
+- FOCUS :: 真部分集合
+
+* Sense s-1364300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 80a68e2388708fdbfe62a84ae14108ecb29488210a8ba85af34be6fc1f430a00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1364300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: echte Teilmenge
+*** en-s-1364300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: echte Untermenge
+** Ukrainian glosses
