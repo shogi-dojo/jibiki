@@ -1,0 +1,61 @@
+#+TITLE: 拡張倍精度
+#+JMDICT_ID: 1205250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくちょうばいせいど
+#+ROMAJI: kakuchoubaiseido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1205250-001
+:PROPERTIES:
+:TEXT: 拡張倍精度
+:END:
+** Reading rd-1205250-001
+:PROPERTIES:
+:TEXT: かくちょうばいせいど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1205250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bef23b1bc881339f8d2371cda7190c9cf1fba6ea25d32d0053166411d428edb1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- extended double-precision
+** Ukrainian glosses
+*** uk-s-1205250-001-001
+:PROPERTIES:
+:END:
+- text :: розширена подвійна точність
+** Learner notes
+*** note-s-1205250-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне: формат чисел з рухомою комою, точніший за подвійний.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1205250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この計算は拡張倍精度で行う。
+- READING :: このけいさんはかくちょうばいせいどでおこなう。
+- UK :: Це обчислення виконують з розширеною подвійною точністю.
+- FOCUS :: 拡張倍精度
+
