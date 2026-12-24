@@ -1,0 +1,164 @@
+#+TITLE: やぶ蛇
+#+JMDICT_ID: 1538540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やぶへび
+#+ROMAJI: yabuhebi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1538540-001
+:PROPERTIES:
+:TEXT: やぶ蛇
+:END:
+** Written form wf-1538540-002
+:PROPERTIES:
+:TEXT: 薮蛇
+:END:
+** Written form wf-1538540-003
+:PROPERTIES:
+:TEXT: 藪蛇
+:END:
+** Reading rd-1538540-001
+:PROPERTIES:
+:TEXT: やぶへび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1538540-002
+:PROPERTIES:
+:TEXT: ヤブヘビ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1538540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 56cd15c7a3440dcca9ac6300b3aa4f7e2b68bbb3e207f7a324ee40db389a397e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 藪をつついて蛇を出す
+** English glosses
+- unnecessary trouble brought upon oneself
+- stirring up a hornet's nest
+** Ukrainian glosses
+*** uk-s-1538540-001-001
+:PROPERTIES:
+:END:
+- text :: біда, яку сам на себе накликав; ведмежа послуга самому собі
+** Learner notes
+*** note-s-1538540-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення прислів'я 藪をつついて蛇を出す; часто у формі やぶ蛇だ або やぶ蛇になる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1538540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今その話をするのはやぶ蛇だ。
+- READING :: いまそのはなしをするのはやぶへびだ。
+- UK :: Заводити про це мову зараз — лише накликати на себе біду.
+- FOCUS :: やぶ蛇
+
+* Sense s-1538540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 92e03b29315c47ef41ce5c04766b6b7428215c02f6601b579eef459d6b6d1ccc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1538540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufstöbern einer Schlange
+*** en-s-1538540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wecken schlafender Hunde
+*** en-s-1538540-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wecken schlafender Löwen
+*** en-s-1538540-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stechen in ein Wespennest
+*** en-s-1538540-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erweisen als Bumerang
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1538540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1538540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: やぶへび
+** Accent accent-rd-1538540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1538540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ヤブヘビ

@@ -1,0 +1,151 @@
+#+TITLE: 乱数
+#+JMDICT_ID: 1549030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: らんすう
+#+ROMAJI: ransuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1549030-001
+:PROPERTIES:
+:TEXT: 乱数
+:END:
+** Reading rd-1549030-001
+:PROPERTIES:
+:TEXT: らんすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1549030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37d958cc5f7b5783486c2b61c18c4005d2f358aeb25ee4f259de98fac57fb2b0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- random number
+** Ukrainian glosses
+*** uk-s-1549030-001-001
+:PROPERTIES:
+:END:
+- text :: випадкове число
+** Learner notes
+*** note-s-1549030-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін математики й програмування: 乱数表 (таблиця), 乱数を発生させる (генерувати).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1549030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コンピューターで乱数を作って、当選者を決めた。
+- READING :: こんぴゅーたーでらんすうをつくって、とうせんしゃをきめた。
+- UK :: Переможців визначили за допомогою випадкових чисел, згенерованих комп'ютером.
+- FOCUS :: 乱数
+
+* Sense s-1549030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ac8f5503595042d1d4b963313b965c145bb59e01ab01f77ae40b45daf477cb48
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1549030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zufallszahl
+** Ukrainian glosses
+
+* Sense s-1549030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f919573d89910af42dc8eba840a5f386fa0a7e149e8825a208a5f426d168b249
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1549030-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: véletlen szám
+** Ukrainian glosses
+
+* Sense s-1549030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4bfdee6b6a0792515e451a986170ae24f00ce68d8bd1e6971f33259d127c4438
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1549030-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: случайное число
+** Ukrainian glosses
+
+* Sense s-1549030-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 1e0afc7f04d4b4d452c17532274dcf3e3c8b5917c6b640c7c9ef3267793876a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1549030-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: slumptal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1549030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1549030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: らんすう

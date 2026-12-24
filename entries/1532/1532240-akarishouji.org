@@ -1,0 +1,97 @@
+#+TITLE: 明かり障子
+#+JMDICT_ID: 1532240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかりしょうじ
+#+ROMAJI: akarishouji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1532240-001
+:PROPERTIES:
+:TEXT: 明かり障子
+:END:
+** Reading rd-1532240-001
+:PROPERTIES:
+:TEXT: あかりしょうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1532240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a0592a00dc336a891579a031c77767d30bd6fdbd9b703ee1e15843f9ef302bf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- paper screen door for admitting light
+** Ukrainian glosses
+*** uk-s-1532240-001-001
+:PROPERTIES:
+:END:
+- text :: розсувна перегородка з тонкого паперу, що пропускає світло
+** Learner notes
+*** note-s-1532240-001-001
+:PROPERTIES:
+:END:
+- UK :: Давніша назва того, що нині звуть просто 障子; трапляється в текстах про архітектуру.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1532240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 明かり障子から柔らかい光が入る。
+- READING :: あかりしょうじからやわらかいひかりがはいる。
+- UK :: Крізь паперову перегородку ллється м'яке світло.
+- FOCUS :: 明かり障子
+
+* Sense s-1532240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4412eb31f1fcff48952f61aaae28218438723e61e55e2cc788a5f601310e96ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1532240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lichtdurchlässige Papier-Schiebetür
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1532240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1532240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あかりしょうじ

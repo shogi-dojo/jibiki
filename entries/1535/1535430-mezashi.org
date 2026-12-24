@@ -1,0 +1,191 @@
+#+TITLE: 目差し
+#+JMDICT_ID: 1535430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めざし
+#+ROMAJI: mezashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1535430-001
+:PROPERTIES:
+:TEXT: 目差し
+:END:
+** Written form wf-1535430-002
+:PROPERTIES:
+:TEXT: 目指し
+:END:
+** Written form wf-1535430-003
+:PROPERTIES:
+:TEXT: 目差
+:END:
+** Written form wf-1535430-004
+:PROPERTIES:
+:TEXT: 目指
+:END:
+** Reading rd-1535430-001
+:PROPERTIES:
+:TEXT: めざし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1535430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d6971fccd10e3fae1c3cb5f81648a9893c397a99533a7ae460bbf3a7d55033ee
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 目指す・1
+** English glosses
+- aim
+- goal
+- purpose
+** Ukrainian glosses
+*** uk-s-1535430-001-001
+:PROPERTIES:
+:END:
+- text :: мета; намір
+** Learner notes
+*** note-s-1535430-001-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні звичайно пишуть 目指し, а частіше кажуть 目標 чи 目的.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1535430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 58c0aea299098d8a69d1300a45633250c56419ad788149cb08212eb206c2397b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 眼差し
+** English glosses
+- look
+- eyes
+- expression of eyes
+** Ukrainian glosses
+*** uk-s-1535430-002-001
+:PROPERTIES:
+:END:
+- text :: погляд; вираз очей
+** Learner notes
+*** note-s-1535430-002-001
+:PROPERTIES:
+:END:
+- UK :: Те саме, що まなざし; читання めざし трапляється рідко, здебільшого в літературі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1535430-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 老人は優しい目差しで孫を見ていた。
+- READING :: ろうじんはやさしいめざしでまごをみていた。
+- UK :: Старий лагідним поглядом дивився на онука.
+- FOCUS :: 目差し
+
+* Sense s-1535430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bff3f3dd06e97cc4b86cdbcda1738dbea05acac6e90f8f277cc33779fab3b1fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1535430-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Streben
+*** en-s-1535430-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Absicht
+*** en-s-1535430-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ziel
+** Ukrainian glosses
+
+* Sense s-1535430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f3536608dc789bdd4e0bc4ca5d891a5d63eb1be3b8baebaebd9b1dfbdf9b111a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1535430-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blick
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1535430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1535430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: めざし
+** Accent accent-rd-1535430-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1535430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: めざし

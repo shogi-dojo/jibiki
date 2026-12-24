@@ -1,0 +1,97 @@
+#+TITLE: 有理式
+#+JMDICT_ID: 1541670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうりしき
+#+ROMAJI: yuurishiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1541670-001
+:PROPERTIES:
+:TEXT: 有理式
+:END:
+** Reading rd-1541670-001
+:PROPERTIES:
+:TEXT: ゆうりしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1541670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c43190f98670f00113ef9cff8375389e97c4b42aed95e004ed6d8e1a59f3956
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rational expression
+** Ukrainian glosses
+*** uk-s-1541670-001-001
+:PROPERTIES:
+:END:
+- text :: раціональний вираз
+** Learner notes
+*** note-s-1541670-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін алгебри: охоплює многочлени (多項式) і дробові вирази (分数式).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1541670-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 数学の時間に有理式の計算を習った。
+- READING :: すうがくのじかんにゆうりしきのけいさんをならった。
+- UK :: На уроці математики ми вчилися обчислювати раціональні вирази.
+- FOCUS :: 有理式
+
+* Sense s-1541670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2c677425f288ff3286ea48cc5461722cc505999906ebba15355bad4984d09a1f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1541670-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rationale Gleichung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1541670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1541670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆうりしき

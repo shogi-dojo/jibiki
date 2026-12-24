@@ -1,0 +1,157 @@
+#+TITLE: 力及ばず
+#+JMDICT_ID: 1554930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちからおよばず
+#+ROMAJI: chikaraoyobazu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1554930-001
+:PROPERTIES:
+:TEXT: 力及ばず
+:END:
+** Written form wf-1554930-002
+:PROPERTIES:
+:TEXT: 力およばず
+:END:
+*** Information
+- sK
+** Reading rd-1554930-001
+:PROPERTIES:
+:TEXT: ちからおよばず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1554930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bfa9ad5d3c5f81b6dc03f6b3f4926bcc052bc10e6ca47b5e043920b98190b0fe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- (one's efforts) not being enough
+- not succeeding (despite one's best efforts)
+- not being up to the task
+- being beyond one's ability
+** Ukrainian glosses
+*** uk-s-1554930-001-001
+:PROPERTIES:
+:END:
+- text :: попри всі зусилля не вдалося; забракло сил
+** Learner notes
+*** note-s-1554930-001-001
+:PROPERTIES:
+:END:
+- UK :: Кажуть про поразку, перед якою зробили все можливе; часто стоїть усередині речення як вставка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1554930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 力及ばず、決勝で負けてしまった。
+- READING :: ちからおよばず、けっしょうでまけてしまった。
+- UK :: Попри всі зусилля, ми програли у фіналі.
+- FOCUS :: 力及ばず
+
+* Sense s-1554930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f3c53f9a1821fd7a73946b72e57a19c1bd8870b5e1cb0afb9565ecb93ef78051
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1554930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wegen mangelnder Leistung
+*** en-s-1554930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aus Unfähigkeit
+** Ukrainian glosses
+
+* Sense s-1554930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 89686329a60c4b6a42788740e853a84c30a26635c8770b0bb5f9be893d7a0bc7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1554930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gezwungenermaßen
+*** en-s-1554930-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: notgedrungen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1554930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1554930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちからおよばず
+** Accent accent-rd-1554930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1554930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちからおよばず

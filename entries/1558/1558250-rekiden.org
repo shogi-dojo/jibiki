@@ -1,0 +1,97 @@
+#+TITLE: 歴伝
+#+JMDICT_ID: 1558250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れきでん
+#+ROMAJI: rekiden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1558250-001
+:PROPERTIES:
+:TEXT: 歴伝
+:END:
+** Reading rd-1558250-001
+:PROPERTIES:
+:TEXT: れきでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1558250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8a17b58b1521333ec7fbcf273e6d3147cafb06602512d919210a1052ccadfac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tradition
+** Ukrainian glosses
+*** uk-s-1558250-001-001
+:PROPERTIES:
+:END:
+- text :: переказ; традиція, що передається поколіннями
+** Learner notes
+*** note-s-1558250-001-001
+:PROPERTIES:
+:END:
+- UK :: Дуже рідкісне слово; зазвичай кажуть 伝承 або 言い伝え.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1558250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 村の歴伝を本にまとめた。
+- READING :: むらのれきでんをほんにまとめた。
+- UK :: Сільські перекази зібрали в книжку.
+- FOCUS :: 歴伝
+
+* Sense s-1558250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9966d15c4d8b9c7f07b5eebf1dbee1573865f7e21e37f648d6d1a9f8959daaf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1558250-002-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tradition
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1558250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1558250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: れきでん

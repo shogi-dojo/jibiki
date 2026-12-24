@@ -1,0 +1,97 @@
+#+TITLE: 盲射
+#+JMDICT_ID: 1534180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もうしゃ
+#+ROMAJI: mousha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1534180-001
+:PROPERTIES:
+:TEXT: 盲射
+:END:
+** Reading rd-1534180-001
+:PROPERTIES:
+:TEXT: もうしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1534180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 638118cd2a47b22f568cd45a2fcb8db1e02950bd7e23bde337e4b356d963b29f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- shooting wildly
+** Ukrainian glosses
+*** uk-s-1534180-001-001
+:PROPERTIES:
+:END:
+- text :: безладна стрілянина; стріляти навмання
+** Learner notes
+*** note-s-1534180-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне військове слово; звичніше — 乱射 або めくら撃ち (останнє нині вважають образливим).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1534180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 敵が見えないまま、兵士は盲射を続けた。
+- READING :: てきがみえないまま、へいしはもうしゃをつづけた。
+- UK :: Не бачачи ворога, солдат і далі стріляв навмання.
+- FOCUS :: 盲射
+
+* Pronunciation
+** Accent accent-rd-1534180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1534180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もうしゃ
+** Accent accent-rd-1534180-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1534180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もうしゃ

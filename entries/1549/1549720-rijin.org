@@ -1,0 +1,96 @@
+#+TITLE: 吏人
+#+JMDICT_ID: 1549720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りじん
+#+ROMAJI: rijin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1549720-001
+:PROPERTIES:
+:TEXT: 吏人
+:END:
+** Reading rd-1549720-001
+:PROPERTIES:
+:TEXT: りじん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1549720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95eaa32272584ec91f0a5c5ac67e3038fbfd8d5c907f633f1d9f14409bb3af3c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- officials
+** Ukrainian glosses
+*** uk-s-1549720-001-001
+:PROPERTIES:
+:END:
+- text :: чиновники; урядовці
+** Learner notes
+*** note-s-1549720-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле книжне слово; у сучасній мові 役人 або 公務員.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1549720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、この町には多くの吏人が住んでいた。
+- READING :: むかし、このまちにはおおくのりじんがすんでいた。
+- UK :: Колись у цьому місті мешкало багато чиновників.
+- FOCUS :: 吏人
+
+* Pronunciation
+** Accent accent-rd-1549720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1549720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りじん
+** Accent accent-rd-1549720-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1549720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りじん

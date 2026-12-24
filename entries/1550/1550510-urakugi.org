@@ -1,0 +1,97 @@
+#+TITLE: 裏釘
+#+JMDICT_ID: 1550510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うらくぎ
+#+ROMAJI: urakugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1550510-001
+:PROPERTIES:
+:TEXT: 裏釘
+:END:
+** Reading rd-1550510-001
+:PROPERTIES:
+:TEXT: うらくぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1550510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 419cbb693ff914d8b69cefcc7549a1e5054388e525b0544f3a597e562adaac15
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nail sticking through
+** Ukrainian glosses
+*** uk-s-1550510-001-001
+:PROPERTIES:
+:END:
+- text :: цвях, що пройшов наскрізь і стирчить з іншого боку
+** Learner notes
+*** note-s-1550510-001-001
+:PROPERTIES:
+:END:
+- UK :: Якщо його кінець загинають, щоб тримав міцніше, кажуть 裏釘を返す.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1550510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 板の裏釘で指をけがした。
+- READING :: いたのうらくぎでゆびをけがした。
+- UK :: Я поранив палець об цвях, що стирчав зі зворотного боку дошки.
+- FOCUS :: 裏釘
+
+* Sense s-1550510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4cf4bb7fad749eb855fb4a051c00e8beef08f7e811b6ea288c74e7506e940d5e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1550510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nagel, der durch etwas hindurch geschlagen und auf der anderen Seite wieder herausschaut
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1550510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1550510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うらくぎ

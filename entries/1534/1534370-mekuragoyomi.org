@@ -1,0 +1,99 @@
+#+TITLE: 盲暦
+#+JMDICT_ID: 1534370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めくらごよみ
+#+ROMAJI: mekuragoyomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1534370-001
+:PROPERTIES:
+:TEXT: 盲暦
+:END:
+** Reading rd-1534370-001
+:PROPERTIES:
+:TEXT: めくらごよみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1534370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1032d0048ec0430803187ae8969789967971a49dbb35f09ef9fdf5181f629386
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- sens
+** English glosses
+- picture calendar for illiterates
+** Ukrainian glosses
+*** uk-s-1534370-001-001
+:PROPERTIES:
+:END:
+- text :: календар у малюнках для неписьменних
+** Learner notes
+*** note-s-1534370-001-001
+:PROPERTIES:
+:END:
+- UK :: Дати й польові роботи в ньому позначали картинками-ребусами. Через めくら слово вважають образливим; нейтрально — 絵暦.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1534370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館で江戸時代の盲暦を見た。
+- READING :: はくぶつかんでえどじだいのめくらごよみをみた。
+- UK :: У музеї я бачив календар у малюнках доби Едо.
+- FOCUS :: 盲暦
+
+* Sense s-1534370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8401126f54675c4831db4305eb0da510466af2dc31275612de32100bc3376d2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1534370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: auch für Analphabeten verständlicher mit Pictogrammen versehener Kalender
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1534370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1534370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: めくらごよみ

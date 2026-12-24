@@ -1,0 +1,105 @@
+#+TITLE: 溶発
+#+JMDICT_ID: 1546170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようはつ
+#+ROMAJI: youhatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1546170-001
+:PROPERTIES:
+:TEXT: 溶発
+:END:
+** Reading rd-1546170-001
+:PROPERTIES:
+:TEXT: ようはつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1546170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4a09dc0bef3ba25eb628159c8395deec35c595c3ac1b1c7b85881fb9402fdea3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ablative shield (rocket)
+** Ukrainian glosses
+*** uk-s-1546170-001-001
+:PROPERTIES:
+:END:
+- text :: абляція; абляційний теплозахист (ракети)
+** Learner notes
+*** note-s-1546170-001-001
+:PROPERTIES:
+:END:
+- UK :: Власне так називають сам процес: матеріал плавиться й випаровується, забираючи тепло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1546170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宇宙船の表面は溶発によって熱から守られる。
+- READING :: うちゅうせんのひょうめんはようはつによってねつからまもられる。
+- UK :: Поверхню космічного корабля захищає від жару абляція.
+- FOCUS :: 溶発
+
+* Sense s-1546170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4e6373b39ca18a922e844ca94d54196e78f0933ca5866bfcffe28ed6600be4f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1546170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ablationskühlung
+*** en-s-1546170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schmelzkühlung (z.B. beim Hitzeschild des Space Shuttle)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1546170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1546170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ようはつ
