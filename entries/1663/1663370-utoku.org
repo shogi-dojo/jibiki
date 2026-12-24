@@ -1,0 +1,227 @@
+#+TITLE: 有徳
+#+JMDICT_ID: 1663370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うとく
+#+ROMAJI: utoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1663370-001
+:PROPERTIES:
+:TEXT: 有徳
+:END:
+** Reading rd-1663370-001
+:PROPERTIES:
+:TEXT: うとく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1663370-002
+:PROPERTIES:
+:TEXT: ゆうとく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1663370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5332772737cfef935e6fa32d5201f7b9a959a6ae314f9b1f0f3d7c79208b145e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- adj-no
+- n
+** English glosses
+- virtuous
+- rich
+** Ukrainian glosses
+*** uk-s-1663370-001-001
+:PROPERTIES:
+:END:
+- text :: доброчесний; заможний
+** Learner notes
+*** note-s-1663370-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1663370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔話には有徳の長者がよく出てくる。
+- READING :: むかしばなしにはうとくのちょうじゃがよくでてくる。
+- UK :: У казках часто з'являється заможний і доброчесний багатій.
+- FOCUS :: 有徳
+
+* Sense s-1663370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cb9a0ace7836cb86bcce4b9466adb705e9c6abd050de041d4ae90379e5b0ae67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tugendhaftigkeit
+** Ukrainian glosses
+
+* Sense s-1663370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9a6291a02fcfe24614ad1be480ba58de09aec02695a42143cac62fe44377d3e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663370-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tugendhafte Person
+*** en-s-1663370-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tugendhaft
+** Ukrainian glosses
+
+* Sense s-1663370-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7351237b8a8d15e6166c48641b6d91b49b69513e4d6fd57041ef325da48ca496
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663370-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erényes
+*** en-s-1663370-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erkölcsös
+*** en-s-1663370-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bőséges
+*** en-s-1663370-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: finom
+** Ukrainian glosses
+
+* Sense s-1663370-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 641eb430c34f855480173f2aca460507c5e89d6203679bc618173374ee1e6c4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663370-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～の} добродетельный
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1663370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1663370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うとく
+** Accent accent-rd-1663370-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1663370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うとく
+** Accent accent-rd-1663370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1663370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆうとく

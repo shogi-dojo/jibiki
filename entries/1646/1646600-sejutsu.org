@@ -1,0 +1,205 @@
+#+TITLE: 施術
+#+JMDICT_ID: 1646600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せじゅつ
+#+ROMAJI: sejutsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1646600-001
+:PROPERTIES:
+:TEXT: 施術
+:END:
+** Reading rd-1646600-001
+:PROPERTIES:
+:TEXT: せじゅつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1646600-002
+:PROPERTIES:
+:TEXT: しじゅつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1646600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c19bcc2054900db09896954cd7bd7eeb8c47303d8b7b101823d5097d1dcacf28
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- treatment (medical, cosmetic, massage, etc.)
+- carrying out (therapy, hypnosis, etc.)
+- practicing
+** Ukrainian glosses
+*** uk-s-1646600-001-001
+:PROPERTIES:
+:END:
+- text :: процедура; сеанс (масажу, терапії)
+** Learner notes
+*** note-s-1646600-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 施術する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1646600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 整体院でマッサージの施術を受けた。
+- READING :: せいたいいんでまっさーじのせじゅつをうけた。
+- UK :: У масажному кабінеті мені провели сеанс масажу.
+- FOCUS :: 施術
+
+* Sense s-1646600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 493103dc5a5e8754de2f83fc4efc32e3cb30989077a00bf0256f3883fc57bf40
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- surgical operation
+- procedure
+** Ukrainian glosses
+*** uk-s-1646600-002-001
+:PROPERTIES:
+:END:
+- text :: хірургічна операція
+** Learner notes
+*** note-s-1646600-002-001
+:PROPERTIES:
+:END:
+- UK :: Медичне втручання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1646600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e23d0f05e4141b6fc563d0eb32a87cb9849fa9e6e32834d516cfb36b3f87e5a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1646600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Operation
+** Ukrainian glosses
+
+* Sense s-1646600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: de1e2963d9d69f1610545d76bfdd247426e64bd1e6d1650ad042b9824d8fc17f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1646600-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: üzemeltetés
+** Ukrainian glosses
+
+* Sense s-1646600-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 60e6e9902248593c9d798f79d4ed5c91804be5eee8296fcf7feb44f393401183
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1646600-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) しゅじゅつ
+** Ukrainian glosses
+
+* Sense s-1646600-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 6f6b68fc95421405b90f65e42d755b7703798e26e9e7828f1cde0db3f26f297a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1646600-006-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ingrepp
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1646600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1646600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せじゅつ
+** Accent accent-rd-1646600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1646600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しじゅつ

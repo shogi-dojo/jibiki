@@ -1,0 +1,107 @@
+#+TITLE: 館外
+#+JMDICT_ID: 1665900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんがい
+#+ROMAJI: kangai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1665900-001
+:PROPERTIES:
+:TEXT: 館外
+:END:
+** Reading rd-1665900-001
+:PROPERTIES:
+:TEXT: かんがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1665900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 786e97fbd68c572f5034cebb15199826aa9eb4860ea6cc3873548ec3d39abc75
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- outside a library, museum, etc.
+- off the premises
+** Ukrainian glosses
+*** uk-s-1665900-001-001
+:PROPERTIES:
+:END:
+- text :: поза бібліотекою (музеєм)
+** Learner notes
+*** note-s-1665900-001-001
+:PROPERTIES:
+:END:
+- UK :: Напр., 館外貸出 — видача книжок додому.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1665900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この本は館外に持ち出せない。
+- READING :: このほんはかんがいにもちだせない。
+- UK :: Цю книжку не можна виносити з бібліотеки.
+- FOCUS :: 館外
+
+* Sense s-1665900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 17fd82e70c60c671cdd20e66e4a879abce2df4d7b29c97c16e2811553db3fe67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1665900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bereich außerhalb des Gebäudes
+*** en-s-1665900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Außerhaus…
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1665900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1665900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんがい

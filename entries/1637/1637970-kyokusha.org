@@ -1,0 +1,165 @@
+#+TITLE: 局舎
+#+JMDICT_ID: 1637970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょくしゃ
+#+ROMAJI: kyokusha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1637970-001
+:PROPERTIES:
+:TEXT: 局舎
+:END:
+** Reading rd-1637970-001
+:PROPERTIES:
+:TEXT: きょくしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1637970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ea3771fcd672fc5f6b53ffcc01a8022d5768fbe1fb03e0ed7d46bcca2dd41f33
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bureau
+- office building
+** Ukrainian glosses
+*** uk-s-1637970-001-001
+:PROPERTIES:
+:END:
+- text :: будівля установи
+** Learner notes
+*** note-s-1637970-001-001
+:PROPERTIES:
+:END:
+- UK :: Напр., пошти чи телеграфу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1637970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 郵便局の局舎が新しくなった。
+- READING :: ゆうびんきょくのきょくしゃがあたらしくなった。
+- UK :: Будівлю пошти оновили.
+- FOCUS :: 局舎
+
+* Sense s-1637970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 288c655468ca90af3c747d833c432ad5c4f7ff05e2e7038dc1bffa00938ebc99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1637970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dienstgebäude
+*** en-s-1637970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amtsgebäude
+** Ukrainian glosses
+
+* Sense s-1637970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bb42733fc30211f0f1d3ca3d80517eb61c78b5d7836e67cd035e641b64b79c0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1637970-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fiókos szekrény
+*** en-s-1637970-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: íróasztal
+*** en-s-1637970-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: komód
+*** en-s-1637970-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szekreter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1637970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1637970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きょくしゃ
+** Accent accent-rd-1637970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1637970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きょくしゃ

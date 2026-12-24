@@ -1,0 +1,105 @@
+#+TITLE: 戸籍抄本
+#+JMDICT_ID: 1651120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こせきしょうほん
+#+ROMAJI: kosekishouhon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1651120-001
+:PROPERTIES:
+:TEXT: 戸籍抄本
+:END:
+** Reading rd-1651120-001
+:PROPERTIES:
+:TEXT: こせきしょうほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1651120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c05ff594cc7d8bd3aff0f0174b2ea41e050c35629cee995e695661c9fe0b379c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- official copy of part of family register
+** Ukrainian glosses
+*** uk-s-1651120-001-001
+:PROPERTIES:
+:END:
+- text :: витяг із сімейного реєстру
+** Learner notes
+*** note-s-1651120-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційна копія частини запису косекі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1651120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パスポートの申請に戸籍抄本が必要だ。
+- READING :: ぱすぽーとのしんせいにこせきしょうほんがひつようだ。
+- UK :: Для оформлення паспорта потрібен витяг із сімейного реєстру.
+- FOCUS :: 戸籍抄本
+
+* Sense s-1651120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4788f22a0aacaa755f784f6669cf4a5bcc34489947c8fc52905a433f7318963
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1651120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auszug aus dem Standesregister
+*** en-s-1651120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kopie aus dem Familienregister
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1651120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1651120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こせきしょうほん

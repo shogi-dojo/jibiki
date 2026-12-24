@@ -1,0 +1,198 @@
+#+TITLE: 心緒
+#+JMDICT_ID: 1647020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんしょ
+#+ROMAJI: shinsho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1647020-001
+:PROPERTIES:
+:TEXT: 心緒
+:END:
+** Reading rd-1647020-001
+:PROPERTIES:
+:TEXT: しんしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1647020-002
+:PROPERTIES:
+:TEXT: しんちょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1647020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5547500324dffa3e7aa35ddc948b60d172d140c5857db1633e78f372a1140be7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- emotion
+- mind
+** Ukrainian glosses
+*** uk-s-1647020-001-001
+:PROPERTIES:
+:END:
+- text :: почуття; душевний стан
+** Learner notes
+*** note-s-1647020-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1647020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 手紙に別れの心緒をつづった。
+- READING :: てがみにわかれのしんしょをつづった。
+- UK :: У листі я виклав свої почуття перед розлукою.
+- FOCUS :: 心緒
+
+* Sense s-1647020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74963a9861e798ae62905035cf9a09a942f2bd389f7fc6f4dc2c228495ac339b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1647020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gemütsbewegungen
+*** en-s-1647020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Emotionen
+*** en-s-1647020-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Affekte
+** Ukrainian glosses
+
+* Sense s-1647020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 36f593021bba63f7dcd62e04baff4c7f863436b4a37a9d6c3a8c3382b0cf931a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1647020-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elme
+*** en-s-1647020-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: emlékezet
+*** en-s-1647020-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: érzület
+*** en-s-1647020-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ész
+** Ukrainian glosses
+
+* Sense s-1647020-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 261c226e34fa75f79e3eef6f62235f3b543b52d3d693d2b59c45c1ec13355122
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1647020-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) эмоция, чувство
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1647020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1647020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しんしょ
+** Accent accent-rd-1647020-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1647020-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しんちょ

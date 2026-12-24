@@ -1,0 +1,188 @@
+#+TITLE: 抄物
+#+JMDICT_ID: 1663360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうもの
+#+ROMAJI: shoumono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1663360-001
+:PROPERTIES:
+:TEXT: 抄物
+:END:
+** Reading rd-1663360-001
+:PROPERTIES:
+:TEXT: しょうもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1663360-002
+:PROPERTIES:
+:TEXT: しょうもつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1663360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bc6a6c4e0a7e0665bf1e8b04c6729fb814466982a984c979cd33c539f1636d12
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Muromachi-period texts or annotations of texts used in Zen lectures
+** Ukrainian glosses
+*** uk-s-1663360-001-001
+:PROPERTIES:
+:END:
+- text :: сьомоно (коментарі доби Муроматі)
+** Learner notes
+*** note-s-1663360-001-001
+:PROPERTIES:
+:END:
+- UK :: Тексти й тлумачення для дзенських лекцій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1663360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大学の授業で室町時代の抄物を読んだ。
+- READING :: だいがくのじゅぎょうでむろまちじだいのしょうものをよんだ。
+- UK :: На заняттях в університеті ми читали коментарі сьомоно доби Муроматі.
+- FOCUS :: 抄物
+
+* Sense s-1663360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9eb736904799579d47d359721bd29aeffbbc283c1ecc7c23a2bc7f962f5a207d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- extracting from or excerpting (a classic)
+** Ukrainian glosses
+*** uk-s-1663360-002-001
+:PROPERTIES:
+:END:
+- text :: виписки з класики
+** Learner notes
+*** note-s-1663360-002-001
+:PROPERTIES:
+:END:
+- UK :: Уривки з класичних творів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1663360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fc05c6ffd265061988fa452257a0bc859cba730c53de880c07121d5ad779e356
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663360-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Exzerptbuch für Gedichte und buddhistische Schriften
+** Ukrainian glosses
+
+* Sense s-1663360-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2d4c923160126d0f0104171988d2754cdab46878fa7cee0514eab31359e83113
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663360-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shōmono
+*** en-s-1663360-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kommentarbuch (insbes. während der Muromachi-Zeit in den Kyōtoer Tempeln verfasste Kommentarliteratur)
+** Ukrainian glosses
+
+* Sense s-1663360-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9a680f0af517b93ef8ca79c49aad37d0ec4a9d6e158e17ba10d4e260ba62bcd6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663360-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) выписка, выдержка, извлечение; конспект
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1663360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1663360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうもの
+** Accent accent-rd-1663360-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1663360-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうもつ

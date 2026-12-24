@@ -1,0 +1,114 @@
+#+TITLE: 迎え角
+#+JMDICT_ID: 1642310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むかえかく
+#+ROMAJI: mukaekaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1642310-001
+:PROPERTIES:
+:TEXT: 迎え角
+:END:
+** Reading rd-1642310-001
+:PROPERTIES:
+:TEXT: むかえかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1642310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a4d587e3bea245413368a495d0a52dabae902b13ffac0454d2978d07d77a00f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- angle of attack
+** Ukrainian glosses
+*** uk-s-1642310-001-001
+:PROPERTIES:
+:END:
+- text :: кут атаки
+** Learner notes
+*** note-s-1642310-001-001
+:PROPERTIES:
+:END:
+- UK :: Аеродинаміка: кут між крилом і потоком повітря.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1642310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 迎え角が大きすぎると飛行機は失速する。
+- READING :: むかえかくがおおきすぎるとひこうきはしっそくする。
+- UK :: Якщо кут атаки завеликий, літак втрачає швидкість.
+- FOCUS :: 迎え角
+
+* Sense s-1642310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 96ad9651b3df08e07caa63f2450ed0032f7c86eb1341a3f4c45e248044168c3f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1642310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anstellwinkel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1642310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1642310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むかえかく
+** Accent accent-rd-1642310-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1642310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むかえかく

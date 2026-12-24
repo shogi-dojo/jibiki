@@ -1,0 +1,166 @@
+#+TITLE: 新盆
+#+JMDICT_ID: 1649770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にいぼん
+#+ROMAJI: niibon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1649770-001
+:PROPERTIES:
+:TEXT: 新盆
+:END:
+** Reading rd-1649770-001
+:PROPERTIES:
+:TEXT: にいぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1649770-002
+:PROPERTIES:
+:TEXT: あらぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1649770-003
+:PROPERTIES:
+:TEXT: しんぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- rk
+
+* Sense s-1649770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 47d14857ab2608797a7d3fe5e031507a2f4894fed7133ce75cf37e30109f056f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- お盆・1
+** English glosses
+- first Bon Festival following the death of a family member
+** Ukrainian glosses
+*** uk-s-1649770-001-001
+:PROPERTIES:
+:END:
+- text :: перше свято Бон після смерті рідного
+** Learner notes
+*** note-s-1649770-001-001
+:PROPERTIES:
+:END:
+- UK :: Особливо урочисті поминки в родині.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1649770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今年は祖父の新盆なので、親戚が集まった。
+- READING :: ことしはそふのにいぼんなので、しんせきがあつまった。
+- UK :: Цього року перший Бон після смерті дідуся, тож зібралася рідня.
+- FOCUS :: 新盆
+
+* Sense s-1649770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 060a45b07c79c240dea408ccfcb8856b9ac08047ba871521f666262cbdd60d66
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1649770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erstes Bonfest nach dem Tod eines Angehörigen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1649770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1649770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にいぼん
+** Accent accent-rd-1649770-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1649770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にいぼん
+** Accent accent-rd-1649770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1649770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あらぼん
+** Accent accent-rd-1649770-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1649770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あらぼん

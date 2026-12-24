@@ -1,0 +1,186 @@
+#+TITLE: 降り口
+#+JMDICT_ID: 1664130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おりぐち
+#+ROMAJI: origuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1664130-001
+:PROPERTIES:
+:TEXT: 降り口
+:END:
+** Written form wf-1664130-002
+:PROPERTIES:
+:TEXT: 下り口
+:END:
+** Written form wf-1664130-003
+:PROPERTIES:
+:TEXT: 降口
+:END:
+** Written form wf-1664130-004
+:PROPERTIES:
+:TEXT: 下口
+:END:
+** Reading rd-1664130-001
+:PROPERTIES:
+:TEXT: おりぐち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1664130-002
+:PROPERTIES:
+:TEXT: おりくち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1664130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee13365545015cfc64f4feaa560c2d2f8d869cae801d3a7f87632b83dd456888
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- top (of a flight of stairs)
+- end (of a moving walkway)
+** Ukrainian glosses
+*** uk-s-1664130-001-001
+:PROPERTIES:
+:END:
+- text :: верх сходів; кінець траволатора
+** Learner notes
+*** note-s-1664130-001-001
+:PROPERTIES:
+:END:
+- UK :: Місце, звідки починають спускатися.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1664130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: エスカレーターの降り口で立ち止まらないでください。
+- READING :: えすかれーたーのおりぐちでたちどまらないでください。
+- UK :: Не зупиняйтеся на сході з ескалатора.
+- FOCUS :: 降り口
+
+* Sense s-1664130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 628fb227bbfd90e783decf3252b2b9625917be66b40eba08964aa2dc46f15929
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 乗り口・1
+** English glosses
+- exit door (e.g. of a bus)
+- steps down (from a bus, etc.)
+** Ukrainian glosses
+*** uk-s-1664130-002-001
+:PROPERTIES:
+:END:
+- text :: двері для виходу (з автобуса)
+** Learner notes
+*** note-s-1664130-002-001
+:PROPERTIES:
+:END:
+- UK :: Сходинки донизу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1664130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7352b6fe52cf996612ba9785fbcf21aa8c8622d0740fe90b8fba4c80ea52542b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1664130-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eltávozás
+*** en-s-1664130-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: távozás
+** Ukrainian glosses
+
+* Sense s-1664130-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7c1f8f5dafff3b5851a1e49caf2e8e7ec5d618784cd6e7440e204fbfbc83cbe9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1664130-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sorti
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1664130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1664130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おりぐち
+** Accent accent-rd-1664130-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1664130-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おりくち

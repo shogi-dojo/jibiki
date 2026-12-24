@@ -1,0 +1,216 @@
+#+TITLE: 量目
+#+JMDICT_ID: 1650590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうめ
+#+ROMAJI: ryoume
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1650590-001
+:PROPERTIES:
+:TEXT: 量目
+:END:
+** Reading rd-1650590-001
+:PROPERTIES:
+:TEXT: りょうめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1650590-002
+:PROPERTIES:
+:TEXT: はかりめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1650590-003
+:PROPERTIES:
+:TEXT: りょうもく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1650590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa275bdd35f382c8a018187b5ea970c63122eb305e0d685531a0492ef04136ec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- weight
+** Ukrainian glosses
+*** uk-s-1650590-001-001
+:PROPERTIES:
+:END:
+- text :: вага (товару)
+** Learner notes
+*** note-s-1650590-001-001
+:PROPERTIES:
+:END:
+- UK :: Відважена кількість.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1650590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この肉は量目が少し足りない。
+- READING :: このにくはりょうめがすこしたりない。
+- UK :: Цьому м'ясу трохи бракує ваги.
+- FOCUS :: 量目
+
+* Sense s-1650590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a01d5ee3b61df507abb6ea915ab2a0632c60a3eb659f131b0277e9d31a7342f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gewicht
+** Ukrainian glosses
+
+* Sense s-1650590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 857c2625f5bf6f62c160e6330eea04902e648ce679fa40a35e79242c76394637
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650590-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: súly
+** Ukrainian glosses
+
+* Sense s-1650590-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e56f10b5f4c7cb321331702c1d33db8519701850d7f9e633484af834309bf482
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650590-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: peso
+** Ukrainian glosses
+
+* Sense s-1650590-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 6b8f4e8fc49c0fbb1e6e2a8ceb470c5a73bc8a508a5aa335f02f8504f7668988
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650590-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vikta
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1650590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1650590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうめ
+** Accent accent-rd-1650590-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1650590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうめ
+** Accent accent-rd-1650590-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1650590-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はかりめ
+** Accent accent-rd-1650590-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1650590-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はかりめ

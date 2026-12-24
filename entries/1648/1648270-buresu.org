@@ -1,0 +1,76 @@
+#+TITLE: ブレス
+#+JMDICT_ID: 1648270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブレス
+#+ROMAJI: buresu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1648270-001
+:PROPERTIES:
+:TEXT: ブレス
+:NO_KANJI: false
+:END:
+
+* Sense s-1648270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85debb482f5cb44ed8965768fb3a1d675ac29f5adad612b7bc569590a8360db4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- breath
+- breathing
+** Ukrainian glosses
+*** uk-s-1648270-001-001
+:PROPERTIES:
+:END:
+- text :: дихання; вдих
+** Learner notes
+*** note-s-1648270-001-001
+:PROPERTIES:
+:END:
+- UK :: У співі чи плаванні: як дієслово — ブレスする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1648270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 歌うときは正しい場所でブレスをする。
+- READING :: うたうときはただしいばしょでぶれすをする。
+- UK :: Під час співу вдих беруть у правильному місці.
+- FOCUS :: ブレス
+
+* Pronunciation
+** Accent accent-rd-1648270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1648270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ブレス

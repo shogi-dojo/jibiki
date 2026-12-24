@@ -1,0 +1,121 @@
+#+TITLE: ランチャー
+#+JMDICT_ID: 1660030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ランチャー
+#+ROMAJI: ranchaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1660030-001
+:PROPERTIES:
+:TEXT: ランチャー
+:NO_KANJI: false
+:END:
+** Reading rd-1660030-002
+:PROPERTIES:
+:TEXT: ランチャ
+:NO_KANJI: false
+:END:
+
+* Sense s-1660030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d1328da0fe710ffe91f208d35ed41b7af7ccc28072968f59a3d01f0d99256de0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- launcher
+** Ukrainian glosses
+*** uk-s-1660030-001-001
+:PROPERTIES:
+:END:
+- text :: пускова установка
+** Learner notes
+*** note-s-1660030-001-001
+:PROPERTIES:
+:END:
+- UK :: Військове.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1660030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ニュースでミサイルのランチャーが映った。
+- READING :: にゅーすでみさいるのらんちゃーがうつった。
+- UK :: У новинах показали ракетну пускову установку.
+- FOCUS :: ランチャー
+
+* Sense s-1660030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3a959175a7d0db59ac9daf602f6edb49f0672aa1f3e6f369718ab3afb24f891e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- (application) launcher
+** Ukrainian glosses
+*** uk-s-1660030-002-001
+:PROPERTIES:
+:END:
+- text :: лаунчер (програма запуску)
+** Learner notes
+*** note-s-1660030-002-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютерне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1660030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a66af89f349da6c00acdd1e0cceb46e99fb3baaaf15de2f38aa0129d49082d4c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1660030-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: пусковая установка
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1660030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1660030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ランチャー

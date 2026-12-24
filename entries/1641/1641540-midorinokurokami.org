@@ -1,0 +1,128 @@
+#+TITLE: 緑の黒髪
+#+JMDICT_ID: 1641540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みどりのくろかみ
+#+ROMAJI: midorinokurokami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1641540-001
+:PROPERTIES:
+:TEXT: 緑の黒髪
+:END:
+** Written form wf-1641540-002
+:PROPERTIES:
+:TEXT: みどりの黒髪
+:END:
+** Reading rd-1641540-001
+:PROPERTIES:
+:TEXT: みどりのくろかみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1641540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd3cbd8b85a14ac0f3cf5805197d478e3513d6b43d9c1ef2193cb72b80220e10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+** English glosses
+- glossy black hair (of a young woman)
+- raven black hair
+** Ukrainian glosses
+*** uk-s-1641540-001-001
+:PROPERTIES:
+:END:
+- text :: блискуче чорне волосся (дівчини)
+** Learner notes
+*** note-s-1641540-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1641540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女の緑の黒髪が風になびいた。
+- READING :: かのじょのみどりのくろかみがかぜになびいた。
+- UK :: Її блискуче чорне волосся маяло на вітрі.
+- FOCUS :: 緑の黒髪
+
+* Sense s-1641540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 333b0a425b57bb842c35049614e1c27ce58cb75d79d3484b6864d8a115f92238
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1641540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tiefschwarzes Haar
+*** en-s-1641540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blauschwarzes Haar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1641540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1641540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みどりのくろかみ
+** Accent accent-rd-1641540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1641540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みどりのくろかみ

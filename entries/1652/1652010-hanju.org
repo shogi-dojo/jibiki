@@ -1,0 +1,99 @@
+#+TITLE: 藩儒
+#+JMDICT_ID: 1652010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんじゅ
+#+ROMAJI: hanju
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1652010-001
+:PROPERTIES:
+:TEXT: 藩儒
+:END:
+** Reading rd-1652010-001
+:PROPERTIES:
+:TEXT: はんじゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1652010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1d7f84b3a0d62cfa4977175d34e2cefa20ef2b606a8bedf0896005aa12eeb202
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- (Confucian) scholar retained by a feudal lord or daimyo
+** Ukrainian glosses
+*** uk-s-1652010-001-001
+:PROPERTIES:
+:END:
+- text :: конфуціанський учений при князі
+** Learner notes
+*** note-s-1652010-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1652010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の先祖は藩儒として仕えていた。
+- READING :: かれのせんぞははんじゅとしてつかえていた。
+- UK :: Його предок служив конфуціанським ученим при князі.
+- FOCUS :: 藩儒
+
+* Sense s-1652010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ea525b35d06c1d5e4a797d5956089f38cadada8c1a89b70f82b8894a3ca6707
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1652010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in einem Daimyat angestellter konfuzianischer Gelehrter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1652010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1652010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はんじゅ

@@ -1,0 +1,149 @@
+#+TITLE: 半濁点
+#+JMDICT_ID: 1637780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんだくてん
+#+ROMAJI: handakuten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1637780-001
+:PROPERTIES:
+:TEXT: 半濁点
+:END:
+** Reading rd-1637780-001
+:PROPERTIES:
+:TEXT: はんだくてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1637780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b1f78ed50032e29f3d50f28c146a8506ca4956cbc2fa60e065846fe9056f58f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- ゜
+** English glosses
+- handakuten
+*** en-s-1637780-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diacritic used with kana that turns an "h" sound into a "p" sound
+** Ukrainian glosses
+*** uk-s-1637780-001-001
+:PROPERTIES:
+:END:
+- text :: хандакутен
+** Learner notes
+*** note-s-1637780-001-001
+:PROPERTIES:
+:END:
+- UK :: Кружечок біля кани, що перетворює «х» на «п».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1637780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「は」に半濁点をつけると「ぱ」になる。
+- READING :: 「は」にはんだくてんをつけると「ぱ」になる。
+- UK :: Якщо додати до «ха» хандакутен, вийде «па».
+- FOCUS :: 半濁点
+
+* Sense s-1637780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d70ea60dfdc7ee6859d6b56095cd2f6e73ee7efc0d9a1e73ffa5baf837c64fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1637780-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Jap.taalk.} diakritisch teken
+*** en-s-1637780-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bestaande uit een kringetje (゜) rechts bovenaan een kana {markeert de p-klank bij kana uit de h-kolom
+*** en-s-1637780-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: en nasalisering (de ng-klank) bij kana uit de k-kolom}
+** Ukrainian glosses
+
+* Sense s-1637780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 08b9a3cc88e3ad8181600471e18f3165277ae856551a2b20125fb4f39fb2f6e7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1637780-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Handakuten
+*** en-s-1637780-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kleiner Kreis rechts oben als diakritisches Zeichen zur Kennzeichnung der stimmlosen Labialisierung der Silben der ha-Reihe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1637780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1637780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はんだくてん

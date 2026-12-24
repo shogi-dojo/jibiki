@@ -1,0 +1,115 @@
+#+TITLE: 露点
+#+JMDICT_ID: 1644680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろてん
+#+ROMAJI: roten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1644680-001
+:PROPERTIES:
+:TEXT: 露点
+:END:
+** Reading rd-1644680-001
+:PROPERTIES:
+:TEXT: ろてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1644680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85777b495cc6dae7baaddef5b98756837b3412cdd1fa29f5360ebd7501869124
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dew point
+** Ukrainian glosses
+*** uk-s-1644680-001-001
+:PROPERTIES:
+:END:
+- text :: точка роси
+** Learner notes
+*** note-s-1644680-001-001
+:PROPERTIES:
+:END:
+- UK :: Температура, за якої випадає роса.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1644680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 気温が露点まで下がると霧が出る。
+- READING :: きおんがろてんまでさがるときりがでる。
+- UK :: Коли температура падає до точки роси, з'являється туман.
+- FOCUS :: 露点
+
+* Sense s-1644680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a93c795175c729be86642426dd8fcfe883792ff28045102ae44e7fdc3bbe1488
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1644680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Taupunkt (Temperatur, bei der in einem Gemisch aus Gas u. Dampf das Gas mit der vorhandenen Menge des Dampfes gerade gesättigt ist)
+** Ukrainian glosses
+
+* Sense s-1644680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cdbbe8b650791257c4ae4bde74a8e9f910cdfd31be3b6f54c6be0a109527c9b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1644680-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: harmatpont
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1644680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1644680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろてん

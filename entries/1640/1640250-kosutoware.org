@@ -1,0 +1,98 @@
+#+TITLE: コスト割れ
+#+JMDICT_ID: 1640250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コストわれ
+#+ROMAJI: kosutoware
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1640250-001
+:PROPERTIES:
+:TEXT: コスト割れ
+:END:
+** Reading rd-1640250-001
+:PROPERTIES:
+:TEXT: コストわれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1640250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b91b349d15f4d39c53136df8bed469ddd7367ca84aaa17e0190e548dd137bd60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pricing below cost
+- cutting into cost
+** Ukrainian glosses
+*** uk-s-1640250-001-001
+:PROPERTIES:
+:END:
+- text :: продаж нижче собівартості
+** Learner notes
+*** note-s-1640250-001-001
+:PROPERTIES:
+:END:
+- UK :: Ціна, що не покриває витрат.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1640250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この値段ではコスト割れになってしまう。
+- READING :: このねだんではこすとわれになってしまう。
+- UK :: За такою ціною ми продаватимемо нижче собівартості.
+- FOCUS :: コスト割れ
+
+* Sense s-1640250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3d389879a513c7ab8a2cca890d2666f127ef3f0cf645a7e7865b2a98acc3c0c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1640250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verkauf unter Herstellungskosten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1640250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1640250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: コストわれ

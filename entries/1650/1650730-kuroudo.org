@@ -1,0 +1,172 @@
+#+TITLE: 蔵人
+#+JMDICT_ID: 1650730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くろうど
+#+ROMAJI: kuroudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1650730-001
+:PROPERTIES:
+:TEXT: 蔵人
+:END:
+** Written form wf-1650730-002
+:PROPERTIES:
+:TEXT: 藏人
+:END:
+** Reading rd-1650730-001
+:PROPERTIES:
+:TEXT: くろうど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1650730-002
+:PROPERTIES:
+:TEXT: くらんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1650730-003
+:PROPERTIES:
+:TEXT: くらびと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1650730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9c5683c68d50161b069c1a8fda533561e266cb9339b45884bdac5d01995af00
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- keeper of imperial archives
+** Ukrainian glosses
+*** uk-s-1650730-001-001
+:PROPERTIES:
+:END:
+- text :: охоронець імператорського архіву
+** Learner notes
+*** note-s-1650730-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: придворна посада.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1650730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: db4797663872f5ff04600230b2bebda9a8477c4ac13bccf2dc1f5f556cb1883f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- worker skilled in the brewing of sake or soy sauce
+** Ukrainian glosses
+*** uk-s-1650730-002-001
+:PROPERTIES:
+:END:
+- text :: майстер-пивовар (саке, соєвого соусу)
+** Learner notes
+*** note-s-1650730-002-001
+:PROPERTIES:
+:END:
+- UK :: Працівник броварні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1650730-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬になると蔵人たちが酒造りを始める。
+- READING :: ふゆになるとくろうどたちがさけづくりをはじめる。
+- UK :: Узимку майстри-пивовари починають варити саке.
+- FOCUS :: 蔵人
+
+* Sense s-1650730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dc3be46e8f316e7ac072a86afbafca78bde8437726d5c24041fef9620fc5b6e7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650730-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserlicher Chronist
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1650730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1650730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くろうど
+** Accent accent-rd-1650730-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1650730-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くらんど
+** Accent accent-rd-1650730-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1650730-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くらんど

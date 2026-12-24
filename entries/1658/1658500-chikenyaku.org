@@ -1,0 +1,113 @@
+#+TITLE: 治験薬
+#+JMDICT_ID: 1658500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちけんやく
+#+ROMAJI: chikenyaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1658500-001
+:PROPERTIES:
+:TEXT: 治験薬
+:END:
+** Reading rd-1658500-001
+:PROPERTIES:
+:TEXT: ちけんやく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1658500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f702b706fa4fb947a08441e36b39b70c44687e708556ef3c408db5559cd3d1a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- investigational new drug
+** Ukrainian glosses
+*** uk-s-1658500-001-001
+:PROPERTIES:
+:END:
+- text :: досліджуваний препарат
+** Learner notes
+*** note-s-1658500-001-001
+:PROPERTIES:
+:END:
+- UK :: Ліки на стадії клінічних випробувань.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1658500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この病院では治験薬の試験が行われている。
+- READING :: このびょういんではちけんやくのしけんがおこなわれている。
+- UK :: У цій лікарні проводять випробування досліджуваного препарату.
+- FOCUS :: 治験薬
+
+* Sense s-1658500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6facf2f393805cdc681f466ccfbfa1b98ee55653b617e70c9509fe0c7a5554dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1658500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Medikament in der klinischen Testung
+*** en-s-1658500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in der klinischen Erprobung befindliches Medikament
+*** en-s-1658500-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Prüfpräparat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1658500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1658500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちけんやく

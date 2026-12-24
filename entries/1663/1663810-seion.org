@@ -1,0 +1,132 @@
+#+TITLE: 声音
+#+JMDICT_ID: 1663810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいおん
+#+ROMAJI: seion
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1663810-001
+:PROPERTIES:
+:TEXT: 声音
+:END:
+** Reading rd-1663810-001
+:PROPERTIES:
+:TEXT: せいおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1663810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a51b0f8992e8bc21f5dfccaf410d0b4f6a1dfffc7f67e184be55a89671e24fb2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sound of voice
+- vocal sound
+** Ukrainian glosses
+*** uk-s-1663810-001-001
+:PROPERTIES:
+:END:
+- text :: звук голосу
+** Learner notes
+*** note-s-1663810-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, фонетика; у мовленні — こわね.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1663810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 言語学では人の声音の仕組みを研究する。
+- READING :: げんごがくではひとのせいおんのしくみをけんきゅうする。
+- UK :: Лінгвістика вивчає, як утворюється звук людського голосу.
+- FOCUS :: 声音
+
+* Sense s-1663810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2df92ac3bd8820013fba654f70cf050f7570ac59aaa80f390c17611c1bb1813c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stimme
+*** en-s-1663810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klang einer Stimme
+** Ukrainian glosses
+
+* Sense s-1663810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c858859cf90bc69b25ea518677fb47fac9ab26fdf7f1eec00aae68dc3822948c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1663810-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Musik
+*** en-s-1663810-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vokalmusik
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1663810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1663810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せいおん

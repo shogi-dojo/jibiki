@@ -1,0 +1,154 @@
+#+TITLE: 風邪声
+#+JMDICT_ID: 1664080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かざごえ
+#+ROMAJI: kazagoe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1664080-001
+:PROPERTIES:
+:TEXT: 風邪声
+:END:
+** Reading rd-1664080-001
+:PROPERTIES:
+:TEXT: かざごえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1664080-002
+:PROPERTIES:
+:TEXT: かぜごえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1664080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 002cbdfef9ca5ae2ac6d94b399afa622ed2b9e883b329bc54afc37574ee8f340
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hoarse voice (caused by a cold)
+** Ukrainian glosses
+*** uk-s-1664080-001-001
+:PROPERTIES:
+:END:
+- text :: хрипкий голос (від застуди)
+** Learner notes
+*** note-s-1664080-001-001
+:PROPERTIES:
+:END:
+- UK :: Застуджений голос.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1664080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風邪声で電話に出た。
+- READING :: かざごえででんわにでた。
+- UK :: Я відповів на дзвінок хрипким від застуди голосом.
+- FOCUS :: 風邪声
+
+* Sense s-1664080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f8461915214dec40d65d20a952dc01d737a31d35ddec76db9addc2bb87aa2e56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1664080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erkältete Stimme
+*** en-s-1664080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heisere Stimme
+*** en-s-1664080-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verschnupfte Stimme
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1664080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1664080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かざごえ
+** Accent accent-rd-1664080-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1664080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かざごえ
+** Accent accent-rd-1664080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1664080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かぜごえ

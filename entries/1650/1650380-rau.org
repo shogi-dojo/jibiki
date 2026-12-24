@@ -1,0 +1,181 @@
+#+TITLE: 羅宇
+#+JMDICT_ID: 1650380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ラウ
+#+ROMAJI: rau
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1650380-001
+:PROPERTIES:
+:TEXT: 羅宇
+:END:
+** Reading rd-1650380-001
+:PROPERTIES:
+:TEXT: ラウ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1650380-002
+:PROPERTIES:
+:TEXT: ラオ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1650380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed054eff915bf5b5d748bd4366415ab3a72370d7af851ebf1167347cf01fc0c4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bamboo stem (of a Japanese pipe)
+** Ukrainian glosses
+*** uk-s-1650380-001-001
+:PROPERTIES:
+:END:
+- text :: бамбукова трубка (японської люльки)
+** Learner notes
+*** note-s-1650380-001-001
+:PROPERTIES:
+:END:
+- UK :: Частина між чашечкою й мундштуком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1650380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父はきせるの羅宇を新しくした。
+- READING :: そふはきせるのらうをあたらしくした。
+- UK :: Дідусь поміняв бамбукову трубку своєї люльки кісеру.
+- FOCUS :: 羅宇
+
+* Sense s-1650380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03615ff2628a66235c2fa216d83bc685f999f2085a85b09e869352ea7e511af2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Laos (Staat in Hinterindien)
+*** en-s-1650380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfeifenrohr aus Bambus
+** Ukrainian glosses
+
+* Sense s-1650380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a0b84c4bd1dfdf0dee34da86206e2cd185aafd038290af5e79a94bae0b6f4a95
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1650380-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((лаосское) lao) бамбуковый черенок курительной трубки
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1650380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1650380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ラウ
+** Accent accent-rd-1650380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1650380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ラウ
+** Accent accent-rd-1650380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1650380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ラオ
+** Accent accent-rd-1650380-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1650380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ラオ

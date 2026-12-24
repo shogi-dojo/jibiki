@@ -1,0 +1,199 @@
+#+TITLE: 日本猿
+#+JMDICT_ID: 1643040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にほんざる
+#+ROMAJI: nihonzaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1643040-001
+:PROPERTIES:
+:TEXT: 日本猿
+:END:
+** Reading rd-1643040-001
+:PROPERTIES:
+:TEXT: にほんざる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1643040-002
+:PROPERTIES:
+:TEXT: ニホンザル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1643040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d0dfe52e3e57d9aff2793720e38de13f10d473fdb3be79a0a72b3a8cfcf0a13
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese macaque (Macaca fuscata)
+** Ukrainian glosses
+*** uk-s-1643040-001-001
+:PROPERTIES:
+:END:
+- text :: японський макак
+** Learner notes
+*** note-s-1643040-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1643040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の温泉にニホンザルが入っている。
+- READING :: ふゆのおんせんににほんざるがはいっている。
+- UK :: Японські макаки сидять у зимовому гарячому джерелі.
+- FOCUS :: ニホンザル
+
+* Sense s-1643040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a3395142a741769d2facb966b9c87872b41eba392add2126f09aeff538ea0d2c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1643040-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} Japanse makaak
+*** en-s-1643040-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: prachtmakaak
+*** en-s-1643040-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sneeuwaap
+*** en-s-1643040-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Macaca fuscata
+** Ukrainian glosses
+
+* Sense s-1643040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 55924e18c50b3ba249db660ea1f96cec9b2980ea47b45804e78833bdcc582ff2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1643040-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanischer Affe
+*** en-s-1643040-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Macaca fuscata
+** Ukrainian glosses
+
+* Sense s-1643040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d0d1b14571ce277a7283b2d034e985adac6e5ccb66cea4cd884402e1da492812
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1643040-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mono japonés
+*** en-s-1643040-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: macaco japonés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1643040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1643040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にほんざる
+** Accent accent-rd-1643040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1643040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ニホンザル

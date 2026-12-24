@@ -1,0 +1,114 @@
+#+TITLE: 綿繰り
+#+JMDICT_ID: 1662050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わたくり
+#+ROMAJI: watakuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1662050-001
+:PROPERTIES:
+:TEXT: 綿繰り
+:END:
+** Reading rd-1662050-001
+:PROPERTIES:
+:TEXT: わたくり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1662050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 766e18deff75fbc136099b5c2e42d3fc47dd6371d52d5fae824ec7d0b036c597
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cotton ginning
+** Ukrainian glosses
+*** uk-s-1662050-001-001
+:PROPERTIES:
+:END:
+- text :: очищення бавовни від насіння
+** Learner notes
+*** note-s-1662050-001-001
+:PROPERTIES:
+:END:
+- UK :: Відокремлення волокна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1662050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は手で綿繰りをしていた。
+- READING :: むかしはてでわたくりをしていた。
+- UK :: Колись бавовну очищали від насіння вручну.
+- FOCUS :: 綿繰り
+
+* Sense s-1662050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d80a0cf5f5cab53906190f9a865c550baa2a90494bdfaf8b96b4c5b13628a063
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1662050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entkörnen der Baumwolle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1662050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1662050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わたくり
+** Accent accent-rd-1662050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1662050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わたくり

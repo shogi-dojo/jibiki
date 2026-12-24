@@ -1,0 +1,135 @@
+#+TITLE: 遅霜
+#+JMDICT_ID: 1643750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おそじも
+#+ROMAJI: osojimo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1643750-001
+:PROPERTIES:
+:TEXT: 遅霜
+:END:
+** Written form wf-1643750-002
+:PROPERTIES:
+:TEXT: 晩霜
+:END:
+** Reading rd-1643750-001
+:PROPERTIES:
+:TEXT: おそじも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1643750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b04a6c89f36e5ba2a5bc3ea18e3943205a30fecb8fe3055db03775456d7232c6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- late spring frost
+** Ukrainian glosses
+*** uk-s-1643750-001-001
+:PROPERTIES:
+:END:
+- text :: пізні весняні приморозки
+** Learner notes
+*** note-s-1643750-001-001
+:PROPERTIES:
+:END:
+- UK :: Шкодять посівам.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1643750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 遅霜で畑の野菜がだめになった。
+- READING :: おそじもではたけのやさいがだめになった。
+- UK :: Через пізні приморозки овочі на полі загинули.
+- FOCUS :: 遅霜
+
+* Sense s-1643750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cd9c680b5b5a99993665242c21f814dcef95b0dc92ad47897f3ac9fdbf8785dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1643750-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: late vorst
+*** en-s-1643750-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorstperiode
+** Ukrainian glosses
+
+* Sense s-1643750-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 85e4a29fb846da1c887d24392b52a1d46ba648f55a039b5a966134a9fd55c4c2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1643750-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: später Frost
+*** en-s-1643750-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spätfrost
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1643750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1643750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おそじも

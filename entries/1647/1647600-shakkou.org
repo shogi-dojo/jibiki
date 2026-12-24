@@ -1,0 +1,203 @@
+#+TITLE: 赤口
+#+JMDICT_ID: 1647600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃっこう
+#+ROMAJI: shakkou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1647600-001
+:PROPERTIES:
+:TEXT: 赤口
+:END:
+** Reading rd-1647600-001
+:PROPERTIES:
+:TEXT: しゃっこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1647600-002
+:PROPERTIES:
+:TEXT: しゃっく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1647600-003
+:PROPERTIES:
+:TEXT: じゃっく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1647600-004
+:PROPERTIES:
+:TEXT: じゃっこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1647600-005
+:PROPERTIES:
+:TEXT: せきぐち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1647600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c26877156637f7ffc839453d68a8607b3f9c29279ae709adecc79406ff14a602
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 六曜
+** English glosses
+- day that is unlucky except between the auspicious hours of 11am and 1pm (in the traditional calendar)
+** Ukrainian glosses
+*** uk-s-1647600-001-001
+:PROPERTIES:
+:END:
+- text :: сякко (нещасливий день)
+** Learner notes
+*** note-s-1647600-001-001
+:PROPERTIES:
+:END:
+- UK :: День календаря рокуйо, щасливий лише з 11 до 13 години.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1647600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は赤口の日には大事な用事をしない。
+- READING :: そぼはしゃっこうのひにはだいじなようじをしない。
+- UK :: У день сякко бабуся не береться за важливі справи.
+- FOCUS :: 赤口
+
+* Sense s-1647600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 91fe9bd084820173ae6882e00ea58a5cee77fa99a7e20054b7bf4d9c19e10533
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1647600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shakku
+*** en-s-1647600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shakkō (Tag, der nach der Yin-Yang-Philosophie für alle Aktivitäten unglücklich ist)
+*** en-s-1647600-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shakkō
+*** en-s-1647600-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shakku (Tag, der nach der Yin-Yang-Philosophie für alle Aktivitäten unglücklich ist)
+** Ukrainian glosses
+
+* Sense s-1647600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f3dba0a8e964962a049b824224dd725511b088842ae9fe8fd2bc6f0ab9b946ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1647600-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: día desafortunado para todas las actividades, siendo auspicioso sólo el período alrededor del mediodía
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1647600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1647600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゃっこう
+** Accent accent-rd-1647600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1647600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゃっく
+** Accent accent-rd-1647600-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1647600-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じゃっく
