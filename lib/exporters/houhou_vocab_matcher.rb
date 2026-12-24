@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require "sequel"
+require "spinoff"
 require_relative "../kana"
 
 module Exporters
@@ -40,7 +40,7 @@ module Exporters
 
     # @param db_path [String] path to KanjiDatabase.sqlite (read-only)
     def initialize(db_path)
-      @db = Sequel.sqlite(db_path, readonly: true)
+      @db = Spinoff.sqlite(db_path, readonly: true)
       initialize_index
     end
 
@@ -68,7 +68,7 @@ module Exporters
     end
 
     def close
-      @db.disconnect
+      @db.close
     end
 
     # Build (or rebuild) the in-memory indexes from VocabSet. Called by initialize;
@@ -78,10 +78,10 @@ module Exporters
       @reading_index = Hash.new { |h, k| h[k] = [] }
 
       @db[:VocabSet].select(:ID, :KanjiWriting, :KanaWriting, :IsMain, :GroupId).each do |row|
-        entry = { vocab_id: row[:ID], is_main: row[:IsMain] == 1 || row[:IsMain] == true }
-        @index[self.class.key(row[:KanjiWriting], row[:KanaWriting])] << entry
-        reading_key = self.class.to_hiragana(self.class.nfkc(row[:KanaWriting]))
-        @reading_index[reading_key] << entry.merge(group_id: row[:GroupId])
+        entry = { vocab_id: row['ID'], is_main: row['IsMain'] == 1 }
+        @index[self.class.key(row['KanjiWriting'], row['KanaWriting'])] << entry
+        reading_key = self.class.to_hiragana(self.class.nfkc(row['KanaWriting']))
+        @reading_index[reading_key] << entry.merge(group_id: row['GroupId'])
       end
     end
   end

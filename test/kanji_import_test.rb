@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require 'minitest/autorun'
-require 'sequel'
+require 'spinoff'
 require 'tmpdir'
 require_relative '../lib/kanji'
 
@@ -149,7 +149,7 @@ class KanjiImportTest < Minitest::Test
                                                                          meanings: ['one']))),
     ]
     strokes = Kanji::Import::KanjiVG.parse(KANJIVG)
-    db = Sequel.sqlite
+    db = Spinoff.sqlite(':memory:')
     Kanji::Exporter.write_tables(db, records, strokes)
 
     assert_equal ['U+4E00'], db[:kanji].select_map(:codepoint)

@@ -18,7 +18,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency 'csv'
   spec.add_dependency 'rexml'
-  spec.add_dependency 'sequel', '~> 5.0'
+  spec.add_dependency 'spin-off', '~> 0.12.1'
   spec.add_dependency 'sqlite3', '~> 2.0'
   spec.add_dependency 'yanagi', '~> 0.3.2'
 end
