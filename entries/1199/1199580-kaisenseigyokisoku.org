@@ -1,0 +1,61 @@
+#+TITLE: 回線制御規則
+#+JMDICT_ID: 1199580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいせんせいぎょきそく
+#+ROMAJI: kaisenseigyokisoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1199580-001
+:PROPERTIES:
+:TEXT: 回線制御規則
+:END:
+** Reading rd-1199580-001
+:PROPERTIES:
+:TEXT: かいせんせいぎょきそく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1199580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1cbe44c569abbb11dff14e9a2ebeb225138095cc3b1339767e4afaf74cd1ff73
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- line discipline
+** Ukrainian glosses
+*** uk-s-1199580-001-001
+:PROPERTIES:
+:END:
+- text :: протокол керування лінією
+** Learner notes
+*** note-s-1199580-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне: правила обміну даними на лінії зв'язку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1199580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 通信には回線制御規則が決められている。
+- READING :: つうしんにはかいせんせいぎょきそくがきめられている。
+- UK :: Для передачі даних встановлено протокол керування лінією.
+- FOCUS :: 回線制御規則
+
