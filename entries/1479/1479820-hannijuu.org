@@ -1,0 +1,84 @@
+#+TITLE: 半二重
+#+JMDICT_ID: 1479820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんにじゅう
+#+ROMAJI: hannijuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1479820-001
+:PROPERTIES:
+:TEXT: 半二重
+:END:
+** Written form wf-1479820-002
+:PROPERTIES:
+:TEXT: 半２重
+:END:
+** Reading rd-1479820-001
+:PROPERTIES:
+:TEXT: はんにじゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1479820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee33a814d00970bab90fd0df6f7d632f2eb73a435bc0bfc3f0dc25ee86ffdd8e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- n
+** English glosses
+- half duplex
+- HDX
+** Ukrainian glosses
+*** uk-s-1479820-001-001
+:PROPERTIES:
+:END:
+- text :: напівдуплексний зв'язок; напівдуплекс
+** Learner notes
+*** note-s-1479820-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін: сторони передають дані по черзі, як у рації. Протилежне — 全二重.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1479820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この無線機は半二重で通信する。
+- READING :: このむせんきははんにじゅうでつうしんする。
+- UK :: Ця рація працює в напівдуплексному режимі.
+- FOCUS :: 半二重
+
+* Sense s-1479820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4b4284b38d4762827086030f56ae165e68feec0739b0945d1d316abc76aa0d26
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1479820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halbduplex
+** Ukrainian glosses
