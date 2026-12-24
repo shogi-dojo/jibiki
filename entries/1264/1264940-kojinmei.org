@@ -1,0 +1,115 @@
+#+TITLE: 個人名
+#+JMDICT_ID: 1264940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こじんめい
+#+ROMAJI: kojinmei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1264940-001
+:PROPERTIES:
+:TEXT: 個人名
+:END:
+** Reading rd-1264940-001
+:PROPERTIES:
+:TEXT: こじんめい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1264940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e8993acca13efdc10bde78d0c7c6de8aff5892f7aace6ee0ff5f1df195a4dcb3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- personal name
+** Ukrainian glosses
+*** uk-s-1264940-001-001
+:PROPERTIES:
+:END:
+- text :: ім'я особи
+** Learner notes
+*** note-s-1264940-001-001
+:PROPERTIES:
+:END:
+- UK :: Ім'я конкретної людини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1264940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この報告書には個人名は書かれていない。
+- READING :: このほうこくしょにはこじんめいはかかれていない。
+- UK :: У цьому звіті не вказано імен.
+- FOCUS :: 個人名
+
+* Sense s-1264940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7f0ab309c6c3a64a4878fd35aae34efb6cf3c248a2382d451db62b6fb752db47
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1264940-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: persönlicher Name
+** Ukrainian glosses
+
+* Sense s-1264940-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5bc2d81491687104eb8dde5245aa2fcd631562d9d77b7fa1ab777ce184d9c84f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1264940-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: personnamn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1264940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1264940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こじんめい

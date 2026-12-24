@@ -1,0 +1,132 @@
+#+TITLE: 刑律
+#+JMDICT_ID: 1249880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいりつ
+#+ROMAJI: keiritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1249880-001
+:PROPERTIES:
+:TEXT: 刑律
+:END:
+** Reading rd-1249880-001
+:PROPERTIES:
+:TEXT: けいりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1249880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9c679f53494866c37897c12d80c556812e74d91cc52af51248cc9a23ed70856c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- criminal law
+** Ukrainian glosses
+*** uk-s-1249880-001-001
+:PROPERTIES:
+:END:
+- text :: кримінальне право
+** Learner notes
+*** note-s-1249880-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1249880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の刑律は今よりずっと厳しかった。
+- READING :: むかしのけいりつはいまよりずっときびしかった。
+- UK :: Давнє кримінальне право було набагато суворішим за теперішнє.
+- FOCUS :: 刑律
+
+* Sense s-1249880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b94e1958dc3720031905adcebadba6ce28832adb0f94ca9c1a3418c4035c6fd2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1249880-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: büntetőjog
+** Ukrainian glosses
+
+* Sense s-1249880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7bb5462aa8bd0a930a01b76737e473084364950110f30802a847d71ed26cf3a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1249880-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kriminallag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1249880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1249880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいりつ
+** Accent accent-rd-1249880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1249880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいりつ

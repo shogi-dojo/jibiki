@@ -1,0 +1,176 @@
+#+TITLE: ご苦労
+#+JMDICT_ID: 1270300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごくろう
+#+ROMAJI: gokurou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1270300-001
+:PROPERTIES:
+:TEXT: ご苦労
+:END:
+** Written form wf-1270300-002
+:PROPERTIES:
+:TEXT: 御苦労
+:END:
+** Reading rd-1270300-001
+:PROPERTIES:
+:TEXT: ごくろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1270300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 592b641c8da9b9c18fb4eef4dd7ef1ff14307995a1dc0d1a7f442c85bb61fbed
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+*** Cross-references
+- 苦労・1
+** English glosses
+- trouble (I have put you through)
+- (your) hard work
+** Ukrainian glosses
+*** uk-s-1270300-001-001
+:PROPERTIES:
+:END:
+- text :: клопіт; праця
+** Learner notes
+*** note-s-1270300-001-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливо про чужі зусилля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1270300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c31f8403bae8eab6b03cfb0b36df4913b7dde347bcef24c428d9cc1592dac143
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Sense information
+- usu. to one's subordinate
+*** Cross-references
+- ご苦労さま
+** English glosses
+- thank you (for your hard work)
+- I appreciate your efforts
+** Ukrainian glosses
+*** uk-s-1270300-002-001
+:PROPERTIES:
+:END:
+- text :: дякую за роботу
+** Learner notes
+*** note-s-1270300-002-001
+:PROPERTIES:
+:END:
+- UK :: Подяка, зазвичай від старшого молодшому: ご苦労さま.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1270300-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部長は社員に「ご苦労」と声をかけた。
+- READING :: ぶちょうはしゃいんに「ごくろう」とこえをかけた。
+- UK :: Начальник сказав працівникам: «Дякую за роботу».
+- FOCUS :: ご苦労
+
+* Sense s-1270300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 09f6451edb9ece22fd614964f7ed9310215618d30976a5c4e416cd6cdfd50c69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1270300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sorge
+*** en-s-1270300-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mühe (höfliche Form)
+** Ukrainian glosses
+
+* Sense s-1270300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: cd862d44096d3778a167019ad5deede35fdedada52f1f575148fb9d09a74b2f3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1270300-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: baj
+*** en-s-1270300-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ne nevess korán
+*** en-s-1270300-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zavar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1270300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1270300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ごくろう

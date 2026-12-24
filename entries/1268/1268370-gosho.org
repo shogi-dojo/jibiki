@@ -1,0 +1,97 @@
+#+TITLE: 五書
+#+JMDICT_ID: 1268370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごしょ
+#+ROMAJI: gosho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1268370-001
+:PROPERTIES:
+:TEXT: 五書
+:END:
+** Reading rd-1268370-001
+:PROPERTIES:
+:TEXT: ごしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1268370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b52aed939f43d523069a74007b6c94a90aa164ef4fd1246d64f8249ea0e546a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Pentateuch
+** Ukrainian glosses
+*** uk-s-1268370-001-001
+:PROPERTIES:
+:END:
+- text :: П'ятикнижжя
+** Learner notes
+*** note-s-1268370-001-001
+:PROPERTIES:
+:END:
+- UK :: Перші п'ять книг Біблії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1268370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: モーセの五書は旧約聖書の最初の部分だ。
+- READING :: もーせのごしょはきゅうやくせいしょのさいしょのぶぶんだ。
+- UK :: П'ятикнижжя Мойсеєве — перша частина Старого Заповіту.
+- FOCUS :: 五書
+
+* Sense s-1268370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 62b7c223a6f100722e040ee43b9e5ed24edf35ff21b34cd82ed70ff27a8f3623
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1268370-002-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pentateuken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1268370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1268370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ごしょ

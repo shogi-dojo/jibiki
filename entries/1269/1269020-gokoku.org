@@ -1,0 +1,123 @@
+#+TITLE: 午刻
+#+JMDICT_ID: 1269020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごこく
+#+ROMAJI: gokoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1269020-001
+:PROPERTIES:
+:TEXT: 午刻
+:END:
+** Reading rd-1269020-001
+:PROPERTIES:
+:TEXT: ごこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1269020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f57221afd3b27b4a16179a2af322c3b26d4a5efe8d96c092bf1244024e44360
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- noon
+** Ukrainian glosses
+*** uk-s-1269020-001-001
+:PROPERTIES:
+:END:
+- text :: полудень
+** Learner notes
+*** note-s-1269020-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле: година Коня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1269020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 午刻になると寺の鐘が鳴った。
+- READING :: ごこくになるとてらのかねがなった。
+- UK :: Опівдні вдарив храмовий дзвін.
+- FOCUS :: 午刻
+
+* Sense s-1269020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ee46d89314aa18e096d2d1a9a0ff2f8442674f2acfe04b6cc1d48d327bd5c4c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1269020-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dél
+** Ukrainian glosses
+
+* Sense s-1269020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 26a966434b37575d3c26dad5178f7ada4bedfe3a5a2f832a94200402194f7b33
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1269020-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: middag
+*** en-s-1269020-003-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tid
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1269020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1269020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ごこく

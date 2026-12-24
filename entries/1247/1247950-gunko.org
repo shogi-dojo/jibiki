@@ -1,0 +1,97 @@
+#+TITLE: 軍鼓
+#+JMDICT_ID: 1247950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぐんこ
+#+ROMAJI: gunko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1247950-001
+:PROPERTIES:
+:TEXT: 軍鼓
+:END:
+** Reading rd-1247950-001
+:PROPERTIES:
+:TEXT: ぐんこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1247950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 644dbc21b5c627f7e2aed25bf667a887fc2923ce25060487fda691c6a99c7678
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- war drum
+** Ukrainian glosses
+*** uk-s-1247950-001-001
+:PROPERTIES:
+:END:
+- text :: бойовий барабан
+** Learner notes
+*** note-s-1247950-001-001
+:PROPERTIES:
+:END:
+- UK :: Барабан, що подає сигнали в бою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1247950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 遠くから軍鼓の音が聞こえてきた。
+- READING :: とおくからぐんこのおとがきこえてきた。
+- UK :: Здалеку долинув гуркіт бойових барабанів.
+- FOCUS :: 軍鼓
+
+* Sense s-1247950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2b380cb0aad0cde0b7a7a98eb2036c0be467005ca0fb90973b34cf7f7007e2d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1247950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriegstrommel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1247950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1247950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぐんこ

@@ -1,0 +1,114 @@
+#+TITLE: 古井戸
+#+JMDICT_ID: 1265140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふるいど
+#+ROMAJI: furuido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1265140-001
+:PROPERTIES:
+:TEXT: 古井戸
+:END:
+** Reading rd-1265140-001
+:PROPERTIES:
+:TEXT: ふるいど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1265140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 10a63c10e4ce1c41627ed0e300c423d154854143304952842f64d5c85a0cefe6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- old unused well
+** Ukrainian glosses
+*** uk-s-1265140-001-001
+:PROPERTIES:
+:END:
+- text :: старий занедбаний колодязь
+** Learner notes
+*** note-s-1265140-001-001
+:PROPERTIES:
+:END:
+- UK :: Колодязь, яким більше не користуються.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1265140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の隅に古井戸が残っている。
+- READING :: にわのすみにふるいどがのこっている。
+- UK :: У кутку саду лишився старий колодязь.
+- FOCUS :: 古井戸
+
+* Sense s-1265140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b2048362ebbaf39e6fd1008502b8343563767330add0c6200bceb989d309670
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1265140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alter Brunnen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1265140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1265140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふるいど
+** Accent accent-rd-1265140-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1265140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふるいど

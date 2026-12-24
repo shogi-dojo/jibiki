@@ -1,0 +1,143 @@
+#+TITLE: 犬かき
+#+JMDICT_ID: 1258390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いぬかき
+#+ROMAJI: inukaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1258390-001
+:PROPERTIES:
+:TEXT: 犬かき
+:END:
+** Written form wf-1258390-002
+:PROPERTIES:
+:TEXT: 犬掻き
+:END:
+** Written form wf-1258390-003
+:PROPERTIES:
+:TEXT: 犬搔き
+:END:
+*** Information
+- sK
+** Reading rd-1258390-001
+:PROPERTIES:
+:TEXT: いぬかき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1258390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 97c2c417d90935785136e16af7d54aa8a1b34ee9fdad3cf9dff5b594a39c405f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dog paddle (swimming style)
+- doggy paddle
+** Ukrainian glosses
+*** uk-s-1258390-001-001
+:PROPERTIES:
+:END:
+- text :: «по-собачому» (стиль плавання)
+** Learner notes
+*** note-s-1258390-001-001
+:PROPERTIES:
+:END:
+- UK :: Плавання, як собака, гребучи під собою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1258390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弟はまだ犬かきしか泳げない。
+- READING :: おとうとはまだいぬかきしかおよげない。
+- UK :: Молодший брат поки вміє плавати лише по-собачому.
+- FOCUS :: 犬かき
+
+* Sense s-1258390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1ce409a6e347d4edc99dbe55c6c2cdf045c7cbd8677054b12c3dc00439c73b2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1258390-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het zwemmen op z'n hondjes
+** Ukrainian glosses
+
+* Sense s-1258390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b287f25df033a61b8c7576e00fc023c0530d6fd1b625fe454e2341d2668c0655
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1258390-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hundepaddeln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1258390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1258390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いぬかき
+** Accent accent-rd-1258390-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1258390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いぬかき

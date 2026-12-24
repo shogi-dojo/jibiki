@@ -1,0 +1,100 @@
+#+TITLE: 語釈
+#+JMDICT_ID: 1271110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごしゃく
+#+ROMAJI: goshaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1271110-001
+:PROPERTIES:
+:TEXT: 語釈
+:END:
+** Reading rd-1271110-001
+:PROPERTIES:
+:TEXT: ごしゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1271110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b57c75d7fb746a211ef2ac5eda9e974c33b9baba9975478fe513df8bcf59f414
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- explanation of a word (phrase, term, etc.)
+- interpretation of a word
+** Ukrainian glosses
+*** uk-s-1271110-001-001
+:PROPERTIES:
+:END:
+- text :: тлумачення слова
+** Learner notes
+*** note-s-1271110-001-001
+:PROPERTIES:
+:END:
+- UK :: Пояснення значення слова чи терміна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1271110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この辞書は語釈がわかりやすい。
+- READING :: このじしょはごしゃくがわかりやすい。
+- UK :: У цьому словнику зрозумілі тлумачення слів.
+- FOCUS :: 語釈
+
+* Sense s-1271110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e86e9d9de5f6a3ae9456499c80607daade131ade132161362dbfcbae7fe3d7ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1271110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Worterklärung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1271110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1271110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ごしゃく

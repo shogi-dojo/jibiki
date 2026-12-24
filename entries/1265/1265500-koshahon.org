@@ -1,0 +1,115 @@
+#+TITLE: 古写本
+#+JMDICT_ID: 1265500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こしゃほん
+#+ROMAJI: koshahon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1265500-001
+:PROPERTIES:
+:TEXT: 古写本
+:END:
+** Reading rd-1265500-001
+:PROPERTIES:
+:TEXT: こしゃほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1265500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 82a31bd99f2867ad5f94c2849045f8e379efe793a4f0624bf503ad73e14efdee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- old manuscript
+- codex
+** Ukrainian glosses
+*** uk-s-1265500-001-001
+:PROPERTIES:
+:END:
+- text :: старовинний рукопис; кодекс
+** Learner notes
+*** note-s-1265500-001-001
+:PROPERTIES:
+:END:
+- UK :: Давня рукописна копія твору.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1265500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館で源氏物語の古写本が見つかった。
+- READING :: としょかんでげんじものがたりのこしゃほんがみつかった。
+- UK :: У бібліотеці знайшли старовинний рукопис «Повісті про Ґендзі».
+- FOCUS :: 古写本
+
+* Sense s-1265500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8a94d32e108a4ed5908576d52c103278419e2f2b403f094d9965567ea5ac3eab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1265500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: antikes Manuskript (i. Allg. älter als Muromachi-Zeit)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1265500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1265500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こしゃほん
+** Accent accent-rd-1265500-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1265500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こしゃほん

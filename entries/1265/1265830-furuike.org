@@ -1,0 +1,106 @@
+#+TITLE: 古池
+#+JMDICT_ID: 1265830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふるいけ
+#+ROMAJI: furuike
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1265830-001
+:PROPERTIES:
+:TEXT: 古池
+:END:
+** Reading rd-1265830-001
+:PROPERTIES:
+:TEXT: ふるいけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1265830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6aadb23c2864052d8161d07608647bfa0c500891db924aa5acee4e052cc2f93
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- old pool
+- old pond
+** Ukrainian glosses
+*** uk-s-1265830-001-001
+:PROPERTIES:
+:END:
+- text :: старий ставок
+** Learner notes
+*** note-s-1265830-001-001
+:PROPERTIES:
+:END:
+- UK :: Як у відомому хайку Башьо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1265830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お寺の古池に蛙が飛び込んだ。
+- READING :: おてらのふるいけにかえるがとびこんだ。
+- UK :: У старий ставок біля храму стрибнула жаба.
+- FOCUS :: 古池
+
+* Sense s-1265830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9947ca47823c9391ef70742013eddfd703cd0c4278d914b109d8e2683b452ff1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1265830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alter Teich
+*** en-s-1265830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alter Weiher
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1265830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1265830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふるいけ

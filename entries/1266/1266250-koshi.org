@@ -1,0 +1,105 @@
+#+TITLE: 古祠
+#+JMDICT_ID: 1266250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こし
+#+ROMAJI: koshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1266250-001
+:PROPERTIES:
+:TEXT: 古祠
+:END:
+** Reading rd-1266250-001
+:PROPERTIES:
+:TEXT: こし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1266250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19747e008c9b86a586c5dafb524634671035e17187bcb4ec5d6cbac93099f021
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- old small shrine
+** Ukrainian glosses
+*** uk-s-1266250-001-001
+:PROPERTIES:
+:END:
+- text :: старе маленьке святилище
+** Learner notes
+*** note-s-1266250-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1266250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山道の脇に古祠がある。
+- READING :: やまみちのわきにこしがある。
+- UK :: Обабіч гірської стежки стоїть старе маленьке святилище.
+- FOCUS :: 古祠
+
+* Sense s-1266250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2288e4ddc582f34ee7ec884b59e046ce0bfee73e32cb6e8c2016518a81ab7d6e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1266250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alter Schrein
+*** en-s-1266250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alter kleiner Schrein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1266250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1266250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こし

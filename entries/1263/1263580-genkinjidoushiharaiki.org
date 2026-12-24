@@ -1,0 +1,219 @@
+#+TITLE: 現金自動支払機
+#+JMDICT_ID: 1263580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんきんじどうしはらいき
+#+ROMAJI: genkinjidoushiharaiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1263580-001
+:PROPERTIES:
+:TEXT: 現金自動支払機
+:END:
+** Written form wf-1263580-002
+:PROPERTIES:
+:TEXT: 現金自動支払い機
+:END:
+** Reading rd-1263580-001
+:PROPERTIES:
+:TEXT: げんきんじどうしはらいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1263580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1e91aa0ff677be5c9ead753dd2a1ab22bfd98889e2828ac5740298b1b615b60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cash dispenser
+** Ukrainian glosses
+*** uk-s-1263580-001-001
+:PROPERTIES:
+:END:
+- text :: банкомат (лише видача)
+** Learner notes
+*** note-s-1263580-001-001
+:PROPERTIES:
+:END:
+- UK :: Автомат, що видає готівку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1263580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅の現金自動支払機でお金を下ろした。
+- READING :: えきのげんきんじどうしはらいきでおかねをおろした。
+- UK :: Я зняв гроші в банкоматі на вокзалі.
+- FOCUS :: 現金自動支払機
+
+* Sense s-1263580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52d09994534ab552c36873659d09172fbf1c7f24ca4d7d2e174e0150864ef7da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1263580-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geldautomaat
+*** en-s-1263580-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bankautomaat
+*** en-s-1263580-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bancomat
+*** en-s-1263580-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geldrobot
+*** en-s-1263580-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± giromaat
+*** en-s-1263580-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± pinautomaat
+*** en-s-1263580-002-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {inf.} flappentap
+** Ukrainian glosses
+
+* Sense s-1263580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 10d13b268d2514aff9072d67f4f46043c4e14c8cc1dcb3facfe30c52a82ddba1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1263580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geldautomat (engl. Cash Dispenser)
+** Ukrainian glosses
+
+* Sense s-1263580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4f4250486cc28e7b41a65194652a1b1aec215b182132c15c601ac34674690b65
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1263580-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cajero automático
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1263580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1263580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 10
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんきんじどうしはらいき
+** Accent accent-rd-1263580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1263580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんきんじどうしはらいき
+** Accent accent-rd-1263580-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1263580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんきんじどうしはらいき

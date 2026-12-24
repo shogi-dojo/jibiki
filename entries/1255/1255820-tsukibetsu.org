@@ -1,0 +1,123 @@
+#+TITLE: 月別
+#+JMDICT_ID: 1255820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つきべつ
+#+ROMAJI: tsukibetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1255820-001
+:PROPERTIES:
+:TEXT: 月別
+:END:
+** Reading rd-1255820-001
+:PROPERTIES:
+:TEXT: つきべつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1255820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: efd1c7309d7b3f7733dad26dc648ec2af7d4dcabbf98e1b6b0cd7072e4e0e3d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- by months
+** Ukrainian glosses
+*** uk-s-1255820-001-001
+:PROPERTIES:
+:END:
+- text :: помісячно; за місяцями
+** Learner notes
+*** note-s-1255820-001-001
+:PROPERTIES:
+:END:
+- UK :: Розподіл даних по місяцях.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1255820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 売り上げを月別にまとめた。
+- READING :: うりあげをつきべつにまとめた。
+- UK :: Я звів продажі за місяцями.
+- FOCUS :: 月別
+
+* Sense s-1255820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 06606c3c6242ca2b0c72f89f71411ab75e7225b751d959442457096c7407635b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1255820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: monatliche Aufteilung
+*** en-s-1255820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trennung nach Monaten
+** Ukrainian glosses
+
+* Sense s-1255820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 826c4bf72f45392900c5595ebbc26342b3e993d7e22090dd5255fec1a988f8f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1255820-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: por meses
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1255820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1255820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つきべつ
