@@ -1,0 +1,124 @@
+#+TITLE: 青じそ
+#+JMDICT_ID: 1381530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あおじそ
+#+ROMAJI: aojiso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1381530-001
+:PROPERTIES:
+:TEXT: 青じそ
+:END:
+** Written form wf-1381530-002
+:PROPERTIES:
+:TEXT: 青ジソ
+:END:
+** Written form wf-1381530-003
+:PROPERTIES:
+:TEXT: 青紫蘇
+:END:
+** Reading rd-1381530-001
+:PROPERTIES:
+:TEXT: あおじそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 青じそ
+- 青紫蘇
+** Reading rd-1381530-002
+:PROPERTIES:
+:TEXT: あおジソ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 青ジソ
+
+* Sense s-1381530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a165f3ebe97b5113ce1813e98eb03113df7f7c402028d4f86721fe14ead0af8b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- green beefsteak plant
+- green perilla
+** Ukrainian glosses
+*** uk-s-1381530-001-001
+:PROPERTIES:
+:END:
+- text :: зелена перила; зелене шісо
+** Learner notes
+*** note-s-1381530-001-001
+:PROPERTIES:
+:END:
+- UK :: Листя подають до сашімі та темпури; у крамницях його часто продають під назвою 大葉.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1381530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 青じそを刻んで冷ややっこにのせた。
+- READING :: あおじそをきざんでひややっこにのせた。
+- UK :: Я посік зелену перилу й поклав на холодний тофу.
+- FOCUS :: 青じそ
+
+* Sense s-1381530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 00cab405267e56a6e2e7541d94ae6811447bf8ff38ec6203e2c906f729cbbfb5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1381530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ao・jiso (eine Schwarznesselart)
+*** en-s-1381530-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Perilla frutescens
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1381530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1381530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あおじそ

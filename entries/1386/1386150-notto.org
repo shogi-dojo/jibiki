@@ -1,0 +1,147 @@
+#+TITLE: 節
+#+JMDICT_ID: 1386150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ノット
+#+ROMAJI: notto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1386150-001
+:PROPERTIES:
+:TEXT: 節
+:END:
+*** Information
+- ateji
+** Written form wf-1386150-002
+:PROPERTIES:
+:TEXT: 浬
+:END:
+*** Information
+- ateji
+** Reading rd-1386150-001
+:PROPERTIES:
+:TEXT: ノット
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1386150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2af80caa1abc8706d22adfda2ef6f39cf94be525bea899ebc1fd7d2daca1801e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- knot (nautical mile per hour)
+** Ukrainian glosses
+*** uk-s-1386150-001-001
+:PROPERTIES:
+:END:
+- text :: вузол (морська миля на годину)
+** Learner notes
+*** note-s-1386150-001-001
+:PROPERTIES:
+:END:
+- UK :: Одиниця швидкості суден, літаків і вітру: 1,852 км/год. Зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1386150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船は二十ノットで進んでいる。
+- READING :: ふねはにじゅうのっとですすんでいる。
+- UK :: Корабель іде зі швидкістю двадцять вузлів.
+- FOCUS :: ノット
+
+* Sense s-1386150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 24cd239872dac78ff5e976c23a01a9b38e71df1037fc3a7c43af2f4916379409
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1386150-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1 tengeri mérföld óránként
+*** en-s-1386150-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1852 m
+*** en-s-1386150-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: óra
+*** en-s-1386150-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csomó
+*** en-s-1386150-002-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csoport
+*** en-s-1386150-002-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: göb
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1386150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1386150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ノット

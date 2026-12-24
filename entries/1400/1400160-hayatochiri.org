@@ -1,0 +1,116 @@
+#+TITLE: 早とちり
+#+JMDICT_ID: 1400160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はやとちり
+#+ROMAJI: hayatochiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1400160-001
+:PROPERTIES:
+:TEXT: 早とちり
+:END:
+** Reading rd-1400160-001
+:PROPERTIES:
+:TEXT: はやとちり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1400160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ef7105be52dff4eb327f490b47b5db8adbc250b9fe6f24b2fd5b1f6d36eb389e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+** English glosses
+- jumping to a wrong conclusion
+** Ukrainian glosses
+*** uk-s-1400160-001-001
+:PROPERTIES:
+:END:
+- text :: поспішний хибний висновок
+** Learner notes
+*** note-s-1400160-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово; とちる — схибити, збитися. Часто як вибачення за власну помилку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1400160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日が休みだと思ったのは、私の早とちりだった。
+- READING :: きょうがやすみだとおもったのは、わたしのはやとちりだった。
+- UK :: Я поквапився з висновком, що сьогодні вихідний.
+- FOCUS :: 早とちり
+
+* Sense s-1400160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: be9ecb30b50e9a4ed56e43da943801e5b7cc5e96bef9c12fa39efd2ef8a5fadc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1400160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: voreilige Schlüsse ziehen
+*** en-s-1400160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorschnelligkeit
+*** en-s-1400160-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: voreiliger Schluss
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1400160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1400160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はやとちり

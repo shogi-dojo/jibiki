@@ -1,0 +1,149 @@
+#+TITLE: 絶縁抵抗
+#+JMDICT_ID: 1386770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぜつえんていこう
+#+ROMAJI: zetsuenteikou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1386770-001
+:PROPERTIES:
+:TEXT: 絶縁抵抗
+:END:
+** Reading rd-1386770-001
+:PROPERTIES:
+:TEXT: ぜつえんていこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1386770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3613d0b7a8da568a6ee459cab54dbec4efc4ea96449cba73fb980ae26bb43d9f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- insulation resistance
+** Ukrainian glosses
+*** uk-s-1386770-001-001
+:PROPERTIES:
+:END:
+- text :: опір ізоляції
+** Learner notes
+*** note-s-1386770-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехнічний показник; вимірюють спеціальним приладом 絶縁抵抗計, зазвичай у мегаомах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1386770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工事の後で絶縁抵抗を測った。
+- READING :: こうじのあとでぜつえんていこうをはかった。
+- UK :: Після монтажу виміряли опір ізоляції.
+- FOCUS :: 絶縁抵抗
+
+* Sense s-1386770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 90bba2b2c5fa262855af9415ba7e407d62dd137fac28a153588ed040a6dabfce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1386770-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: isolatieweerstand
+** Ukrainian glosses
+
+* Sense s-1386770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 22070e3536dbb8942658dcdf9371ea6b57b8b0cb8cf184c7fcd6a5359d5dec06
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1386770-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Isolationswiderstand
+*** en-s-1386770-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Isolierwiderstand
+*** en-s-1386770-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dielektrischer Widerstand
+** Ukrainian glosses
+
+* Sense s-1386770-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7933679fa4ebd5f05cb0a84b9c39040e92f0a69a462d3983f3600fd5501f4e29
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1386770-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szigetelési ellenállás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1386770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1386770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぜつえんていこう

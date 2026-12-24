@@ -1,0 +1,167 @@
+#+TITLE: 赤エイ
+#+JMDICT_ID: 1383250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アカエイ
+#+ROMAJI: akaei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1383250-001
+:PROPERTIES:
+:TEXT: 赤エイ
+:END:
+** Written form wf-1383250-002
+:PROPERTIES:
+:TEXT: 赤鱝
+:END:
+*** Information
+- rK
+** Written form wf-1383250-003
+:PROPERTIES:
+:TEXT: 赤鱏
+:END:
+*** Information
+- rK
+** Written form wf-1383250-004
+:PROPERTIES:
+:TEXT: 赤えい
+:END:
+*** Information
+- sK
+** Reading rd-1383250-001
+:PROPERTIES:
+:TEXT: アカエイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1383250-002
+:PROPERTIES:
+:TEXT: あかえい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1383250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fc0b71e8f02b41308cd023bfa8743e10466a058735bece838de641f22ea6ff6a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- red stingray (Dasyatis akajei)
+** Ukrainian glosses
+*** uk-s-1383250-001-001
+:PROPERTIES:
+:END:
+- text :: червоний хвостокол
+** Learner notes
+*** note-s-1383250-001-001
+:PROPERTIES:
+:END:
+- UK :: Морський скат з отруйним шипом на хвості; водиться й біля берегів Японії, його вживають у їжу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1383250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 赤エイのしっぽには毒のとげがある。
+- READING :: あかえいのしっぽにはどくのとげがある。
+- UK :: На хвості червоного хвостокола є отруйний шип.
+- FOCUS :: 赤エイ
+
+* Sense s-1383250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bbe3d860bdc7482dc356570d7029207e809afc4a614d77dc047849bd2dcdaa53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1383250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rochen
+*** en-s-1383250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dasyatis akajei
+** Ukrainian glosses
+
+* Sense s-1383250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 857d781540e3c9a9d056115afa4fd0206890ed7e6e28fc1d8f4bc05c80e59f3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1383250-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ихт.) хвостокол малый, Dasyatis akajiei (Müller et Hente (скат)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1383250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1383250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: アカエイ
+** Accent accent-rd-1383250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1383250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あかえい

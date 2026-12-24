@@ -1,0 +1,184 @@
+#+TITLE: 説き明かす
+#+JMDICT_ID: 1386410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ときあかす
+#+ROMAJI: tokiakasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1386410-001
+:PROPERTIES:
+:TEXT: 説き明かす
+:END:
+** Reading rd-1386410-001
+:PROPERTIES:
+:TEXT: ときあかす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1386410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c4f9b6f9865ef12ee4b4079ec96931bec1ea6c36a777f62df730a5c83cfe94e0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+** English glosses
+- to explain
+- to make clear
+- to elucidate
+- to illustrate
+** Ukrainian glosses
+*** uk-s-1386410-001-001
+:PROPERTIES:
+:END:
+- text :: роз'яснити; розтлумачити
+** Learner notes
+*** note-s-1386410-001-001
+:PROPERTIES:
+:END:
+- UK :: Про складний зміст, учення, причини. Омонім 解き明かす означає розгадати таємницю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1386410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生は詩の意味を丁寧に説き明かした。
+- READING :: せんせいはしのいみをていねいにときあかした。
+- UK :: Учитель докладно роз'яснив зміст вірша.
+- FOCUS :: 説き明かした
+
+* Sense s-1386410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 21f7fb2d54f58f0f5219a6b9dbb1ad4282d49279661c747b5c85d1caec115f7f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1386410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erklären
+*** en-s-1386410-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erläutern
+*** en-s-1386410-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: darlegen
+** Ukrainian glosses
+
+* Sense s-1386410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 78661b636b14727fa3a5e5fcd0826991383b08e32e85c1daeb45eacf2ef37854
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1386410-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: magyaráz
+*** en-s-1386410-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megmagyaráz
+*** en-s-1386410-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tisztáz
+*** en-s-1386410-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kibogoz
+*** en-s-1386410-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megfejt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1386410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1386410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ときあかす
+** Accent accent-rd-1386410-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1386410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ときあかす

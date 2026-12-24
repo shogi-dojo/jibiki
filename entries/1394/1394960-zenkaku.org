@@ -1,0 +1,146 @@
+#+TITLE: 全角
+#+JMDICT_ID: 1394960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぜんかく
+#+ROMAJI: zenkaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1394960-001
+:PROPERTIES:
+:TEXT: 全角
+:END:
+** Reading rd-1394960-001
+:PROPERTIES:
+:TEXT: ぜんかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1394960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9a2dbf8d1253e74e789e1635910b7a6ab799d60635440fb6a6c4a80c025cb50d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Cross-references
+- 半角
+** English glosses
+- em
+- em quad (printing)
+- full-width character
+** Ukrainian glosses
+*** uk-s-1394960-001-001
+:PROPERTIES:
+:END:
+- text :: повна ширина знака; повноширинний символ
+** Learner notes
+*** note-s-1394960-001-001
+:PROPERTIES:
+:END:
+- UK :: Квадратна клітинка одного ієрогліфа; протиставляється 半角 — знакам половинної ширини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1394960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名前は全角で入力してください。
+- READING :: なまえはぜんかくでにゅうりょくしてください。
+- UK :: Введіть ім'я повноширинними символами.
+- FOCUS :: 全角
+
+* Sense s-1394960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 475c97da7620d6a82c07c8d284ae8f86bd06ab43fce44324d786183caef51016
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1394960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geviert
+*** en-s-1394960-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: m-Quadrat
+** Ukrainian glosses
+
+* Sense s-1394960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7948efc09dda3bcd27f10f2df20545352ce97f0032a2308ea754138ea8230c52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1394960-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Platz, den Kanji und normale Kana im Druck beanspruchen
+** Ukrainian glosses
+
+* Sense s-1394960-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7567452bc75db03144aae0661059264d00d40cb6ebc864c685d58b4962c26190
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1394960-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doppel-bit-Kodierung der Zeichen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1394960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1394960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぜんかく

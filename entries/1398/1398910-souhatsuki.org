@@ -1,0 +1,115 @@
+#+TITLE: 双発機
+#+JMDICT_ID: 1398910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうはつき
+#+ROMAJI: souhatsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1398910-001
+:PROPERTIES:
+:TEXT: 双発機
+:END:
+** Reading rd-1398910-001
+:PROPERTIES:
+:TEXT: そうはつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1398910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9162ea93e3a5c986ea9ea5bc8c9ac450f301143e7edcf1a04c393660b9f86fd1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- twin-engine aircraft
+- twin-engine plane
+** Ukrainian glosses
+*** uk-s-1398910-001-001
+:PROPERTIES:
+:END:
+- text :: двомоторний літак
+** Learner notes
+*** note-s-1398910-001-001
+:PROPERTIES:
+:END:
+- UK :: Протиставляється 単発機 (з одним двигуном) і 四発機 (із чотирма).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1398910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小さな双発機で島へ渡った。
+- READING :: ちいさなそうはつきでしまへわたった。
+- UK :: Ми дісталися острова маленьким двомоторним літаком.
+- FOCUS :: 双発機
+
+* Sense s-1398910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a1a3838517de94baa99591c0c0b24951df35c60d9112fae2837d13df6610db78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1398910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zweimotoriges Flugzeug
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1398910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1398910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そうはつき
+** Accent accent-rd-1398910-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1398910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そうはつき

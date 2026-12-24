@@ -1,0 +1,157 @@
+#+TITLE: 選択子
+#+JMDICT_ID: 1392320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんたくし
+#+ROMAJI: sentakushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1392320-001
+:PROPERTIES:
+:TEXT: 選択子
+:END:
+** Reading rd-1392320-001
+:PROPERTIES:
+:TEXT: せんたくし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1392320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8d9f263363857a282e2a83d79d2752ae10b4a7e31cf49a995af30e476f66903d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- selector
+- selective
+** Ukrainian glosses
+*** uk-s-1392320-001-001
+:PROPERTIES:
+:END:
+- text :: селектор
+** Learner notes
+*** note-s-1392320-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування: вказує, який елемент вибрати; у вебстилях частіше кажуть セレクタ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1392320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 選択子を使って、必要な要素だけを取り出す。
+- READING :: せんたくしをつかって、ひつようなようそだけをとりだす。
+- UK :: За допомогою селектора вибирають лише потрібні елементи.
+- FOCUS :: 選択子
+
+* Sense s-1392320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 452ab1f58ab9ac5e78e8d3f2c8a432f899b485dd16dfe6c0b4e5442252b3d828
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1392320-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: igényes
+*** en-s-1392320-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kiválasztó
+*** en-s-1392320-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szelektív
+*** en-s-1392320-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: válogatós
+** Ukrainian glosses
+
+* Sense s-1392320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1fbab2cb89cecb9a3dcfc96754cbc66f3f671605f2c19b085a65be2eb60053af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1392320-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: selektiv
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1392320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1392320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せんたくし
+** Accent accent-rd-1392320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1392320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せんたくし

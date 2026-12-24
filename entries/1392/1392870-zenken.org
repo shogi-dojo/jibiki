@@ -1,0 +1,195 @@
+#+TITLE: 前件
+#+JMDICT_ID: 1392870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぜんけん
+#+ROMAJI: zenken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1392870-001
+:PROPERTIES:
+:TEXT: 前件
+:END:
+** Reading rd-1392870-001
+:PROPERTIES:
+:TEXT: ぜんけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1392870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7eb0e6c221f81f0fdabcaf7c70b2a1451efbd5dfed236635aeb3c8281a936c8d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 後件・1
+** English glosses
+- (the) aforementioned
+- previous matter
+** Ukrainian glosses
+*** uk-s-1392870-001-001
+:PROPERTIES:
+:END:
+- text :: згадане вище; попередня справа
+** Learner notes
+*** note-s-1392870-001-001
+:PROPERTIES:
+:END:
+- UK :: Канцелярське слово; у розмові кажуть 前の件.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1392870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc0adba57b4b6749a6aa7575228ac58d6f575c951ae626f1ecb25fab605791ae
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- logic
+*** Cross-references
+- 後件・2
+** English glosses
+- antecedent
+** Ukrainian glosses
+*** uk-s-1392870-002-001
+:PROPERTIES:
+:END:
+- text :: антецедент; умова (в логіці)
+** Learner notes
+*** note-s-1392870-002-001
+:PROPERTIES:
+:END:
+- UK :: Частина «якщо» умовного судження; частина «то» — 後件.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1392870-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「雨なら中止」では、「雨」が前件だ。
+- READING :: 「あめならちゅうし」では、「あめ」がぜんけんだ。
+- UK :: У судженні «якщо дощ, то скасовуємо» антецедент — «дощ».
+- FOCUS :: 前件
+
+* Sense s-1392870-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5e68ebca0e556450e3aca08162889803bf933a188af21e0f87dccfec171ad03d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1392870-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorhererwähnter Paragraph
+*** en-s-1392870-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorhererwähnte Angelegenheit
+*** en-s-1392870-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorhererwähntes Beweisstück
+** Ukrainian glosses
+
+* Sense s-1392870-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8291c8e12e98629908366460746fc7a6c12993ec403c0dab528886bfe15184f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1392870-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antezedens
+** Ukrainian glosses
+
+* Sense s-1392870-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 0348b10dbce496a2c1af0d021b66c96d49f5f7f42d9ee232becfbd4863cb6de5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1392870-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: előtag
+*** en-s-1392870-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: előzmény
+*** en-s-1392870-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fent említett
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1392870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1392870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぜんけん
