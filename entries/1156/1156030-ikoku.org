@@ -1,0 +1,97 @@
+#+TITLE: 夷国
+#+JMDICT_ID: 1156030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いこく
+#+ROMAJI: ikoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1156030-001
+:PROPERTIES:
+:TEXT: 夷国
+:END:
+** Reading rd-1156030-001
+:PROPERTIES:
+:TEXT: いこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1156030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3af2c138e2cd520bc4225e01737d48157829ec01e852f89e5f6cb38afbbccb55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- land of the barbarians
+** Ukrainian glosses
+*** uk-s-1156030-001-001
+:PROPERTIES:
+:END:
+- text :: країна варварів
+** Learner notes
+*** note-s-1156030-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне, зневажливе; так у давнину називали чужі землі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1156030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古代の中国では周りの国を夷国と呼んだ。
+- READING :: こだいのちゅうごくではまわりのくにをいこくとよんだ。
+- UK :: У стародавньому Китаї сусідні країни називали варварськими.
+- FOCUS :: 夷国
+
+* Sense s-1156030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a2ca82aa03bf36c1cf2dc6f93773b1ee8806c295c9c8e6ad311f7602ba3caca8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1156030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: barbarische Land
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1156030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1156030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いこく

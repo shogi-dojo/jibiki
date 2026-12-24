@@ -1,0 +1,176 @@
+#+TITLE: 一家団欒
+#+JMDICT_ID: 1161210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いっかだんらん
+#+ROMAJI: ikkadanran
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1161210-001
+:PROPERTIES:
+:TEXT: 一家団欒
+:END:
+** Written form wf-1161210-002
+:PROPERTIES:
+:TEXT: 一家団らん
+:END:
+** Written form wf-1161210-003
+:PROPERTIES:
+:TEXT: 一家だんらん
+:END:
+** Reading rd-1161210-001
+:PROPERTIES:
+:TEXT: いっかだんらん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1161210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4d07ff6eae9364eb8b65975b6a7a713ed5b65d57ceecbeb0ddd311955c200c76
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- yoji
+** English glosses
+- happy family get-together
+** Ukrainian glosses
+*** uk-s-1161210-001-001
+:PROPERTIES:
+:END:
+- text :: сімейне коло; затишок родини
+** Learner notes
+*** note-s-1161210-001-001
+:PROPERTIES:
+:END:
+- UK :: Чотириієрогліфна ідіома про родину, що мирно збирається разом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1161210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夕食の時間は一家団欒のひとときだ。
+- READING :: ゆうしょくのじかんはいっかだんらんのひとときだ。
+- UK :: Вечеря — час, коли вся родина затишно збирається разом.
+- FOCUS :: 一家団欒
+
+* Sense s-1161210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 174ce27a5c44cecce9f477f2d63141c7b4052a85d25be17e72036debd058df26
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1161210-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: familiekring
+*** en-s-1161210-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gezellig huiselijk samenzijn
+*** en-s-1161210-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bijeenzijn onder familie
+** Ukrainian glosses
+
+* Sense s-1161210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 53635f860546849345a61b9cd3b072734b65ae039db0a91f66d911637a85f35e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1161210-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geselliges Zusammensein im Kreis der Familie
+** Ukrainian glosses
+
+* Sense s-1161210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3d7552690e55b4170fc3cdeba774627354b42db21e8aeed8c39e309787ebd074
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1161210-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: familia feliz reunida
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1161210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1161210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いっかだんらん
+** Accent accent-rd-1161210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1161210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いっかだんらん

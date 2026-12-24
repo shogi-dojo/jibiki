@@ -1,0 +1,201 @@
+#+TITLE: 安定器
+#+JMDICT_ID: 1154140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あんていき
+#+ROMAJI: anteiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1154140-001
+:PROPERTIES:
+:TEXT: 安定器
+:END:
+** Reading rd-1154140-001
+:PROPERTIES:
+:TEXT: あんていき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1154140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 918049012d152cdb1c84627dc667f074fe3cc1f4b8ea6989020df16950f125da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stabilizer
+- stabiliser
+- electrical ballast (e.g. fluorescent light)
+** Ukrainian glosses
+*** uk-s-1154140-001-001
+:PROPERTIES:
+:END:
+- text :: стабілізатор; баласт (для ламп)
+** Learner notes
+*** note-s-1154140-001-001
+:PROPERTIES:
+:END:
+- UK :: Пристрій, що підтримує сталу напругу, напр. у люмінесцентних лампах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1154140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 蛍光灯がつかないのは安定器の故障だった。
+- READING :: けいこうとうがつかないのはあんていきのこしょうだった。
+- UK :: Люмінесцентна лампа не світилася через поломку баласту.
+- FOCUS :: 安定器
+
+* Sense s-1154140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8d5be528c7c0d19ab39948f7d6cccfba86e2b948b298938529d4e62f0a5184c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1154140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stabilisierer
+** Ukrainian glosses
+
+* Sense s-1154140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8f1351e94fde15e0e1e9d90bd47421d81c0498d4ea785bf7ac0354b1e044bce5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1154140-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: állandósító szer
+*** en-s-1154140-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: negatív katalizátor
+*** en-s-1154140-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oldatállandósító szer
+*** en-s-1154140-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: robbanékonyságot csökkentő adalék
+*** en-s-1154140-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stabilizáló berendezés
+*** en-s-1154140-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stabilizátor
+*** en-s-1154140-003-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vízszintes vezérsík
+** Ukrainian glosses
+
+* Sense s-1154140-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 44872bf4e3cb03c3a78be509bfdb92c792bdb6e5b3eba883894346ba42815c7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1154140-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: estabilizador
+** Ukrainian glosses
+
+* Sense s-1154140-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: b2d42e91e0f44eb3ff3236303203c71096a3325253a96ed3157605181c477809
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1154140-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stabilisator
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1154140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1154140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あんていき

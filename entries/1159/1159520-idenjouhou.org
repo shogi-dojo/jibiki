@@ -1,0 +1,115 @@
+#+TITLE: 遺伝情報
+#+JMDICT_ID: 1159520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いでんじょうほう
+#+ROMAJI: idenjouhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1159520-001
+:PROPERTIES:
+:TEXT: 遺伝情報
+:END:
+** Reading rd-1159520-001
+:PROPERTIES:
+:TEXT: いでんじょうほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1159520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eeae6be5f70d1c1c330e23b00879076722f51594656ee2dcd0854d859bdc24fc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- genetic information
+** Ukrainian glosses
+*** uk-s-1159520-001-001
+:PROPERTIES:
+:END:
+- text :: генетична інформація
+** Learner notes
+*** note-s-1159520-001-001
+:PROPERTIES:
+:END:
+- UK :: Інформація, закодована в генах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1159520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 遺伝情報はＤＮＡに記録されている。
+- READING :: いでんじょうほうはでぃーえぬえーにきろくされている。
+- UK :: Генетична інформація записана в ДНК.
+- FOCUS :: 遺伝情報
+
+* Sense s-1159520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 911cac5b30343f4c90b04904996129537e9d23df257ea3f7d3c43012e8f2bbdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1159520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erbinformation
+** Ukrainian glosses
+
+* Sense s-1159520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3e8ab445795d1bd06350fad4351eff2ede89633700c4324a45e3e3d36f4af099
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1159520-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: información genética
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1159520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1159520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いでんじょうほう

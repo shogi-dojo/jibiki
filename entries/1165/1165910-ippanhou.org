@@ -1,0 +1,132 @@
+#+TITLE: 一般法
+#+JMDICT_ID: 1165910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いっぱんほう
+#+ROMAJI: ippanhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1165910-001
+:PROPERTIES:
+:TEXT: 一般法
+:END:
+** Reading rd-1165910-001
+:PROPERTIES:
+:TEXT: いっぱんほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1165910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3fa9cc438db1d1438a27da02b873191a2b9c35deb54e373e9d98965249000d25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- general law
+** Ukrainian glosses
+*** uk-s-1165910-001-001
+:PROPERTIES:
+:END:
+- text :: загальний закон
+** Learner notes
+*** note-s-1165910-001-001
+:PROPERTIES:
+:END:
+- UK :: Закон, що діє в усіх випадках, якщо немає спеціального.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1165910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 特別法がない場合は一般法が適用される。
+- READING :: とくべつほうがないばあいはいっぱんほうがてきようされる。
+- UK :: Якщо спеціального закону немає, застосовують загальний.
+- FOCUS :: 一般法
+
+* Sense s-1165910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5527fc033f35e8a0c270d38f7e4c56ce4e6029715cbaf7c459dd0e5a2fb694c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: allgemeines Gesetz
+** Ukrainian glosses
+
+* Sense s-1165910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9592936143821fbf67f706cfdb3f53c5449ba09b1533529b51153c1b2cfae6cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165910-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ley general
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1165910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1165910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いっぱんほう
+** Accent accent-rd-1165910-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1165910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いっぱんほう

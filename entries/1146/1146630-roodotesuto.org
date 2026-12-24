@@ -1,0 +1,96 @@
+#+TITLE: ロードテスト
+#+JMDICT_ID: 1146630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロードテスト
+#+ROMAJI: roodotesuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1146630-001
+:PROPERTIES:
+:TEXT: ロードテスト
+:NO_KANJI: false
+:END:
+** Reading rd-1146630-002
+:PROPERTIES:
+:TEXT: ロード・テスト
+:NO_KANJI: false
+:END:
+
+* Sense s-1146630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a880b55d9e17de3a6ba7f3ab81f8352729dd0d32bd1f42d3d251dff294c850f4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- road test
+** Ukrainian glosses
+*** uk-s-1146630-001-001
+:PROPERTIES:
+:END:
+- text :: дорожнє випробування
+** Learner notes
+*** note-s-1146630-001-001
+:PROPERTIES:
+:END:
+- UK :: Перевірка автомобіля на справжній дорозі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1146630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい車のロードテストが行われた。
+- READING :: あたらしいくるまのろーどてすとがおこなわれた。
+- UK :: Нову машину випробували на дорозі.
+- FOCUS :: ロードテスト
+
+* Sense s-1146630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1889d9f4280debeb7b3f9829b31e238513351a7ef7861c00a5109a25891b0d83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146630-002-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bilbedömning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1146630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1146630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロードテスト

@@ -1,0 +1,149 @@
+#+TITLE: 杏茸
+#+JMDICT_ID: 1155000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あんずたけ
+#+ROMAJI: anzutake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1155000-001
+:PROPERTIES:
+:TEXT: 杏茸
+:END:
+** Reading rd-1155000-001
+:PROPERTIES:
+:TEXT: あんずたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1155000-002
+:PROPERTIES:
+:TEXT: アンズタケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1155000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 78c64015223986eced195b6946c0d9b9c5c3926eb848c5365a5805c284434be3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- chanterelle mushroom (Cantharellus cibarius)
+** Ukrainian glosses
+*** uk-s-1155000-001-001
+:PROPERTIES:
+:END:
+- text :: лисичка (гриб)
+** Learner notes
+*** note-s-1155000-001-001
+:PROPERTIES:
+:END:
+- UK :: Жовтий їстівний гриб; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1155000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋の森で杏茸を見つけた。
+- READING :: あきのもりであんずたけをみつけた。
+- UK :: Восени в лісі я знайшов лисички.
+- FOCUS :: 杏茸
+
+* Sense s-1155000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa4d4bb19646816d708d99eb66efbadc759345606acbd3d23e97015f6bbdf8bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1155000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfifferling
+*** en-s-1155000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cantharellus cibarius
+** Ukrainian glosses
+
+* Sense s-1155000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a6dc49223d1bf76e616aacc7324796b01f56baf6d9a122892212df99e60ebcd1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1155000-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (comida) hongo (seta) chanterelle (Cantharellus cibarius)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1155000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1155000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あんずたけ
+** Accent accent-rd-1155000-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1155000-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: アンズタケ

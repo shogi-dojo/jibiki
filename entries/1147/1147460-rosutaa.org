@@ -1,0 +1,125 @@
+#+TITLE: ロスター
+#+JMDICT_ID: 1147460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロスター
+#+ROMAJI: rosutaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1147460-001
+:PROPERTIES:
+:TEXT: ロスター
+:NO_KANJI: false
+:END:
+
+* Sense s-1147460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe0a9fee330d73d0bddfa9d244fd9a644e8c2c67834ec3a53572a66e1485ad28
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- roster
+** Ukrainian glosses
+*** uk-s-1147460-001-001
+:PROPERTIES:
+:END:
+- text :: список; склад
+** Learner notes
+*** note-s-1147460-001-001
+:PROPERTIES:
+:END:
+- UK :: Перелік гравців команди чи чергувань працівників.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1147460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今シーズンのロスターに新人が三人入った。
+- READING :: こんしーずんのろすたーにしんじんがさんにんはいった。
+- UK :: До складу команди цього сезону потрапили троє новачків.
+- FOCUS :: ロスター
+
+* Sense s-1147460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e713703b2f68ec5d96fa6b48d787032bcabf5532e4d2051dba26b89b3e8f6b4a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1147460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Namensliste der Spieler
+** Ukrainian glosses
+
+* Sense s-1147460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e4c4126fdf8f79247797d88a6a7e2dc637047fa8b8385d46b10d7c5e74b54f4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1147460-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: névsor
+*** en-s-1147460-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sorrendi jegyzék
+*** en-s-1147460-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szolgálati beosztás jegyzéke
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1147460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1147460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロスター

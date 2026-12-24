@@ -1,0 +1,122 @@
+#+TITLE: ロードマップ
+#+JMDICT_ID: 1146650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロードマップ
+#+ROMAJI: roodomappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1146650-001
+:PROPERTIES:
+:TEXT: ロードマップ
+:NO_KANJI: false
+:END:
+** Reading rd-1146650-002
+:PROPERTIES:
+:TEXT: ロード・マップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1146650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 014174178a2280455fe8d6212576bf0784eb8a9fecfb88a2a4953dfac34330e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- road map
+** Ukrainian glosses
+*** uk-s-1146650-001-001
+:PROPERTIES:
+:END:
+- text :: дорожня карта; план дій
+** Learner notes
+*** note-s-1146650-001-001
+:PROPERTIES:
+:END:
+- UK :: Карта доріг, а частіше — покроковий план досягнення мети.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1146650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 政府は脱炭素のロードマップを発表した。
+- READING :: せいふはだつたんそのろーどまっぷをはっぴょうした。
+- UK :: Уряд оприлюднив дорожню карту декарбонізації.
+- FOCUS :: ロードマップ
+
+* Sense s-1146650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 664957cea5f6793549be09dbf1ab5623bd9bc1c3ed9d5c178b8d17be8ca6591d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Straßenkarte
+** Ukrainian glosses
+
+* Sense s-1146650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 707456cfaeee8018868b491137a29f0ab572ff94844dd411590f16b4bd726a51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146650-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bilkarta
+*** en-s-1146650-003-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vägkarta
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1146650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1146650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロードマップ

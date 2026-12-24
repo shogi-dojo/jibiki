@@ -1,0 +1,126 @@
+#+TITLE: 異姓
+#+JMDICT_ID: 1157850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いせい
+#+ROMAJI: isei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1157850-001
+:PROPERTIES:
+:TEXT: 異姓
+:END:
+** Reading rd-1157850-001
+:PROPERTIES:
+:TEXT: いせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1157850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 499fe4913beaca6cc078f0491b2aee26c11d937a555751b2072b965b515e80ce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Antonyms
+- 同姓
+** English glosses
+- different surname
+- different family name
+** Ukrainian glosses
+*** uk-s-1157850-001-001
+:PROPERTIES:
+:END:
+- text :: інше прізвище; інший рід
+** Learner notes
+*** note-s-1157850-001-001
+:PROPERTIES:
+:END:
+- UK :: Про людей, що належать до різних родин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1157850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二人は兄弟だが、養子に出た弟は異姓になった。
+- READING :: ふたりはきょうだいだが、ようしにでたおとうとはいせいになった。
+- UK :: Вони брати, але молодший, якого всиновили, тепер носить інше прізвище.
+- FOCUS :: 異姓
+
+* Sense s-1157850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 40c82798025984701ddc3bb62c4ca17babeff2512c4efad9225e5da4c67dfed7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anderer Nachname
+** Ukrainian glosses
+
+* Sense s-1157850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 161c587ba3dbddbf1478224cd3effebd239ff3befd3c0776524d31ccfdb74576
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157850-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nombre diferente
+*** en-s-1157850-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: apellido diferente
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1157850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1157850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いせい

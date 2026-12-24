@@ -1,0 +1,201 @@
+#+TITLE: 一桁
+#+JMDICT_ID: 1162100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとけた
+#+ROMAJI: hitoketa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1162100-001
+:PROPERTIES:
+:TEXT: 一桁
+:END:
+** Written form wf-1162100-002
+:PROPERTIES:
+:TEXT: ひと桁
+:END:
+*** Information
+- sK
+** Reading rd-1162100-001
+:PROPERTIES:
+:TEXT: ひとけた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1162100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e0f1d3dd147cb369f3f11199ad299c81c55283212a3c6558ebd4e127896b293
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- one digit
+- one column
+- the "ones" column
+** Ukrainian glosses
+*** uk-s-1162100-001-001
+:PROPERTIES:
+:END:
+- text :: однозначне число; розряд одиниць
+** Learner notes
+*** note-s-1162100-001-001
+:PROPERTIES:
+:END:
+- UK :: Число від 0 до 9.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1162100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地域の気温は冬でも一桁まで下がらない。
+- READING :: このちいきのきおんはふゆでもひとけたまでさがらない。
+- UK :: Навіть узимку температура тут не опускається до однозначних чисел.
+- FOCUS :: 一桁
+
+* Sense s-1162100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d9c4ad4714251b959b2633373c0479499cce583e2838475135042f58b141e4b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1162100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eine Stelle
+** Ukrainian glosses
+
+* Sense s-1162100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8ecdfb693720bb0ec332e649297c92e3594b172f3ba62ea1a893f1aa3a7bd7c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1162100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einstellige Zahl
+*** en-s-1162100-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1-9
+** Ukrainian glosses
+
+* Sense s-1162100-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b2ad3fc6b20a6bd12c458a27e504b676feb560e60d594434842753ec68c815d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1162100-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erstes Jahrzehnt einer Ära
+** Ukrainian glosses
+
+* Sense s-1162100-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: be61f551d3b21b4abd1f50c79f8c5097b3afb4e7e88a76d5deaea6a7926e219b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1162100-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Alter unter zehn Jahre
+** Ukrainian glosses
+
+* Sense s-1162100-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: fb71c3108a9261e7a2295117720782fb9f95630b0d26fb1b0d296f8dca556d69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1162100-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: un dígito
+*** en-s-1162100-006-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: una columna
+*** en-s-1162100-006-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: columna de "unos"
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1162100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1162100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ひとけた

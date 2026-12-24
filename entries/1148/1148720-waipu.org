@@ -1,0 +1,184 @@
+#+TITLE: ワイプ
+#+JMDICT_ID: 1148720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワイプ
+#+ROMAJI: waipu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1148720-001
+:PROPERTIES:
+:TEXT: ワイプ
+:NO_KANJI: false
+:END:
+
+* Sense s-1148720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ad8e08cf2bd5fcba52c62064cff2628aa3855de272fba104d53f0368217394ad
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- film
+- tv
+** English glosses
+- wipe (transition)
+** Ukrainian glosses
+*** uk-s-1148720-001-001
+:PROPERTIES:
+:END:
+- text :: шторка (монтажний перехід)
+** Learner notes
+*** note-s-1148720-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехід між кадрами, коли новий кадр витісняє старий.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1148720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 65a199d4a8f2baa6859ca9d7963315a7aa247b891d515d381e95dc5f565d3454
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- tv
+** English glosses
+- superimposed image in the corner of the screen (typically displaying the reactions of guests or hosts to the main content being shown)
+** Ukrainian glosses
+*** uk-s-1148720-002-001
+:PROPERTIES:
+:END:
+- text :: віконце в кутку екрана
+** Learner notes
+*** note-s-1148720-002-001
+:PROPERTIES:
+:END:
+- UK :: У японському телебаченні — маленьке зображення реакції ведучих чи гостей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1148720-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: テレビのワイプにタレントの笑顔が映っていた。
+- READING :: てれびのわいぷにたれんとのえがおがうつっていた。
+- UK :: У віконці в кутку екрана показували усміхнену зірку.
+- FOCUS :: ワイプ
+
+* Sense s-1148720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 159c648fccacceab1bc985e005c64a6f5921427055e44e2e865bf7d98d7f3aa6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wipe (cleaning cloth)
+** Ukrainian glosses
+*** uk-s-1148720-003-001
+:PROPERTIES:
+:END:
+- text :: серветка для протирання
+** Learner notes
+*** note-s-1148720-003-001
+:PROPERTIES:
+:END:
+- UK :: Одноразова волога серветка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1148720-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 05d0f1f4958d8e86ef414c978c66e0042251981b4c0197544cd46aa50853baf8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1148720-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überblendung
+*** en-s-1148720-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rollender Schnitt
+*** en-s-1148720-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blende
+*** en-s-1148720-004-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übergang
+** Ukrainian glosses
+
+* Sense s-1148720-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ec8d11dbef902ce3feaec87a2e73b6a88409e24c971a5041fa349bccc05f8b6a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1148720-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Löschung (von Daten, eines Bandes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1148720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1148720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ワイプ

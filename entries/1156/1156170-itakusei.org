@@ -1,0 +1,97 @@
+#+TITLE: 委託生
+#+JMDICT_ID: 1156170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いたくせい
+#+ROMAJI: itakusei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1156170-001
+:PROPERTIES:
+:TEXT: 委託生
+:END:
+** Reading rd-1156170-001
+:PROPERTIES:
+:TEXT: いたくせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1156170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d22737adf437284b979fc3bb2b5a21f0592ac61b88819b66bf20500988c281ef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- scholarship student sent by government office or business
+** Ukrainian glosses
+*** uk-s-1156170-001-001
+:PROPERTIES:
+:END:
+- text :: стипендіат від установи
+** Learner notes
+*** note-s-1156170-001-001
+:PROPERTIES:
+:END:
+- UK :: Студент, якого на навчання направила й оплачує державна установа чи компанія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1156170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は会社の委託生として大学院で学んでいる。
+- READING :: かれはかいしゃのいたくせいとしてだいがくいんでまなんでいる。
+- UK :: Він навчається в магістратурі коштом компанії.
+- FOCUS :: 委託生
+
+* Sense s-1156170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 493a022d2523dfd7a3696c105d309c740e8bca1bc3ef707cdcca5536cd7139c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1156170-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beca estudiantil enviada por la oficina del gobierno o negocios
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1156170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1156170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いたくせい

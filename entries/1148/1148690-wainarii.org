@@ -1,0 +1,99 @@
+#+TITLE: ワイナリー
+#+JMDICT_ID: 1148690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワイナリー
+#+ROMAJI: wainarii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1148690-001
+:PROPERTIES:
+:TEXT: ワイナリー
+:NO_KANJI: false
+:END:
+
+* Sense s-1148690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dcb53e4f36143409dd372199b8cde4e89a47ab69237960f33cd002fe6011dc86
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- winery
+** Ukrainian glosses
+*** uk-s-1148690-001-001
+:PROPERTIES:
+:END:
+- text :: виноробня
+** Learner notes
+*** note-s-1148690-001-001
+:PROPERTIES:
+:END:
+- UK :: Підприємство, де виробляють вино, часто з дегустаціями.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1148690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山梨のワイナリーでワインを試飲した。
+- READING :: やまなしのわいなりーでわいんをしいんした。
+- UK :: На виноробні в Яманаші я покуштував вино.
+- FOCUS :: ワイナリー
+
+* Sense s-1148690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 57f571021ccaa65a9ab2adf9bd86cbab84847e879a44e62aa458cafb8bfb0e60
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1148690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weinkellerei
+*** en-s-1148690-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kellerei
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1148690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1148690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ワイナリー

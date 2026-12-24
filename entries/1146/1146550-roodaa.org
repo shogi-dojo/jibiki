@@ -1,0 +1,175 @@
+#+TITLE: ローダー
+#+JMDICT_ID: 1146550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ローダー
+#+ROMAJI: roodaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1146550-001
+:PROPERTIES:
+:TEXT: ローダー
+:NO_KANJI: false
+:END:
+** Reading rd-1146550-002
+:PROPERTIES:
+:TEXT: ローダ
+:NO_KANJI: false
+:END:
+
+* Sense s-1146550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ad84070c7c94662a2b061813eda0bf80de5f4c8a4e32519a49c9a0f70350924
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- loader (machine)
+** Ukrainian glosses
+*** uk-s-1146550-001-001
+:PROPERTIES:
+:END:
+- text :: навантажувач
+** Learner notes
+*** note-s-1146550-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівельна машина з ковшем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1146550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工事現場でローダーが土を運んでいる。
+- READING :: こうじげんばでろーだーがつちをはこんでいる。
+- UK :: На будмайданчику навантажувач перевозить землю.
+- FOCUS :: ローダー
+
+* Sense s-1146550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2eaebb628685b236376289b74a5737655ffc66ba0ebd2276e98a1ff67567c691
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+*** Sense information
+- esp. ローダ
+** English glosses
+- loader (program)
+** Ukrainian glosses
+*** uk-s-1146550-002-001
+:PROPERTIES:
+:END:
+- text :: завантажувач (програма)
+** Learner notes
+*** note-s-1146550-002-001
+:PROPERTIES:
+:END:
+- UK :: Програма, що завантажує інші програми в пам'ять.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1146550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3f6d6a2d11e8246cad6be1c180b7132122778fb66047061955c1a9348734e3bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Loader
+** Ukrainian glosses
+
+* Sense s-1146550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f0e4c240423c201cd6bb28c137bb5e0316c1d4f7fc70e3c215f6ad155ab4d570
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146550-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beemelőberendezés
+*** en-s-1146550-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rakodógép
+** Ukrainian glosses
+
+* Sense s-1146550-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 30d9f648f1314335392e6c34505d8751c0f7b12a129eac8caf20775780391d7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146550-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: загрузчик
+*** en-s-1146550-005-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: погрузчик
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1146550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1146550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ローダー

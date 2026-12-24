@@ -1,0 +1,131 @@
+#+TITLE: ロージンバッグ
+#+JMDICT_ID: 1146410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロージンバッグ
+#+ROMAJI: roojinbaggu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1146410-001
+:PROPERTIES:
+:TEXT: ロージンバッグ
+:NO_KANJI: false
+:END:
+** Reading rd-1146410-002
+:PROPERTIES:
+:TEXT: ロジンバッグ
+:NO_KANJI: false
+:END:
+** Reading rd-1146410-003
+:PROPERTIES:
+:TEXT: ロージン・バッグ
+:NO_KANJI: false
+:END:
+** Reading rd-1146410-004
+:PROPERTIES:
+:TEXT: ロジン・バッグ
+:NO_KANJI: false
+:END:
+
+* Sense s-1146410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 04f70ad16a61d7b0e901cad8649fd2aaaea27bbd63fc611be53853ce78293c8b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rosin bag
+** Ukrainian glosses
+*** uk-s-1146410-001-001
+:PROPERTIES:
+:END:
+- text :: мішечок із каніфоллю
+** Learner notes
+*** note-s-1146410-001-001
+:PROPERTIES:
+:END:
+- UK :: У бейсболі — мішечок, яким пітчер підсушує руку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1146410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ピッチャーはロージンバッグを手に取った。
+- READING :: ぴっちゃーはろーじんばっぐをてにとった。
+- UK :: Пітчер узяв мішечок із каніфоллю.
+- FOCUS :: ロージンバッグ
+
+* Sense s-1146410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc8b7d0dde2608dd106f5bcf1286e67562cb9651060ee148599acb0405251be3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1146410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kolophonium-Beutel (Beutel mit Kolophonium-Pulver, um die Hände trocken zu halten)
+*** en-s-1146410-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kolophonium-Beutel (Beutel mit Kolophonium-Pulver, um die Hände trocken zu halten.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1146410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1146410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロージンバッグ
+** Accent accent-rd-1146410-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1146410-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロジンバッグ

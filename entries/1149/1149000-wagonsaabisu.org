@@ -1,0 +1,89 @@
+#+TITLE: ワゴンサービス
+#+JMDICT_ID: 1149000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワゴンサービス
+#+ROMAJI: wagonsaabisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1149000-001
+:PROPERTIES:
+:TEXT: ワゴンサービス
+:NO_KANJI: false
+:END:
+** Reading rd-1149000-002
+:PROPERTIES:
+:TEXT: ワゴン・サービス
+:NO_KANJI: false
+:END:
+
+* Sense s-1149000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f0dce39a7f8b4204622603d32a51e7a2cef67318aa3f0128bcf94f4888d4f57
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ワゴン・2
+*** Language sources
+**** Language source ls-s-1149000-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: wagon service
+** English glosses
+- trolley service
+- table-side service
+** Ukrainian glosses
+*** uk-s-1149000-001-001
+:PROPERTIES:
+:END:
+- text :: обслуговування з візка
+** Learner notes
+*** note-s-1149000-001-001
+:PROPERTIES:
+:END:
+- UK :: Продаж чи подання страв із візка, напр. у поїзді чи ресторані.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1149000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新幹線のワゴンサービスでコーヒーを買った。
+- READING :: しんかんせんのわごんさーびすでこーひーをかった。
+- UK :: Я купив каву з візка в шінкансені.
+- FOCUS :: ワゴンサービス
+
+* Pronunciation
+** Accent accent-rd-1149000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1149000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ワゴンサービス

@@ -1,0 +1,211 @@
+#+TITLE: 一日置き
+#+JMDICT_ID: 1165490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いちにちおき
+#+ROMAJI: ichinichioki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1165490-001
+:PROPERTIES:
+:TEXT: 一日置き
+:END:
+** Reading rd-1165490-001
+:PROPERTIES:
+:TEXT: いちにちおき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1165490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c389a9694e18f0740d722718a41fd081b531d427d517655d1fcc2a15b239b118
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adv
+** English glosses
+- every other day
+** Ukrainian glosses
+*** uk-s-1165490-001-001
+:PROPERTIES:
+:END:
+- text :: через день
+** Learner notes
+*** note-s-1165490-001-001
+:PROPERTIES:
+:END:
+- UK :: Кожного другого дня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1165490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 一日置きにジムに通っている。
+- READING :: いちにちおきにじむにかよっている。
+- UK :: Я ходжу в спортзал через день.
+- FOCUS :: 一日置き
+
+* Sense s-1165490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a1adeac660d1a8f0f2c2a572ff3cf143337dfc6113ecd690b72674cae0cec547
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165490-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: om de andere dag
+** Ukrainian glosses
+
+* Sense s-1165490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 22b6b35e5da6dc653e17987527c25b01e2b9a16cac5757788f9ff2ade83ff4b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165490-003-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tous les autres jours
+** Ukrainian glosses
+
+* Sense s-1165490-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 879c1f74f766579a6a1dbf0e7e12d8bb59ef472c7f4433c37898ef61115115a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165490-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jeden zweiten Tag
+*** en-s-1165490-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jeder zweite Tag
+** Ukrainian glosses
+
+* Sense s-1165490-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 1bcc796fdc30d05eb66a6d531ccd04e91e7ff1584d16679a7f1238b5f3b83c3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165490-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: másodnaponként
+*** en-s-1165490-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: minden másnap
+*** en-s-1165490-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: minden második nap
+** Ukrainian glosses
+
+* Sense s-1165490-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 9c85a73fa969ec10e4aca5160e6c069723999ffa7979a14967c32b3a4e8cb0cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1165490-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cada dos días
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1165490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1165490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 6
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いちにちおき
+** Accent accent-rd-1165490-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1165490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いちにちおき

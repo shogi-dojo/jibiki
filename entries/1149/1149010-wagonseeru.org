@@ -1,0 +1,105 @@
+#+TITLE: ワゴンセール
+#+JMDICT_ID: 1149010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワゴンセール
+#+ROMAJI: wagonseeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1149010-001
+:PROPERTIES:
+:TEXT: ワゴンセール
+:NO_KANJI: false
+:END:
+** Reading rd-1149010-002
+:PROPERTIES:
+:TEXT: ワゴン・セール
+:NO_KANJI: false
+:END:
+
+* Sense s-1149010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49ec89accca041075bdf180ab830ea01d189d8b103367cb05e4b59febb9bc5d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1149010-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: wagon sale
+** English glosses
+- bargain corner to sell off stock cheaply
+- cart sale
+** Ukrainian glosses
+*** uk-s-1149010-001-001
+:PROPERTIES:
+:END:
+- text :: розпродаж із візка
+** Learner notes
+*** note-s-1149010-001-001
+:PROPERTIES:
+:END:
+- UK :: Уцінені товари, викладені в кошику чи на візку в магазині.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1149010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ワゴンセールで安い靴下を見つけた。
+- READING :: わごんせーるでやすいくつしたをみつけた。
+- UK :: На розпродажі з візка я знайшов дешеві шкарпетки.
+- FOCUS :: ワゴンセール
+
+* Sense s-1149010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 34e9b7cfeaa74e93eb5f0aa7ee2dcf23b0aca6582603c3ead47aebf919b5e348
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verkauf vom Wagen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1149010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1149010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ワゴンセール

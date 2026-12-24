@@ -1,0 +1,131 @@
+#+TITLE: 遺草
+#+JMDICT_ID: 1159400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いそう
+#+ROMAJI: isou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1159400-001
+:PROPERTIES:
+:TEXT: 遺草
+:END:
+** Reading rd-1159400-001
+:PROPERTIES:
+:TEXT: いそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1159400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e267f6e43a2eda2ea5060ba31aa4c419ad9ddff12d5e5692e4a852d698844476
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- posthumous works
+** Ukrainian glosses
+*** uk-s-1159400-001-001
+:PROPERTIES:
+:END:
+- text :: посмертні рукописи
+** Learner notes
+*** note-s-1159400-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; твори, знайдені й видані після смерті автора.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1159400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 詩人の遺草が一冊の本にまとめられた。
+- READING :: しじんのいそうがいっさつのほんにまとめられた。
+- UK :: Посмертні рукописи поета зібрали в одну книжку.
+- FOCUS :: 遺草
+
+* Sense s-1159400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ffcc6a01200ed01b24b9f27cb707c408848427399cec624d7093d7b7a5762d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1159400-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ongepubliceerd postuum werk
+*** en-s-1159400-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: manuscript
+*** en-s-1159400-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ongepubliceerde postume geschriften
+** Ukrainian glosses
+
+* Sense s-1159400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bf3418d3e99bf0ca81d02af29002b5ec08310f102177c1d692d9c65fe240ef85
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1159400-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trabajos póstumos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1159400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1159400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いそう

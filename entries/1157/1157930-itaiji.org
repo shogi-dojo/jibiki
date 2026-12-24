@@ -1,0 +1,118 @@
+#+TITLE: 異体字
+#+JMDICT_ID: 1157930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いたいじ
+#+ROMAJI: itaiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1157930-001
+:PROPERTIES:
+:TEXT: 異体字
+:END:
+** Reading rd-1157930-001
+:PROPERTIES:
+:TEXT: いたいじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1157930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d0e28e225d78d3270bbcd27d393fcc60879885f5631ab185e52639a5b9d25c30
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- e.g. 渕 as variant of 淵
+** English glosses
+- variant character
+- variant form of a character (esp. kanji)
+** Ukrainian glosses
+*** uk-s-1157930-001-001
+:PROPERTIES:
+:END:
+- text :: варіантний ієрогліф
+** Learner notes
+*** note-s-1157930-001-001
+:PROPERTIES:
+:END:
+- UK :: Інше написання того самого ієрогліфа, напр. 髙 для 高.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1157930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名前に異体字が使われていて、パソコンで入力できない。
+- READING :: なまえにいたいじがつかわれていて、ぱそこんでにゅうりょくできない。
+- UK :: В імені використано варіантний ієрогліф, і його не вдається набрати на комп'ютері.
+- FOCUS :: 異体字
+
+* Sense s-1157930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 048d0924858ef3fc7af640ae7715cb97515ca08a9b86069bf798b46f70b4ee99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: von der Standardform eines Zeichens (Kanji od. Kana) abweichende Form
+** Ukrainian glosses
+
+* Sense s-1157930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 735e57593af9ad7225529cdcb34539621810cf50b8b1fe118057c7afa1711c7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1157930-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: variantes del kanji
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1157930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1157930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いたいじ

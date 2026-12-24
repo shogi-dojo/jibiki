@@ -1,0 +1,123 @@
+#+TITLE: ワンマンバス
+#+JMDICT_ID: 1149280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワンマンバス
+#+ROMAJI: wanmanbasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1149280-001
+:PROPERTIES:
+:TEXT: ワンマンバス
+:NO_KANJI: false
+:END:
+** Reading rd-1149280-002
+:PROPERTIES:
+:TEXT: ワンマン・バス
+:NO_KANJI: false
+:END:
+
+* Sense s-1149280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9704aeb97f87883578cd290ef7abbcfafa744a02b953efcb8c6a76f843d2f621
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bus without a conductor
+- one-man bus
+** Ukrainian glosses
+*** uk-s-1149280-001-001
+:PROPERTIES:
+:END:
+- text :: автобус без кондуктора
+** Learner notes
+*** note-s-1149280-001-001
+:PROPERTIES:
+:END:
+- UK :: Автобус, де водій сам бере плату за проїзд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1149280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田舎ではワンマンバスが一日に数本走っている。
+- READING :: いなかではわんまんばすがいちにちにすうほんはしっている。
+- UK :: У сільській місцевості курсує кілька автобусів без кондуктора на день.
+- FOCUS :: ワンマンバス
+
+* Sense s-1149280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7cd707a9d78055c655a77916586a5d07de0fea0b1eb230b4d27271b8eafc5839
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schaffnerloser Bus
+*** en-s-1149280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ein-Mann-Bus
+** Ukrainian glosses
+
+* Sense s-1149280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d1236d5ae6b798abca6480c26577702d613b75686a09622d0c2aeeb891255b08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149280-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: автобус без кондуктора
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1149280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1149280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ワンマンバス

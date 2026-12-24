@@ -1,0 +1,156 @@
+#+TITLE: 悪手
+#+JMDICT_ID: 1151850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あくしゅ
+#+ROMAJI: akushu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1151850-001
+:PROPERTIES:
+:TEXT: 悪手
+:END:
+** Reading rd-1151850-001
+:PROPERTIES:
+:TEXT: あくしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1151850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1016d35244a9e4b135278561c76688d577605262dd96c5bffc507ec2b089d142
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bad move (in chess, shogi, etc.)
+** Ukrainian glosses
+*** uk-s-1151850-001-001
+:PROPERTIES:
+:END:
+- text :: поганий хід (у шьоґі, шахах)
+** Learner notes
+*** note-s-1151850-001-001
+:PROPERTIES:
+:END:
+- UK :: Хід, що погіршує позицію; протилежне 好手.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1151850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの一手が悪手で、形勢が逆転した。
+- READING :: あのいってがあくしゅで、けいせいがぎゃくてんした。
+- UK :: Той хід виявився поганим, і перевага перейшла до суперника.
+- FOCUS :: 悪手
+
+* Sense s-1151850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4245eae4a073e70ea017b728d25f121c5cc5ea252bdfdd0b2c007390596293d2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- poor decision
+- bad move
+** Ukrainian glosses
+*** uk-s-1151850-002-001
+:PROPERTIES:
+:END:
+- text :: невдале рішення
+** Learner notes
+*** note-s-1151850-002-001
+:PROPERTIES:
+:END:
+- UK :: Переносно — помилковий крок у житті чи справах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1151850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2223d506e55363a9fa7e2f6075769a71aac3d57e6897fcd7365106e56a71386d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1151850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schlechter Zug (beim Shōgi, Schach o. Ä.)
+** Ukrainian glosses
+
+* Sense s-1151850-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fdb5b8f1e8662cd8a8cb7820db205ed50cb7381376468f75351437c57fdbfc4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1151850-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: movimiento pobre
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1151850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1151850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あくしゅ
+** Accent accent-rd-1151850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1151850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あくしゅ

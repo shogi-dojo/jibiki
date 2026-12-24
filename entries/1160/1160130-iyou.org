@@ -1,0 +1,98 @@
+#+TITLE: 医用
+#+JMDICT_ID: 1160130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いよう
+#+ROMAJI: iyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1160130-001
+:PROPERTIES:
+:TEXT: 医用
+:END:
+** Reading rd-1160130-001
+:PROPERTIES:
+:TEXT: いよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1160130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e9b9d73eb5366d324951be095cbdf10e5f7c67bf9826945c039edfb9423be7fd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- medical use
+** Ukrainian glosses
+*** uk-s-1160130-001-001
+:PROPERTIES:
+:END:
+- text :: медичне призначення
+** Learner notes
+*** note-s-1160130-001-001
+:PROPERTIES:
+:END:
+- UK :: Про те, що використовують у медицині.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1160130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この会社は医用のロボットを作っている。
+- READING :: このかいしゃはいようのろぼっとをつくっている。
+- UK :: Ця компанія виготовляє роботів медичного призначення.
+- FOCUS :: 医用
+
+* Sense s-1160130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b5deb5239fdb80170292e436e5103ab952341bb55c7d24e768a3779e1e23ebe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1160130-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: uso médico
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1160130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1160130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いよう

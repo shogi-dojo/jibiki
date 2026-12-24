@@ -1,0 +1,97 @@
+#+TITLE: 位冠
+#+JMDICT_ID: 1155430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いかん
+#+ROMAJI: ikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1155430-001
+:PROPERTIES:
+:TEXT: 位冠
+:END:
+** Reading rd-1155430-001
+:PROPERTIES:
+:TEXT: いかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1155430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2619baacab722ed21f0f928dacae096a85aca0c734d954b5c4e8f0ae59af616
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ancient headgear showing rank
+** Ukrainian glosses
+*** uk-s-1155430-001-001
+:PROPERTIES:
+:END:
+- text :: шапка-знак рангу
+** Learner notes
+*** note-s-1155430-001-001
+:PROPERTIES:
+:END:
+- UK :: Давній головний убір, колір якого показував ранг чиновника.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1155430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 聖徳太子の時代、役人は位冠の色で身分を示した。
+- READING :: しょうとくたいしのじだい、やくにんはいかんのいろでみぶんをしめした。
+- UK :: За часів Шьотоку-тайші чиновники показували свій ранг кольором шапки.
+- FOCUS :: 位冠
+
+* Sense s-1155430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 34cc17bfa81347ec67f5b16bb988914ae97cdf622b9fa826e321f4fdee2c24f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1155430-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: antigua diadema de rango
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1155430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1155430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いかん

@@ -1,0 +1,115 @@
+#+TITLE: 胃散
+#+JMDICT_ID: 1158560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いさん
+#+ROMAJI: isan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1158560-001
+:PROPERTIES:
+:TEXT: 胃散
+:END:
+** Reading rd-1158560-001
+:PROPERTIES:
+:TEXT: いさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1158560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2bbeb5a62b65024d35eb278e86cc6a3b5417c5b524c0fd240e5aba8967202666
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stomach medicine
+** Ukrainian glosses
+*** uk-s-1158560-001-001
+:PROPERTIES:
+:END:
+- text :: шлунковий порошок
+** Learner notes
+*** note-s-1158560-001-001
+:PROPERTIES:
+:END:
+- UK :: Засіб від печії й нетравлення у формі порошку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1158560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 食べ過ぎたので胃散を飲んだ。
+- READING :: たべすぎたのでいさんをのんだ。
+- UK :: Я переїв, тож випив порошок для шлунка.
+- FOCUS :: 胃散
+
+* Sense s-1158560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a27a85acc661aea03954434698781d02bff4f6bdbf2c031cec0fd394ef8cf938
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1158560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Magenpulver
+** Ukrainian glosses
+
+* Sense s-1158560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c4059158b32b9d6d4eb9961e718e5a0d3829e5d56ffc31b7fda0c038050b46a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1158560-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medicina estomacal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1158560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1158560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いさん

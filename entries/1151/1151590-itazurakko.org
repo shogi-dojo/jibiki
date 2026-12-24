@@ -1,0 +1,208 @@
+#+TITLE: いたずらっ子
+#+JMDICT_ID: 1151590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いたずらっこ
+#+ROMAJI: itazurakko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1151590-001
+:PROPERTIES:
+:TEXT: いたずらっ子
+:END:
+** Written form wf-1151590-002
+:PROPERTIES:
+:TEXT: 悪戯っ子
+:END:
+** Written form wf-1151590-003
+:PROPERTIES:
+:TEXT: 悪戯子
+:END:
+** Reading rd-1151590-001
+:PROPERTIES:
+:TEXT: いたずらっこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1151590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 42b97d190018d9438fcc64bb4e28433ee5b09ba198305735f6e07838151d34c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mischievous child
+- scamp
+- rascal
+** Ukrainian glosses
+*** uk-s-1151590-001-001
+:PROPERTIES:
+:END:
+- text :: пустун; бешкетник
+** Learner notes
+*** note-s-1151590-001-001
+:PROPERTIES:
+:END:
+- UK :: Про дитину, що любить пустувати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1151590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: うちの息子はいたずらっ子で、目が離せない。
+- READING :: うちのむすこはいたずらっこで、めがはなせない。
+- UK :: Мій син такий пустун, що з нього не можна спускати очей.
+- FOCUS :: いたずらっ子
+
+* Sense s-1151590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d6e4430b162b60d5db728ef8a29b9f503b44bace7b755638bfdb7e1a6896c2b3
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- elf
+- imp
+** Ukrainian glosses
+*** uk-s-1151590-002-001
+:PROPERTIES:
+:END:
+- text :: ельф; бісеня
+** Learner notes
+*** note-s-1151590-002-001
+:PROPERTIES:
+:END:
+- UK :: Пустотлива казкова істота.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1151590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d2f0d436143905f80cea77fdc5411ce6499d6a30665c6ebce9f7defc527fb0a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1151590-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Frechdachs
+*** en-s-1151590-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flegel
+** Ukrainian glosses
+
+* Sense s-1151590-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c96fe8fa8a8dc7569fc09e7e4fe71080fa6dd3289dc18f0733872466cf55dd7e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1151590-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: chico malicioso
+** Ukrainian glosses
+
+* Sense s-1151590-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ab432ba24f5587f9422f42d29a4538735c873fa72e8e1f1c3f6c184de5a72443
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1151590-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: duende
+*** en-s-1151590-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elfo
+*** en-s-1151590-005-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diablillo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1151590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1151590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いたずらっこ
+** Accent accent-rd-1151590-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1151590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: いたずらっこ

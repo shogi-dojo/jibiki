@@ -1,0 +1,55 @@
+#+TITLE: ロックファイル
+#+JMDICT_ID: 1147660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロックファイル
+#+ROMAJI: rokkufairu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1147660-001
+:PROPERTIES:
+:TEXT: ロックファイル
+:NO_KANJI: false
+:END:
+
+* Sense s-1147660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 343b98b7daa9c018e1f989baf6521db84e55adcfe21c93bbee63b819f6b78433
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lock-file
+** Ukrainian glosses
+*** uk-s-1147660-001-001
+:PROPERTIES:
+:END:
+- text :: файл блокування
+** Learner notes
+*** note-s-1147660-001-001
+:PROPERTIES:
+:END:
+- UK :: Службовий файл, що не дає двом програмам одночасно змінювати дані.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1147660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ロックファイルが残っていて、アプリが起動しない。
+- READING :: ろっくふぁいるがのこっていて、あぷりがきどうしない。
+- UK :: Залишився файл блокування, тож застосунок не запускається.
+- FOCUS :: ロックファイル
+

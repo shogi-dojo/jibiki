@@ -1,0 +1,256 @@
+#+TITLE: 亜砒酸
+#+JMDICT_ID: 1149980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あひさん
+#+ROMAJI: ahisan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1149980-001
+:PROPERTIES:
+:TEXT: 亜砒酸
+:END:
+** Written form wf-1149980-002
+:PROPERTIES:
+:TEXT: 亜ヒ酸
+:END:
+** Reading rd-1149980-001
+:PROPERTIES:
+:TEXT: あひさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 亜砒酸
+** Reading rd-1149980-002
+:PROPERTIES:
+:TEXT: あヒさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 亜ヒ酸
+
+* Sense s-1149980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: feedb8d4a5967f391f34270dd1947ea02d6b96d85f1e27bac3e1ecc6b8442a8e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- arsenious acid
+- arsenous acid (H3AsO3)
+** Ukrainian glosses
+*** uk-s-1149980-001-001
+:PROPERTIES:
+:END:
+- text :: миш'яковиста кислота
+** Learner notes
+*** note-s-1149980-001-001
+:PROPERTIES:
+:END:
+- UK :: Кислота H₃AsO₃.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1149980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ab15cb7c037c4d03d2209ee09e9da8208fb0d1e55ad3dde71f2684afe6986ed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+** English glosses
+- arsenic trioxide
+- white arsenic (As2O3)
+** Ukrainian glosses
+*** uk-s-1149980-002-001
+:PROPERTIES:
+:END:
+- text :: білий миш'як; оксид миш'яку
+** Learner notes
+*** note-s-1149980-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне; дуже отруйна речовина As₂O₃; також пишуть 亜ヒ酸.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1149980-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の推理小説では亜砒酸がよく毒として使われていた。
+- READING :: むかしのすいりしょうせつではあひさんがよくどくとしてつかわれていた。
+- UK :: У старих детективах білий миш'як часто фігурував як отрута.
+- FOCUS :: 亜砒酸
+
+* Sense s-1149980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c19afedd990d6b7ed44d55075a2c71c2b66af6ea7d3ee1cb92273aed30d21bfa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149980-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} arsenigzuur
+*** en-s-1149980-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: H3AsO3
+** Ukrainian glosses
+
+* Sense s-1149980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 621dba1d37b353378cf0c605452b7e529c5c90b59ee95f3f6763bd17a181dc08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149980-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} arsenicumtrioxide
+*** en-s-1149980-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arseentrioxide
+** Ukrainian glosses
+
+* Sense s-1149980-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 231506446685ab2836e94500bc27da81b385794e42f6f9d284a35c4c53569c37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149980-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arsensäure (H₃AsO₃)
+** Ukrainian glosses
+
+* Sense s-1149980-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 6e6912512ce195131e30ce84c70ac752e75d117f668ccf7ee7a1cfa245a1770e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1149980-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: acido arsenioso (ácido)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1149980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1149980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あひさん
+** Accent accent-rd-1149980-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1149980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あひさん
+** Accent accent-rd-1149980-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1149980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あヒさん
+** Accent accent-rd-1149980-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1149980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: あヒさん

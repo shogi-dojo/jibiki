@@ -1,0 +1,98 @@
+#+TITLE: ロイヤルボックス
+#+JMDICT_ID: 1147070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロイヤルボックス
+#+ROMAJI: roiyarubokkusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-23
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1147070-001
+:PROPERTIES:
+:TEXT: ロイヤルボックス
+:NO_KANJI: false
+:END:
+** Reading rd-1147070-002
+:PROPERTIES:
+:TEXT: ロイヤル・ボックス
+:NO_KANJI: false
+:END:
+
+* Sense s-1147070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 52453b787f96c04157cbb09483733f0a6466a81c2b6e48b69903b1d1fc5a209a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- box seating
+- VIP enclosure
+- royal box
+** Ukrainian glosses
+*** uk-s-1147070-001-001
+:PROPERTIES:
+:END:
+- text :: королівська ложа; VIP-ложа
+** Learner notes
+*** note-s-1147070-001-001
+:PROPERTIES:
+:END:
+- UK :: Почесні місця на стадіоні чи в театрі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1147070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 皇族はロイヤルボックスから試合を観戦した。
+- READING :: こうぞくはろいやるぼっくすからしあいをかんせんした。
+- UK :: Члени імператорської родини дивилися матч із почесної ложі.
+- FOCUS :: ロイヤルボックス
+
+* Sense s-1147070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c4ef4166f90518d6f66139f52fc340d2c4551cbb2e7ebe78dab891a62be12854
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1147070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Königsloge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1147070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1147070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-23
+:END:
+- reading :: ロイヤルボックス
