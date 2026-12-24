@@ -1,0 +1,94 @@
+#+TITLE: 構文木
+#+JMDICT_ID: 1279850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうぶんぎ
+#+ROMAJI: koubungi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1279850-001
+:PROPERTIES:
+:TEXT: 構文木
+:END:
+** Reading rd-1279850-001
+:PROPERTIES:
+:TEXT: こうぶんぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1279850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 839a83f5b43a23c30251b2e64d40490d2fc289571669e3c9f7223e72a416fece
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- syntax tree
+** Ukrainian glosses
+*** uk-s-1279850-001-001
+:PROPERTIES:
+:END:
+- text :: синтаксичне дерево
+** Learner notes
+*** note-s-1279850-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін мовознавства й інформатики: схема, що показує будову речення чи коду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1279850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 文を構文木にすると、意味がよく分かる。
+- READING :: ぶんをこうぶんぎにすると、いみがよくわかる。
+- UK :: Якщо подати речення у вигляді синтаксичного дерева, зміст стає зрозумілішим.
+- FOCUS :: 構文木
+
+* Sense s-1279850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4aaa1551483090d9c5afbad9ace8ccf9ca0fe2fd309fd45b1806b93ea820063
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1279850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Syntaxbaum
+*** en-s-1279850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ableitungsbaum
+*** en-s-1279850-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Parsebaum
+** Ukrainian glosses
