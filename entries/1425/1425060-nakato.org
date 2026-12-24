@@ -1,0 +1,97 @@
+#+TITLE: 中砥
+#+JMDICT_ID: 1425060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なかと
+#+ROMAJI: nakato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1425060-001
+:PROPERTIES:
+:TEXT: 中砥
+:END:
+** Reading rd-1425060-001
+:PROPERTIES:
+:TEXT: なかと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1425060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9bf3c49f55aefbb77549ffc6b90c0e3825484b3316bfb169362f9d97398d36e2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- medium-grade millstone
+** Ukrainian glosses
+*** uk-s-1425060-001-001
+:PROPERTIES:
+:END:
+- text :: точильний камінь середньої зернистості
+** Learner notes
+*** note-s-1425060-001-001
+:PROPERTIES:
+:END:
+- UK :: Ним гострять після грубого 荒砥 і перед завершальним 仕上げ砥; для кухонного ножа часто досить його одного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1425060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 包丁を中砥で研いだ。
+- READING :: ほうちょうをなかとでといだ。
+- UK :: Я нагострив кухонний ніж на камені середньої зернистості.
+- FOCUS :: 中砥
+
+* Sense s-1425060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7fd1fcfc105c41554f69e477198535c1b63229de2c1012f0159db790f188b9e7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1425060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mittelgrober Schleifstein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1425060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1425060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なかと

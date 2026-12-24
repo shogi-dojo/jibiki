@@ -1,0 +1,107 @@
+#+TITLE: 代返
+#+JMDICT_ID: 1412290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいへん
+#+ROMAJI: daihen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1412290-001
+:PROPERTIES:
+:TEXT: 代返
+:END:
+** Reading rd-1412290-001
+:PROPERTIES:
+:TEXT: だいへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1412290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b61d48dbbc8f999cac99368f3bec4ccab781949c3c32d5c437b06dbf17dc7a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- answer a roll call for another
+** Ukrainian glosses
+*** uk-s-1412290-001-001
+:PROPERTIES:
+:END:
+- text :: відгук на переклику замість іншого
+** Learner notes
+*** note-s-1412290-001-001
+:PROPERTIES:
+:END:
+- UK :: Студентське слово: друг озивається за того, хто прогулює лекцію.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1412290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 友達に代返を頼んだが、先生にばれた。
+- READING :: ともだちにだいへんをたのんだが、せんせいにばれた。
+- UK :: Я попросив друга відгукнутися за мене на переклику, але викладач це помітив.
+- FOCUS :: 代返
+
+* Sense s-1412290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 49d526650ccf861c650e67a1bd00fdef0714a388e0141f680e292329ca000f64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1412290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beim Aufrufen aller Namen für jmdn. antworten, der nicht da ist
+*** en-s-1412290-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antwort für jmdn., der nicht da ist, beim Aufrufen aller Namen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1412290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1412290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: だいへん

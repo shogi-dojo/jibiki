@@ -1,0 +1,115 @@
+#+TITLE: 測量機械
+#+JMDICT_ID: 1404600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そくりょうきかい
+#+ROMAJI: sokuryoukikai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1404600-001
+:PROPERTIES:
+:TEXT: 測量機械
+:END:
+** Reading rd-1404600-001
+:PROPERTIES:
+:TEXT: そくりょうきかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1404600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8fb11d055c2c8ef3c5cb03dd4cdffbf0c2f77f0db66e2ed64bb1975368b0c169
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- surveying instrument
+- surveyor's level
+** Ukrainian glosses
+*** uk-s-1404600-001-001
+:PROPERTIES:
+:END:
+- text :: геодезичний прилад
+** Learner notes
+*** note-s-1404600-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальна назва для нівелірів, теодолітів тощо; ними користуються на будівництві та під час знімання місцевості.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1404600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 道路の横に測量機械が置いてある。
+- READING :: どうろのよこにそくりょうきかいがおいてある。
+- UK :: Біля дороги стоїть геодезичний прилад.
+- FOCUS :: 測量機械
+
+* Sense s-1404600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: da713f2603eb8de9b401eb33b014c5335b0e3c0c4771622d72e22226a4137d87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vermessungsinstrument
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1404600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1404600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そくりょうきかい
+** Accent accent-rd-1404600-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1404600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そくりょうきかい

@@ -1,0 +1,98 @@
+#+TITLE: 相補性
+#+JMDICT_ID: 1401330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうほせい
+#+ROMAJI: souhosei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1401330-001
+:PROPERTIES:
+:TEXT: 相補性
+:END:
+** Reading rd-1401330-001
+:PROPERTIES:
+:TEXT: そうほせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1401330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: acc65307a3c9ce3049ebb8a3e5ebc607cdf077698ace82bcfa8c3b7d557e2650
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- complementarity
+- complementation
+** Ukrainian glosses
+*** uk-s-1401330-001-001
+:PROPERTIES:
+:END:
+- text :: взаємодоповнюваність; комплементарність
+** Learner notes
+*** note-s-1401330-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; трапляється у фізиці, біології та міркуваннях про стосунки, де сторони заповнюють прогалини одна одної.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1401330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二人の能力には相補性がある。
+- READING :: ふたりののうりょくにはそうほせいがある。
+- UK :: Здібності цих двох взаємно доповнюються.
+- FOCUS :: 相補性
+
+* Sense s-1401330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2af560072d60d1a5a382c6e4a9125259145576017d5ebc45aa8e0d4dd37e9da8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1401330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Komplementarität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1401330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1401330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そうほせい

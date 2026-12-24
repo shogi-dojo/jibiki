@@ -1,0 +1,196 @@
+#+TITLE: 中点
+#+JMDICT_ID: 1425010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうてん
+#+ROMAJI: chuuten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1425010-001
+:PROPERTIES:
+:TEXT: 中点
+:END:
+** Written form wf-1425010-002
+:PROPERTIES:
+:TEXT: 中テン
+:END:
+** Reading rd-1425010-001
+:PROPERTIES:
+:TEXT: ちゅうてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 中点
+** Reading rd-1425010-002
+:PROPERTIES:
+:TEXT: なかてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 中点
+** Reading rd-1425010-003
+:PROPERTIES:
+:TEXT: ちゅうテン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 中テン
+** Reading rd-1425010-004
+:PROPERTIES:
+:TEXT: なかテン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 中テン
+
+* Sense s-1425010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f5de9225b3f2160f2f434c5c693681ceffdcbf57a65007c1f7f6973417bcaa76
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- ちゅうてん
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- middle point
+- median point
+** Ukrainian glosses
+*** uk-s-1425010-001-001
+:PROPERTIES:
+:END:
+- text :: середина відрізка; серединна точка
+** Learner notes
+*** note-s-1425010-001-001
+:PROPERTIES:
+:END:
+- UK :: Геометричний термін: точка на однаковій відстані від обох кінців.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1425010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 線分ABの中点をMとする。
+- READING :: せんぶんABのちゅうてんをMとする。
+- UK :: Позначимо середину відрізка AB літерою M.
+- FOCUS :: 中点
+
+* Sense s-1425010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c71057603196093cc8c085da971e0de3c9373d7485f5eb3005605b976ec0a530
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- middle dot (typographical symbol used between parallel terms, names in katakana, etc.)
+- full-stop mark at mid-character height
+- interpoint (interword separation)
+** Ukrainian glosses
+*** uk-s-1425010-002-001
+:PROPERTIES:
+:END:
+- text :: крапка посередині рядка (・)
+** Learner notes
+*** note-s-1425010-002-001
+:PROPERTIES:
+:END:
+- UK :: Типографський знак; у цьому значенні частіше кажуть 中黒 або なかてん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1425010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 188e85a5f614d5fba55417f38114a16b410f8f249a42c39f7d43ce16a609404c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1425010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zentrierter Punkt (für Aufzählungen, Markierungen etc.)
+*** en-s-1425010-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mittelpunkt
+** Ukrainian glosses
+
+* Sense s-1425010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b99bf9a18ba4236b24ef0df4cd95f9cb9bd8a118bae3c748d2e6b07ca5e7c6b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1425010-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: közbülső pont
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1425010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1425010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちゅうてん
+** Accent accent-rd-1425010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1425010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なかてん

@@ -1,0 +1,133 @@
+#+TITLE: 即値
+#+JMDICT_ID: 1404260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そくち
+#+ROMAJI: sokuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1404260-001
+:PROPERTIES:
+:TEXT: 即値
+:END:
+** Reading rd-1404260-001
+:PROPERTIES:
+:TEXT: そくち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1404260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cf392c14877ca952b467db170e2f5efb196349911ffefe43919d75d55856da47
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- immediate
+** Ukrainian glosses
+*** uk-s-1404260-001-001
+:PROPERTIES:
+:END:
+- text :: безпосереднє значення; безпосередній операнд
+** Learner notes
+*** note-s-1404260-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування: число, записане просто в машинній команді, а не взяте з пам'яті чи регістра.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1404260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この命令には即値を書くことができる。
+- READING :: このめいれいにはそくちをかくことができる。
+- UK :: У цій команді можна вказати безпосереднє значення.
+- FOCUS :: 即値
+
+* Sense s-1404260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5e7f06bfed045c3cca9d80582924d94483115e911b50502e6409aff498c36255
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Literal
+** Ukrainian glosses
+
+* Sense s-1404260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b3bd70374e319f3ef205c319f67dbb3e20733b46fe006c5062afe55e07344706
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404260-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: közvetlen
+** Ukrainian glosses
+
+* Sense s-1404260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f8fc4068aa8923bd869d558f05e49baa9e074c3dcfe1b6304b93d09944d20e09
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1404260-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: direkt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1404260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1404260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そくち

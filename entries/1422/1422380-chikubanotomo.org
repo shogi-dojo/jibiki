@@ -1,0 +1,126 @@
+#+TITLE: 竹馬の友
+#+JMDICT_ID: 1422380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちくばのとも
+#+ROMAJI: chikubanotomo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1422380-001
+:PROPERTIES:
+:TEXT: 竹馬の友
+:END:
+** Reading rd-1422380-001
+:PROPERTIES:
+:TEXT: ちくばのとも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1422380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a03eacad439fb012253e72eaf24fbb7715034566b2672a2d4e74d7818dcadc47
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- id
+** English glosses
+- childhood friend
+- old playmate
+** Ukrainian glosses
+*** uk-s-1422380-001-001
+:PROPERTIES:
+:END:
+- text :: друг дитинства
+** Learner notes
+*** note-s-1422380-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжний вислів китайського походження: друг, з яким колись разом їздили на бамбукових кониках. У розмові частіше 幼なじみ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1422380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼とは竹馬の友で、もう五十年の付き合いだ。
+- READING :: かれとはちくばのともで、もうごじゅうねんのつきあいだ。
+- UK :: Ми з ним друзі дитинства, знаємося вже п'ятдесят років.
+- FOCUS :: 竹馬の友
+
+* Sense s-1422380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 990d43038f7cdff72cde99b03804268dd3663931e78f595779deb3d50b58c9f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1422380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sandkastenfreunde
+*** en-s-1422380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jugendfreund
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1422380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1422380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちくばのとも
+** Accent accent-rd-1422380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1422380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちくばのとも

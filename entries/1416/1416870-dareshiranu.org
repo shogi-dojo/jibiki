@@ -1,0 +1,98 @@
+#+TITLE: 誰知らぬ
+#+JMDICT_ID: 1416870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だれしらぬ
+#+ROMAJI: dareshiranu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1416870-001
+:PROPERTIES:
+:TEXT: 誰知らぬ
+:END:
+** Reading rd-1416870-001
+:PROPERTIES:
+:TEXT: だれしらぬ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1416870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bdcb5ec169b58eb23c0143090e32cba8c3b1ccf59dd6801bea4fb3a97b6b0991
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- adv
+** English glosses
+- nobody knows
+** Ukrainian glosses
+*** uk-s-1416870-001-001
+:PROPERTIES:
+:END:
+- text :: нікому не відомий; так, що ніхто не знає
+** Learner notes
+*** note-s-1416870-001-001
+:PROPERTIES:
+:END:
+- UK :: Літературний зворот із давнім запереченням ぬ; у розмові кажуть 誰も知らない.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1416870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 誰知らぬ山奥に、小さな寺があった。
+- READING :: だれしらぬやまおくに、ちいさなてらがあった。
+- UK :: У нікому не відомій гірській глушині стояв маленький храм.
+- FOCUS :: 誰知らぬ
+
+* Sense s-1416870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c8bdddf093b14605790df2414d6e8276bdddd86a4164a7be674ea3025ea40b0b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1416870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niemanden kennen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1416870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1416870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: だれしらぬ

@@ -1,0 +1,99 @@
+#+TITLE: 尊書
+#+JMDICT_ID: 1406470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そんしょ
+#+ROMAJI: sonsho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1406470-001
+:PROPERTIES:
+:TEXT: 尊書
+:END:
+** Reading rd-1406470-001
+:PROPERTIES:
+:TEXT: そんしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1406470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aed3669023d869fac52971f1bffca3a3c7f831ddf11bec1a7e9ea48a178bb05f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+** English glosses
+- someone's letter
+** Ukrainian glosses
+*** uk-s-1406470-001-001
+:PROPERTIES:
+:END:
+- text :: ваш лист
+** Learner notes
+*** note-s-1406470-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріла епістолярна ввічливість; сьогодні пишуть お手紙 або 貴簡.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1406470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 尊書を拝見いたしました。
+- READING :: そんしょをはいけんいたしました。
+- UK :: Я прочитав вашого листа.
+- FOCUS :: 尊書
+
+* Sense s-1406470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 24a62e75de4dca4b89934ee8cb6960f4c3aee1e0d5bb8c92943909126b2bb458
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1406470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ihr werter Brief (Bez. für den Brief, den einem jmd. anderes geschrieben hat)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1406470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1406470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そんしょ

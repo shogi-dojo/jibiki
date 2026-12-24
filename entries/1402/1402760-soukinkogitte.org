@@ -1,0 +1,108 @@
+#+TITLE: 送金小切手
+#+JMDICT_ID: 1402760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうきんこぎって
+#+ROMAJI: soukinkogitte
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1402760-001
+:PROPERTIES:
+:TEXT: 送金小切手
+:END:
+** Reading rd-1402760-001
+:PROPERTIES:
+:TEXT: そうきんこぎって
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1402760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3bcf871c522f62978b5aba355a107fd5d5a1336fe37e69083451dff6c0fc7f2f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cashier's cheque
+- cashier's check
+- demand draft
+- remittance check
+** Ukrainian glosses
+*** uk-s-1402760-001-001
+:PROPERTIES:
+:END:
+- text :: банківський чек для переказу коштів
+** Learner notes
+*** note-s-1402760-001-001
+:PROPERTIES:
+:END:
+- UK :: Банківський термін; чек виписує банк, а одержувач отримує за ним гроші в іншому банку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1402760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 銀行で送金小切手を作ってもらった。
+- READING :: ぎんこうでそうきんこぎってをつくってもらった。
+- UK :: У банку мені виписали чек для переказу.
+- FOCUS :: 送金小切手
+
+* Sense s-1402760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 33984c7a7a01ad9f475c3833643720a8ee04948792d8ae9fe1cc4591a53bac6d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1402760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überweisung
+*** en-s-1402760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überweisungsauftrag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1402760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1402760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そうきんこぎって

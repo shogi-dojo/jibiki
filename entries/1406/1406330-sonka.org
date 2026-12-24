@@ -1,0 +1,79 @@
+#+TITLE: 尊下
+#+JMDICT_ID: 1406330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そんか
+#+ROMAJI: sonka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1406330-001
+:PROPERTIES:
+:TEXT: 尊下
+:END:
+** Reading rd-1406330-001
+:PROPERTIES:
+:TEXT: そんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1406330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 74521a5855ba626d64550512c191f17474de43c65a0bbc5be999f4809e4e7589
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Obediently yours
+** Ukrainian glosses
+*** uk-s-1406330-001-001
+:PROPERTIES:
+:END:
+- text :: з пошаною до вас (приписка в листі)
+** Learner notes
+*** note-s-1406330-001-001
+:PROPERTIES:
+:END:
+- UK :: Старовинна епістолярна формула: її ставили збоку після імені адресата. Тепер пишуть 様, зрідка з 机下.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1406330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の手紙では、宛名の横に尊下と書くことがあった。
+- READING :: むかしのてがみでは、あてなのよこにそんかとかくことがあった。
+- UK :: У давніх листах поряд з ім'ям адресата іноді писали «сонка» на знак пошани.
+- FOCUS :: 尊下
+
+* Pronunciation
+** Accent accent-rd-1406330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1406330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: そんか

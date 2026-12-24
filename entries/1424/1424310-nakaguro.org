@@ -1,0 +1,110 @@
+#+TITLE: 中黒
+#+JMDICT_ID: 1424310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なかぐろ
+#+ROMAJI: nakaguro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1424310-001
+:PROPERTIES:
+:TEXT: 中黒
+:END:
+** Reading rd-1424310-001
+:PROPERTIES:
+:TEXT: なかぐろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1424310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca710427078ffa3efd13c1ede70f7ee17bbf897715855d3d7794f9b01bbb366f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- ・
+** English glosses
+- middle dot
+- centred period
+- full-stop mark at mid-character height
+- interpoint
+*** en-s-1424310-001-005
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: symbol used for interword separation, between parallel terms, names in katakana, etc.
+** Ukrainian glosses
+*** uk-s-1424310-001-001
+:PROPERTIES:
+:END:
+- text :: крапка посередині рядка (・)
+** Learner notes
+*** note-s-1424310-001-001
+:PROPERTIES:
+:END:
+- UK :: Розділяє однорідні слова й частини іноземних імен катаканою; інша назва — 中点.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1424310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 外国人の名前は中黒で区切ることが多い。
+- READING :: がいこくじんのなまえはなかぐろでくぎることがおおい。
+- UK :: Частини іноземних імен часто розділяють крапкою посередині рядка.
+- FOCUS :: 中黒
+
+* Sense s-1424310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c4f44d922653f363413f9a30d2d613f7af80810e981823faa1bbb5c80e437145
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1424310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zentrierter Punkt (für Aufzählungen, Markierungen etc.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1424310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1424310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なかぐろ

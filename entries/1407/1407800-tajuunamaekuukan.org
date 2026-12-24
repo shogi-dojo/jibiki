@@ -1,0 +1,61 @@
+#+TITLE: 多重名前空間
+#+JMDICT_ID: 1407800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たじゅうなまえくうかん
+#+ROMAJI: tajuunamaekuukan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1407800-001
+:PROPERTIES:
+:TEXT: 多重名前空間
+:END:
+** Reading rd-1407800-001
+:PROPERTIES:
+:TEXT: たじゅうなまえくうかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1407800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2af8a0b421f67bc8db28183e00392df9cbf8258c3493ee36325062d200269c32
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- multiple namespace
+** Ukrainian glosses
+*** uk-s-1407800-001-001
+:PROPERTIES:
+:END:
+- text :: множинні простори імен
+** Learner notes
+*** note-s-1407800-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування: однакові імена можуть співіснувати, якщо належать до різних просторів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1407800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このシステムは多重名前空間を使っている。
+- READING :: このしすてむはたじゅうなまえくうかんをつかっている。
+- UK :: Ця система використовує множинні простори імен.
+- FOCUS :: 多重名前空間
+

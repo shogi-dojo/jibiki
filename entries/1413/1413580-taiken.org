@@ -1,0 +1,141 @@
+#+TITLE: 大圏
+#+JMDICT_ID: 1413580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいけん
+#+ROMAJI: taiken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1413580-001
+:PROPERTIES:
+:TEXT: 大圏
+:END:
+** Reading rd-1413580-001
+:PROPERTIES:
+:TEXT: たいけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1413580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 386fa5408c3182a736f489e85ff9e1f553f41c40e4e5b36f1bc594a876e85c72
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- great circle
+** Ukrainian glosses
+*** uk-s-1413580-001-001
+:PROPERTIES:
+:END:
+- text :: велике коло
+** Learner notes
+*** note-s-1413580-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін геометрії й навігації: переріз кулі площиною через її центр. У математиці частіше 大円.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1413580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 赤道は地球の大圏の一つだ。
+- READING :: せきどうはちきゅうのたいけんのひとつだ。
+- UK :: Екватор — одне з великих кіл Землі.
+- FOCUS :: 大圏
+
+* Sense s-1413580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 62a2108104d11eb3b8f1a352f25b71bc5467ec7e98f5b13c86670d594287b128
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1413580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: großer Kreis
+*** en-s-1413580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: großer Ring
+** Ukrainian glosses
+
+* Sense s-1413580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 11768cb3a02035680b085bb715bcd4167a60063f8187e1345efe1b143b2439c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1413580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Großkreis (Schnitt einer Kugel durch den Mittelpunkt)
+** Ukrainian glosses
+
+* Sense s-1413580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8e5e85e813d308da554e2cf5bf111114d800e78aba5b3ec0550b68ebf7c7344b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1413580-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: storcirkel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1413580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1413580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たいけん

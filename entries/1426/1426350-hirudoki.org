@@ -1,0 +1,149 @@
+#+TITLE: 昼時
+#+JMDICT_ID: 1426350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひるどき
+#+ROMAJI: hirudoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1426350-001
+:PROPERTIES:
+:TEXT: 昼時
+:END:
+** Written form wf-1426350-002
+:PROPERTIES:
+:TEXT: 昼どき
+:END:
+*** Information
+- sK
+** Reading rd-1426350-001
+:PROPERTIES:
+:TEXT: ひるどき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1426350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c723fa0e9596acda72ed6fc573077574c07a2db6a024d67083d585710929c24d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adv
+** English glosses
+- noon
+- lunch time
+** Ukrainian glosses
+*** uk-s-1426350-001-001
+:PROPERTIES:
+:END:
+- text :: обідня пора; час обіду
+** Learner notes
+*** note-s-1426350-001-001
+:PROPERTIES:
+:END:
+- UK :: На відміну від 昼頃, натякає на їжу: саме тоді в закладах людно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1426350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昼時の食堂はいつも混んでいる。
+- READING :: ひるどきのしょくどうはいつもこんでいる。
+- UK :: В обідню пору в їдальні завжди людно.
+- FOCUS :: 昼時
+
+* Sense s-1426350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 860d8430db7fed4b44a2acaae80c0fcfa6afd098779ba943f53b1887dd0a3f6f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1426350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mittagszeit
+*** en-s-1426350-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mittag
+** Ukrainian glosses
+
+* Sense s-1426350-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8c95465b5ce32bb8c2690382f32654117637584ab0361f4a5b305dcd3be2936a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1426350-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeit für das Mittagessen
+** Ukrainian glosses
+
+* Sense s-1426350-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 786e74647452a2a589b6e381854496a03db1da328a61f92bbfc153a03ffabfca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1426350-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dél
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1426350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1426350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひるどき

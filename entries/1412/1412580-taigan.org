@@ -1,0 +1,103 @@
+#+TITLE: 台顔
+#+JMDICT_ID: 1412580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいがん
+#+ROMAJI: taigan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1412580-001
+:PROPERTIES:
+:TEXT: 台顔
+:END:
+** Reading rd-1412580-001
+:PROPERTIES:
+:TEXT: たいがん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1412580-002
+:PROPERTIES:
+:TEXT: だいがん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1412580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 240c59d4133994fb7f27c111b751bbfaa062dd9036b18bbfef9d447e836e24d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- your face
+** Ukrainian glosses
+*** uk-s-1412580-001-001
+:PROPERTIES:
+:END:
+- text :: ваше обличчя; ваша особа
+** Learner notes
+*** note-s-1412580-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле шанобливе слово епістолярного стилю; йшлося про особисту зустріч з адресатом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1412580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 久しぶりに台顔を拝し、うれしく存じます。
+- READING :: ひさしぶりにたいがんをはいし、うれしくぞんじます。
+- UK :: Радий після довгої перерви бачити вас особисто.
+- FOCUS :: 台顔
+
+* Pronunciation
+** Accent accent-rd-1412580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1412580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たいがん
+** Accent accent-rd-1412580-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1412580-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: だいがん

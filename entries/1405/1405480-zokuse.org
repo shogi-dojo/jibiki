@@ -1,0 +1,184 @@
+#+TITLE: 俗世
+#+JMDICT_ID: 1405480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぞくせ
+#+ROMAJI: zokuse
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1405480-001
+:PROPERTIES:
+:TEXT: 俗世
+:END:
+** Reading rd-1405480-001
+:PROPERTIES:
+:TEXT: ぞくせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1405480-002
+:PROPERTIES:
+:TEXT: ぞくせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1405480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f4ac7bbc9ec0df29d6d5f099a7c904d09417d171132f2da22058ff10333ccfa3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- this world
+- everyday world
+- earthly existence
+- mundane life
+** Ukrainian glosses
+*** uk-s-1405480-001-001
+:PROPERTIES:
+:END:
+- text :: мирське життя; земний світ
+** Learner notes
+*** note-s-1405480-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово з буддійським забарвленням; типово 俗世を離れる, 俗世を捨てる — про чернецтво чи самотність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1405480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は俗世を離れて山の寺に入った。
+- READING :: かれはぞくせをはなれてやまのてらにはいった。
+- UK :: Він покинув мирське життя й пішов до гірського храму.
+- FOCUS :: 俗世
+
+* Sense s-1405480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3711e5266baf73a9d47cd3c0858ae139bd91c8c74d7af9246f4130f62905bea1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1405480-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: deze wereld
+*** en-s-1405480-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het aardse bestaan
+*** en-s-1405480-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het ondermaanse leven
+** Ukrainian glosses
+
+* Sense s-1405480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9ae4f7a18aa0ec815f6c2a64a8ada3e6caa55611913610e7ba54011fc7aa0007
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1405480-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diese Welt
+*** en-s-1405480-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: die irdische Welt
+** Ukrainian glosses
+
+* Sense s-1405480-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 53d6bd63f5a5d3c7706dcfa57aa0abc505383b9cf9cdc0714036baba36fec0fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1405480-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: [этот] свет (мир), земное существование; бренный (суетный) мир
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1405480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1405480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぞくせ
+** Accent accent-rd-1405480-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1405480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぞくせい

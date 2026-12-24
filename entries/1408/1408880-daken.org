@@ -1,0 +1,163 @@
+#+TITLE: 打鍵
+#+JMDICT_ID: 1408880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だけん
+#+ROMAJI: daken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1408880-001
+:PROPERTIES:
+:TEXT: 打鍵
+:END:
+** Written form wf-1408880-002
+:PROPERTIES:
+:TEXT: 打けん
+:END:
+** Reading rd-1408880-001
+:PROPERTIES:
+:TEXT: だけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1408880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3696cd93c196030b5ae67501c4147179942b5aa204765a19ef2ff8134489cfed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- keystroke
+- typing
+** Ukrainian glosses
+*** uk-s-1408880-001-001
+:PROPERTIES:
+:END:
+- text :: натискання клавіші; набирання на клавіатурі
+** Learner notes
+*** note-s-1408880-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне слово про клавіатуру комп'ютера чи фортепіано; 打鍵音 — звук клавіш.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1408880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このキーボードは打鍵の音が静かだ。
+- READING :: このきーぼーどはだけんのおとがしずかだ。
+- UK :: У цієї клавіатури тихий звук натискання клавіш.
+- FOCUS :: 打鍵
+
+* Sense s-1408880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ac34814cc62caef0f8d95232c5cf3d2f7d3460235ac71af057875755d9bea3a6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Fields
+- comp
+** English glosses
+- execution of test cases
+** Ukrainian glosses
+*** uk-s-1408880-002-001
+:PROPERTIES:
+:END:
+- text :: виконання тестових сценаріїв
+** Learner notes
+*** note-s-1408880-002-001
+:PROPERTIES:
+:END:
+- UK :: Професійний жаргон японських програмістів: тестувальник вручну проходить усі кроки перевірки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1408880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 012c43f69a8954b041e7c614d275e4d2dd0e0afb959d645bc022cb0030293ce1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1408880-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anschlag
+*** en-s-1408880-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spielen der Tastatur eines Musikinstrumentes
+** Ukrainian glosses
+
+* Sense s-1408880-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d70e335faee07d952ffded1e8dbe66093c9c08973d0b9b859b1e86ce01d93ebe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1408880-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tastenanschlag
+*** en-s-1408880-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tastendruck
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1408880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1408880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: だけん
