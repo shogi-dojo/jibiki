@@ -1,0 +1,62 @@
+#+TITLE: 伝送制御拡張
+#+JMDICT_ID: 1442200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんそうせいぎょかくちょう
+#+ROMAJI: densouseigyokakuchou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1442200-001
+:PROPERTIES:
+:TEXT: 伝送制御拡張
+:END:
+** Reading rd-1442200-001
+:PROPERTIES:
+:TEXT: でんそうせいぎょかくちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1442200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9410bc624e85b0f65a88196d7c31eeb43c1979eee6b15b856487352c77f79ca4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- datalink escape
+- DLE
+** Ukrainian glosses
+*** uk-s-1442200-001-001
+:PROPERTIES:
+:END:
+- text :: зміна режиму каналу передавання; DLE
+** Learner notes
+*** note-s-1442200-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва керівного символу ASCII: він надає особливого значення символам, що йдуть після нього.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1442200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: DLEは、伝送制御拡張を表す文字だ。
+- READING :: でぃーえるいーは、でんそうせいぎょかくちょうをあらわすもじだ。
+- UK :: DLE — це символ, який позначає зміну режиму каналу передавання.
+- FOCUS :: 伝送制御拡張
+

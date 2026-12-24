@@ -1,0 +1,62 @@
+#+TITLE: 伝送ブロック終結
+#+JMDICT_ID: 1442180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんそうブロックしゅうけつ
+#+ROMAJI: densouburokkushuuketsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1442180-001
+:PROPERTIES:
+:TEXT: 伝送ブロック終結
+:END:
+** Reading rd-1442180-001
+:PROPERTIES:
+:TEXT: でんそうブロックしゅうけつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1442180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d04e17e40261fdd31909cfcfdc506ba7c660a2168e0da58d1498f780639453b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- end of transmission block
+- ETB
+** Ukrainian glosses
+*** uk-s-1442180-001-001
+:PROPERTIES:
+:END:
+- text :: кінець блока передавання; ETB
+** Learner notes
+*** note-s-1442180-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва керівного символу в наборі ASCII: ним позначають межу між блоками даних.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1442180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: データの区切りに、伝送ブロック終結の文字を入れる。
+- READING :: でーたのくぎりに、でんそうぶろっくしゅうけつのもじをいれる。
+- UK :: На межі між блоками даних вставляють символ кінця блока передавання.
+- FOCUS :: 伝送ブロック終結
+
