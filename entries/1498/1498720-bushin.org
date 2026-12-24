@@ -1,0 +1,114 @@
+#+TITLE: 武臣
+#+JMDICT_ID: 1498720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶしん
+#+ROMAJI: bushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1498720-001
+:PROPERTIES:
+:TEXT: 武臣
+:END:
+** Reading rd-1498720-001
+:PROPERTIES:
+:TEXT: ぶしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1498720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fbffed20b8f9196a316042ad19d8a408e784f977f0a12270f137d380b7e557f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- military retainer
+** Ukrainian glosses
+*** uk-s-1498720-001-001
+:PROPERTIES:
+:END:
+- text :: військовий васал; воїн на службі у володаря
+** Learner notes
+*** note-s-1498720-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне історичне слово; протилежне — 文臣, цивільний сановник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1498720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 王は武臣たちを集めて意見を聞いた。
+- READING :: おうはぶしんたちをあつめていけんをきいた。
+- UK :: Король зібрав своїх воєначальників і вислухав їхню думку.
+- FOCUS :: 武臣
+
+* Sense s-1498720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b7a76251bb6535196ac24451ae65fb8f5f0ea6f4909b9044a1ab7f6e60282206
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1498720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vasall, der Diener ist
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1498720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1498720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶしん
+** Accent accent-rd-1498720-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1498720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶしん

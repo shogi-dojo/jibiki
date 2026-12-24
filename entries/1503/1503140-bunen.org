@@ -1,0 +1,97 @@
+#+TITLE: 分煙
+#+JMDICT_ID: 1503140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんえん
+#+ROMAJI: bunen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1503140-001
+:PROPERTIES:
+:TEXT: 分煙
+:END:
+** Reading rd-1503140-001
+:PROPERTIES:
+:TEXT: ぶんえん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1503140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 632e47e5c6b591d9b5b989dbf77f9990160d7115902eeb039a0049d16f12f8cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- separation of smoking and non-smoking areas
+** Ukrainian glosses
+*** uk-s-1503140-001-001
+:PROPERTIES:
+:END:
+- text :: розділення зон для курців і некурців
+** Learner notes
+*** note-s-1503140-001-001
+:PROPERTIES:
+:END:
+- UK :: Напис у кафе й ресторанах; повну заборону куріння позначає 禁煙 або 全面禁煙.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1503140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店は分煙なので、子ども連れでも安心だ。
+- READING :: このみせはぶんえんなので、こどもづれでもあんしんだ。
+- UK :: У цьому закладі зони для курців окремі, тож можна спокійно приходити з дітьми.
+- FOCUS :: 分煙
+
+* Sense s-1503140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 897ceb3213f45cc974696b8e1ea746f004ffb1950ccd6be3a6b1fa836d07e3ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1503140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trennung in Raucher- und Nichtraucherbereiche bzw. -zeiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1503140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1503140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶんえん

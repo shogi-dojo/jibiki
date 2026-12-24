@@ -1,0 +1,113 @@
+#+TITLE: 付きっきり
+#+JMDICT_ID: 1495630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つきっきり
+#+ROMAJI: tsukikkiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1495630-001
+:PROPERTIES:
+:TEXT: 付きっきり
+:END:
+** Written form wf-1495630-002
+:PROPERTIES:
+:TEXT: 付きっ切り
+:END:
+** Reading rd-1495630-001
+:PROPERTIES:
+:TEXT: つきっきり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1495630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4b077e5fd42728a6940bba56fbdc44d280517c9354c1f0b246e8161294c01c0d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- constant attendance
+- uninterrupted supervision
+- staying with someone all the time
+** Ukrainian glosses
+*** uk-s-1495630-001-001
+:PROPERTIES:
+:END:
+- text :: невідступна присутність; постійний догляд
+** Learner notes
+*** note-s-1495630-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай 付きっきりで: про догляд за хворим, дитиною чи про індивідуальне навчання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1495630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は熱のある妹を付きっきりで看病した。
+- READING :: はははねつのあるいもうとをつきっきりでかんびょうした。
+- UK :: Мати не відходила від молодшої сестри, поки та лежала з гарячкою.
+- FOCUS :: 付きっきり
+
+* Sense s-1495630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a58141e92e16838f2891f3540d17a5f1833dffd417e50dfd270c82d8ba81f559
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1495630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ständige Anwesenheit
+*** en-s-1495630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ständige Überwachung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1495630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1495630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つきっきり

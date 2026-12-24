@@ -1,0 +1,106 @@
+#+TITLE: 不換紙幣
+#+JMDICT_ID: 1491760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふかんしへい
+#+ROMAJI: fukanshihei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1491760-001
+:PROPERTIES:
+:TEXT: 不換紙幣
+:END:
+** Reading rd-1491760-001
+:PROPERTIES:
+:TEXT: ふかんしへい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1491760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 92ed9edeb5590970c7087d8733d073df0d4480b498c2849a3c1826294387972d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inconvertible paper money
+- fiat money
+** Ukrainian glosses
+*** uk-s-1491760-001-001
+:PROPERTIES:
+:END:
+- text :: нерозмінні паперові гроші; фіатні гроші
+** Learner notes
+*** note-s-1491760-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний термін; протилежне — 兌換紙幣, банкноти, які можна обміняти на золото чи срібло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1491760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今の一万円札は不換紙幣だ。
+- READING :: いまのいちまんえんさつはふかんしへいだ。
+- UK :: Нинішня купюра в десять тисяч єн — це нерозмінні гроші.
+- FOCUS :: 不換紙幣
+
+* Sense s-1491760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a05fd5ada8f4ae755def00bafacb28c0ffbcf6642de26f672be38d8e3bf9297
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1491760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inkonvertible Banknote
+*** en-s-1491760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht frei konvertierbare Bankenote
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1491760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1491760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふかんしへい

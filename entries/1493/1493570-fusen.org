@@ -1,0 +1,104 @@
+#+TITLE: 不宣
+#+JMDICT_ID: 1493570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふせん
+#+ROMAJI: fusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1493570-001
+:PROPERTIES:
+:TEXT: 不宣
+:END:
+** Reading rd-1493570-001
+:PROPERTIES:
+:TEXT: ふせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1493570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37b26724a077ce63be0f35bcac21f4eb7711e95f72dd19b547f4bb900a2422f9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Sense information
+- closure for a letter, etc.
+*** Cross-references
+- 不尽
+** English glosses
+- I'll write again soon
+- more anon
+- sincerely yours
+- yours truly
+** Ukrainian glosses
+*** uk-s-1493570-001-001
+:PROPERTIES:
+:END:
+- text :: з повагою; на цьому закінчую
+** Learner notes
+*** note-s-1493570-001-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчна формула в кінці листа, буквально «не все висловлено»; сучасні листи завершують словом 敬具.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1493570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父の手紙は、いつも「不宣」で終わっていた。
+- READING :: そふのてがみは、いつも「ふせん」でおわっていた。
+- UK :: Дідусеві листи завжди закінчувалися словом «фусен».
+- FOCUS :: 不宣
+
+* Sense s-1493570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dbcc2bc43e9b2a9cc7ec046d89483e0ca49970cf7788ef413e2bcb8dcfa27020
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1493570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mit freundliche Grüßen (Schlussformel im Brief)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1493570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1493570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふせん

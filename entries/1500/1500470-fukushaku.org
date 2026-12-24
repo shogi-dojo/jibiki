@@ -1,0 +1,117 @@
+#+TITLE: 副尺
+#+JMDICT_ID: 1500470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくしゃく
+#+ROMAJI: fukushaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1500470-001
+:PROPERTIES:
+:TEXT: 副尺
+:END:
+** Reading rd-1500470-001
+:PROPERTIES:
+:TEXT: ふくしゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1500470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e82d2957df8d48a2b3c9f68991ffbc69713eb1088d4c878504a7729805ff1047
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- バーニヤ
+** English glosses
+- vernier
+** Ukrainian glosses
+*** uk-s-1500470-001-001
+:PROPERTIES:
+:END:
+- text :: ноніус; верньєр
+** Learner notes
+*** note-s-1500470-001-001
+:PROPERTIES:
+:END:
+- UK :: Допоміжна шкала штангенциркуля та інших приладів; інша назва — バーニヤ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1500470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 副尺を使えば、〇・一ミリまで測れる。
+- READING :: ふくしゃくをつかえば、れいてんいちみりまではかれる。
+- UK :: За допомогою ноніуса можна виміряти до 0,1 мм.
+- FOCUS :: 副尺
+
+* Sense s-1500470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 387ae544de872c34a35c8b93ef1cd68d3e32ae434b50bb345bb68252c7a9384d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1500470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nonius (ein verschiebbarer Messstabzusatz)
+** Ukrainian glosses
+
+* Sense s-1500470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d010a7b73820ada31075b00b33cee982fa71918c165b273c603bf5dfafc5a427
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1500470-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nonieskala
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1500470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1500470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふくしゃく

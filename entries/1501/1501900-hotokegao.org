@@ -1,0 +1,122 @@
+#+TITLE: 仏顔
+#+JMDICT_ID: 1501900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほとけがお
+#+ROMAJI: hotokegao
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1501900-001
+:PROPERTIES:
+:TEXT: 仏顔
+:END:
+** Reading rd-1501900-001
+:PROPERTIES:
+:TEXT: ほとけがお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1501900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 021e92ebc3e271adf9823a58471d24946d374cb913f9df4c599a9a2ee40466aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gentle face
+** Ukrainian glosses
+*** uk-s-1501900-001-001
+:PROPERTIES:
+:END:
+- text :: лагідне обличчя; добре, спокійне обличчя
+** Learner notes
+*** note-s-1501900-001-001
+:PROPERTIES:
+:END:
+- UK :: Порівняння з ликом Будди; іноді також про умиротворене обличчя померлого.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1501900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父はいつも仏顔で孫の話を聞く。
+- READING :: そふはいつもほとけがおでまごのはなしをきく。
+- UK :: Дідусь завжди слухає онуків із лагідним обличчям.
+- FOCUS :: 仏顔
+
+* Sense s-1501900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 475e0658fd626a83cae5bbf7146fa797f84cf0404bc8a0c4050909e079ec3d2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1501900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: barmherziges Gesicht
+*** en-s-1501900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: buddhagleiches Gesicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1501900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1501900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほとけがお
+** Accent accent-rd-1501900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1501900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほとけがお

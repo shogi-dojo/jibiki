@@ -1,0 +1,161 @@
+#+TITLE: 悲喜こもごも
+#+JMDICT_ID: 1483270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひきこもごも
+#+ROMAJI: hikikomogomo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1483270-001
+:PROPERTIES:
+:TEXT: 悲喜こもごも
+:END:
+** Written form wf-1483270-002
+:PROPERTIES:
+:TEXT: 悲喜交交
+:END:
+** Written form wf-1483270-003
+:PROPERTIES:
+:TEXT: 悲喜交々
+:END:
+** Reading rd-1483270-001
+:PROPERTIES:
+:TEXT: ひきこもごも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1483270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4d364e30ec14722cb67544e30091d7eb26ad3112d05a2bb2c3bc3acd2ad8fe2d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Miscellaneous and register
+- yoji
+** English glosses
+- bittersweet
+- having mingled feelings of joy and sorrow
+- joy and sorrow alternating in one's heart
+** Ukrainian glosses
+*** uk-s-1483270-001-001
+:PROPERTIES:
+:END:
+- text :: радість упереміш зі смутком
+** Learner notes
+*** note-s-1483270-001-001
+:PROPERTIES:
+:END:
+- UK :: Означає почуття однієї людини; про сцену, де одні радіють, а інші плачуть, це вживати не заведено.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1483270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 悲喜こもごもの一年が終わった。
+- READING :: ひきこもごものいちねんがおわった。
+- UK :: Закінчився рік, у якому радість чергувалася зі смутком.
+- FOCUS :: 悲喜こもごも
+
+* Sense s-1483270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bd61f09b2f62dc6565c4b19c2339ff0046129f30c5a922c53550759459ccb580
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1483270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mischung aus Freude und Trauer
+** Ukrainian glosses
+
+* Sense s-1483270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a2b18cbadde129b7edd7d895c45b47a5273835189a8cfa6acb2ec8cf56899ef1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1483270-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ebszőlő
+*** en-s-1483270-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keserédes
+*** en-s-1483270-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kesernyés csucsor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1483270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1483270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひきこもごも
+** Accent accent-rd-1483270-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1483270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひきこもごも

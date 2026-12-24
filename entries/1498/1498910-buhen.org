@@ -1,0 +1,98 @@
+#+TITLE: 武辺
+#+JMDICT_ID: 1498910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶへん
+#+ROMAJI: buhen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1498910-001
+:PROPERTIES:
+:TEXT: 武辺
+:END:
+** Reading rd-1498910-001
+:PROPERTIES:
+:TEXT: ぶへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1498910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dcd2de0c49ab275402f915d136ac9b81c011d94fb4b98cb6212197961fef9e8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- military affairs
+- military people
+** Ukrainian glosses
+*** uk-s-1498910-001-001
+:PROPERTIES:
+:END:
+- text :: військова справа; воїни
+** Learner notes
+*** note-s-1498910-001-001
+:PROPERTIES:
+:END:
+- UK :: Старе слово; звідси 武辺者 — відважний, досвідчений у боях воїн.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1498910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は武辺一筋に生きた侍だった。
+- READING :: かれはぶへんひとすじにいきたさむらいだった。
+- UK :: Він був самураєм, який усе життя присвятив військовій справі.
+- FOCUS :: 武辺
+
+* Sense s-1498910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fba984398e6aa09299193f8594906793632507230fff39e01554d9f56f1a1250
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1498910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit Budō in Beziehung stehende Angelegenheiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1498910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1498910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶへん

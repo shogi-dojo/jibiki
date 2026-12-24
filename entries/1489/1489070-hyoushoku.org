@@ -1,0 +1,103 @@
+#+TITLE: 氷食
+#+JMDICT_ID: 1489070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうしょく
+#+ROMAJI: hyoushoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1489070-001
+:PROPERTIES:
+:TEXT: 氷食
+:END:
+** Written form wf-1489070-002
+:PROPERTIES:
+:TEXT: 氷蝕
+:END:
+** Reading rd-1489070-001
+:PROPERTIES:
+:TEXT: ひょうしょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1489070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba8ec8fae65b138332c2c44c5b95b70692006bafdd4802e3789601f6ea61108a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- glacial scouring
+- glacial erosion
+- glacial abrasion
+** Ukrainian glosses
+*** uk-s-1489070-001-001
+:PROPERTIES:
+:END:
+- text :: льодовикова ерозія
+** Learner notes
+*** note-s-1489070-001-001
+:PROPERTIES:
+:END:
+- UK :: Географічний термін: рухомий лід сточує скелі й утворює, зокрема, фіорди; пишуть також 氷蝕.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1489070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この谷は氷食によってできた。
+- READING :: このたにはひょうしょくによってできた。
+- UK :: Ця долина утворилася внаслідок льодовикової ерозії.
+- FOCUS :: 氷食
+
+* Sense s-1489070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 908757ab5c949aeb97f646760fdfd25ef7e546de9ac0a81849744cc9b1f6192b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1489070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gletschererosion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1489070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1489070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひょうしょく

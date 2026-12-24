@@ -1,0 +1,62 @@
+#+TITLE: 否定応答
+#+JMDICT_ID: 1483000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひていおうとう
+#+ROMAJI: hiteioutou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1483000-001
+:PROPERTIES:
+:TEXT: 否定応答
+:END:
+** Reading rd-1483000-001
+:PROPERTIES:
+:TEXT: ひていおうとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1483000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 630b6f5192a8b31807f42244b9a2d4d09931f09855bafaaa80d144e7deb60fd5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- negative acknowledge
+- NAK
+** Ukrainian glosses
+*** uk-s-1483000-001-001
+:PROPERTIES:
+:END:
+- text :: негативне підтвердження (NAK)
+** Learner notes
+*** note-s-1483000-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін передавання даних: приймач повідомляє про помилку. Протилежне — 肯定応答 (ACK).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1483000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受信側は否定応答を返した。
+- READING :: じゅしんがわはひていおうとうをかえした。
+- UK :: Приймальна сторона надіслала негативне підтвердження.
+- FOCUS :: 否定応答
+

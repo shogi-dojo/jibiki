@@ -1,0 +1,105 @@
+#+TITLE: 半死
+#+JMDICT_ID: 1479340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんし
+#+ROMAJI: hanshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1479340-001
+:PROPERTIES:
+:TEXT: 半死
+:END:
+** Reading rd-1479340-001
+:PROPERTIES:
+:TEXT: はんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1479340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ff9429057534b47df1d8fa7a28de7b94b93f4f341583a7d96c9d531e1f19e1f0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- half-dead
+** Ukrainian glosses
+*** uk-s-1479340-001-001
+:PROPERTIES:
+:END:
+- text :: напівмертвий стан
+** Learner notes
+*** note-s-1479340-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; у мовленні частіше почуєте 半殺し про побиття або 死にかけ про стан.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1479340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兵士は半死の状態で見つかった。
+- READING :: へいしははんしのじょうたいでみつかった。
+- UK :: Солдата знайшли напівмертвим.
+- FOCUS :: 半死
+
+* Sense s-1479340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3782fbcb9e61afd14ea66a43dbe01dc44a2eee52902026cbd6eab5073d1d7201
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1479340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: halbtoter Zustand
+*** en-s-1479340-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fast toter Zustand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1479340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1479340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はんし

@@ -1,0 +1,101 @@
+#+TITLE: 叛臣
+#+JMDICT_ID: 1481210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんしん
+#+ROMAJI: hanshin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1481210-001
+:PROPERTIES:
+:TEXT: 叛臣
+:END:
+** Written form wf-1481210-002
+:PROPERTIES:
+:TEXT: 反臣
+:END:
+** Reading rd-1481210-001
+:PROPERTIES:
+:TEXT: はんしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1481210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 156726d761556619aaee7f63b49b9c72a67288347f770dc62788d84e2cc882b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rebellious retainer
+** Ukrainian glosses
+*** uk-s-1481210-001-001
+:PROPERTIES:
+:END:
+- text :: васал-бунтівник; зрадливий підданий
+** Learner notes
+*** note-s-1481210-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне слово; протилежне — 忠臣, відданий васал.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1481210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 王は叛臣を国から追い出した。
+- READING :: おうははんしんをくにからおいだした。
+- UK :: Король вигнав зрадливого підданого з країни.
+- FOCUS :: 叛臣
+
+* Sense s-1481210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a6c04478b51f006eef75aedb2242235357d6744129de2628e84b79e0855460e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1481210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untertan, der sich gegen seinen schlecht regierenden Feudalherrn auflehnt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1481210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1481210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はんしん

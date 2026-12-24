@@ -1,0 +1,201 @@
+#+TITLE: 物欲しげ
+#+JMDICT_ID: 1502780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ものほしげ
+#+ROMAJI: monohoshige
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1502780-001
+:PROPERTIES:
+:TEXT: 物欲しげ
+:END:
+** Written form wf-1502780-002
+:PROPERTIES:
+:TEXT: もの欲しげ
+:END:
+** Reading rd-1502780-001
+:PROPERTIES:
+:TEXT: ものほしげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1502780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 94a469b225993b86dfcec3214fa769ccda429954bed89fb31da2ecda389d9782
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+** English glosses
+- greedy
+** Ukrainian glosses
+*** uk-s-1502780-001-001
+:PROPERTIES:
+:END:
+- text :: жадібний; повний бажання мати щось
+** Learner notes
+*** note-s-1502780-001-001
+:PROPERTIES:
+:END:
+- UK :: Про погляд чи вираз обличчя, що видає бажання; найчастіше у формі 物欲しげに.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1502780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 犬が物欲しげに私の弁当を見ている。
+- READING :: いぬがものほしげにわたしのべんとうをみている。
+- UK :: Собака жадібно дивиться на мій обід.
+- FOCUS :: 物欲しげ
+
+* Sense s-1502780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f18b00057ed67d75b50891626caa6e5f629b6cd4176e2d87ed4ac86f63e03e8f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1502780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hungrig aussehend
+*** en-s-1502780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gierig aussehend
+*** en-s-1502780-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hunger
+*** en-s-1502780-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hungriges Aussehen
+*** en-s-1502780-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gier
+** Ukrainian glosses
+
+* Sense s-1502780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 79c509dc1f9ade2f8e866a4cf70b812deeb5f3c77f477e0f91ac09f040c284a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1502780-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: falánk
+*** en-s-1502780-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kapzsi
+*** en-s-1502780-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nagyétkű
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1502780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1502780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ものほしげ
+** Accent accent-rd-1502780-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1502780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ものほしげ
+** Accent accent-rd-1502780-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1502780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ものほしげ

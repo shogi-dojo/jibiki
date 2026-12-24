@@ -1,0 +1,205 @@
+#+TITLE: 仏様
+#+JMDICT_ID: 1502360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほとけさま
+#+ROMAJI: hotokesama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1502360-001
+:PROPERTIES:
+:TEXT: 仏様
+:END:
+** Written form wf-1502360-002
+:PROPERTIES:
+:TEXT: 仏さま
+:END:
+** Reading rd-1502360-001
+:PROPERTIES:
+:TEXT: ほとけさま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1502360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 14f8376e040120278959c2952973a238d3b54d2d48bc14eec06d80167919a98f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+** English glosses
+- (a) Buddha
+** Ukrainian glosses
+*** uk-s-1502360-001-001
+:PROPERTIES:
+:END:
+- text :: Будда
+** Learner notes
+*** note-s-1502360-001-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливе розмовне звертання, звичне в родині й у розмові з дітьми.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1502360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝ご飯の前に、仏様に手を合わせる。
+- READING :: あさごはんのまえに、ほとけさまにてをあわせる。
+- UK :: Перед сніданком я складаю долоні перед Буддою.
+- FOCUS :: 仏様
+
+* Sense s-1502360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4a7d5677688c0efd26e721753520c0bf1266b550682c20b83d5539271e5e6611
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+** English glosses
+- deceased person
+** Ukrainian glosses
+*** uk-s-1502360-002-001
+:PROPERTIES:
+:END:
+- text :: небіжчик; покійний
+** Learner notes
+*** note-s-1502360-002-001
+:PROPERTIES:
+:END:
+- UK :: М'яке й шанобливе слово; його чути на похороні, а також у детективах про тіло загиблого.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1502360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b1deec3f56391e77ab75acb43016467746843bc3796667b6c27b2d1750128d59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1502360-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buddha
+*** en-s-1502360-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shakyamuni
+** Ukrainian glosses
+
+* Sense s-1502360-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3ea3f4dd7e036603ead1e8c49926a269f665456cf97819998d9f4d572a6e9d71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1502360-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buddhadarstellung
+** Ukrainian glosses
+
+* Sense s-1502360-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: df5c365c84fd9467f7a5084eda3cb6844e370e24a6f45f7098ccf562b5f1ca24
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1502360-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verstorbener
+*** en-s-1502360-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verblichener
+*** en-s-1502360-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Toter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1502360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1502360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほとけさま
+** Accent accent-rd-1502360-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1502360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほとけさま

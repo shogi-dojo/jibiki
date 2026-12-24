@@ -1,0 +1,61 @@
+#+TITLE: 分木
+#+JMDICT_ID: 1504320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんぎ
+#+ROMAJI: bungi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1504320-001
+:PROPERTIES:
+:TEXT: 分木
+:END:
+** Reading rd-1504320-001
+:PROPERTIES:
+:TEXT: ぶんぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1504320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ba4c84a6b3e54c7793edf2b6d0f26aff83853b194f9326301e56a144e7fdd34
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- -ary tree
+** Ukrainian glosses
+*** uk-s-1504320-001-001
+:PROPERTIES:
+:END:
+- text :: -арне дерево (структура даних)
+** Learner notes
+*** note-s-1504320-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін інформатики; стоїть після числа: 二分木 (двійкове дерево), 多分木, N分木.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1504320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三分木では、一つの節点が三つまで子を持てる。
+- READING :: さんぶんぎでは、ひとつのせってんがみっつまでこをもてる。
+- UK :: У тернарному дереві один вузол може мати до трьох нащадків.
+- FOCUS :: 分木
+

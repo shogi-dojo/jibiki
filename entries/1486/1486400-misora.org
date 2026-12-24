@@ -1,0 +1,114 @@
+#+TITLE: 美空
+#+JMDICT_ID: 1486400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みそら
+#+ROMAJI: misora
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1486400-001
+:PROPERTIES:
+:TEXT: 美空
+:END:
+** Reading rd-1486400-001
+:PROPERTIES:
+:TEXT: みそら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1486400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49d742d3801cae9d03db64e71f0261532a7162ad56e9142f7195adcbc09e612d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- beautiful sky
+** Ukrainian glosses
+*** uk-s-1486400-001-001
+:PROPERTIES:
+:END:
+- text :: прекрасне небо
+** Learner notes
+*** note-s-1486400-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетичне слово, у якому 美 — прикраса, що додає ніжності; трапляється в піснях, віршах та іменах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1486400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 星の輝く美空を見上げて歌った。
+- READING :: ほしのかがやくみそらをみあげてうたった。
+- UK :: Ми співали, дивлячись на прекрасне зоряне небо.
+- FOCUS :: 美空
+
+* Sense s-1486400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f7a23722205ac988cc281cdf138abb496419d3e94989a5403cd571046175e156
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1486400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Misora
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1486400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1486400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みそら
+** Accent accent-rd-1486400-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1486400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みそら

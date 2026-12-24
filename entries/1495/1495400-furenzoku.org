@@ -1,0 +1,194 @@
+#+TITLE: 不連続
+#+JMDICT_ID: 1495400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふれんぞく
+#+ROMAJI: furenzoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1495400-001
+:PROPERTIES:
+:TEXT: 不連続
+:END:
+** Reading rd-1495400-001
+:PROPERTIES:
+:TEXT: ふれんぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1495400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 94e5ca7616f18a9a27dd272aa6dc38934b132d9b3a8b6e8f72e24f1cdc73aaaa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- n
+** English glosses
+- discontinuous
+** Ukrainian glosses
+*** uk-s-1495400-001-001
+:PROPERTIES:
+:END:
+- text :: переривчастий; розривний; непослідовний
+** Learner notes
+*** note-s-1495400-001-001
+:PROPERTIES:
+:END:
+- UK :: Протилежне — 連続; у метеорології 不連続線 — лінія розриву між повітряними масами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1495400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地層がここで不連続になっている。
+- READING :: ちそうがここでふれんぞくになっている。
+- UK :: Тут шари гірської породи перериваються.
+- FOCUS :: 不連続
+
+* Sense s-1495400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cea8fda1c7f1364721444a17f6bbf019ce80be86a4b025dbdcfce7f006eb3779
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- n
+*** Fields
+- math
+** English glosses
+- discontinuous
+** Ukrainian glosses
+*** uk-s-1495400-002-001
+:PROPERTIES:
+:END:
+- text :: розривний (про функцію)
+** Learner notes
+*** note-s-1495400-002-001
+:PROPERTIES:
+:END:
+- UK :: Математичний термін: 不連続関数, 不連続点 — точка розриву.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1495400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fe6580c84477afe03c3ad7b682b51fd1a76c3579e6d89c92369135a8ecee7bfe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1495400-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diskontinuierlich
+*** en-s-1495400-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unterbrochen
+*** en-s-1495400-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Diskontinuität
+** Ukrainian glosses
+
+* Sense s-1495400-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e76b6ae0bb1cf7f5a1b34354cfbd398a6e02817ce7bf6db7b8e5ada0d8a39afb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1495400-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unstetigkeit
+** Ukrainian glosses
+
+* Sense s-1495400-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 4880b2582a2d93ff784f8346b94ead698a413f968dff7ae8b8e1cbd03f698e2c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1495400-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: folytonossági hiány
+** Ukrainian glosses
+
+* Sense s-1495400-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 64190e21b15c22bd6ba903c519a954f2cfaa7e9e57645d8cae85b9d891e2abb9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1495400-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: discontinuidad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1495400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1495400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふれんぞく

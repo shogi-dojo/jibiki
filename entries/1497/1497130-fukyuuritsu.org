@@ -1,0 +1,106 @@
+#+TITLE: 普及率
+#+JMDICT_ID: 1497130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふきゅうりつ
+#+ROMAJI: fukyuuritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1497130-001
+:PROPERTIES:
+:TEXT: 普及率
+:END:
+** Reading rd-1497130-001
+:PROPERTIES:
+:TEXT: ふきゅうりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1497130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d949b6251883bc4c4c2c2248a9002d1ab70c12c67be1b13c91cbddea042c95ec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- diffusion rate
+- rate of spread
+** Ukrainian glosses
+*** uk-s-1497130-001-001
+:PROPERTIES:
+:END:
+- text :: рівень поширення; частка користувачів
+** Learner notes
+*** note-s-1497130-001-001
+:PROPERTIES:
+:END:
+- UK :: Зі статистики: про техніку, інтернет, послуги. Уживають з 高い, 低い, 上がる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1497130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スマートフォンの普及率は年々上がっている。
+- READING :: すまーとふぉんのふきゅうりつはねんねんあがっている。
+- UK :: Частка користувачів смартфонів зростає з року в рік.
+- FOCUS :: 普及率
+
+* Sense s-1497130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3fc9d2485b4d4b499a3f2d3bb1847fcbd372d072c444ebbfbc4a4724105f5934
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1497130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbreitung
+*** en-s-1497130-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbreitungsgrad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1497130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1497130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふきゅうりつ

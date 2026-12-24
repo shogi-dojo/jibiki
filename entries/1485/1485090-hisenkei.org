@@ -1,0 +1,140 @@
+#+TITLE: 非線形
+#+JMDICT_ID: 1485090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひせんけい
+#+ROMAJI: hisenkei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1485090-001
+:PROPERTIES:
+:TEXT: 非線形
+:END:
+** Written form wf-1485090-002
+:PROPERTIES:
+:TEXT: 非線型
+:END:
+** Reading rd-1485090-001
+:PROPERTIES:
+:TEXT: ひせんけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1485090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 677b9897d8ee9f36b47f271fc30355d4b733059ced8649c798e4d0480e8e4528
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- adj-na
+- n
+** English glosses
+- non-linear
+- nonlinear
+** Ukrainian glosses
+*** uk-s-1485090-001-001
+:PROPERTIES:
+:END:
+- text :: нелінійний
+** Learner notes
+*** note-s-1485090-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін математики, фізики й техніки; протилежне — 線形.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1485090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題は非線形の方程式で表せる。
+- READING :: このもんだいはひせんけいのほうていしきであらわせる。
+- UK :: Цю задачу можна описати нелінійним рівнянням.
+- FOCUS :: 非線形
+
+* Sense s-1485090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ee2cc726f1de9d6836397ed423b4ede6df2878290b40e462f85ea5d8a65b8184
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1485090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht linear
+** Ukrainian glosses
+
+* Sense s-1485090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 16107b5a708f79043063215de1aa466eb6734ddef0ada6b9bd54712ebba6c629
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1485090-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: нелинейный
+** Ukrainian glosses
+
+* Sense s-1485090-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c6d6a49879bf9d4355adfa4a72191d594f5efb5875e10d424a0e1d25caecd999
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1485090-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: olinjär
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1485090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1485090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひせんけい
