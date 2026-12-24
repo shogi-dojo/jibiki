@@ -1,0 +1,78 @@
+#+TITLE: 同期通信
+#+JMDICT_ID: 1452070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうきつうしん
+#+ROMAJI: doukitsuushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1452070-001
+:PROPERTIES:
+:TEXT: 同期通信
+:END:
+** Reading rd-1452070-001
+:PROPERTIES:
+:TEXT: どうきつうしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1452070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7851010d6e76af264861bee7d43e07075128f85e35c8cef224cde4f6f8e06a2f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- synchronous communication
+** Ukrainian glosses
+*** uk-s-1452070-001-001
+:PROPERTIES:
+:END:
+- text :: синхронний зв'язок; синхронне передавання даних
+** Learner notes
+*** note-s-1452070-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін інформатики: сторони передають дані за спільним тактом; протилежне — 非同期通信.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1452070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二台の機械は同期通信でデータを送り合う。
+- READING :: にだいのきかいはどうきつうしんででーたをおくりあう。
+- UK :: Два пристрої обмінюються даними через синхронний зв'язок.
+- FOCUS :: 同期通信
+
+* Sense s-1452070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 05f48fc4044d2f37512e97c659f4941fd1ff74150c3de68bedee1f92473f26f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1452070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: synchrone Datenübertragung
+** Ukrainian glosses
