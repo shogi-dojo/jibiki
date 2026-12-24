@@ -1,0 +1,97 @@
+#+TITLE: 信用販売
+#+JMDICT_ID: 1359720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんようはんばい
+#+ROMAJI: shinyouhanbai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1359720-001
+:PROPERTIES:
+:TEXT: 信用販売
+:END:
+** Reading rd-1359720-001
+:PROPERTIES:
+:TEXT: しんようはんばい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1359720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 966ce1eb0bff38b1ececb6f24033878d21acecfc3de618c9e598837bd417be70
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sales on credit
+** Ukrainian glosses
+*** uk-s-1359720-001-001
+:PROPERTIES:
+:END:
+- text :: продаж у кредит
+** Learner notes
+*** note-s-1359720-001-001
+:PROPERTIES:
+:END:
+- UK :: Комерційний термін: товар віддають одразу, а гроші отримують пізніше, наприклад частинами чи через картку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1359720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その店は家具の信用販売をしている。
+- READING :: そのみせはかぐのしんようはんばいをしている。
+- UK :: Та крамниця продає меблі в кредит.
+- FOCUS :: 信用販売
+
+* Sense s-1359720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: abb588b177938047df04bc59683f6dec812d8a54c0fe7325c23a65bb908a6444
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1359720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verkauf auf Kredit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1359720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1359720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しんようはんばい

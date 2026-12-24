@@ -1,0 +1,97 @@
+#+TITLE: 進学率
+#+JMDICT_ID: 1366020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんがくりつ
+#+ROMAJI: shingakuritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1366020-001
+:PROPERTIES:
+:TEXT: 進学率
+:END:
+** Reading rd-1366020-001
+:PROPERTIES:
+:TEXT: しんがくりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1366020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d9ccd65f1cec853da8867c880c8d13e285924f69679ec6ca88c74ebc51b67306
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rate of advancement to the next higher level of education
+** Ukrainian glosses
+*** uk-s-1366020-001-001
+:PROPERTIES:
+:END:
+- text :: частка випускників, які продовжують навчання
+** Learner notes
+*** note-s-1366020-001-001
+:PROPERTIES:
+:END:
+- UK :: Показник освітньої статистики; рахують окремо для старшої школи та університету.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1366020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この高校は大学への進学率が高い。
+- READING :: このこうこうはだいがくへのしんがくりつがたかい。
+- UK :: Із цієї школи багато випускників вступає до університетів.
+- FOCUS :: 進学率
+
+* Sense s-1366020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3531387eb98493cc934c4ab954900e3fbbb7387588d0e81fdca73d4ab77572d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1366020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Prozentsatz der Schüler, die auf eine weiterführende Schule od. Uni gehen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1366020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1366020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しんがくりつ

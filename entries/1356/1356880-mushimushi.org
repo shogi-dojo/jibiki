@@ -1,0 +1,152 @@
+#+TITLE: 蒸し蒸し
+#+JMDICT_ID: 1356880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むしむし
+#+ROMAJI: mushimushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1356880-001
+:PROPERTIES:
+:TEXT: 蒸し蒸し
+:END:
+** Reading rd-1356880-001
+:PROPERTIES:
+:TEXT: むしむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1356880-002
+:PROPERTIES:
+:TEXT: ムシムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1356880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ad105dac0b3e61b86182571148f376fce1544aad80b14ad0e1e19a46e308ba9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+*** Miscellaneous and register
+- uk
+- on-mim
+** English glosses
+- hot and humid
+- muggy
+- sultry
+** Ukrainian glosses
+*** uk-s-1356880-001-001
+:PROPERTIES:
+:END:
+- text :: душно; парко
+** Learner notes
+*** note-s-1356880-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть каною: むしむし. Описує вологу літню спеку; суха спека — からっと暑い.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1356880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今夜は蒸し蒸しして眠れない。
+- READING :: こんやはむしむししてねむれない。
+- UK :: Сьогодні вночі так парко, що не можу заснути.
+- FOCUS :: 蒸し蒸し
+
+* Sense s-1356880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5fbf1d1bd3cd1e83d3cae2032b54de06a0567fbd387cb3b6eb9c67f29e39d78f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1356880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwül sein
+*** en-s-1356880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heiß und feucht sein
+*** en-s-1356880-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwül
+*** en-s-1356880-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heiß und feucht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1356880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1356880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むしむし
+** Accent accent-rd-1356880-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1356880-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ムシムシ

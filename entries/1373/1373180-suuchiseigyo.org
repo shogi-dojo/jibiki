@@ -1,0 +1,150 @@
+#+TITLE: 数値制御
+#+JMDICT_ID: 1373180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すうちせいぎょ
+#+ROMAJI: suuchiseigyo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1373180-001
+:PROPERTIES:
+:TEXT: 数値制御
+:END:
+** Reading rd-1373180-001
+:PROPERTIES:
+:TEXT: すうちせいぎょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1373180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b581f691c9a82e26204ed08ed16e68c81157f032517a6038bf6d70c07e1c3eed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- numerical control
+- NC
+** Ukrainian glosses
+*** uk-s-1373180-001-001
+:PROPERTIES:
+:END:
+- text :: числове програмне керування; ЧПК
+** Learner notes
+*** note-s-1373180-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін верстатобудування; верстат із ним називають 数値制御工作機械 або NC旋盤.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1373180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場に数値制御の機械を入れた。
+- READING :: こうじょうにすうちせいぎょのきかいをいれた。
+- UK :: На заводі встановили верстат із числовим програмним керуванням.
+- FOCUS :: 数値制御
+
+* Sense s-1373180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 70cc7a5d984e6c571e0888444c3e001e0a68b5b5e62461b6609a866e85e94468
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1373180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: numerische Steuerung
+*** en-s-1373180-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: NC
+** Ukrainian glosses
+
+* Sense s-1373180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2df16329a9e183021f4d5051c18d9cd5e7cd1ffb13fe6c1bef8084739926ebea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1373180-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: NC vezérlés
+*** en-s-1373180-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Numerical Control vezérlés
+** Ukrainian glosses
+
+* Sense s-1373180-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a561e73325c2295df93e1b67583d61dc26adbf07ebd3300b703ca55f13e36515
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1373180-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: control numérico
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1373180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1373180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: すうちせいぎょ

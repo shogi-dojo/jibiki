@@ -1,0 +1,61 @@
+#+TITLE: 制約伝搬
+#+JMDICT_ID: 1374990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいやくでんぱん
+#+ROMAJI: seiyakudenpan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1374990-001
+:PROPERTIES:
+:TEXT: 制約伝搬
+:END:
+** Reading rd-1374990-001
+:PROPERTIES:
+:TEXT: せいやくでんぱん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1374990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db92061c674a13f4b424000ba6648f6d66d41360f11f5fd37f42a321f60b72fd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- constraint propagation
+** Ukrainian glosses
+*** uk-s-1374990-001-001
+:PROPERTIES:
+:END:
+- text :: поширення обмежень
+** Learner notes
+*** note-s-1374990-001-001
+:PROPERTIES:
+:END:
+- UK :: Метод інформатики: звужує можливі значення змінних, наприклад у розв'язуванні судоку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1374990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このプログラムは制約伝搬で数独を解く。
+- READING :: このぷろぐらむはせいやくでんぱんですうどくをとく。
+- UK :: Ця програма розв'язує судоку методом поширення обмежень.
+- FOCUS :: 制約伝搬
+

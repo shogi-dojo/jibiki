@@ -1,0 +1,163 @@
+#+TITLE: 上位互換性
+#+JMDICT_ID: 1352600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょういごかんせい
+#+ROMAJI: jouigokansei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1352600-001
+:PROPERTIES:
+:TEXT: 上位互換性
+:END:
+** Reading rd-1352600-001
+:PROPERTIES:
+:TEXT: じょういごかんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1352600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 382d63e3a3ba448d6a962764e75c44ec8e1804ebb7e86e6ca95d9f2b68561a45
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 下位互換性・1
+- 後方互換性
+** English glosses
+- downward compatibility
+- backward compatibility
+*** en-s-1352600-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: compatibility with input or components intended for lower tier or older systems, versions, etc.
+** Ukrainian glosses
+*** uk-s-1352600-001-001
+:PROPERTIES:
+:END:
+- text :: зворотна сумісність
+** Learner notes
+*** note-s-1352600-001-001
+:PROPERTIES:
+:END:
+- UK :: Новіша чи потужніша система працює з тим, що створено для старішої або простішої. Термін часто плутають, тому варто уточнювати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1352600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい機種には上位互換性があり、古いソフトも動く。
+- READING :: あたらしいきしゅにはじょういごかんせいがあり、ふるいそふともうごく。
+- UK :: Нова модель має зворотну сумісність, тож і старі програми працюють.
+- FOCUS :: 上位互換性
+
+* Sense s-1352600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e92fd07413ac93c77737a1876e51dc71c09f26bef7dd08929d7635484f94560a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- incorrect usage
+*** Cross-references
+- 下位互換性・1
+** English glosses
+- upward compatibility
+- forward compatibility
+*** en-s-1352600-002-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: compatibility with input or components intended for higher tier or later systems, versions, etc.
+** Ukrainian glosses
+*** uk-s-1352600-002-001
+:PROPERTIES:
+:END:
+- text :: пряма сумісність; сумісність із новішими версіями
+** Learner notes
+*** note-s-1352600-002-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні точніше казати 前方互換性: старіша система приймає дані, створені для наступних версій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1352600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f5591d88e056ff9e22fa29ceed38977bb3f9d32318267e67e7621620d5a67e90
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1352600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufwärtskompatibilität
+** Ukrainian glosses
+
+* Sense s-1352600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 18115cb4665d1c328fc140d5f03bff0debd74d448bf6782a2b8e8e785ff13594
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1352600-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: előre kompatibilitás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1352600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1352600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょういごかんせい

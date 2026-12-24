@@ -1,0 +1,83 @@
+#+TITLE: 寝直す
+#+JMDICT_ID: 1360250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねなおす
+#+ROMAJI: nenaosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1360250-001
+:PROPERTIES:
+:TEXT: 寝直す
+:END:
+** Written form wf-1360250-002
+:PROPERTIES:
+:TEXT: 寝なおす
+:END:
+** Reading rd-1360250-001
+:PROPERTIES:
+:TEXT: ねなおす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1360250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe5f54d9c9aaf4424a154241b219da301590f50f864d441fc28448ae3bf1d4b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+** English glosses
+- to go back to bed
+** Ukrainian glosses
+*** uk-s-1360250-001-001
+:PROPERTIES:
+:END:
+- text :: знову лягти спати; заснути ще раз
+** Learner notes
+*** note-s-1360250-001-001
+:PROPERTIES:
+:END:
+- UK :: Про того, хто прокинувся чи встав і повертається в ліжко. Близьке 二度寝 — додатковий сон зранку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1360250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: まだ五時だったので、寝直した。
+- READING :: まだごじだったので、ねなおした。
+- UK :: Була ще тільки п'ята, тож я знову ліг спати.
+- FOCUS :: 寝直した
+
+* Pronunciation
+** Accent accent-rd-1360250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1360250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ねなおす

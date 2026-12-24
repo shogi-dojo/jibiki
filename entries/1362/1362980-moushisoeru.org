@@ -1,0 +1,102 @@
+#+TITLE: 申し添える
+#+JMDICT_ID: 1362980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もうしそえる
+#+ROMAJI: moushisoeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1362980-001
+:PROPERTIES:
+:TEXT: 申し添える
+:END:
+** Reading rd-1362980-001
+:PROPERTIES:
+:TEXT: もうしそえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1362980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8ad50c8ddfe1510ec21ccdcca3bef9df2f7d62b4844892caeebca049b7406f06
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+*** Miscellaneous and register
+- hum
+*** Cross-references
+- 言い添える・いいそえる
+** English glosses
+- to add (to what was said before)
+- to say in addition
+** Ukrainian glosses
+*** uk-s-1362980-001-001
+:PROPERTIES:
+:END:
+- text :: додати (до сказаного); зауважити на додачу
+** Learner notes
+*** note-s-1362980-001-001
+:PROPERTIES:
+:END:
+- UK :: Скромне слово ділових листів і промов; звичайний відповідник — 言い添える.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1362980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 最後に一言、お礼を申し添えます。
+- READING :: さいごにひとこと、おれいをもうしそえます。
+- UK :: Наостанок додам кілька слів подяки.
+- FOCUS :: 申し添えます
+
+* Pronunciation
+** Accent accent-rd-1362980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1362980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もうしそえる
+** Accent accent-rd-1362980-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1362980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もうしそえる

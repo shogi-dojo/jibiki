@@ -1,0 +1,115 @@
+#+TITLE: 情報理論
+#+JMDICT_ID: 1356480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうほうりろん
+#+ROMAJI: jouhouriron
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1356480-001
+:PROPERTIES:
+:TEXT: 情報理論
+:END:
+** Reading rd-1356480-001
+:PROPERTIES:
+:TEXT: じょうほうりろん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1356480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6afe32fbb848e1575f9112354941eca3c26d5cffe13f346409c0f299cfbca42d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- information theory
+** Ukrainian glosses
+*** uk-s-1356480-001-001
+:PROPERTIES:
+:END:
+- text :: теорія інформації
+** Learner notes
+*** note-s-1356480-001-001
+:PROPERTIES:
+:END:
+- UK :: Розділ математики про вимірювання, стиснення й передавання даних; його засновником вважають Клода Шеннона.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1356480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 情報理論の授業は数学が多い。
+- READING :: じょうほうりろんのじゅぎょうはすうがくがおおい。
+- UK :: На заняттях із теорії інформації багато математики.
+- FOCUS :: 情報理論
+
+* Sense s-1356480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cb7d007dc734dcf9dc71f3f48d93cd7c8aaa1b5eeb5a313c378035f672febc59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1356480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Informationstheorie
+** Ukrainian glosses
+
+* Sense s-1356480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0b475131f52466d698707b077823a698a0ba2ecbf17cf31b1fe7e59fd6862418
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1356480-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: теория информации
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1356480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1356480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょうほうりろん

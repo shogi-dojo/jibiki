@@ -1,0 +1,165 @@
+#+TITLE: 振出人
+#+JMDICT_ID: 1361410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふりだしにん
+#+ROMAJI: furidashinin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1361410-001
+:PROPERTIES:
+:TEXT: 振出人
+:END:
+** Reading rd-1361410-001
+:PROPERTIES:
+:TEXT: ふりだしにん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1361410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a1bc428bbc4250cdea8cef0a4ea5aa0fdd6d41d1c176f96985c3724daafb444
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- remitter
+- writer of cheque
+- writer of check
+** Ukrainian glosses
+*** uk-s-1361410-001-001
+:PROPERTIES:
+:END:
+- text :: чекодавець; векселедавець
+** Learner notes
+*** note-s-1361410-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний і банківський термін: особа, яка виписала чек або вексель. Той, хто отримує гроші, — 受取人.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1361410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小切手には振出人の署名が必要だ。
+- READING :: こぎってにはふりだしにんのしょめいがひつようだ。
+- UK :: На чеку потрібен підпис чекодавця.
+- FOCUS :: 振出人
+
+* Sense s-1361410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b8533182a007503c026a751e3db37da98307a856618cdef8e868d4560911ab92
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1361410-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {geldw.} trassant
+*** en-s-1361410-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trekker
+*** en-s-1361410-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: remittent
+*** en-s-1361410-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: afzender
+*** en-s-1361410-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: emittent
+** Ukrainian glosses
+
+* Sense s-1361410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8cb8c2d55ab33ee2d317d66485f6d6182304b54a8dc5efc246602a09dfbe4af3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1361410-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aussteller
+*** en-s-1361410-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wechselaussteller
+*** en-s-1361410-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trassant
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1361410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1361410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふりだしにん
