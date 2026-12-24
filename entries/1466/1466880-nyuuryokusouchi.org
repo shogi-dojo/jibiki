@@ -1,0 +1,116 @@
+#+TITLE: 入力装置
+#+JMDICT_ID: 1466880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にゅうりょくそうち
+#+ROMAJI: nyuuryokusouchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1466880-001
+:PROPERTIES:
+:TEXT: 入力装置
+:END:
+** Reading rd-1466880-001
+:PROPERTIES:
+:TEXT: にゅうりょくそうち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1466880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed6ba2b074d2628f35529f70256c64e2cdd5fc808ad057070c68c0a799d82acd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- input unit
+- input device
+** Ukrainian glosses
+*** uk-s-1466880-001-001
+:PROPERTIES:
+:END:
+- text :: пристрій введення
+** Learner notes
+*** note-s-1466880-001-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, клавіатура, миша або сканер; пара до нього: 出力装置.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1466880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マウスは代表的な入力装置だ。
+- READING :: まうすはだいひょうてきなにゅうりょくそうちだ。
+- UK :: Миша є типовим пристроєм введення.
+- FOCUS :: 入力装置
+
+* Sense s-1466880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a7c2de254e68f4c816c9a8b97141037674dab63edf5b9a3b071693531e39c4d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1466880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eingabegerät
+** Ukrainian glosses
+
+* Sense s-1466880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4729bd2df9189e7a07d0d298e5bf92f34a9d6812c5dc279e10a30fc87f1208f3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1466880-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inorgan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1466880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1466880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にゅうりょくそうち

@@ -1,0 +1,143 @@
+#+TITLE: 特ダネ
+#+JMDICT_ID: 1455040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とくダネ
+#+ROMAJI: tokudane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1455040-001
+:PROPERTIES:
+:TEXT: 特ダネ
+:END:
+** Written form wf-1455040-002
+:PROPERTIES:
+:TEXT: 特種
+:END:
+** Reading rd-1455040-001
+:PROPERTIES:
+:TEXT: とくダネ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 特ダネ
+** Reading rd-1455040-002
+:PROPERTIES:
+:TEXT: とくだね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 特種
+
+* Sense s-1455040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f0e5221289a73c4b7fece0973b31507fd390c8cfa0a75a7051e6c3ee1e67a534
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- exclusive news
+- scoop
+** Ukrainian glosses
+*** uk-s-1455040-001-001
+:PROPERTIES:
+:END:
+- text :: ексклюзивна новина; сенсація
+** Learner notes
+*** note-s-1455040-001-001
+:PROPERTIES:
+:END:
+- UK :: Жаргон журналістів; ダネ — це 種 (たね, тут «матеріал») з одзвінченням. Синонім — スクープ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1455040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 若い記者が特ダネをつかんだ。
+- READING :: わかいきしゃがとくだねをつかんだ。
+- UK :: Молодий журналіст роздобув ексклюзив.
+- FOCUS :: 特ダネ
+
+* Sense s-1455040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 31b94af6ca6ca989df1c22abebb2fe99c71722f373a1c832f6f671b46b763aaa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1455040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sensation
+*** en-s-1455040-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Exklusivnachricht
+*** en-s-1455040-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlagzeile
+** Ukrainian glosses
+
+* Sense s-1455040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5f0d60b668a186ddc4c4c5294d4ad1c39cb0a7b8eeb4750583b85b5c97ee9080
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1455040-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: сенсационная (потрясающая) новость
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1455040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1455040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とくだね

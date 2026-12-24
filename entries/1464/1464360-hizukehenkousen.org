@@ -1,0 +1,97 @@
+#+TITLE: 日付変更線
+#+JMDICT_ID: 1464360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひづけへんこうせん
+#+ROMAJI: hizukehenkousen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1464360-001
+:PROPERTIES:
+:TEXT: 日付変更線
+:END:
+** Reading rd-1464360-001
+:PROPERTIES:
+:TEXT: ひづけへんこうせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1464360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f22f61341df5840cafbaf1350b3f0c6337567f2a120b79552090acbd17effc10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- International Date Line
+** Ukrainian glosses
+*** uk-s-1464360-001-001
+:PROPERTIES:
+:END:
+- text :: лінія зміни дат
+** Learner notes
+*** note-s-1464360-001-001
+:PROPERTIES:
+:END:
+- UK :: Проходить Тихим океаном приблизно вздовж 180-го меридіана. Типові дієслова: 越える, またぐ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1464360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 飛行機は日付変更線を越えた。
+- READING :: ひこうきはひづけへんこうせんをこえた。
+- UK :: Літак перетнув лінію зміни дат.
+- FOCUS :: 日付変更線
+
+* Sense s-1464360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a8ba77ec446a2cc8b6859c58af63d2cf09daff4bfa3af602917a49777373fbdb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1464360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Datumsgrenze
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1464360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1464360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひづけへんこうせん

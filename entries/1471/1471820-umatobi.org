@@ -1,0 +1,197 @@
+#+TITLE: 馬跳び
+#+JMDICT_ID: 1471820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うまとび
+#+ROMAJI: umatobi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1471820-001
+:PROPERTIES:
+:TEXT: 馬跳び
+:END:
+** Written form wf-1471820-002
+:PROPERTIES:
+:TEXT: 馬とび
+:END:
+** Written form wf-1471820-003
+:PROPERTIES:
+:TEXT: 馬飛び
+:END:
+** Written form wf-1471820-004
+:PROPERTIES:
+:TEXT: 馬飛
+:END:
+*** Information
+- sK
+** Written form wf-1471820-005
+:PROPERTIES:
+:TEXT: 馬跳
+:END:
+*** Information
+- sK
+** Reading rd-1471820-001
+:PROPERTIES:
+:TEXT: うまとび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1471820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e032c368baec871ec05282e5540231c2319d1bb74e827f71d9c7278b52d61dd3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (game of) leapfrog
+- leapfrogging
+** Ukrainian glosses
+*** uk-s-1471820-001-001
+:PROPERTIES:
+:END:
+- text :: чехарда; стрибки через партнера
+** Learner notes
+*** note-s-1471820-001-001
+:PROPERTIES:
+:END:
+- UK :: Дитяча гра й гімнастична вправа: один нахиляється, а інший перестрибує, спершись йому на спину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1471820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子供たちが公園で馬跳びをしている。
+- READING :: こどもたちがこうえんでうまとびをしている。
+- UK :: Діти в парку грають у чехарду.
+- FOCUS :: 馬跳び
+
+* Sense s-1471820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 099a9d49bf5307bdf4a4e4b1b4628fc2389d8c0da2681562c9c9b78079d34c2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471820-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: haasje-over
+*** en-s-1471820-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bokspringen
+** Ukrainian glosses
+
+* Sense s-1471820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 65d99feeee7ceb63d85c971f8723b761a1889de0dd7680d07129b9b4713775f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bockspringen
+** Ukrainian glosses
+
+* Sense s-1471820-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 332582fbc1161d5be6415aac178c723c76c4b55b90f72bec47407ab3623f7e19
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471820-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bakugrás
+** Ukrainian glosses
+
+* Sense s-1471820-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ebc62ed8f812dc50e92fdaa53c717e80ed3073f633470d2db01af7d048b795cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471820-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: salto de caballo (juego infantil)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1471820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1471820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うまとび
+** Accent accent-rd-1471820-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1471820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うまとび

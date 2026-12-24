@@ -1,0 +1,165 @@
+#+TITLE: 発行所
+#+JMDICT_ID: 1477430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はっこうじょ
+#+ROMAJI: hakkoujo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1477430-001
+:PROPERTIES:
+:TEXT: 発行所
+:END:
+** Reading rd-1477430-001
+:PROPERTIES:
+:TEXT: はっこうじょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1477430-002
+:PROPERTIES:
+:TEXT: はっこうしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1477430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 317d12f79702140ba5a5db985919d4f8728d824ff2c138b1c51e0f19b3e0572e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- publishing house
+- publishing office
+** Ukrainian glosses
+*** uk-s-1477430-001-001
+:PROPERTIES:
+:END:
+- text :: видавництво; установа-видавець
+** Learner notes
+*** note-s-1477430-001-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється у вихідних даних книжки поруч з іменем видавця; у розмові кажуть 出版社.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1477430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本の最後のページに発行所の名前がある。
+- READING :: ほんのさいごのぺーじにはっこうじょのなまえがある。
+- UK :: На останній сторінці книжки зазначено назву видавництва.
+- FOCUS :: 発行所
+
+* Sense s-1477430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 72dd90bae59a2eca81865ac2a0f62c749da0b0c6d8683558af1cb44198fa1ea2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1477430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verlag
+*** en-s-1477430-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verlagsanstalt
+*** en-s-1477430-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verlagshaus
+** Ukrainian glosses
+
+* Sense s-1477430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0586cb427a918bcdc8a0461b136f006e722f50c62e3462a9a5f85865edea8877
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1477430-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verlagsbuchhandlung
+*** en-s-1477430-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verlagshandlung
+** Ukrainian glosses
+
+* Sense s-1477430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ed694edeeaffbe3282cc107bb30a9eff70d78197fa97ee433009fd084ada61fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1477430-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: издательство
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1477430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1477430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はっこうじょ

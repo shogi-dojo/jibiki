@@ -1,0 +1,101 @@
+#+TITLE: 呑吐
+#+JMDICT_ID: 1457530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どんと
+#+ROMAJI: donto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1457530-001
+:PROPERTIES:
+:TEXT: 呑吐
+:END:
+** Reading rd-1457530-001
+:PROPERTIES:
+:TEXT: どんと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1457530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f6c5a8e7262e7bb30dca39441667413ffa8d04c57feee97636c83b6efe486d8f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+*** Miscellaneous and register
+- form
+** English glosses
+- swallowing and spitting out
+** Ukrainian glosses
+*** uk-s-1457530-001-001
+:PROPERTIES:
+:END:
+- text :: поглинання й викидання
+** Learner notes
+*** note-s-1457530-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; часто образно: гавань чи вокзал «ковтає» й «випускає» потоки людей і суден.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1457530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その駅は毎日、大勢の客を呑吐している。
+- READING :: そのえきはまいにち、おおぜいのきゃくをどんとしている。
+- UK :: Цей вокзал щодня поглинає й випускає юрби пасажирів.
+- FOCUS :: 呑吐
+
+* Sense s-1457530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 052488d78495d50d6d395ef1bbac0b119e4fee709af3c2b00959a9644abf2a60
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1457530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verschlucken und Ausspucken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1457530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1457530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: どんと

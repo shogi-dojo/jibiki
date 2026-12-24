@@ -1,0 +1,168 @@
+#+TITLE: 畑打ち
+#+JMDICT_ID: 1476540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はたうち
+#+ROMAJI: hatauchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1476540-001
+:PROPERTIES:
+:TEXT: 畑打ち
+:END:
+** Reading rd-1476540-001
+:PROPERTIES:
+:TEXT: はたうち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1476540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f859891b79749b6a5f53a085aa8256a88226dd22ea4428ab8603c813f472eac2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- ploughing
+- plowing
+** Ukrainian glosses
+*** uk-s-1476540-001-001
+:PROPERTIES:
+:END:
+- text :: оранка; скопування поля
+** Learner notes
+*** note-s-1476540-001-001
+:PROPERTIES:
+:END:
+- UK :: Навесні землю розпушують перед сівбою; у хайку це сезонне слово весни.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1476540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になると、村では畑打ちが始まる。
+- READING :: はるになると、むらでははたうちがはじまる。
+- UK :: З приходом весни в селі починають скопувати поля.
+- FOCUS :: 畑打ち
+
+* Sense s-1476540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 00604a527cad63a82d4e2866193c745a73d56204b6dde66f39f1ba44b0ba9985
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1476540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pflügen
+*** en-s-1476540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hacken
+*** en-s-1476540-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bereiten des Bodens
+** Ukrainian glosses
+
+* Sense s-1476540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 381b3b535caf8f6a764db7f6761cde2af3e3a00c1b9ba07dfa05e65c1d22bab1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1476540-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szántás
+** Ukrainian glosses
+
+* Sense s-1476540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 49dd7123b3758e249dca07f917b955d71fd48e861562bb705f7941b3213fd947
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1476540-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: plöjning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1476540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1476540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はたうち
+** Accent accent-rd-1476540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1476540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はたうち

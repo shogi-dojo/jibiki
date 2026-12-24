@@ -1,0 +1,106 @@
+#+TITLE: 南岸
+#+JMDICT_ID: 1460030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なんがん
+#+ROMAJI: nangan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1460030-001
+:PROPERTIES:
+:TEXT: 南岸
+:END:
+** Reading rd-1460030-001
+:PROPERTIES:
+:TEXT: なんがん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1460030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6377a80c43bbe7da6a1c98358d49c903b6c94f7d4f322310bb30ba88eb68c311
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- south coast
+- south bank
+** Ukrainian glosses
+*** uk-s-1460030-001-001
+:PROPERTIES:
+:END:
+- text :: південний берег; південне узбережжя
+** Learner notes
+*** note-s-1460030-001-001
+:PROPERTIES:
+:END:
+- UK :: Кажуть про море, річку та озеро; протилежне — 北岸.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1460030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 湖の南岸に小さなホテルがある。
+- READING :: みずうみのなんがんにちいさなほてるがある。
+- UK :: На південному березі озера є невеликий готель.
+- FOCUS :: 南岸
+
+* Sense s-1460030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ecabf345784d096db0a811ff99e8d150358c54b01e1e6b30724d474e1b57d05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1460030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Südküste
+*** en-s-1460030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Südufer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1460030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1460030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なんがん

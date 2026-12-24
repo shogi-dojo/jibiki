@@ -1,0 +1,173 @@
+#+TITLE: 二足のわらじ
+#+JMDICT_ID: 1462640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にそくのわらじ
+#+ROMAJI: nisokunowaraji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1462640-001
+:PROPERTIES:
+:TEXT: 二足のわらじ
+:END:
+** Written form wf-1462640-002
+:PROPERTIES:
+:TEXT: 二足の草鞋
+:END:
+** Written form wf-1462640-003
+:PROPERTIES:
+:TEXT: 二束のわらじ
+:END:
+*** Information
+- iK
+** Written form wf-1462640-004
+:PROPERTIES:
+:TEXT: 二束の草鞋
+:END:
+*** Information
+- sK
+** Reading rd-1462640-001
+:PROPERTIES:
+:TEXT: にそくのわらじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1462640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 93e82aa54251fa41c2f1e6aa59fd3e88f880aef577af8b5ea7a8df59c4d6d152
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- id
+*** Sense information
+- oft. as 〜を履く
+*** Cross-references
+- 二足のわらじを履く
+** English glosses
+- being engaged in two trades at the same time
+- wearing two hats
+- having two irons in the fire
+*** en-s-1462640-001-004
+:PROPERTIES:
+:LANG: eng
+:TYPE: lit
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: two pairs of straw sandals
+** Ukrainian glosses
+*** uk-s-1462640-001-001
+:PROPERTIES:
+:END:
+- text :: дві роботи водночас; поєднання двох занять
+** Learner notes
+*** note-s-1462640-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай 二足のわらじを履く; буквально «дві пари солом'яних сандалів». Часто про дуже різні професії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1462640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は医者と作家の二足のわらじを履いている。
+- READING :: かれはいしゃとさっかのにそくのわらじをはいている。
+- UK :: Він водночас і лікар, і письменник.
+- FOCUS :: 二足のわらじ
+
+* Sense s-1462640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c39645f21eccec0a577e306369fe9987d96acd584af9454275d1ffaf57b8517f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1462640-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± twee uiteenlopende beroepsbezigheden combineren
+** Ukrainian glosses
+
+* Sense s-1462640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 103ab7858b0d53b77f2e3dba269de4f9ddb5ea17d27ec38aefc986e4d0dba606
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1462640-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doppelrolle
+*** en-s-1462640-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tanzen auf verschieden Hochzeiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1462640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1462640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にそくのわらじ
+** Accent accent-rd-1462640-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1462640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にそくのわらじ

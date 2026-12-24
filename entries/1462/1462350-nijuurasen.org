@@ -1,0 +1,101 @@
+#+TITLE: 二重螺旋
+#+JMDICT_ID: 1462350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にじゅうらせん
+#+ROMAJI: nijuurasen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1462350-001
+:PROPERTIES:
+:TEXT: 二重螺旋
+:END:
+** Written form wf-1462350-002
+:PROPERTIES:
+:TEXT: 二重らせん
+:END:
+** Reading rd-1462350-001
+:PROPERTIES:
+:TEXT: にじゅうらせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1462350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5883c96363d6b7be718897729ae63bfdb7d52dec17fa82f85dddd7810d4d7d0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- double helix (structure of DNA)
+** Ukrainian glosses
+*** uk-s-1462350-001-001
+:PROPERTIES:
+:END:
+- text :: подвійна спіраль
+** Learner notes
+*** note-s-1462350-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше про будову ДНК; пишуть також 二重らせん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1462350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: DNAは二重螺旋の形をしている。
+- READING :: DNAはにじゅうらせんのかたちをしている。
+- UK :: ДНК має форму подвійної спіралі.
+- FOCUS :: 二重螺旋
+
+* Sense s-1462350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dfa15ba55e06f4c21db4017c67a02d03fe255f1b1ad35f3f9946364d03a442a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1462350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doppelhelix
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1462350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1462350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にじゅうらせん

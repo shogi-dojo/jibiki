@@ -1,0 +1,138 @@
+#+TITLE: わらべ歌
+#+JMDICT_ID: 1453930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わらべうた
+#+ROMAJI: warabeuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1453930-001
+:PROPERTIES:
+:TEXT: わらべ歌
+:END:
+** Written form wf-1453930-002
+:PROPERTIES:
+:TEXT: わらべ唄
+:END:
+** Written form wf-1453930-003
+:PROPERTIES:
+:TEXT: 童歌
+:END:
+** Written form wf-1453930-004
+:PROPERTIES:
+:TEXT: 童唄
+:END:
+** Reading rd-1453930-001
+:PROPERTIES:
+:TEXT: わらべうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1453930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06d4b1b055872829a89f3e3387423758f05bae208360db3489c8bf88261f6f33
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- children's song
+- nursery song
+** Ukrainian glosses
+*** uk-s-1453930-001-001
+:PROPERTIES:
+:END:
+- text :: дитяча народна пісенька
+** Learner notes
+*** note-s-1453930-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційні пісні, які діти співають під час ігор; авторські пісні для дітей — 童謡.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1453930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母が古いわらべ歌を教えてくれた。
+- READING :: そぼがふるいわらべうたをおしえてくれた。
+- UK :: Бабуся навчила мене давньої дитячої пісеньки.
+- FOCUS :: わらべ歌
+
+* Sense s-1453930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d5858239ca11c65b9e0c3544299d012a391801d4da7d895c18ea806195b4e817
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1453930-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kinderlied
+*** en-s-1453930-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kinderzang
+** Ukrainian glosses
+
+* Sense s-1453930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8893d8eeddab01f6b9bdc3cae601df3611c2a79ec9e0db70c490add01875121d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1453930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kinderlied
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1453930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1453930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わらべうた

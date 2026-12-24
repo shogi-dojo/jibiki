@@ -1,0 +1,123 @@
+#+TITLE: 肉まん
+#+JMDICT_ID: 1463720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にくまん
+#+ROMAJI: nikuman
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1463720-001
+:PROPERTIES:
+:TEXT: 肉まん
+:END:
+** Written form wf-1463720-002
+:PROPERTIES:
+:TEXT: 肉饅
+:END:
+** Reading rd-1463720-001
+:PROPERTIES:
+:TEXT: にくまん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1463720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5e31628a22c9e3d21106f873b6df8323ad684c0a5f93dfd5b96ca37f4f7b6f86
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 肉饅頭
+** English glosses
+- manjū (steamed bun) with meat filling
+** Ukrainian glosses
+*** uk-s-1463720-001-001
+:PROPERTIES:
+:END:
+- text :: нікуман; парова булочка з м'ясом
+** Learner notes
+*** note-s-1463720-001-001
+:PROPERTIES:
+:END:
+- UK :: Узимку їх продають гарячими в мінімаркетах; на заході Японії частіше кажуть 豚まん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1463720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い日はコンビニで肉まんを買う。
+- READING :: さむいひはこんびにでにくまんをかう。
+- UK :: У холодні дні я купую в мінімаркеті парову булочку з м'ясом.
+- FOCUS :: 肉まん
+
+* Sense s-1463720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2a9d941f56ece7d4aa1d0f80a07ffb3e6e2ebd830b5bb7c603dbb28778c0e817
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1463720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fleisch-Manjū
+** Ukrainian glosses
+
+* Sense s-1463720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 67b79fe2952e8917874592a4fe9f406cf8e85c60f24e49b29b153376c4b7f2ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1463720-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: "nikuman": bollo al vapor relleno de carne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1463720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1463720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にくまん

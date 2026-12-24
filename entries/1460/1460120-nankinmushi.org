@@ -1,0 +1,158 @@
+#+TITLE: 南京虫
+#+JMDICT_ID: 1460120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ナンキンむし
+#+ROMAJI: nankinmushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1460120-001
+:PROPERTIES:
+:TEXT: 南京虫
+:END:
+** Reading rd-1460120-001
+:PROPERTIES:
+:TEXT: ナンキンむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1460120-002
+:PROPERTIES:
+:TEXT: ナンキンムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1460120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1b48942d0c458bd694f6c557e920bd8ab96e5a594485ed6851086c08355610c8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 床虱
+** English glosses
+- bed bug (Cimex lectularius)
+- bedbug
+** Ukrainian glosses
+*** uk-s-1460120-001-001
+:PROPERTIES:
+:END:
+- text :: постільна блощиця
+** Learner notes
+*** note-s-1460120-001-001
+:PROPERTIES:
+:END:
+- UK :: Побутова назва; у новинах і в науці частіше トコジラミ, хоча це не воша.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1460120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い宿で南京虫に刺された。
+- READING :: ふるいやどでなんきんむしにさされた。
+- UK :: У старому заїзді мене покусали блощиці.
+- FOCUS :: 南京虫
+
+* Sense s-1460120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a28c8a0e2c22f156a5a4db4363939d6e1fd458d346e464493254f89efc5ecf60
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1460120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bettwanze
+*** en-s-1460120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hauswanze
+*** en-s-1460120-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cimex lectularius
+** Ukrainian glosses
+
+* Sense s-1460120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 90eabf53ea6258a56ff5d0536f40ba752219e5ea16ef8c00fd9aa41435cf03cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1460120-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: goldene Damenuhr
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1460120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1460120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ナンキンむし
+** Accent accent-rd-1460120-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1460120-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ナンキンムシ

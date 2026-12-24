@@ -1,0 +1,254 @@
+#+TITLE: ババ抜き
+#+JMDICT_ID: 1471510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばばぬき
+#+ROMAJI: babanuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1471510-001
+:PROPERTIES:
+:TEXT: ババ抜き
+:END:
+** Written form wf-1471510-002
+:PROPERTIES:
+:TEXT: ばば抜き
+:END:
+** Written form wf-1471510-003
+:PROPERTIES:
+:TEXT: 婆抜き
+:END:
+*** Information
+- rK
+** Reading rd-1471510-001
+:PROPERTIES:
+:TEXT: ばばぬき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1471510-002
+:PROPERTIES:
+:TEXT: ババぬき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1471510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: da98d172ae99b9e4de1861dfdae4c8b17ce04f55cb53a799ad0cd7742044627c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- cards
+** English glosses
+- old maid (game)
+** Ukrainian glosses
+*** uk-s-1471510-001-001
+:PROPERTIES:
+:END:
+- text :: «стара діва» (картярська гра)
+** Learner notes
+*** note-s-1471510-001-001
+:PROPERTIES:
+:END:
+- UK :: Гравці тягнуть карти одне в одного й скидають пари; програє той, у кого лишився джокер.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1471510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨の日は、家族でババ抜きをして遊んだ。
+- READING :: あめのひは、かぞくでばばぬきをしてあそんだ。
+- UK :: У дощові дні ми всією родиною грали в карти, у «стару діву».
+- FOCUS :: ババ抜き
+
+* Sense s-1471510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0f620224c31480b44fcbb065e8e0a7e17fec9498d11317c61f64f2ad95ff00ec
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- sl
+** English glosses
+- living without one's mother-in-law
+** Ukrainian glosses
+*** uk-s-1471510-002-001
+:PROPERTIES:
+:END:
+- text :: життя без свекрухи (тещі)
+** Learner notes
+*** note-s-1471510-002-001
+:PROPERTIES:
+:END:
+- UK :: Жартівливий сленг про подружжя, що живе окремо від свекрухи; гра слів із назвою карткової гри.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1471510-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 16b569c03bc3dd03b6a00f5f9a4d6a78edaf6c8e50604a44094ec6dd59a46aa2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471510-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zustand, wenn eine verheiratete Frau und ihre Schwiegermutter nicht im selben Haus wohnen
+** Ukrainian glosses
+
+* Sense s-1471510-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1414cffcf9298c2ea641e3e26d7fb6eb0f29d934c4e0a6c52b76e4dc530f5f2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1471510-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Babanuki
+*** en-s-1471510-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwarzer Peter (ein Kartenspiel)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1471510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1471510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ばばぬき
+** Accent accent-rd-1471510-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1471510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ばばぬき
+** Accent accent-rd-1471510-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1471510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ばばぬき
+** Accent accent-rd-1471510-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1471510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ババぬき
+** Accent accent-rd-1471510-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1471510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ババぬき
+** Accent accent-rd-1471510-002-003
+:PROPERTIES:
+:TARGET_ID: rd-1471510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ババぬき
