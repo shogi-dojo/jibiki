@@ -1,0 +1,120 @@
+#+TITLE: 和綴じ
+#+JMDICT_ID: 1562160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わとじ
+#+ROMAJI: watoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1562160-001
+:PROPERTIES:
+:TEXT: 和綴じ
+:END:
+** Written form wf-1562160-002
+:PROPERTIES:
+:TEXT: 和とじ
+:END:
+** Reading rd-1562160-001
+:PROPERTIES:
+:TEXT: わとじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1562160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7935a60325434750649dcf0036a5385445ca0421e661a12d121b42c4ccca18bd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- Japanese-style bookbinding
+** Ukrainian glosses
+*** uk-s-1562160-001-001
+:PROPERTIES:
+:END:
+- text :: японська палітурка; традиційне зшивання книжок
+** Learner notes
+*** note-s-1562160-001-001
+:PROPERTIES:
+:END:
+- UK :: Складені навпіл аркуші прошивають ниткою вздовж корінця; західна палітурка — 洋綴じ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1562160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この古い本は和綴じで作られている。
+- READING :: このふるいほんはわとじでつくられている。
+- UK :: Ця стара книжка зшита традиційним японським способом.
+- FOCUS :: 和綴じ
+
+* Sense s-1562160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8f2dcf424e5eba15cc2c0be809cce79a18e9f83ac4726c53d2996e5a44cb73eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Bindung
+** Ukrainian glosses
+
+* Sense s-1562160-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7ce20ff039d9074bacb30b1afe87067ad864449f711f4ff16d01efe8d218f6f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562160-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: im japanischen Stil gebundenes Buch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1562160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1562160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わとじ

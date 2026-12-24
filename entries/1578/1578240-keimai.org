@@ -1,0 +1,124 @@
+#+TITLE: 兄妹
+#+JMDICT_ID: 1578240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいまい
+#+ROMAJI: keimai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1578240-001
+:PROPERTIES:
+:TEXT: 兄妹
+:END:
+** Reading rd-1578240-001
+:PROPERTIES:
+:TEXT: けいまい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1578240-002
+:PROPERTIES:
+:TEXT: きょうだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- gikun
+
+* Sense s-1578240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 283a9f2f11aed30a8331dbedd068337f86996275730faa698dcd3fee59a31327
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- older brother and younger sister
+** Ukrainian glosses
+*** uk-s-1578240-001-001
+:PROPERTIES:
+:END:
+- text :: старший брат і молодша сестра
+** Learner notes
+*** note-s-1578240-001-001
+:PROPERTIES:
+:END:
+- UK :: Читання けいまい книжне й офіційне; у розмові ці ж ієрогліфи зазвичай читають きょうだい.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1578240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 書類には、二人は兄妹の関係にあると書いてある。
+- READING :: しょるいには、ふたりはけいまいのかんけいにあるとかいてある。
+- UK :: У документах зазначено, що ці двоє — брат і молодша сестра.
+- FOCUS :: 兄妹
+
+* Sense s-1578240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 675e14a99fbe873227155b9643f300be532cd3aa1c70516843e65d56058d61c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: älterer Bruder und jüngere Schwester
+** Ukrainian glosses
+
+* Sense s-1578240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e3ed25a4dc88d1c0f55b24aaa8e017f95191fa11f10827a6d9fdbe776bea4b5f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1578240-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hermano mayor y hermana menor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1578240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1578240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいまい

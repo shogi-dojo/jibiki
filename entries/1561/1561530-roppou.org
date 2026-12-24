@@ -1,0 +1,149 @@
+#+TITLE: 六法
+#+JMDICT_ID: 1561530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろっぽう
+#+ROMAJI: roppou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1561530-001
+:PROPERTIES:
+:TEXT: 六法
+:END:
+** Reading rd-1561530-001
+:PROPERTIES:
+:TEXT: ろっぽう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1561530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9c64b581a93b262192544a188ab990f0e1f39cd28eb1465e0c95ea329287dc4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- six codes (constitution, civil code, criminal code, commercial code, code of civil procedure, code of criminal procedure)
+** Ukrainian glosses
+*** uk-s-1561530-001-001
+:PROPERTIES:
+:END:
+- text :: шість основних кодексів
+** Learner notes
+*** note-s-1561530-001-001
+:PROPERTIES:
+:END:
+- UK :: Конституція та п'ять головних кодексів Японії; основа юридичної освіти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1561530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 法学部の学生は、まず六法を学ぶ。
+- READING :: ほうがくぶのがくせいは、まずろっぽうをまなぶ。
+- UK :: Студенти юридичного факультету спершу вивчають шість основних кодексів.
+- FOCUS :: 六法
+
+* Sense s-1561530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8e920da26a426014ef5b897240ed1c7deb3b176e976727479fd639f61007e445
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 六法全書
+** English glosses
+- Compendium of Laws
+** Ukrainian glosses
+*** uk-s-1561530-002-001
+:PROPERTIES:
+:END:
+- text :: збірник законів
+** Learner notes
+*** note-s-1561530-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 六法全書; товстий том, який мають під рукою студенти-правники та юристи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1561530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bba22b11913ada043f0cf26ce043eb276a4b9dce6e8853a9439d45c02a33a282
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1561530-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gesetzeskompendium
+*** en-s-1561530-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kompendium der sechs fundamentalen japanischen Gesetze (Verfassung, Strafgesetz, Zivilgesetz, Handelsgesetz, Strafprozessordnung und Zivilprozessordnung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1561530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1561530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろっぽう
+** Accent accent-rd-1561530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1561530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろっぽう

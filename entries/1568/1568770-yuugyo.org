@@ -1,0 +1,101 @@
+#+TITLE: 遊魚
+#+JMDICT_ID: 1568770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうぎょ
+#+ROMAJI: yuugyo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1568770-001
+:PROPERTIES:
+:TEXT: 遊魚
+:END:
+** Written form wf-1568770-002
+:PROPERTIES:
+:TEXT: 游魚
+:END:
+** Reading rd-1568770-001
+:PROPERTIES:
+:TEXT: ゆうぎょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1568770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 642f70ed81a8e5cee029a7b80ced35fe7b6f14e6d23b3c97923fd15831479e92
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fish swimming about in water
+** Ukrainian glosses
+*** uk-s-1568770-001-001
+:PROPERTIES:
+:END:
+- text :: риба, що плаває у воді
+** Learner notes
+*** note-s-1568770-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; у правилах рибальства 遊漁 з тією самою вимовою означає аматорську риболовлю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1568770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 池の遊魚を眺めながら、お茶を飲んだ。
+- READING :: いけのゆうぎょをながめながら、おちゃをのんだ。
+- UK :: Я пив чай, милуючись рибками, що плавали в ставку.
+- FOCUS :: 遊魚
+
+* Sense s-1568770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d139146fc5763c980ffd6311939a46060d0349582863f6e576bebff0dd4afd3b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1568770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwimmender Fisch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1568770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1568770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆうぎょ

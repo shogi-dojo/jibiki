@@ -1,0 +1,128 @@
+#+TITLE: ぶりっ子
+#+JMDICT_ID: 1574990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶりっこ
+#+ROMAJI: burikko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1574990-001
+:PROPERTIES:
+:TEXT: ぶりっ子
+:END:
+** Reading rd-1574990-001
+:PROPERTIES:
+:TEXT: ぶりっこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1574990-002
+:PROPERTIES:
+:TEXT: ブリッコ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1574990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3a4da8e666fc4b7edff8ca1cb56ced37a58fd256aca00ea392ef2b6298a8874b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Miscellaneous and register
+- derog
+- col
+*** Cross-references
+- ぶる・1
+** English glosses
+- woman or girl who acts cute by playing innocent and helpless
+** Ukrainian glosses
+*** uk-s-1574990-001-001
+:PROPERTIES:
+:END:
+- text :: дівчина, що вдає із себе милу й безпорадну
+** Learner notes
+*** note-s-1574990-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне зневажливе слово; поширилося у 1980-х. Також про саму поведінку: ぶりっ子する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1574990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの子は男の人の前でだけぶりっ子になる。
+- READING :: あのこはおとこのひとのまえでだけぶりっこになる。
+- UK :: Вона вдає із себе милу дівчинку лише перед чоловіками.
+- FOCUS :: ぶりっ子
+
+* Sense s-1574990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 67ffccdcd85750b9a270f99cc116b5f477fe38e482452dbd6f14c95ee77a0a62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1574990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: junge Mädchen und Frauen mit geziert-süßem Verhalten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1574990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1574990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶりっこ
+** Accent accent-rd-1574990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1574990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ブリッコ

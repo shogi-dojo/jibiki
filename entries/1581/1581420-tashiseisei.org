@@ -1,0 +1,166 @@
+#+TITLE: 多士済々
+#+JMDICT_ID: 1581420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たしせいせい
+#+ROMAJI: tashiseisei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1581420-001
+:PROPERTIES:
+:TEXT: 多士済々
+:END:
+** Written form wf-1581420-002
+:PROPERTIES:
+:TEXT: 多士済済
+:END:
+** Reading rd-1581420-001
+:PROPERTIES:
+:TEXT: たしせいせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1581420-002
+:PROPERTIES:
+:TEXT: たしさいさい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1581420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6fa0d3655e2130914fd2d481d5601ca17f1e8558a639c51f0d6d6227de4734e6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-na
+- adj-no
+- adj-t
+- adv-to
+*** Miscellaneous and register
+- yoji
+** English glosses
+- galaxy of able persons
+- collection of intellectuals
+** Ukrainian glosses
+*** uk-s-1581420-001-001
+:PROPERTIES:
+:END:
+- text :: сузір'я талантів; багато видатних людей
+** Learner notes
+*** note-s-1581420-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжний вислів китайського походження; часто читають і たしさいさい.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1581420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この研究室は多士済々だ。
+- READING :: このけんきゅうしつはたしせいせいだ。
+- UK :: У цій лабораторії ціле сузір'я талантів.
+- FOCUS :: 多士済々
+
+* Sense s-1581420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ab2b609ed366b5894309ad9d0b47b967ac76a9eec6a15245dbde7ffa0cf7e2b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1581420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vielbegabt
+*** en-s-1581420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: viele Begabte
+*** en-s-1581420-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: viele begabte Leute
+** Ukrainian glosses
+
+* Sense s-1581420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 68f83beeb0a5d5ad0ce712608f0c3adcb3287831101172a82fd6883d32f7753e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1581420-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reunión o coincidencia de muchas personas de gran valía
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1581420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1581420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たしせいせい
+** Accent accent-rd-1581420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1581420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たしさいさい

@@ -1,0 +1,139 @@
+#+TITLE: 千度
+#+JMDICT_ID: 1581040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんど
+#+ROMAJI: sendo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1581040-001
+:PROPERTIES:
+:TEXT: 千度
+:END:
+** Reading rd-1581040-001
+:PROPERTIES:
+:TEXT: せんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1581040-002
+:PROPERTIES:
+:TEXT: ちたび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1581040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 828b2c4887f27c4744af194401bc405cece8caa6385ece7693790d2bd72251be
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- thousand times
+** Ukrainian glosses
+*** uk-s-1581040-001-001
+:PROPERTIES:
+:END:
+- text :: тисяча разів
+** Learner notes
+*** note-s-1581040-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто про молитву: 千度参り — тисячу разів обійти святиню; переносно «безліч разів».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1581040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は神社で千度参りをした。
+- READING :: はははじんじゃでせんどまいりをした。
+- UK :: Мати тисячу разів обійшла святилище з молитвою.
+- FOCUS :: 千度
+
+* Sense s-1581040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1e0f00bc7efb5664c9a5eec0c6d2f59238f929c061d228213e1dac73be967783
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1581040-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) тысячу раз
+** Ukrainian glosses
+
+* Sense s-1581040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7f00b12c45962a235f4607e395b95ee1512599883a600b9315c63bb167ab793d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1581040-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: åter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1581040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1581040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せんど
+** Accent accent-rd-1581040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1581040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちたび

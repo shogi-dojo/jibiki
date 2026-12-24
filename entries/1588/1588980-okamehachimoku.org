@@ -1,0 +1,155 @@
+#+TITLE: 岡目八目
+#+JMDICT_ID: 1588980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おかめはちもく
+#+ROMAJI: okamehachimoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1588980-001
+:PROPERTIES:
+:TEXT: 岡目八目
+:END:
+** Written form wf-1588980-002
+:PROPERTIES:
+:TEXT: 傍目八目
+:END:
+** Reading rd-1588980-001
+:PROPERTIES:
+:TEXT: おかめはちもく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1588980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 70b26628d74af1bb1d1c8570a7cb36279b176cc630bc4c6da7093e862a4c41e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- yoji
+** English glosses
+- bystander's vantage point
+- outsider's better grasp of the situation
+** Ukrainian glosses
+*** uk-s-1588980-001-001
+:PROPERTIES:
+:END:
+- text :: збоку видніше
+** Learner notes
+*** note-s-1588980-001-001
+:PROPERTIES:
+:END:
+- UK :: Про те, що стороння людина тверезіше оцінює ситуацію, ніж її учасники.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1588980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 岡目八目で、横で見ている人のほうがよく分かる。
+- READING :: おかめはちもくで、よこでみているひとのほうがよくわかる。
+- UK :: Збоку видніше: той, хто просто спостерігає, розуміє краще.
+- FOCUS :: 岡目八目
+
+* Sense s-1588980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3654556e1673174db72bf2a897df04f46f5869d5cb8de8c4eef9bfba2fae78ef
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- yoji
+** English glosses
+- onlookers see more of the game than the players do
+*** en-s-1588980-002-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: lit
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: people watching a game of go see eight moves further ahead
+** Ukrainian glosses
+*** uk-s-1588980-002-001
+:PROPERTIES:
+:END:
+- text :: глядач бачить більше за гравців
+** Learner notes
+*** note-s-1588980-002-001
+:PROPERTIES:
+:END:
+- UK :: Образ із гри ґо: той, хто стежить за партією збоку, бачить на вісім ходів далі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1588980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 15efbe0abd27b3d366f0cbc9c42decb8878fb3d1d4ed093e12b025eba20208e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1588980-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± de toeschouwers zien beter wat er gebeurt dan de deelnemers
+** Ukrainian glosses
+
+* Sense s-1588980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: af14516a081ffebe3df441d7ca26bd061a719cd4a0fd8247c23ae37abda4e00b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1588980-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Außenstehende sehen die Dinge objektiver als Beteiligte
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1588980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1588980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おかめはちもく

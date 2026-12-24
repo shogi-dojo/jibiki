@@ -1,0 +1,160 @@
+#+TITLE: 作す
+#+JMDICT_ID: 1563800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なす
+#+ROMAJI: nasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1563800-001
+:PROPERTIES:
+:TEXT: 作す
+:END:
+** Written form wf-1563800-002
+:PROPERTIES:
+:TEXT: 做す
+:END:
+** Reading rd-1563800-001
+:PROPERTIES:
+:TEXT: なす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1563800-002
+:PROPERTIES:
+:TEXT: さくす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 作す
+*** Information
+- ok
+
+* Sense s-1563800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9565312655f04117d9f5155a1f67dd4fa891ea521dd96ccd94516a7f77e9d99
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+*** Cross-references
+- 作る・1
+** English glosses
+- to make
+** Ukrainian glosses
+*** uk-s-1563800-001-001
+:PROPERTIES:
+:END:
+- text :: робити; створювати; утворювати
+** Learner notes
+*** note-s-1563800-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне написання; зазвичай пишуть 成す або 為す, а в побуті кажуть 作る чи する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1563800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は一代で大きな財を作した。
+- READING :: かれはいちだいでおおきなざいをなした。
+- UK :: Він за одне життя створив великий статок.
+- FOCUS :: 作した
+
+* Sense s-1563800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 641fa9e1a616f41ae0160fd191c382d20d8227dd9b0654805bf655fa4f75b1b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1563800-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: -tat
+*** en-s-1563800-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: -tet
+*** en-s-1563800-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: házi gyártmány
+*** en-s-1563800-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megteremt
+*** en-s-1563800-002-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: teremt
+*** en-s-1563800-002-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tesz vmivé
+*** en-s-1563800-002-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: válik belőle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1563800-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1563800-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さくす

@@ -1,0 +1,140 @@
+#+TITLE: 令旨
+#+JMDICT_ID: 1585220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうじ
+#+ROMAJI: ryouji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1585220-001
+:PROPERTIES:
+:TEXT: 令旨
+:END:
+** Reading rd-1585220-001
+:PROPERTIES:
+:TEXT: りょうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1585220-002
+:PROPERTIES:
+:TEXT: れいし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1585220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 382ee9cc7441c405f22ea1f72895e8d9e7f849e577f4a644b74785884befba63
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- prince's message
+- command of a prince
+** Ukrainian glosses
+*** uk-s-1585220-001-001
+:PROPERTIES:
+:END:
+- text :: наказ принца; послання принца
+** Learner notes
+*** note-s-1585220-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний документ від імені принца чи імператриці; наказ самого імператора — 綸旨 або 勅.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1585220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 武士たちは親王の令旨を受けて兵を挙げた。
+- READING :: ぶしたちはしんのうのりょうじをうけてへいをあげた。
+- UK :: Отримавши наказ принца, воїни підняли військо.
+- FOCUS :: 令旨
+
+* Sense s-1585220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6cef81a36686c8358713e7889188e86465c6dbbea3ad4395a463628ab591f9f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schriftlicher Befehl der Kaiserin, des Kronprinzen oder eines Mitgliedes der kaiserlichen Familie
+** Ukrainian glosses
+
+* Sense s-1585220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1938629a5657f8a64b7117faf2536f05d9ed3d0a0e342957b4e5333682b254e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585220-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) высказывание, послание (членов императорской фамилии)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1585220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1585220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうじ
+** Accent accent-rd-1585220-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1585220-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: れいし

@@ -1,0 +1,149 @@
+#+TITLE: 修造
+#+JMDICT_ID: 1579810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅぞう
+#+ROMAJI: shuzou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1579810-001
+:PROPERTIES:
+:TEXT: 修造
+:END:
+** Reading rd-1579810-001
+:PROPERTIES:
+:TEXT: しゅぞう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1579810-002
+:PROPERTIES:
+:TEXT: しゅうぞう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1579810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35ac69167cfb399d06503f46e779a1ef3640018cfce4127b462adc6ebfe3d4db
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- repairing (a temple, shrine, etc.)
+** Ukrainian glosses
+*** uk-s-1579810-001-001
+:PROPERTIES:
+:END:
+- text :: ремонт; відбудова (храму, святилища)
+** Learner notes
+*** note-s-1579810-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово з історичних текстів; звичайний відповідник — 修理, 修復.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1579810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 村人は金を出し合って寺を修造した。
+- READING :: むらびとはかねをだしあっててらをしゅぞうした。
+- UK :: Селяни склалися грошима й відремонтували храм.
+- FOCUS :: 修造
+
+* Sense s-1579810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 16546894b35a56ace4056dc4926476a0c841c58312c384be28995fcbe153d7b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1579810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reparieren
+*** en-s-1579810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reparatur (eines Gebäudes)
+** Ukrainian glosses
+
+* Sense s-1579810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1682355ff93f5285e3578e0b9d08ea8a06e9ae651cb7f0df59f44858e6578b9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1579810-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lagning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1579810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1579810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゅぞう
+** Accent accent-rd-1579810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1579810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゅうぞう

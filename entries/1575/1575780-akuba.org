@@ -1,0 +1,146 @@
+#+TITLE: 悪馬
+#+JMDICT_ID: 1575780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あくば
+#+ROMAJI: akuba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1575780-001
+:PROPERTIES:
+:TEXT: 悪馬
+:END:
+** Reading rd-1575780-001
+:PROPERTIES:
+:TEXT: あくば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1575780-002
+:PROPERTIES:
+:TEXT: あくめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1575780-003
+:PROPERTIES:
+:TEXT: あくうま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1575780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b0e9f124cf214c3a703dab216a59f682ae890fa7f456e664479f372221f4fa9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wild horse
+- unmanageable horse
+** Ukrainian glosses
+*** uk-s-1575780-001-001
+:PROPERTIES:
+:END:
+- text :: норовливий кінь; неприборканий кінь
+** Learner notes
+*** note-s-1575780-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; у розмові кажуть 暴れ馬.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1575780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 若い武士は悪馬を上手に乗りこなした。
+- READING :: わかいぶしはあくばをじょうずにのりこなした。
+- UK :: Молодий самурай вправно приборкав норовливого коня.
+- FOCUS :: 悪馬
+
+* Sense s-1575780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 85a2cc8fed1c28221eb3ca15f49b350f65b58ddf143ae1a28188e24868e8a815
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1575780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bösartiges Pferd
+*** en-s-1575780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wildes Pferd
+** Ukrainian glosses
+
+* Sense s-1575780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3dbe213d2f6824def41a24c8c787c14556b0b932162544ed8840ebdd1b7e56b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1575780-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: caballo salvaje
+*** en-s-1575780-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: caballo indomable
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1575780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1575780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あくば

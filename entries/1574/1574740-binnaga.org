@@ -1,0 +1,160 @@
+#+TITLE: 鬢長
+#+JMDICT_ID: 1574740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ビンナガ
+#+ROMAJI: binnaga
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1574740-001
+:PROPERTIES:
+:TEXT: 鬢長
+:END:
+*** Information
+- rK
+** Reading rd-1574740-001
+:PROPERTIES:
+:TEXT: ビンナガ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1574740-002
+:PROPERTIES:
+:TEXT: びんなが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1574740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca5214938aa9c672386a4a59d64936b8927839bc6ea119e521c4dcf13cf83420
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- albacore (Thunnus alalunga)
+- longfin tuna
+** Ukrainian glosses
+*** uk-s-1574740-001-001
+:PROPERTIES:
+:END:
+- text :: альбакор; довгоперий тунець
+** Learner notes
+*** note-s-1574740-001-001
+:PROPERTIES:
+:END:
+- UK :: Має дуже довгі грудні плавці; м'ясо світле, йде на консерви й недорогі суші. У крамницях також びんちょう.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1574740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鬢長は缶詰によく使われる。
+- READING :: びんながはかんづめによくつかわれる。
+- UK :: З довгоперого тунця часто роблять консерви.
+- FOCUS :: 鬢長
+
+* Sense s-1574740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a80663034e79929dc298598377d454c1e71870bb98fd15851334be685f2111b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1574740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weißer Thunfisch
+*** en-s-1574740-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Germo
+*** en-s-1574740-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Thunnus alalunga
+** Ukrainian glosses
+
+* Sense s-1574740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7f2229c96afb689a058f5d8922a6203d8a1b8e29ecd9907ca8bfe957c64049a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1574740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ихт.) длиннопёрый тунец альбакор, Thynnus(-germo) alalunga (Gmel.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1574740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1574740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ビンナガ
+** Accent accent-rd-1574740-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1574740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: びんなが

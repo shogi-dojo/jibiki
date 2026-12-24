@@ -1,0 +1,135 @@
+#+TITLE: 凡々
+#+JMDICT_ID: 1603750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぼんぼん
+#+ROMAJI: bonbon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1603750-001
+:PROPERTIES:
+:TEXT: 凡々
+:END:
+** Written form wf-1603750-002
+:PROPERTIES:
+:TEXT: 凡凡
+:END:
+** Reading rd-1603750-001
+:PROPERTIES:
+:TEXT: ぼんぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1603750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 119eede37dc5d167d0685a6d27de5aa608c3e5b05bf64f11bc374679c64029ca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-t
+- adv-to
+** English glosses
+- ordinary
+- usual
+** Ukrainian glosses
+*** uk-s-1603750-001-001
+:PROPERTIES:
+:END:
+- text :: звичайний; пересічний
+** Learner notes
+*** note-s-1603750-001-001
+:PROPERTIES:
+:END:
+- UK :: Окремо вживається рідко, у формах 凡々と та 凡々たる; звичніше 平々凡々.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1603750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 私は凡々たる会社員にすぎない。
+- READING :: わたしはぼんぼんたるかいしゃいんにすぎない。
+- UK :: Я лише пересічний службовець.
+- FOCUS :: 凡々
+
+* Sense s-1603750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14b84759db87d9f5a8113dba16cd5fa516ec7d1008adaa901127e3f7b54c07c1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1603750-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: általános
+*** en-s-1603750-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: átlagos
+*** en-s-1603750-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hétköznapi
+*** en-s-1603750-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: közönséges
+*** en-s-1603750-002-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szokásos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1603750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1603750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぼんぼん

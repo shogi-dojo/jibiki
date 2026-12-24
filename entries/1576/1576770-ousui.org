@@ -1,0 +1,182 @@
+#+TITLE: 黄水
+#+JMDICT_ID: 1576770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おうすい
+#+ROMAJI: ousui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1576770-001
+:PROPERTIES:
+:TEXT: 黄水
+:END:
+** Reading rd-1576770-001
+:PROPERTIES:
+:TEXT: おうすい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1576770-002
+:PROPERTIES:
+:TEXT: きみず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1576770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a09da2e31a2166e11f233d46f650889c564d07baefb85ce213b082cfc3b5a638
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bile
+- gall
+** Ukrainian glosses
+*** uk-s-1576770-001-001
+:PROPERTIES:
+:END:
+- text :: жовч, що виходить із блюванням
+** Learner notes
+*** note-s-1576770-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне слово, трапляється в медицині; сама жовч у медицині — 胆汁.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1576770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 何も食べられず、黄水を吐いた。
+- READING :: なにもたべられず、おうすいをはいた。
+- UK :: Він нічого не міг їсти й блював жовчю.
+- FOCUS :: 黄水
+
+* Sense s-1576770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f5bd47c54c45bc4b60a2fe53246c1233d3ead1ad5e67c4cc147d507375c6e428
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1576770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallenflüssigkeit
+** Ukrainian glosses
+
+* Sense s-1576770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9b9ff80911db3eb85a189708f772eb2b2177d0a5cf54c5fce15f8abf04fe2550
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1576770-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: epe
+*** en-s-1576770-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gubacs
+*** en-s-1576770-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keserűség
+*** en-s-1576770-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: malícia
+** Ukrainian glosses
+
+* Sense s-1576770-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ecd6ff117a30f5e64bfea5d2af6bbcfa8a75c92ae89e9095a1580edeb6631e8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1576770-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (разг.) жёлчь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1576770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1576770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おうすい
+** Accent accent-rd-1576770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1576770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きみず

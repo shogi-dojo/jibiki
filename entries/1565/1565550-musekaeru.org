@@ -1,0 +1,202 @@
+#+TITLE: むせ返る
+#+JMDICT_ID: 1565550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むせかえる
+#+ROMAJI: musekaeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1565550-001
+:PROPERTIES:
+:TEXT: むせ返る
+:END:
+** Written form wf-1565550-002
+:PROPERTIES:
+:TEXT: 噎せ返る
+:END:
+** Written form wf-1565550-003
+:PROPERTIES:
+:TEXT: 咽せ返る
+:END:
+*** Information
+- rK
+** Reading rd-1565550-001
+:PROPERTIES:
+:TEXT: むせかえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1565550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5aded6e2da650d850eb5b4890a1faf442e44d7efce5843f793dac70248eb30b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to choke
+- to be choked (by)
+** Ukrainian glosses
+*** uk-s-1565550-001-001
+:PROPERTIES:
+:END:
+- text :: задихатися; закашлюватися
+** Learner notes
+*** note-s-1565550-001-001
+:PROPERTIES:
+:END:
+- UK :: Від диму, запаху, спеки чи їжі, що потрапила не в те горло; часто むせ返るような匂い.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1565550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部屋は煙でむせ返るほどだった。
+- READING :: へやはけむりでむせかえるほどだった。
+- UK :: У кімнаті було так димно, що аж дух перехоплювало.
+- FOCUS :: むせ返る
+
+* Sense s-1565550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8329b085132cdfa7d8e0b3817ed152f71ba74c74779125570da051e2b7227297
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to sob convulsively
+** Ukrainian glosses
+*** uk-s-1565550-002-001
+:PROPERTIES:
+:END:
+- text :: захлинатися слізьми; ридати
+** Learner notes
+*** note-s-1565550-002-001
+:PROPERTIES:
+:END:
+- UK :: Літературне значення: коли від плачу перехоплює подих.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1565550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 87311f47ff4226107d23df08a5257b5c3aa0e5e6f80e5b54b47bae9c773de26a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1565550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ersticken
+** Ukrainian glosses
+
+* Sense s-1565550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c5964b198c2ff994f12ce5360957e43be47816f61356c829ea906afad97add56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1565550-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vor Tränen fast ersticken
+** Ukrainian glosses
+
+* Sense s-1565550-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9c9a4e09b1a3e33845613445fdb9a6d0ccc52c55be7d5be06c9d6094fbebc438
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1565550-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fojtogat
+*** en-s-1565550-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fulladozik
+*** en-s-1565550-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megfullad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1565550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1565550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むせかえる
+** Accent accent-rd-1565550-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1565550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むせかえる

@@ -1,0 +1,97 @@
+#+TITLE: 石槨
+#+JMDICT_ID: 1596085
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せっかく
+#+ROMAJI: sekkaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1596085-001
+:PROPERTIES:
+:TEXT: 石槨
+:END:
+** Reading rd-1596085-001
+:PROPERTIES:
+:TEXT: せっかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1596085-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d3d5d124c8ddd4840e143ec1df6d3a8344043c0ed94c3f06805a24f0f6d88951
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stone burial chamber
+** Ukrainian glosses
+*** uk-s-1596085-001-001
+:PROPERTIES:
+:END:
+- text :: кам'яна поховальна камера; зовнішній кам'яний саркофаг
+** Learner notes
+*** note-s-1596085-001-001
+:PROPERTIES:
+:END:
+- UK :: Археологічний термін: кам'яна оболонка, у яку вміщували труну. Сама кам'яна труна — 石棺.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1596085-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古墳の中から石槨が見つかった。
+- READING :: こふんのなかからせっかくがみつかった。
+- UK :: У кургані знайшли кам'яну поховальну камеру.
+- FOCUS :: 石槨
+
+* Sense s-1596085-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c235282098d931bc8102dd5268df10da1c7ba1e44b35ac9e57c7a2091f1feb4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1596085-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steinkammer eines Grabmals o. Ä. für den Sarg
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1596085-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1596085-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せっかく

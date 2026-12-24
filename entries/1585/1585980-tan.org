@@ -1,0 +1,120 @@
+#+TITLE: 貪
+#+JMDICT_ID: 1585980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たん
+#+ROMAJI: tan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1585980-001
+:PROPERTIES:
+:TEXT: 貪
+:END:
+** Reading rd-1585980-001
+:PROPERTIES:
+:TEXT: たん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1585980-002
+:PROPERTIES:
+:TEXT: とん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1585980-003
+:PROPERTIES:
+:TEXT: どん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1585980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7bb3bac14ce2b804ecc514dd8cd98cfa0b52f73d64319995c9f9d5d94ac0aa47
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- coveting
+** Ukrainian glosses
+*** uk-s-1585980-001-001
+:PROPERTIES:
+:END:
+- text :: жадібність; пожадливість
+** Learner notes
+*** note-s-1585980-001-001
+:PROPERTIES:
+:END:
+- UK :: Окремо вживається рідко; звичні слова з цим знаком — 貪欲, 貪る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1585980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 人の貪の心には限りがない。
+- READING :: ひとのたんのこころにはかぎりがない。
+- UK :: Людська жадібність не знає меж.
+- FOCUS :: 貪
+
+* Sense s-1585980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ee33cf4ecb61debf01aec20f1fb231f52f65a82f1f180e2a531ab4b9f1c3088
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- Buddh
+*** Sense information
+- usu. とん
+** English glosses
+- raga (desire)
+** Ukrainian glosses
+*** uk-s-1585980-002-001
+:PROPERTIES:
+:END:
+- text :: рага; пристрасне бажання
+** Learner notes
+*** note-s-1585980-002-001
+:PROPERTIES:
+:END:
+- UK :: Одна з трьох отрут буддизму поряд із гнівом і невіглаством; у цьому сенсі зазвичай читають とん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-1585980-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1585980-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: どん

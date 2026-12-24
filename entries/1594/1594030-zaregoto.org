@@ -1,0 +1,168 @@
+#+TITLE: 戯れ事
+#+JMDICT_ID: 1594030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざれごと
+#+ROMAJI: zaregoto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1594030-001
+:PROPERTIES:
+:TEXT: 戯れ事
+:END:
+** Written form wf-1594030-002
+:PROPERTIES:
+:TEXT: 戯事
+:END:
+*** Information
+- sK
+** Written form wf-1594030-003
+:PROPERTIES:
+:TEXT: ざれ事
+:END:
+*** Information
+- sK
+** Reading rd-1594030-001
+:PROPERTIES:
+:TEXT: ざれごと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1594030-002
+:PROPERTIES:
+:TEXT: たわむれごと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1594030-003
+:PROPERTIES:
+:TEXT: ざれこと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1594030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 20b652c3b1a47ffec02fcd8ba0aa6d203070d3b5c87db8ff4204637a2e296330
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- prank
+- practical joke
+** Ukrainian glosses
+*** uk-s-1594030-001-001
+:PROPERTIES:
+:END:
+- text :: пустощі; витівка
+** Learner notes
+*** note-s-1594030-001-001
+:PROPERTIES:
+:END:
+- UK :: Дещо старомодне слово; омонім 戯れ言 означає жартівливі слова.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1594030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ただの戯れ事だから、怒らないでください。
+- READING :: ただのざれごとだから、おこらないでください。
+- UK :: Це лише пустощі, тож не гнівайтеся.
+- FOCUS :: 戯れ事
+
+* Sense s-1594030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d6aa1140fe25cf6c2750f4690924ec4249b2c672802dc92e80e491d20001afa4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1594030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Streich
+*** en-s-1594030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unfug
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1594030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1594030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ざれごと
+** Accent accent-rd-1594030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1594030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たわむれごと
+** Accent accent-rd-1594030-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1594030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 6
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たわむれごと

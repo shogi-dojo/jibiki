@@ -1,0 +1,181 @@
+#+TITLE: 卍巴
+#+JMDICT_ID: 1564970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まんじともえ
+#+ROMAJI: manjitomoe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1564970-001
+:PROPERTIES:
+:TEXT: 卍巴
+:END:
+** Reading rd-1564970-001
+:PROPERTIES:
+:TEXT: まんじともえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1564970-002
+:PROPERTIES:
+:TEXT: まんじどもえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1564970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8aff6eb8c49a9d8de1cef3a3004ff86f0e2e86c6d5a4b5eb74cb781a6df3fbef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- n
+** English glosses
+- (fighting) in a confused mass
+- (falling) in swirls
+- (falling) in whirls
+** Ukrainian glosses
+*** uk-s-1564970-001-001
+:PROPERTIES:
+:END:
+- text :: упереміш; вихором; у вирі сутички
+** Learner notes
+*** note-s-1564970-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжний образ візерунків, що закручуються: про бій, де всі змішалися, або густий снігопад.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1564970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 両軍は卍巴と入り乱れて戦った。
+- READING :: りょうぐんはまんじともえといりみだれてたたかった。
+- UK :: Обидва війська билися, змішавшись у суцільному вирі.
+- FOCUS :: 卍巴
+
+* Sense s-1564970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6004b6fb964b58310307586a5b4881a19b597252756b49fb0e16b044ad1f7cec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1564970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wirbelnd
+*** en-s-1564970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wirbeln
+*** en-s-1564970-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wirbelndes Fallen
+*** en-s-1564970-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wirbelnd
+*** en-s-1564970-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wirr
+*** en-s-1564970-002-006
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verworren
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1564970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1564970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: まんじともえ
+** Accent accent-rd-1564970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1564970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: まんじともえ
+** Accent accent-rd-1564970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1564970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: まんじどもえ

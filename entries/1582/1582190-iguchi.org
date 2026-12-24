@@ -1,0 +1,125 @@
+#+TITLE: 兎唇
+#+JMDICT_ID: 1582190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いぐち
+#+ROMAJI: iguchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1582190-001
+:PROPERTIES:
+:TEXT: 兎唇
+:END:
+** Written form wf-1582190-002
+:PROPERTIES:
+:TEXT: 欠唇
+:END:
+** Reading rd-1582190-001
+:PROPERTIES:
+:TEXT: いぐち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- gikun
+
+* Sense s-1582190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 412897969d3ec33eae8f52edfd49bdebef455f85970075696d850d4dda4103ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- sens
+- dated
+*** Cross-references
+- 口唇裂
+** English glosses
+- harelip
+- cleft lip
+** Ukrainian glosses
+*** uk-s-1582190-001-001
+:PROPERTIES:
+:END:
+- text :: розщілина губи
+** Learner notes
+*** note-s-1582190-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле слово, нині вважається образливим; медичний термін — 口唇裂.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1582190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兎唇は古い言葉で、今は口唇裂と言う。
+- READING :: いぐちはふるいことばで、いまはこうしんれつという。
+- UK :: «Іґучі» — застаріле слово, тепер кажуть «кошінрецу» (розщілина губи).
+- FOCUS :: 兎唇
+
+* Sense s-1582190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6edfce16b14b2f7c63408dc892399dcd5821b1dc37e8e509105f9e11f41c51ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1582190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cheiloschisis
+*** en-s-1582190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lippenspalte
+*** en-s-1582190-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hasenscharte
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1582190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1582190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いぐち

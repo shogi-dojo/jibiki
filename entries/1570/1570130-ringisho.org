@@ -1,0 +1,118 @@
+#+TITLE: 稟議書
+#+JMDICT_ID: 1570130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんぎしょ
+#+ROMAJI: ringisho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1570130-001
+:PROPERTIES:
+:TEXT: 稟議書
+:END:
+** Written form wf-1570130-002
+:PROPERTIES:
+:TEXT: 禀議書
+:END:
+** Reading rd-1570130-001
+:PROPERTIES:
+:TEXT: りんぎしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1570130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7c6fac32947fc954439e80ff014f7453d439a1655a1cc6d204567b46ed0b1bf2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- document circulated to staff to obtain approval (for a decision, policy, etc.)
+** Ukrainian glosses
+*** uk-s-1570130-001-001
+:PROPERTIES:
+:END:
+- text :: службова записка на погодження
+** Learner notes
+*** note-s-1570130-001-001
+:PROPERTIES:
+:END:
+- UK :: Документ японських фірм: його по черзі затверджують печатками керівники різних рівнів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1570130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい機械を買うために、稟議書を書いた。
+- READING :: あたらしいきかいをかうために、りんぎしょをかいた。
+- UK :: Щоб купити нове обладнання, я склав записку на погодження.
+- FOCUS :: 稟議書
+
+* Sense s-1570130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c4684cea2c4be86403737151ca7111ffdc1d62568b4bccd1dfb56acd3753e362
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1570130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umlaufakte (zur Entscheidungsfindung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1570130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1570130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りんぎしょ
+** Accent accent-rd-1570130-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1570130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りんぎしょ

@@ -1,0 +1,158 @@
+#+TITLE: 兵仗
+#+JMDICT_ID: 1583860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうじょう
+#+ROMAJI: hyoujou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1583860-001
+:PROPERTIES:
+:TEXT: 兵仗
+:END:
+** Reading rd-1583860-001
+:PROPERTIES:
+:TEXT: ひょうじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1583860-002
+:PROPERTIES:
+:TEXT: へいじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1583860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee9ed62743602dfd4d7ecd26e605479a2e8239048930d584f72cda3794a9cb60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- arms
+- armed soldier
+** Ukrainian glosses
+*** uk-s-1583860-001-001
+:PROPERTIES:
+:END:
+- text :: зброя; озброєний воїн
+** Learner notes
+*** note-s-1583860-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне слово; так називали й озброєну варту, яку двір дозволяв мати вельможам.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1583860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兵仗を持った者が門を守っていた。
+- READING :: ひょうじょうをもったものがもんをまもっていた。
+- UK :: Браму охороняли люди зі зброєю.
+- FOCUS :: 兵仗
+
+* Sense s-1583860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6d54ac519ee429a224489ab19fec3802e6ebf49d7510e966e954f103c2d960d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1583860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vom Gefolge getragene Waffen
+** Ukrainian glosses
+
+* Sense s-1583860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 13265bcfcd6bef5524f6dd8bb182f173719bae5f5811ec683397414468a3d3e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1583860-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gefolge
+** Ukrainian glosses
+
+* Sense s-1583860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 542f8c85fab014bf705e3dfc8783f7e08e3cc180d05e50de50aa45f039e88f30
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1583860-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fegyver
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1583860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1583860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひょうじょう
+** Accent accent-rd-1583860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1583860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へいじょう

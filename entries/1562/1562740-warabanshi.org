@@ -1,0 +1,165 @@
+#+TITLE: わら半紙
+#+JMDICT_ID: 1562740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わらばんし
+#+ROMAJI: warabanshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1562740-001
+:PROPERTIES:
+:TEXT: わら半紙
+:END:
+** Written form wf-1562740-002
+:PROPERTIES:
+:TEXT: 藁半紙
+:END:
+** Written form wf-1562740-003
+:PROPERTIES:
+:TEXT: ワラ半紙
+:END:
+** Reading rd-1562740-001
+:PROPERTIES:
+:TEXT: わらばんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- わら半紙
+- 藁半紙
+** Reading rd-1562740-002
+:PROPERTIES:
+:TEXT: ワラばんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ワラ半紙
+
+* Sense s-1562740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a48e5d9a1b2d295a759f236187d514b87b458d135dfebe534a2a7d6f6c17878a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- straw paper
+** Ukrainian glosses
+*** uk-s-1562740-001-001
+:PROPERTIES:
+:END:
+- text :: дешевий сіруватий папір; солом'яний папір
+** Learner notes
+*** note-s-1562740-001-001
+:PROPERTIES:
+:END:
+- UK :: Асоціюється зі старими шкільними роздатками; нині його майже витіснив білий копіювальний папір.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1562740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、学校のプリントはわら半紙だった。
+- READING :: むかし、がっこうのぷりんとはわらばんしだった。
+- UK :: Колись шкільні роздатки друкували на дешевому сіруватому папері.
+- FOCUS :: わら半紙
+
+* Sense s-1562740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea60d68346639780444d952603b5bba4dc915f301e086a6e4cdec3f3a880bfd4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562740-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grof schrijfpapier {in hanshi-formaat}
+** Ukrainian glosses
+
+* Sense s-1562740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9043b0010b9abfa8a0d6e7f9d1c8ac13b9523ff8aad824a9edc1cf39ae1f4de7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562740-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stropapier
+*** en-s-1562740-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: papier van mindere kwaliteit
+** Ukrainian glosses
+
+* Sense s-1562740-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d33c2f780ceae364925e8854654d10ecd69ab2adbc3f12d7a1cf4c924f67f822
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1562740-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schlechtes Papier
+*** en-s-1562740-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Holzpapier
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1562740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1562740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わらばんし

@@ -1,0 +1,97 @@
+#+TITLE: 剔除
+#+JMDICT_ID: 1564560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てきじょ
+#+ROMAJI: tekijo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1564560-001
+:PROPERTIES:
+:TEXT: 剔除
+:END:
+** Reading rd-1564560-001
+:PROPERTIES:
+:TEXT: てきじょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1564560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e7a375bf83375fe34520b146b52909a0ce49bca9758bc571ea15aa9ff74c3a82
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- removal (in surgery)
+** Ukrainian glosses
+*** uk-s-1564560-001-001
+:PROPERTIES:
+:END:
+- text :: хірургічне видалення
+** Learner notes
+*** note-s-1564560-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісний медичний термін; лікарі зазвичай кажуть 摘出 або 切除.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1564560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医師は傷の中の異物を剔除した。
+- READING :: いしはきずのなかのいぶつをてきじょした。
+- UK :: Лікар видалив із рани сторонній предмет.
+- FOCUS :: 剔除
+
+* Sense s-1564560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e491825ffbeb816e1b713d7a84ffeaca6b738082662fe66f232ae90f1930a78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1564560-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kivétel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1564560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1564560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: てきじょ

@@ -1,0 +1,165 @@
+#+TITLE: ぶっ殺す
+#+JMDICT_ID: 1603170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶっころす
+#+ROMAJI: bukkorosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1603170-001
+:PROPERTIES:
+:TEXT: ぶっ殺す
+:END:
+** Written form wf-1603170-002
+:PROPERTIES:
+:TEXT: 打っ殺す
+:END:
+*** Information
+- rK
+** Reading rd-1603170-001
+:PROPERTIES:
+:TEXT: ぶっころす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1603170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5acc9817f4b32c4ae14052b94a4bdaaefbb15ebe12920c0e603cba5ab9d5015d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Sense information
+- emphatic
+** English glosses
+- to kill
+- to beat to death
+** Ukrainian glosses
+*** uk-s-1603170-001-001
+:PROPERTIES:
+:END:
+- text :: убити; прикінчити
+** Learner notes
+*** note-s-1603170-001-001
+:PROPERTIES:
+:END:
+- UK :: Дуже грубе слово, підсилене 殺す; у реальній розмові звучить як погроза. Звичне в манзі та бойовиках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1603170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 映画の中で、悪者が「ぶっ殺すぞ」と叫んだ。
+- READING :: えいがのなかで、わるものが「ぶっころすぞ」とさけんだ。
+- UK :: У фільмі лиходій закричав: «Уб'ю!»
+- FOCUS :: ぶっ殺す
+
+* Sense s-1603170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d83570682d10feb0bcdd5ba0c55d2467367ffaab66b8ca3791fecb6ef83ddcac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1603170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: totschlagen
+*** en-s-1603170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: umbringen
+*** en-s-1603170-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaltmachen
+*** en-s-1603170-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: töten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1603170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1603170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶっころす
+** Accent accent-rd-1603170-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1603170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶっころす
+** Accent accent-rd-1603170-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1603170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶっころす

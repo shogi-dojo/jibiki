@@ -1,0 +1,132 @@
+#+TITLE: 誦経
+#+JMDICT_ID: 1572720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅきょう
+#+ROMAJI: jukyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1572720-001
+:PROPERTIES:
+:TEXT: 誦経
+:END:
+** Reading rd-1572720-001
+:PROPERTIES:
+:TEXT: じゅきょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1572720-002
+:PROPERTIES:
+:TEXT: ずきょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1572720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af185e8ecd5e9affb146f87c9cfed12872008dbcd8cd8613e461f3ab90f2878f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+** English glosses
+- chanting or reading the sutras
+** Ukrainian glosses
+*** uk-s-1572720-001-001
+:PROPERTIES:
+:END:
+- text :: читання сутр уголос; спів сутр
+** Learner notes
+*** note-s-1572720-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддійське слово; у розмові частіше 読経 (どきょう) або お経を読む.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1572720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寺から僧の誦経の声が聞こえる。
+- READING :: てらからそうのじゅきょうのこえがきこえる。
+- UK :: З храму чути, як ченці співають сутри.
+- FOCUS :: 誦経
+
+* Sense s-1572720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 659630f387f040801a74e22089b620dd9279202d411b0d77aed3d77a7792b0d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1572720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rezitieren von Sūtras
+*** en-s-1572720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sūtras rezitieren
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1572720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1572720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じゅきょう
+** Accent accent-rd-1572720-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1572720-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ずきょう

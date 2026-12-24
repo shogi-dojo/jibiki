@@ -1,0 +1,86 @@
+#+TITLE: 各回
+#+JMDICT_ID: 1577470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくかい
+#+ROMAJI: kakukai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1577470-001
+:PROPERTIES:
+:TEXT: 各回
+:END:
+** Reading rd-1577470-001
+:PROPERTIES:
+:TEXT: かくかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1577470-002
+:PROPERTIES:
+:TEXT: かっかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1577470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24f4b27e8bb69a658a6fb8d79b36ba9f7359292aaf4101ec9bbd27b701d9250a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- each time
+** Ukrainian glosses
+*** uk-s-1577470-001-001
+:PROPERTIES:
+:END:
+- text :: кожен раз; кожне заняття; кожен випуск
+** Learner notes
+*** note-s-1577470-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається щодо серій: лекцій, сеансів, серіалів. Розмовніший відповідник — 毎回.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1577470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 講座の各回の終わりに、短いテストがある。
+- READING :: こうざのかくかいのおわりに、みじかいてすとがある。
+- UK :: Наприкінці кожного заняття курсу є короткий тест.
+- FOCUS :: 各回
+
+* Pronunciation
+** Accent accent-rd-1577470-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1577470-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かっかい

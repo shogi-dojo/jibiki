@@ -1,0 +1,165 @@
+#+TITLE: 直談
+#+JMDICT_ID: 1581810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じかだん
+#+ROMAJI: jikadan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1581810-001
+:PROPERTIES:
+:TEXT: 直談
+:END:
+** Reading rd-1581810-001
+:PROPERTIES:
+:TEXT: じかだん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1581810-002
+:PROPERTIES:
+:TEXT: じきだん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1581810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9757895c2b16242f3aad3d87286d2d6e992f46671f448e781c41c82b63a68192
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- personal account (of)
+- direct talks
+** Ukrainian glosses
+*** uk-s-1581810-001-001
+:PROPERTIES:
+:END:
+- text :: пряма розмова; особисті переговори
+** Learner notes
+*** note-s-1581810-001-001
+:PROPERTIES:
+:END:
+- UK :: Без посередників; сьогодні частіше кажуть 直談判 (じかだんぱん).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1581810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は社長に直談して、許しをもらった。
+- READING :: かれはしゃちょうにじかだんして、ゆるしをもらった。
+- UK :: Він особисто поговорив із директором і дістав дозвіл.
+- FOCUS :: 直談
+
+* Sense s-1581810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7b75ec0110e7be04ee19a820d9dcc44fe2de7d0463e3a4660322d482b28ccf46
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1581810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: direkt verhandeln
+*** en-s-1581810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: direkte Verhandlungen
+*** en-s-1581810-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterredung unter vier Augen
+** Ukrainian glosses
+
+* Sense s-1581810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c72f1df719016986e093a9cecf49166650c9b4051b291fcb3c19c07c030c03fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1581810-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) (см.) じきわ
+*** en-s-1581810-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) (см.) じかだんぱん
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1581810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1581810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じかだん
+** Accent accent-rd-1581810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1581810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じきだん

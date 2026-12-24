@@ -1,0 +1,120 @@
+#+TITLE: くびり殺す
+#+JMDICT_ID: 1570530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くびりころす
+#+ROMAJI: kubirikorosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1570530-001
+:PROPERTIES:
+:TEXT: くびり殺す
+:END:
+** Written form wf-1570530-002
+:PROPERTIES:
+:TEXT: 縊り殺す
+:END:
+** Reading rd-1570530-001
+:PROPERTIES:
+:TEXT: くびりころす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1570530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a7b557e4e636bf08467e1d8317dc1744ce2967b8ad59f1998d62d09a7f1e1b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Cross-references
+- 絞め殺す
+** English glosses
+- to strangle to death
+** Ukrainian glosses
+*** uk-s-1570530-001-001
+:PROPERTIES:
+:END:
+- text :: задушити до смерті
+** Learner notes
+*** note-s-1570530-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; у сучасній мові та новинах кажуть 絞め殺す.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1570530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔話の鬼は、旅人をくびり殺した。
+- READING :: むかしばなしのおには、たびびとをくびりころした。
+- UK :: Чорт зі старої казки задушив подорожнього.
+- FOCUS :: くびり殺した
+
+* Pronunciation
+** Accent accent-rd-1570530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1570530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くびりころす
+** Accent accent-rd-1570530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1570530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くびりころす
+** Accent accent-rd-1570530-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1570530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くびりころす

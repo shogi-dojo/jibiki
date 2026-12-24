@@ -1,0 +1,161 @@
+#+TITLE: 可溶片
+#+JMDICT_ID: 1590630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かようへん
+#+ROMAJI: kayouhen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1590630-001
+:PROPERTIES:
+:TEXT: 可溶片
+:END:
+** Written form wf-1590630-002
+:PROPERTIES:
+:TEXT: 可鎔片
+:END:
+** Reading rd-1590630-001
+:PROPERTIES:
+:TEXT: かようへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1590630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cd38e4664d6f628357bdc3a751fa25ed573b9a7297a0b326cb4982c2e970c220
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fuse
+** Ukrainian glosses
+*** uk-s-1590630-001-001
+:PROPERTIES:
+:END:
+- text :: плавка вставка запобіжника
+** Learner notes
+*** note-s-1590630-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін: деталь, що плавиться від надмірного струму або нагріву. У побуті кажуть ヒューズ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1590630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電流が強すぎると、可溶片が溶ける。
+- READING :: でんりゅうがつよすぎると、かようへんがとける。
+- UK :: Якщо струм надто сильний, плавка вставка розплавляється.
+- FOCUS :: 可溶片
+
+* Sense s-1590630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2fe6bb8e3b9e98fec0b79ae842237c1236935d64d86ed65f40a0ba56d8f843d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1590630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sicherung
+*** en-s-1590630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrische Sicherung
+** Ukrainian glosses
+
+* Sense s-1590630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 79c36c6cea6ef7aae69c756023fd52f3e0119902135ba3bf62a38bdd6fd56a42
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1590630-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyújtózsinór
+*** en-s-1590630-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyutacs
+*** en-s-1590630-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: olvadóbiztosító
+** Ukrainian glosses
+
+* Sense s-1590630-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 50cc4e6dd40a65a0ba2b9de650631a5664cd1604c9b9ec5982432692e493e462
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1590630-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: säkring
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1590630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1590630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かようへん

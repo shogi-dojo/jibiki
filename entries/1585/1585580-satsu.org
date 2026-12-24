@@ -1,0 +1,188 @@
+#+TITLE: 刹
+#+JMDICT_ID: 1585580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さつ
+#+ROMAJI: satsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1585580-001
+:PROPERTIES:
+:TEXT: 刹
+:END:
+** Written form wf-1585580-002
+:PROPERTIES:
+:TEXT: 檫
+:END:
+** Reading rd-1585580-001
+:PROPERTIES:
+:TEXT: さつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1585580-002
+:PROPERTIES:
+:TEXT: せつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1585580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b656163fc9979cb6c99b4c7ace983a63a88ecdb45c5a04bec9675983df884f9b
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- 刹
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+- suf
+** English glosses
+- temple (Buddhist)
+** Ukrainian glosses
+*** uk-s-1585580-001-001
+:PROPERTIES:
+:END:
+- text :: буддійський храм
+** Learner notes
+*** note-s-1585580-001-001
+:PROPERTIES:
+:END:
+- UK :: Самостійно майже не вживається; живе в словах 古刹 (старовинний храм), 名刹 (славетний храм).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1585580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 京都には有名な古刹が多い。
+- READING :: きょうとにはゆうめいなこさつがおおい。
+- UK :: У Кіото багато відомих старовинних храмів.
+- FOCUS :: 刹
+
+* Sense s-1585580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c6cee289422885b6978e423adcf0d1da240129990e7e5398b5d573460c231ff
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 心柱・しんばしら・1
+** English glosses
+- central pillar of a pagoda
+** Ukrainian glosses
+*** uk-s-1585580-002-001
+:PROPERTIES:
+:END:
+- text :: центральна опора пагоди
+** Learner notes
+*** note-s-1585580-002-001
+:PROPERTIES:
+:END:
+- UK :: Термін буддійської архітектури; у цьому значенні зазвичай читають せつ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1585580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3ccdb58140faf1a9c3cf849a35e568809583e4796454a27f7d5e3457ce33dc47
+:END:
+** Applies to forms
+*** Written forms
+- 刹
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- Buddh
+** English glosses
+- kshetra (realm, country)
+- ksetra
+** Ukrainian glosses
+*** uk-s-1585580-003-001
+:PROPERTIES:
+:END:
+- text :: кшетра; країна, світ
+** Learner notes
+*** note-s-1585580-003-001
+:PROPERTIES:
+:END:
+- UK :: Передає санскритське слово; трапляється в сутрах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1585580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 000c522f43784cc6d47d0467352f2c99e0f774c31c2e946be7a82699d25785d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585580-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: halánték
+** Ukrainian glosses
+
+* Sense s-1585580-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: de86990a4c1c272720e5a585e6e18e67d78849be5721c3401b7adfec1be1dede
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1585580-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tempel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1585580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1585580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さつ

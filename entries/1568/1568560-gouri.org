@@ -1,0 +1,108 @@
+#+TITLE: 毫釐
+#+JMDICT_ID: 1568560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごうり
+#+ROMAJI: gouri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1568560-001
+:PROPERTIES:
+:TEXT: 毫釐
+:END:
+** Written form wf-1568560-002
+:PROPERTIES:
+:TEXT: 毫厘
+:END:
+** Reading rd-1568560-001
+:PROPERTIES:
+:TEXT: ごうり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1568560-002
+:PROPERTIES:
+:TEXT: ごうりん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1568560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4fc3d8911a65478d09a1e366873c2adeb9e7059cd43d8817bc0182a7501cf3ee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- very small quantity
+** Ukrainian glosses
+*** uk-s-1568560-001-001
+:PROPERTIES:
+:END:
+- text :: крихта; мізерна кількість
+** Learner notes
+*** note-s-1568560-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; часто із запереченням: 毫釐も…ない — «ані на крихту».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1568560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の決心は毫釐も揺るがなかった。
+- READING :: かれのけっしんはごうりもゆるがなかった。
+- UK :: Його рішучість не похитнулася ані на крихту.
+- FOCUS :: 毫釐
+
+* Sense s-1568560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5580bb861890ce088d8794512b0decf5ddc3f787b08e98fa148bb69cb4eda7ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1568560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sehr kleine Menge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1568560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1568560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ごうり

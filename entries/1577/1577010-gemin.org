@@ -1,0 +1,200 @@
+#+TITLE: 下民
+#+JMDICT_ID: 1577010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げみん
+#+ROMAJI: gemin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1577010-001
+:PROPERTIES:
+:TEXT: 下民
+:END:
+** Reading rd-1577010-001
+:PROPERTIES:
+:TEXT: げみん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1577010-002
+:PROPERTIES:
+:TEXT: かみん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1577010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d56fcf9f18be363385c3af731912d89fe6cdb901c387a866b291dc1b089b2866
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- the lower classes
+- the masses
+- the common people
+** Ukrainian glosses
+*** uk-s-1577010-001-001
+:PROPERTIES:
+:END:
+- text :: простолюд; нижчі верстви
+** Learner notes
+*** note-s-1577010-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне слово, погляд згори: так говорили про народ правителі. Є також читання かみん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1577010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の貴族は、農民を下民と呼んだ。
+- READING :: むかしのきぞくは、のうみんをげみんとよんだ。
+- UK :: Давні вельможі називали селян простолюдом.
+- FOCUS :: 下民
+
+* Sense s-1577010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ae62e6ac01e5c1a6b9bab99e15f8a86bdd74e34093d3217fc9fa45ada0922b18
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- derog
+** English glosses
+- underclass
+- riffraff
+** Ukrainian glosses
+*** uk-s-1577010-002-001
+:PROPERTIES:
+:END:
+- text :: чернь; голота
+** Learner notes
+*** note-s-1577010-002-001
+:PROPERTIES:
+:END:
+- UK :: Зневажливе; у сучасній мові трапляється в манзі, іграх та інтернет-жартах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1577010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9a6150f7d4156c3c2bb044b2945ed5ef679c191320c8529feb8dfc56562d258d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1577010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemeines Volk
+*** en-s-1577010-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Volksmasse
+*** en-s-1577010-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: untere Schichten
+** Ukrainian glosses
+
+* Sense s-1577010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ed99e2856887060bb3dfa77a3533a6e7ea2cb7635a9a74d2a3b067e410a90037
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1577010-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) массы, низы
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1577010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1577010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げみん
+** Accent accent-rd-1577010-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1577010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げみん
+** Accent accent-rd-1577010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1577010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かみん
