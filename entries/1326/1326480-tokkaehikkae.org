@@ -1,0 +1,179 @@
+#+TITLE: 取っ替え引っ替え
+#+JMDICT_ID: 1326480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とっかえひっかえ
+#+ROMAJI: tokkaehikkae
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1326480-001
+:PROPERTIES:
+:TEXT: 取っ替え引っ替え
+:END:
+** Written form wf-1326480-002
+:PROPERTIES:
+:TEXT: 取っ換え引っ換え
+:END:
+** Written form wf-1326480-003
+:PROPERTIES:
+:TEXT: 取っかえ引っかえ
+:END:
+** Reading rd-1326480-001
+:PROPERTIES:
+:TEXT: とっかえひっかえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1326480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f912b9726783f154d4ba48269999f2a66124a7ff85dcb3734374ef7de06c2528
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- uk
+** English glosses
+- one after another
+- one after the other
+- in rotation
+** Ukrainian glosses
+*** uk-s-1326480-001-001
+:PROPERTIES:
+:END:
+- text :: по черзі; раз у раз міняючи
+** Learner notes
+*** note-s-1326480-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово, часто з відтінком надмірності: хтось без кінця міняє одяг, речі чи партнерів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1326480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 妹は服を取っ替え引っ替え着てみた。
+- READING :: いもうとはふくをとっかえひっかえきてみた。
+- UK :: Молодша сестра приміряла одну сукню за іншою.
+- FOCUS :: 取っ替え引っ替え
+
+* Sense s-1326480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 81c61c923efca2493c627168206264c81f14f906f2ab51ce0e9adf7ba0807a48
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Miscellaneous and register
+- uk
+** English glosses
+- exchanging one after the other
+- changing repeatedly
+** Ukrainian glosses
+*** uk-s-1326480-002-001
+:PROPERTIES:
+:END:
+- text :: безперервна заміна одного іншим
+** Learner notes
+*** note-s-1326480-002-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні утворює дієслово 取っ替え引っ替えする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1326480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ada5120eae012d53affda77a70c2336cf4e6af49e8e5668a67072c23a0aedcd5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1326480-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verschiedene Mittel
+*** en-s-1326480-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dieses und jenes Mittel
+** Ukrainian glosses
+
+* Sense s-1326480-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: eff888b41fb3012532a6b6cb7680bb053f539cd6584723b46602e86cc74ae571
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1326480-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ömsom
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1326480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1326480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とっかえひっかえ
+** Accent accent-rd-1326480-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1326480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とっかえひっかえ

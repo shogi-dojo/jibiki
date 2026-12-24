@@ -1,0 +1,116 @@
+#+TITLE: 昇順
+#+JMDICT_ID: 1349770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうじゅん
+#+ROMAJI: shoujun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1349770-001
+:PROPERTIES:
+:TEXT: 昇順
+:END:
+** Reading rd-1349770-001
+:PROPERTIES:
+:TEXT: しょうじゅん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1349770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9282c12c0b11053c7c4bc39736973dd617804caa535d02d3c47b3828d021f4b6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- n
+*** Antonyms
+- 降順
+** English glosses
+- ascending order
+** Ukrainian glosses
+*** uk-s-1349770-001-001
+:PROPERTIES:
+:END:
+- text :: порядок зростання; за зростанням
+** Learner notes
+*** note-s-1349770-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається в таблицях і програмах: 昇順に並べ替える. Протилежне — 降順.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1349770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: データを日付の昇順に並べた。
+- READING :: でーたをひづけのしょうじゅんにならべた。
+- UK :: Я впорядкував дані за зростанням дати.
+- FOCUS :: 昇順
+
+* Sense s-1349770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c18fe9b8c661cecece594e95b6108b994d195a2a912ef6c33cba58ee677bd12f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1349770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufsteigend
+*** en-s-1349770-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aszendierend
+*** en-s-1349770-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufsteigende Reihenfolge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1349770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1349770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうじゅん

@@ -1,0 +1,139 @@
+#+TITLE: 小鰭
+#+JMDICT_ID: 1348700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こはだ
+#+ROMAJI: kohada
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1348700-001
+:PROPERTIES:
+:TEXT: 小鰭
+:END:
+** Written form wf-1348700-002
+:PROPERTIES:
+:TEXT: 小肌
+:END:
+*** Information
+- iK
+** Reading rd-1348700-001
+:PROPERTIES:
+:TEXT: こはだ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1348700-002
+:PROPERTIES:
+:TEXT: コハダ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1348700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c2300edeec52d69f977eb1f79dc49521b8e33f1fee22d7a3b58542f9bb3ed6f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 鮗
+** English glosses
+- mid-sized konoshiro gizzard shad (i.e. about 15 cm in size)
+** Ukrainian glosses
+*** uk-s-1348700-001-001
+:PROPERTIES:
+:END:
+- text :: кохада; середня за розміром рибка коношіро
+** Learner notes
+*** note-s-1348700-001-001
+:PROPERTIES:
+:END:
+- UK :: Класика суші: рибу солять і маринують в оцті. Назва змінюється з віком: シンコ, コハダ, コノシロ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1348700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寿司屋で最初にこはだを頼んだ。
+- READING :: すしやでさいしょにこはだをたのんだ。
+- UK :: У суші-ресторані я найперше замовив кохаду.
+- FOCUS :: こはだ
+
+* Sense s-1348700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5cc4bc664fd3d009db0619dae9c28142019f8af7f403d3e5b999c651278859a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1348700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: junger Konoshiro
+*** en-s-1348700-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Clupanodon punctatus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1348700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1348700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こはだ
+** Accent accent-rd-1348700-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1348700-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: コハダ

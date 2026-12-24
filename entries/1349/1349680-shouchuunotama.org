@@ -1,0 +1,174 @@
+#+TITLE: 掌中の珠
+#+JMDICT_ID: 1349680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうちゅうのたま
+#+ROMAJI: shouchuunotama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1349680-001
+:PROPERTIES:
+:TEXT: 掌中の珠
+:END:
+** Written form wf-1349680-002
+:PROPERTIES:
+:TEXT: 掌中の玉
+:END:
+** Reading rd-1349680-001
+:PROPERTIES:
+:TEXT: しょうちゅうのたま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1349680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9f347fa34149744dde2d3a2838c0661e619d90d56b59052fda44458201440f4c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- id
+** English glosses
+- apple of one's eye
+- one's jewel
+** Ukrainian glosses
+*** uk-s-1349680-001-001
+:PROPERTIES:
+:END:
+- text :: зіниця ока; найдорожчий скарб
+** Learner notes
+*** note-s-1349680-001-001
+:PROPERTIES:
+:END:
+- UK :: Образ коштовності в долоні; найчастіше про улюблену дитину: 掌中の珠のように育てる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1349680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 両親は娘を掌中の珠のように育てた。
+- READING :: りょうしんはむすめをしょうちゅうのたまのようにそだてた。
+- UK :: Батьки берегли доньку як зіницю ока.
+- FOCUS :: 掌中の珠
+
+* Sense s-1349680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 23e43c2682d6c4e0a8ee70c29ac1c2c1b229f2e5128846698cc48ceb318bcdec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1349680-002-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: la prunelle de ses yeux
+** Ukrainian glosses
+
+* Sense s-1349680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: df77930b5b26d5ceb57587b86a2dda5c7299850686506971dd6e5da5a2440244
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1349680-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Augapfel
+*** en-s-1349680-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Juwel
+*** en-s-1349680-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schatz
+** Ukrainian glosses
+
+* Sense s-1349680-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: bd7681228c7f32dd969b7b45a7e02eb96acc6c3eba2e5227c4316aceadc77915
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1349680-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szeme fénye
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1349680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1349680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうちゅうのたま
+** Accent accent-rd-1349680-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1349680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうちゅうのたま

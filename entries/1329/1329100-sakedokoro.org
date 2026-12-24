@@ -1,0 +1,159 @@
+#+TITLE: 酒処
+#+JMDICT_ID: 1329100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さけどころ
+#+ROMAJI: sakedokoro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1329100-001
+:PROPERTIES:
+:TEXT: 酒処
+:END:
+** Written form wf-1329100-002
+:PROPERTIES:
+:TEXT: 酒どころ
+:END:
+** Written form wf-1329100-003
+:PROPERTIES:
+:TEXT: 酒所
+:END:
+*** Information
+- rK
+** Reading rd-1329100-001
+:PROPERTIES:
+:TEXT: さけどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1329100-002
+:PROPERTIES:
+:TEXT: さかどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- rk
+
+* Sense s-1329100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5fe947ecf0a3cc5d5ecc7eee8579f79999c46dd2f4f9b3f901c0a9a4a08e0880
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 居酒屋
+** English glosses
+- drinking place
+- bar
+- izakaya
+** Ukrainian glosses
+*** uk-s-1329100-001-001
+:PROPERTIES:
+:END:
+- text :: питний заклад; ідзакая
+** Learner notes
+*** note-s-1329100-001-001
+:PROPERTIES:
+:END:
+- UK :: Затишне, трохи старосвітське слово; часто стоїть на вивісках і в назвах закладів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1329100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅の裏に小さな酒処がある。
+- READING :: えきのうらにちいさなさけどころがある。
+- UK :: За станцією є маленька ідзакая.
+- FOCUS :: 酒処
+
+* Sense s-1329100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bbf1ecd84ed43f03638ef924e8307ae5b0d15e72f79be8da718200359a00f8ac
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sake-producing area
+** Ukrainian glosses
+*** uk-s-1329100-002-001
+:PROPERTIES:
+:END:
+- text :: край, відомий своїм саке
+** Learner notes
+*** note-s-1329100-002-001
+:PROPERTIES:
+:END:
+- UK :: Про місцевості з доброю водою та рисом, де багато броварень саке.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1329100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e2fae4bd1e1413733bb296c92dc0209333d7df462fb2b6b4215e481ba9ce47be
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1329100-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japán rizspálinka
+*** en-s-1329100-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rizspálinka
+*** en-s-1329100-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szaké
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1329100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1329100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さけどころ

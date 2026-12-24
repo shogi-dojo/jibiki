@@ -1,0 +1,110 @@
+#+TITLE: 十日の菊
+#+JMDICT_ID: 1335010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とおかのきく
+#+ROMAJI: tookanokiku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1335010-001
+:PROPERTIES:
+:TEXT: 十日の菊
+:END:
+** Reading rd-1335010-001
+:PROPERTIES:
+:TEXT: とおかのきく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1335010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c8f05dc43629c8c56e149b307d72d9a0a04202a788b2530b4b38ac130d93265
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- id
+*** Cross-references
+- 重陽
+** English glosses
+- something that comes too late and is useless
+*** en-s-1335010-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: lit
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: chrysanthemum blooming on the 10th (i.e. one day too late for the Chrysanthemum Festival)
+** Ukrainian glosses
+*** uk-s-1335010-001-001
+:PROPERTIES:
+:END:
+- text :: те, що з'явилося запізно; спізніла й уже непотрібна річ
+** Learner notes
+*** note-s-1335010-001-001
+:PROPERTIES:
+:END:
+- UK :: Свято хризантем припадає на 9 вересня, тож наступного дня квітка вже нікому не потрібна. Близьке: 六日の菖蒲.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1335010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今さら資料をもらっても、十日の菊だ。
+- READING :: いまさらしりょうをもらっても、とおかのきくだ。
+- UK :: Навіть якщо зараз дадуть матеріали, вони вже ні до чого.
+- FOCUS :: 十日の菊
+
+* Sense s-1335010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 837b62c5abbb0e661de69be384d512e37c6ea867c082cad945531e7bbe0c210c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1335010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zu spät! (Chrysanthemen werden am 9. September beim Chrysanthemen-Fest ausgestelltblüht eine Blüte erst am 10., ist es zu spät)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1335010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1335010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とおかのきく

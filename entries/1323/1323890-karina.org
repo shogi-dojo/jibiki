@@ -1,0 +1,97 @@
+#+TITLE: 借り名
+#+JMDICT_ID: 1323890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かりな
+#+ROMAJI: karina
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1323890-001
+:PROPERTIES:
+:TEXT: 借り名
+:END:
+** Reading rd-1323890-001
+:PROPERTIES:
+:TEXT: かりな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1323890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fa451ce5c49a5db7fb23b34850121e2c9144f577a72f40149ebdadb53b68abd0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- borrowed name
+** Ukrainian glosses
+*** uk-s-1323890-001-001
+:PROPERTIES:
+:END:
+- text :: чуже ім'я, яким користуються; позичене ім'я
+** Learner notes
+*** note-s-1323890-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне слово; про чуже ім'я в договорах та угодах частіше кажуть 名義を借りる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1323890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は借り名で店を開いた。
+- READING :: かれはかりなでみせをひらいた。
+- UK :: Він відкрив крамницю на чуже ім'я.
+- FOCUS :: 借り名
+
+* Sense s-1323890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9d6e5d236a2882d469e5a02d5ba5e4f8c1b9e389780a546fccf62fec12088b34
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1323890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geborgter Name
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1323890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1323890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かりな

@@ -1,0 +1,97 @@
+#+TITLE: 少者
+#+JMDICT_ID: 1349030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうしゃ
+#+ROMAJI: shousha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1349030-001
+:PROPERTIES:
+:TEXT: 少者
+:END:
+** Reading rd-1349030-001
+:PROPERTIES:
+:TEXT: しょうしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1349030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 311e5bbfe6ee4b54d2e514003d09d9353f7f8655289febba995799be31004963
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- young person
+** Ukrainian glosses
+*** uk-s-1349030-001-001
+:PROPERTIES:
+:END:
+- text :: молода людина; молодший
+** Learner notes
+*** note-s-1349030-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово з давніх текстів; протилежне — 長者 або 老者. У звичайній мові — 若者.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1349030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の教えでは、少者は年長者を敬うべきだとされた。
+- READING :: むかしのおしえでは、しょうしゃはねんちょうしゃをうやまうべきだとされた。
+- UK :: За давнім ученням, молодші мали шанувати старших.
+- FOCUS :: 少者
+
+* Sense s-1349030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c448e1fdefcd49a0cd9532a34bd80d7467d7a776b25703eb15c62e8ea09a7fdd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1349030-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: joven (persona)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1349030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1349030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうしゃ

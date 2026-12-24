@@ -1,0 +1,105 @@
+#+TITLE: 掌紋
+#+JMDICT_ID: 1349690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうもん
+#+ROMAJI: shoumon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1349690-001
+:PROPERTIES:
+:TEXT: 掌紋
+:END:
+** Reading rd-1349690-001
+:PROPERTIES:
+:TEXT: しょうもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1349690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d5765f182cd080653ceb3398f3e6bab27c7c061e328983ed69ba143b88c80b13
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- palm print
+** Ukrainian glosses
+*** uk-s-1349690-001-001
+:PROPERTIES:
+:END:
+- text :: відбиток долоні; візерунок шкіри долоні
+** Learner notes
+*** note-s-1349690-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін криміналістики та біометрії; відбиток пальця — 指紋.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1349690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 警察は窓に残った掌紋を調べた。
+- READING :: けいさつはまどにのこったしょうもんをしらべた。
+- UK :: Поліція дослідила відбиток долоні, що лишився на вікні.
+- FOCUS :: 掌紋
+
+* Sense s-1349690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b2931d740aaf3169bae27512dfe499626ff2259b7d2b294cf929db9e054bd4f3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1349690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hautleisten der Handfläche
+*** en-s-1349690-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Papillarrillen der Handfläche
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1349690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1349690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょうもん

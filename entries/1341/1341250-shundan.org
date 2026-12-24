@@ -1,0 +1,99 @@
+#+TITLE: 瞬断
+#+JMDICT_ID: 1341250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅんだん
+#+ROMAJI: shundan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1341250-001
+:PROPERTIES:
+:TEXT: 瞬断
+:END:
+** Reading rd-1341250-001
+:PROPERTIES:
+:TEXT: しゅんだん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1341250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f01bb59c920bfdb3f60707393fe5deaed4a0f7f4e02f2aec76f84f67d6a111b6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- power flicker
+** Ukrainian glosses
+*** uk-s-1341250-001-001
+:PROPERTIES:
+:END:
+- text :: миттєвий збій живлення; короткий обрив
+** Learner notes
+*** note-s-1341250-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне скорочення; ним називають і короткі розриви мережевого з'єднання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1341250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昨夜、停電ではなく瞬断があったようだ。
+- READING :: さくや、ていでんではなくしゅんだんがあったようだ。
+- UK :: Уночі, схоже, було не знеструмлення, а миттєвий збій живлення.
+- FOCUS :: 瞬断
+
+* Sense s-1341250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7bc54738ac258c16af47372cf4466fb1d1c22b3543f4e904009241e4d7ae37f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1341250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurzzeitiger Spannungseinbruch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1341250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1341250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しゅんだん

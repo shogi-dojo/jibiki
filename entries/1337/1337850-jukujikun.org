@@ -1,0 +1,100 @@
+#+TITLE: 熟字訓
+#+JMDICT_ID: 1337850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅくじくん
+#+ROMAJI: jukujikun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1337850-001
+:PROPERTIES:
+:TEXT: 熟字訓
+:END:
+** Reading rd-1337850-001
+:PROPERTIES:
+:TEXT: じゅくじくん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1337850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 65022cb005006d92d47fe23e67b3f6c26cd2180cf1f2aa430ba2044bdf5ec202
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- e.g. 昨日 (きのう), 大人 (おとな)
+** English glosses
+- reading assigned to a kanji compound whose constituent characters are related to the word's meaning but not its pronunciation
+- kanji compound reading that has no correspondence to the readings of the constituent characters
+** Ukrainian glosses
+*** uk-s-1337850-001-001
+:PROPERTIES:
+:END:
+- text :: джюкуджікун; японське читання, закріплене за цілим сполученням ієрогліфів
+** Learner notes
+*** note-s-1337850-001-001
+:PROPERTIES:
+:END:
+- UK :: Таке читання не ділиться між окремими знаками: 今日 — きょう, 大人 — おとな, 明日 — あした.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1337850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 熟字訓は、漢字を一字ずつ見ても読めない。
+- READING :: じゅくじくんは、かんじをいちじずつみてもよめない。
+- UK :: Джюкуджікун не прочитаєш, розглядаючи кожен ієрогліф окремо.
+- FOCUS :: 熟字訓
+
+* Sense s-1337850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 70370edf7dadd16fde846c38316ddeab2be7c6d717fab96fdb7503a5b8cd52a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1337850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zuweisung einer Kun-Lesung (japanischen Lesung) für ein Kanji-Kompositum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1337850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1337850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じゅくじくん
