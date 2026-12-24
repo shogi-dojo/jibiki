@@ -1,0 +1,97 @@
+#+TITLE: 漢英
+#+JMDICT_ID: 1213110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんえい
+#+ROMAJI: kanei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1213110-001
+:PROPERTIES:
+:TEXT: 漢英
+:END:
+** Reading rd-1213110-001
+:PROPERTIES:
+:TEXT: かんえい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1213110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e797d6b9ea402931e3a8dc44c395011ac57b1cb8754a25a5acd12738f76e3dca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Kanji to English (dictionary)
+** Ukrainian glosses
+*** uk-s-1213110-001-001
+:PROPERTIES:
+:END:
+- text :: ієрогліфічно-англійський (словник)
+** Learner notes
+*** note-s-1213110-001-001
+:PROPERTIES:
+:END:
+- UK :: Про словник кандзі з англійськими поясненнями.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1213110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 留学生は漢英の辞書を使っている。
+- READING :: りゅうがくせいはかんえいのじしょをつかっている。
+- UK :: Іноземний студент користується ієрогліфічно-англійським словником.
+- FOCUS :: 漢英
+
+* Sense s-1213110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7dc8a2bf1de8cc2b91f726ff1c43825f310e26365118feb919ede2c4c3de3fd4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1213110-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (diccionario) Kanji-Inglés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1213110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1213110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんえい

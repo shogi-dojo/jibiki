@@ -1,0 +1,259 @@
+#+TITLE: 海象
+#+JMDICT_ID: 1201450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいうち
+#+ROMAJI: seiuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1201450-001
+:PROPERTIES:
+:TEXT: 海象
+:END:
+** Written form wf-1201450-002
+:PROPERTIES:
+:TEXT: 海馬
+:END:
+** Reading rd-1201450-001
+:PROPERTIES:
+:TEXT: せいうち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- gikun
+** Reading rd-1201450-002
+:PROPERTIES:
+:TEXT: かいぞう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 海象
+** Reading rd-1201450-003
+:PROPERTIES:
+:TEXT: セイウチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1201450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5c33b3b7e10489ca829b198596aee6cbb671a4b8ebabc118ec62cfe9ac1868d0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-1201450-001-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: full
+:WASEI: false
+:END:
+- text :: sivuch
+** English glosses
+- walrus (Odobenus rosmarus)
+** Ukrainian glosses
+*** uk-s-1201450-001-001
+:PROPERTIES:
+:END:
+- text :: морж
+** Learner notes
+*** note-s-1201450-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1201450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水族館でセイウチが大きな声で鳴いていた。
+- READING :: すいぞくかんでせいうちがおおきなこえでないていた。
+- UK :: В океанаріумі морж гучно ревів.
+- FOCUS :: セイウチ
+
+* Sense s-1201450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02f3a525bea7455afbac97b1b4dde6f0782563879e021bf651f7a182e55719d7
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- かいぞう
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ゾウアザラシ
+** English glosses
+- elephant seal (Mirounga spp.)
+** Ukrainian glosses
+*** uk-s-1201450-002-001
+:PROPERTIES:
+:END:
+- text :: морський слон
+** Learner notes
+*** note-s-1201450-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідше.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1201450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c45fd991acb993b130bdcf26cce409fc08f875e2abdb8044cf51059c61eba382
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1201450-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} walrus
+*** en-s-1201450-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zeepaard
+*** en-s-1201450-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Odobenus rosmarus
+** Ukrainian glosses
+
+* Sense s-1201450-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6c6cfc9132a828acaff92230b01f25b7231329fb948c0df90551db3b367452cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1201450-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Walross
+*** en-s-1201450-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seeelefant
+*** en-s-1201450-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Odobenus rosmarus
+** Ukrainian glosses
+
+* Sense s-1201450-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 672fc349cabf3c9941889f8f57d66282605681239c7e33247116717880099435
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1201450-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((русск.) сивуч) сивуч
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1201450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1201450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せいうち
+** Accent accent-rd-1201450-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1201450-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かいぞう
+** Accent accent-rd-1201450-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1201450-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: セイウチ

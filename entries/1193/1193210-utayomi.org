@@ -1,0 +1,166 @@
+#+TITLE: 歌詠み
+#+JMDICT_ID: 1193210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うたよみ
+#+ROMAJI: utayomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1193210-001
+:PROPERTIES:
+:TEXT: 歌詠み
+:END:
+** Reading rd-1193210-001
+:PROPERTIES:
+:TEXT: うたよみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1193210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1cac664c1a82946a4c4e61d99a828793d1d7f3a65f4f5121fc10f2ae37feda8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tanka composer
+** Ukrainian glosses
+*** uk-s-1193210-001-001
+:PROPERTIES:
+:END:
+- text :: автор танка; поет
+** Learner notes
+*** note-s-1193210-001-001
+:PROPERTIES:
+:END:
+- UK :: Той, хто складає вірші вака.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1193210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は有名な歌詠みだった。
+- READING :: そふはゆうめいなうたよみだった。
+- UK :: Дідусь був відомим автором танка.
+- FOCUS :: 歌詠み
+
+* Sense s-1193210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c19137c5a6ee21bd8e2f1d1aa52d8674a9a86a5913284d00efeb46a896cc167e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193210-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: waka-dichter
+** Ukrainian glosses
+
+* Sense s-1193210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 245418493b5b8b4aeadb8719e75144748bbad04089927a17458e46a39f5c9a39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193210-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het dichten
+*** en-s-1193210-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dichterij
+** Ukrainian glosses
+
+* Sense s-1193210-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1e9c7f8b8571bae105c96b10193fc21712c9ffbb1b9ba48ea03cda7eead739dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193210-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Poet
+*** en-s-1193210-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dichter (für Waka)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1193210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1193210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うたよみ
+** Accent accent-rd-1193210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1193210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うたよみ

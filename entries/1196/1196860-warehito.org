@@ -1,0 +1,97 @@
+#+TITLE: 我人
+#+JMDICT_ID: 1196860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: われひと
+#+ROMAJI: warehito
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1196860-001
+:PROPERTIES:
+:TEXT: 我人
+:END:
+** Reading rd-1196860-001
+:PROPERTIES:
+:TEXT: われひと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1196860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d29fceef3f0dd30aacb2775b4033ccd9ac5f430012502cb736eb1cf5ce0eac00
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- myself and others
+** Ukrainian glosses
+*** uk-s-1196860-001-001
+:PROPERTIES:
+:END:
+- text :: я та інші
+** Learner notes
+*** note-s-1196860-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне: і сам, і люди навколо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1196860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 我人ともに認める名人だ。
+- READING :: われひとともにみとめるめいじんだ。
+- UK :: Він — майстер, якого визнають і він сам, і всі інші.
+- FOCUS :: 我人
+
+* Sense s-1196860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 667d909e62e2cface066c08fd39e360d5a66e3ac8497c70acf866ac9aa635257
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1196860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ich und andere
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1196860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1196860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: われひと

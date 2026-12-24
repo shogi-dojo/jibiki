@@ -1,0 +1,96 @@
+#+TITLE: 願面
+#+JMDICT_ID: 1218080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がんめん
+#+ROMAJI: ganmen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1218080-001
+:PROPERTIES:
+:TEXT: 願面
+:END:
+** Reading rd-1218080-001
+:PROPERTIES:
+:TEXT: がんめん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1218080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54a8719cd0f835282257a89a6ded8b236314859474aa6cec2de4892bcecdccb7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- the front page of an application blank
+** Ukrainian glosses
+*** uk-s-1218080-001-001
+:PROPERTIES:
+:END:
+- text :: лицьова сторона бланка заяви
+** Learner notes
+*** note-s-1218080-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1218080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 願面に名前と住所を書いてください。
+- READING :: がんめんになまえとじゅうしょをかいてください。
+- UK :: Напишіть ім'я та адресу на лицьовій стороні бланка.
+- FOCUS :: 願面
+
+* Pronunciation
+** Accent accent-rd-1218080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1218080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がんめん
+** Accent accent-rd-1218080-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1218080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がんめん

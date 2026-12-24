@@ -1,0 +1,119 @@
+#+TITLE: 外為
+#+JMDICT_ID: 1203330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいため
+#+ROMAJI: gaitame
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1203330-001
+:PROPERTIES:
+:TEXT: 外為
+:END:
+** Reading rd-1203330-001
+:PROPERTIES:
+:TEXT: がいため
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1203330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3327b059e1859443e326299fdf98bd61019b3c0763a19223c7fdd2b51004fbbf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 外国為替
+** English glosses
+- foreign exchange
+** Ukrainian glosses
+*** uk-s-1203330-001-001
+:PROPERTIES:
+:END:
+- text :: валютні операції
+** Learner notes
+*** note-s-1203330-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 外国為替.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1203330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 銀行の外為の窓口でドルに両替した。
+- READING :: ぎんこうのがいためのまどぐちでどるにりょうがえした。
+- UK :: Я обміняв гроші на долари у валютному віконці банку.
+- FOCUS :: 外為
+
+* Sense s-1203330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 36fc96ccabb22d5407f812daad864f9ee35faf9db4ce7978651305f9e8cd6360
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Devise
+** Ukrainian glosses
+
+* Sense s-1203330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d5f7a6ca5f77686f420abc84b72eca0c04b7db8991b82184c732831ea36490c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203330-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: deviza
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1203330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1203330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がいため

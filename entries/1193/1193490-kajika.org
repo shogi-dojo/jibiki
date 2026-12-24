@@ -1,0 +1,151 @@
+#+TITLE: 河鹿
+#+JMDICT_ID: 1193490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カジカ
+#+ROMAJI: kajika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1193490-001
+:PROPERTIES:
+:TEXT: 河鹿
+:END:
+** Reading rd-1193490-001
+:PROPERTIES:
+:TEXT: カジカ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1193490-002
+:PROPERTIES:
+:TEXT: かじか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1193490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 93ccd0a5d34100d6be6a450ad78d933b3ab7036d092978d1d90cd68ddbea72e9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- カジカガエル
+** English glosses
+- kajika frog (Buergeria buergeri)
+** Ukrainian glosses
+*** uk-s-1193490-001-001
+:PROPERTIES:
+:END:
+- text :: жаба кадзіка
+** Learner notes
+*** note-s-1193490-001-001
+:PROPERTIES:
+:END:
+- UK :: Гірська жаба з гарним співом; зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1193490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の川からカジカの声が聞こえる。
+- READING :: よるのかわからかじかのこえがきこえる。
+- UK :: Уночі з річки чути спів жаб кадзіка.
+- FOCUS :: カジカ
+
+* Sense s-1193490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 76871e4457d36ed416157bcbccc235c38ad324c586e9dd41ca7724a7f1455b72
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Singfrosch
+*** en-s-1193490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buergeria buergeri
+** Ukrainian glosses
+
+* Sense s-1193490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 81da4ff4fa5b6610cdbc903fe7b2f9f6a1cd8678d69f68a4b944c4a26abe793e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1193490-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: лягушка Бюргера, Polypedates buergeri (Günther.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1193490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1193490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: カジカ
+** Accent accent-rd-1193490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1193490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かじか

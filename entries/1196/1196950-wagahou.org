@@ -1,0 +1,135 @@
+#+TITLE: 我が方
+#+JMDICT_ID: 1196950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わがほう
+#+ROMAJI: wagahou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1196950-001
+:PROPERTIES:
+:TEXT: 我が方
+:END:
+** Written form wf-1196950-002
+:PROPERTIES:
+:TEXT: わが方
+:END:
+** Written form wf-1196950-003
+:PROPERTIES:
+:TEXT: 我方
+:END:
+*** Information
+- sK
+** Reading rd-1196950-001
+:PROPERTIES:
+:TEXT: わがほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1196950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85a6c735f3a4fffad5029572a3edcee74e67344e3cff6b30004064e4d1201557
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- form
+** English glosses
+- our side
+- we
+** Ukrainian glosses
+*** uk-s-1196950-001-001
+:PROPERTIES:
+:END:
+- text :: наш бік; ми
+** Learner notes
+*** note-s-1196950-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне: про свою команду, країну чи військо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1196950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試合は我が方の勝利に終わった。
+- READING :: しあいはわがほうのしょうりにおわった。
+- UK :: Матч закінчився перемогою нашої команди.
+- FOCUS :: 我が方
+
+* Sense s-1196950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d8bd6da689ea38e780cd1a00b8bf5d5957eddd01ab299385a6acd029793634fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1196950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: meine Seite
+*** en-s-1196950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unsere Seite
+*** en-s-1196950-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Person auf unserer Seite
+*** en-s-1196950-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wir
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1196950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1196950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わがほう

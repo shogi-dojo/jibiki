@@ -1,0 +1,101 @@
+#+TITLE: 夏時刻
+#+JMDICT_ID: 1191500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なつじこく
+#+ROMAJI: natsujikoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1191500-001
+:PROPERTIES:
+:TEXT: 夏時刻
+:END:
+** Reading rd-1191500-001
+:PROPERTIES:
+:TEXT: なつじこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1191500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24e1c9f3c39943ca83cc8b62a5630663ca3fdd9afdd16d62168039a6ca6244b8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 夏時間
+** English glosses
+- daylight saving time
+- daylight savings time
+- summer time
+** Ukrainian glosses
+*** uk-s-1191500-001-001
+:PROPERTIES:
+:END:
+- text :: літній час
+** Learner notes
+*** note-s-1191500-001-001
+:PROPERTIES:
+:END:
+- UK :: Переведення годинника на годину вперед улітку; частіше サマータイム.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1191500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヨーロッパでは三月から夏時刻になる。
+- READING :: よーろっぱではさんがつからなつじこくになる。
+- UK :: У Європі з березня діє літній час.
+- FOCUS :: 夏時刻
+
+* Sense s-1191500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fa0af34e5eb26b986672af9319dea162c9b62ba082c1c082be5aa6bb5269729
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1191500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sommerzeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1191500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1191500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なつじこく

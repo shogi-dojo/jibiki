@@ -1,0 +1,119 @@
+#+TITLE: 花の木
+#+JMDICT_ID: 1194510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなのき
+#+ROMAJI: hananoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1194510-001
+:PROPERTIES:
+:TEXT: 花の木
+:END:
+** Reading rd-1194510-001
+:PROPERTIES:
+:TEXT: はなのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1194510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 94e17e14a79a634db74fb34b1bfe0836e8ed70bd7101d22cda26357d9d7789ec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- flowering tree
+** Ukrainian glosses
+*** uk-s-1194510-001-001
+:PROPERTIES:
+:END:
+- text :: квітуче дерево
+** Learner notes
+*** note-s-1194510-001-001
+:PROPERTIES:
+:END:
+- UK :: Будь-яке дерево, що гарно цвіте.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1194510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公園の花の木が満開になった。
+- READING :: こうえんのはなのきがまんかいになった。
+- UK :: Квітучі дерева в парку розцвіли на повну силу.
+- FOCUS :: 花の木
+
+* Sense s-1194510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e09336f147e050131345e47d68eb382f334f59d0a3aa975a195485ab2bf9ae12
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese red maple (Acer pycnanthum)
+** Ukrainian glosses
+*** uk-s-1194510-002-001
+:PROPERTIES:
+:END:
+- text :: червоний клен ханано-кі
+** Learner notes
+*** note-s-1194510-002-001
+:PROPERTIES:
+:END:
+- UK :: Японський клен з червоними квітками.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-1194510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1194510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなのき
+** Accent accent-rd-1194510-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1194510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなのき

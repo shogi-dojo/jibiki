@@ -1,0 +1,100 @@
+#+TITLE: 漢文訓読
+#+JMDICT_ID: 1213230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんぶんくんどく
+#+ROMAJI: kanbunkundoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1213230-001
+:PROPERTIES:
+:TEXT: 漢文訓読
+:END:
+** Reading rd-1213230-001
+:PROPERTIES:
+:TEXT: かんぶんくんどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1213230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c0ea4caaea1f8744396f6a76165a8af2f76f83fcd5ac932f8166064967a5fe7c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Cross-references
+- 漢文・かんぶん・1
+** English glosses
+- reading a classical Chinese text in Japanese
+** Ukrainian glosses
+*** uk-s-1213230-001-001
+:PROPERTIES:
+:END:
+- text :: канбун-кундоку
+** Learner notes
+*** note-s-1213230-001-001
+:PROPERTIES:
+:END:
+- UK :: Читання класичного китайського тексту японською з позначками порядку слів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1213230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高校の授業で漢文訓読を習った。
+- READING :: こうこうのじゅぎょうでかんぶんくんどくをならった。
+- UK :: У старшій школі ми вчилися читати китайські тексти японською.
+- FOCUS :: 漢文訓読
+
+* Sense s-1213230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6dd20b654a415c216032c1a808d64b4cfb84fe297d09acc90a0cb52249c12eeb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1213230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lesen eines chin. bzw. Kanbun-Textes auf Japanisch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1213230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1213230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんぶんくんどく

@@ -1,0 +1,121 @@
+#+TITLE: 花客
+#+JMDICT_ID: 1194630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かかく
+#+ROMAJI: kakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1194630-001
+:PROPERTIES:
+:TEXT: 花客
+:END:
+** Reading rd-1194630-001
+:PROPERTIES:
+:TEXT: かかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1194630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bbeaa797bd7b7db81be06c3d250651b36d69f739579653292bca05d8afdc5037
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cherry blossom viewer
+- flower-viewing guest
+** Ukrainian glosses
+*** uk-s-1194630-001-001
+:PROPERTIES:
+:END:
+- text :: гість, що милується квітами
+** Learner notes
+*** note-s-1194630-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1194630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0a8168a49aaadbd8b76ad65fae8ba105ad324b1f6798bfe9fd317f2831d1fff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- special customer
+- frequent customer
+** Ukrainian glosses
+*** uk-s-1194630-002-001
+:PROPERTIES:
+:END:
+- text :: постійний клієнт
+** Learner notes
+*** note-s-1194630-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне: шанований покупець.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1194630-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの老人はこの店の大事な花客だ。
+- READING :: あのろうじんはこのみせのだいじなかかくだ。
+- UK :: Той старий чоловік — шанований постійний клієнт цієї крамниці.
+- FOCUS :: 花客
+
+* Pronunciation
+** Accent accent-rd-1194630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1194630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かかく
+** Accent accent-rd-1194630-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1194630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かかく

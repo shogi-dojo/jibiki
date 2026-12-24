@@ -1,0 +1,106 @@
+#+TITLE: 花被
+#+JMDICT_ID: 1194860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かひ
+#+ROMAJI: kahi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1194860-001
+:PROPERTIES:
+:TEXT: 花被
+:END:
+** Reading rd-1194860-001
+:PROPERTIES:
+:TEXT: かひ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1194860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c78677b3e64c3b8404c28b1e31a9962500b1ea0fa72e9f7aa32bd59d6c5154ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- perianth
+- floral envelope
+** Ukrainian glosses
+*** uk-s-1194860-001-001
+:PROPERTIES:
+:END:
+- text :: оцвітина
+** Learner notes
+*** note-s-1194860-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботанічне: чашечка й віночок квітки разом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1194860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: チューリップの花被は六枚ある。
+- READING :: ちゅーりっぷのかひはろくまいある。
+- UK :: Оцвітина тюльпана складається з шести пелюсток.
+- FOCUS :: 花被
+
+* Sense s-1194860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 34e97021ba4a61e96a7eee5249e79ddb4a2d1cf3b3c05857cdb9e2957c0e6160
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1194860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Perianth
+*** en-s-1194860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blütenhülle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1194860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1194860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かひ

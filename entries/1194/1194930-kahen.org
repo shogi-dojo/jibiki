@@ -1,0 +1,184 @@
+#+TITLE: 花片
+#+JMDICT_ID: 1194930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かへん
+#+ROMAJI: kahen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1194930-001
+:PROPERTIES:
+:TEXT: 花片
+:END:
+** Reading rd-1194930-001
+:PROPERTIES:
+:TEXT: かへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1194930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a382ed1e9e2ece33c2ec252a2a285858a8cc4335fc710cecae53e1d35379722e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- petal
+** Ukrainian glosses
+*** uk-s-1194930-001-001
+:PROPERTIES:
+:END:
+- text :: пелюстка
+** Learner notes
+*** note-s-1194930-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; звичайно 花びら.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1194930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風で桜の花片が舞っている。
+- READING :: かぜでさくらのかへんがまっている。
+- UK :: Вітер кружляє пелюстки сакури.
+- FOCUS :: 花片
+
+* Sense s-1194930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8ce0eb4c7ebe2465dabe2964aab45a198e112854b595a2ea98d56ff37137db40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1194930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blütenblatt
+*** en-s-1194930-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Petal
+** Ukrainian glosses
+
+* Sense s-1194930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: afc79c934b77a78ef6ab1eae2f8f95123e683d41e09c799586c97ff203985177
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1194930-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szirom
+** Ukrainian glosses
+
+* Sense s-1194930-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d53c7bcf85fefc343438c550a2a3363d5c0e58e44b0e71c93db46a6fc60ca608
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1194930-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pétalo
+** Ukrainian glosses
+
+* Sense s-1194930-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 239ec0108f83f9f1f95ebd873dfc4a3aa80e9306146b7896c55c8ea2ac2f6831
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1194930-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blomblad
+*** en-s-1194930-005-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kronblad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1194930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1194930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かへん
+** Accent accent-rd-1194930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1194930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かへん

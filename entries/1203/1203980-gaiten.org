@@ -1,0 +1,254 @@
+#+TITLE: 外典
+#+JMDICT_ID: 1203980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいてん
+#+ROMAJI: gaiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1203980-001
+:PROPERTIES:
+:TEXT: 外典
+:END:
+** Reading rd-1203980-001
+:PROPERTIES:
+:TEXT: がいてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1203980-002
+:PROPERTIES:
+:TEXT: げてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1203980-003
+:PROPERTIES:
+:TEXT: げでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ok
+
+* Sense s-1203980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd22b4a3a9e0e28cbbac6e1d4bb4e4dc0462c2650572898f231c2e82e1112e89
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Cross-references
+- 正典
+** English glosses
+- Apocrypha (i.e. as opposed to the Biblical canon)
+** Ukrainian glosses
+*** uk-s-1203980-001-001
+:PROPERTIES:
+:END:
+- text :: апокрифи
+** Learner notes
+*** note-s-1203980-001-001
+:PROPERTIES:
+:END:
+- UK :: Книги, що не ввійшли до біблійного канону.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1203980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この話は聖書の外典に書かれている。
+- READING :: このはなしはせいしょのがいてんにかかれている。
+- UK :: Ця історія записана в біблійних апокрифах.
+- FOCUS :: 外典
+
+* Sense s-1203980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1fc53007d9d6456cbb5ae754e2588e3f4b9afdb1ee380ed9cb9c7d04c9330a2e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Fields
+- Buddh
+*** Sense information
+- usu. げてん
+*** Cross-references
+- 内典
+** English glosses
+- non-Buddhist writings (esp. Confucian writings)
+** Ukrainian glosses
+*** uk-s-1203980-002-001
+:PROPERTIES:
+:END:
+- text :: небуддійські тексти
+** Learner notes
+*** note-s-1203980-002-001
+:PROPERTIES:
+:END:
+- UK :: Буддійське: особливо конфуціанські писання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1203980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 416422920f9030cb4d80d2c68119f286207812cfcf9d2dc6c61b0d29c2aa7e19
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203980-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: apocriefe boeken
+*** en-s-1203980-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: de apocriefen
+*** en-s-1203980-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niet-canonieke boeken
+*** en-s-1203980-003-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {boeddh.} seculiere boeken
+*** en-s-1203980-003-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boeken verschillend van boeddhistische geschriften of van werken over het boeddhisme
+** Ukrainian glosses
+
+* Sense s-1203980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5aec8d27276079fc36afe931b9df997e0a53d5ade747dc9d137c0f8c355c2f94
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1203980-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht-kanonisches Buch
+*** en-s-1203980-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Apokryph
+*** en-s-1203980-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Apokryphon
+*** en-s-1203980-004-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht zu den buddhistischen Schriften gehörende Bücher und klassische Schriften
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1203980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1203980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がいてん
+** Accent accent-rd-1203980-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1203980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げてん
+** Accent accent-rd-1203980-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1203980-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げでん

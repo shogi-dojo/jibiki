@@ -1,0 +1,115 @@
+#+TITLE: 開立
+#+JMDICT_ID: 1202990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいりゅう
+#+ROMAJI: kairyuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1202990-001
+:PROPERTIES:
+:TEXT: 開立
+:END:
+** Reading rd-1202990-001
+:PROPERTIES:
+:TEXT: かいりゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1202990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b5c8003b3113ea502018a8f2df6d3bbc97504ec12c3154df292be53b81780897
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- extraction of cubic root
+** Ukrainian glosses
+*** uk-s-1202990-001-001
+:PROPERTIES:
+:END:
+- text :: добування кубічного кореня
+** Learner notes
+*** note-s-1202990-001-001
+:PROPERTIES:
+:END:
+- UK :: Математичне; як дієслово — 開立する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1202990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二十七を開立すると三になる。
+- READING :: にじゅうななをかいりゅうするとさんになる。
+- UK :: Кубічний корінь з двадцяти семи — три.
+- FOCUS :: 開立
+
+* Sense s-1202990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52aa1f7b4106ab4c9b9f028ae18cbfb66b230d54d3e6c66c29aebf05f6eae47f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1202990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: die Kubikwurzel ziehen
+*** en-s-1202990-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kubikwurzelziehen
+*** en-s-1202990-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ziehen der Kubikwurzel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1202990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1202990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かいりゅう

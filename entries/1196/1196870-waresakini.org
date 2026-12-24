@@ -1,0 +1,118 @@
+#+TITLE: 我先に
+#+JMDICT_ID: 1196870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: われさきに
+#+ROMAJI: waresakini
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1196870-001
+:PROPERTIES:
+:TEXT: 我先に
+:END:
+** Written form wf-1196870-002
+:PROPERTIES:
+:TEXT: われ先に
+:END:
+** Written form wf-1196870-003
+:PROPERTIES:
+:TEXT: 我さきに
+:END:
+*** Information
+- sK
+** Reading rd-1196870-001
+:PROPERTIES:
+:TEXT: われさきに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1196870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e389433b5815b9b672e27dd2833a07c04db1ecfc5127be609b96c05cc52b540c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+** English glosses
+- self first
+- striving to be first
+- scrambling for
+** Ukrainian glosses
+*** uk-s-1196870-001-001
+:PROPERTIES:
+:END:
+- text :: наввипередки; кожен про себе
+** Learner notes
+*** note-s-1196870-001-001
+:PROPERTIES:
+:END:
+- UK :: Намагаючись першим, не зважаючи на інших.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1196870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地震のとき、人々は我先に外へ逃げ出した。
+- READING :: じしんのとき、ひとびとはわれさきにそとへにげだした。
+- UK :: Під час землетрусу люди наввипередки кинулися надвір.
+- FOCUS :: 我先に
+
+* Sense s-1196870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1b7bcfa6f7297acf134935b4a69947f895b89feb9cfb529fdaabfeb72721dd92
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1196870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rücksichtslos
+*** en-s-1196870-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nur an sich denkend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1196870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1196870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: われさきに

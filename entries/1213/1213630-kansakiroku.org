@@ -1,0 +1,61 @@
+#+TITLE: 監査記録
+#+JMDICT_ID: 1213630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんさきろく
+#+ROMAJI: kansakiroku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1213630-001
+:PROPERTIES:
+:TEXT: 監査記録
+:END:
+** Reading rd-1213630-001
+:PROPERTIES:
+:TEXT: かんさきろく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1213630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b03a5be6ca63fc8c4cdbd9a6075c33dae0a1018cb0fc6ea46a985ceaa5b21ee7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- audit trail
+** Ukrainian glosses
+*** uk-s-1213630-001-001
+:PROPERTIES:
+:END:
+- text :: журнал аудиту
+** Learner notes
+*** note-s-1213630-001-001
+:PROPERTIES:
+:END:
+- UK :: Записи, за якими можна відстежити операції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1213630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: システムは全ての操作を監査記録に残す。
+- READING :: しすてむはすべてのそうさをかんさきろくにのこす。
+- UK :: Система записує всі дії в журнал аудиту.
+- FOCUS :: 監査記録
+

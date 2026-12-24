@@ -1,0 +1,79 @@
+#+TITLE: 画本
+#+JMDICT_ID: 1197600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がほん
+#+ROMAJI: gahon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1197600-001
+:PROPERTIES:
+:TEXT: 画本
+:END:
+** Reading rd-1197600-001
+:PROPERTIES:
+:TEXT: がほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1197600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 605711c2465951e5ce6c4e9609eb30cb31d12c304104eb30aa422289e32341ce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- picture copybook
+** Ukrainian glosses
+*** uk-s-1197600-001-001
+:PROPERTIES:
+:END:
+- text :: альбом зразків для малювання
+** Learner notes
+*** note-s-1197600-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжка з малюнками, які копіюють для навчання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1197600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は昔の画本を見て絵を習った。
+- READING :: そふはむかしのがほんをみてえをならった。
+- UK :: Дідусь учився малювати за старовинним альбомом зразків.
+- FOCUS :: 画本
+
+* Pronunciation
+** Accent accent-rd-1197600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1197600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がほん
