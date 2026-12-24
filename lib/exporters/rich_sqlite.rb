@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'sequel'
+require 'spinoff'
 require 'json'
 require 'fileutils'
 require 'time'
@@ -34,7 +34,7 @@ module Exporters
 
       matcher = vocab_mapping_base ? HouhouVocabMatcher.new(vocab_mapping_base) : nil
 
-      db = Sequel.sqlite(building_path)
+      db = Spinoff.sqlite(building_path)
       begin
         RichSchema.create_tables(db, search_index: search_index)
 
@@ -308,7 +308,7 @@ module Exporters
                   reading:   reading,
                   is_main:   m[:is_main] ? 1 : 0
                 )
-              rescue Sequel::UniqueConstraintViolation
+              rescue Spinoff::UniqueConstraintViolation
                 # duplicate (jmdict_id, vocab_id) — skip
               end
             end
@@ -323,18 +323,18 @@ module Exporters
           db[:metadata].insert(key: 'VocabMappingBase', value: vocab_mapping_base) if vocab_mapping_base
         end
 
-        check = db['PRAGMA integrity_check'].first.values.first
+        check = db.single_value('PRAGMA integrity_check', [])
         unless check == 'ok'
           raise "SQLite integrity check failed: #{check}"
         end
 
         db.run 'VACUUM;'
-        db.disconnect
+        db.close
         db = nil
 
         FileUtils.mv(building_path, output_path)
       ensure
-        db&.disconnect
+        db&.close
         matcher&.close
         FileUtils.rm_f(building_path)
       end

@@ -1,22 +1,22 @@
 # frozen_string_literal: true
 
 require "minitest/autorun"
-require "sequel"
+require "spinoff"
 require_relative "../lib/exporters/houhou_vocab_matcher"
 
 # Build an in-memory KanjiDatabase stand-in and exercise the matcher against it.
 class HouhouVocabMatcherTest < Minitest::Test
   # ---------- helpers -------------------------------------------------------
 
-  # Create an in-memory Sequel DB that looks like Houhou's VocabSet table.
+  # Create an in-memory database that looks like Houhou's VocabSet table.
   def build_test_db(rows)
-    db = Sequel.sqlite
-    db.create_table(:VocabSet) do
-      Integer :ID, primary_key: true
-      String  :KanjiWriting
-      String  :KanaWriting, null: false
-      Integer :IsMain, null: false  # stored as 0/1 in SQLite
-      Integer :GroupId, null: false
+    db = Spinoff.sqlite(":memory:")
+    db.create_table(:VocabSet) do |t|
+      t.integer :ID, primary_key: true
+      t.string  :KanjiWriting
+      t.string  :KanaWriting, null: false
+      t.integer :IsMain, null: false  # stored as 0/1 in SQLite
+      t.integer :GroupId, null: false
     end
     rows.each { |r| db[:VocabSet].insert({ GroupId: r[:ID] }.merge(r)) }
     db
