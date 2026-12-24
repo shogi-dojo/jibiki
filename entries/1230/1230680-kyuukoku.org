@@ -1,0 +1,104 @@
+#+TITLE: 旧国
+#+JMDICT_ID: 1230680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きゅうこく
+#+ROMAJI: kyuukoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1230680-001
+:PROPERTIES:
+:TEXT: 旧国
+:END:
+** Reading rd-1230680-001
+:PROPERTIES:
+:TEXT: きゅうこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1230680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d7cd70c3b173d4a128333fa401747946b139913817538a1445ce1aecc90a5ab
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ancient nation
+** Ukrainian glosses
+*** uk-s-1230680-001-001
+:PROPERTIES:
+:END:
+- text :: давня держава
+** Learner notes
+*** note-s-1230680-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1230680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fb487ba23c5d38ed1e2231d3cd55c67e7f68ab9b757e8f0e6720527bdcfca984
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- homeland
+- one's native land
+- birthplace
+** Ukrainian glosses
+*** uk-s-1230680-002-001
+:PROPERTIES:
+:END:
+- text :: рідний край; батьківщина
+** Learner notes
+*** note-s-1230680-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне: місце, звідки людина родом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1230680-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 年を取って、彼は旧国に帰った。
+- READING :: としをとって、かれはきゅうこくにかえった。
+- UK :: На старість він повернувся в рідний край.
+- FOCUS :: 旧国
+
+* Pronunciation
+** Accent accent-rd-1230680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1230680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きゅうこく

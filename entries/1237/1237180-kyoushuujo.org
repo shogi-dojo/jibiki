@@ -1,0 +1,191 @@
+#+TITLE: 教習所
+#+JMDICT_ID: 1237180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょうしゅうじょ
+#+ROMAJI: kyoushuujo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1237180-001
+:PROPERTIES:
+:TEXT: 教習所
+:END:
+** Reading rd-1237180-001
+:PROPERTIES:
+:TEXT: きょうしゅうじょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1237180-002
+:PROPERTIES:
+:TEXT: きょうしゅうしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1237180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e1d06b7bc009d2161ddbd107dc33e8edc49c08028bfe323f60c88bb2bb1e54e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- training institute
+- school
+** Ukrainian glosses
+*** uk-s-1237180-001-001
+:PROPERTIES:
+:END:
+- text :: навчальний заклад; курси
+** Learner notes
+*** note-s-1237180-001-001
+:PROPERTIES:
+:END:
+- UK :: Місце, де навчають певних навичок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1237180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77e24fda517786ae08d0b10e5f79e0fe99034c0399f218f03761c9a63a44e49b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 自動車教習所
+** English glosses
+- driving school
+** Ukrainian glosses
+*** uk-s-1237180-002-001
+:PROPERTIES:
+:END:
+- text :: автошкола
+** Learner notes
+*** note-s-1237180-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 自動車教習所.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1237180-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は運転免許を取るために教習所に通っている。
+- READING :: あねはうんてんめんきょをとるためにきょうしゅうじょにかよっている。
+- UK :: Старша сестра ходить в автошколу, щоб отримати права.
+- FOCUS :: 教習所
+
+* Sense s-1237180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2571b76517441815b305496303b5ef87a1b3aa0c3b0dc1826b092585cc44c6b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1237180-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schulungsanstalt
+*** en-s-1237180-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trainingsinstitut
+*** en-s-1237180-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fahrschule
+*** en-s-1237180-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tanzschule
+** Ukrainian glosses
+
+* Sense s-1237180-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 461cb15ca6a75e9b5c768c5208c36376624fe513032bb1e9176df5748f577e07
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1237180-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: курсы, школа (гл. обр. профессионального обучения)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1237180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1237180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きょうしゅうじょ
+** Accent accent-rd-1237180-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1237180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きょうしゅうじょ

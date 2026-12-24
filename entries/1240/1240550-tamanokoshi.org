@@ -1,0 +1,167 @@
+#+TITLE: 玉の輿
+#+JMDICT_ID: 1240550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たまのこし
+#+ROMAJI: tamanokoshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1240550-001
+:PROPERTIES:
+:TEXT: 玉の輿
+:END:
+** Written form wf-1240550-002
+:PROPERTIES:
+:TEXT: 玉のこし
+:END:
+*** Information
+- sK
+** Reading rd-1240550-001
+:PROPERTIES:
+:TEXT: たまのこし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1240550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0ab43ed9564fc138638389e0bc1f77dee48c89d03d685793888c81890b690096
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+** English glosses
+- palanquin set with jewels
+** Ukrainian glosses
+*** uk-s-1240550-001-001
+:PROPERTIES:
+:END:
+- text :: ноші, оздоблені коштовностями
+** Learner notes
+*** note-s-1240550-001-001
+:PROPERTIES:
+:END:
+- UK :: Буквальне значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1240550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ad177abdeb3311008eaffce2002a275db774bd0e6ae863d70ff503846f1bdff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- id
+*** Cross-references
+- 玉の輿に乗る
+** English glosses
+- money and social status gained by marrying a rich and powerful man
+** Ukrainian glosses
+*** uk-s-1240550-002-001
+:PROPERTIES:
+:END:
+- text :: вигідний шлюб
+** Learner notes
+*** note-s-1240550-002-001
+:PROPERTIES:
+:END:
+- UK :: Багатство й становище, здобуті шлюбом з багатим чоловіком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1240550-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女は社長の息子と結婚して玉の輿だと言われた。
+- READING :: かのじょはしゃちょうのむすことけっこんしてたまのこしだといわれた。
+- UK :: Про неї казали, що, вийшовши за сина директора, вона вдало вийшла заміж.
+- FOCUS :: 玉の輿
+
+* Sense s-1240550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9bb0929e483e0fdff78c1d71694bf80ec22556852206f768968facc9e1517e73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1240550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eine prächtige Sänfte
+** Ukrainian glosses
+
+* Sense s-1240550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0ca6db953633b5c505ca7c660dfb498d15d44ade5b142d9d82c1626cc2ce7ac0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1240550-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einheirat in eine reiche Familie (Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1240550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1240550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たまのこし
+** Accent accent-rd-1240550-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1240550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: たまのこし

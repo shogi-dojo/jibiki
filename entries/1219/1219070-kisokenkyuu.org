@@ -1,0 +1,97 @@
+#+TITLE: 基礎研究
+#+JMDICT_ID: 1219070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きそけんきゅう
+#+ROMAJI: kisokenkyuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1219070-001
+:PROPERTIES:
+:TEXT: 基礎研究
+:END:
+** Reading rd-1219070-001
+:PROPERTIES:
+:TEXT: きそけんきゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1219070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 641e9fc5bb920e1a60b7e502bbd7a6524e2074843a0d59ca5468aa33e20d3d7b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- basic research
+** Ukrainian glosses
+*** uk-s-1219070-001-001
+:PROPERTIES:
+:END:
+- text :: фундаментальні дослідження
+** Learner notes
+*** note-s-1219070-001-001
+:PROPERTIES:
+:END:
+- UK :: Наукові дослідження без прямого практичного застосування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1219070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい薬は長い基礎研究から生まれた。
+- READING :: あたらしいくすりはながいきそけんきゅうからうまれた。
+- UK :: Нові ліки з'явилися завдяки тривалим фундаментальним дослідженням.
+- FOCUS :: 基礎研究
+
+* Sense s-1219070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 70ff83f416316ef603b2a4a0053b3645e36615072d6085b019b192778434cecf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1219070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grundlagenforschung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1219070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1219070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きそけんきゅう

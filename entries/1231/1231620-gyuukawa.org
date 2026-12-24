@@ -1,0 +1,216 @@
+#+TITLE: 牛革
+#+JMDICT_ID: 1231620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎゅうかわ
+#+ROMAJI: gyuukawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1231620-001
+:PROPERTIES:
+:TEXT: 牛革
+:END:
+** Written form wf-1231620-002
+:PROPERTIES:
+:TEXT: 牛皮
+:END:
+** Reading rd-1231620-001
+:PROPERTIES:
+:TEXT: ぎゅうかわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1231620-002
+:PROPERTIES:
+:TEXT: ぎゅうがわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1231620-003
+:PROPERTIES:
+:TEXT: ぎゅうひ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 牛皮
+** Reading rd-1231620-004
+:PROPERTIES:
+:TEXT: うしがわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1231620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41604f5a799fd9737c6bc0327aa48c7f301b086873d69e381fc1bb96d2a03221
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cowhide
+- oxhide
+** Ukrainian glosses
+*** uk-s-1231620-001-001
+:PROPERTIES:
+:END:
+- text :: волова шкіра; яловича шкіра
+** Learner notes
+*** note-s-1231620-001-001
+:PROPERTIES:
+:END:
+- UK :: Шкіра великої рогатої худоби для взуття й сумок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1231620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この靴は牛革でできている。
+- READING :: このくつはぎゅうかわでできている。
+- UK :: Ці черевики з яловичої шкіри.
+- FOCUS :: 牛革
+
+* Sense s-1231620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ebca24f4032dc246df721d910eb03764f4560647a07fce92bde000b48797204
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1231620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rindsleder
+*** en-s-1231620-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kuhhaut
+** Ukrainian glosses
+
+* Sense s-1231620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3f8c688b5790555276558fbd03979647f6bbcd409a479096b5c6fba084183861
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1231620-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: marhabőr
+*** en-s-1231620-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tehénbőr
+*** en-s-1231620-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vastag korbács
+*** en-s-1231620-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vastag ostor
+** Ukrainian glosses
+
+* Sense s-1231620-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 10fe8235c1a2c5fcc32d8682d058472cf221097816298f930c5a6bc511700063
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1231620-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) воловья шкура (кожа)
+*** en-s-1231620-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) ((тж.) 求皮) гюхи (вид мармеладных конфет)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1231620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1231620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぎゅうかわ
+** Accent accent-rd-1231620-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1231620-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぎゅうひ

@@ -1,0 +1,197 @@
+#+TITLE: 金平糖
+#+JMDICT_ID: 1243180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンペイトー
+#+ROMAJI: konpeitoo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1243180-001
+:PROPERTIES:
+:TEXT: 金平糖
+:END:
+*** Information
+- ateji
+** Written form wf-1243180-002
+:PROPERTIES:
+:TEXT: 金米糖
+:END:
+*** Information
+- ateji
+- rK
+** Written form wf-1243180-003
+:PROPERTIES:
+:TEXT: 金餅糖
+:END:
+*** Information
+- ateji
+- rK
+** Reading rd-1243180-001
+:PROPERTIES:
+:TEXT: コンペイトー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1243180-002
+:PROPERTIES:
+:TEXT: こんぺいとう
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1243180-003
+:PROPERTIES:
+:TEXT: コンペートー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1243180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c1e10fc2ea177c9d39ae282c6832367d2dc5e9149000b857aec5c9d75247e55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-1243180-001-001
+:PROPERTIES:
+:LANG: por
+:TYPE: full
+:WASEI: false
+:END:
+- text :: confeito
+** English glosses
+- konpeitō
+*** en-s-1243180-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: small coloured sugar candy covered with tiny bulges
+** Ukrainian glosses
+*** uk-s-1243180-001-001
+:PROPERTIES:
+:END:
+- text :: компейто (цукерки)
+** Learner notes
+*** note-s-1243180-001-001
+:PROPERTIES:
+:END:
+- UK :: Дрібні різнокольорові цукрові драже з пухирцями; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1243180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母はいつも小さな瓶にコンペイトーを入れている。
+- READING :: そぼはいつもちいさなびんにこんぺいとーをいれている。
+- UK :: Бабуся завжди тримає в маленькій баночці цукерки компейто.
+- FOCUS :: コンペイトー
+
+* Sense s-1243180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 589980f50731bbfb319c32ea734a2e30227361146e67394f846eb419fb296e68
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1243180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konfekt
+** Ukrainian glosses
+
+* Sense s-1243180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5dea850bf74d1f7ecd6e88bb918fbd7841ae747f428359ee774e8e3f36fe697f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1243180-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: édesség
+*** en-s-1243180-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kábítószer
+*** en-s-1243180-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kokain
+*** en-s-1243180-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: narkó
+*** en-s-1243180-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: por
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1243180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1243180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: コンペイトー
