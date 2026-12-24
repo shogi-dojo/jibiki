@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require "sequel"
+require "spinoff"
 require "fileutils"
 require_relative "houhou_vocab_matcher"
 
@@ -92,7 +92,7 @@ module Exporters
         unmatched_io.puts "UNMATCHED ent_seq: #{id}"
       end
 
-      db = Sequel.sqlite(building_path)
+      db = Spinoff.sqlite(building_path)
       begin
         create_schema(db)
 
@@ -120,8 +120,8 @@ module Exporters
             .all
 
           fts_groups.each do |row|
-            vid  = row[:VocabId]
-            lang = row[:Language]
+            vid  = row["VocabId"]
+            lang = row["Language"]
             meanings_text = db[:LocalizedVocabMeaning]
               .where(VocabId: vid, Language: lang)
               .select_map(:Meaning)
@@ -156,12 +156,12 @@ module Exporters
           end
         end
 
-        check = db["PRAGMA integrity_check"].first.values.first
+        check = db.single_value("PRAGMA integrity_check", [])
         raise "SQLite integrity check failed: #{check}" unless check == "ok"
 
         db.run "VACUUM;"
       ensure
-        db&.disconnect
+        db&.close
         matcher.close
       end
 
@@ -276,7 +276,7 @@ module Exporters
         )
       end
 
-      db.fetch("ATTACH DATABASE ? AS donor", donor_path).all
+      db.fetch_all("ATTACH DATABASE ? AS donor", [donor_path])
       attached = true
       db.transaction do
         db.run <<~SQL

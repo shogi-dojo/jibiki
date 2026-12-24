@@ -4,7 +4,7 @@ require 'minitest/autorun'
 require 'tmpdir'
 require 'tempfile'
 require 'stringio'
-require 'sequel'
+require 'spinoff'
 require_relative '../lib/org_entry'
 require_relative '../lib/exporters/rich_sqlite'
 
@@ -97,69 +97,69 @@ class RichSqliteExporterTest < Minitest::Test
 
       assert File.exist?(db_path)
 
-      db = Sequel.sqlite(db_path)
+      db = Spinoff.sqlite(db_path)
       begin
         # Verify metadata
-        assert_equal '1', db[:metadata].filter(key: 'SchemaVersion').first[:value]
-        assert_equal '1', db[:metadata].filter(key: 'EntryCount').first[:value]
-        assert_equal 'CC-BY-SA-4.0', db[:metadata].filter(key: 'License').first[:value]
-        assert_equal entry.created_at, db[:entries].first[:created_at]
+        assert_equal '1', db[:metadata].where(key: 'SchemaVersion').first['value']
+        assert_equal '1', db[:metadata].where(key: 'EntryCount').first['value']
+        assert_equal 'CC-BY-SA-4.0', db[:metadata].where(key: 'License').first['value']
+        assert_equal entry.created_at, db[:entries].first['created_at']
 
         # Verify entry
-        assert_equal 1000320, db[:entries].first[:jmdict_id]
-        assert_equal '彼処', db[:entries].first[:title]
-        assert_equal 'asoko', db[:entries].first[:romaji]
+        assert_equal 1000320, db[:entries].first['jmdict_id']
+        assert_equal '彼処', db[:entries].first['title']
+        assert_equal 'asoko', db[:entries].first['romaji']
 
         # Verify written form
         wf = db[:written_forms].first
-        assert_equal 'wf-1000320-001', wf[:id]
-        assert_equal '彼処', wf[:text]
-        assert_equal '["rK"]', wf[:information]
+        assert_equal 'wf-1000320-001', wf['id']
+        assert_equal '彼処', wf['text']
+        assert_equal '["rK"]', wf['information']
 
         # Verify reading
         rd = db[:readings].first
-        assert_equal 'rd-1000320-001', rd[:id]
-        assert_equal 'あそこ', rd[:text]
-        assert_equal 0, rd[:no_kanji] # false/boolean represented as 0
+        assert_equal 'rd-1000320-001', rd['id']
+        assert_equal 'あそこ', rd['text']
+        assert_equal 0, rd['no_kanji'] # false/boolean represented as 0
 
         # Verify sense
         sense = db[:senses].first
-        assert_equal 's-1000320-001', sense[:id]
-        assert_equal 1, sense[:source_sense_index]
-        assert_equal 'primary', sense[:learner_priority]
+        assert_equal 's-1000320-001', sense['id']
+        assert_equal 1, sense['source_sense_index']
+        assert_equal 'primary', sense['learner_priority']
 
         # Verify English glosses
         eg = db[:english_glosses].all
         assert_equal 2, eg.length
-        assert_equal 'there', eg[0][:text]
-        assert_equal 'over there', eg[1][:text]
+        assert_equal 'there', eg[0]['text']
+        assert_equal 'over there', eg[1]['text']
 
         # Verify Ukrainian glosses
         ug = db[:ukrainian_glosses].first
-        assert_equal 'uk-s-1000320-001-001', ug[:id]
-        assert_equal 'там', ug[:text]
-        assert_equal 'neutral', ug[:qualifier]
+        assert_equal 'uk-s-1000320-001-001', ug['id']
+        assert_equal 'там', ug['text']
+        assert_equal 'neutral', ug['qualifier']
 
         # Verify Russian references
         rr = db[:russian_references].first
-        assert_equal 12, rr[:source_sense_index]
-        assert_equal ': {～に} (уст.) там', rr[:text]
+        assert_equal 12, rr['source_sense_index']
+        assert_equal ': {～に} (уст.) там', rr['text']
 
         # Verify learner notes
         note = db[:learner_notes].first
-        assert_equal 'Вказівний займенник.', note[:uk]
+        assert_equal 'Вказівний займенник.', note['uk']
 
         # Verify examples
         ex = db[:examples].first
-        assert_equal 'あそこは病院です。', ex[:ja]
-        assert_equal 'Там знаходиться лікарня.', ex[:uk]
+        assert_equal 'あそこは病院です。', ex['ja']
+        assert_equal 'Там знаходиться лікарня.', ex['uk']
 
         # Verify FTS search
-        search_results = db[:entry_search].filter(Sequel.lit("entry_search MATCH 'там'")).all
+        search_results = db[:entry_search].where(Spinoff.lit("entry_search MATCH 'там'")).all
         assert_equal 1, search_results.length
-        assert_equal 1000320, search_results.first[:jmdict_id]
+        assert_equal 1000320, search_results.first['jmdict_id']
       ensure
-        db.disconnect
+        db.close
       end
     end
   end
@@ -227,16 +227,16 @@ class RichSqliteExporterTest < Minitest::Test
     # Keep a reference so the Tempfile is not finalized (which unlinks the file).
     @base_tempfile = Tempfile.new(["base_db", ".sqlite"])
     path = @base_tempfile.path
-    db   = Sequel.sqlite(path)
-    db.create_table(:VocabSet) do
-      Integer :ID,          primary_key: true
-      String  :KanjiWriting
-      String  :KanaWriting, null: false
-      Integer :IsMain,      null: false
-      Integer :GroupId,     null: false
+    db   = Spinoff.sqlite(path)
+    db.create_table(:VocabSet) do |t|
+      t.integer :ID,          primary_key: true
+      t.string  :KanjiWriting
+      t.string  :KanaWriting, null: false
+      t.integer :IsMain,      null: false
+      t.integer :GroupId,     null: false
     end
     rows.each { |r| db[:VocabSet].insert({ GroupId: r[:ID] }.merge(r)) }
-    db.disconnect
+    db.close
     path
   end
 
@@ -250,9 +250,9 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export([entry], output)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       assert_equal 0, db[:vocab_mapping].count
-      db.disconnect
+      db.close
     end
   ensure
     entry_file&.unlink
@@ -264,10 +264,10 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export([entry], output, search_index: false)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       refute db.table_exists?(:entry_search)
       assert_equal 1, db[:entries].count
-      db.disconnect
+      db.close
     end
   end
 
@@ -281,10 +281,10 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export(entries, output, warning_io: StringIO.new)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       assert_equal 1, db[:entries].count
       assert_equal '1', db[:metadata].where(key: 'EntryCount').get(:value)
-      db.disconnect
+      db.close
     end
     assert_equal 2, parses
   end
@@ -305,23 +305,23 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export([entry], output, vocab_mapping_base: base_path)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
 
       rows = db[:vocab_mapping].where(jmdict_id: 1_000_320).order(:vocab_id).all
       assert_equal 2, rows.size
 
-      assert_equal 4001, rows[0][:vocab_id]
-      assert_equal "彼処", rows[0][:writing]
-      assert_equal "あそこ", rows[0][:reading]
-      assert_equal 1, rows[0][:is_main]
+      assert_equal 4001, rows[0]['vocab_id']
+      assert_equal "彼処", rows[0]['writing']
+      assert_equal "あそこ", rows[0]['reading']
+      assert_equal 1, rows[0]['is_main']
 
-      assert_equal 4002, rows[1][:vocab_id]
-      assert_equal 0, rows[1][:is_main]
+      assert_equal 4002, rows[1]['vocab_id']
+      assert_equal 0, rows[1]['is_main']
 
       # Metadata key present
       assert_equal base_path, db[:metadata].where(key: "VocabMappingBase").get(:value)
 
-      db.disconnect
+      db.close
     end
   ensure
     entry_file&.unlink
@@ -338,11 +338,11 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export([entry], output)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       %i[written_forms senses examples ukrainian_glosses vocab_mapping].each do |table|
-        assert db.indexes(table).any?, "expected a lookup index on #{table}"
+        assert db[:sqlite_master].where(type: "index", tbl_name: table.to_s).any?, "expected a lookup index on #{table}"
       end
-      db.disconnect
+      db.close
     end
   ensure
     entry_file&.unlink
@@ -362,9 +362,9 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export([entry], output, vocab_mapping_base: base_path)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       assert_equal [4010], db[:vocab_mapping].select_map(:vocab_id)
-      db.disconnect
+      db.close
     end
   ensure
     entry_file&.unlink
@@ -383,11 +383,11 @@ class RichSqliteExporterTest < Minitest::Test
       output = File.join(tmpdir, "jibiki.sqlite")
       warnings = StringIO.new
       Exporters::RichSqlite.export([entry_a, entry_b], output, warning_io: warnings)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       assert_equal 1, db[:entries].count
       assert_equal "1", db[:metadata].where(key: "EntryCount").get(:value)
       assert_includes warnings.string, "1000320"
-      db.disconnect
+      db.close
     end
   ensure
     entry_file&.unlink
@@ -404,9 +404,9 @@ class RichSqliteExporterTest < Minitest::Test
     Dir.mktmpdir do |tmpdir|
       output = File.join(tmpdir, "jibiki.sqlite")
       Exporters::RichSqlite.export([entry], output, vocab_mapping_base: base_path)
-      db = Sequel.sqlite(output, readonly: true)
+      db = Spinoff.sqlite(output, readonly: true)
       assert_equal 0, db[:vocab_mapping].count
-      db.disconnect
+      db.close
     end
   ensure
     entry_file&.unlink

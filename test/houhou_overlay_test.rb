@@ -4,7 +4,7 @@ require "minitest/autorun"
 require "tmpdir"
 require "fileutils"
 require "stringio"
-require "sequel"
+require "spinoff"
 require_relative "../lib/org_entry"
 require_relative "../lib/exporters/houhou_overlay"
 require_relative "../lib/exporters/houhou_vocab_matcher"
@@ -87,16 +87,16 @@ class HouhouOverlayTest < Minitest::Test
   # Build a tiny KanjiDatabase-shaped base DB and return its path.
   def build_base_db(rows)
     path = tmp_path("base_db.sqlite")
-    db   = Sequel.sqlite(path)
-    db.create_table(:VocabSet) do
-      Integer :ID,          primary_key: true
-      String  :KanjiWriting
-      String  :KanaWriting, null: false
-      Integer :IsMain,      null: false
-      Integer :GroupId,     null: false
+    db   = Spinoff.sqlite(path)
+    db.create_table(:VocabSet) do |t|
+      t.integer :ID,          primary_key: true
+      t.string  :KanjiWriting
+      t.string  :KanaWriting, null: false
+      t.integer :IsMain,      null: false
+      t.integer :GroupId,     null: false
     end
     rows.each { |r| db[:VocabSet].insert({ GroupId: r[:ID] }.merge(r)) }
-    db.disconnect
+    db.close
     path
   end
 
@@ -113,7 +113,7 @@ class HouhouOverlayTest < Minitest::Test
       base_overlay_path: base_overlay_path,
       unmatched_io:      unmatched_log
     )
-    db = Sequel.sqlite(output, readonly: true)
+    db = Spinoff.sqlite(output, readonly: true)
     [stats, output, db, unmatched_log.string]
   ensure
     FileUtils.rm_f(base_path) if base_path
@@ -142,22 +142,20 @@ class HouhouOverlayTest < Minitest::Test
     _stats, _out, db = run_export([], [])
     assert db.table_exists?(:Metadata),              "Metadata table missing"
     assert db.table_exists?(:LocalizedVocabMeaning), "LocalizedVocabMeaning table missing"
-    tables_and_views = db.tables + db.views
-    assert tables_and_views.map(&:to_s).include?("LocalizedVocabSearchFts"), \
-      "LocalizedVocabSearchFts FTS table missing"
-    db.disconnect
+    assert db.table_exists?(:LocalizedVocabSearchFts), "LocalizedVocabSearchFts FTS table missing"
+    db.close
   end
 
   def test_schema_version_is_1
     _stats, _out, db = run_export([], [])
     assert_equal "1", db[:Metadata].where(Key: "SchemaVersion").get(:Value)
-    db.disconnect
+    db.close
   end
 
   def test_metadata_ukrainian_source_key_present
     _stats, _out, db = run_export([], [])
     assert_equal "jibiki", db[:Metadata].where(Key: "UkrainianSource").get(:Value)
-    db.disconnect
+    db.close
   end
 
   # -------------------------------------------------------------------------
@@ -169,20 +167,20 @@ class HouhouOverlayTest < Minitest::Test
     meanings = db[:LocalizedVocabMeaning].where(Language: "uk").select_map(:Meaning)
     assert_includes meanings, "розуміти"
     assert_includes meanings, "знати"
-    db.disconnect
+    db.close
   end
 
   def test_meanings_have_correct_language
     _stats, _out, db = run_export([wakaru_entry], WAKARU_ROWS)
     assert_equal ["uk"], db[:LocalizedVocabMeaning].select_map(:Language).uniq
-    db.disconnect
+    db.close
   end
 
   def test_meanings_associated_with_correct_vocab_ids
     _stats, _out, db = run_export([wakaru_entry], WAKARU_ROWS)
     ids = db[:LocalizedVocabMeaning].where(Language: "uk").select_map(:VocabId)
     assert_equal [1001, 1002], ids.uniq.sort
-    db.disconnect
+    db.close
   end
 
   def test_glosses_from_all_senses_are_exported
@@ -201,7 +199,7 @@ class HouhouOverlayTest < Minitest::Test
     _stats, _out, db = run_export([entry], WAKARU_ROWS)
     meanings = db[:LocalizedVocabMeaning].where(VocabId: 1001, Language: "uk").select_map(:Meaning)
     assert_equal %w[збагнути знати розуміти], meanings.sort
-    db.disconnect
+    db.close
   end
 
   def test_sense_writing_restriction_limits_vocab_ids
@@ -226,7 +224,7 @@ class HouhouOverlayTest < Minitest::Test
     unrestricted = db[:LocalizedVocabMeaning].where(VocabId: 2001, Language: "uk").select_map(:Meaning)
     assert_includes unrestricted, "оповідання"
     assert_includes restricted, "розмова"
-    db.disconnect
+    db.close
   end
 
   def test_reading_restriction_limits_writings
@@ -245,7 +243,7 @@ class HouhouOverlayTest < Minitest::Test
     _stats, _out, db = run_export([entry], base)
     ids = db[:LocalizedVocabMeaning].where(Language: "uk").select_map(:VocabId).uniq
     assert_equal [3001], ids
-    db.disconnect
+    db.close
   end
 
   def test_kana_only_entry_matches_kana_keyed_row
@@ -260,7 +258,7 @@ class HouhouOverlayTest < Minitest::Test
     _stats, _out, db = run_export([entry], base)
     meanings = db[:LocalizedVocabMeaning].where(VocabId: 4001, Language: "uk").select_map(:Meaning)
     assert_includes meanings, "там"
-    db.disconnect
+    db.close
   end
 
   def test_fallback_matches_kana_only_base_row_when_kanji_forms_missed
@@ -278,7 +276,7 @@ class HouhouOverlayTest < Minitest::Test
     meanings = db[:LocalizedVocabMeaning].where(VocabId: 7161, Language: "uk").select_map(:Meaning)
     assert_includes meanings, "склянка"
     assert_equal 1, stats[:matched]
-    db.disconnect
+    db.close
   end
 
   def test_fallback_matches_unambiguous_reading_when_base_kept_kanji
@@ -296,7 +294,7 @@ class HouhouOverlayTest < Minitest::Test
     meanings = db[:LocalizedVocabMeaning].where(VocabId: 74_167, Language: "uk").select_map(:Meaning)
     assert_includes meanings, "ні"
     assert_equal 1, stats[:matched]
-    db.disconnect
+    db.close
   end
 
   def test_fallback_refuses_ambiguous_homophones
@@ -316,7 +314,7 @@ class HouhouOverlayTest < Minitest::Test
     stats, _out, db = run_export([entry], base)
     assert_equal 1, stats[:unmatched]
     assert_equal 0, db[:LocalizedVocabMeaning].count
-    db.disconnect
+    db.close
   end
 
   def test_qualifier_appended_to_meaning
@@ -331,14 +329,14 @@ class HouhouOverlayTest < Minitest::Test
     _stats, _out, db = run_export([entry], base)
     meanings = db[:LocalizedVocabMeaning].where(Language: "uk").select_map(:Meaning)
     assert_includes meanings, "їсти (розм.)"
-    db.disconnect
+    db.close
   end
 
   def test_no_qualifier_suffix_when_qualifier_absent
     _stats, _out, db = run_export([wakaru_entry], WAKARU_ROWS)
     meanings = db[:LocalizedVocabMeaning].where(Language: "uk").select_map(:Meaning)
     assert meanings.none? { |m| m.include?("(") }
-    db.disconnect
+    db.close
   end
 
   # -------------------------------------------------------------------------
@@ -348,17 +346,17 @@ class HouhouOverlayTest < Minitest::Test
   def test_fts_row_exists_for_uk_vocab
     _stats, _out, db = run_export([wakaru_entry], WAKARU_ROWS)
     refute_empty db[:LocalizedVocabSearchFts].where(Language: "uk").all
-    db.disconnect
+    db.close
   end
 
   def test_fts_meanings_column_contains_all_meanings_space_joined
     _stats, _out, db = run_export([wakaru_entry], WAKARU_ROWS)
-    rows = db["SELECT * FROM LocalizedVocabSearchFts WHERE Language='uk' AND VocabId=1001"].all
+    rows = db[:LocalizedVocabSearchFts].where(Language: "uk", VocabId: 1001).all
     assert_equal 1, rows.size
-    fts_meanings = rows.first[:Meanings]
+    fts_meanings = rows.first["Meanings"]
     assert_includes fts_meanings, "розуміти"
     assert_includes fts_meanings, "знати"
-    db.disconnect
+    db.close
   end
 
   # -------------------------------------------------------------------------
@@ -409,8 +407,8 @@ class HouhouOverlayTest < Minitest::Test
 
   def test_integrity_check_passes
     _stats, _output, db = run_export([wakaru_entry], WAKARU_ROWS)
-    assert_equal "ok", db["PRAGMA integrity_check"].first.values.first
-    db.disconnect
+    assert_equal "ok", db.single_value("PRAGMA integrity_check", [])
+    db.close
   end
 
   # -------------------------------------------------------------------------
@@ -419,7 +417,7 @@ class HouhouOverlayTest < Minitest::Test
 
   def build_donor_overlay(rows)
     path = tmp_path("donor.sqlite")
-    db   = Sequel.sqlite(path)
+    db   = Spinoff.sqlite(path)
     db.run <<~SQL
       CREATE TABLE Metadata(Key TEXT NOT NULL PRIMARY KEY, Value TEXT NOT NULL);
     SQL
@@ -434,7 +432,7 @@ class HouhouOverlayTest < Minitest::Test
     SQL
     db[:Metadata].insert(Key: "SchemaVersion", Value: "1")
     rows.each { |r| db[:LocalizedVocabMeaning].insert(r) }
-    db.disconnect
+    db.close
     path
   end
 
@@ -451,7 +449,7 @@ class HouhouOverlayTest < Minitest::Test
     db, = run_merge_export([], [], donor_rows)
     meanings = db[:LocalizedVocabMeaning].where(Language: "ru").select_map(:Meaning)
     assert_includes meanings, "понимать"
-    db.disconnect
+    db.close
   end
 
   def test_merge_preserves_foreign_uk_rows_for_unmatched_vocab_ids
@@ -459,7 +457,7 @@ class HouhouOverlayTest < Minitest::Test
     db, = run_merge_export([], [], donor_rows)
     meanings = db[:LocalizedVocabMeaning].where(VocabId: 8888, Language: "uk").select_map(:Meaning)
     assert_includes meanings, "чужий запис"
-    db.disconnect
+    db.close
   end
 
   def test_merge_jibiki_wins_conflict_for_covered_vocab_id
@@ -468,14 +466,14 @@ class HouhouOverlayTest < Minitest::Test
     meanings = db[:LocalizedVocabMeaning].where(VocabId: 1001, Language: "uk").select_map(:Meaning)
     refute_includes meanings, "старий запис"
     assert_includes meanings, "розуміти"
-    db.disconnect
+    db.close
   end
 
   def test_merge_metadata_contains_merged_from_key
     donor_path = build_donor_overlay([{ VocabId: 7001, Language: "ru", Meaning: "тест" }])
     _stats, _out, db = run_export([], [], base_overlay_path: donor_path)
     refute_nil db[:Metadata].where(Key: "MergedFrom").get(:Value)
-    db.disconnect
+    db.close
   ensure
     FileUtils.rm_f(donor_path) if donor_path
   end
@@ -483,6 +481,6 @@ class HouhouOverlayTest < Minitest::Test
   def test_no_merged_from_key_without_merge_mode
     _stats, _out, db = run_export([wakaru_entry], WAKARU_ROWS)
     assert_nil db[:Metadata].where(Key: "MergedFrom").get(:Value)
-    db.disconnect
+    db.close
   end
 end

@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'sequel'
+require 'spinoff'
 require_relative 'record'
 
 module Kanji
@@ -57,46 +57,46 @@ module Kanji
       Dir[File.join(dir, 'U+*.org')].sort.map { |path| Record.load(path) }
     end
 
-    # Writes the kanji tables into an open Sequel database. Strokes are keyed by codepoint and kept
+    # Writes the kanji tables into an open Spinoff database. Strokes are keyed by codepoint and kept
     # in drawing order; they are read only for the characters a page asks for.
     def write_tables(db, records, strokes)
       tables = rows(records)
-      db.create_table(:kanji) do
-        String :codepoint, primary_key: true
-        String :character, null: false
-        Integer :stroke_count
-        Integer :grade
-        Integer :frequency
-        String :fingerprint, null: false
+      db.create_table(:kanji) do |t|
+        t.string :codepoint, primary_key: true
+        t.string :character, null: false
+        t.integer :stroke_count
+        t.integer :grade
+        t.integer :frequency
+        t.string :fingerprint, null: false
       end
-      db.create_table(:kanji_readings) do
-        String :codepoint, null: false
-        String :kind, null: false
-        String :reading, null: false
-        Integer :position, null: false
-        index :codepoint
-        index :reading
+      db.create_table(:kanji_readings) do |t|
+        t.string :codepoint, null: false
+        t.string :kind, null: false
+        t.string :reading, null: false
+        t.integer :position, null: false
+        t.index :codepoint
+        t.index :reading
       end
-      db.create_table(:kanji_meanings) do
-        String :codepoint, null: false
-        String :text, null: false
-        Integer :position, null: false
-        index :codepoint
+      db.create_table(:kanji_meanings) do |t|
+        t.string :codepoint, null: false
+        t.string :text, null: false
+        t.integer :position, null: false
+        t.index :codepoint
       end
-      db.create_table(:kanji_translations) do
-        String :id, primary_key: true
-        String :codepoint, null: false
-        String :text, null: false
-        String :status, null: false
-        String :reviewed_by
-        index :codepoint
+      db.create_table(:kanji_translations) do |t|
+        t.string :id, primary_key: true
+        t.string :codepoint, null: false
+        t.string :text, null: false
+        t.string :status, null: false
+        t.string :reviewed_by
+        t.index :codepoint
       end
-      db.create_table(:kanji_strokes) do
-        String :codepoint, null: false
-        Integer :position, null: false
-        String :kind
-        String :path, null: false
-        primary_key %i[codepoint position]
+      db.create_table(:kanji_strokes) do |t|
+        t.string :codepoint, null: false
+        t.integer :position, null: false
+        t.string :kind
+        t.string :path, null: false
+        t.primary_key %i[codepoint position]
       end
 
       db[:kanji].multi_insert(tables[:kanji])
