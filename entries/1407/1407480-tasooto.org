@@ -1,0 +1,61 @@
+#+TITLE: 多ソート
+#+JMDICT_ID: 1407480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たソート
+#+ROMAJI: tasooto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1407480-001
+:PROPERTIES:
+:TEXT: 多ソート
+:END:
+** Reading rd-1407480-001
+:PROPERTIES:
+:TEXT: たソート
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1407480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33c655423f0476e99e65023b25f83296e4299d46dec9269df5fff3499601121c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- multisort
+** Ukrainian glosses
+*** uk-s-1407480-001-001
+:PROPERTIES:
+:END:
+- text :: багаторівневе сортування
+** Learner notes
+*** note-s-1407480-001-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютерний термін: дані впорядковують одразу за кількома ключами, наприклад за класом, а потім за іменем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1407480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名簿を学年と名前で多ソートした。
+- READING :: めいぼをがくねんとなまえでたそーとした。
+- UK :: Я відсортував список за двома ключами: за курсом і за іменем.
+- FOCUS :: 多ソート
+
