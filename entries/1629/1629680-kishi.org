@@ -1,0 +1,123 @@
+#+TITLE: 貴姉
+#+JMDICT_ID: 1629680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きし
+#+ROMAJI: kishi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1629680-001
+:PROPERTIES:
+:TEXT: 貴姉
+:END:
+** Reading rd-1629680-001
+:PROPERTIES:
+:TEXT: きし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1629680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3f0dff0f522d498489e7a092aacdd87681b8257354d21e97142078be3606b20e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Miscellaneous and register
+- hon
+** English glosses
+- your older sister
+** Ukrainian glosses
+*** uk-s-1629680-001-001
+:PROPERTIES:
+:END:
+- text :: ваша старша сестра
+** Learner notes
+*** note-s-1629680-001-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливо в листах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1629680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 貴姉にもよろしくお伝えください。
+- READING :: きしにもよろしくおつたえください。
+- UK :: Передавайте, будь ласка, вітання й вашій старшій сестрі.
+- FOCUS :: 貴姉
+
+* Sense s-1629680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7cbeeafe0df4caa8e943c5d9b1476254778aff04c405fb7b2f5311dfcbd568d8
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Sense information
+- primarily used by men in letters to older women
+** English glosses
+- you
+** Ukrainian glosses
+*** uk-s-1629680-002-001
+:PROPERTIES:
+:END:
+- text :: ви (до жінки)
+** Learner notes
+*** note-s-1629680-002-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливий займенник у листуванні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-1629680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1629680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きし
+** Accent accent-rd-1629680-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1629680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きし

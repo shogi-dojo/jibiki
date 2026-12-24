@@ -1,0 +1,128 @@
+#+TITLE: 偏旁
+#+JMDICT_ID: 1608450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんぼう
+#+ROMAJI: henbou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1608450-001
+:PROPERTIES:
+:TEXT: 偏旁
+:END:
+** Written form wf-1608450-002
+:PROPERTIES:
+:TEXT: 扁旁
+:END:
+** Reading rd-1608450-001
+:PROPERTIES:
+:TEXT: へんぼう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1608450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d21d3acf51f7d981982b1d1655e98ffce6eb097ff2956b309b941d858f07c19b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- left and right kanji radicals
+** Ukrainian glosses
+*** uk-s-1608450-001-001
+:PROPERTIES:
+:END:
+- text :: ліва й права частини ієрогліфа
+** Learner notes
+*** note-s-1608450-001-001
+:PROPERTIES:
+:END:
+- UK :: Ключі хен і цукурі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1608450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢字の偏旁を覚えると読み方の見当がつく。
+- READING :: かんじのへんぼうをおぼえるとよみかたのけんとうがつく。
+- UK :: Знаючи ліві й праві частини ієрогліфів, можна здогадатися про їхнє читання.
+- FOCUS :: 偏旁
+
+* Sense s-1608450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5185f9a2b28d1e8a7453cd0db8ee7e9748ced2d7c6323fda1e56a7828c04d87a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+*** Sense information
+- now used for 冠, 脚, etc. as well
+** English glosses
+- kanji radical positions
+** Ukrainian glosses
+*** uk-s-1608450-002-001
+:PROPERTIES:
+:END:
+- text :: положення ключів у ієрогліфі
+** Learner notes
+*** note-s-1608450-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1608450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7b51fa4cb6061839b0a5f5366add31f91f0474f37e6e327fb419829132b5bb2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608450-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: die links und rechts stehenden Radikale bzw. Bestandteile von Kanji
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1608450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1608450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へんぼう

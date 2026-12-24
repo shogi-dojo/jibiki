@@ -1,0 +1,160 @@
+#+TITLE: 那由他
+#+JMDICT_ID: 1636910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なゆた
+#+ROMAJI: nayuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1636910-001
+:PROPERTIES:
+:TEXT: 那由他
+:END:
+** Written form wf-1636910-002
+:PROPERTIES:
+:TEXT: 那由多
+:END:
+** Reading rd-1636910-001
+:PROPERTIES:
+:TEXT: なゆた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1636910-002
+:PROPERTIES:
+:TEXT: ナユタ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-1636910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 190aa7c0f8430f98fa49c40069bde9bda3f5035ea717a2a57f57bbfce4a5aa20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- Buddh
+*** Language sources
+**** Language source ls-s-1636910-001-001
+:PROPERTIES:
+:LANG: san
+:TYPE: full
+:WASEI: false
+:END:
+- text :: nayuta
+** English glosses
+- an extremely great number (often said to be 100 million)
+** Ukrainian glosses
+*** uk-s-1636910-001-001
+:PROPERTIES:
+:END:
+- text :: наюта; величезне число
+** Learner notes
+*** note-s-1636910-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддійське.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1636910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 那由他は数えきれないほど大きな数のことだ。
+- READING :: なゆたはかぞえきれないほどおおきなかずのことだ。
+- UK :: Наюта — це число, таке велике, що його не злічити.
+- FOCUS :: 那由他
+
+* Sense s-1636910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 07b4fb035d9b37df07ce4168152db2da8a17a575a517da1421f9649bdd99487a
+:END:
+** JMdict metadata
+*** Parts of speech
+- num
+** English glosses
+- 10^60 (or 10^72)
+** Ukrainian glosses
+*** uk-s-1636910-002-001
+:PROPERTIES:
+:END:
+- text :: 10 у 60-му (або 72-му) степені
+** Learner notes
+*** note-s-1636910-002-001
+:PROPERTIES:
+:END:
+- UK :: Назва числа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1636910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e4155b6a09c68c279b93e1882c2aae58827efe947270a4ac9f11c3dfb170a30c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1636910-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 10^60
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1636910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1636910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なゆた
+** Accent accent-rd-1636910-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1636910-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ナユタ

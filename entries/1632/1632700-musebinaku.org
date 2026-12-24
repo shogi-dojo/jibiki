@@ -1,0 +1,194 @@
+#+TITLE: むせび泣く
+#+JMDICT_ID: 1632700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むせびなく
+#+ROMAJI: musebinaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1632700-001
+:PROPERTIES:
+:TEXT: むせび泣く
+:END:
+** Written form wf-1632700-002
+:PROPERTIES:
+:TEXT: 咽び泣く
+:END:
+** Written form wf-1632700-003
+:PROPERTIES:
+:TEXT: 噎び泣く
+:END:
+*** Information
+- rK
+** Written form wf-1632700-004
+:PROPERTIES:
+:TEXT: 咽びなく
+:END:
+*** Information
+- sK
+** Reading rd-1632700-001
+:PROPERTIES:
+:TEXT: むせびなく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1632700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 575736a5896df51ab63e0a5777c31ea4fcbcb91309f0a963b27599dabca71859
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+** English glosses
+- to sob
+- to be choked with tears
+** Ukrainian glosses
+*** uk-s-1632700-001-001
+:PROPERTIES:
+:END:
+- text :: ридати; захлинатися сльозами
+** Learner notes
+*** note-s-1632700-001-001
+:PROPERTIES:
+:END:
+- UK :: Плакати, схлипуючи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1632700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女は手紙を読んでむせび泣いた。
+- READING :: かのじょはてがみをよんでむせびないた。
+- UK :: Прочитавши листа, вона заридала.
+- FOCUS :: むせび泣いた
+
+* Sense s-1632700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 67b6296b360343584202439a374aee62e7e5dad750a6e8c4b267b5edcaf0818d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632700-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snikken
+** Ukrainian glosses
+
+* Sense s-1632700-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dc383c27488e733b7d1fcf69e630c62cdb9ae76944d5e3ce601c73f6caf95cb5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632700-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schluchzen
+** Ukrainian glosses
+
+* Sense s-1632700-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d45e9ceeecd0fb4264e4482d269eb89d2d63001649a0890fb2e2b008e0c2a40f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632700-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elzokog vmit
+** Ukrainian glosses
+
+* Sense s-1632700-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c2d28def318afae2aec2a59ebf62e1a3b75a0f4e2460421146a08c8c4ef6ed39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632700-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sollozar
+*** en-s-1632700-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ahogarse con lágrimas
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1632700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1632700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むせびなく
+** Accent accent-rd-1632700-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1632700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むせびなく

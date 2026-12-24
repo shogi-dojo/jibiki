@@ -1,0 +1,97 @@
+#+TITLE: 蒸発皿
+#+JMDICT_ID: 1635420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうはつざら
+#+ROMAJI: jouhatsuzara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1635420-001
+:PROPERTIES:
+:TEXT: 蒸発皿
+:END:
+** Reading rd-1635420-001
+:PROPERTIES:
+:TEXT: じょうはつざら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1635420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 05343933b0bcb5ae463e1d324254df0e674aa8879a2a8acee9a421e65bd543d0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- evaporating dish
+** Ukrainian glosses
+*** uk-s-1635420-001-001
+:PROPERTIES:
+:END:
+- text :: випарювальна чашка
+** Learner notes
+*** note-s-1635420-001-001
+:PROPERTIES:
+:END:
+- UK :: Лабораторний посуд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1635420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 理科の実験で蒸発皿に塩水を入れて熱した。
+- READING :: りかのじっけんでじょうはつざらにしおみずをいれてねっした。
+- UK :: На досліді ми налили солону воду у випарювальну чашку й нагріли.
+- FOCUS :: 蒸発皿
+
+* Sense s-1635420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4d7ee2f5c11b1ae4cc40343371f5e876ff03c5238c330642837c7ecb1be63e0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1635420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verdampfungsschale
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1635420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1635420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょうはつざら

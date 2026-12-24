@@ -1,0 +1,190 @@
+#+TITLE: ヨレヨレ
+#+JMDICT_ID: 1632760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヨレヨレ
+#+ROMAJI: yoreyore
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1632760-001
+:PROPERTIES:
+:TEXT: ヨレヨレ
+:NO_KANJI: false
+:END:
+** Reading rd-1632760-002
+:PROPERTIES:
+:TEXT: よれよれ
+:NO_KANJI: false
+:END:
+
+* Sense s-1632760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54b1e624edb02c4e2ac9e83b163377aa89413456916f99171f93c5dda6190b37
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- adj-no
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- worn-out
+- shabby
+- seedy
+- wrinkled-up
+- threadbare
+** Ukrainian glosses
+*** uk-s-1632760-001-001
+:PROPERTIES:
+:END:
+- text :: зношений; пом'ятий; витертий
+** Learner notes
+*** note-s-1632760-001-001
+:PROPERTIES:
+:END:
+- UK :: Про одяг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1632760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父はヨレヨレのシャツを着ている。
+- READING :: ちちはよれよれのしゃつをきている。
+- UK :: Батько носить зношену сорочку.
+- FOCUS :: ヨレヨレ
+
+* Sense s-1632760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4afdf5e6102f098297cfd2d317ab67590531df116d21eec452670b4aaf5f309
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- adj-no
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- completely exhausted
+** Ukrainian glosses
+*** uk-s-1632760-002-001
+:PROPERTIES:
+:END:
+- text :: геть виснажений
+** Learner notes
+*** note-s-1632760-002-001
+:PROPERTIES:
+:END:
+- UK :: Про людину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1632760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e09489a02effb538296b2a8718601bb329b4357114a4e7885bca4db60d0a52bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632760-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: abgetragen
+** Ukrainian glosses
+
+* Sense s-1632760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 68258200a5df24d08b1be797f36b43ba6df01fbfca37764edb4046f14ef97ff8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632760-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beteges
+*** en-s-1632760-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyomorúságos
+** Ukrainian glosses
+
+* Sense s-1632760-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 183ed1bc6ac87ace93936d3580eb5d6d366bab3480e1a9abadbb13a9afea6f65
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632760-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～の} поношенный, заношенный, потрёпанный, потёртый
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1632760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1632760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ヨレヨレ
+** Accent accent-rd-1632760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1632760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: よれよれ

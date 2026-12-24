@@ -1,0 +1,145 @@
+#+TITLE: グラッと
+#+JMDICT_ID: 1631850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グラッと
+#+ROMAJI: guratto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1631850-001
+:PROPERTIES:
+:TEXT: グラッと
+:NO_KANJI: false
+:END:
+** Reading rd-1631850-002
+:PROPERTIES:
+:TEXT: グラっと
+:NO_KANJI: false
+:END:
+** Reading rd-1631850-003
+:PROPERTIES:
+:TEXT: ぐらっと
+:NO_KANJI: false
+:END:
+
+* Sense s-1631850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a13fe8c195019d2d413d1543ce117d778eb5abd708caf53a1a1378c27b749e43
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- shaking violently
+** Ukrainian glosses
+*** uk-s-1631850-001-001
+:PROPERTIES:
+:END:
+- text :: з сильним поштовхом; хитнувшись
+** Learner notes
+*** note-s-1631850-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1631850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地震で家がグラッと揺れた。
+- READING :: じしんでいえがぐらっとゆれた。
+- UK :: Під час землетрусу будинок сильно хитнуло.
+- FOCUS :: グラッと
+
+* Sense s-1631850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 445eeff1adfccbb9337da41a09f251ee5750e7ac91a74185ca7e92e1f290efc2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1631850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heftig wackelnd
+*** en-s-1631850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich heftig schüttelnd
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1631850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1631850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: グラッと
+** Accent accent-rd-1631850-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1631850-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: グラっと
+** Accent accent-rd-1631850-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1631850-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぐらっと

@@ -1,0 +1,132 @@
+#+TITLE: 蛍烏賊
+#+JMDICT_ID: 1627540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほたるいか
+#+ROMAJI: hotaruika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1627540-001
+:PROPERTIES:
+:TEXT: 蛍烏賊
+:END:
+** Reading rd-1627540-001
+:PROPERTIES:
+:TEXT: ほたるいか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1627540-002
+:PROPERTIES:
+:TEXT: ホタルイカ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1627540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 84dacf90b6de673b26db55f5e55ccd20a481978a9240f0867500a7e14f1415cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- firefly squid (Watasenia scintillans)
+- sparkling enope squid
+** Ukrainian glosses
+*** uk-s-1627540-001-001
+:PROPERTIES:
+:END:
+- text :: кальмар-світлячок
+** Learner notes
+*** note-s-1627540-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою: маленький кальмар, що світиться.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1627540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春に富山でホタルイカを食べた。
+- READING :: はるにとやまでほたるいかをたべた。
+- UK :: Навесні в Тоямі я їв кальмарів-світлячків.
+- FOCUS :: ホタルイカ
+
+* Sense s-1627540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 89d8f099a01547c3c2ce459df0f2a487111e4e6db43bf40cfaf713214b93fabf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1627540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leuchttintenfisch
+*** en-s-1627540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Watasenia scintillans
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1627540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1627540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほたるいか
+** Accent accent-rd-1627540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1627540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ホタルイカ

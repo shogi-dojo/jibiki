@@ -1,0 +1,135 @@
+#+TITLE: 音合せ
+#+JMDICT_ID: 1607540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おとあわせ
+#+ROMAJI: otoawase
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1607540-001
+:PROPERTIES:
+:TEXT: 音合せ
+:END:
+** Written form wf-1607540-002
+:PROPERTIES:
+:TEXT: 音合わせ
+:END:
+** Reading rd-1607540-001
+:PROPERTIES:
+:TEXT: おとあわせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1607540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ecdcb7cf4a006b351e1ca4bc0b9d2658ef287f5968d1a73528a2e4cc39e5b356
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (musical) tuning
+** Ukrainian glosses
+*** uk-s-1607540-001-001
+:PROPERTIES:
+:END:
+- text :: настроювання (інструментів)
+** Learner notes
+*** note-s-1607540-001-001
+:PROPERTIES:
+:END:
+- UK :: Узгодження звучання перед грою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1607540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 演奏の前に音合せをした。
+- READING :: えんそうのまえにおとあわせをした。
+- UK :: Перед виступом ми настроїли інструменти.
+- FOCUS :: 音合せ
+
+* Sense s-1607540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eeba013403380f4ae86dbd78225ad0965b43f2f47cac8ed02f1aa6b80b422971
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1607540-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {muz.} stemming
+*** en-s-1607540-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het stemmen
+*** en-s-1607540-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gelijkstemmen
+** Ukrainian glosses
+
+* Sense s-1607540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d6a3045f3bf925796f8f6286543bd9605f9135da6f053a9a5c6613f47476f96d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1607540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stimmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1607540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1607540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おとあわせ

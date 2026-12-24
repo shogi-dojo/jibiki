@@ -1,0 +1,185 @@
+#+TITLE: 貫主
+#+JMDICT_ID: 1608530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんじゅ
+#+ROMAJI: kanju
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1608530-001
+:PROPERTIES:
+:TEXT: 貫主
+:END:
+** Written form wf-1608530-002
+:PROPERTIES:
+:TEXT: 貫首
+:END:
+** Reading rd-1608530-001
+:PROPERTIES:
+:TEXT: かんじゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1608530-002
+:PROPERTIES:
+:TEXT: かんしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1608530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 16185adef51d0b2ecdfcb4803a2179932c96339b22818098f73708fba4631aa4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chief abbot (of a Buddhist temple)
+** Ukrainian glosses
+*** uk-s-1608530-001-001
+:PROPERTIES:
+:END:
+- text :: настоятель (буддійського храму)
+** Learner notes
+*** note-s-1608530-001-001
+:PROPERTIES:
+:END:
+- UK :: Голова великого храму чи школи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1608530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お寺の貫主が新年のあいさつをした。
+- READING :: おてらのかんじゅがしんねんのあいさつをした。
+- UK :: Настоятель храму виголосив новорічне привітання.
+- FOCUS :: 貫主
+
+* Sense s-1608530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 75d698c01f44c878bfae9079d70ce66e7892bac5b655c405885bfe4613841093
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oberhaupt
+*** en-s-1608530-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorstand
+*** en-s-1608530-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leiter
+*** en-s-1608530-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chef
+** Ukrainian glosses
+
+* Sense s-1608530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8984a42cf90c4f724b81736bc225384a065e2af557252d0092b94b2b309513a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608530-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorstand der kaiserlichen Chronisten
+** Ukrainian glosses
+
+* Sense s-1608530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6e5d1e3a67c34f2db6ba0d1b0999d0351a7a9a92bf0dca768e3b8f29ff8da60b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608530-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hauptabt (im Tendai-Buddhismus)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1608530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1608530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんじゅ
+** Accent accent-rd-1608530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1608530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんじゅ

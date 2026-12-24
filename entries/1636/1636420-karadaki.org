@@ -1,0 +1,122 @@
+#+TITLE: 空焚き
+#+JMDICT_ID: 1636420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: からだき
+#+ROMAJI: karadaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1636420-001
+:PROPERTIES:
+:TEXT: 空焚き
+:END:
+** Written form wf-1636420-002
+:PROPERTIES:
+:TEXT: 空だき
+:END:
+** Written form wf-1636420-003
+:PROPERTIES:
+:TEXT: 空焚
+:END:
+** Written form wf-1636420-004
+:PROPERTIES:
+:TEXT: 空炊き
+:END:
+*** Information
+- iK
+** Reading rd-1636420-001
+:PROPERTIES:
+:TEXT: からだき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1636420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77763a0d0f917bdbef45a813ab0eab6ff7765969a9d467d46ae0d9619beb5fc7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- heating a vessel without water in it
+- heating an empty pan, kettle, boiler, bathtub, etc.
+** Ukrainian glosses
+*** uk-s-1636420-001-001
+:PROPERTIES:
+:END:
+- text :: нагрівання порожнього посуду
+** Learner notes
+*** note-s-1636420-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 空焚きする: гріти без води.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1636420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: やかんを空焚きして焦がしてしまった。
+- READING :: やかんをからだきしてこがしてしまった。
+- UK :: Я поставив порожній чайник на вогонь і припалив його.
+- FOCUS :: 空焚きして
+
+* Sense s-1636420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2abea688bee9c3967da94115c330bdb7b7bccee15cb78906e8219ff7780ef4d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1636420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ohne Wasser heizen
+*** en-s-1636420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erhitzen eines leeren Topfes bzw. Bades (im Fall eines Topfes meist {Jap.: 空炊き}{DaID: 8603311}空炊き geschrieben; sonst die andere Schreibung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1636420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1636420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: からだき

@@ -1,0 +1,156 @@
+#+TITLE: 分かりきる
+#+JMDICT_ID: 1606530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わかりきる
+#+ROMAJI: wakarikiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1606530-001
+:PROPERTIES:
+:TEXT: 分かりきる
+:END:
+** Written form wf-1606530-002
+:PROPERTIES:
+:TEXT: 分かり切る
+:END:
+** Written form wf-1606530-003
+:PROPERTIES:
+:TEXT: わかり切る
+:END:
+*** Information
+- sK
+** Written form wf-1606530-004
+:PROPERTIES:
+:TEXT: 分り切る
+:END:
+*** Information
+- sK
+** Written form wf-1606530-005
+:PROPERTIES:
+:TEXT: 分りきる
+:END:
+*** Information
+- sK
+** Reading rd-1606530-001
+:PROPERTIES:
+:TEXT: わかりきる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1606530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6284af4f7c0437d4f6e71f139e77b992846b10ce21cb06bd9f3b1caf641a7e64
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to be evident
+- to be obvious
+- to understand completely
+** Ukrainian glosses
+*** uk-s-1606530-001-001
+:PROPERTIES:
+:END:
+- text :: бути очевидним; розуміти до кінця
+** Learner notes
+*** note-s-1606530-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай у формі 分かりきった: самоочевидний.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1606530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: それは分かりきったことだ。
+- READING :: それはわかりきったことだ。
+- UK :: Це ж і так очевидно.
+- FOCUS :: 分かりきった
+
+* Sense s-1606530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1b5971263bfa60d2ac330c0c89beb55f94e51b0b33d33b4215522f07d45339ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1606530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: selbstverständlich sein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1606530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1606530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わかりきる
+** Accent accent-rd-1606530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1606530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わかりきる
+** Accent accent-rd-1606530-001-003
+:PROPERTIES:
+:TARGET_ID: rd-1606530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わかりきる

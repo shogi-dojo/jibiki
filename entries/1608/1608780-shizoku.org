@@ -1,0 +1,136 @@
+#+TITLE: 枝族
+#+JMDICT_ID: 1608780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しぞく
+#+ROMAJI: shizoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1608780-001
+:PROPERTIES:
+:TEXT: 枝族
+:END:
+** Written form wf-1608780-002
+:PROPERTIES:
+:TEXT: 支族
+:END:
+** Reading rd-1608780-001
+:PROPERTIES:
+:TEXT: しぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1608780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24d55e7d616b48f853d71afb58747743f1fdbf29ccd4e6ed7a6ef5b731d969df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tribe
+- branch family
+** Ukrainian glosses
+*** uk-s-1608780-001-001
+:PROPERTIES:
+:END:
+- text :: бічна гілка роду; плем'я
+** Learner notes
+*** note-s-1608780-001-001
+:PROPERTIES:
+:END:
+- UK :: Відгалуження головного роду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1608780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この家は名家の枝族だと言われている。
+- READING :: このいえはめいかのしぞくだといわれている。
+- UK :: Кажуть, що ця родина — бічна гілка знатного роду.
+- FOCUS :: 枝族
+
+* Sense s-1608780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2a0c03d6f47e1dee64a06aed9b8df515140bcf2c5faf665980223dc29228d0b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zweigfamilie
+*** en-s-1608780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nebenlinie einer Familie
+** Ukrainian glosses
+
+* Sense s-1608780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 01bc844ccaf4a01feb95c4188c2bdd3edb9d7ac7a8b88fcc00e507e0a29d67e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1608780-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nem
+*** en-s-1608780-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: néptörzs
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1608780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1608780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しぞく

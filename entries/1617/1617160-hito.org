@@ -1,0 +1,132 @@
+#+TITLE: 非と
+#+JMDICT_ID: 1617160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひと
+#+ROMAJI: hito
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1617160-001
+:PROPERTIES:
+:TEXT: 非と
+:END:
+** Reading rd-1617160-001
+:PROPERTIES:
+:TEXT: ひと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1617160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 694366e1a8aba745841cbe61525baca2f5161be9f1f11e6a5d1d51cb93017a40
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- condemning
+- denouncing
+** Ukrainian glosses
+*** uk-s-1617160-001-001
+:PROPERTIES:
+:END:
+- text :: засудження
+** Learner notes
+*** note-s-1617160-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 非とする: вважати хибним.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1617160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 多くの人がその決定を非とした。
+- READING :: おおくのひとがそのけっていをひとした。
+- UK :: Багато людей засудили це рішення.
+- FOCUS :: 非とした
+
+* Sense s-1617160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 45d5f2d4bbc5621ca9003d1db147911e359c5d6851b8180d67c47402b9be975f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1617160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: denunzieren
+*** en-s-1617160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beschuldigen
+*** en-s-1617160-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tadeln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1617160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1617160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひと
+** Accent accent-rd-1617160-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1617160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ひと

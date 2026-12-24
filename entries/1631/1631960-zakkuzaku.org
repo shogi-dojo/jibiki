@@ -1,0 +1,164 @@
+#+TITLE: ザックザク
+#+JMDICT_ID: 1631960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ザックザク
+#+ROMAJI: zakkuzaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1631960-001
+:PROPERTIES:
+:TEXT: ザックザク
+:NO_KANJI: false
+:END:
+** Reading rd-1631960-002
+:PROPERTIES:
+:TEXT: ザックザック
+:NO_KANJI: false
+:END:
+** Reading rd-1631960-003
+:PROPERTIES:
+:TEXT: ざっくざく
+:NO_KANJI: false
+:END:
+** Reading rd-1631960-004
+:PROPERTIES:
+:TEXT: ざっくざっく
+:NO_KANJI: false
+:END:
+
+* Sense s-1631960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 39db7835603d33f3a8cd133ca66deac715e6211cf1313a88bb8a04cb0f46419d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+*** Cross-references
+- ザクザク・1
+** English glosses
+- crunch crunch
+- thud thud
+- tramp tramp
+** Ukrainian glosses
+*** uk-s-1631960-001-001
+:PROPERTIES:
+:END:
+- text :: хрусь-хрусь; туп-туп
+** Learner notes
+*** note-s-1631960-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування: кроки по снігу тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1631960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雪の上をザックザク歩いた。
+- READING :: ゆきのうえをざっくざくあるいた。
+- UK :: Ми йшли снігом, і під ногами хрустіло.
+- FOCUS :: ザックザク
+
+* Sense s-1631960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 534db1297214fdb108023078db3d75c2431463869682ed1d947117fb92c88d52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1631960-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ономат. о звуках скрипа, хруста, звяканья.)
+** Ukrainian glosses
+
+* Sense s-1631960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7b5f9e59e515f1fbf6e4fd0c6ba14c7b5cc8b3fe0d5e1603eb89a32af2c89645
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1631960-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cortar de un tajo
+*** en-s-1631960-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: segar
+*** en-s-1631960-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: talar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1631960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1631960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ザックザック
+** Accent accent-rd-1631960-004-001
+:PROPERTIES:
+:TARGET_ID: rd-1631960-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ざっくざっく

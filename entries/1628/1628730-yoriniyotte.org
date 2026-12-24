@@ -1,0 +1,105 @@
+#+TITLE: 選りによって
+#+JMDICT_ID: 1628730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よりによって
+#+ROMAJI: yoriniyotte
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1628730-001
+:PROPERTIES:
+:TEXT: 選りによって
+:END:
+** Written form wf-1628730-002
+:PROPERTIES:
+:TEXT: 選りに選って
+:END:
+** Reading rd-1628730-001
+:PROPERTIES:
+:TEXT: よりによって
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1628730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7de68c0b3cfce56b03d1ea11c29819613b47271c565f622c28762806b436b244
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Miscellaneous and register
+- uk
+*** Sense information
+- used to lament a particularly undesirable outcome or choice
+** English glosses
+- of all (things, people, places, days, etc.)
+** Ukrainian glosses
+*** uk-s-1628730-001-001
+:PROPERTIES:
+:END:
+- text :: як навмисне; саме тоді
+** Learner notes
+*** note-s-1628730-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть каною: з усіх можливих варіантів — найневдаліший.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1628730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: よりによって試験の日に風邪をひいた。
+- READING :: よりによってしけんのひにかぜをひいた。
+- UK :: Як навмисне, я застудився саме в день іспиту.
+- FOCUS :: よりによって
+
+* Sense s-1628730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: edbce060e7872198b60f8daa33b90bccf8e5dc1370601598ebc8705cf05f8aa0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1628730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ausgerechnet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1628730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1628730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: よりによって

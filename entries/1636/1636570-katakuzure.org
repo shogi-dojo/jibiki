@@ -1,0 +1,116 @@
+#+TITLE: 型崩れ
+#+JMDICT_ID: 1636570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かたくずれ
+#+ROMAJI: katakuzure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1636570-001
+:PROPERTIES:
+:TEXT: 型崩れ
+:END:
+** Written form wf-1636570-002
+:PROPERTIES:
+:TEXT: 型くずれ
+:END:
+** Written form wf-1636570-003
+:PROPERTIES:
+:TEXT: 形崩れ
+:END:
+*** Information
+- rK
+** Written form wf-1636570-004
+:PROPERTIES:
+:TEXT: 形くずれ
+:END:
+*** Information
+- sK
+** Reading rd-1636570-001
+:PROPERTIES:
+:TEXT: かたくずれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1636570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5d31df65bf4384f4a7f20c9e8bd207c0469ca3d42a1276f1b7cc5c297524d13d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- losing shape (of clothing, etc.)
+- losing form
+** Ukrainian glosses
+*** uk-s-1636570-001-001
+:PROPERTIES:
+:END:
+- text :: втрата форми (про одяг)
+** Learner notes
+*** note-s-1636570-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 型崩れする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1636570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このセーターは洗っても型崩れしない。
+- READING :: このせーたーはあらってもかたくずれしない。
+- UK :: Цей светр не втрачає форми після прання.
+- FOCUS :: 型崩れしない
+
+* Sense s-1636570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e17d90ed7957b47119c5808e04d7c509b9208684c02a3e6a459d42e5cca19afd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1636570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halten der Form (von Kleidung, auch wenn sie schon abgetragen ist)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1636570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1636570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かたくずれ

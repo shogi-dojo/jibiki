@@ -1,0 +1,233 @@
+#+TITLE: 群々
+#+JMDICT_ID: 1632710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ムラムラ
+#+ROMAJI: muramura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1632710-001
+:PROPERTIES:
+:TEXT: 群々
+:END:
+*** Information
+- sK
+** Written form wf-1632710-002
+:PROPERTIES:
+:TEXT: 群群
+:END:
+*** Information
+- sK
+** Written form wf-1632710-003
+:PROPERTIES:
+:TEXT: 叢々
+:END:
+*** Information
+- sK
+** Written form wf-1632710-004
+:PROPERTIES:
+:TEXT: 叢叢
+:END:
+*** Information
+- sK
+** Written form wf-1632710-005
+:PROPERTIES:
+:TEXT: 斑々
+:END:
+*** Information
+- sK
+** Written form wf-1632710-006
+:PROPERTIES:
+:TEXT: 斑斑
+:END:
+*** Information
+- sK
+** Reading rd-1632710-001
+:PROPERTIES:
+:TEXT: ムラムラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1632710-002
+:PROPERTIES:
+:TEXT: むらむら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1632710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e89819d9447af947b6954a11fa84e583872cff18d3421b7a29c298b766e06eb1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- irresistibly
+- suddenly
+** Ukrainian glosses
+*** uk-s-1632710-001-001
+:PROPERTIES:
+:END:
+- text :: раптово; нестримно (про почуття)
+** Learner notes
+*** note-s-1632710-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування: про хвилю гніву, бажання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1632710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その言葉を聞いて、ムラムラと怒りがこみ上げた。
+- READING :: そのことばをきいて、むらむらといかりがこみあげた。
+- UK :: Почувши ці слова, я відчув, як нестримно підступає гнів.
+- FOCUS :: ムラムラ
+
+* Sense s-1632710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 17d6e33d8a515471174bc3ff0446ad65ef88a3eaa6b460639cb4156f7ff7bf88
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs
+*** Miscellaneous and register
+- col
+** English glosses
+- to be turned on
+- to be horny
+** Ukrainian glosses
+*** uk-s-1632710-002-001
+:PROPERTIES:
+:END:
+- text :: збудитися
+** Learner notes
+*** note-s-1632710-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1632710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 411de6723b85201b67c49b05830ff29bbd322f8f33c8e68ea269242b774770aa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1632710-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: agrupado
+*** en-s-1632710-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aglomerado
+*** en-s-1632710-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: en grupo o grupos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1632710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1632710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ムラムラ
+** Accent accent-rd-1632710-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1632710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ムラムラ
+** Accent accent-rd-1632710-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1632710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むらむら
+** Accent accent-rd-1632710-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1632710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むらむら

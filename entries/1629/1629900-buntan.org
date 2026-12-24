@@ -1,0 +1,212 @@
+#+TITLE: 文旦
+#+JMDICT_ID: 1629900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんたん
+#+ROMAJI: buntan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1629900-001
+:PROPERTIES:
+:TEXT: 文旦
+:END:
+** Written form wf-1629900-002
+:PROPERTIES:
+:TEXT: 文橙
+:END:
+*** Information
+- rK
+** Reading rd-1629900-001
+:PROPERTIES:
+:TEXT: ぶんたん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 文旦
+** Reading rd-1629900-002
+:PROPERTIES:
+:TEXT: ぼんたん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1629900-003
+:PROPERTIES:
+:TEXT: ブンタン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1629900-004
+:PROPERTIES:
+:TEXT: ボンタン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1629900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1fc54ff6370ead8f76d8af2e0f800c1aebf6103888ca2ee26c0e57ba15c6a6e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ザボン
+** English glosses
+- pomelo (Citrus maxima)
+- shaddock
+** Ukrainian glosses
+*** uk-s-1629900-001-001
+:PROPERTIES:
+:END:
+- text :: помело; шедок
+** Learner notes
+*** note-s-1629900-001-001
+:PROPERTIES:
+:END:
+- UK :: Великий цитрусовий плід.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1629900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 九州で大きな文旦をもらった。
+- READING :: きゅうしゅうでおおきなぶんたんをもらった。
+- UK :: На Кюсю мені подарували велике помело.
+- FOCUS :: 文旦
+
+* Sense s-1629900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7b821b951d04907562b30e71ee5384bfa7f204e7cf5d2b1c54c369f88f27928
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1629900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pampelmuse
+*** en-s-1629900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Citrus maxima
+*** en-s-1629900-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pampelmuse
+*** en-s-1629900-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Citrus maxima
+** Ukrainian glosses
+
+* Sense s-1629900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9c8deca9c59bb54dcaa3d909b4c0e204523f303dfd7fb586128cf9a94d5f42d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1629900-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weite Hose
+** Ukrainian glosses
+
+* Sense s-1629900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 12474186198bfebfd5ec6a240a753d4c95cda02eb109a34730b18ea9a37f06de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1629900-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pomelo
+*** en-s-1629900-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: toronja
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1629900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1629900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶんたん
+** Accent accent-rd-1629900-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1629900-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ブンタン

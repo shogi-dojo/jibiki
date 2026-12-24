@@ -1,0 +1,105 @@
+#+TITLE: アラック
+#+JMDICT_ID: 1629380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アラック
+#+ROMAJI: arakku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1629380-001
+:PROPERTIES:
+:TEXT: アラック
+:NO_KANJI: false
+:END:
+** Reading rd-1629380-002
+:PROPERTIES:
+:TEXT: アラキ
+:NO_KANJI: false
+:END:
+
+* Sense s-1629380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33c1d22631d7c2c36a446b54f5f7f24188e430aac516a99b937ae5f692808a32
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1629380-001-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- arrack (grain or rice wine)
+- arak
+** Ukrainian glosses
+*** uk-s-1629380-001-001
+:PROPERTIES:
+:END:
+- text :: арак
+** Learner notes
+*** note-s-1629380-001-001
+:PROPERTIES:
+:END:
+- UK :: Міцний напій з рису чи пальмового соку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1629380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 旅先でアラックという酒を飲んだ。
+- READING :: たびさきであらっくというさけをのんだ。
+- UK :: У подорожі я скуштував напій під назвою арак.
+- FOCUS :: アラック
+
+* Sense s-1629380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 088eb14d0b5317d63ed1993f51f58b3797704a4361a530c513aeeded110afe1c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1629380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arrak (Branntwein aus Reis, Zuckerrohrmelasse od. ä.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1629380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1629380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: アラキ

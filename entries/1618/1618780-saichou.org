@@ -1,0 +1,108 @@
+#+TITLE: 再調
+#+JMDICT_ID: 1618780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいちょう
+#+ROMAJI: saichou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1618780-001
+:PROPERTIES:
+:TEXT: 再調
+:END:
+** Reading rd-1618780-001
+:PROPERTIES:
+:TEXT: さいちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1618780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 48f3e0bbab5469e7c32e058cdb962f2feac0c4d41524f41271017e21e659a2ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- reexamination
+- reinvestigation
+** Ukrainian glosses
+*** uk-s-1618780-001-001
+:PROPERTIES:
+:END:
+- text :: повторне розслідування; перевірка
+** Learner notes
+*** note-s-1618780-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 再調する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1618780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 警察は事故の原因を再調した。
+- READING :: けいさつはじこのげんいんをさいちょうした。
+- UK :: Поліція повторно розслідувала причину аварії.
+- FOCUS :: 再調した
+
+* Sense s-1618780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5d82b33d7bc7408cd0bd2be8ef50de7ae3dc7809954ba5a7ddc28add02197440
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1618780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erneute Untersuchung
+*** en-s-1618780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wiederholungsprüfung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1618780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1618780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さいちょう

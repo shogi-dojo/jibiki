@@ -1,0 +1,80 @@
+#+TITLE: 訓釈
+#+JMDICT_ID: 1618190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くんしゃく
+#+ROMAJI: kunshaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1618190-001
+:PROPERTIES:
+:TEXT: 訓釈
+:END:
+** Reading rd-1618190-001
+:PROPERTIES:
+:TEXT: くんしゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1618190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 102028dc1de6301b6b89311ae19dc47aef971bb9759a5b8415c5649a9c53128c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- explaining the meanings of old words
+** Ukrainian glosses
+*** uk-s-1618190-001-001
+:PROPERTIES:
+:END:
+- text :: тлумачення старих слів
+** Learner notes
+*** note-s-1618190-001-001
+:PROPERTIES:
+:END:
+- UK :: Пояснення значень давньої лексики.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1618190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生は古典の言葉を一つずつ訓釈してくれた。
+- READING :: せんせいはこてんのことばをひとつずつくんしゃくしてくれた。
+- UK :: Учитель пояснив нам значення кожного давнього слова з класичного тексту.
+- FOCUS :: 訓釈して
+
+* Pronunciation
+** Accent accent-rd-1618190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1618190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くんしゃく

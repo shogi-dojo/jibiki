@@ -1,0 +1,100 @@
+#+TITLE: 頭声
+#+JMDICT_ID: 1607850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうせい
+#+ROMAJI: tousei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1607850-001
+:PROPERTIES:
+:TEXT: 頭声
+:END:
+** Reading rd-1607850-001
+:PROPERTIES:
+:TEXT: とうせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1607850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 20fd517d181a0342aac5e35816ca7c62bf6ee6511000c19fe30f874f0e8e3ba8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 胸声
+** English glosses
+- head voice (singing, phonics)
+- head tone
+** Ukrainian glosses
+*** uk-s-1607850-001-001
+:PROPERTIES:
+:END:
+- text :: головний регістр (голосу)
+** Learner notes
+*** note-s-1607850-001-001
+:PROPERTIES:
+:END:
+- UK :: Високий легкий звук, що резонує в голові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1607850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高い音は頭声で歌うといい。
+- READING :: たかいおとはとうせいでうたうといい。
+- UK :: Високі ноти краще співати головним регістром.
+- FOCUS :: 頭声
+
+* Sense s-1607850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 760a384a787e331167037a1d3642275ed3fc3dbafcc5abe4ccd84ffd3eb59076
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1607850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kopfstimme
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1607850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1607850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうせい
