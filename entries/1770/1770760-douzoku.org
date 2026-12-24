@@ -1,0 +1,105 @@
+#+TITLE: 道俗
+#+JMDICT_ID: 1770760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうぞく
+#+ROMAJI: douzoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1770760-001
+:PROPERTIES:
+:TEXT: 道俗
+:END:
+** Reading rd-1770760-001
+:PROPERTIES:
+:TEXT: どうぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1770760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4013d77218702b05b2585da2e5fa35894ef00f4d1b69495344834d11851f4974
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- monks and laity
+** Ukrainian glosses
+*** uk-s-1770760-001-001
+:PROPERTIES:
+:END:
+- text :: ченці й миряни
+** Learner notes
+*** note-s-1770760-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддійське.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1770760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お寺の祭りには道俗が大勢集まった。
+- READING :: おてらのまつりにはどうぞくがおおぜいあつまった。
+- UK :: На храмове свято зібралося багато ченців і мирян.
+- FOCUS :: 道俗
+
+* Sense s-1770760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0196bfb04b12fc73b00cc22d92cbbc9b98dce6cd9ae0ffd0f9c16350e5a23186
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1770760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mönche und Laien
+*** en-s-1770760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erleuchtete und Laien
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1770760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1770760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: どうぞく

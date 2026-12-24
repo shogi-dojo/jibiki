@@ -1,0 +1,105 @@
+#+TITLE: 露盤
+#+JMDICT_ID: 1775960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろばん
+#+ROMAJI: roban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1775960-001
+:PROPERTIES:
+:TEXT: 露盤
+:END:
+** Reading rd-1775960-001
+:PROPERTIES:
+:TEXT: ろばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1775960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7934e8569952028b7e0d88a384a7b8da5a9430b9502e97a17242452f8fcdb8d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- roban
+*** en-s-1775960-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: base of a pagoda finial
+** Ukrainian glosses
+*** uk-s-1775960-001-001
+:PROPERTIES:
+:END:
+- text :: робан
+** Learner notes
+*** note-s-1775960-001-001
+:PROPERTIES:
+:END:
+- UK :: Квадратна основа шпиля пагоди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1775960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 塔の屋根の上に露盤が載っている。
+- READING :: とうのやねのうえにろばんがのっている。
+- UK :: На даху пагоди стоїть основа шпиля робан.
+- FOCUS :: 露盤
+
+* Sense s-1775960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4ce34c201db893ac68e251be1f74fb1b32b30c9f713b67b543bc2aa54e6ac1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1775960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Roban (viereckige Basis des metallenen Aufsatzes einer Pagode, sōrin)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1775960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1775960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろばん

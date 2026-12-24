@@ -1,0 +1,124 @@
+#+TITLE: 黒鴨
+#+JMDICT_ID: 1773340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クロガモ
+#+ROMAJI: kurogamo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1773340-001
+:PROPERTIES:
+:TEXT: 黒鴨
+:END:
+** Reading rd-1773340-001
+:PROPERTIES:
+:TEXT: クロガモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1773340-002
+:PROPERTIES:
+:TEXT: くろがも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1773340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8dd56eecfe32c21389f6a3ec8f94bc8afd078cf8640a237b1ac66a9f815834d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common scoter (Melanitta nigra)
+- black scoter (Melanitta americana)
+** Ukrainian glosses
+*** uk-s-1773340-001-001
+:PROPERTIES:
+:END:
+- text :: синьга (качка)
+** Learner notes
+*** note-s-1773340-001-001
+:PROPERTIES:
+:END:
+- UK :: Melanitta nigra; також американська синьга.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1773340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の海でクロガモの群れを見た。
+- READING :: ふゆのうみでくろがものむれをみた。
+- UK :: Узимку на морі ми бачили зграю синьг.
+- FOCUS :: クロガモ
+
+* Sense s-1773340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c040430276e419e7411e6d9abafd7fbe068e1d73cf1e5b9b96bb41a659614051
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1773340-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: тихоокеанская синьга, Melanitta americana (Swainson (утка)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1773340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1773340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: クロガモ
+** Accent accent-rd-1773340-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1773340-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くろがも

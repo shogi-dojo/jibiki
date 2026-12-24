@@ -1,0 +1,115 @@
+#+TITLE: 許容量
+#+JMDICT_ID: 1776340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょようりょう
+#+ROMAJI: kyoyouryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1776340-001
+:PROPERTIES:
+:TEXT: 許容量
+:END:
+** Reading rd-1776340-001
+:PROPERTIES:
+:TEXT: きょようりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1776340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29b5319aa8bf807e6a13fc492c5e0aac3ccee875965cb6e8ba2fb4f21bf30931
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- maximum permissible level or dosage
+** Ukrainian glosses
+*** uk-s-1776340-001-001
+:PROPERTIES:
+:END:
+- text :: гранично допустима кількість
+** Learner notes
+*** note-s-1776340-001-001
+:PROPERTIES:
+:END:
+- UK :: Найбільша допустима доза чи рівень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1776340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この薬は一日の許容量を超えて飲まないでください。
+- READING :: このくすりはいちにちのきょようりょうをこえてのまないでください。
+- UK :: Не приймайте цих ліків понад добову допустиму дозу.
+- FOCUS :: 許容量
+
+* Sense s-1776340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cb19958f81a8ade56c75bbc0161d4b0cc64e9ffacab69eb958eb6e0574b535c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1776340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zugelassene Höchstgrenze
+** Ukrainian glosses
+
+* Sense s-1776340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 13e7df2174f6846a16dcd7d696b7440120760a39f3ba32fae14feee28dc79ed9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1776340-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megengedett maximális adag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1776340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1776340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きょようりょう

@@ -1,0 +1,105 @@
+#+TITLE: 海洋投棄
+#+JMDICT_ID: 1772850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいようとうき
+#+ROMAJI: kaiyoutouki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1772850-001
+:PROPERTIES:
+:TEXT: 海洋投棄
+:END:
+** Reading rd-1772850-001
+:PROPERTIES:
+:TEXT: かいようとうき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1772850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c03f19828187407445a180a189b05d631dfdddb33adb011a1662ab1c05d2a9f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dumping at sea
+** Ukrainian glosses
+*** uk-s-1772850-001-001
+:PROPERTIES:
+:END:
+- text :: скидання відходів у море
+** Learner notes
+*** note-s-1772850-001-001
+:PROPERTIES:
+:END:
+- UK :: Захоронення сміття в океані.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1772850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海洋投棄は国際的に規制されている。
+- READING :: かいようとうきはこくさいてきにきせいされている。
+- UK :: Скидання відходів у море обмежене міжнародними нормами.
+- FOCUS :: 海洋投棄
+
+* Sense s-1772850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fff5b9776b4cdcc00f6366545413eb3120d30338f98be86cc7763358ede7f4a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1772850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verklappung
+*** en-s-1772850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entsorgung im Meer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1772850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1772850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かいようとうき

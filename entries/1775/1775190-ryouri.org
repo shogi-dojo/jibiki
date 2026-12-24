@@ -1,0 +1,105 @@
+#+TITLE: 良吏
+#+JMDICT_ID: 1775190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうり
+#+ROMAJI: ryouri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1775190-001
+:PROPERTIES:
+:TEXT: 良吏
+:END:
+** Reading rd-1775190-001
+:PROPERTIES:
+:TEXT: りょうり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1775190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35a5c00196c6b18be62f3ba2b39bdae0217ec054bbb4d23ef51825c66c2f3538
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- good official
+** Ukrainian glosses
+*** uk-s-1775190-001-001
+:PROPERTIES:
+:END:
+- text :: сумлінний урядовець
+** Learner notes
+*** note-s-1775190-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1775190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は民を大切にする良吏として知られた。
+- READING :: かれはたみをたいせつにするりょうりとしてしられた。
+- UK :: Він уславився як сумлінний урядовець, що дбав про народ.
+- FOCUS :: 良吏
+
+* Sense s-1775190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 962cd9b35bc1402cfc63b310f38d7c26554867446392d1bf14cb83b8f1a10092
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1775190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fähiger Beamter
+*** en-s-1775190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hervorragender Beamter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1775190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1775190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうり

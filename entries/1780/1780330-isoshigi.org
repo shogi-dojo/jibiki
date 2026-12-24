@@ -1,0 +1,143 @@
+#+TITLE: 磯鷸
+#+JMDICT_ID: 1780330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いそしぎ
+#+ROMAJI: isoshigi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1780330-001
+:PROPERTIES:
+:TEXT: 磯鷸
+:END:
+*** Information
+- rK
+** Reading rd-1780330-001
+:PROPERTIES:
+:TEXT: いそしぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1780330-002
+:PROPERTIES:
+:TEXT: イソシギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1780330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4297152afec5fe75a506abc8741ee87131d05fae4d0870052e95a082e9983b11
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common sandpiper (Actitis hypoleucos)
+** Ukrainian glosses
+*** uk-s-1780330-001-001
+:PROPERTIES:
+:END:
+- text :: звичайний перевізник (птах)
+** Learner notes
+*** note-s-1780330-001-001
+:PROPERTIES:
+:END:
+- UK :: Actitis hypoleucos.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1780330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 川原でイソシギが尾を振りながら歩いていた。
+- READING :: かわらでいそしぎがおをふりながらあるいていた。
+- UK :: На річковому березі ходив перевізник, похитуючи хвостом.
+- FOCUS :: イソシギ
+
+* Sense s-1780330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa5b4349daba0cca38cdd7f7ca58e0be9316ad828d56c3c40e7d2862355b4cd6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1780330-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sárjáró libuc
+** Ukrainian glosses
+
+* Sense s-1780330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a16f38e26830ea07453e3a36f5362731eeaf44ed95e6a9c811104d4cdebfd1e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1780330-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aguzanieves
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1780330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1780330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いそしぎ
+** Accent accent-rd-1780330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1780330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: イソシギ

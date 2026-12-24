@@ -1,0 +1,97 @@
+#+TITLE: 湿田
+#+JMDICT_ID: 1769220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しつでん
+#+ROMAJI: shitsuden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1769220-001
+:PROPERTIES:
+:TEXT: 湿田
+:END:
+** Reading rd-1769220-001
+:PROPERTIES:
+:TEXT: しつでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1769220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5cde3082e0d1cb99ae10cd33afab9e612bf8fc02d5e728e1dd2d5f7b178469e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- a paddy moist all year due to improper irrigation
+** Ukrainian glosses
+*** uk-s-1769220-001-001
+:PROPERTIES:
+:END:
+- text :: заболочене рисове поле
+** Learner notes
+*** note-s-1769220-001-001
+:PROPERTIES:
+:END:
+- UK :: Поле, що весь рік лишається мокрим.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1769220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地方には湿田が多い。
+- READING :: このちほうにはしつでんがおおい。
+- UK :: У цьому краї багато заболочених рисових полів.
+- FOCUS :: 湿田
+
+* Sense s-1769220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e74c7f27e70f7877e095fced44c20d6b361a2f65baae7e345ff3d8cf6cfed882
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1769220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nassfeld, auf dem wegen schlechter Entwässerung das ganze Jahr lang Wasser steht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1769220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1769220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しつでん

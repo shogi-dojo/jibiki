@@ -1,0 +1,104 @@
+#+TITLE: 台布巾
+#+JMDICT_ID: 1770320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいぶきん
+#+ROMAJI: daibukin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1770320-001
+:PROPERTIES:
+:TEXT: 台布巾
+:END:
+** Reading rd-1770320-001
+:PROPERTIES:
+:TEXT: だいぶきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1770320-002
+:PROPERTIES:
+:TEXT: だいふきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1770320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c6e77e92822e14fe6b0aba4152394b0f74d99fc592416d1c448599c55686ae6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- table-wiping cloth
+** Ukrainian glosses
+*** uk-s-1770320-001-001
+:PROPERTIES:
+:END:
+- text :: серветка для столу
+** Learner notes
+*** note-s-1770320-001-001
+:PROPERTIES:
+:END:
+- UK :: Ганчірка, якою витирають стіл.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1770320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 食事の後に台布巾でテーブルをふいた。
+- READING :: しょくじのあとにだいぶきんでてーぶるをふいた。
+- UK :: Після їжі я витер стіл ганчіркою.
+- FOCUS :: 台布巾
+
+* Sense s-1770320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6c07612bad661d224d5508a8b155d78274605a0d86031fa829d4ab199d5f1a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1770320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tuch, um den Tisch abzuwischen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1770320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1770320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: だいぶきん

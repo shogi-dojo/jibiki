@@ -1,0 +1,97 @@
+#+TITLE: 統計年鑑
+#+JMDICT_ID: 1770520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうけいねんかん
+#+ROMAJI: toukeinenkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1770520-001
+:PROPERTIES:
+:TEXT: 統計年鑑
+:END:
+** Reading rd-1770520-001
+:PROPERTIES:
+:TEXT: とうけいねんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1770520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 768881b0b9bd37fbfdc2649e5fe0f92542c47df68e1c7394ed228f3181053de2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- statistical yearbook
+** Ukrainian glosses
+*** uk-s-1770520-001-001
+:PROPERTIES:
+:END:
+- text :: статистичний щорічник
+** Learner notes
+*** note-s-1770520-001-001
+:PROPERTIES:
+:END:
+- UK :: Збірка статистики за рік.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1770520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館で統計年鑑を調べた。
+- READING :: としょかんでとうけいねんかんをしらべた。
+- UK :: Я переглянув у бібліотеці статистичний щорічник.
+- FOCUS :: 統計年鑑
+
+* Sense s-1770520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 30a708c03ab4c69be7f6a0c260c2510000efd6078caec16fde6a28675be65647
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1770520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: statistisches Jahrbuch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1770520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1770520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうけいねんかん

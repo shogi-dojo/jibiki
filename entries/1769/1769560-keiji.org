@@ -1,0 +1,170 @@
+#+TITLE: 計時
+#+JMDICT_ID: 1769560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいじ
+#+ROMAJI: keiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1769560-001
+:PROPERTIES:
+:TEXT: 計時
+:END:
+** Reading rd-1769560-001
+:PROPERTIES:
+:TEXT: けいじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1769560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d9bf16938a3315e797dfabe73419c3b29de8908bcf8ec36a270c0d18f15f53c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- vi
+** English glosses
+- clocking
+- timing
+** Ukrainian glosses
+*** uk-s-1769560-001-001
+:PROPERTIES:
+:END:
+- text :: хронометраж
+** Learner notes
+*** note-s-1769560-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 計時する: засікати час.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1769560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 陸上競技では選手のタイムを計時する。
+- READING :: りくじょうきょうぎではせんしゅのたいむをけいじする。
+- UK :: У легкій атлетиці засікають час спортсменів.
+- FOCUS :: 計時する
+
+* Sense s-1769560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 225ea39b536cb6c15656ece742bb1f0c7936474f4ce4930b223617127203c8b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1769560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeit messen
+*** en-s-1769560-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: die Zeit stoppen
+*** en-s-1769560-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeitmessung
+** Ukrainian glosses
+
+* Sense s-1769560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 513a5dee4aafe6e145996c66b9c999cdfd34c0e80569cf52f0ee7dee363cfba0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1769560-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemessene Zeit
+** Ukrainian glosses
+
+* Sense s-1769560-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b1fe203ee809f2e8acaabee72b994c904335ebb9e8a9da820c24149007f628fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1769560-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ütemezés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1769560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1769560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいじ
+** Accent accent-rd-1769560-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1769560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいじ

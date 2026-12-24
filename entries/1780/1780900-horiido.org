@@ -1,0 +1,136 @@
+#+TITLE: 掘り井戸
+#+JMDICT_ID: 1780900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほりいど
+#+ROMAJI: horiido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1780900-001
+:PROPERTIES:
+:TEXT: 掘り井戸
+:END:
+** Written form wf-1780900-002
+:PROPERTIES:
+:TEXT: 掘井戸
+:END:
+** Reading rd-1780900-001
+:PROPERTIES:
+:TEXT: ほりいど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1780900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae00634f876f8437932181fa13bffcf4fb81ca86af2faebd0762015877cfe83d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- a well
+** Ukrainian glosses
+*** uk-s-1780900-001-001
+:PROPERTIES:
+:END:
+- text :: викопана криниця
+** Learner notes
+*** note-s-1780900-001-001
+:PROPERTIES:
+:END:
+- UK :: Криниця, вирита вручну.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1780900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭に掘り井戸があって、夏は冷たい水が出る。
+- READING :: にわにほりいどがあって、なつはつめたいみずがでる。
+- UK :: У дворі є викопана криниця, і влітку з неї йде холодна вода.
+- FOCUS :: 掘り井戸
+
+* Sense s-1780900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ad87ceaafa694145e9e68059e6f371142872371219c4ad05bef7588c3a32e83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1780900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gegrabener Brunnen
+** Ukrainian glosses
+
+* Sense s-1780900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1203118d027b75a8e06a89d56a5856e3d2e9acb58168f20d242a81e60e0f835f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1780900-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brunn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1780900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1780900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほりいど
+** Accent accent-rd-1780900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1780900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほりいど

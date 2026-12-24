@@ -1,0 +1,133 @@
+#+TITLE: 潰し値段
+#+JMDICT_ID: 1781030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つぶしねだん
+#+ROMAJI: tsubushinedan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1781030-001
+:PROPERTIES:
+:TEXT: 潰し値段
+:END:
+** Reading rd-1781030-001
+:PROPERTIES:
+:TEXT: つぶしねだん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1781030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: caf15991c451ace18d9184df84be618979dfc8d692b99b3191fb95f55905bd60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 潰し値
+** English glosses
+- scrap value
+** Ukrainian glosses
+*** uk-s-1781030-001-001
+:PROPERTIES:
+:END:
+- text :: вартість на брухт
+** Learner notes
+*** note-s-1781030-001-001
+:PROPERTIES:
+:END:
+- UK :: Ціна речі як сировини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1781030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この古い車は潰し値段でしか売れない。
+- READING :: このふるいくるまはつぶしねだんでしかうれない。
+- UK :: Цю стару машину можна продати хіба що за ціною брухту.
+- FOCUS :: 潰し値段
+
+* Sense s-1781030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 063bf7e10b494ae08174da69ed453ecd7bd606c518f96e056339e2838dc5fc6b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Materialwert
+*** en-s-1781030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schrottwert
+*** en-s-1781030-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Altmaterialwert
+** Ukrainian glosses
+
+* Sense s-1781030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f3e86c143d7c559532e4f9267b48c7129c484e29fa24d77ab427c7041024ce12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781030-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: skrotvärde
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1781030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1781030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つぶしねだん

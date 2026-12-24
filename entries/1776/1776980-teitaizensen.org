@@ -1,0 +1,105 @@
+#+TITLE: 停滞前線
+#+JMDICT_ID: 1776980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていたいぜんせん
+#+ROMAJI: teitaizensen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1776980-001
+:PROPERTIES:
+:TEXT: 停滞前線
+:END:
+** Reading rd-1776980-001
+:PROPERTIES:
+:TEXT: ていたいぜんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1776980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ee58dfe3fdc8b6f968e154e29448b25baf55a27c5132bc70a816e1684a67b49
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stationary weather front
+** Ukrainian glosses
+*** uk-s-1776980-001-001
+:PROPERTIES:
+:END:
+- text :: стаціонарний фронт
+** Learner notes
+*** note-s-1776980-001-001
+:PROPERTIES:
+:END:
+- UK :: Метеорологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1776980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 停滞前線の影響で雨が続いている。
+- READING :: ていたいぜんせんのえいきょうであめがつづいている。
+- UK :: Через стаціонарний фронт дощі не вщухають.
+- FOCUS :: 停滞前線
+
+* Sense s-1776980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b5204cfd26788033d90a758c994b0528119c900426ea3a554e89bc54b2ef36f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1776980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stationäre Front
+*** en-s-1776980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ortsfeste Front
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1776980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1776980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ていたいぜんせん

@@ -1,0 +1,130 @@
+#+TITLE: 上級裁判所
+#+JMDICT_ID: 1774960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうきゅうさいばんしょ
+#+ROMAJI: joukyuusaibansho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1774960-001
+:PROPERTIES:
+:TEXT: 上級裁判所
+:END:
+** Reading rd-1774960-001
+:PROPERTIES:
+:TEXT: じょうきゅうさいばんしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1774960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd338e878fc0e6568646b1a36fd51862ccddb236e1a92b2c486402c3f9a02bf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- superior court
+** Ukrainian glosses
+*** uk-s-1774960-001-001
+:PROPERTIES:
+:END:
+- text :: вищий суд
+** Learner notes
+*** note-s-1774960-001-001
+:PROPERTIES:
+:END:
+- UK :: Суд вищої інстанції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1774960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 判決に不満で、上級裁判所に控訴した。
+- READING :: はんけつにふまんで、じょうきゅうさいばんしょにこうそした。
+- UK :: Не погодившись із вироком, він оскаржив його у вищому суді.
+- FOCUS :: 上級裁判所
+
+* Sense s-1774960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a860520e5fa64e980a7b2c6b7be51d973db2c4e1c8d0a9a9abb5e9228a3ec5b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1774960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: höhere Instanz
+*** en-s-1774960-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: höheres Gericht
+*** en-s-1774960-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Obergericht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1774960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1774960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょうきゅうさいばんしょ
+** Accent accent-rd-1774960-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1774960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 9
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょうきゅうさいばんしょ

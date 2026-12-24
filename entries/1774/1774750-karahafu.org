@@ -1,0 +1,100 @@
+#+TITLE: 唐破風
+#+JMDICT_ID: 1774750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: からはふ
+#+ROMAJI: karahafu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1774750-001
+:PROPERTIES:
+:TEXT: 唐破風
+:END:
+** Reading rd-1774750-001
+:PROPERTIES:
+:TEXT: からはふ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1774750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c3210442eddfafc860bef5bd93cd413b36a289b34fd1fcc5ca9e478a86f14500
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- karahafu
+- bow-shaped eaves of a gabled roof
+- undulating gable
+- cusped gable
+** Ukrainian glosses
+*** uk-s-1774750-001-001
+:PROPERTIES:
+:END:
+- text :: карахафу (хвилястий фронтон)
+** Learner notes
+*** note-s-1774750-001-001
+:PROPERTIES:
+:END:
+- UK :: Вигнутий щипець даху храму чи замку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1774750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この寺の玄関には唐破風がある。
+- READING :: このてらのげんかんにはからはふがある。
+- UK :: Над входом цього храму — хвилястий фронтон карахафу.
+- FOCUS :: 唐破風
+
+* Sense s-1774750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc14753825d73d525e1a27900e74775d4a66ccaf43541574bda2006e76c12531
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1774750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Giebelstil wie das Katakana haハ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1774750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1774750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: からはふ
