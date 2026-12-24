@@ -1,0 +1,79 @@
+#+TITLE: 三味
+#+JMDICT_ID: 1301710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さみ
+#+ROMAJI: sami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1301710-001
+:PROPERTIES:
+:TEXT: 三味
+:END:
+** Reading rd-1301710-001
+:PROPERTIES:
+:TEXT: さみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1301710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 537c4c2bf6be60839c636ea7adec9dc62a4eb747efc00ef48b152ecee546095e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- three-stringed guitar
+** Ukrainian glosses
+*** uk-s-1301710-001-001
+:PROPERTIES:
+:END:
+- text :: сямісен
+** Learner notes
+*** note-s-1301710-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 三味線, поетичне й застаріле; часто у зв'язку зі співом і танцем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1301710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 茶屋から三味の音が聞こえてくる。
+- READING :: ちゃやからさみのねがきこえてくる。
+- UK :: З чайного дому долинають звуки сямісена.
+- FOCUS :: 三味
+
+* Pronunciation
+** Accent accent-rd-1301710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1301710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さみ

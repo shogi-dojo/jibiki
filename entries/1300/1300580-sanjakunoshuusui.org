@@ -1,0 +1,96 @@
+#+TITLE: 三尺の秋水
+#+JMDICT_ID: 1300580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんじゃくのしゅうすい
+#+ROMAJI: sanjakunoshuusui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1300580-001
+:PROPERTIES:
+:TEXT: 三尺の秋水
+:END:
+** Reading rd-1300580-001
+:PROPERTIES:
+:TEXT: さんじゃくのしゅうすい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1300580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66c813f01011888f37ef41cde302c38071ce55fe8491c4f9dc4aaf4d04feaa84
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sharpened sword
+** Ukrainian glosses
+*** uk-s-1300580-001-001
+:PROPERTIES:
+:END:
+- text :: гострий, відточений меч
+** Learner notes
+*** note-s-1300580-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетичний образ: блиск клинка порівнюють із прозорою осінньою водою. Трапляється в старій прозі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1300580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 武士は三尺の秋水を抜いた。
+- READING :: ぶしはさんじゃくのしゅうすいをぬいた。
+- UK :: Самурай вихопив гострий меч.
+- FOCUS :: 三尺の秋水
+
+* Pronunciation
+** Accent accent-rd-1300580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1300580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さんじゃくのしゅうすい
+** Accent accent-rd-1300580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1300580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さんじゃくのしゅうすい

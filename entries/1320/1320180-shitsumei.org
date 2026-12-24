@@ -1,0 +1,79 @@
+#+TITLE: 失名
+#+JMDICT_ID: 1320180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しつめい
+#+ROMAJI: shitsumei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1320180-001
+:PROPERTIES:
+:TEXT: 失名
+:END:
+** Reading rd-1320180-001
+:PROPERTIES:
+:TEXT: しつめい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1320180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 680aca63cd8ca0a00d1bf4b5315c72f36cd3f1a575427276512219a1b1f3dc0e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- name unknown
+** Ukrainian glosses
+*** uk-s-1320180-001-001
+:PROPERTIES:
+:END:
+- text :: невідоме ім'я; анонім
+** Learner notes
+*** note-s-1320180-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; у старих збірках позначає, що автор твору невідомий, як і 失名氏.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1320180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この古い詩の作者は失名とされている。
+- READING :: このふるいしのさくしゃはしつめいとされている。
+- UK :: Автора цього давнього вірша вважають невідомим.
+- FOCUS :: 失名
+
+* Pronunciation
+** Accent accent-rd-1320180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1320180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しつめい

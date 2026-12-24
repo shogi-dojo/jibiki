@@ -1,0 +1,114 @@
+#+TITLE: 傘地
+#+JMDICT_ID: 1302020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かさじ
+#+ROMAJI: kasaji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1302020-001
+:PROPERTIES:
+:TEXT: 傘地
+:END:
+** Reading rd-1302020-001
+:PROPERTIES:
+:TEXT: かさじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1302020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 47b10cf58961c4e15c5427afd73812d6138c1eadd2a96485ad2d5dac2df8f468
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- umbrella cloth
+** Ukrainian glosses
+*** uk-s-1302020-001-001
+:PROPERTIES:
+:END:
+- text :: тканина для парасоль
+** Learner notes
+*** note-s-1302020-001-001
+:PROPERTIES:
+:END:
+- UK :: Торговельне й технічне слово; така тканина має бути легкою та водовідштовхувальною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1302020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この傘地は水をよくはじく。
+- READING :: このかさじはみずをよくはじく。
+- UK :: Ця тканина для парасоль добре відштовхує воду.
+- FOCUS :: 傘地
+
+* Sense s-1302020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a3d2ca1030bb1a7ef580f02a16fa8222f213b09946019e6c5b5f2a35dc90bf3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1302020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regenschirmstoff
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1302020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1302020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かさじ
+** Accent accent-rd-1302020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1302020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かさじ

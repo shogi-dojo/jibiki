@@ -1,0 +1,132 @@
+#+TITLE: 死亡診断書
+#+JMDICT_ID: 1310970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しぼうしんだんしょ
+#+ROMAJI: shiboushindansho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1310970-001
+:PROPERTIES:
+:TEXT: 死亡診断書
+:END:
+** Reading rd-1310970-001
+:PROPERTIES:
+:TEXT: しぼうしんだんしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1310970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 922b7bc2bd57ae70577f3154d12f3d5ec9c8ed8c7b3d8b97608b6e3a727a75aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- death certificate
+** Ukrainian glosses
+*** uk-s-1310970-001-001
+:PROPERTIES:
+:END:
+- text :: лікарське свідоцтво про смерть
+** Learner notes
+*** note-s-1310970-001-001
+:PROPERTIES:
+:END:
+- UK :: Видає лікар, який лікував померлого; після огляду тіла в інших випадках складають 死体検案書.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1310970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医者が死亡診断書を書いた。
+- READING :: いしゃがしぼうしんだんしょをかいた。
+- UK :: Лікар виписав свідоцтво про смерть.
+- FOCUS :: 死亡診断書
+
+* Sense s-1310970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b10998d54db10f326720c24da82cdbaa12e244a0d32dfa1962a45938dbbe059
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1310970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Totenschein
+** Ukrainian glosses
+
+* Sense s-1310970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f05de13ada5ac4d74d8ab7ed13c5a177dc6bc034a5fe2f1dd51154b1a7539eaa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1310970-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dödsattest
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1310970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1310970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しぼうしんだんしょ
+** Accent accent-rd-1310970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1310970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 8
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しぼうしんだんしょ

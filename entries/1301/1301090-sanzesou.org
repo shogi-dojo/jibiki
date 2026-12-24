@@ -1,0 +1,150 @@
+#+TITLE: 三世相
+#+JMDICT_ID: 1301090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんぜそう
+#+ROMAJI: sanzesou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1301090-001
+:PROPERTIES:
+:TEXT: 三世相
+:END:
+** Reading rd-1301090-001
+:PROPERTIES:
+:TEXT: さんぜそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1301090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a357ecff891c765f6f583ed4d25968cf2c32ab6b6698d9d40302aa38e00d6288
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- the Book of Divination
+** Ukrainian glosses
+*** uk-s-1301090-001-001
+:PROPERTIES:
+:END:
+- text :: ворожильна книга про три життя
+** Learner notes
+*** note-s-1301090-001-001
+:PROPERTIES:
+:END:
+- UK :: Поєднує буддійські уявлення про минуле, теперішнє й майбутнє життя з п'ятьма стихіями; популярна в добу Едо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1301090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の人は三世相で運勢を占った。
+- READING :: むかしのひとはさんぜそうでうんせいをうらなった。
+- UK :: Колись люди дізнавалися долю з ворожильної книги.
+- FOCUS :: 三世相
+
+* Sense s-1301090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e23c5b01049633776340dab22ccb2e4cda7af2c27e4cdaf4d46baa3c1aa15fdc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1301090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Deuten der Vergangenheit, Gegenwart und Zukunft eines Menschen anhand des Geburtstages und seiner Gesichtszüge
+** Ukrainian glosses
+
+* Sense s-1301090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 721569b9d96913d56f17b4a40958f8b7ed45064ea490272de13786a1a88b9702
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1301090-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glaube an die Veränderbarkeit des Schicksals
+** Ukrainian glosses
+
+* Sense s-1301090-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5ffdd0e7677adb90982062d3d5e4350b3082c885e682a6b2bb57b205df301702
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1301090-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sanzesō nishiki bunshō (ein Jōruri)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1301090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1301090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さんぜそう
+** Accent accent-rd-1301090-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1301090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さんぜそう

@@ -1,0 +1,180 @@
+#+TITLE: 四次元
+#+JMDICT_ID: 1307240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よじげん
+#+ROMAJI: yojigen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1307240-001
+:PROPERTIES:
+:TEXT: 四次元
+:END:
+** Written form wf-1307240-002
+:PROPERTIES:
+:TEXT: ４次元
+:END:
+** Reading rd-1307240-001
+:PROPERTIES:
+:TEXT: よじげん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1307240-002
+:PROPERTIES:
+:TEXT: しじげん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1307240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a52fcf93bd5e8fe6917b3270066ae1ea3fbf08bafebd41872cdc3bb3d974e736
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- fourth dimension
+- four dimensions
+- 4D
+** Ukrainian glosses
+*** uk-s-1307240-001-001
+:PROPERTIES:
+:END:
+- text :: четвертий вимір; чотиривимірний простір
+** Learner notes
+*** note-s-1307240-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін фізики й математики; у фантастиці так називають і таємничий простір поза звичним світом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1307240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この漫画には四次元の世界が出てくる。
+- READING :: このまんがにはよじげんのせかいがでてくる。
+- UK :: У цій манзі з'являється чотиривимірний світ.
+- FOCUS :: 四次元
+
+* Sense s-1307240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ba1b7b0b038dd81a57560fad75d3a28ae244f012ec125d0cb64253721eb667a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1307240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vierdimensional
+*** en-s-1307240-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vierte Dimension
+** Ukrainian glosses
+
+* Sense s-1307240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c0e79253e4888f843afca3c77e1e1450ecfddd9938d13be6b3792f4413499545
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1307240-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vier Dimensionen
+*** en-s-1307240-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vierte Dimension
+** Ukrainian glosses
+
+* Sense s-1307240-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: efb53c839ede4d99883f63fa94a2945b94339e71f2edc998f0e02665efb9b432
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1307240-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (мат.) четвёртое измерение
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1307240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1307240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: よじげん
+** Accent accent-rd-1307240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1307240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しじげん

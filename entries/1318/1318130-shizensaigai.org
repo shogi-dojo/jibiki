@@ -1,0 +1,99 @@
+#+TITLE: 自然災害
+#+JMDICT_ID: 1318130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しぜんさいがい
+#+ROMAJI: shizensaigai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1318130-001
+:PROPERTIES:
+:TEXT: 自然災害
+:END:
+** Reading rd-1318130-001
+:PROPERTIES:
+:TEXT: しぜんさいがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1318130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a5097d2fb88a48a26771f17445fbe27f7517dda19b7b4a79022fa197d38ca561
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Antonyms
+- 人為災害
+** English glosses
+- natural disaster
+** Ukrainian glosses
+*** uk-s-1318130-001-001
+:PROPERTIES:
+:END:
+- text :: стихійне лихо; природна катастрофа
+** Learner notes
+*** note-s-1318130-001-001
+:PROPERTIES:
+:END:
+- UK :: Охоплює землетруси, тайфуни, повені; протиставляється 人災 — лиху з вини людини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1318130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本は地震などの自然災害が多い。
+- READING :: にほんはじしんなどのしぜんさいがいがおおい。
+- UK :: У Японії часто трапляються землетруси та інші стихійні лиха.
+- FOCUS :: 自然災害
+
+* Sense s-1318130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 66d9bb1b953f7681293db1fde6802f1a71354b9f2aefac262851847d399c0c39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1318130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Naturkatastrophe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1318130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1318130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しぜんさいがい

@@ -1,0 +1,97 @@
+#+TITLE: 師門
+#+JMDICT_ID: 1309030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しもん
+#+ROMAJI: shimon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1309030-001
+:PROPERTIES:
+:TEXT: 師門
+:END:
+** Reading rd-1309030-001
+:PROPERTIES:
+:TEXT: しもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1309030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d7610f6a17e721f4f141996acfb9203ca86c0c05d6af9ab091ce76c34b04cc7d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tutelage
+** Ukrainian glosses
+*** uk-s-1309030-001-001
+:PROPERTIES:
+:END:
+- text :: школа вчителя; навчання під проводом наставника
+** Learner notes
+*** note-s-1309030-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; типово 師門に入る — стати чиїмось учнем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1309030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は十歳で有名な画家の師門に入った。
+- READING :: かれはじゅっさいでゆうめいながかのしもんにはいった。
+- UK :: У десять років він став учнем відомого художника.
+- FOCUS :: 師門
+
+* Sense s-1309030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc1dd31a5c174dd369cc0744dd7c4dfed80efb906f45acedf1bcc1b242ded40d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1309030-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyámkodás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1309030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1309030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しもん
