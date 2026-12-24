@@ -1,0 +1,137 @@
+#+TITLE: 満ち引き
+#+JMDICT_ID: 1526730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みちひき
+#+ROMAJI: michihiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1526730-001
+:PROPERTIES:
+:TEXT: 満ち引き
+:END:
+** Written form wf-1526730-002
+:PROPERTIES:
+:TEXT: 満引き
+:END:
+** Reading rd-1526730-001
+:PROPERTIES:
+:TEXT: みちひき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1526730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce41b334b366eb91f9986f76e177235df21d900523a5a388ec2390368bbc1811
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ebb and flow
+** Ukrainian glosses
+*** uk-s-1526730-001-001
+:PROPERTIES:
+:END:
+- text :: приплив і відплив
+** Learner notes
+*** note-s-1526730-001-001
+:PROPERTIES:
+:END:
+- UK :: Про море; зміну фаз місяця називають 満ち欠け. Науковий термін для припливів — 潮汐.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1526730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 潮の満ち引きは月の力と関係がある。
+- READING :: しおのみちひきはつきのちからとかんけいがある。
+- UK :: Припливи й відпливи пов'язані з тяжінням Місяця.
+- FOCUS :: 満ち引き
+
+* Sense s-1526730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 83f2e64bac60c0fa5d12e702d434981b0c5b60b7fa6f2fc6a6aad5437cb2eb5d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1526730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ebbe und Flut
+** Ukrainian glosses
+
+* Sense s-1526730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d9116da5d2e10456b938de7b51002e698b3b1270266d202ee6ac73ee3d5e2905
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1526730-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: apály és dagály
+** Ukrainian glosses
+
+* Sense s-1526730-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 69b8d5e109cc564ab48724aad3a6d158048bab2b7371474ca7250b98a6562d9c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1526730-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ebb
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1526730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1526730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みちひき

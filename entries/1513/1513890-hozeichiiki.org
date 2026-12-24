@@ -1,0 +1,97 @@
+#+TITLE: 保税地域
+#+JMDICT_ID: 1513890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほぜいちいき
+#+ROMAJI: hozeichiiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1513890-001
+:PROPERTIES:
+:TEXT: 保税地域
+:END:
+** Reading rd-1513890-001
+:PROPERTIES:
+:TEXT: ほぜいちいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1513890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f6ac4e2d69b64e516d91eaf194a2446a04028b00cb3e7b7052a35cd0969ad84
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bonded area (i.e. customs)
+** Ukrainian glosses
+*** uk-s-1513890-001-001
+:PROPERTIES:
+:END:
+- text :: митна зона; територія під митним контролем
+** Learner notes
+*** note-s-1513890-001-001
+:PROPERTIES:
+:END:
+- UK :: Там іноземні товари можуть лежати до сплати мита; зазвичай розташована біля портів та аеропортів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1513890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 荷物はまだ港の保税地域にある。
+- READING :: にもつはまだみなとのほぜいちいきにある。
+- UK :: Вантаж досі в митній зоні порту.
+- FOCUS :: 保税地域
+
+* Sense s-1513890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d5ac9e25fa35881bc18789baf9c8d361a42a9a367eb2e4794f08f41ed9ed6c01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1513890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zolleinschlussgebiet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1513890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1513890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほぜいちいき

@@ -1,0 +1,117 @@
+#+TITLE: 亡くなす
+#+JMDICT_ID: 1518530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なくなす
+#+ROMAJI: nakunasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1518530-001
+:PROPERTIES:
+:TEXT: 亡くなす
+:END:
+** Reading rd-1518530-001
+:PROPERTIES:
+:TEXT: なくなす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1518530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: abd254dda1768a509e499454d0210db7e2eef51478450642782ea85ba48fd808
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Cross-references
+- 亡くす
+** English glosses
+- to lose (a wife, child, etc.)
+** Ukrainian glosses
+*** uk-s-1518530-001-001
+:PROPERTIES:
+:END:
+- text :: втратити (близьку людину)
+** Learner notes
+*** note-s-1518530-001-001
+:PROPERTIES:
+:END:
+- UK :: Кажуть, коли помер хтось із рідних; частіше вживають коротшу форму 亡くす.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1518530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は若いころに妻を亡くなした。
+- READING :: かれはわかいころにつまをなくなした。
+- UK :: Він втратив дружину ще замолоду.
+- FOCUS :: 亡くなした
+
+* Sense s-1518530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8aaed5dcf3640a122ec3db076a4b38aeb0d5b4e059a1579ba44ea27c2795cfe7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1518530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verlieren (dadurch das jmd. stirbt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1518530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1518530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なくなす
+** Accent accent-rd-1518530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1518530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なくなす

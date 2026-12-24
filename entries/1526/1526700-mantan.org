@@ -1,0 +1,188 @@
+#+TITLE: 満タン
+#+JMDICT_ID: 1526700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まんタン
+#+ROMAJI: mantan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1526700-001
+:PROPERTIES:
+:TEXT: 満タン
+:END:
+** Reading rd-1526700-001
+:PROPERTIES:
+:TEXT: まんタン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1526700-002
+:PROPERTIES:
+:TEXT: マンタン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1526700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 241a00e8c2ef378402eec12a26355e9c411ec15d52dae52abba75fb8eaaed7d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- full tank (esp. of gasoline)
+** Ukrainian glosses
+*** uk-s-1526700-001-001
+:PROPERTIES:
+:END:
+- text :: повний бак
+** Learner notes
+*** note-s-1526700-001-001
+:PROPERTIES:
+:END:
+- UK :: На заправці кажуть просто 満タンで або 満タンお願いします. タン — скорочення від タンク.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1526700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: レギュラー、満タンでお願いします。
+- READING :: れぎゅらー、まんたんでおねがいします。
+- UK :: Звичайного бензину, повний бак, будь ласка.
+- FOCUS :: 満タン
+
+* Sense s-1526700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b705016b4bc51e9e4a43985cbda79b049dcbd5e96810ecb824dbfc6bfd084c9
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- full capacity (of a battery, receptacle, etc.)
+** Ukrainian glosses
+*** uk-s-1526700-002-001
+:PROPERTIES:
+:END:
+- text :: повністю заряджений; наповнений по вінця
+** Learner notes
+*** note-s-1526700-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне розширення: про акумулятор, посудину, а в іграх і про запас здоров'я.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1526700-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 88f143fd7498272d75d0adc5d516d2a18215f41c1bbcbd6ad3d3db5f5b33a00a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1526700-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: volle tank
+** Ukrainian glosses
+
+* Sense s-1526700-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 22b85633477dcfac03c7624729cc363f17c4de7e63ef18ad9fb6644b3df38aee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1526700-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het volgooien van de tank
+** Ukrainian glosses
+
+* Sense s-1526700-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bb05383947a1a4483c84688bd8693e46b75e1dba5fee50cae7b31120a248581d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1526700-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Volltanken
+*** en-s-1526700-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: voller Tank
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1526700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1526700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: まんタン
+** Accent accent-rd-1526700-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1526700-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: マンタン

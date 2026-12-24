@@ -1,0 +1,105 @@
+#+TITLE: 返歌
+#+JMDICT_ID: 1512160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんか
+#+ROMAJI: henka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1512160-001
+:PROPERTIES:
+:TEXT: 返歌
+:END:
+** Reading rd-1512160-001
+:PROPERTIES:
+:TEXT: へんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1512160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: efff856d0c680300a76d52753665829b3e39a15ad6bd79783da42cb00bd475d4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ode in reply
+** Ukrainian glosses
+*** uk-s-1512160-001-001
+:PROPERTIES:
+:END:
+- text :: вірш-відповідь
+** Learner notes
+*** note-s-1512160-001-001
+:PROPERTIES:
+:END:
+- UK :: Про японську поезію: на надісланий вірш танка відповідали власним; звичне слово в розповідях про придворне життя.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1512160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姫は手紙を読み、すぐに返歌を書いた。
+- READING :: ひめはてがみをよみ、すぐにへんかをかいた。
+- UK :: Панна прочитала листа й одразу написала вірш-відповідь.
+- FOCUS :: 返歌
+
+* Sense s-1512160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b1a13554c0ac52edab048c432c3c9098c24a153618cd2c363bd91bb3b1cd1ceb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1512160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antwortgedicht
+*** en-s-1512160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zur Antwort gedichtetes Waka
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1512160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1512160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へんか

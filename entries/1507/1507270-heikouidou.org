@@ -1,0 +1,134 @@
+#+TITLE: 平行移動
+#+JMDICT_ID: 1507270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいこういどう
+#+ROMAJI: heikouidou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1507270-001
+:PROPERTIES:
+:TEXT: 平行移動
+:END:
+** Reading rd-1507270-001
+:PROPERTIES:
+:TEXT: へいこういどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1507270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 00df66c14b8d549eb4cae4d8a807f732d4923e42ee91c834d707857ff0ce674a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- translation
+- shift
+- parallel displacement
+** Ukrainian glosses
+*** uk-s-1507270-001-001
+:PROPERTIES:
+:END:
+- text :: паралельне перенесення
+** Learner notes
+*** note-s-1507270-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін геометрії: фігура зсувається без повороту й зміни розміру. Побутово — будь-який зсув убік.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1507270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この図形を右に三センチ平行移動してください。
+- READING :: このずけいをみぎにさんせんちへいこういどうしてください。
+- UK :: Паралельно перенесіть цю фігуру на три сантиметри праворуч.
+- FOCUS :: 平行移動
+
+* Sense s-1507270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e33b56116d4d3f7cdbe050d1728a4a0e6f978e6684f5ce342bc3ebfd321ac787
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1507270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parallele Verschiebung
+*** en-s-1507270-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Parallelverschiebung
+** Ukrainian glosses
+
+* Sense s-1507270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: de9f0efa48c826dca578703f10b57fdb289c6e3e42b0b77301865bb08e85cf64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1507270-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: turnus
+*** en-s-1507270-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: váltakozás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1507270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1507270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へいこういどう

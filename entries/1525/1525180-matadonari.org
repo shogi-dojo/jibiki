@@ -1,0 +1,115 @@
+#+TITLE: 又隣
+#+JMDICT_ID: 1525180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: またどなり
+#+ROMAJI: matadonari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1525180-001
+:PROPERTIES:
+:TEXT: 又隣
+:END:
+** Reading rd-1525180-001
+:PROPERTIES:
+:TEXT: またどなり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1525180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54f770657197751807b2711e57ba7134be3b6c7df41f0e04c65e1f2bd950fc88
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- second door from here
+** Ukrainian glosses
+*** uk-s-1525180-001-001
+:PROPERTIES:
+:END:
+- text :: другий дім (місце, кімната) звідси; сусід через одного
+** Learner notes
+*** note-s-1525180-001-001
+:PROPERTIES:
+:END:
+- UK :: Про того, хто живе або сидить не поруч, а через одного; кажуть також 隣の隣.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1525180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 又隣の家には犬が三匹いる。
+- READING :: またどなりのいえにはいぬがさんびきいる。
+- UK :: У сусідів через один будинок живе троє собак.
+- FOCUS :: 又隣
+
+* Sense s-1525180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 41933d22c739e30b6347bd4f87c93978c3fb091b5e35fe7bb16cc8698ca90507
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1525180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: übernächstes Haus
+** Ukrainian glosses
+
+* Sense s-1525180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6d14d9b833e7c3a7de2dea3363a5d3d09ca7960a88f5edb20a0150b4ab8bc035
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1525180-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: segunda puerta desde aquí
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1525180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1525180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: またどなり

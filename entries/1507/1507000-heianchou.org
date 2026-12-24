@@ -1,0 +1,179 @@
+#+TITLE: 平安朝
+#+JMDICT_ID: 1507000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいあんちょう
+#+ROMAJI: heianchou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1507000-001
+:PROPERTIES:
+:TEXT: 平安朝
+:END:
+** Reading rd-1507000-001
+:PROPERTIES:
+:TEXT: へいあんちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1507000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0bd3d097c3d74af532a64652dadc1f1d1c06c93453821184261a3e8381764bf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- 平安時代・へいあんじだい
+** English glosses
+- Heian period (794-1185)
+** Ukrainian glosses
+*** uk-s-1507000-001-001
+:PROPERTIES:
+:END:
+- text :: доба Хейан
+** Learner notes
+*** note-s-1507000-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово частіше трапляється в розмовах про літературу й культуру: 平安朝文学.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1507000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大学で平安朝の文学を学んでいる。
+- READING :: だいがくでへいあんちょうのぶんがくをまなんでいる。
+- UK :: В університеті я вивчаю літературу доби Хейан.
+- FOCUS :: 平安朝
+
+* Sense s-1507000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 942fe98bb8340cff1d09d71039294b1fdcfa07bc1878fd1be313e62bfcd42b88
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- imperial court in the Heian period
+** Ukrainian glosses
+*** uk-s-1507000-002-001
+:PROPERTIES:
+:END:
+- text :: імператорський двір доби Хейан
+** Learner notes
+*** note-s-1507000-002-001
+:PROPERTIES:
+:END:
+- UK :: У такому значенні мова про придворне життя та аристократію, а не про саму епоху.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1507000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3b29c2c351c92cb429d638e0b2380db99f0030df31468037f39386d1d2ca5368
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1507000-003-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: période Heian (794-1185)
+** Ukrainian glosses
+
+* Sense s-1507000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 33c1d291c34cdb9ec742beeb3a293ec6d02169c9273b909b531bf52f8aec50e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1507000-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserlicher Hof der Heian-Zeit (794-1185)
+** Ukrainian glosses
+
+* Sense s-1507000-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: e0dc43bc7889c86895e9297344da2e3f10d326f2ead00df802b1267cc39bd97b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1507000-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heian-Zeit (794-1185)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1507000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1507000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へいあんちょう
+** Accent accent-rd-1507000-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1507000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: へいあんちょう

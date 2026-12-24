@@ -1,0 +1,132 @@
+#+TITLE: 牧人
+#+JMDICT_ID: 1521790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぼくじん
+#+ROMAJI: bokujin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1521790-001
+:PROPERTIES:
+:TEXT: 牧人
+:END:
+** Reading rd-1521790-001
+:PROPERTIES:
+:TEXT: ぼくじん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1521790-002
+:PROPERTIES:
+:TEXT: まきびと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1521790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba010ebf0b3bc00e54cf2d5d009c9fbc20ab5f5b64421b96d571f0e5a94f88bf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- herder
+- herdsman
+- shepherd
+** Ukrainian glosses
+*** uk-s-1521790-001-001
+:PROPERTIES:
+:END:
+- text :: пастух; чабан
+** Learner notes
+*** note-s-1521790-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; у розмові кажуть 羊飼い (про овець) або 牛飼い (про корів).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1521790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 牧人は羊を連れて丘を登った。
+- READING :: ぼくじんはひつじをつれておかをのぼった。
+- UK :: Пастух повів овець на пагорб.
+- FOCUS :: 牧人
+
+* Sense s-1521790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 155b6251ef3ea31521e45a3f56c7448697dbce21908406d26cfe0d8307302dd2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1521790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hirt
+*** en-s-1521790-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Viehhirt
+** Ukrainian glosses
+
+* Sense s-1521790-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f46c5fe4f4037da8ff2020cf99110b2f31ce7fcde72406c6a88aee24bc930177
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1521790-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: juhász
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1521790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1521790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぼくじん

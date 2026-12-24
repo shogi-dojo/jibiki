@@ -1,0 +1,134 @@
+#+TITLE: ピン音
+#+JMDICT_ID: 1506060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピンイン
+#+ROMAJI: pinin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1506060-001
+:PROPERTIES:
+:TEXT: ピン音
+:END:
+** Written form wf-1506060-002
+:PROPERTIES:
+:TEXT: 拼音
+:END:
+** Written form wf-1506060-003
+:PROPERTIES:
+:TEXT: 併音
+:END:
+*** Information
+- sK
+** Reading rd-1506060-001
+:PROPERTIES:
+:TEXT: ピンイン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1506060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90ca996d4f931a69f62fe15eecc97e0cf493cdc039f14478ca237f82bc4ccbd8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-1506060-001-001
+:PROPERTIES:
+:LANG: chi
+:TYPE: full
+:WASEI: false
+:END:
+- text :: pīnyīn
+** English glosses
+- Pinyin (Chinese romanization system)
+** Ukrainian glosses
+*** uk-s-1506060-001-001
+:PROPERTIES:
+:END:
+- text :: піньїнь; латинська транскрипція китайської мови
+** Learner notes
+*** note-s-1506060-001-001
+:PROPERTIES:
+:END:
+- UK :: Тони позначають рисками над голосними; китайською пишуть 拼音, а японською часто просто ピンイン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1506060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 中国語の授業で、まずピン音を習った。
+- READING :: ちゅうごくごのじゅぎょうで、まずぴんいんをならった。
+- UK :: На заняттях із китайської ми спершу вивчили піньїнь.
+- FOCUS :: ピン音
+
+* Sense s-1506060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 412f8c293502f028ca75dc35cb3b1c28ad72292a51383eeb8041fbd61120548e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1506060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pinyin (Transkriptionssystem für Chinesisch mit lateinischen Buchstaben)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1506060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1506060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ピンイン
+** Accent accent-rd-1506060-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1506060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ピンイン

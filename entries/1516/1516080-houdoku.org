@@ -1,0 +1,107 @@
+#+TITLE: 奉読
+#+JMDICT_ID: 1516080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうどく
+#+ROMAJI: houdoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1516080-001
+:PROPERTIES:
+:TEXT: 奉読
+:END:
+** Reading rd-1516080-001
+:PROPERTIES:
+:TEXT: ほうどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1516080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b5d56f89459b6c5eb20ba196a1eb6370ed0ae79e5b6c0c821c0a5f4fd88373d7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- respectful reading
+** Ukrainian glosses
+*** uk-s-1516080-001-001
+:PROPERTIES:
+:END:
+- text :: урочисте читання вголос
+** Learner notes
+*** note-s-1516080-001-001
+:PROPERTIES:
+:END:
+- UK :: Про імператорські укази та священні тексти; у довоєнних школах так зачитували указ про освіту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1516080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 校長は生徒の前で勅語を奉読した。
+- READING :: こうちょうはせいとのまえでちょくごをほうどくした。
+- UK :: Директор урочисто зачитав учням імператорський указ.
+- FOCUS :: 奉読
+
+* Sense s-1516080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d7c497dd55e0856466e351a08ce83bdf6814a170e4eee8acb57ba6c69e8c2a4a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1516080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: respektvoll lesen
+*** en-s-1516080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: respektvolles Lesen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1516080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1516080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほうどく

@@ -1,0 +1,97 @@
+#+TITLE: 本籤
+#+JMDICT_ID: 1523330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんくじ
+#+ROMAJI: honkuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1523330-001
+:PROPERTIES:
+:TEXT: 本籤
+:END:
+** Reading rd-1523330-001
+:PROPERTIES:
+:TEXT: ほんくじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1523330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7751db8c5e7b76de03aaba452b1d533bf142c604aa81e13d7b3cf48a1c73e1a8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- first prize in a private lottery
+** Ukrainian glosses
+*** uk-s-1523330-001-001
+:PROPERTIES:
+:END:
+- text :: головний виграш у приватній лотереї
+** Learner notes
+*** note-s-1523330-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово з давніх розіграшів і кас взаємодопомоги; у сучасній лотереї кажуть 一等.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1523330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は町内のくじで本籤を当てた。
+- READING :: そふはちょうないのくじでほんくじをあてた。
+- UK :: Дідусь виграв головний приз у лотереї нашого кварталу.
+- FOCUS :: 本籤
+
+* Sense s-1523330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7348f6c9c6aa4564e131e9a603c49940d091f1d55b5c2839c102d5515bcec78d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1523330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hauptgewinn-Los (bei der Kreditgenossenschaft)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1523330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1523330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほんくじ

@@ -1,0 +1,97 @@
+#+TITLE: 北受け
+#+JMDICT_ID: 1521060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きたうけ
+#+ROMAJI: kitauke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1521060-001
+:PROPERTIES:
+:TEXT: 北受け
+:END:
+** Reading rd-1521060-001
+:PROPERTIES:
+:TEXT: きたうけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1521060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9dd18d3bc55b8932011c166dbe543da665b26080125efa4f1440b1404a2b1557
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- facing the north
+** Ukrainian glosses
+*** uk-s-1521060-001-001
+:PROPERTIES:
+:END:
+- text :: орієнтація на північ; північний бік
+** Learner notes
+*** note-s-1521060-001-001
+:PROPERTIES:
+:END:
+- UK :: Кажуть про будинок, ділянку чи кімнату; звичніше слово: 北向き.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1521060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北受けの部屋は、夏でも涼しい。
+- READING :: きたうけのへやは、なつでもすずしい。
+- UK :: У кімнаті, що виходить на північ, прохолодно навіть улітку.
+- FOCUS :: 北受け
+
+* Sense s-1521060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 93ab1e0428606c6f2dabddabca6e4456508f2566a2a1a23b2e1463fd72f6d66f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1521060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausrichtung nach Norden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1521060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1521060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きたうけ
