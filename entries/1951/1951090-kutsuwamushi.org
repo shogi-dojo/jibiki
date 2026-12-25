@@ -1,0 +1,181 @@
+#+TITLE: 轡虫
+#+JMDICT_ID: 1951090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クツワムシ
+#+ROMAJI: kutsuwamushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1951090-001
+:PROPERTIES:
+:TEXT: 轡虫
+:END:
+** Written form wf-1951090-002
+:PROPERTIES:
+:TEXT: くつわ虫
+:END:
+*** Information
+- sK
+** Reading rd-1951090-001
+:PROPERTIES:
+:TEXT: クツワムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1951090-002
+:PROPERTIES:
+:TEXT: くつわむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1951090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d7e7857b8f8fd561185c3944c4bac160fb8e5a4958b8bec60bdd889f5a596b17
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Mecopoda nipponensis (species of katydid)
+** Ukrainian glosses
+*** uk-s-1951090-001-001
+:PROPERTIES:
+:END:
+- text :: коник-куцувамуші (Mecopoda nipponensis)
+** Learner notes
+*** note-s-1951090-001-001
+:PROPERTIES:
+:END:
+- UK :: Великий зелений чи бурий коник, що восени гучно тріщить; назва від брязкоту кінських вудил (轡).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1951090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜になるとクツワムシがガチャガチャと鳴く。
+- READING :: よるになるとくつわむしががちゃがちゃとなく。
+- UK :: Уночі коники-куцувамуші гучно тріщать.
+- FOCUS :: クツワムシ
+
+* Sense s-1951090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4f3c122c2009a595d6b281ca17091cb5a75a2cd4210c671d9776b643903d60dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951090-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} Japanse sabelsprinkhaan
+*** en-s-1951090-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mecopoda nipponensis
+** Ukrainian glosses
+
+* Sense s-1951090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 38b6b55e68aee6d575697effc012f68c363a214f2b59c2d21d23490444841ae6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951090-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lärmgrille
+*** en-s-1951090-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mecopoda nipponensis
+** Ukrainian glosses
+
+* Sense s-1951090-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 823a820a42d0abac5832c326b3c389d7db33eb0cb4708200ded1b1cd22b82e04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951090-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: кузнечик японский продолговатый, Mecopoda elongata (L.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1951090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1951090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クツワムシ
+** Accent accent-rd-1951090-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1951090-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くつわむし

@@ -1,0 +1,99 @@
+#+TITLE: 連勝複式
+#+JMDICT_ID: 1948820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れんしょうふくしき
+#+ROMAJI: renshoufukushiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1948820-001
+:PROPERTIES:
+:TEXT: 連勝複式
+:END:
+** Reading rd-1948820-001
+:PROPERTIES:
+:TEXT: れんしょうふくしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1948820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f5b52fed24c05e0d86c63b580146924f804d55ab09052321b22224358ac566d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- quinella (bet)
+- dual forecast
+- reverse forecast
+** Ukrainian glosses
+*** uk-s-1948820-001-001
+:PROPERTIES:
+:END:
+- text :: ставка на двох перших без порядку; квінела
+** Learner notes
+*** note-s-1948820-001-001
+:PROPERTIES:
+:END:
+- UK :: На перегонах треба вгадати двох призерів у будь-якому порядку; з точним порядком — 連勝単式. Скорочено 連複.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1948820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 競馬で連勝複式の馬券を買った。
+- READING :: けいばでれんしょうふくしきのばけんをかった。
+- UK :: На кінних перегонах я купив квиток зі ставкою на двох перших без порядку.
+- FOCUS :: 連勝複式
+
+* Sense s-1948820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1ba2421deb0e77e1b21e023f7b1e8da682bb8059bd145ca5a2a98cf3f57a0a32
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1948820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wettsystem, bei dem man die beiden Ersten tippen muss, jedoch nicht unbedingt in der richtigen Reihenfolge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1948820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1948820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: れんしょうふくしき

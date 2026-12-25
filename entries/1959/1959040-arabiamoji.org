@@ -1,0 +1,150 @@
+#+TITLE: アラビア文字
+#+JMDICT_ID: 1959040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アラビアもじ
+#+ROMAJI: arabiamoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1959040-001
+:PROPERTIES:
+:TEXT: アラビア文字
+:END:
+** Reading rd-1959040-001
+:PROPERTIES:
+:TEXT: アラビアもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1959040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fdcf0e8c44ef2ff8813fa3056f87602481197c07cb41e6b23dc36c0cf47f50c2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Arabic script
+- Arabic letter
+** Ukrainian glosses
+*** uk-s-1959040-001-001
+:PROPERTIES:
+:END:
+- text :: арабське письмо; арабська літера
+** Learner notes
+*** note-s-1959040-001-001
+:PROPERTIES:
+:END:
+- UK :: Ним записують також перську й урду; форма літери залежить від її місця в слові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1959040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アラビア文字は右から左へ書く。
+- READING :: あらびあもじはみぎからひだりへかく。
+- UK :: Арабським письмом пишуть справа наліво.
+- FOCUS :: アラビア文字
+
+* Sense s-1959040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 87f559d343aa2e251a8c90b64f42f6a293a6390a0faf13ab1155c656dc1b5be9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959040-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arabisch schrift
+*** en-s-1959040-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arabische tekens
+** Ukrainian glosses
+
+* Sense s-1959040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5acbdd7d6406cca4e7f9c178b26a0b0a7efbdab392075360829a950d786192a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959040-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arabische Schrift
+*** en-s-1959040-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arabisches Schriftzeichen
+** Ukrainian glosses
+
+* Sense s-1959040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3c96f9591c52adc0e821949e36c2aeec01ac7a72a9365d2f86deb5193100b0bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959040-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: caracteres arábigos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1959040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1959040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アラビアもじ

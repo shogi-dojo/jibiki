@@ -1,0 +1,188 @@
+#+TITLE: 公魚
+#+JMDICT_ID: 1951420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワカサギ
+#+ROMAJI: wakasagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1951420-001
+:PROPERTIES:
+:TEXT: 公魚
+:END:
+** Written form wf-1951420-002
+:PROPERTIES:
+:TEXT: 若鷺
+:END:
+*** Information
+- rK
+** Written form wf-1951420-003
+:PROPERTIES:
+:TEXT: 鰙
+:END:
+*** Information
+- rK
+** Reading rd-1951420-001
+:PROPERTIES:
+:TEXT: ワカサギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1951420-002
+:PROPERTIES:
+:TEXT: わかさぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1951420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19c9a19bfe5f12cc5a892ed10a2800445ead592085335e27dda38801a1873d30
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese pond smelt (Hypomesus nipponensis)
+- wakasagi
+** Ukrainian glosses
+*** uk-s-1951420-001-001
+:PROPERTIES:
+:END:
+- text :: корюшка японська; вакасаґі
+** Learner notes
+*** note-s-1951420-001-001
+:PROPERTIES:
+:END:
+- UK :: Дрібна озерна рибка; взимку її ловлять з-під криги (ワカサギ釣り) і смажать у клярі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1951420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬は凍った湖でワカサギ釣りを楽しむ。
+- READING :: ふゆはこおったみずうみでわかさぎつりをたのしむ。
+- UK :: Узимку ми із задоволенням ловимо корюшку на замерзлому озері.
+- FOCUS :: ワカサギ
+
+* Sense s-1951420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2650a7648811c2d0a618529a5a5320d9db75bdcd7a9111415162982f1454e32e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stint
+** Ukrainian glosses
+
+* Sense s-1951420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0a1cedf69a4516f5ff1298fb80d9571df3e4d52833bdd582c34ad3bc9993572a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951420-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ихт.) камчатская (малоротая) корюшка, огуречник, Hypomesus obidus (Pallas.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1951420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1951420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ワカサギ
+** Accent accent-rd-1951420-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1951420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ワカサギ
+** Accent accent-rd-1951420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1951420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: わかさぎ
+** Accent accent-rd-1951420-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1951420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: わかさぎ

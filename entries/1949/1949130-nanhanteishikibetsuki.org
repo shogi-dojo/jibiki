@@ -1,0 +1,61 @@
+#+TITLE: 軟判定識別器
+#+JMDICT_ID: 1949130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なんはんていしきべつき
+#+ROMAJI: nanhanteishikibetsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1949130-001
+:PROPERTIES:
+:TEXT: 軟判定識別器
+:END:
+** Reading rd-1949130-001
+:PROPERTIES:
+:TEXT: なんはんていしきべつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1949130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45042150679b4f4cc34eb7f9e682033bd1c587e58b98b3565789a3443e0687e2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soft-decision discriminator
+** Ukrainian glosses
+*** uk-s-1949130-001-001
+:PROPERTIES:
+:END:
+- text :: дискримінатор із м'яким рішенням
+** Learner notes
+*** note-s-1949130-001-001
+:PROPERTIES:
+:END:
+- UK :: У цифровому зв'язку видає не лише 0 чи 1, а й міру достовірності; протилежне — 硬判定 (жорстке рішення).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1949130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受信機に軟判定識別器を組み込んだ。
+- READING :: じゅしんきになんはんていしきべつきをくみこんだ。
+- UK :: У приймач вбудували дискримінатор із м'яким рішенням.
+- FOCUS :: 軟判定識別器
+

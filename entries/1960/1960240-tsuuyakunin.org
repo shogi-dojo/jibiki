@@ -1,0 +1,133 @@
+#+TITLE: 通訳人
+#+JMDICT_ID: 1960240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つうやくにん
+#+ROMAJI: tsuuyakunin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1960240-001
+:PROPERTIES:
+:TEXT: 通訳人
+:END:
+** Reading rd-1960240-001
+:PROPERTIES:
+:TEXT: つうやくにん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1960240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95e321f1d8910f39a8323fa7fc32bbef26defac616221622d7fb246a463a55c4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- interpreter
+** Ukrainian glosses
+*** uk-s-1960240-001-001
+:PROPERTIES:
+:END:
+- text :: перекладач (офіційно призначений)
+** Learner notes
+*** note-s-1960240-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний термін: перекладач, якого залучає суд чи слідство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1960240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 法廷では通訳人が被告の言葉を訳した。
+- READING :: ほうていではつうやくにんがひこくのことばをやくした。
+- UK :: У залі суду перекладач перекладав слова підсудного.
+- FOCUS :: 通訳人
+
+* Sense s-1960240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a951063dcf041e033ada9db05ff5f09f65e7c110a406a2effd3a0d53c86aeee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1960240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dolmetscher
+** Ukrainian glosses
+
+* Sense s-1960240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a2cb730a3d08a3e48368f16475d0f1fec66cd56494d0936e5ff44e2ac0473121
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1960240-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: переводчик (устный)
+** Ukrainian glosses
+
+* Sense s-1960240-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6763ae0b7ecb4eb0449578f131b2695252588157d68bb549495187580a5fe44f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1960240-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tolk
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1960240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1960240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: つうやくにん

@@ -1,0 +1,88 @@
+#+TITLE: ウィスカー
+#+JMDICT_ID: 1957490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウィスカー
+#+ROMAJI: wisukaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1957490-001
+:PROPERTIES:
+:TEXT: ウィスカー
+:NO_KANJI: false
+:END:
+** Reading rd-1957490-002
+:PROPERTIES:
+:TEXT: ウイスカー
+:NO_KANJI: false
+:END:
+** Reading rd-1957490-003
+:PROPERTIES:
+:TEXT: ホイスカ
+:NO_KANJI: false
+:END:
+** Reading rd-1957490-004
+:PROPERTIES:
+:TEXT: ホイスカー
+:NO_KANJI: false
+:END:
+
+* Sense s-1957490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06d5adb9b3f5ce877e55d401536304a075015d6714e0a556c512e1804bbf10bd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (crystal) whisker
+** Ukrainian glosses
+*** uk-s-1957490-001-001
+:PROPERTIES:
+:END:
+- text :: віскер; ниткоподібний кристал
+** Learner notes
+*** note-s-1957490-001-001
+:PROPERTIES:
+:END:
+- UK :: Тонкий монокристал-«вусик»: у матеріалознавстві ним армують композити, а в електроніці він може спричинити замикання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1957490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウィスカーを加えると材料の強度が上がる。
+- READING :: うぃすかーをくわえるとざいりょうのきょうどがあがる。
+- UK :: Додавання віскерів підвищує міцність матеріалу.
+- FOCUS :: ウィスカー
+
+* Pronunciation
+** Accent accent-rd-1957490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1957490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ウイスカー

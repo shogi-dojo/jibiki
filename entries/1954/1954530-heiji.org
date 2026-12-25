@@ -1,0 +1,105 @@
+#+TITLE: 瓶子
+#+JMDICT_ID: 1954530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいじ
+#+ROMAJI: heiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1954530-001
+:PROPERTIES:
+:TEXT: 瓶子
+:END:
+** Reading rd-1954530-001
+:PROPERTIES:
+:TEXT: へいじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1954530-002
+:PROPERTIES:
+:TEXT: へいし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1954530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e8a16d42d4870b97dfbd5cc35ae502f2147f9adcd825b93df2b5b86be9a070b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- earthenware pot (used as a decanter)
+- jar
+- jug
+** Ukrainian glosses
+*** uk-s-1954530-001-001
+:PROPERTIES:
+:END:
+- text :: глечик (для саке); керамічна посудина
+** Learner notes
+*** note-s-1954530-001-001
+:PROPERTIES:
+:END:
+- UK :: Високий вузькогорлий посуд, у якому подають саке, тепер переважно як підношення в синтоїстських святилищах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1954530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 神棚の瓶子にお神酒を入れる。
+- READING :: かみだなのへいじにおみきをいれる。
+- UK :: Я наливаю обрядове саке в глечики на домашньому вівтарі.
+- FOCUS :: 瓶子
+
+* Pronunciation
+** Accent accent-rd-1954530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1954530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: へいじ
+** Accent accent-rd-1954530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1954530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: へいし

@@ -1,0 +1,189 @@
+#+TITLE: 半券
+#+JMDICT_ID: 1954420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんけん
+#+ROMAJI: hanken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1954420-001
+:PROPERTIES:
+:TEXT: 半券
+:END:
+** Reading rd-1954420-001
+:PROPERTIES:
+:TEXT: はんけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1954420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec02e20e8c756974f5c6dc224e11cde8c410939a95fe9faf42254144ee1d66ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stub (of a ticket)
+** Ukrainian glosses
+*** uk-s-1954420-001-001
+:PROPERTIES:
+:END:
+- text :: корінець квитка; відривний талон
+** Learner notes
+*** note-s-1954420-001-001
+:PROPERTIES:
+:END:
+- UK :: Частина квитка, що лишається глядачеві після контролю; її зберігають на згадку або для знижок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1954420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 映画の半券を見せると割引になる。
+- READING :: えいがのはんけんをみせるとわりびきになる。
+- UK :: Якщо показати корінець квитка в кіно, дадуть знижку.
+- FOCUS :: 半券
+
+* Sense s-1954420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b1d948c2f3215cc63275713245754f965c0e8feeadb4c353ee4b26075bba12c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954420-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: controlestrookje
+*** en-s-1954420-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reçustrookje
+*** en-s-1954420-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: souche
+*** en-s-1954420-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stok
+** Ukrainian glosses
+
+* Sense s-1954420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6d16d8002e5c51bedf95b79f3cb6bdb3150887b3cabf680dfc1b8008a97d3f5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954420-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abriss (einer Fahrkarte)
+** Ukrainian glosses
+
+* Sense s-1954420-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3d2958a76f749bd086a6dd202660357a6b058619e0b205364a90c8a0dacb944c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954420-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ceruzavég
+*** en-s-1954420-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csikk
+*** en-s-1954420-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ellenőrző szelvény
+*** en-s-1954420-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tompa vége vminek
+*** en-s-1954420-004-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tuskó
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1954420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1954420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: はんけん

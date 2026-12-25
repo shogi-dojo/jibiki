@@ -1,0 +1,156 @@
+#+TITLE: 土鳩
+#+JMDICT_ID: 1956740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ドバト
+#+ROMAJI: dobato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1956740-001
+:PROPERTIES:
+:TEXT: 土鳩
+:END:
+** Written form wf-1956740-002
+:PROPERTIES:
+:TEXT: 鴿
+:END:
+*** Information
+- rK
+** Reading rd-1956740-001
+:PROPERTIES:
+:TEXT: ドバト
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1956740-002
+:PROPERTIES:
+:TEXT: どばと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1956740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e44df28e45dda9bdefa9ae964c6b7eb301dd73f21fb2cec2447ef976cbb6a0c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- domestic pigeon
+- feral pigeon
+** Ukrainian glosses
+*** uk-s-1956740-001-001
+:PROPERTIES:
+:END:
+- text :: сизий голуб; міський голуб
+** Learner notes
+*** note-s-1956740-001-001
+:PROPERTIES:
+:END:
+- UK :: Здичавілий нащадок свійського голуба, що живе в містах і біля храмів; на відміну від дикої キジバト.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1956740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公園でドバトに餌をやらないでください。
+- READING :: こうえんでどばとにえさをやらないでください。
+- UK :: Не годуйте, будь ласка, голубів у парку.
+- FOCUS :: ドバト
+
+* Sense s-1956740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6120f2826d094901509cb9fc6c174825dac5ecc2308adbf3a160ea772cfede00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1956740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haustaube
+*** en-s-1956740-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Columba livia var. domestica
+** Ukrainian glosses
+
+* Sense s-1956740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 38882105ba44cfda6313d5ac210bab787b77866e5bddfe8878cc2f9c1a98a453
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1956740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: домашний голубь
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1956740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1956740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ドバト
+** Accent accent-rd-1956740-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1956740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: どばと

@@ -1,0 +1,116 @@
+#+TITLE: 綴じ代
+#+JMDICT_ID: 1953910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とじしろ
+#+ROMAJI: tojishiro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1953910-001
+:PROPERTIES:
+:TEXT: 綴じ代
+:END:
+** Reading rd-1953910-001
+:PROPERTIES:
+:TEXT: とじしろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1953910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0ed1143d9caffc2b38efaf6bdac01ad8e47d5c98a6b8918400fb0b5ac2aa080a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- binding margin
+- gutter
+- seam allowance
+** Ukrainian glosses
+*** uk-s-1953910-001-001
+:PROPERTIES:
+:END:
+- text :: поле для підшивки; корінцеве поле; припуск на шов
+** Learner notes
+*** note-s-1953910-001-001
+:PROPERTIES:
+:END:
+- UK :: У документах і поліграфії — поле біля корінця; у шитті — припуск тканини на шов.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1953910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 書類の左側に綴じ代を二センチ取ってください。
+- READING :: しょるいのひだりがわにとじしろをにせんちとってください。
+- UK :: Залиште, будь ласка, з лівого боку документа два сантиметри для підшивки.
+- FOCUS :: 綴じ代
+
+* Sense s-1953910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: edee8c1be2a896ceb17387942177b79240b8bad8e43b5686e20c7d24a9fba955
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Binderand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1953910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1953910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とじしろ
+** Accent accent-rd-1953910-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1953910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とじしろ

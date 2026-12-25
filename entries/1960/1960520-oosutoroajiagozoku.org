@@ -1,0 +1,133 @@
+#+TITLE: オーストロアジア語族
+#+JMDICT_ID: 1960520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オーストロアジアごぞく
+#+ROMAJI: oosutoroajiagozoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1960520-001
+:PROPERTIES:
+:TEXT: オーストロアジア語族
+:END:
+** Written form wf-1960520-002
+:PROPERTIES:
+:TEXT: アウストロアジア語族
+:END:
+** Reading rd-1960520-001
+:PROPERTIES:
+:TEXT: オーストロアジアごぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- オーストロアジア語族
+** Reading rd-1960520-002
+:PROPERTIES:
+:TEXT: アウストロアジアごぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- アウストロアジア語族
+
+* Sense s-1960520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28984f0fca9ea08f3fc5565c920bf3587469dfc555bfb0ee2ce66a172eb3158a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Austro-Asiatic languages
+** Ukrainian glosses
+*** uk-s-1960520-001-001
+:PROPERTIES:
+:END:
+- text :: австроазійська мовна сім'я; австроазійські мови
+** Learner notes
+*** note-s-1960520-001-001
+:PROPERTIES:
+:END:
+- UK :: Сюди належать, зокрема, в'єтнамська й кхмерська мови.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1960520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ベトナム語はオーストロアジア語族に属する。
+- READING :: べとなむごはおーすとろあじあごぞくにぞくする。
+- UK :: В'єтнамська мова належить до австроазійської мовної сім'ї.
+- FOCUS :: オーストロアジア語族
+
+* Sense s-1960520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df6ebd78774807dc0d25e4ce946c768ad959d2691350bc85d8c2bf57a27ff86e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1960520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: austroasiatische Sprachfamilie
+*** en-s-1960520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: austroasiatische Sprachen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1960520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1960520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: オーストロアジアごぞく
+** Accent accent-rd-1960520-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1960520-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アウストロアジアごぞく

@@ -1,0 +1,134 @@
+#+TITLE: 区割り
+#+JMDICT_ID: 1951070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くわり
+#+ROMAJI: kuwari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1951070-001
+:PROPERTIES:
+:TEXT: 区割り
+:END:
+** Reading rd-1951070-001
+:PROPERTIES:
+:TEXT: くわり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1951070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e601c4cde0a869f665a309e5393baf61524063d95763df33d8730db201ff5a2a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- demarcation
+- marking of boundaries
+** Ukrainian glosses
+*** uk-s-1951070-001-001
+:PROPERTIES:
+:END:
+- text :: розмежування; поділ на ділянки; нарізка округів
+** Learner notes
+*** note-s-1951070-001-001
+:PROPERTIES:
+:END:
+- UK :: Типово 選挙区の区割り — межі виборчих округів; також про поділ землі під забудову.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1951070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 選挙区の区割りが見直された。
+- READING :: せんきょくのくわりがみなおされた。
+- UK :: Межі виборчих округів переглянули.
+- FOCUS :: 区割り
+
+* Sense s-1951070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6541783a1c55fdf2be3c1ce4b4697ab713d82a738981a7954d4785270079fa2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einteilen
+*** en-s-1951070-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einteilung
+** Ukrainian glosses
+
+* Sense s-1951070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 77ec39e58bd2da68102078299864ffb0e5059a96122601695239a1b99ea6e8bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951070-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elhatárolás
+*** en-s-1951070-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: határmegállapítás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1951070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1951070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くわり

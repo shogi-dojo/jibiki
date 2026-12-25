@@ -1,0 +1,97 @@
+#+TITLE: 句碑
+#+JMDICT_ID: 1951060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くひ
+#+ROMAJI: kuhi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1951060-001
+:PROPERTIES:
+:TEXT: 句碑
+:END:
+** Reading rd-1951060-001
+:PROPERTIES:
+:TEXT: くひ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1951060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b37341d2859d1fea05c2efd39f940e266867ed4b61079d75ea49d9dfb88a0cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- slab with a haiku cut on it
+** Ukrainian glosses
+*** uk-s-1951060-001-001
+:PROPERTIES:
+:END:
+- text :: камінь із висіченим хайку; пам'ятна стела з хайку
+** Learner notes
+*** note-s-1951060-001-001
+:PROPERTIES:
+:END:
+- UK :: Ставлять у місцях, пов'язаних із поетом; пор. 歌碑 — стела з танка, 詩碑 — з віршем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1951060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公園に有名な俳人の句碑がある。
+- READING :: こうえんにゆうめいなはいじんのくひがある。
+- UK :: У парку стоїть камінь із хайку відомого поета.
+- FOCUS :: 句碑
+
+* Sense s-1951060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 076f9d0f1f1ddc80e8e5f06ec585a7dbad8fefb2e61f8efa7847ddcb2db8d77b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedenkstein mit einem Haiku
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1951060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1951060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くひ

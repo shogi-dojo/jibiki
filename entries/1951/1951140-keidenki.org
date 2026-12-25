@@ -1,0 +1,123 @@
+#+TITLE: 軽電機
+#+JMDICT_ID: 1951140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいでんき
+#+ROMAJI: keidenki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1951140-001
+:PROPERTIES:
+:TEXT: 軽電機
+:END:
+** Reading rd-1951140-001
+:PROPERTIES:
+:TEXT: けいでんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1951140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 170cf850c4f7f01edaaf9df474496b47cb0bdaa6207e06805d1935ed104c7838
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (electrical) appliance
+** Ukrainian glosses
+*** uk-s-1951140-001-001
+:PROPERTIES:
+:END:
+- text :: побутова електротехніка; легке електрообладнання
+** Learner notes
+*** note-s-1951140-001-001
+:PROPERTIES:
+:END:
+- UK :: Галузевий термін на противагу 重電機 — генераторам і трансформаторам; у побуті кажуть 家電.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1951140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この会社は軽電機の製造で知られている。
+- READING :: このかいしゃはけいでんきのせいぞうでしられている。
+- UK :: Ця компанія відома виробництвом побутової електротехніки.
+- FOCUS :: 軽電機
+
+* Sense s-1951140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47cd590cb3bd78f63f17a73cd029331103b5a63376512b24d15d872ed3e4336a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Niedrigvoltgerät
+** Ukrainian glosses
+
+* Sense s-1951140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0cfb341c10ac7b596472f64635cf1f74996ecb1d0c4d7bd1dc82af98c5ca04c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951140-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eszköz
+*** en-s-1951140-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: készülék
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1951140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1951140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: けいでんき

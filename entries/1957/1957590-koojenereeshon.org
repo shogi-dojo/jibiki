@@ -1,0 +1,140 @@
+#+TITLE: コージェネレーション
+#+JMDICT_ID: 1957590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コージェネレーション
+#+ROMAJI: koojenereeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1957590-001
+:PROPERTIES:
+:TEXT: コージェネレーション
+:NO_KANJI: false
+:END:
+** Reading rd-1957590-002
+:PROPERTIES:
+:TEXT: コジェネレーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1957590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ab389b8ba3414470b0088064b29198f131426e85c60366dfc75ab4790af9c38
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cogeneration
+- co-generation
+** Ukrainian glosses
+*** uk-s-1957590-001-001
+:PROPERTIES:
+:END:
+- text :: когенерація; комбіноване вироблення тепла й електроенергії
+** Learner notes
+*** note-s-1957590-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочено コージェネ; японський відповідник — 熱電併給. Часто про установки в лікарнях, готелях, на заводах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1957590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 病院にコージェネレーションシステムを導入した。
+- READING :: びょういんにこーじぇねれーしょんしすてむをどうにゅうした。
+- UK :: У лікарні встановили когенераційну систему.
+- FOCUS :: コージェネレーション
+
+* Sense s-1957590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6c4ea8577bc1aa5a029d1fee3be97c50463740290dc0ac401d3fe0c1a5069985
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1957590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kraft-Wärme-Kopplung
+** Ukrainian glosses
+
+* Sense s-1957590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d640905cb08468267e594e41bd952542be0e35e1c6ed20bbb112513f10b9d61e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1957590-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kraft-Wärme-Kopplungssystem
+*** en-s-1957590-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kraft-Wärme-Kopplung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1957590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1957590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: コージェネレーション
+** Accent accent-rd-1957590-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1957590-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: コジェネレーション

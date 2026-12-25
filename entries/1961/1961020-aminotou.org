@@ -1,0 +1,97 @@
+#+TITLE: アミノ糖
+#+JMDICT_ID: 1961020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アミノとう
+#+ROMAJI: aminotou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961020-001
+:PROPERTIES:
+:TEXT: アミノ糖
+:END:
+** Reading rd-1961020-001
+:PROPERTIES:
+:TEXT: アミノとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5879ad053ae943d5a557773c9ae65e5c2b92059ca3c159eb0c71a261dd55b5db
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- amino-sugar
+** Ukrainian glosses
+*** uk-s-1961020-001-001
+:PROPERTIES:
+:END:
+- text :: аміноцукор
+** Learner notes
+*** note-s-1961020-001-001
+:PROPERTIES:
+:END:
+- UK :: Моносахарид, де гідроксил замінено аміногрупою; напр. глюкозамін, складник хітину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: グルコサミンはアミノ糖の一種だ。
+- READING :: ぐるこさみんはあみのとうのいっしゅだ。
+- UK :: Глюкозамін — різновид аміноцукрів.
+- FOCUS :: アミノ糖
+
+* Sense s-1961020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4c26e0f7cbded1c536ad5f94c275e4ecfb28671601a7eca186604069795a611b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aminozucker
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アミノとう

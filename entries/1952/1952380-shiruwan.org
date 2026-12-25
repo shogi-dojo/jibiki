@@ -1,0 +1,138 @@
+#+TITLE: 汁椀
+#+JMDICT_ID: 1952380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しるわん
+#+ROMAJI: shiruwan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1952380-001
+:PROPERTIES:
+:TEXT: 汁椀
+:END:
+** Written form wf-1952380-002
+:PROPERTIES:
+:TEXT: 汁わん
+:END:
+*** Information
+- sK
+** Reading rd-1952380-001
+:PROPERTIES:
+:TEXT: しるわん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1952380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9675ff57fa1fe82ef9932cb87f4050878194b17cd4f51e0bf675775fe543783
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soup bowl
+** Ukrainian glosses
+*** uk-s-1952380-001-001
+:PROPERTIES:
+:END:
+- text :: чашка для супу; піала для місо
+** Learner notes
+*** note-s-1952380-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай лакована дерев'яна чашка з кришкою; у традиційній сервіровці стоїть праворуч від чашки з рисом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1952380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 味噌汁を汁椀によそう。
+- READING :: みそしるをしるわんによそう。
+- UK :: Я наливаю суп місо в чашку.
+- FOCUS :: 汁椀
+
+* Sense s-1952380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 90ea0fa080efdd7e7d8ad4f9866b371f4d9c63106dab85c7ebace6e0cd99834b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1952380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Suppenschüssel
+** Ukrainian glosses
+
+* Sense s-1952380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f05f3c889336e717f6e6f29b39a1d241586151b2e8993b166b06e9718cd0b975
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1952380-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: levesestányér
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1952380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1952380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しるわん
+** Accent accent-rd-1952380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1952380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しるわん

@@ -1,0 +1,114 @@
+#+TITLE: 単母音
+#+JMDICT_ID: 1953670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんぼいん
+#+ROMAJI: tanboin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1953670-001
+:PROPERTIES:
+:TEXT: 単母音
+:END:
+** Reading rd-1953670-001
+:PROPERTIES:
+:TEXT: たんぼいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1953670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b6bb89a757d886925cde384f121567432afd1caa9a48c024bde810cd3e21548
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- monophthong
+- simple vowel
+** Ukrainian glosses
+*** uk-s-1953670-001-001
+:PROPERTIES:
+:END:
+- text :: монофтонг; простий голосний
+** Learner notes
+*** note-s-1953670-001-001
+:PROPERTIES:
+:END:
+- UK :: Фонетичний термін, протилежне 二重母音 «дифтонг»: звучання голосного не змінюється протягом вимови.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1953670-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本語には五つの単母音がある。
+- READING :: にほんごにはいつつのたんぼいんがある。
+- UK :: У японській мові п'ять монофтонгів.
+- FOCUS :: 単母音
+
+* Sense s-1953670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: abfbc77a4dbe76b9cc11874486d33615566dbb13938e6ac90f408e4fe108e170
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1953670-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einfacher Vokal
+*** en-s-1953670-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Monophthong
+*** en-s-1953670-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einzelvokal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1953670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1953670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: たんぼいん

@@ -1,0 +1,131 @@
+#+TITLE: 黄鶲
+#+JMDICT_ID: 1955880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きびたき
+#+ROMAJI: kibitaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1955880-001
+:PROPERTIES:
+:TEXT: 黄鶲
+:END:
+** Reading rd-1955880-001
+:PROPERTIES:
+:TEXT: きびたき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1955880-002
+:PROPERTIES:
+:TEXT: キビタキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1955880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af6cb24343c2499e92d92d2ea63f0d1dbc3b7f442de36385a63d7154446df486
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- narcissus flycatcher (Ficedula narcissina)
+** Ukrainian glosses
+*** uk-s-1955880-001-001
+:PROPERTIES:
+:END:
+- text :: мухоловка нарцисова (Ficedula narcissina)
+** Learner notes
+*** note-s-1955880-001-001
+:PROPERTIES:
+:END:
+- UK :: Перелітна співоча пташка лісів; самець чорний із яскраво-жовтими горлом і бровою, прилітає навесні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1955880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 森でキビタキのさえずりが聞こえた。
+- READING :: もりできびたきのさえずりがきこえた。
+- UK :: У лісі почувся спів нарцисової мухоловки.
+- FOCUS :: キビタキ
+
+* Sense s-1955880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 80b61784866507f0a512d5d138d2084328f2c811294f7c1ab5ccc4112a5d59bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1955880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schnäpper
+*** en-s-1955880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ficedula narcissina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1955880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1955880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: きびたき
+** Accent accent-rd-1955880-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1955880-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: キビタキ

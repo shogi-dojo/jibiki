@@ -1,0 +1,101 @@
+#+TITLE: クアハウス
+#+JMDICT_ID: 1957550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クアハウス
+#+ROMAJI: kuahausu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1957550-001
+:PROPERTIES:
+:TEXT: クアハウス
+:NO_KANJI: false
+:END:
+
+* Sense s-1957550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 618eba6cbb1af2261f90525baf1cd7eb53dc850090b3f4be58ca6efc369d7f75
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1957550-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Kurhaus
+** English glosses
+- spa hotel
+- hot spring resort
+- multi-purpose health facility
+** Ukrainian glosses
+*** uk-s-1957550-001-001
+:PROPERTIES:
+:END:
+- text :: оздоровчий комплекс із термальними водами; спа-готель
+** Learner notes
+*** note-s-1957550-001-001
+:PROPERTIES:
+:END:
+- UK :: Від нім. Kurhaus; у Японії так називають заклад із термальними басейнами, саунами й тренажерами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1957550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 週末は近くのクアハウスでのんびりした。
+- READING :: しゅうまつはちかくのくあはうすでのんびりした。
+- UK :: На вихідних ми відпочивали в оздоровчому комплексі неподалік.
+- FOCUS :: クアハウス
+
+* Sense s-1957550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 13f5089c1f7e2d7f625f2ab690e6c99f9f274479cf7a1f2e7bec40d4e604cbdc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1957550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kurhaus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1957550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1957550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クアハウス

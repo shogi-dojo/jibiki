@@ -1,0 +1,145 @@
+#+TITLE: 土止め
+#+JMDICT_ID: 1954020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どどめ
+#+ROMAJI: dodome
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1954020-001
+:PROPERTIES:
+:TEXT: 土止め
+:END:
+** Written form wf-1954020-002
+:PROPERTIES:
+:TEXT: 土留め
+:END:
+** Reading rd-1954020-001
+:PROPERTIES:
+:TEXT: どどめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1954020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 648f66de24dd9e7d95715a1ed3f163b4aa1ad6e0df5e2bc8c73ecb46ac423476
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- retaining wall
+- sheathing
+** Ukrainian glosses
+*** uk-s-1954020-001-001
+:PROPERTIES:
+:END:
+- text :: підпірна стінка; кріплення ґрунту
+** Learner notes
+*** note-s-1954020-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівельне: конструкції, що не дають ґрунту осипатися в котлован чи зі схилу; інший запис — 土留め.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1954020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工事現場で土止めの板を設置した。
+- READING :: こうじげんばでどどめのいたをせっちした。
+- UK :: На будмайданчику встановили дошки для кріплення ґрунту.
+- FOCUS :: 土止め
+
+* Sense s-1954020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8342b5c51affc2a30530d0ecc5efe1eaf1d6cf30156c14f6bc373f09fc130020
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Böschungsbefestigung
+*** en-s-1954020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Böschungsmauer
+** Ukrainian glosses
+
+* Sense s-1954020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7721a44159aad360df2c4540fe38709000172b30a622e4ba8b55ff5275d71045
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954020-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stödjemur
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1954020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1954020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: どどめ
+** Accent accent-rd-1954020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1954020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: どどめ

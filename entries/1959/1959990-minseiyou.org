@@ -1,0 +1,133 @@
+#+TITLE: 民生用
+#+JMDICT_ID: 1959990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みんせいよう
+#+ROMAJI: minseiyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1959990-001
+:PROPERTIES:
+:TEXT: 民生用
+:END:
+** Reading rd-1959990-001
+:PROPERTIES:
+:TEXT: みんせいよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1959990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ec7822d04e4a0f5cdce61d8d80047d5811e64ccb8273a1543aea94823fd23f9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+** English glosses
+- consumer (use)
+** Ukrainian glosses
+*** uk-s-1959990-001-001
+:PROPERTIES:
+:END:
+- text :: побутовий; цивільного (споживчого) призначення
+** Learner notes
+*** note-s-1959990-001-001
+:PROPERTIES:
+:END:
+- UK :: Протиставляють 軍事用 (військовий) і 業務用 (професійний).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1959990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この技術はもともと軍事用だったが、今は民生用にも使われている。
+- READING :: このぎじゅつはもともとぐんじようだったが、いまはみんせいようにもつかわれている。
+- UK :: Ця технологія спочатку була військовою, а тепер застосовується і в цивільній сфері.
+- FOCUS :: 民生用
+
+* Sense s-1959990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 11a4a0c4d5436e002a327ce6c44f5734c248700c9b250050c4c96b7c30f3b1b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: allgemeine Verwendung
+** Ukrainian glosses
+
+* Sense s-1959990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7d44921528d29ef5a23ccfca162d695cd55b777dfeb5f118e2cedd97087f35b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959990-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fogyasztó
+** Ukrainian glosses
+
+* Sense s-1959990-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4890083e6b1800c5af4774303a87bcf880ef77e9a73c60a9d3a8178022d25e93
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959990-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (para el) consumidor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1959990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1959990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: みんせいよう

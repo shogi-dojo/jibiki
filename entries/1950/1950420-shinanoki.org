@@ -1,0 +1,195 @@
+#+TITLE: 科の木
+#+JMDICT_ID: 1950420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しなのき
+#+ROMAJI: shinanoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1950420-001
+:PROPERTIES:
+:TEXT: 科の木
+:END:
+** Written form wf-1950420-002
+:PROPERTIES:
+:TEXT: しなの木
+:END:
+** Written form wf-1950420-003
+:PROPERTIES:
+:TEXT: 級の木
+:END:
+** Written form wf-1950420-004
+:PROPERTIES:
+:TEXT: 榀の木
+:END:
+** Reading rd-1950420-001
+:PROPERTIES:
+:TEXT: しなのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1950420-002
+:PROPERTIES:
+:TEXT: シナノキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1950420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: da0fc61b1d51e63fb1ef66ce1244ded0f2cba5265019648f91c1e00db5ab2b8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese linden (Tilia japonica)
+** Ukrainian glosses
+*** uk-s-1950420-001-001
+:PROPERTIES:
+:END:
+- text :: липа японська
+** Learner notes
+*** note-s-1950420-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою; з волокна кори колись робили мотузки й тканину, а з квітів збирають мед.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1950420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シナノキの花からおいしい蜂蜜が採れる。
+- READING :: しなのきのはなからおいしいはちみつがとれる。
+- UK :: З квітів японської липи збирають смачний мед.
+- FOCUS :: シナノキ
+
+* Sense s-1950420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7fd312bf9911139b2322e75d56463888dfabc53a06321f5bc2997f0e7034c3b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1950420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanlinde
+*** en-s-1950420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tilia japonica
+** Ukrainian glosses
+
+* Sense s-1950420-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d46790f0f12a56de859a47044b125a1efab32dec0139fc4afea66a998047e2a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1950420-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tilo japonés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1950420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1950420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しなのき
+** Accent accent-rd-1950420-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1950420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しなのき
+** Accent accent-rd-1950420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1950420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: シナノキ
+** Accent accent-rd-1950420-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1950420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: シナノキ

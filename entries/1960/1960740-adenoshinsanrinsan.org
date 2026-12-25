@@ -1,0 +1,143 @@
+#+TITLE: アデノシン三リン酸
+#+JMDICT_ID: 1960740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アデノシンさんリンさん
+#+ROMAJI: adenoshinsanrinsan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1960740-001
+:PROPERTIES:
+:TEXT: アデノシン三リン酸
+:END:
+** Written form wf-1960740-002
+:PROPERTIES:
+:TEXT: アデノシン三燐酸
+:END:
+** Reading rd-1960740-001
+:PROPERTIES:
+:TEXT: アデノシンさんリンさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- アデノシン三リン酸
+** Reading rd-1960740-002
+:PROPERTIES:
+:TEXT: アデノシンさんりんさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- アデノシン三燐酸
+
+* Sense s-1960740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8191478f3cd2e63aa9ed0c1ec977d97d71f04ff845b21025d89c0ba87759078f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- adenosine triphosphate
+- ATP
+** Ukrainian glosses
+*** uk-s-1960740-001-001
+:PROPERTIES:
+:END:
+- text :: аденозинтрифосфат; АТФ
+** Learner notes
+*** note-s-1960740-001-001
+:PROPERTIES:
+:END:
+- UK :: Головний переносник енергії в клітинах; у текстах зазвичай скорочують до ATP.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1960740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 筋肉はアデノシン三リン酸をエネルギー源にしている。
+- READING :: きんにくはあでのしんさんりんさんをえねるぎーげんにしている。
+- UK :: М'язи використовують аденозинтрифосфат як джерело енергії.
+- FOCUS :: アデノシン三リン酸
+
+* Sense s-1960740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 15baf7dcd327560dbd92b8039ce6b7ca15d5b03703a6967ad307e2612edcf33b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1960740-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} adenosine trifosfaat
+*** en-s-1960740-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ATP
+** Ukrainian glosses
+
+* Sense s-1960740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dfeae17b7d7cd213bff8dcc3a1695b44aea79ae35c6bada50c2194922408ed23
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1960740-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Adenosin-Triphosphat
+*** en-s-1960740-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ATP
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1960740-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1960740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アデノシンさんりんさん

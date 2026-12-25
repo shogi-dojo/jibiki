@@ -1,0 +1,175 @@
+#+TITLE: ウレタン
+#+JMDICT_ID: 1959860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウレタン
+#+ROMAJI: uretan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1959860-001
+:PROPERTIES:
+:TEXT: ウレタン
+:NO_KANJI: false
+:END:
+
+* Sense s-1959860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6568180366d03bdb9a3f852e3196d8b4a9faa805ccc9ffe9e277b7287368b630
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1959860-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Urethan
+** English glosses
+- urethane foam
+** Ukrainian glosses
+*** uk-s-1959860-001-001
+:PROPERTIES:
+:END:
+- text :: пінополіуретан; поролон
+** Learner notes
+*** note-s-1959860-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовно про м'який пористий матеріал у матрацах, губках і подушках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1959860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このマットレスはウレタンでできている。
+- READING :: このまっとれすはうれたんでできている。
+- UK :: Цей матрац зроблено з пінополіуретану.
+- FOCUS :: ウレタン
+
+* Sense s-1959860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 00aa5e776d81bbd8136d674417cc2c9d7b0f5f217ade11daafc986ec845d797d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- polyurethane
+** Ukrainian glosses
+*** uk-s-1959860-002-001
+:PROPERTIES:
+:END:
+- text :: поліуретан
+** Learner notes
+*** note-s-1959860-002-001
+:PROPERTIES:
+:END:
+- UK :: Хімічна назва полімеру; повна форма — ポリウレタン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1959860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 70db69a2bf18912b33c9364e7a1bb00102b377f5d63531efa2ef1e3ff1748858
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959860-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} urethaan
+** Ukrainian glosses
+
+* Sense s-1959860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8e066be1a29f32ec8689907bfb78e3dc5bdfafad785d422f2e70869601b8a3e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959860-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Urethan (Ester einer ammoniakhaltigen Säure; als Schädlingsbekämpfungs- u. Schlafmittel verwendet)
+** Ukrainian glosses
+
+* Sense s-1959860-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 20516e1fb69dddcae03ec88ba604e7be07814b21b3028cddf7a129109d75b81d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959860-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: uretán
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1959860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1959860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ウレタン
+** Accent accent-rd-1959860-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1959860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ウレタン

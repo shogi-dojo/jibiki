@@ -1,0 +1,117 @@
+#+TITLE: アレルゲン
+#+JMDICT_ID: 1959200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アレルゲン
+#+ROMAJI: arerugen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1959200-001
+:PROPERTIES:
+:TEXT: アレルゲン
+:NO_KANJI: false
+:END:
+
+* Sense s-1959200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c688fe6c57f099ac1565a990596f3d638564212e56627d66d8f9d7dd6276b3c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1959200-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- allergen
+** Ukrainian glosses
+*** uk-s-1959200-001-001
+:PROPERTIES:
+:END:
+- text :: алерген
+** Learner notes
+*** note-s-1959200-001-001
+:PROPERTIES:
+:END:
+- UK :: Речовина, що спричиняє алергію; на упаковках у Японії обов'язково вказують основні харчові алергени.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1959200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 花粉は代表的なアレルゲンだ。
+- READING :: かふんはだいひょうてきなあれるげんだ。
+- UK :: Пилок — один із найпоширеніших алергенів.
+- FOCUS :: アレルゲン
+
+* Sense s-1959200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 398f2879045489dad7397fe3cbab3ec71b061f13380a8fbe1796734fb2e8df8d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959200-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {geneesk.} allergeen
+** Ukrainian glosses
+
+* Sense s-1959200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0de3b056d015489ba8aa58daaa04a416e74721f77ada8ce40d87683c9eb75595
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1959200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Allergen (Stoff, der eine Allergie hervorrufen kann)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1959200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1959200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アレルゲン
