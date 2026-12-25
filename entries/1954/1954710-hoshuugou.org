@@ -1,0 +1,105 @@
+#+TITLE: 補集合
+#+JMDICT_ID: 1954710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほしゅうごう
+#+ROMAJI: hoshuugou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1954710-001
+:PROPERTIES:
+:TEXT: 補集合
+:END:
+** Reading rd-1954710-001
+:PROPERTIES:
+:TEXT: ほしゅうごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1954710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4c96996ffc2924e7ac34ad894761a102472a197081a2b878d73ce4bef46a2c00
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- complementary set
+- complement
+** Ukrainian glosses
+*** uk-s-1954710-001-001
+:PROPERTIES:
+:END:
+- text :: доповнення множини; доповняльна множина
+** Learner notes
+*** note-s-1954710-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін теорії множин: усі елементи універсальної множини, що не входять до даної.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1954710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この集合の補集合を求めなさい。
+- READING :: このしゅうごうのほしゅうごうをもとめなさい。
+- UK :: Знайдіть доповнення цієї множини.
+- FOCUS :: 補集合
+
+* Sense s-1954710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 66648abf19f63136bced4664bddc19ea83e80d0f5e16b3a817624e7f9c881431
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Komplementmenge
+** Ukrainian glosses
+
+* Sense s-1954710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8abfc57320b3ab0dafd24c945da217d63ca9120428ba4c91703e7f1e96e9a46c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1954710-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: állítmánykiegészítő
+*** en-s-1954710-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: teljes mennyiség
+** Ukrainian glosses
