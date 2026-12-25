@@ -1,0 +1,98 @@
+#+TITLE: 溶血
+#+JMDICT_ID: 1914480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようけつ
+#+ROMAJI: youketsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1914480-001
+:PROPERTIES:
+:TEXT: 溶血
+:END:
+** Reading rd-1914480-001
+:PROPERTIES:
+:TEXT: ようけつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1914480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 563de3357a25d5da7e781305b3dc75579206c67a3b2a5d35154926359d01250a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- hemolysis
+** Ukrainian glosses
+*** uk-s-1914480-001-001
+:PROPERTIES:
+:END:
+- text :: гемоліз
+** Learner notes
+*** note-s-1914480-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1914480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この検査で溶血の有無を調べる。
+- READING :: このけんさでようけつのうむをしらべる。
+- UK :: Цим аналізом перевіряють, чи є гемоліз.
+- FOCUS :: 溶血
+
+* Sense s-1914480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 586dada1ee55891d179014cf52878fa07b4b86333090492f0bd71e7b073d720d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1914480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hämolyse (Auflösung der roten Blutkörperchen durch Austritt des roten Blutfarbstoffs)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1914480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1914480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ようけつ

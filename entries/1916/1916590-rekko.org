@@ -1,0 +1,97 @@
+#+TITLE: 劣弧
+#+JMDICT_ID: 1916590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れっこ
+#+ROMAJI: rekko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1916590-001
+:PROPERTIES:
+:TEXT: 劣弧
+:END:
+** Reading rd-1916590-001
+:PROPERTIES:
+:TEXT: れっこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1916590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8af0549c0c6f5fb010e9ac13fe78da50726f876ed9df975e176abcb1ef006511
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- minor arc
+** Ukrainian glosses
+*** uk-s-1916590-001-001
+:PROPERTIES:
+:END:
+- text :: менша дуга
+** Learner notes
+*** note-s-1916590-001-001
+:PROPERTIES:
+:END:
+- UK :: Геометрія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1916590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試験に劣弧の長さを求める問題が出た。
+- READING :: しけんにれっこのながさをもとめるもんだいがでた。
+- UK :: На іспиті була задача знайти довжину меншої дуги.
+- FOCUS :: 劣弧
+
+* Sense s-1916590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 409cbe9f0843a92cb86d4344ff49f20d5c65a36f5cc68b4c9b8001d6c7d7bef5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1916590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kleiner Kreisbogen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1916590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1916590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: れっこ

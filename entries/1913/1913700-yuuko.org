@@ -1,0 +1,97 @@
+#+TITLE: 優弧
+#+JMDICT_ID: 1913700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうこ
+#+ROMAJI: yuuko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1913700-001
+:PROPERTIES:
+:TEXT: 優弧
+:END:
+** Reading rd-1913700-001
+:PROPERTIES:
+:TEXT: ゆうこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1913700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e9674decf225eeb9607e66e2ac8c4842184e042478294539dd417fb6c07bb58
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- superior (major) arc
+** Ukrainian glosses
+*** uk-s-1913700-001-001
+:PROPERTIES:
+:END:
+- text :: більша дуга
+** Learner notes
+*** note-s-1913700-001-001
+:PROPERTIES:
+:END:
+- UK :: Геометрія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1913700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 円周の上で、優弧は劣弧より長い。
+- READING :: えんしゅうのうえで、ゆうこはれっこよりながい。
+- UK :: На колі більша дуга довша за меншу.
+- FOCUS :: 優弧
+
+* Sense s-1913700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b29df2b1f7a164ffb3d8bf498c9691b656413d0d0184b5a05a128d63b737ede
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1913700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: großer Kreisbogen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1913700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1913700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ゆうこ

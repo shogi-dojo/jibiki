@@ -1,0 +1,131 @@
+#+TITLE: 隣接県
+#+JMDICT_ID: 1916250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんせつけん
+#+ROMAJI: rinsetsuken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1916250-001
+:PROPERTIES:
+:TEXT: 隣接県
+:END:
+** Reading rd-1916250-001
+:PROPERTIES:
+:TEXT: りんせつけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1916250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ade97f26d3a30976c8a1df88a3ffc69b3bd5759577c17bafda768df1fffd59b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- neighboring prefecture
+- neighbouring prefecture
+** Ukrainian glosses
+*** uk-s-1916250-001-001
+:PROPERTIES:
+:END:
+- text :: сусідня префектура
+** Learner notes
+*** note-s-1916250-001-001
+:PROPERTIES:
+:END:
+- UK :: Адміністративне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1916250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 週末は隣接県の温泉に行った。
+- READING :: しゅうまつはりんせつけんのおんせんにいった。
+- UK :: На вихідних ми їздили на гарячі джерела в сусідню префектуру.
+- FOCUS :: 隣接県
+
+* Sense s-1916250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3925148ee6efdbd6f1ee89e1d7e75d6acce0c8669c6380d33bca4b0a7b9e3619
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1916250-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: buurprefectuur
+*** en-s-1916250-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nabuurprefectuur
+*** en-s-1916250-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aangrenzende prefectuur
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1916250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1916250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: りんせつけん
+** Accent accent-rd-1916250-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1916250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: りんせつけん

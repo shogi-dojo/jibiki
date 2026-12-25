@@ -1,0 +1,134 @@
+#+TITLE: 連チャン
+#+JMDICT_ID: 1916760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レンチャン
+#+ROMAJI: renchan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1916760-001
+:PROPERTIES:
+:TEXT: 連チャン
+:END:
+** Written form wf-1916760-002
+:PROPERTIES:
+:TEXT: 連荘
+:END:
+** Written form wf-1916760-003
+:PROPERTIES:
+:TEXT: 連ちゃん
+:END:
+*** Information
+- sK
+** Reading rd-1916760-001
+:PROPERTIES:
+:TEXT: レンチャン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1916760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd8ca6152b6d7740e419450b6595667868121ee851b52fbfc67874620c83fd01
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Miscellaneous and register
+- col
+*** Language sources
+**** Language source ls-s-1916760-001-001
+:PROPERTIES:
+:LANG: chi
+:TYPE: full
+:WASEI: false
+:END:
+- text :: liánzhuāng
+** English glosses
+- repeated events (e.g. meetings, drinking sessions)
+- series of events
+- streak
+- straight
+** Ukrainian glosses
+*** uk-s-1916760-001-001
+:PROPERTIES:
+:END:
+- text :: кілька разів поспіль; серія
+** Learner notes
+*** note-s-1916760-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне: зустрічі, гулянки тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1916760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d743788f49547b7673cc5ec463bd3cfd315fc9233fb9d255b5f86b1919409265
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+*** Fields
+- mahj
+*** Sense information
+- orig. meaning
+** English glosses
+- dealer continuing as dealer and east after winning
+- dealer keep
+** Ukrainian glosses
+*** uk-s-1916760-002-001
+:PROPERTIES:
+:END:
+- text :: рентян: банкір лишається банкіром після виграшу
+** Learner notes
+*** note-s-1916760-002-001
+:PROPERTIES:
+:END:
+- UK :: Маджонг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1916760-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今週は飲み会が三日連チャンで、ちょっと疲れた。
+- READING :: こんしゅうはのみかいがみっかれんちゃんで、ちょっとつかれた。
+- UK :: Цього тижня застілля були три дні поспіль, я трохи втомився.
+- FOCUS :: 連チャン
+
+* Pronunciation
+** Accent accent-rd-1916760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1916760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: レンチャン

@@ -1,0 +1,105 @@
+#+TITLE: 本年度
+#+JMDICT_ID: 1908730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんねんど
+#+ROMAJI: honnendo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1908730-001
+:PROPERTIES:
+:TEXT: 本年度
+:END:
+** Reading rd-1908730-001
+:PROPERTIES:
+:TEXT: ほんねんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1908730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6a1b111d43a2a48be4cff18c1a8f1f3dc4230264aa198f1cdb0fbdf68bc596b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- current year (fiscal, academic, etc.)
+** Ukrainian glosses
+*** uk-s-1908730-001-001
+:PROPERTIES:
+:END:
+- text :: поточний рік (фінансовий, навчальний)
+** Learner notes
+*** note-s-1908730-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1908730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本年度の予算はすでに決まっている。
+- READING :: ほんねんどのよさんはすでにきまっている。
+- UK :: Бюджет на поточний рік уже затверджено.
+- FOCUS :: 本年度
+
+* Sense s-1908730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2de8159c552b8a928be77988170b3add982613232c2569037a1f1ee8edc0cc14
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1908730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dieses Finanzjahr
+*** en-s-1908730-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: das laufende Geschäftsjahr
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1908730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1908730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ほんねんど

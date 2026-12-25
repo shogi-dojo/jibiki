@@ -1,0 +1,122 @@
+#+TITLE: 御霊代
+#+JMDICT_ID: 1910350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みたましろ
+#+ROMAJI: mitamashiro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1910350-001
+:PROPERTIES:
+:TEXT: 御霊代
+:END:
+** Reading rd-1910350-001
+:PROPERTIES:
+:TEXT: みたましろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1910350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 13cc3f0aeeea3cfd43d5b707faf187ac1e4f7a0d419e0a672f805574143fb953
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- something worshiped as a symbol for the spirit of the dead
+** Ukrainian glosses
+*** uk-s-1910350-001-001
+:PROPERTIES:
+:END:
+- text :: святиня-вмістилище духу
+** Learner notes
+*** note-s-1910350-001-001
+:PROPERTIES:
+:END:
+- UK :: Синтоїзм: предмет, у якому шанують дух померлого.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1910350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 神社の奥には先祖の御霊代が祀られている。
+- READING :: じんじゃのおくにはせんぞのみたましろがまつられている。
+- UK :: У глибині святилища шанують предмет, у якому перебуває дух предків.
+- FOCUS :: 御霊代
+
+* Sense s-1910350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 081a9a3bcd9f87719c20133ca97bfdc85eb2b42e1641baf189c3668b255a8515
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1910350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anstelle des göttlichen Geistes verehrter Gegenstand
+*** en-s-1910350-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gegenstand der Verehrung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1910350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1910350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: みたましろ
+** Accent accent-rd-1910350-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1910350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: みたましろ

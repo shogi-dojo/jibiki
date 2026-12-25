@@ -1,0 +1,172 @@
+#+TITLE: 銘板
+#+JMDICT_ID: 1911680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めいばん
+#+ROMAJI: meiban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1911680-001
+:PROPERTIES:
+:TEXT: 銘板
+:END:
+** Written form wf-1911680-002
+:PROPERTIES:
+:TEXT: 銘盤
+:END:
+*** Information
+- iK
+** Reading rd-1911680-001
+:PROPERTIES:
+:TEXT: めいばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1911680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45e3e2edce1d2508da21339e0b2eff67778d9a365523a7fcdf9ccc7cd09e49b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nameplate
+- plaque
+** Ukrainian glosses
+*** uk-s-1911680-001-001
+:PROPERTIES:
+:END:
+- text :: табличка; меморіальна дошка; заводська табличка
+** Learner notes
+*** note-s-1911680-001-001
+:PROPERTIES:
+:END:
+- UK :: Металева.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1911680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 機械の銘板に製造年が書いてある。
+- READING :: きかいのめいばんにせいぞうねんがかいてある。
+- UK :: На заводській табличці машини вказано рік виготовлення.
+- FOCUS :: 銘板
+
+* Sense s-1911680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ee2fb7b5c913177be545789ca77bb25090e652e23142d9cdee1fbea6169da126
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1911680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedenktafel
+** Ukrainian glosses
+
+* Sense s-1911680-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e6b60035cadfc3344b6c90af986a72047d31f5c0d44d6d03058baf4fab2b7f1c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1911680-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Typenschild
+*** en-s-1911680-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leistungsschild
+*** en-s-1911680-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Typenleistungsschild
+** Ukrainian glosses
+
+* Sense s-1911680-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1761ce2a6c7b4fdd569e54f28be0310035b5d1f5a9855b631a0d779754b244d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1911680-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gépen névtábla
+*** en-s-1911680-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: CE-tábla
+*** en-s-1911680-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: névtábla
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1911680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1911680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: めいばん
