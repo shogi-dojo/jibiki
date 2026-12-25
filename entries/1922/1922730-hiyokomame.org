@@ -1,0 +1,204 @@
+#+TITLE: ひよこ豆
+#+JMDICT_ID: 1922730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひよこまめ
+#+ROMAJI: hiyokomame
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1922730-001
+:PROPERTIES:
+:TEXT: ひよこ豆
+:END:
+** Written form wf-1922730-002
+:PROPERTIES:
+:TEXT: ヒヨコ豆
+:END:
+** Written form wf-1922730-003
+:PROPERTIES:
+:TEXT: 雛豆
+:END:
+** Reading rd-1922730-001
+:PROPERTIES:
+:TEXT: ひよこまめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ひよこ豆
+- 雛豆
+** Reading rd-1922730-002
+:PROPERTIES:
+:TEXT: ヒヨコまめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ヒヨコ豆
+** Reading rd-1922730-003
+:PROPERTIES:
+:TEXT: ヒヨコマメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1922730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0353355bd3b49e192ac5b6a36714b1cdf809ebd96688d1c03402ba45f6711dd9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chickpea (Cicer arietinum)
+- garbanzo bean
+** Ukrainian glosses
+*** uk-s-1922730-001-001
+:PROPERTIES:
+:END:
+- text :: нут; турецький горох
+** Learner notes
+*** note-s-1922730-001-001
+:PROPERTIES:
+:END:
+- UK :: Бобові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1922730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カレーにひよこ豆を入れた。
+- READING :: かれーにひよこまめをいれた。
+- UK :: Я додав у карі нут.
+- FOCUS :: ひよこ豆
+
+* Sense s-1922730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8d7096c83228ef98d38d227e7b6fa2710c03ca1dee27e19f0c5ded735cbb8cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922730-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} kikkererwt
+*** en-s-1922730-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kekererwt
+*** en-s-1922730-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keker
+*** en-s-1922730-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: garbanzo
+*** en-s-1922730-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spaanse erwt
+*** en-s-1922730-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cicer arietinum
+** Ukrainian glosses
+
+* Sense s-1922730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dd47fc30e00bb48189ed4042bc93ba33f63b11563c9d79446d92acf925af76d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922730-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kichererbse
+*** en-s-1922730-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cicer arietinum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1922730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1922730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひよこまめ
+** Accent accent-rd-1922730-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1922730-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ヒヨコマメ

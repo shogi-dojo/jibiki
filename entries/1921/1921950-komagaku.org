@@ -1,0 +1,125 @@
+#+TITLE: 高麗楽
+#+JMDICT_ID: 1921950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こまがく
+#+ROMAJI: komagaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1921950-001
+:PROPERTIES:
+:TEXT: 高麗楽
+:END:
+** Reading rd-1921950-001
+:PROPERTIES:
+:TEXT: こまがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1921950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1fff8d8a7948a3f0c6f14e4c4b81476104407bfe4057cd71ec549aa452daa399
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 右方高麗楽
+** English glosses
+- old Japanese court music from the Nara period
+** Ukrainian glosses
+*** uk-s-1921950-001-001
+:PROPERTIES:
+:END:
+- text :: комаґаку
+** Learner notes
+*** note-s-1921950-001-001
+:PROPERTIES:
+:END:
+- UK :: Придворна музика корейського походження, доба Нара.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1921950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高麗楽は朝鮮半島から伝わった音楽がもとになっている。
+- READING :: こまがくはちょうせんはんとうからつたわったおんがくがもとになっている。
+- UK :: Комаґаку сягає корінням музики, що прийшла з Корейського півострова.
+- FOCUS :: 高麗楽
+
+* Sense s-1921950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1074a24a1a6700a8e0ca98e0b4a3a27a7dc728af1525a9e4790116678d6bb2a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1921950-002-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: style de musique de court japonaise, aussi uhoukomagaku
+** Ukrainian glosses
+
+* Sense s-1921950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bcd857d1f76bb3db579b77362df775c429da89917bbb1c5dfd65f91454d89245
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1921950-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hofmusik aus Koguryō
+*** en-s-1921950-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hofmusik aus Koryo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1921950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1921950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こまがく

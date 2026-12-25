@@ -1,0 +1,105 @@
+#+TITLE: 定常状態
+#+JMDICT_ID: 1921420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていじょうじょうたい
+#+ROMAJI: teijoujoutai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1921420-001
+:PROPERTIES:
+:TEXT: 定常状態
+:END:
+** Reading rd-1921420-001
+:PROPERTIES:
+:TEXT: ていじょうじょうたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1921420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 060221aa6a4d8ec7bf2b736f0bb85e7e3f7e06326b90f48b7d8b87e17d278566
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- steady state
+** Ukrainian glosses
+*** uk-s-1921420-001-001
+:PROPERTIES:
+:END:
+- text :: сталий стан; усталений режим
+** Learner notes
+*** note-s-1921420-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика, техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1921420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: しばらくすると、水の温度は定常状態になった。
+- READING :: しばらくすると、みずのおんどはていじょうじょうたいになった。
+- UK :: Невдовзі температура води вийшла на сталий стан.
+- FOCUS :: 定常状態
+
+* Sense s-1921420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1396a31474ea06602efdb8451463231e078070a0f747fe5c58534a47ca3d856f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1921420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stabiler Zustand
+*** en-s-1921420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gleichgewicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1921420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1921420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ていじょうじょうたい

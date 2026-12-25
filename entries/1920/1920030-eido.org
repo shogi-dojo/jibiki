@@ -1,0 +1,175 @@
+#+TITLE: エイド
+#+JMDICT_ID: 1920030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エイド
+#+ROMAJI: eido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1920030-001
+:PROPERTIES:
+:TEXT: エイド
+:NO_KANJI: false
+:END:
+** Reading rd-1920030-002
+:PROPERTIES:
+:TEXT: エード
+:NO_KANJI: false
+:END:
+
+* Sense s-1920030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fc77c02db102a7408636c2fd768ecef85ad91ee0e228e421e32d11bd0595bfd1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- aid
+** Ukrainian glosses
+*** uk-s-1920030-001-001
+:PROPERTIES:
+:END:
+- text :: допомога
+** Learner notes
+*** note-s-1920030-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно в назвах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1920030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地震の被災地に海外からエイドが届いた。
+- READING :: じしんのひさいちにかいがいからえいどがとどいた。
+- UK :: До постраждалого від землетрусу району надійшла допомога з-за кордону.
+- FOCUS :: エイド
+
+* Sense s-1920030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 11b2dafd7c005ef3da3a6896f5e6e1abe6bcf68254aadf7249d3cbdbfc3541d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1920030-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: segéderő
+*** en-s-1920030-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: segédlet
+** Ukrainian glosses
+
+* Sense s-1920030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 95d8ce8ece43c990422a57560fb5e66fde5ed497dd70c8c686f0106e42de073d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1920030-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: помощь
+** Ukrainian glosses
+
+* Sense s-1920030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 68634a78a7d5e9063e09e18476592f75f51cf5883b449707f5bb0b33f65a38a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1920030-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aid
+** Ukrainian glosses
+
+* Sense s-1920030-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 247c01899116f16e2eca92a3f69f7468a5bb53ea6f93fcff986a51a7e9f51b51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1920030-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: främja
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1920030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1920030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: エイド
+** Accent accent-rd-1920030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1920030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: エード

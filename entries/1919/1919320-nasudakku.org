@@ -1,0 +1,98 @@
+#+TITLE: ＮＡＳＤＡＱ
+#+JMDICT_ID: 1919320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ナスダック
+#+ROMAJI: nasudakku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1919320-001
+:PROPERTIES:
+:TEXT: ＮＡＳＤＡＱ
+:END:
+** Reading rd-1919320-001
+:PROPERTIES:
+:TEXT: ナスダック
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1919320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d8c3b98ba6dd42b4cfd82713e0c77803584d43f4b8a5519ccadd0e87779113cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- National Association of Securities Dealers Automated Quotations
+- NASDAQ
+** Ukrainian glosses
+*** uk-s-1919320-001-001
+:PROPERTIES:
+:END:
+- text :: NASDAQ
+** Learner notes
+*** note-s-1919320-001-001
+:PROPERTIES:
+:END:
+- UK :: Американська біржа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1919320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その会社はＮＡＳＤＡＱに上場している。
+- READING :: そのかいしゃはなすだっくにじょうじょうしている。
+- UK :: Та компанія котирується на біржі NASDAQ.
+- FOCUS :: ＮＡＳＤＡＱ
+
+* Sense s-1919320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b98ea35014b7f629583c00bebae36185824b579d565ec1f5f00e94c47a52de87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1919320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: NASDAQ
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1919320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1919320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ナスダック

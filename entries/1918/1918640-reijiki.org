@@ -1,0 +1,105 @@
+#+TITLE: 励磁機
+#+JMDICT_ID: 1918640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れいじき
+#+ROMAJI: reijiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1918640-001
+:PROPERTIES:
+:TEXT: 励磁機
+:END:
+** Reading rd-1918640-001
+:PROPERTIES:
+:TEXT: れいじき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1918640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 340a09f253db1f32e651a7c3db7db1a21dbafe22a67af9575c921f81d7c046a9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- exciter
+** Ukrainian glosses
+*** uk-s-1918640-001-001
+:PROPERTIES:
+:END:
+- text :: збудник (генератора)
+** Learner notes
+*** note-s-1918640-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1918640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 発電機には小さな励磁機が付いている。
+- READING :: はつでんきにはちいさなれいじきがついている。
+- UK :: До генератора приєднано невеликий збудник.
+- FOCUS :: 励磁機
+
+* Sense s-1918640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5aea116f66e6e7b9480f6c9648e965e4e8010bd8502a0287414c45bf33bf37c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1918640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erreger
+*** en-s-1918640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erregermaschine
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1918640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1918640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: れいじき

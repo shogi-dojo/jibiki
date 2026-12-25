@@ -1,0 +1,122 @@
+#+TITLE: エコステーション
+#+JMDICT_ID: 1923240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エコステーション
+#+ROMAJI: ekosuteeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1923240-001
+:PROPERTIES:
+:TEXT: エコステーション
+:NO_KANJI: false
+:END:
+** Reading rd-1923240-002
+:PROPERTIES:
+:TEXT: エコ・ステーション
+:NO_KANJI: false
+:END:
+
+* Sense s-1923240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 482f3c6e024c84f7baa5a258dec81782ac5c386d6ab184df7986a08e9741ba3c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- a service station for cars that run on alternative fuels
+** Ukrainian glosses
+*** uk-s-1923240-001-001
+:PROPERTIES:
+:END:
+- text :: заправка альтернативним пальним
+** Learner notes
+*** note-s-1923240-001-001
+:PROPERTIES:
+:END:
+- UK :: Газ, електрика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1923240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 町に電気自動車用のエコステーションができた。
+- READING :: まちにでんきじどうしゃようのえこすてーしょんができた。
+- UK :: У місті відкрили станцію альтернативного пального для електромобілів.
+- FOCUS :: エコステーション
+
+* Sense s-1923240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3776a75c8048670df2252209a5a52cfa5ab30aebb1c29d5c3d85718c7a06ce53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1923240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: umweltfreundliche Tankstelle
+*** en-s-1923240-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tankstelle für umweltfreundliche Autos
+** Ukrainian glosses
+
+* Sense s-1923240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4ab87cfc2aa5e64efad0fe7449af67f7ed7deb459a092fdb6681c866b274deec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1923240-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: "estación de servicio" para autos que corren con combustible alternativo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1923240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1923240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: エコステーション

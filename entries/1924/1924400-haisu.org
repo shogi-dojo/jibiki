@@ -1,0 +1,119 @@
+#+TITLE: ハイス
+#+JMDICT_ID: 1924400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハイス
+#+ROMAJI: haisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1924400-001
+:PROPERTIES:
+:TEXT: ハイス
+:NO_KANJI: false
+:END:
+
+* Sense s-1924400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7027fd5598c875b3907699e104b63139dbbedf7637f587ffc4f8a97b3278ac45
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- high-speed steel
+** Ukrainian glosses
+*** uk-s-1924400-001-001
+:PROPERTIES:
+:END:
+- text :: швидкорізальна сталь
+** Learner notes
+*** note-s-1924400-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від high-speed steel.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1924400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このドリルはハイスでできている。
+- READING :: このどりるははいすでできている。
+- UK :: Це свердло виготовлено зі швидкорізальної сталі.
+- FOCUS :: ハイス
+
+* Sense s-1924400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cae714650fa0282c00e7ad6e054326c62dd26e97ab7134d7c970d9ee29676481
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1924400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schnellschnittstahl
+*** en-s-1924400-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schnellstahl
+** Ukrainian glosses
+
+* Sense s-1924400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e683161cb409f0c1db90eb64a2ae9bc23748d4aff966ebf46c045954a04b71a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1924400-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snabbstål
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1924400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1924400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ハイス

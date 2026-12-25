@@ -1,0 +1,156 @@
+#+TITLE: ベルベーヌ
+#+JMDICT_ID: 1919910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベルベーヌ
+#+ROMAJI: berubeenu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1919910-001
+:PROPERTIES:
+:TEXT: ベルベーヌ
+:NO_KANJI: false
+:END:
+** Reading rd-1919910-002
+:PROPERTIES:
+:TEXT: バーベナ
+:NO_KANJI: false
+:END:
+
+* Sense s-1919910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d13dbf3071f3f70aaf9b7d79b4ebb3e957090dfa11c12fc3e5395beb6330445
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1919910-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- verbena
+** Ukrainian glosses
+*** uk-s-1919910-001-001
+:PROPERTIES:
+:END:
+- text :: вербена
+** Learner notes
+*** note-s-1919910-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина, також трав'яний чай.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1919910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜はベルベーヌのハーブティーを飲んでいる。
+- READING :: よるはべるべーぬのはーぶてぃーをのんでいる。
+- UK :: Увечері я п'ю трав'яний чай із вербени.
+- FOCUS :: ベルベーヌ
+
+* Sense s-1919910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d59da23fd7d6e6febd8933573cf42f8da305eefd26687c2f7876083c11e33b7f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1919910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbene
+*** en-s-1919910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eisenkraut
+*** en-s-1919910-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbena
+** Ukrainian glosses
+
+* Sense s-1919910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5b1e238d757a00747c081553baf1d260d534c67d2095fa768b04761040f4df40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1919910-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: вербена
+** Ukrainian glosses
+
+* Sense s-1919910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b5f8aee4feaa163e39c55d109151c7e02cce706edf0812a9336bce29366b8981
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1919910-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: järnört
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1919910-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1919910-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: バーベナ

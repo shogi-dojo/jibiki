@@ -1,0 +1,97 @@
+#+TITLE: 承認図
+#+JMDICT_ID: 1922650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうにんず
+#+ROMAJI: shouninzu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1922650-001
+:PROPERTIES:
+:TEXT: 承認図
+:END:
+** Reading rd-1922650-001
+:PROPERTIES:
+:TEXT: しょうにんず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1922650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28df5744648b31859439fe2f1c3556b92e209e8742626c2a85cb044eaebd2b35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- approved plan or drawing
+** Ukrainian glosses
+*** uk-s-1922650-001-001
+:PROPERTIES:
+:END:
+- text :: затверджене креслення
+** Learner notes
+*** note-s-1922650-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво, виробництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1922650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工事は承認図どおりに進められた。
+- READING :: こうじはしょうにんずどおりにすすめられた。
+- UK :: Роботи вели точно за затвердженим кресленням.
+- FOCUS :: 承認図
+
+* Sense s-1922650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 93e6b66a999837e71c3c3fda2e1280f26a68f462121402d2e817950d929b5b6d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922650-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jóváhagyott rajz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1922650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1922650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しょうにんず

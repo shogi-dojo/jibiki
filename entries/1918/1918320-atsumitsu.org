@@ -1,0 +1,105 @@
+#+TITLE: 圧密
+#+JMDICT_ID: 1918320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あつみつ
+#+ROMAJI: atsumitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1918320-001
+:PROPERTIES:
+:TEXT: 圧密
+:END:
+** Reading rd-1918320-001
+:PROPERTIES:
+:TEXT: あつみつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1918320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33d9673720be6768cdf06bc94bb4ac490212f73c3b91fbe3dc4aca156b4d3ac3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- consolidation
+** Ukrainian glosses
+*** uk-s-1918320-001-001
+:PROPERTIES:
+:END:
+- text :: консолідація; ущільнення ґрунту
+** Learner notes
+*** note-s-1918320-001-001
+:PROPERTIES:
+:END:
+- UK :: Механіка ґрунтів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1918320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 圧密によって地盤がゆっくり沈下した。
+- READING :: あつみつによってじばんがゆっくりちんかした。
+- UK :: Через консолідацію ґрунт поволі осідав.
+- FOCUS :: 圧密
+
+* Sense s-1918320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cf6626f4b5c45e9c40a80eae335b7d3bf9e4da04dcdb2dbeb77661fe26da6058
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1918320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verdichtung
+*** en-s-1918320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konsolidierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1918320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1918320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: あつみつ

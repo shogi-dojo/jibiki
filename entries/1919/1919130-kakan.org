@@ -1,0 +1,79 @@
+#+TITLE: 架間
+#+JMDICT_ID: 1919130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かかん
+#+ROMAJI: kakan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1919130-001
+:PROPERTIES:
+:TEXT: 架間
+:END:
+** Reading rd-1919130-001
+:PROPERTIES:
+:TEXT: かかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1919130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 797653d3ae3010a69783b9697cc537cebb00a59d013b02ca61ad22e3668eb109
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- between equipment
+** Ukrainian glosses
+*** uk-s-1919130-001-001
+:PROPERTIES:
+:END:
+- text :: між стійками обладнання
+** Learner notes
+*** note-s-1919130-001-001
+:PROPERTIES:
+:END:
+- UK :: Телекомунікації.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1919130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 架間のケーブルを整理した。
+- READING :: かかんのけーぶるをせいりした。
+- UK :: Ми впорядкували кабелі між стійками обладнання.
+- FOCUS :: 架間
+
+* Pronunciation
+** Accent accent-rd-1919130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1919130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かかん

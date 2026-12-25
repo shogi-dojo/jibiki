@@ -1,0 +1,90 @@
+#+TITLE: せん断弾性係数
+#+JMDICT_ID: 1918020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんだんだんせいけいすう
+#+ROMAJI: sendandanseikeisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1918020-001
+:PROPERTIES:
+:TEXT: せん断弾性係数
+:END:
+** Written form wf-1918020-002
+:PROPERTIES:
+:TEXT: 剪断弾性係数
+:END:
+** Reading rd-1918020-001
+:PROPERTIES:
+:TEXT: せんだんだんせいけいすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1918020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f060c758b785ebcbf2b6a7ec625f4bf89a38c19a5848d314899d45168c10118a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- elastic shear modulus
+** Ukrainian glosses
+*** uk-s-1918020-001-001
+:PROPERTIES:
+:END:
+- text :: модуль зсуву пружності
+** Learner notes
+*** note-s-1918020-001-001
+:PROPERTIES:
+:END:
+- UK :: Механіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1918020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: せん断弾性係数は地震の揺れの計算に使われる。
+- READING :: せんだんだんせいけいすうはじしんのゆれのけいさんにつかわれる。
+- UK :: Модуль зсуву пружності використовують у розрахунках сейсмічних коливань.
+- FOCUS :: せん断弾性係数
+
+* Sense s-1918020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 21487e14480cc64470dc46b57f2cfb723814497fc8708190a49afc8f38b877e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1918020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schermodul
+*** en-s-1918020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schubmodul
+** Ukrainian glosses

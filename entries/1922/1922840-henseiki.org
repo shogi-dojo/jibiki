@@ -1,0 +1,157 @@
+#+TITLE: 変成器
+#+JMDICT_ID: 1922840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんせいき
+#+ROMAJI: henseiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1922840-001
+:PROPERTIES:
+:TEXT: 変成器
+:END:
+** Reading rd-1922840-001
+:PROPERTIES:
+:TEXT: へんせいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1922840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f5aa18af19629f339899564d1cf1fe505080c5c46bb14a8b19d1a2be65575b8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (impedance) transformer
+** Ukrainian glosses
+*** uk-s-1922840-001-001
+:PROPERTIES:
+:END:
+- text :: трансформатор (імпедансу)
+** Learner notes
+*** note-s-1922840-001-001
+:PROPERTIES:
+:END:
+- UK :: Радіотехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1922840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アンテナとケーブルの間に変成器を入れた。
+- READING :: あんてなとけーぶるのあいだにへんせいきをいれた。
+- UK :: Між антеною й кабелем поставили трансформатор імпедансу.
+- FOCUS :: 変成器
+
+* Sense s-1922840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b555aaa7cddc1d373b6e65337ef687f98388f5d0c2a2135505ff4dbb9d554923
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922840-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: convertor
+*** en-s-1922840-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: omzetter
+*** en-s-1922840-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: omvormer
+** Ukrainian glosses
+
+* Sense s-1922840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: baaa92b0e09074565937d05623494beca3a9254c30545100a11f798bf2d422d6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922840-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Transformator
+** Ukrainian glosses
+
+* Sense s-1922840-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5ee071ccc54a87144436393d76bd486e6434fc4872a545f15675ee41c64812d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922840-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trafó
+*** en-s-1922840-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: transzformátor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1922840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1922840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: へんせいき

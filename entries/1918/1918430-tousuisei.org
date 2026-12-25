@@ -1,0 +1,133 @@
+#+TITLE: 透水性
+#+JMDICT_ID: 1918430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうすいせい
+#+ROMAJI: tousuisei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1918430-001
+:PROPERTIES:
+:TEXT: 透水性
+:END:
+** Reading rd-1918430-001
+:PROPERTIES:
+:TEXT: とうすいせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1918430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f6cee9b4ecfe7a404c24848ddbe958f6b9aa258d56cb5e646b71e2aaeade461
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- permeability
+** Ukrainian glosses
+*** uk-s-1918430-001-001
+:PROPERTIES:
+:END:
+- text :: водопроникність
+** Learner notes
+*** note-s-1918430-001-001
+:PROPERTIES:
+:END:
+- UK :: Здатність пропускати воду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1918430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 砂は粘土より透水性が高い。
+- READING :: すなはねんどよりとうすいせいがたかい。
+- UK :: Пісок має вищу водопроникність, ніж глина.
+- FOCUS :: 透水性
+
+* Sense s-1918430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52ba358d80035771e78e39dddb2e70b1feca458cee85a4dae9511029a002d588
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1918430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasserdurchlässigkeit
+** Ukrainian glosses
+
+* Sense s-1918430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 32db3b58b5d02cc41d812bcec32623cfdef978eb001f529a6a9445e83f247a65
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1918430-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áteresztő képesség
+** Ukrainian glosses
+
+* Sense s-1918430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6ec1d633182ff08e939092abe247f37fc7f70cd90726e20386d39a969060296a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1918430-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: permeabilitet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1918430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1918430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とうすいせい

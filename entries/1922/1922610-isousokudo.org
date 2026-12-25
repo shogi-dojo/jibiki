@@ -1,0 +1,115 @@
+#+TITLE: 位相速度
+#+JMDICT_ID: 1922610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いそうそくど
+#+ROMAJI: isousokudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1922610-001
+:PROPERTIES:
+:TEXT: 位相速度
+:END:
+** Reading rd-1922610-001
+:PROPERTIES:
+:TEXT: いそうそくど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1922610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f11549d3040db7240e818328ce1bf14b1639af78551ae0e210a9c540550e58fe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- phase velocity
+** Ukrainian glosses
+*** uk-s-1922610-001-001
+:PROPERTIES:
+:END:
+- text :: фазова швидкість
+** Learner notes
+*** note-s-1922610-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика хвиль.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1922610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 位相速度と群速度は同じとは限らない。
+- READING :: いそうそくどとぐんそくどはおなじとはかぎらない。
+- UK :: Фазова й групова швидкості не обов'язково однакові.
+- FOCUS :: 位相速度
+
+* Sense s-1922610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a63bcc4076d0409378343a00efffcfe052d1f3d368931b1e4094dc1e8782bd7c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phasengeschwindigkeit
+** Ukrainian glosses
+
+* Sense s-1922610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b1a03a42ecfb509b20b83ef5f20c4da518c03c2fc002d2d23d90aae62aecda11
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922610-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: velocidad de fase
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1922610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1922610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いそうそくど

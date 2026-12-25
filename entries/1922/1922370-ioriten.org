@@ -1,0 +1,125 @@
+#+TITLE: 庵点
+#+JMDICT_ID: 1922370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いおりてん
+#+ROMAJI: ioriten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1922370-001
+:PROPERTIES:
+:TEXT: 庵点
+:END:
+** Reading rd-1922370-001
+:PROPERTIES:
+:TEXT: いおりてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1922370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 425b9208884790b33a658e6e81d455bcfb5efb7c12ac48496b9080ec268a11cb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- in Unicode as code point U+303D: 〽
+** English glosses
+- part alternation mark
+*** en-s-1922370-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: symbol that precedes a song lyric, line of poetry, etc., indicating the beginning of a different vocalist's part
+** Ukrainian glosses
+*** uk-s-1922370-001-001
+:PROPERTIES:
+:END:
+- text :: знак «іорі»
+** Learner notes
+*** note-s-1922370-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначка 〽 на початку партії в пісенних текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1922370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 歌詞の行頭に庵点が付いているので、ここから別の人が歌う。
+- READING :: かしのぎょうとうにいおりてんがついているので、ここからべつのひとがうたう。
+- UK :: На початку рядка тексту стоїть знак «іорі», тож звідси співає інший виконавець.
+- FOCUS :: 庵点
+
+* Sense s-1922370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 918fffb4e0bc23b9b91025ff1e51eeefdb2e442fa7eb7d99632802bd4acc147c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Markierung in einem Text, die bezeichnet, dass die folgenden Wörter aus einem Lied stammen oder gesungen werden
+** Ukrainian glosses
+
+* Sense s-1922370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 466f08439100f8bb87c2f617e8640a60d92ba95b831e5c24da10497164cea478
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922370-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: símbolo indicando la siguientes palabras que son tomadas de una canción o que la persona dice las palabras que está cantando
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1922370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1922370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いおりてん

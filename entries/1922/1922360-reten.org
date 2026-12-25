@@ -1,0 +1,123 @@
+#+TITLE: レ点
+#+JMDICT_ID: 1922360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レてん
+#+ROMAJI: reten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1922360-001
+:PROPERTIES:
+:TEXT: レ点
+:END:
+** Reading rd-1922360-001
+:PROPERTIES:
+:TEXT: レてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1922360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4bb534675dc4588385b8ba4ab7bb1a44f2f1c1959554e3943887374ccf49cc99
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 返り点
+** English glosses
+- mark indicating that the order of the adjacent characters is to be reversed (for reading kanbun in Japanese word order)
+** Ukrainian glosses
+*** uk-s-1922360-001-001
+:PROPERTIES:
+:END:
+- text :: знак «ре» в камбуні
+** Learner notes
+*** note-s-1922360-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначка, що два сусідні знаки читають у зворотному порядку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1922360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢文の授業で、レ点の付いた字を下から読んだ。
+- READING :: かんぶんのじゅぎょうで、れてんのついたじをしたからよんだ。
+- UK :: На уроці камбуну знаки зі значком «ре» ми читали знизу вгору.
+- FOCUS :: レ点
+
+* Sense s-1922360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b2b463edc35e3f6c8d741934a0737d9a15e3588a7aae1593bc109d4b350476d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- check mark
+- tick mark
+** Ukrainian glosses
+*** uk-s-1922360-002-001
+:PROPERTIES:
+:END:
+- text :: галочка; позначка ✓
+** Learner notes
+*** note-s-1922360-002-001
+:PROPERTIES:
+:END:
+- UK :: У списках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1922360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9d81e848e729e33884ffb6954067fd6059f491c5fe479f4b961c9335cd0cc4e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1922360-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pipa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1922360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1922360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: レてん
