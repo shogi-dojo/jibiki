@@ -153,6 +153,20 @@ def jb_command
   File.executable?(native) ? [native] : [RbConfig.ruby, File.join(ROOT, 'tools/jb/bin/jb.rb')]
 end
 
+# Cloud sessions may commit as Claude, and the ledgers record commit SHAs, so
+# the author has to be right before the first commit.
+if options[:commit]
+  %w[AUTHOR COMMITTER].each do |role|
+    next unless ENV["GIT_#{role}_EMAIL"].to_s.end_with?('@anthropic.com')
+
+    %w[NAME EMAIL].each { |field| ENV.delete("GIT_#{role}_#{field}") }
+  end
+  system({ 'CLAUDE_PROJECT_DIR' => ROOT }, 'sh', File.join(ROOT, '.claude/hooks/git-identity.sh'))
+  if `git var GIT_AUTHOR_IDENT; git var GIT_COMMITTER_IDENT`.include?('@anthropic.com')
+    abort 'Commits would be authored by Claude: set git user.name and user.email first.'
+  end
+end
+
 # --- selection -------------------------------------------------------------
 sources_path = options[:sources] || File.join(work, 'sources.json')
 baseline_path = File.join(work, 'baseline')

@@ -1,0 +1,24 @@
+# Fails a pull request that has commits by Claude. Fix the authors before merging:
+# afterwards it takes a history rewrite and new SHAs in the docs/*.tsv ledgers.
+name: Commit authors
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RANGE: ${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}
+        run: |
+          gh api --paginate "repos/$GITHUB_REPOSITORY/compare/$RANGE?per_page=100" \
+            --jq '.commits[] | [.sha[0:10], .commit.author.email, .commit.committer.email, (.commit.message | ascii_downcase | capture("(?<t>co-authored-by:[^\n]*anthropic\\.com)").t? // "")] | @tsv' > commits.tsv
+          echo "$(wc -l < commits.tsv) commits checked"
+          if grep 'anthropic\.com' commits.tsv > bad.tsv; then
+            echo "::error::$(wc -l < bad.tsv) commits are by Claude"
+            head -20 bad.tsv
+            exit 1
+          fi
