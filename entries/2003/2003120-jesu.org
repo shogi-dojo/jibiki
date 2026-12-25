@@ -1,0 +1,73 @@
+#+TITLE: ジェス
+#+JMDICT_ID: 2003120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ジェス
+#+ROMAJI: jesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2003120-001
+:PROPERTIES:
+:TEXT: ジェス
+:NO_KANJI: false
+:END:
+
+* Sense s-2003120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7f9a53619afc260d856e7045c8d1d065887c9572f6ee7a0599acf60f75a5cc7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- job entry subsystem
+- JES
+** Ukrainian glosses
+*** uk-s-2003120-001-001
+:PROPERTIES:
+:END:
+- text :: підсистема введення завдань; JES
+** Learner notes
+*** note-s-2003120-001-001
+:PROPERTIES:
+:END:
+- UK :: Компонент операційних систем мейнфреймів IBM (JES2, JES3), що керує чергою пакетних завдань і виводом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2003120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ジョブの実行順序はジェスが管理する。
+- READING :: じょぶのじっこうじゅんじょはじぇすがかんりする。
+- UK :: Порядок виконання завдань визначає підсистема JES.
+- FOCUS :: ジェス
+
+* Sense s-2003120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 32186483a2757d88e71e0bdb00b6f1aec3619538ef2ba36385a63c03447c174a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2003120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: JES (Abk. für)Job Entry Subsystem (auf IBM-Großrechnern)
+** Ukrainian glosses
