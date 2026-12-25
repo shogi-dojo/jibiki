@@ -1,0 +1,122 @@
+#+TITLE: 文章題
+#+JMDICT_ID: 1946490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんしょうだい
+#+ROMAJI: bunshoudai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1946490-001
+:PROPERTIES:
+:TEXT: 文章題
+:END:
+** Reading rd-1946490-001
+:PROPERTIES:
+:TEXT: ぶんしょうだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1946490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 285736535d17a260b63d58327265abd9218be5c57ad98c34cd1fd68b857aa17c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- story (verbal) problem
+** Ukrainian glosses
+*** uk-s-1946490-001-001
+:PROPERTIES:
+:END:
+- text :: текстова задача; задача з умовою
+** Learner notes
+*** note-s-1946490-001-001
+:PROPERTIES:
+:END:
+- UK :: Шкільний термін: умову викладено розповіддю, а не формулою; діти часто вважають такі задачі складними.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1946490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 息子は算数の文章題が苦手だ。
+- READING :: むすこはさんすうのぶんしょうだいがにがてだ。
+- UK :: Синові погано даються текстові задачі з математики.
+- FOCUS :: 文章題
+
+* Sense s-1946490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e69cf3c19cb77c3f9ce1edcc8bb5416014f2b8dbcf86a673982fa69e8e9c69f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- problem expressed in words
+** Ukrainian glosses
+*** uk-s-1946490-002-001
+:PROPERTIES:
+:END:
+- text :: задача, сформульована словами (у математиці)
+** Learner notes
+*** note-s-1946490-002-001
+:PROPERTIES:
+:END:
+- UK :: Протиставляється 計算問題 (приклади на обчислення); щоб розв'язати, треба скласти рівняння за текстом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1946490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5d5527c89932bb82a27d769dadb362f5496c32e24c1503c13d7aac5b4e049fe0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1946490-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Textaufgabe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1946490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1946490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ぶんしょうだい

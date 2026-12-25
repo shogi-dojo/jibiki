@@ -1,0 +1,114 @@
+#+TITLE: 定期試験
+#+JMDICT_ID: 1943090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていきしけん
+#+ROMAJI: teikishiken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1943090-001
+:PROPERTIES:
+:TEXT: 定期試験
+:END:
+** Reading rd-1943090-001
+:PROPERTIES:
+:TEXT: ていきしけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1943090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77e57c0d0c6a974629607eb741fc8eb14d260e2eeffe375ce584e79f7db7a83c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- regular (periodic) examination
+** Ukrainian glosses
+*** uk-s-1943090-001-001
+:PROPERTIES:
+:END:
+- text :: регулярний іспит; семестровий іспит
+** Learner notes
+*** note-s-1943090-001-001
+:PROPERTIES:
+:END:
+- UK :: У школах загальна назва проміжних і підсумкових іспитів (中間試験, 期末試験).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1943090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 定期試験の前は図書館が混む。
+- READING :: ていきしけんのまえはとしょかんがこむ。
+- UK :: Перед семестровими іспитами в бібліотеці людно.
+- FOCUS :: 定期試験
+
+* Sense s-1943090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d1986d8bc861cd5b3eff492c801eb74605e9db8b1b105785c6d4d5ddfbff88ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1943090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Semesterabschlussprüfung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1943090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1943090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ていきしけん
+** Accent accent-rd-1943090-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1943090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ていきしけん

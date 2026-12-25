@@ -1,0 +1,97 @@
+#+TITLE: 標準価格
+#+JMDICT_ID: 1945880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうじゅんかかく
+#+ROMAJI: hyoujunkakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1945880-001
+:PROPERTIES:
+:TEXT: 標準価格
+:END:
+** Reading rd-1945880-001
+:PROPERTIES:
+:TEXT: ひょうじゅんかかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1945880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3b30ac52bc54e6ed11b78ba76644d47ad06e2fd165dfd731fd3aac173b90eb8c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- standard price
+** Ukrainian glosses
+*** uk-s-1945880-001-001
+:PROPERTIES:
+:END:
+- text :: стандартна ціна; базова ціна
+** Learner notes
+*** note-s-1945880-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайна ціна без знижок, від якої рахують акції; порівн. 定価 (фіксована ціна виробника).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1945880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: セール中は標準価格の三割引きです。
+- READING :: せーるちゅうはひょうじゅんかかくのさんわりびきです。
+- UK :: Під час розпродажу діє знижка 30 % від стандартної ціни.
+- FOCUS :: 標準価格
+
+* Sense s-1945880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: db6569e12dfd0ad54adfea29eb283c7f0bbca1c3115a062db5328250820f275b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1945880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Standardpreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1945880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1945880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひょうじゅんかかく

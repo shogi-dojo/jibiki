@@ -1,0 +1,134 @@
+#+TITLE: 体感温度
+#+JMDICT_ID: 1941710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいかんおんど
+#+ROMAJI: taikanondo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1941710-001
+:PROPERTIES:
+:TEXT: 体感温度
+:END:
+** Reading rd-1941710-001
+:PROPERTIES:
+:TEXT: たいかんおんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1941710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35175b028a45109659d72091c9b24a3d1efee7296d3c753b86e9343ee8222f77
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- apparent temperature
+- "feels like" temperature
+** Ukrainian glosses
+*** uk-s-1941710-001-001
+:PROPERTIES:
+:END:
+- text :: відчутна температура; температура за відчуттями
+** Learner notes
+*** note-s-1941710-001-001
+:PROPERTIES:
+:END:
+- UK :: Залежить від вітру, вологості й сонця; її часто наводять у прогнозах погоди поряд із фактичною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1941710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風が強いので、体感温度はかなり低い。
+- READING :: かぜがつよいので、たいかんおんどはかなりひくい。
+- UK :: Через сильний вітер температура за відчуттями значно нижча.
+- FOCUS :: 体感温度
+
+* Sense s-1941710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e7c3605fd41d79a6e6a0a16646e7ead19b901e94f6fc855d00dad7c36a82ff1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1941710-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gevoelstemperatuur
+** Ukrainian glosses
+
+* Sense s-1941710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f92383001f3ce454a43a22f456ca08712bb16787fc1a3664bb62d46875679994
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1941710-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gefühlte Temperatur
+** Ukrainian glosses
+
+* Sense s-1941710-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 46c7ccecded6abd659b4c4fdcf6fa64916c871cf0f1648e4ed97be62fd49caa6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1941710-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sensación térmica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1941710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1941710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: たいかんおんど

@@ -1,0 +1,133 @@
+#+TITLE: 薬学部
+#+JMDICT_ID: 1947730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくがくぶ
+#+ROMAJI: yakugakubu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1947730-001
+:PROPERTIES:
+:TEXT: 薬学部
+:END:
+** Reading rd-1947730-001
+:PROPERTIES:
+:TEXT: やくがくぶ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1947730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 027bf404434a18a3b5c02315f2538c2e602bec00c802bcb6581a17b6fc52e8b0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- school of pharmacy
+- department of pharmaceutical sciences
+** Ukrainian glosses
+*** uk-s-1947730-001-001
+:PROPERTIES:
+:END:
+- text :: фармацевтичний факультет
+** Learner notes
+*** note-s-1947730-001-001
+:PROPERTIES:
+:END:
+- UK :: У Японії навчання на фармацевта триває 6 років, після чого складають державний іспит (薬剤師国家試験).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1947730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は薬学部に通っている。
+- READING :: あねはやくがくぶにかよっている。
+- UK :: Старша сестра навчається на фармацевтичному факультеті.
+- FOCUS :: 薬学部
+
+* Sense s-1947730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cbbd2d24217e31b82226c7114d5c39752dadd0d2f00bb917e55d5aaf63b0c75a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1947730-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: faculteit Farmaceutische Wetenschappen
+** Ukrainian glosses
+
+* Sense s-1947730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2f8d7f647eeeb8f79b825fcf0eea1c17e331e467270890c72eb252f3604ad3a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1947730-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pharmazeutische Fakultät
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1947730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1947730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: やくがくぶ
+** Accent accent-rd-1947730-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1947730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: やくがくぶ

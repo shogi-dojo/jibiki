@@ -1,0 +1,163 @@
+#+TITLE: 登坂車線
+#+JMDICT_ID: 1943590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とはんしゃせん
+#+ROMAJI: tohanshasen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1943590-001
+:PROPERTIES:
+:TEXT: 登坂車線
+:END:
+** Reading rd-1943590-001
+:PROPERTIES:
+:TEXT: とはんしゃせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1943590-002
+:PROPERTIES:
+:TEXT: とうはんしゃせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1943590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f49b9083c036ac51ad21f8cb6ee13284578b34c42d72422af63429c94c6211df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (climbing) lane for slower traffic
+** Ukrainian glosses
+*** uk-s-1943590-001-001
+:PROPERTIES:
+:END:
+- text :: смуга для повільного транспорту на підйомі
+** Learner notes
+*** note-s-1943590-001-001
+:PROPERTIES:
+:END:
+- UK :: Читається також とうはんしゃせん; є на автострадах із довгими підйомами, переважно для вантажівок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1943590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 坂道では、遅い車は登坂車線を走る。
+- READING :: さかみちでは、おそいくるまはとはんしゃせんをはしる。
+- UK :: На підйомах повільні машини їдуть окремою смугою.
+- FOCUS :: 登坂車線
+
+* Sense s-1943590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b58ce8d6e61a90ea35496f90c1d9efab90e244b9038e29468152547b0dfecf94
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1943590-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {verkeers.} kruipspoor
+*** en-s-1943590-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kruipstrook (van een autoweg)
+** Ukrainian glosses
+
+* Sense s-1943590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dd4a90126b7a60cb7085cf61ba4a76e8c6bdadd1168d0b38e824ef8c00e205e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1943590-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriechspur
+*** en-s-1943590-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriechstreifen
+*** en-s-1943590-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusätzliche Fahrspur beim Bergaufstieg
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1943590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1943590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とはんしゃせん
+** Accent accent-rd-1943590-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1943590-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とうはんしゃせん

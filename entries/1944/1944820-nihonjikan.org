@@ -1,0 +1,133 @@
+#+TITLE: 日本時間
+#+JMDICT_ID: 1944820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にほんじかん
+#+ROMAJI: nihonjikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1944820-001
+:PROPERTIES:
+:TEXT: 日本時間
+:END:
+** Reading rd-1944820-001
+:PROPERTIES:
+:TEXT: にほんじかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1944820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 99165b11bd3f7ce1c666b3cd1803babb5b601f5ca001a460c6910cbb98158135
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japan time
+- Japan Standard Time
+- JST
+** Ukrainian glosses
+*** uk-s-1944820-001-001
+:PROPERTIES:
+:END:
+- text :: японський час; японський стандартний час (JST)
+** Learner notes
+*** note-s-1944820-001-001
+:PROPERTIES:
+:END:
+- UK :: Відповідає UTC+9, переходу на літній час немає; в оголошеннях: 日本時間午後八時 — о 20:00 за японським часом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1944820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試合は日本時間の朝五時に始まる。
+- READING :: しあいはにほんじかんのあさごじにはじまる。
+- UK :: Матч починається о п'ятій ранку за японським часом.
+- FOCUS :: 日本時間
+
+* Sense s-1944820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6464b72eaa07a2fd7b298c228abd5f5d32ffcee0f76fcc2372d0f8f59cefef1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1944820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Zeit
+*** en-s-1944820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanische Standardzeit
+*** en-s-1944820-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: JST
+** Ukrainian glosses
+
+* Sense s-1944820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 13b26f2488454297619b4c517252b326df07be1297709163c585cc7bb30f6916
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1944820-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hora de Japón (huso horario)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1944820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1944820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: にほんじかん

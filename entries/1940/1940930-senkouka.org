@@ -1,0 +1,97 @@
+#+TITLE: 専攻科
+#+JMDICT_ID: 1940930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんこうか
+#+ROMAJI: senkouka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1940930-001
+:PROPERTIES:
+:TEXT: 専攻科
+:END:
+** Reading rd-1940930-001
+:PROPERTIES:
+:TEXT: せんこうか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1940930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7577be54305dedd1524023171060034d08cd21ed7051e04633d812018d971d6b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- non-degree course for graduates
+** Ukrainian glosses
+*** uk-s-1940930-001-001
+:PROPERTIES:
+:END:
+- text :: курс поглибленої підготовки для випускників; додатковий курс (без ступеня)
+** Learner notes
+*** note-s-1940930-001-001
+:PROPERTIES:
+:END:
+- UK :: Діє при технічних і короткострокових коледжах (高専, 短大): рік-два навчання після випуску.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1940930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高専を卒業したあと、専攻科に進んだ。
+- READING :: こうせんをそつぎょうしたあと、せんこうかにすすんだ。
+- UK :: Закінчивши технічний коледж, я вступив на курс поглибленої підготовки.
+- FOCUS :: 専攻科
+
+* Sense s-1940930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 04ef5c7ae448ab9cd7e05d916c701159d2b911cb5a79187b06aa0705d1a6ce7b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1940930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fachkurs
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1940930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1940930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: せんこうか

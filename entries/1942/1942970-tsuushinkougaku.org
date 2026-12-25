@@ -1,0 +1,97 @@
+#+TITLE: 通信工学
+#+JMDICT_ID: 1942970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つうしんこうがく
+#+ROMAJI: tsuushinkougaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1942970-001
+:PROPERTIES:
+:TEXT: 通信工学
+:END:
+** Reading rd-1942970-001
+:PROPERTIES:
+:TEXT: つうしんこうがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1942970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6a336ad9e6eb9f3de9a01ed76b60fb419dbae29efeef3ba7741c2e49ea070d46
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- communications engineering
+** Ukrainian glosses
+*** uk-s-1942970-001-001
+:PROPERTIES:
+:END:
+- text :: телекомунікаційна інженерія; техніка зв'язку
+** Learner notes
+*** note-s-1942970-001-001
+:PROPERTIES:
+:END:
+- UK :: Розділ електротехніки про передавання сигналів; сучасна назва спеціальностей — 情報通信工学.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1942970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兄は大学で通信工学を専攻している。
+- READING :: あにはだいがくでつうしんこうがくをせんこうしている。
+- UK :: Мій брат вивчає в університеті техніку зв'язку.
+- FOCUS :: 通信工学
+
+* Sense s-1942970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5d647291e8982d61d4956b97d622c6fcde13482f77ba5c182e24784be040ba5e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1942970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachrichtentechnik
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1942970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1942970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: つうしんこうがく

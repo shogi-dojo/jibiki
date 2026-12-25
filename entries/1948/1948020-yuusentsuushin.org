@@ -1,0 +1,97 @@
+#+TITLE: 有線通信
+#+JMDICT_ID: 1948020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうせんつうしん
+#+ROMAJI: yuusentsuushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1948020-001
+:PROPERTIES:
+:TEXT: 有線通信
+:END:
+** Reading rd-1948020-001
+:PROPERTIES:
+:TEXT: ゆうせんつうしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1948020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 362f1ffcb6350b759a22a417d3460287292dacbb6c95f48553946a8641761d4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cable communications
+** Ukrainian glosses
+*** uk-s-1948020-001-001
+:PROPERTIES:
+:END:
+- text :: дротовий зв'язок; кабельний зв'язок
+** Learner notes
+*** note-s-1948020-001-001
+:PROPERTIES:
+:END:
+- UK :: Зв'язок через кабель (телефон, оптоволокно), на противагу бездротовому (無線通信).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1948020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 災害時には有線通信が途絶えることがある。
+- READING :: さいがいじにはゆうせんつうしんがとだえることがある。
+- UK :: Під час стихійних лих дротовий зв'язок інколи переривається.
+- FOCUS :: 有線通信
+
+* Sense s-1948020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 966dc566a8dbb148d91e463c69abbbfc2e5a76c55699e11b775479a38eb15a69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1948020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachrichtenübertragung per Kabel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1948020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1948020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ゆうせんつうしん

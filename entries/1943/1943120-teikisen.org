@@ -1,0 +1,98 @@
+#+TITLE: 定期戦
+#+JMDICT_ID: 1943120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ていきせん
+#+ROMAJI: teikisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1943120-001
+:PROPERTIES:
+:TEXT: 定期戦
+:END:
+** Reading rd-1943120-001
+:PROPERTIES:
+:TEXT: ていきせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1943120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5e8e5b875fb560936669202e9e9f2a7005ecf3e3a969c2a324bae060d4284706
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- regularly scheduled game
+- regularly scheduled match
+** Ukrainian glosses
+*** uk-s-1943120-001-001
+:PROPERTIES:
+:END:
+- text :: регулярний матч; традиційна зустріч команд
+** Learner notes
+*** note-s-1943120-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай щорічна гра між двома постійними суперниками, напр. університетами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1943120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎年秋にライバル校との定期戦が行われる。
+- READING :: まいとしあきにらいばるこうとのていきせんがおこなわれる。
+- UK :: Щоосені відбувається традиційний матч із суперницькою школою.
+- FOCUS :: 定期戦
+
+* Sense s-1943120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 880bbdbdebe928bd3b36545564b74e7271a716fc707ab7d12c570f35d9d15656
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1943120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regelmäßiger Wettkampf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1943120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1943120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ていきせん

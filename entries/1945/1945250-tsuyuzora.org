@@ -1,0 +1,114 @@
+#+TITLE: 梅雨空
+#+JMDICT_ID: 1945250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つゆぞら
+#+ROMAJI: tsuyuzora
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1945250-001
+:PROPERTIES:
+:TEXT: 梅雨空
+:END:
+** Reading rd-1945250-001
+:PROPERTIES:
+:TEXT: つゆぞら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1945250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d122fe3108db9140f38d7dbe526db441c28b59d00c3f17d36905d7f155027151
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- overcast sky in the rainy season
+** Ukrainian glosses
+*** uk-s-1945250-001-001
+:PROPERTIES:
+:END:
+- text :: похмуре небо сезону дощів
+** Learner notes
+*** note-s-1945250-001-001
+:PROPERTIES:
+:END:
+- UK :: Сезонне слово (季語) літа в поезії; часто в прогнозах погоди: どんよりした梅雨空.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1945250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝からどんよりした梅雨空が続いている。
+- READING :: あさからどんよりしたつゆぞらがつづいている。
+- UK :: Від самого ранку стоїть похмуре небо сезону дощів.
+- FOCUS :: 梅雨空
+
+* Sense s-1945250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c1870e1afd5351d4cc2a2995e8aee4be25e9b2af98f057d5b290e7c6cb57add1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1945250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trüber Himmel während der Regenzeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1945250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1945250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: つゆぞら
+** Accent accent-rd-1945250-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1945250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: つゆぞら

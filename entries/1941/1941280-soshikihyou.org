@@ -1,0 +1,115 @@
+#+TITLE: 組織票
+#+JMDICT_ID: 1941280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そしきひょう
+#+ROMAJI: soshikihyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1941280-001
+:PROPERTIES:
+:TEXT: 組織票
+:END:
+** Reading rd-1941280-001
+:PROPERTIES:
+:TEXT: そしきひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1941280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f6de1d7bd324b3cfea141a4f1ca3b23324b7e798572d71dbbaefcb52e4b9d7b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- block votes (e.g. of a labor union)
+- organized votes
+** Ukrainian glosses
+*** uk-s-1941280-001-001
+:PROPERTIES:
+:END:
+- text :: організовані голоси; блокові голоси
+** Learner notes
+*** note-s-1941280-001-001
+:PROPERTIES:
+:END:
+- UK :: Голоси, які забезпечує профспілка, релігійна чи галузева організація; протилежне 浮動票 — голоси незалежних виборців.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1941280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その候補は業界団体の組織票で当選した。
+- READING :: そのこうほはぎょうかいだんたいのそしきひょうでとうせんした。
+- UK :: Цей кандидат переміг завдяки організованим голосам галузевих об'єднань.
+- FOCUS :: 組織票
+
+* Sense s-1941280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d3b1bbb541834d0eaafd1bc9728f76e25cdaa64d977183012e34b91db811d568
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1941280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: organisierte Wählerstimmen (z.B. einer Gewerkschaft)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1941280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1941280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: そしきひょう
+** Accent accent-rd-1941280-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1941280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: そしきひょう

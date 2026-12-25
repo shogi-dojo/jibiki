@@ -1,0 +1,98 @@
+#+TITLE: 総合口座
+#+JMDICT_ID: 1941420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうごうこうざ
+#+ROMAJI: sougoukouza
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1941420-001
+:PROPERTIES:
+:TEXT: 総合口座
+:END:
+** Reading rd-1941420-001
+:PROPERTIES:
+:TEXT: そうごうこうざ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1941420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a041f47d5bd72ce05e2c0e499b5a9c2295949a8b815c115fad25c8ba358faea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- savings account
+- deposit account
+** Ukrainian glosses
+*** uk-s-1941420-001-001
+:PROPERTIES:
+:END:
+- text :: універсальний банківський рахунок; ощадний рахунок
+** Learner notes
+*** note-s-1941420-001-001
+:PROPERTIES:
+:END:
+- UK :: Поєднує звичайний вклад, строковий депозит і автоматичний кредит під заставу депозиту; найпоширеніший тип рахунку в японських банках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1941420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 銀行で総合口座を開いた。
+- READING :: ぎんこうでそうごうこうざをひらいた。
+- UK :: Я відкрив у банку універсальний рахунок.
+- FOCUS :: 総合口座
+
+* Sense s-1941420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59dc4820dd3f6ed07faa2a57c5ea7645f864731d69d95b710fa570308b2b97db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1941420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sparkonto
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1941420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1941420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: そうごうこうざ

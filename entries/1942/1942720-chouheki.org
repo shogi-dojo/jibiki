@@ -1,0 +1,97 @@
+#+TITLE: 腸壁
+#+JMDICT_ID: 1942720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうへき
+#+ROMAJI: chouheki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1942720-001
+:PROPERTIES:
+:TEXT: 腸壁
+:END:
+** Reading rd-1942720-001
+:PROPERTIES:
+:TEXT: ちょうへき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1942720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b0695759c9fef978e71c60a509670014500f9a2cc8077c100b60789e65af57be
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- intestinal wall
+** Ukrainian glosses
+*** uk-s-1942720-001-001
+:PROPERTIES:
+:END:
+- text :: стінка кишківника; кишкова стінка
+** Learner notes
+*** note-s-1942720-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичний термін; типово 腸壁の炎症, 腸壁を通過する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1942720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 栄養は腸壁から吸収される。
+- READING :: えいようはちょうへきからきゅうしゅうされる。
+- UK :: Поживні речовини всмоктуються крізь стінку кишківника.
+- FOCUS :: 腸壁
+
+* Sense s-1942720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4402816460697cbe7b9ae40b64ba9a3bfa9fd5025fe221413320c25479a1535d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1942720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Darmwand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1942720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1942720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ちょうへき
