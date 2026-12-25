@@ -1,0 +1,117 @@
+#+TITLE: 振り下ろす
+#+JMDICT_ID: 1906620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふりおろす
+#+ROMAJI: furiorosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1906620-001
+:PROPERTIES:
+:TEXT: 振り下ろす
+:END:
+** Written form wf-1906620-002
+:PROPERTIES:
+:TEXT: 振りおろす
+:END:
+** Written form wf-1906620-003
+:PROPERTIES:
+:TEXT: 振り降ろす
+:END:
+*** Information
+- iK
+** Reading rd-1906620-001
+:PROPERTIES:
+:TEXT: ふりおろす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1906620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5071cd0b3358c4724d3e183ebc530304f5ec615c147312e66da9015e7f4f8d31
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+** English glosses
+- to swing downward
+- to bring down (one's sword, fist, etc.)
+** Ukrainian glosses
+*** uk-s-1906620-001-001
+:PROPERTIES:
+:END:
+- text :: опустити змахом; рубонути згори
+** Learner notes
+*** note-s-1906620-001-001
+:PROPERTIES:
+:END:
+- UK :: Меч, кулак.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1906620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は斧を振り下ろして薪を割った。
+- READING :: かれはおのをふりおろしてまきをわった。
+- UK :: Він змахнув сокирою й розколов поліно.
+- FOCUS :: 振り下ろして
+
+* Sense s-1906620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5fa94c901040dfee77bed639129266563965949cd168d39006ee728b1624c9b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1906620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: herunterbringen
+*** en-s-1906620-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: herunterschlagen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1906620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1906620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ふりおろす

@@ -1,0 +1,152 @@
+#+TITLE: 早いとこ
+#+JMDICT_ID: 1902440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はやいとこ
+#+ROMAJI: hayaitoko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1902440-001
+:PROPERTIES:
+:TEXT: 早いとこ
+:END:
+** Written form wf-1902440-002
+:PROPERTIES:
+:TEXT: 早いところ
+:END:
+** Written form wf-1902440-003
+:PROPERTIES:
+:TEXT: 早い所
+:END:
+** Reading rd-1902440-001
+:PROPERTIES:
+:TEXT: はやいとこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 早いとこ
+- 早い所
+** Reading rd-1902440-002
+:PROPERTIES:
+:TEXT: はやいところ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 早いところ
+- 早い所
+
+* Sense s-1902440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c00691ffd8df086f1c23a193635bff17d70d7f72646e3b93375711d21a29e407
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- adv
+*** Cross-references
+- 早いこと・はやいこと
+** English glosses
+- promptly
+- quickly
+** Ukrainian glosses
+*** uk-s-1902440-001-001
+:PROPERTIES:
+:END:
+- text :: швиденько; не гаючись
+** Learner notes
+*** note-s-1902440-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1902440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 早いとこ宿題を終わらせなさい。
+- READING :: はやいとこしゅくだいをおわらせなさい。
+- UK :: Швиденько закінчуй домашнє завдання.
+- FOCUS :: 早いとこ
+
+* Sense s-1902440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d99bda5f3fbcdbe59f2bb3200ce1a1b16ad9c6493f578b8f87cf442a64bbe6f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1902440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eilig
+*** en-s-1902440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schnell
+*** en-s-1902440-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zügig
+** Ukrainian glosses
+
+* Sense s-1902440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9dfc2ccd146aff344f2ff319fbefbbf36c77b005d0f6f32a81e1e4663c8f41c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1902440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: azonnal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1902440-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1902440-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: はやいところ
