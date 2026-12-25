@@ -1,0 +1,114 @@
+#+TITLE: 村翁
+#+JMDICT_ID: 1890100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そんおう
+#+ROMAJI: sonou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1890100-001
+:PROPERTIES:
+:TEXT: 村翁
+:END:
+** Reading rd-1890100-001
+:PROPERTIES:
+:TEXT: そんおう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1890100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 685fe180839d50272587f3438f84d1b3c585096a9cb4e904186212d26015152e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- village elder
+** Ukrainian glosses
+*** uk-s-1890100-001-001
+:PROPERTIES:
+:END:
+- text :: сільський старійшина
+** Learner notes
+*** note-s-1890100-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1890100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 村翁が昔の祭りについて話してくれた。
+- READING :: そんおうがむかしのまつりについてはなしてくれた。
+- UK :: Сільський старійшина розповів нам про давні свята.
+- FOCUS :: 村翁
+
+* Sense s-1890100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4538ca04bf481a1c9cd9d4f4da08a9e0d0d8ce133400e2e0408c57776a7408a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1890100-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: el anciano o viejo de la aldea
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1890100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1890100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: そんおう
+** Accent accent-rd-1890100-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1890100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: そんおう

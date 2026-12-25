@@ -1,0 +1,100 @@
+#+TITLE: 租庸調
+#+JMDICT_ID: 1890160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そようちょう
+#+ROMAJI: soyouchou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1890160-001
+:PROPERTIES:
+:TEXT: 租庸調
+:END:
+** Reading rd-1890160-001
+:PROPERTIES:
+:TEXT: そようちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1890160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f48dcd2f9c698bb1069f6602acda26c2a649604ceb5f46981e7726b43eb1a07
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- corvee
+- taxes in kind or service (ritsuryō system)
+** Ukrainian glosses
+*** uk-s-1890160-001-001
+:PROPERTIES:
+:END:
+- text :: со-йо-чьо
+** Learner notes
+*** note-s-1890160-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: податки рисом, працею й натурою за системою рицурьо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1890160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 奈良時代の農民は租庸調を納めた。
+- READING :: ならじだいののうみんはそようちょうをおさめた。
+- UK :: Селяни доби Нара сплачували податки рисом, працею й натурою.
+- FOCUS :: 租庸調
+
+* Sense s-1890160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ed99f87e0d8f466b84e2da205ed72a748cc78b3838f7b7294ada4199698a2389
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1890160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Besteuerung durch Naturalienabgaben und Frondienst (im Ritsuryō-System)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1890160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1890160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: そようちょう

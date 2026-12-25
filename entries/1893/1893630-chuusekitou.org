@@ -1,0 +1,122 @@
+#+TITLE: 沖積統
+#+JMDICT_ID: 1893630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうせきとう
+#+ROMAJI: chuusekitou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1893630-001
+:PROPERTIES:
+:TEXT: 沖積統
+:END:
+** Reading rd-1893630-001
+:PROPERTIES:
+:TEXT: ちゅうせきとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1893630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c30db5c7b8890e84c643a7a36ee7967271216b365b622c37ddf032e29ee07bcf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- alluvial series
+** Ukrainian glosses
+*** uk-s-1893630-001-001
+:PROPERTIES:
+:END:
+- text :: алювіальна серія (відклади)
+** Learner notes
+*** note-s-1893630-001-001
+:PROPERTIES:
+:END:
+- UK :: Геологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1893630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この平野は沖積統の地層でできている。
+- READING :: このへいやはちゅうせきとうのちそうでできている。
+- UK :: Ця рівнина складається з алювіальних відкладів.
+- FOCUS :: 沖積統
+
+* Sense s-1893630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 303abe83a8d18d3054b7c7125cea5b6f149b257c1941ae1e997fae33382c8a26
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1893630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alluviale Ablagerung
+*** en-s-1893630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Alluvium
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1893630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1893630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ちゅうせきとう
+** Accent accent-rd-1893630-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1893630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ちゅうせきとう

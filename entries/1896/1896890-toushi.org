@@ -1,0 +1,97 @@
+#+TITLE: 藤氏
+#+JMDICT_ID: 1896890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうし
+#+ROMAJI: toushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1896890-001
+:PROPERTIES:
+:TEXT: 藤氏
+:END:
+** Reading rd-1896890-001
+:PROPERTIES:
+:TEXT: とうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1896890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d4ee74e2c99b17f30b5d6c002d14e07bacc5c62e8cffd6df78def4dd879d1f56
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Fujiwara family
+** Ukrainian glosses
+*** uk-s-1896890-001-001
+:PROPERTIES:
+:END:
+- text :: рід Фуджівара
+** Learner notes
+*** note-s-1896890-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1896890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平安時代、藤氏が朝廷で力を持っていた。
+- READING :: へいあんじだい、とうしがちょうていでちからをもっていた。
+- UK :: За доби Хейан рід Фуджівара мав велику силу при дворі.
+- FOCUS :: 藤氏
+
+* Sense s-1896890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5d97ca516ce5334779bfef09c424459ab5219440c2c9efaadf4429af4ff01d01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1896890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fujiwara-Klan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1896890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1896890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とうし
