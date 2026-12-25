@@ -1,0 +1,113 @@
+#+TITLE: クリアビジョン
+#+JMDICT_ID: 1926330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クリアビジョン
+#+ROMAJI: kuriabijon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926330-001
+:PROPERTIES:
+:TEXT: クリアビジョン
+:NO_KANJI: false
+:END:
+** Reading rd-1926330-002
+:PROPERTIES:
+:TEXT: クリア・ビジョン
+:NO_KANJI: false
+:END:
+
+* Sense s-1926330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29f5a811a2ebf204b19dc0de10dbeb81ac5f8cb876a83b6f13df9c8a6e296a53
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1926330-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: clear vision
+** English glosses
+- Extended Definition Television
+- EDTV
+** Ukrainian glosses
+*** uk-s-1926330-001-001
+:PROPERTIES:
+:END:
+- text :: телебачення підвищеної чіткості (EDTV)
+** Learner notes
+*** note-s-1926330-001-001
+:PROPERTIES:
+:END:
+- UK :: Японський стандарт кінця 1980-х.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 当時のテレビはクリアビジョンで画面がきれいになった。
+- READING :: とうじのてれびはくりあびじょんでがめんがきれいになった。
+- UK :: Тодішні телевізори завдяки стандарту підвищеної чіткості давали чистіше зображення.
+- FOCUS :: クリアビジョン
+
+* Sense s-1926330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a43a4a9cbe1e8c0dacc854a1e31fc81d2984fe156bf65d8102c148c3b368309e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: EDTV
+*** en-s-1926330-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hoch auflösendes Fernsehen (ein Fernsehstandard für Breitbild-Fernsehen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クリアビジョン

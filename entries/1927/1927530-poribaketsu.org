@@ -1,0 +1,106 @@
+#+TITLE: ポリバケツ
+#+JMDICT_ID: 1927530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポリバケツ
+#+ROMAJI: poribaketsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927530-001
+:PROPERTIES:
+:TEXT: ポリバケツ
+:NO_KANJI: false
+:END:
+** Reading rd-1927530-002
+:PROPERTIES:
+:TEXT: ポリ・バケツ
+:NO_KANJI: false
+:END:
+
+* Sense s-1927530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cc5541f70110a8d7f88c6845c4539772e2a097a65d00a75fefdbe4b0d6c3ded3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- polyethylene bucket
+** Ukrainian glosses
+*** uk-s-1927530-001-001
+:PROPERTIES:
+:END:
+- text :: пластикове відро
+** Learner notes
+*** note-s-1927530-001-001
+:PROPERTIES:
+:END:
+- UK :: Поліетиленове; скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ポリバケツに水をくんで花に水をやった。
+- READING :: ぽりばけつにみずをくんではなにみずをやった。
+- UK :: Я набрав води в пластикове відро й полив квіти.
+- FOCUS :: ポリバケツ
+
+* Sense s-1927530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ba659a73bddf991360a341fd6837a8782951b925597734a66adb439419113f54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Plastikeimer
+*** en-s-1927530-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eimer aus Polyethylen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ポリバケツ

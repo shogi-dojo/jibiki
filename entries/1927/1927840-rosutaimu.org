@@ -1,0 +1,202 @@
+#+TITLE: ロスタイム
+#+JMDICT_ID: 1927840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロスタイム
+#+ROMAJI: rosutaimu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927840-001
+:PROPERTIES:
+:TEXT: ロスタイム
+:NO_KANJI: false
+:END:
+** Reading rd-1927840-002
+:PROPERTIES:
+:TEXT: ロス・タイム
+:NO_KANJI: false
+:END:
+
+* Sense s-1927840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 262b1d4e6f0201745c6a26e8e61ac2a79b10f4ddcf50f331fd2a372257a439df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- sports
+*** Language sources
+**** Language source ls-s-1927840-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: loss time
+** English glosses
+- stoppage time
+- injury time
+- added time
+** Ukrainian glosses
+*** uk-s-1927840-001-001
+:PROPERTIES:
+:END:
+- text :: додатковий час (у матчі)
+** Learner notes
+*** note-s-1927840-001-001
+:PROPERTIES:
+:END:
+- UK :: Спорт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ロスタイムにゴールが決まって、チームが勝った。
+- READING :: ろすたいむにごーるがきまって、ちーむがかった。
+- UK :: У додатковий час забили гол, і команда перемогла.
+- FOCUS :: ロスタイム
+
+* Sense s-1927840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 748835f5b98ca162da22a537165001679ed5f6baa378bc759ad715704f06f752
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lost time
+- wasted time
+** Ukrainian glosses
+*** uk-s-1927840-002-001
+:PROPERTIES:
+:END:
+- text :: втрачений час
+** Learner notes
+*** note-s-1927840-002-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1927840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 868a782561bee9209242e4cdede4947ba83b85f9c068fd2bf7a859b1f82cb0ee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927840-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verloren tijd
+** Ukrainian glosses
+
+* Sense s-1927840-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8cf5f3ef86648efb99dd74fc59249ace5e1735790d714ca12f4386419f7760b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927840-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {sportt.} blessuretijd
+** Ukrainian glosses
+
+* Sense s-1927840-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 55a05febe340d1dba1548d6030c915a4ae980ff4075a568ef8cb6d820a25c9bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927840-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vergeudete Zeit
+*** en-s-1927840-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verlorene Zeit
+** Ukrainian glosses
+
+* Sense s-1927840-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: a6b09c6453c8221439eb4d110fd4bd1b6f58fc51d1241bfc1926351d1e64d4e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927840-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterbrechungszeit (als Ausgleich)
+*** en-s-1927840-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachspielzeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ロスタイム

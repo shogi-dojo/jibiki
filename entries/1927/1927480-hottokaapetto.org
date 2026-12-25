@@ -1,0 +1,122 @@
+#+TITLE: ホットカーペット
+#+JMDICT_ID: 1927480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホットカーペット
+#+ROMAJI: hottokaapetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927480-001
+:PROPERTIES:
+:TEXT: ホットカーペット
+:NO_KANJI: false
+:END:
+** Reading rd-1927480-002
+:PROPERTIES:
+:TEXT: ホット・カーペット
+:NO_KANJI: false
+:END:
+
+* Sense s-1927480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 48d6195328dbb728eb9c320aca848d887a66058d00e207e4fc16acb16b1e2989
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1927480-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: hot carpet
+** English glosses
+- electric carpet
+** Ukrainian glosses
+*** uk-s-1927480-001-001
+:PROPERTIES:
+:END:
+- text :: килимок з електропідігрівом
+** Learner notes
+*** note-s-1927480-001-001
+:PROPERTIES:
+:END:
+- UK :: Побутова техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬はリビングにホットカーペットを敷いている。
+- READING :: ふゆはりびんぐにほっとかーぺっとをしいている。
+- UK :: Узимку у вітальні в нас лежить килимок з електропідігрівом.
+- FOCUS :: ホットカーペット
+
+* Sense s-1927480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c0da43d6f5a0838c3ac95402dbf896f78018f276a33d230dc7bdbbfb86395f98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927480-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrisch tapijt
+** Ukrainian glosses
+
+* Sense s-1927480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dc34ce151bfa509e053d314581a18b7ed83f396e3483888b21a3432fd6ef237c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927480-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heizteppich
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ホットカーペット

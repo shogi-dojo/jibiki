@@ -1,0 +1,99 @@
+#+TITLE: 火災報知器
+#+JMDICT_ID: 1931250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かさいほうちき
+#+ROMAJI: kasaihouchiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1931250-001
+:PROPERTIES:
+:TEXT: 火災報知器
+:END:
+** Reading rd-1931250-001
+:PROPERTIES:
+:TEXT: かさいほうちき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1931250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3555fb803eb109e1ecd640e377143265068c4a57c1aa7d7ca5534d24df12243d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 火災報知機・かさいほうちき
+** English glosses
+- fire alarm
+** Ukrainian glosses
+*** uk-s-1931250-001-001
+:PROPERTIES:
+:END:
+- text :: пожежна сигналізація
+** Learner notes
+*** note-s-1931250-001-001
+:PROPERTIES:
+:END:
+- UK :: Безпека.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1931250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 台所の煙で火災報知器が鳴った。
+- READING :: だいどころのけむりでかさいほうちきがなった。
+- UK :: Від диму на кухні спрацювала пожежна сигналізація.
+- FOCUS :: 火災報知器
+
+* Sense s-1931250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7382c84e4169137e5f997cfcbe213001423e9ba572f3d0e99261e49d6fe2e69c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1931250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuermelder
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1931250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1931250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かさいほうちき

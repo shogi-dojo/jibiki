@@ -1,0 +1,93 @@
+#+TITLE: イチボ
+#+JMDICT_ID: 1925970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イチボ
+#+ROMAJI: ichibo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1925970-001
+:PROPERTIES:
+:TEXT: イチボ
+:NO_KANJI: false
+:END:
+
+* Sense s-1925970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb9315adbb9051a7340c7fee88ac5b0b4f706096511c773cdc3983d148a44abd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- aitchbone (meat)
+- round
+- hip
+** Ukrainian glosses
+*** uk-s-1925970-001-001
+:PROPERTIES:
+:END:
+- text :: кострець
+** Learner notes
+*** note-s-1925970-001-001
+:PROPERTIES:
+:END:
+- UK :: Яловичий відруб.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1925970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 焼肉屋でイチボを注文した。
+- READING :: やきにくやでいちぼをちゅうもんした。
+- UK :: У ресторані якініку я замовив кострець.
+- FOCUS :: イチボ
+
+* Sense s-1925970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdfc585ac59005762de5ac46a3fd3513d7851f95b9485613952aac703758c9b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1925970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rückenstück (eines Rindes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1925970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1925970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: イチボ

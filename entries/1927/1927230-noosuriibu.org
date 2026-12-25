@@ -1,0 +1,130 @@
+#+TITLE: ノースリーブ
+#+JMDICT_ID: 1927230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ノースリーブ
+#+ROMAJI: noosuriibu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927230-001
+:PROPERTIES:
+:TEXT: ノースリーブ
+:NO_KANJI: false
+:END:
+** Reading rd-1927230-002
+:PROPERTIES:
+:TEXT: ノー・スリーブ
+:NO_KANJI: false
+:END:
+** Reading rd-1927230-003
+:PROPERTIES:
+:TEXT: ノースリーヴ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1927230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2835842af9327b01d2e94aca81187ef414df11ff54c88f76c67f2ca08986ed32
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Language sources
+**** Language source ls-s-1927230-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: no sleeve
+** English glosses
+- sleeveless clothing
+** Ukrainian glosses
+*** uk-s-1927230-001-001
+:PROPERTIES:
+:END:
+- text :: без рукавів; одяг без рукавів
+** Learner notes
+*** note-s-1927230-001-001
+:PROPERTIES:
+:END:
+- UK :: Від no sleeve.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏はノースリーブのワンピースで過ごす。
+- READING :: なつはのーすりーぶのわんぴーすですごす。
+- UK :: Улітку я ходжу в сукні без рукавів.
+- FOCUS :: ノースリーブ
+
+* Sense s-1927230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 809bfa906c6f40eadfe549dd07d651df19c06b32edd69e0170e3097c86590780
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ärmellos
+** Ukrainian glosses
+
+* Sense s-1927230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bb9311c602c45550bdb8ef9d4113e1a415b1e7e02d5b9887fc57b4564d4a5361
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927230-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ujjatlan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ノースリーブ

@@ -1,0 +1,138 @@
+#+TITLE: ムーンフェース
+#+JMDICT_ID: 1927600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ムーンフェース
+#+ROMAJI: muunfeesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927600-001
+:PROPERTIES:
+:TEXT: ムーンフェース
+:NO_KANJI: false
+:END:
+** Reading rd-1927600-002
+:PROPERTIES:
+:TEXT: ムーンフェイス
+:NO_KANJI: false
+:END:
+** Reading rd-1927600-003
+:PROPERTIES:
+:TEXT: ムーン・フェース
+:NO_KANJI: false
+:END:
+** Reading rd-1927600-004
+:PROPERTIES:
+:TEXT: ムーン・フェイス
+:NO_KANJI: false
+:END:
+
+* Sense s-1927600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8eacf3398bb5e5525bd52f561bb3750d4b80bb7b77dc5592716b002c1cd9d8a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1927600-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: moon face
+** English glosses
+- swollen face
+- puffy face
+** Ukrainian glosses
+*** uk-s-1927600-001-001
+:PROPERTIES:
+:END:
+- text :: кругле набрякле обличчя
+** Learner notes
+*** note-s-1927600-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичне: побічна дія ліків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父の腕時計にはムーンフェースが付いていて、月の形がわかる。
+- READING :: ちちのうでどけいにはむーんふぇーすがついていて、つきのかたちがわかる。
+- UK :: На батьковому годиннику є індикатор фаз місяця.
+- FOCUS :: ムーンフェース
+
+* Sense s-1927600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d762f809869407566ec6defa8ce0a1d78946b54cd924a2a0cab9dbc6b625b640
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- moon display on a watch indicating am or pm (usually analogue)
+** Ukrainian glosses
+*** uk-s-1927600-002-001
+:PROPERTIES:
+:END:
+- text :: індикатор фаз місяця на годиннику
+** Learner notes
+*** note-s-1927600-002-001
+:PROPERTIES:
+:END:
+- UK :: Годинникарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1927600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 18269ab763075336353d472f41f5911b3cdbdf1b61d712d95d847a10975766b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mondgesicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ムーンフェース

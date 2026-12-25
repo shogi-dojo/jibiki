@@ -1,0 +1,115 @@
+#+TITLE: 環境基準
+#+JMDICT_ID: 1932320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんきょうきじゅん
+#+ROMAJI: kankyoukijun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1932320-001
+:PROPERTIES:
+:TEXT: 環境基準
+:END:
+** Reading rd-1932320-001
+:PROPERTIES:
+:TEXT: かんきょうきじゅん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1932320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2dcacfe34dd4c4c516c522cc95f057c8aaf65a47ee4e648a12c6c29808d5115f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- environmental standard
+** Ukrainian glosses
+*** uk-s-1932320-001-001
+:PROPERTIES:
+:END:
+- text :: екологічний стандарт
+** Learner notes
+*** note-s-1932320-001-001
+:PROPERTIES:
+:END:
+- UK :: Нормативи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1932320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この川の水は環境基準を満たしている。
+- READING :: このかわのみずはかんきょうきじゅんをみたしている。
+- UK :: Вода в цій річці відповідає екологічним стандартам.
+- FOCUS :: 環境基準
+
+* Sense s-1932320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8fb3c08f9c8eebaaa21567fb2e742a04600bad61ffd1f31c67a81d1e1a338e53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1932320-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: milieustandaard
+** Ukrainian glosses
+
+* Sense s-1932320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 34c9bf08e198922aa3f54b3856990f5273f4d7781f21ac7c0188c6321fd81bb8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1932320-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umweltstandard
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1932320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1932320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんきょうきじゅん

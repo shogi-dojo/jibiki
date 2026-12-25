@@ -1,0 +1,112 @@
+#+TITLE: ダイヤモンドゲーム
+#+JMDICT_ID: 1926950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ダイヤモンドゲーム
+#+ROMAJI: daiyamondogeemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926950-001
+:PROPERTIES:
+:TEXT: ダイヤモンドゲーム
+:NO_KANJI: false
+:END:
+** Reading rd-1926950-002
+:PROPERTIES:
+:TEXT: ダイヤモンド・ゲーム
+:NO_KANJI: false
+:END:
+
+* Sense s-1926950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f45469f568e28f2308f1d74209873110811c4f88b9e74faa947fc95b46670e04
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1926950-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: diamond game
+** English glosses
+- Chinese checkers
+** Ukrainian glosses
+*** uk-s-1926950-001-001
+:PROPERTIES:
+:END:
+- text :: китайські шашки
+** Learner notes
+*** note-s-1926950-001-001
+:PROPERTIES:
+:END:
+- UK :: Настільна гра.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 正月に家族でダイヤモンドゲームをした。
+- READING :: しょうがつにかぞくでだいやもんどげーむをした。
+- UK :: На Новий рік ми всією родиною грали в китайські шашки.
+- FOCUS :: ダイヤモンドゲーム
+
+* Sense s-1926950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e65584bf14eaf5e2e58e126b21246c376494923ffcb239c27e92dc34d591076b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halma
+*** en-s-1926950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halmaspiel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ダイヤモンドゲーム

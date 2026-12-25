@@ -1,0 +1,183 @@
+#+TITLE: タッチアップ
+#+JMDICT_ID: 1926910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タッチアップ
+#+ROMAJI: tatchiappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926910-001
+:PROPERTIES:
+:TEXT: タッチアップ
+:NO_KANJI: false
+:END:
+** Reading rd-1926910-002
+:PROPERTIES:
+:TEXT: タッチ・アップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1926910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bbdf4e0f6e5b76d2c7378e7ce1ae5161da219721e34dce5816127afdcc15d48f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Fields
+- baseb
+*** Language sources
+**** Language source ls-s-1926910-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: touch up
+** English glosses
+- tag up
+** Ukrainian glosses
+*** uk-s-1926910-001-001
+:PROPERTIES:
+:END:
+- text :: таґ-ап
+** Learner notes
+*** note-s-1926910-001-001
+:PROPERTIES:
+:END:
+- UK :: Бейсбол: бігун торкається бази перед ривком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1926910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8732f9089c68fe15b09655c8e7caaf9a044c544f636ea435753b5e6fae1e892b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- touch-up (e.g. of a painting)
+** Ukrainian glosses
+*** uk-s-1926910-002-001
+:PROPERTIES:
+:END:
+- text :: підмальовка; дрібне підправлення
+** Learner notes
+*** note-s-1926910-002-001
+:PROPERTIES:
+:END:
+- UK :: Фарби, фото.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926910-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 車の小さな傷をタッチアップで直した。
+- READING :: くるまのちいさなきずをたっちあっぷでなおした。
+- UK :: Невелику подряпину на машині підфарбували.
+- FOCUS :: タッチアップ
+
+* Sense s-1926910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b1c75e9b0adb3366288db87a26fae7cc2f63dfd03aa81d5bb9f15fe1c9b91e1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einen Tag-up machen
+*** en-s-1926910-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tag-up
+** Ukrainian glosses
+
+* Sense s-1926910-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1b4968f977655e18d564ea451f37311a34e266d55ef2c832d2fb25499295337e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926910-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rückkehr zur Base
+** Ukrainian glosses
+
+* Sense s-1926910-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: df8e2e5955c9a2dc57905d560a36239e0ffabdde5949bc3dc6482ad549390f88
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926910-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausbesserungsarbeit
+*** en-s-1926910-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbesserung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: タッチアップ

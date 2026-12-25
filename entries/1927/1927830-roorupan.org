@@ -1,0 +1,197 @@
+#+TITLE: ロールパン
+#+JMDICT_ID: 1927830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロールパン
+#+ROMAJI: roorupan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927830-001
+:PROPERTIES:
+:TEXT: ロールパン
+:NO_KANJI: false
+:END:
+** Reading rd-1927830-002
+:PROPERTIES:
+:TEXT: ロール・パン
+:NO_KANJI: false
+:END:
+
+* Sense s-1927830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 774f5772e67346e7b55f45b633ee9f5e500c8f66e877120c13b0c7fe50e61d45
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1927830-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: part
+:WASEI: false
+:END:
+- text :: roll
+**** Language source ls-s-1927830-001-002
+:PROPERTIES:
+:LANG: por
+:TYPE: part
+:WASEI: false
+:END:
+- text :: pão
+** English glosses
+- bread roll
+** Ukrainian glosses
+*** uk-s-1927830-001-001
+:PROPERTIES:
+:END:
+- text :: булочка
+** Learner notes
+*** note-s-1927830-001-001
+:PROPERTIES:
+:END:
+- UK :: Маленька здобна булка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝ご飯はロールパンとコーヒーだった。
+- READING :: あさごはんはろーるぱんとこーひーだった。
+- UK :: На сніданок були булочки й кава.
+- FOCUS :: ロールパン
+
+* Sense s-1927830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f0e36959ff4907858a06cde801a0a7e8e03d5c3f8c3ba82825b39081dcd5fc51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927830-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zacht puntbroodje
+*** en-s-1927830-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± {Belg.N.} sandwich
+** Ukrainian glosses
+
+* Sense s-1927830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9057dedb9a6b86d0eb5fa9512b16aa8787b02f7eb05b393ff349a01433574a69
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Semmel
+*** en-s-1927830-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brötchen
+** Ukrainian glosses
+
+* Sense s-1927830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 952dc75920c62ee323e1bd5641993ca322dd90f554117ce2ddce33b96b367666
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927830-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) roll (и) パン) булочка
+** Ukrainian glosses
+
+* Sense s-1927830-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 45a863ed1ccbdc732256a6d47d1c472026330b9d1ff0492410348cd7ddcc0932
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927830-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fralla
+*** en-s-1927830-005-002
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: baguette
+*** en-s-1927830-005-003
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: macka
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ロールパン

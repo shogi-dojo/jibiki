@@ -1,0 +1,96 @@
+#+TITLE: ガラスウール
+#+JMDICT_ID: 1926250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガラスウール
+#+ROMAJI: garasuuuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926250-001
+:PROPERTIES:
+:TEXT: ガラスウール
+:NO_KANJI: false
+:END:
+** Reading rd-1926250-002
+:PROPERTIES:
+:TEXT: ガラス・ウール
+:NO_KANJI: false
+:END:
+
+* Sense s-1926250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3391a240f580ebac4a4c1c137681c6a523ce0b6032303632a36a63f8724fcda1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- glass wool
+** Ukrainian glosses
+*** uk-s-1926250-001-001
+:PROPERTIES:
+:END:
+- text :: скловата
+** Learner notes
+*** note-s-1926250-001-001
+:PROPERTIES:
+:END:
+- UK :: Теплоізоляція.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 壁の中にガラスウールを入れて、家を暖かくした。
+- READING :: かべのなかにがらすうーるをいれて、いえをあたたかくした。
+- UK :: Щоб у будинку було тепло, у стіни заклали скловату.
+- FOCUS :: ガラスウール
+
+* Sense s-1926250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 83c9aaa8f9d0ed3f93f375d0f00ab646609a7601eaac8653ca5c0ec3b3152f71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glaswolle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ガラスウール

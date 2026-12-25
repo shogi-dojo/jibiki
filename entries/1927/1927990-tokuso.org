@@ -1,0 +1,102 @@
+#+TITLE: 特措
+#+JMDICT_ID: 1927990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とくそ
+#+ROMAJI: tokuso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1927990-001
+:PROPERTIES:
+:TEXT: 特措
+:END:
+** Reading rd-1927990-001
+:PROPERTIES:
+:TEXT: とくそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1927990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 86e36c99ee5d1ee66d6f7e260c70456964f0a929b48bcc3b80e187250aa965fd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 特別措置
+** English glosses
+- special measure
+- special measures
+** Ukrainian glosses
+*** uk-s-1927990-001-001
+:PROPERTIES:
+:END:
+- text :: спеціальний захід
+** Learner notes
+*** note-s-1927990-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 特別措置.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今回の災害には特措が必要だと市長は述べた。
+- READING :: こんかいのさいがいにはとくそがひつようだとしちょうはのべた。
+- UK :: Мер заявив, що для подолання цього лиха потрібні спеціальні заходи.
+- FOCUS :: 特措
+
+* Sense s-1927990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 32b18549f5fd8e90b69fab55c42135e4715798a4064d623632366851137e23a4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sondermaßnahmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: とくそ

@@ -1,0 +1,132 @@
+#+TITLE: 缶ビール
+#+JMDICT_ID: 1932400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんビール
+#+ROMAJI: kanbiiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1932400-001
+:PROPERTIES:
+:TEXT: 缶ビール
+:END:
+** Reading rd-1932400-001
+:PROPERTIES:
+:TEXT: かんビール
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1932400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd428d4b969c21397ebb3c421867c1ae6af0a446aaad8c52bd25817e5b0b5e38
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- canned beer
+- can of beer
+** Ukrainian glosses
+*** uk-s-1932400-001-001
+:PROPERTIES:
+:END:
+- text :: пиво в банці; банка пива
+** Learner notes
+*** note-s-1932400-001-001
+:PROPERTIES:
+:END:
+- UK :: Напої.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1932400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父は仕事の後に缶ビールを一本飲む。
+- READING :: ちちはしごとのあとにかんびーるをいっぽんのむ。
+- UK :: Після роботи батько випиває банку пива.
+- FOCUS :: 缶ビール
+
+* Sense s-1932400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c4bfb4eb8f33009c9c03163725e6d30acc9ba5e098d7e544e31485c6cad68d17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1932400-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blikje bier
+*** en-s-1932400-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bier uit blik
+** Ukrainian glosses
+
+* Sense s-1932400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ae3a49435e4228c7b4820a5af599be4200ec3019e54a108225c03717d2460cb6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1932400-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dosenbier
+*** en-s-1932400-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bierdose
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1932400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1932400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんビール

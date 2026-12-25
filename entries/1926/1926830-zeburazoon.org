@@ -1,0 +1,150 @@
+#+TITLE: ゼブラゾーン
+#+JMDICT_ID: 1926830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゼブラゾーン
+#+ROMAJI: zeburazoon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926830-001
+:PROPERTIES:
+:TEXT: ゼブラゾーン
+:NO_KANJI: false
+:END:
+** Reading rd-1926830-002
+:PROPERTIES:
+:TEXT: ゼブラ・ゾーン
+:NO_KANJI: false
+:END:
+
+* Sense s-1926830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8a8355c6390fa1c2c4c3bbbe8fc23eb7e429ca69311999d5a011b78db1b67a44
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 導流帯
+*** Language sources
+**** Language source ls-s-1926830-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: zebra zone
+** English glosses
+- road area marked with diagonal white lines to guide traffic
+** Ukrainian glosses
+*** uk-s-1926830-001-001
+:PROPERTIES:
+:END:
+- text :: зона, позначена косими смугами
+** Learner notes
+*** note-s-1926830-001-001
+:PROPERTIES:
+:END:
+- UK :: Дорожня розмітка для спрямування руху.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゼブラゾーンには車を止めてはいけない。
+- READING :: ぜぶらぞーんにはくるまをとめてはいけない。
+- UK :: На ділянці з косою розміткою зупинятися заборонено.
+- FOCUS :: ゼブラゾーン
+
+* Sense s-1926830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 725da9b8f6189844fd2a539fa600a11c0b3e3d0fd38f4b63a008f6441c89fe6b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 横断歩道
+** English glosses
+- zebra crossing
+- pedestrian crossing
+** Ukrainian glosses
+*** uk-s-1926830-002-001
+:PROPERTIES:
+:END:
+- text :: пішохідний перехід «зебра»
+** Learner notes
+*** note-s-1926830-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідше.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1926830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 63311cf4f7e61c24aae9d74be43f80cc6335321a9056995764862f4cf832e296
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zebrastreifen
+** Ukrainian glosses
+
+* Sense s-1926830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0c45803a5878df21b7d4ce6c636a73e83aebb2aa4a5cffde4a326ab46eb04e70
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926830-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyalogátkelőhely
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ゼブラゾーン

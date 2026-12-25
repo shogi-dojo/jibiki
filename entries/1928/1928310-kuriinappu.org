@@ -1,0 +1,200 @@
+#+TITLE: クリーンアップ
+#+JMDICT_ID: 1928310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クリーンアップ
+#+ROMAJI: kuriinappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1928310-001
+:PROPERTIES:
+:TEXT: クリーンアップ
+:NO_KANJI: false
+:END:
+** Reading rd-1928310-002
+:PROPERTIES:
+:TEXT: クリーンナップ
+:NO_KANJI: false
+:END:
+** Reading rd-1928310-003
+:PROPERTIES:
+:TEXT: クリンナップ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-1928310-004
+:PROPERTIES:
+:TEXT: クリンアップ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-1928310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e0963e32e3b7ec5c8ff4650a9939f60765d74de132163eb1395824d2ad0e1cd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- baseb
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- クリーンアップトリオ
+** English glosses
+- heart of the batting order (3rd, 4th and 5th batters)
+- 3-4-5 hitters
+** Ukrainian glosses
+*** uk-s-1928310-001-001
+:PROPERTIES:
+:END:
+- text :: серцевина порядку відбивання
+** Learner notes
+*** note-s-1928310-001-001
+:PROPERTIES:
+:END:
+- UK :: Бейсбол: 3-й, 4-й і 5-й бетери.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1928310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この回はクリーンアップから始まる。
+- READING :: このかいはくりーんあっぷからはじまる。
+- UK :: Цей іннінг почнеться з найсильніших бетерів.
+- FOCUS :: クリーンアップ
+
+* Sense s-1928310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b9801b95a7ab28b47192bce626b7358c902a3f1dd1ec33afd5e8c5296467ea52
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cleanup
+- cleaning up
+** Ukrainian glosses
+*** uk-s-1928310-002-001
+:PROPERTIES:
+:END:
+- text :: прибирання
+** Learner notes
+*** note-s-1928310-002-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1928310-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 60715a4de563db086fd1039199c7e04b51cf96f8eb6bec5a6536103b4eab7f58
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1928310-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Saubermachen
+*** en-s-1928310-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Säubern
+*** en-s-1928310-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reinigen
+*** en-s-1928310-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufräumen
+** Ukrainian glosses
+
+* Sense s-1928310-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 655de48bbaf6242e6a2a24732f49522313ea23ac644982f868308897d34af722
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1928310-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: so guter Schlag, dass alle Läufer ein Home-in machen können
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1928310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1928310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クリーンアップ
+** Accent accent-rd-1928310-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1928310-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クリーンナップ

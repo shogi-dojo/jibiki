@@ -1,0 +1,123 @@
+#+TITLE: ウェイティング
+#+JMDICT_ID: 1926030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウェイティング
+#+ROMAJI: weitingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926030-001
+:PROPERTIES:
+:TEXT: ウェイティング
+:NO_KANJI: false
+:END:
+** Reading rd-1926030-002
+:PROPERTIES:
+:TEXT: ウエイティング
+:NO_KANJI: false
+:END:
+** Reading rd-1926030-003
+:PROPERTIES:
+:TEXT: ウェーティング
+:NO_KANJI: false
+:END:
+** Reading rd-1926030-004
+:PROPERTIES:
+:TEXT: ウエーティング
+:NO_KANJI: false
+:END:
+
+* Sense s-1926030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06eeaf092ff9198b25938e1f21e2407dc95e5be8aa619a4c5f2441a6a08afa84
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- baseb
+*** Language sources
+**** Language source ls-s-1926030-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: false
+:END:
+- text :: waiting
+** English glosses
+- tactic of avoiding hitting the ball (e.g. to tire out the pitcher)
+** Ukrainian glosses
+*** uk-s-1926030-001-001
+:PROPERTIES:
+:END:
+- text :: вичікування
+** Learner notes
+*** note-s-1926030-001-001
+:PROPERTIES:
+:END:
+- UK :: Бейсбол: тактика не бити, щоб утомити пітчера.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 打者はウェイティングで投手に球数を投げさせた。
+- READING :: だしゃはうぇいてぃんぐでとうしゅにたまかずをなげさせた。
+- UK :: Бетер вичікував, змушуючи пітчера робити більше подач.
+- FOCUS :: ウェイティング
+
+* Sense s-1926030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fccff81723aa663bb51196d3cb38102105d6dc85271176d113c8338225568ff
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- waiting
+- holding back
+- refraining
+** Ukrainian glosses
+*** uk-s-1926030-002-001
+:PROPERTIES:
+:END:
+- text :: очікування; стримування
+** Learner notes
+*** note-s-1926030-002-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-1926030-004-001
+:PROPERTIES:
+:TARGET_ID: rd-1926030-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ウエーティング

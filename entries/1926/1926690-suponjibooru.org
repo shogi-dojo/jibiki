@@ -1,0 +1,97 @@
+#+TITLE: スポンジボール
+#+JMDICT_ID: 1926690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スポンジボール
+#+ROMAJI: suponjibooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926690-001
+:PROPERTIES:
+:TEXT: スポンジボール
+:NO_KANJI: false
+:END:
+** Reading rd-1926690-002
+:PROPERTIES:
+:TEXT: スポンジ・ボール
+:NO_KANJI: false
+:END:
+
+* Sense s-1926690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 547bff1391f45b16045d9d6a74c0a5d120f9d6d1374e2aedd2226ec22e90a2aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soft ball
+- sponge ball
+** Ukrainian glosses
+*** uk-s-1926690-001-001
+:PROPERTIES:
+:END:
+- text :: м'який м'яч; поролоновий м'яч
+** Learner notes
+*** note-s-1926690-001-001
+:PROPERTIES:
+:END:
+- UK :: Іграшка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小さい子どもはスポンジボールで遊ぶと安全だ。
+- READING :: ちいさいこどもはすぽんじぼーるであそぶとあんぜんだ。
+- UK :: Малим дітям безпечно гратися поролоновим м'ячем.
+- FOCUS :: スポンジボール
+
+* Sense s-1926690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 330badaae2bc19e85c3818910d9eb830c70d1c471e796069dfb84ed03241ff47
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schaumgummiball
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: スポンジボール

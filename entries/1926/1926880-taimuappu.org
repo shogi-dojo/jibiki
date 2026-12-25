@@ -1,0 +1,158 @@
+#+TITLE: タイムアップ
+#+JMDICT_ID: 1926880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タイムアップ
+#+ROMAJI: taimuappu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926880-001
+:PROPERTIES:
+:TEXT: タイムアップ
+:NO_KANJI: false
+:END:
+** Reading rd-1926880-002
+:PROPERTIES:
+:TEXT: タイム・アップ
+:NO_KANJI: false
+:END:
+
+* Sense s-1926880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6104b5d5fd5042a20052d39c170ff7b37106f80ebda760193505aa2e158b6dbd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Language sources
+**** Language source ls-s-1926880-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: time up
+** English glosses
+- time is up
+** Ukrainian glosses
+*** uk-s-1926880-001-001
+:PROPERTIES:
+:END:
+- text :: час вийшов
+** Learner notes
+*** note-s-1926880-001-001
+:PROPERTIES:
+:END:
+- UK :: Іспити, змагання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 答えを書き終わる前にタイムアップになった。
+- READING :: こたえをかきおわるまえにたいむあっぷになった。
+- UK :: Час вийшов, перш ніж я дописав відповідь.
+- FOCUS :: タイムアップ
+
+* Sense s-1926880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df0214471ffc28cbe8de42952287e0e19853956761aba76048213dd07b1eb186
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: abgelaufene Zeit
+** Ukrainian glosses
+
+* Sense s-1926880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5261a5872a2da94e0df0ca9b912ce1678b35577f890140ae88e3d66dfc275e2f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926880-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lejárt az idő
+** Ukrainian glosses
+
+* Sense s-1926880-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: aa91dd6e69a76e2bd37bb15561993c0ad55a38a83a056a75f7e5210ac02864c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926880-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) time's up) (связ.:)タイム・アップだ время истекло; пора
+** Ukrainian glosses
+
+* Sense s-1926880-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: a57b65dd6a6fdbfc9ce7983d6d7b54a3a213fd375dc5c35ead01f7a61ac34bb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926880-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tiden är ute
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: タイムアップ

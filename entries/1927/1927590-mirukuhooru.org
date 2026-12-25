@@ -1,0 +1,132 @@
+#+TITLE: ミルクホール
+#+JMDICT_ID: 1927590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミルクホール
+#+ROMAJI: mirukuhooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1927590-001
+:PROPERTIES:
+:TEXT: ミルクホール
+:NO_KANJI: false
+:END:
+** Reading rd-1927590-002
+:PROPERTIES:
+:TEXT: ミルク・ホール
+:NO_KANJI: false
+:END:
+
+* Sense s-1927590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c5de8433626a6d4554a3f754c985d98d71077090601d689fde490070339e454
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Language sources
+**** Language source ls-s-1927590-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: milk hall
+** English glosses
+- milk bar
+*** en-s-1927590-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: small shop selling milk, sweets, snacks, limited foodstuffs, etc. (Meiji-Showa)
+** Ukrainian glosses
+*** uk-s-1927590-001-001
+:PROPERTIES:
+:END:
+- text :: молочна закусочна
+** Learner notes
+*** note-s-1927590-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: доба Мейдзі–Сьова.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1927590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は学生時代、ミルクホールで牛乳とパンを買った。
+- READING :: そふはがくせいじだい、みるくほーるでぎゅうにゅうとぱんをかった。
+- UK :: Студентом дід купував у молочній закусочній молоко й булку.
+- FOCUS :: ミルクホール
+
+* Sense s-1927590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 58fd723652b7ef0cceb3b34774bbc2b935fca6fae4e213b30aafa1e7eccd8da5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Milchbar
+** Ukrainian glosses
+
+* Sense s-1927590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 536c873beccaf923811fae6b6afa202410f758a869d179690afcc1438d3f12fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1927590-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((амер.) milk hall) молочное кафе, кафе-молочная
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1927590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1927590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ミルクホール

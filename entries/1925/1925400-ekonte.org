@@ -1,0 +1,124 @@
+#+TITLE: 絵コンテ
+#+JMDICT_ID: 1925400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えコンテ
+#+ROMAJI: ekonte
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1925400-001
+:PROPERTIES:
+:TEXT: 絵コンテ
+:END:
+** Written form wf-1925400-002
+:PROPERTIES:
+:TEXT: 画コンテ
+:END:
+** Reading rd-1925400-001
+:PROPERTIES:
+:TEXT: えコンテ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1925400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4b712b35e343f6bbad5f385b7db0a19fc58426599900bbc9aa59ced8b428053d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- コンティニュイティ
+** English glosses
+- storyboard (film, television)
+- design for a series of movie scenes
+** Ukrainian glosses
+*** uk-s-1925400-001-001
+:PROPERTIES:
+:END:
+- text :: розкадровка
+** Learner notes
+*** note-s-1925400-001-001
+:PROPERTIES:
+:END:
+- UK :: Кіно, анімація.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1925400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 監督はアニメの絵コンテを描いている。
+- READING :: かんとくはあにめのえこんてをかいている。
+- UK :: Режисер малює розкадровку аніме.
+- FOCUS :: 絵コンテ
+
+* Sense s-1925400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9c695c093586ff884c775f3b37a7d248cfedf787a527f1e367858e56b80f9143
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1925400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Storyboard
+** Ukrainian glosses
+
+* Sense s-1925400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1e5f5ed193f04d5f925e4f68824ae13cf8c1f0bef25e9f5b7265aab1f8716d76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1925400-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dibujos (storyboard)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1925400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1925400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えコンテ

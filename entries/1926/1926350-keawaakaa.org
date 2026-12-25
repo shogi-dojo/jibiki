@@ -1,0 +1,98 @@
+#+TITLE: ケアワーカー
+#+JMDICT_ID: 1926350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ケアワーカー
+#+ROMAJI: keawaakaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1926350-001
+:PROPERTIES:
+:TEXT: ケアワーカー
+:NO_KANJI: false
+:END:
+** Reading rd-1926350-002
+:PROPERTIES:
+:TEXT: ケア・ワーカー
+:NO_KANJI: false
+:END:
+
+* Sense s-1926350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3ca47942b3a7607a8558b25568c0872944f7da4d157549ee30b1948b2fb72823
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- care worker
+- nursing care worker
+- home care worker
+** Ukrainian glosses
+*** uk-s-1926350-001-001
+:PROPERTIES:
+:END:
+- text :: доглядальник; соціальний працівник
+** Learner notes
+*** note-s-1926350-001-001
+:PROPERTIES:
+:END:
+- UK :: Догляд за літніми.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1926350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は介護施設でケアワーカーとして働いている。
+- READING :: あねはかいごしせつでけあわーかーとしてはたらいている。
+- UK :: Старша сестра працює доглядальницею в будинку для літніх.
+- FOCUS :: ケアワーカー
+
+* Sense s-1926350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c017733a05d5bfefdc0dfa9723f4cbc8ee26d1f548e546bba87f8671dd35a8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1926350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Angestellter in Pflegeberufen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1926350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1926350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ケアワーカー
