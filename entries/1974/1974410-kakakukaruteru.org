@@ -1,0 +1,97 @@
+#+TITLE: 価格カルテル
+#+JMDICT_ID: 1974410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かかくカルテル
+#+ROMAJI: kakakukaruteru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1974410-001
+:PROPERTIES:
+:TEXT: 価格カルテル
+:END:
+** Reading rd-1974410-001
+:PROPERTIES:
+:TEXT: かかくカルテル
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1974410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 110842da43122b7a580411007720e3e7ced20e58549540bb4d090c6a553e6c03
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- price cartel
+** Ukrainian glosses
+*** uk-s-1974410-001-001
+:PROPERTIES:
+:END:
+- text :: ціновий картель
+** Learner notes
+*** note-s-1974410-001-001
+:PROPERTIES:
+:END:
+- UK :: Змова про ціни.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1974410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: メーカーが価格カルテルを結んで罰せられた。
+- READING :: めーかーがかかくかるてるをむすんでばっせられた。
+- UK :: Виробників покарали за ціновий картель.
+- FOCUS :: 価格カルテル
+
+* Sense s-1974410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: caa7a21ae4157ccbcc2c1216ab590c25321717d7889ff7d8ab7f073e97aec594
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Preiskartell
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1974410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1974410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かかくカルテル

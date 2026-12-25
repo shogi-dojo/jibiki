@@ -1,0 +1,107 @@
+#+TITLE: ヤミ米
+#+JMDICT_ID: 1970850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やみごめ
+#+ROMAJI: yamigome
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1970850-001
+:PROPERTIES:
+:TEXT: ヤミ米
+:END:
+** Written form wf-1970850-002
+:PROPERTIES:
+:TEXT: 闇米
+:END:
+** Written form wf-1970850-003
+:PROPERTIES:
+:TEXT: やみ米
+:END:
+** Reading rd-1970850-001
+:PROPERTIES:
+:TEXT: やみごめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1970850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 852b498bf239fcd6f6d9357834111ec265d37c8436d624c801f382499ed12261
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- black-market rice
+** Ukrainian glosses
+*** uk-s-1970850-001-001
+:PROPERTIES:
+:END:
+- text :: рис із чорного ринку
+** Learner notes
+*** note-s-1970850-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія: рис поза державною системою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1970850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦後はヤミ米を買わないと生活できなかった。
+- READING :: せんごはやみごめをかわないとせいかつできなかった。
+- UK :: Після війни без рису з чорного ринку було не прожити.
+- FOCUS :: ヤミ米
+
+* Sense s-1970850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 86c43c6b69d03a99bdff9a30d69127df9324f5049b4f9140fd26ec7bddcdca1a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970850-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arroz del mercado negro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1970850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1970850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: やみごめ

@@ -1,0 +1,139 @@
+#+TITLE: 可変コンデンサー
+#+JMDICT_ID: 1974630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かへんコンデンサー
+#+ROMAJI: kahenkondensaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1974630-001
+:PROPERTIES:
+:TEXT: 可変コンデンサー
+:END:
+** Reading rd-1974630-001
+:PROPERTIES:
+:TEXT: かへんコンデンサー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1974630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c892219bb83117df72768795d9fb06bc3711f9ecb98d31d0fb6c5a731f683f6a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- variable condenser
+** Ukrainian glosses
+*** uk-s-1974630-001-001
+:PROPERTIES:
+:END:
+- text :: конденсатор змінної ємності
+** Learner notes
+*** note-s-1974630-001-001
+:PROPERTIES:
+:END:
+- UK :: Радіотехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1974630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔のラジオは可変コンデンサーで局を選んだ。
+- READING :: むかしのらじおはかへんこんでんさーできょくをえらんだ。
+- UK :: У старих радіо станцію налаштовували конденсатором змінної ємності.
+- FOCUS :: 可変コンデンサー
+
+* Sense s-1974630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b822e8fa5a27b4707c0f927fb253ba9330ccb959fc87b6adb6d43d6048cd778
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: veränderlicher Kondensator
+*** en-s-1974630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regelbarer Kondensator
+*** en-s-1974630-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Drehkondensator
+*** en-s-1974630-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abstimmkondensator
+** Ukrainian glosses
+
+* Sense s-1974630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2544d99d4e474c058340153eaa00674c648dde461466352a9a8a13a0eef96156
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974630-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: változó kapacitású kondenzátor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1974630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1974630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かへんコンデンサー

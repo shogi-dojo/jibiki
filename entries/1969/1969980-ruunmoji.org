@@ -1,0 +1,187 @@
+#+TITLE: ルーン文字
+#+JMDICT_ID: 1969980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ルーンもじ
+#+ROMAJI: ruunmoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1969980-001
+:PROPERTIES:
+:TEXT: ルーン文字
+:END:
+** Reading rd-1969980-001
+:PROPERTIES:
+:TEXT: ルーンもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1969980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a2a6f3738577e48ecf145ed6c21d1ed3ae72b148095c9f3befe8bcc6ece802c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- runes
+** Ukrainian glosses
+*** uk-s-1969980-001-001
+:PROPERTIES:
+:END:
+- text :: руни; рунічне письмо
+** Learner notes
+*** note-s-1969980-001-001
+:PROPERTIES:
+:END:
+- UK :: Давньогерманське письмо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1969980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 石にルーン文字が刻まれていた。
+- READING :: いしにるーんもじがきざまれていた。
+- UK :: На камені були вирізьблені руни.
+- FOCUS :: ルーン文字
+
+* Sense s-1969980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e608b53eb9f1afac06a3ec0d564231ed26605cda850a338bb314023886d5e1a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1969980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Runenschrift
+*** en-s-1969980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rune
+** Ukrainian glosses
+
+* Sense s-1969980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a48ac18d682e1f9fdb3b528401b1609b3698d77e69be2c00145904f63a5479da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1969980-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bájolás
+*** en-s-1969980-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bűvös jel
+*** en-s-1969980-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: finn vers
+*** en-s-1969980-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ősi költészet
+*** en-s-1969980-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ráolvasás
+*** en-s-1969980-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rovásírás betűje
+*** en-s-1969980-003-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rúna
+*** en-s-1969980-003-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: titkos jel
+*** en-s-1969980-003-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: varázsjel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1969980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1969980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ルーンもじ

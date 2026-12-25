@@ -1,0 +1,97 @@
+#+TITLE: 塩化バリウム
+#+JMDICT_ID: 1973530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんかバリウム
+#+ROMAJI: enkabariumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1973530-001
+:PROPERTIES:
+:TEXT: 塩化バリウム
+:END:
+** Reading rd-1973530-001
+:PROPERTIES:
+:TEXT: えんかバリウム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1973530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: abe848d69661dc10f0c5bd753a27cb362fb123564a5f12962b652556ffbf0e24
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- barium chloride
+** Ukrainian glosses
+*** uk-s-1973530-001-001
+:PROPERTIES:
+:END:
+- text :: хлорид барію
+** Learner notes
+*** note-s-1973530-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1973530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 硫酸の検出に塩化バリウムを使う。
+- READING :: りゅうさんのけんしゅつにえんかばりうむをつかう。
+- UK :: Для виявлення сірчаної кислоти використовують хлорид барію.
+- FOCUS :: 塩化バリウム
+
+* Sense s-1973530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a49ee46cbc04962d1e0b8942640ddf75f1921adecf30d208894bb38d844cbce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1973530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bariumchlorid (BaCl₂)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1973530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1973530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えんかバリウム

@@ -1,0 +1,97 @@
+#+TITLE: 異常震域
+#+JMDICT_ID: 1971200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いじょうしんいき
+#+ROMAJI: ijoushiniki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1971200-001
+:PROPERTIES:
+:TEXT: 異常震域
+:END:
+** Reading rd-1971200-001
+:PROPERTIES:
+:TEXT: いじょうしんいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1971200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 52c0ed944cdf0afe8183048c791c1ac540cec169b6148702986a18683c12e155
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- region of anomalous seismic intensity
+** Ukrainian glosses
+*** uk-s-1971200-001-001
+:PROPERTIES:
+:END:
+- text :: зона аномальної інтенсивності
+** Learner notes
+*** note-s-1971200-001-001
+:PROPERTIES:
+:END:
+- UK :: Сейсмологія: сильні поштовхи далеко від епіцентру.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1971200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 深い地震では遠くの地域が異常震域になることがある。
+- READING :: ふかいじしんではとおくのちいきがいじょうしんいきになることがある。
+- UK :: Під час глибоких землетрусів далекі райони можуть стати зоною аномальної інтенсивності.
+- FOCUS :: 異常震域
+
+* Sense s-1971200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: deb54fe86aed454c836ba00e1aa25153ccaab93374caa48e92a7ab280d2e6265
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1971200-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: región de una anómala intensidad sísmica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1971200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1971200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いじょうしんいき

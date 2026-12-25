@@ -1,0 +1,169 @@
+#+TITLE: 葦切鮫
+#+JMDICT_ID: 1970600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヨシキリザメ
+#+ROMAJI: yoshikirizame
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1970600-001
+:PROPERTIES:
+:TEXT: 葦切鮫
+:END:
+*** Information
+- rK
+** Reading rd-1970600-001
+:PROPERTIES:
+:TEXT: ヨシキリザメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1970600-002
+:PROPERTIES:
+:TEXT: よしきりざめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1970600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 110a22c368b9ac8ab76950241844616273f3b838f0d1a10dae85bc01c4cf1afb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- blue shark (Prionace glauca)
+** Ukrainian glosses
+*** uk-s-1970600-001-001
+:PROPERTIES:
+:END:
+- text :: синя акула
+** Learner notes
+*** note-s-1970600-001-001
+:PROPERTIES:
+:END:
+- UK :: Prionace glauca; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1970600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漁師の網にヨシキリザメがかかった。
+- READING :: りょうしのあみによしきりざめがかかった。
+- UK :: У рибальську сітку потрапила синя акула.
+- FOCUS :: ヨシキリザメ
+
+* Sense s-1970600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 89cae1452707576571baf7865ed15c95d25a6917d5977024ce12e112041b9208
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blauhai
+*** en-s-1970600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Prionace glauca
+** Ukrainian glosses
+
+* Sense s-1970600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 73bd34d8d0023a9195e470911167a8047c6e5683e9113549463b13a5e5afd1d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970600-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: голубая акула, акула-людоед, Carcharinus glancus (L.)
+** Ukrainian glosses
+
+* Sense s-1970600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4774827b36d835eaddef15de7b128a56ce281b9f4a3585ae43eb8054409de5cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970600-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blåhaj
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1970600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1970600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ヨシキリザメ
+** Accent accent-rd-1970600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1970600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よしきりざめ

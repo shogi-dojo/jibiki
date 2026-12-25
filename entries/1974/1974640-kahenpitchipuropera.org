@@ -1,0 +1,123 @@
+#+TITLE: 可変ピッチプロペラ
+#+JMDICT_ID: 1974640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かへんピッチプロペラ
+#+ROMAJI: kahenpitchipuropera
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1974640-001
+:PROPERTIES:
+:TEXT: 可変ピッチプロペラ
+:END:
+** Reading rd-1974640-001
+:PROPERTIES:
+:TEXT: かへんピッチプロペラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1974640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a156046a0d2edc77df0a8ef8a5a9dfd72c51e358176d24cd480d2614469d972c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- variable pitch propeller
+** Ukrainian glosses
+*** uk-s-1974640-001-001
+:PROPERTIES:
+:END:
+- text :: гвинт змінного кроку
+** Learner notes
+*** note-s-1974640-001-001
+:PROPERTIES:
+:END:
+- UK :: Авіація, суднобудування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1974640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この飛行機には可変ピッチプロペラが付いている。
+- READING :: このひこうきにはかへんぴっちぷろぺらがついている。
+- UK :: Цей літак має гвинт змінного кроку.
+- FOCUS :: 可変ピッチプロペラ
+
+* Sense s-1974640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a11c24ad2ae4266a4a33641dfcbf12665a2422033e2a18e51ef9d585a6eb25e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974640-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {luchtv.} propeller met variabele spoed
+*** en-s-1974640-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schroef met verstelbare spoed
+** Ukrainian glosses
+
+* Sense s-1974640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fdc2c17057b2b6d55d8d366897a0ff6024997e3c3aa79fbaca73d09cfc13a4e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974640-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verstellpropeller
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1974640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1974640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かへんピッチプロペラ

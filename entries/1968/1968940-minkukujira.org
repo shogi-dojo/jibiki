@@ -1,0 +1,132 @@
+#+TITLE: ミンク鯨
+#+JMDICT_ID: 1968940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミンクくじら
+#+ROMAJI: minkukujira
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1968940-001
+:PROPERTIES:
+:TEXT: ミンク鯨
+:END:
+** Reading rd-1968940-001
+:PROPERTIES:
+:TEXT: ミンクくじら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1968940-002
+:PROPERTIES:
+:TEXT: ミンククジラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1968940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62257f553dc24f3ca3c90bb30f1585612ce69dcfd4b628c960be55e0e9870288
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- minke whale
+- piked whale (Balaenoptera acutorostrata)
+** Ukrainian glosses
+*** uk-s-1968940-001-001
+:PROPERTIES:
+:END:
+- text :: малий смугач
+** Learner notes
+*** note-s-1968940-001-001
+:PROPERTIES:
+:END:
+- UK :: Balaenoptera acutorostrata; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1968940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北の海でミンククジラを見た。
+- READING :: きたのうみでみんくくじらをみた。
+- UK :: У північному морі ми бачили малого смугача.
+- FOCUS :: ミンククジラ
+
+* Sense s-1968940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 48472363f7ca3017f66c135f658ce88ac78bc370856dc669bba8aa8e61fe4212
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1968940-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} dwergvinvis
+*** en-s-1968940-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Balaenoptera acutorostrata
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1968940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1968940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ミンクくじら
+** Accent accent-rd-1968940-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1968940-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ミンククジラ

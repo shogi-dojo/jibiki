@@ -1,0 +1,97 @@
+#+TITLE: 化学ポテンシャル
+#+JMDICT_ID: 1974160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かがくポテンシャル
+#+ROMAJI: kagakupotensharu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1974160-001
+:PROPERTIES:
+:TEXT: 化学ポテンシャル
+:END:
+** Reading rd-1974160-001
+:PROPERTIES:
+:TEXT: かがくポテンシャル
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1974160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d334212d2ca132e7f76ade41776ac9e4fb10d49e581728ad47f1fb412ec9c82
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chemical potential
+** Ukrainian glosses
+*** uk-s-1974160-001-001
+:PROPERTIES:
+:END:
+- text :: хімічний потенціал
+** Learner notes
+*** note-s-1974160-001-001
+:PROPERTIES:
+:END:
+- UK :: Термодинаміка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1974160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 物質は化学ポテンシャルの低い方へ移る。
+- READING :: ぶっしつはかがくぽてんしゃるのひくいほうへうつる。
+- UK :: Речовина переходить туди, де хімічний потенціал нижчий.
+- FOCUS :: 化学ポテンシャル
+
+* Sense s-1974160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 61bebd986633ffe37dd00e59d0065d4aae5a33da6c23b7316cfd669f689667f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974160-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kémiai potenciál
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1974160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1974160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かがくポテンシャル

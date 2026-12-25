@@ -1,0 +1,116 @@
+#+TITLE: 円錐図法
+#+JMDICT_ID: 1973140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんすいずほう
+#+ROMAJI: ensuizuhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1973140-001
+:PROPERTIES:
+:TEXT: 円錐図法
+:END:
+** Reading rd-1973140-001
+:PROPERTIES:
+:TEXT: えんすいずほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1973140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cc3d2c764481d6dfb01f8ae8f47af7658339e7e0dadae54f834e49a94d34ab25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- conic projection
+- conical projection
+** Ukrainian glosses
+*** uk-s-1973140-001-001
+:PROPERTIES:
+:END:
+- text :: конічна проєкція
+** Learner notes
+*** note-s-1973140-001-001
+:PROPERTIES:
+:END:
+- UK :: Картографія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1973140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地図は円錐図法で描かれている。
+- READING :: このちずはえんすいずほうでえがかれている。
+- UK :: Ця карта виконана в конічній проєкції.
+- FOCUS :: 円錐図法
+
+* Sense s-1973140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 543e7ea8362bcd8850eafb601b6e6b3e368812c68dced76a19cd4dccd9283352
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1973140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kegelprojektion
+** Ukrainian glosses
+
+* Sense s-1973140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e374c457db56974a9c05ea4507fedf3ede3700b754bef32d11d9bed23ee1998d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1973140-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: proyección cónica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1973140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1973140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えんすいずほう

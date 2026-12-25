@@ -1,0 +1,124 @@
+#+TITLE: 違命
+#+JMDICT_ID: 1971570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いめい
+#+ROMAJI: imei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1971570-001
+:PROPERTIES:
+:TEXT: 違命
+:END:
+** Reading rd-1971570-001
+:PROPERTIES:
+:TEXT: いめい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1971570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 235b49f557f854796406b67ce2cb24b7055eb349097a10a685e442666d6f1f31
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- disobedience
+** Ukrainian glosses
+*** uk-s-1971570-001-001
+:PROPERTIES:
+:END:
+- text :: непокора наказу
+** Learner notes
+*** note-s-1971570-001-001
+:PROPERTIES:
+:END:
+- UK :: Порушення наказу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1971570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兵士は違命の罪で罰を受けた。
+- READING :: へいしはいめいのつみでばつをうけた。
+- UK :: Солдата покарали за непокору наказу.
+- FOCUS :: 違命
+
+* Sense s-1971570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb36400d1f35f95f0812f02f825f631be76ac2fcef8653149822160e30d9bda2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1971570-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: engedetlenség
+*** en-s-1971570-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szófogadatlanság
+** Ukrainian glosses
+
+* Sense s-1971570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 412fc7d0a29839c34417959bd0667db4c2bc1fdb3cdd2b1c4f8fb70199a32487
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1971570-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: desobediencia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1971570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1971570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いめい

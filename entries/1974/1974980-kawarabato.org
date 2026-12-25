@@ -1,0 +1,162 @@
+#+TITLE: 河原鳩
+#+JMDICT_ID: 1974980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カワラバト
+#+ROMAJI: kawarabato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1974980-001
+:PROPERTIES:
+:TEXT: 河原鳩
+:END:
+*** Information
+- rK
+** Reading rd-1974980-001
+:PROPERTIES:
+:TEXT: カワラバト
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1974980-002
+:PROPERTIES:
+:TEXT: かわらばと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1974980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f7dea3a51389e7b1f0f1d5236f6105687e4fb013684d755478972018ca45655
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- rock dove (Columba livia)
+- rock pigeon
+** Ukrainian glosses
+*** uk-s-1974980-001-001
+:PROPERTIES:
+:END:
+- text :: сизий голуб
+** Learner notes
+*** note-s-1974980-001-001
+:PROPERTIES:
+:END:
+- UK :: Columba livia; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1974980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅前の広場にカワラバトが集まっている。
+- READING :: えきまえのひろばにかわらばとがあつまっている。
+- UK :: На привокзальній площі зібралися сизі голуби.
+- FOCUS :: カワラバト
+
+* Sense s-1974980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e27516e3aff36afb44e0c983740364071016bd258abd9931426ec1477d8b958b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974980-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: balek
+** Ukrainian glosses
+
+* Sense s-1974980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e73c88b168051678a318d7998c20f6a541db4adc0ee5be7b44c0fbeb7b928d3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: [сизый] голубь, Columbalivia intermedia (Strickland.)
+** Ukrainian glosses
+
+* Sense s-1974980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2804cb219476f63975d9c4416092283230bcc9bd1040452d4639e4da3d4b0228
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974980-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: duva
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1974980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1974980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: カワラバト
+** Accent accent-rd-1974980-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1974980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かわらばと

@@ -1,0 +1,141 @@
+#+TITLE: 暗渠排水
+#+JMDICT_ID: 1970800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あんきょはいすい
+#+ROMAJI: ankyohaisui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1970800-001
+:PROPERTIES:
+:TEXT: 暗渠排水
+:END:
+** Reading rd-1970800-001
+:PROPERTIES:
+:TEXT: あんきょはいすい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1970800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e7fbb8c694600733b22182c9e8569f824372325573df14013ab9059af43a9b98
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- underdrainage
+** Ukrainian glosses
+*** uk-s-1970800-001-001
+:PROPERTIES:
+:END:
+- text :: закритий дренаж
+** Learner notes
+*** note-s-1970800-001-001
+:PROPERTIES:
+:END:
+- UK :: Підземне осушення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1970800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水田に暗渠排水を入れて水はけを良くした。
+- READING :: すいでんにあんきょはいすいをいれてみずはけをよくした。
+- UK :: У рисовому полі проклали закритий дренаж, щоб краще відводити воду.
+- FOCUS :: 暗渠排水
+
+* Sense s-1970800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3300ffd0ed5fefa1f225d760aec288e025b8e2b9df68e0c653e178a35f3b8796
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970800-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onderaardse afwatering
+*** en-s-1970800-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: drainage
+** Ukrainian glosses
+
+* Sense s-1970800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e4a63b9cb2e0b14725cdbd04ccb9477887fb9a0114861c241181d9e8f6292ea5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dränierung durch Kanalisation
+** Ukrainian glosses
+
+* Sense s-1970800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 450d5f68df0d61c3ecd0e08c6951d21fe4c66e18599a2a77300e0bcb228541e5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1970800-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bajo drenaje
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1970800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1970800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: あんきょはいすい

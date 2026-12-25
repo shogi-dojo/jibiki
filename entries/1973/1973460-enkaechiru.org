@@ -1,0 +1,115 @@
+#+TITLE: 塩化エチル
+#+JMDICT_ID: 1973460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんかエチル
+#+ROMAJI: enkaechiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1973460-001
+:PROPERTIES:
+:TEXT: 塩化エチル
+:END:
+** Reading rd-1973460-001
+:PROPERTIES:
+:TEXT: えんかエチル
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1973460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d45811a9e4bcda4884a44fea4e613840d5a4ea4733a51cffe80c90c71202f5f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ethyl chloride
+** Ukrainian glosses
+*** uk-s-1973460-001-001
+:PROPERTIES:
+:END:
+- text :: етилхлорид
+** Learner notes
+*** note-s-1973460-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімія, місцевий анестетик.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1973460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 塩化エチルのスプレーで痛みを和らげた。
+- READING :: えんかえちるのすぷれーでいたみをやわらげた。
+- UK :: Біль угамували спреєм з етилхлоридом.
+- FOCUS :: 塩化エチル
+
+* Sense s-1973460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 523b396d1f2ab0da1745ccc3086195e9e2c77ba6a2ef686e8cb33f035b8f8285
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1973460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ethylchlorid (CH₃CH₂Cl)
+** Ukrainian glosses
+
+* Sense s-1973460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3d72b24775fa79ae26f1fa5158db5a53255362d53f5a272bcf37137f45ce273e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1973460-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cloruro de etilo
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1973460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1973460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えんかエチル

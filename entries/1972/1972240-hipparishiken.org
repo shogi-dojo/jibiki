@@ -1,0 +1,148 @@
+#+TITLE: 引張試験
+#+JMDICT_ID: 1972240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひっぱりしけん
+#+ROMAJI: hipparishiken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1972240-001
+:PROPERTIES:
+:TEXT: 引張試験
+:END:
+** Written form wf-1972240-002
+:PROPERTIES:
+:TEXT: 引張り試験
+:END:
+** Written form wf-1972240-003
+:PROPERTIES:
+:TEXT: 引っ張り試験
+:END:
+** Reading rd-1972240-001
+:PROPERTIES:
+:TEXT: ひっぱりしけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1972240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1548c67e75dbe05e47d2e03e3d7d4d3bda1fb6f6389cb636755cb0de1739fe7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tension test
+** Ukrainian glosses
+*** uk-s-1972240-001-001
+:PROPERTIES:
+:END:
+- text :: випробування на розтяг
+** Learner notes
+*** note-s-1972240-001-001
+:PROPERTIES:
+:END:
+- UK :: Механіка матеріалів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1972240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鉄の棒を引張試験で調べた。
+- READING :: てつのぼうをひっぱりしけんでしらべた。
+- UK :: Залізний стрижень перевірили випробуванням на розтяг.
+- FOCUS :: 引張試験
+
+* Sense s-1972240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c1d5526d07ce83e3eea7f4ac2e6913c1964d9f076cbe9b2dca34d412568d60b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1972240-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: húzópróba
+*** en-s-1972240-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szakítóvizsgálat
+** Ukrainian glosses
+
+* Sense s-1972240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dfb7e23baac8b46f0ef5a292b5e5537b67bedc6bbb19f79bb0294be443a7efdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1972240-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: prueba de tensión
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1972240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1972240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひっぱりしけん
+** Accent accent-rd-1972240-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1972240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひっぱりしけん

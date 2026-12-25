@@ -1,0 +1,97 @@
+#+TITLE: 化合物半導体
+#+JMDICT_ID: 1974310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かごうぶつはんどうたい
+#+ROMAJI: kagoubutsuhandoutai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1974310-001
+:PROPERTIES:
+:TEXT: 化合物半導体
+:END:
+** Reading rd-1974310-001
+:PROPERTIES:
+:TEXT: かごうぶつはんどうたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1974310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 13ff38b1dcd426497821c9742084e23dc9c662a6548c66079b1f1fca40f68d92
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- compound semiconductor
+** Ukrainian glosses
+*** uk-s-1974310-001-001
+:PROPERTIES:
+:END:
+- text :: напівпровідникова сполука; складний напівпровідник
+** Learner notes
+*** note-s-1974310-001-001
+:PROPERTIES:
+:END:
+- UK :: Напівпровідник із двох і більше елементів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1974310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 青色の発光ダイオードには化合物半導体が使われている。
+- READING :: あおいろのはっこうだいおーどにはかごうぶつはんどうたいがつかわれている。
+- UK :: У синіх світлодіодах використано напівпровідникові сполуки.
+- FOCUS :: 化合物半導体
+
+* Sense s-1974310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 990d764942526b6977ffe0b53f45227c51ae3630d7b4ce0f20a081eb66771ee6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1974310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbindungshalbleiter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1974310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1974310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かごうぶつはんどうたい
