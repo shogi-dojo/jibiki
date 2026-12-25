@@ -1,0 +1,98 @@
+#+TITLE: 国内線
+#+JMDICT_ID: 1935660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こくないせん
+#+ROMAJI: kokunaisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1935660-001
+:PROPERTIES:
+:TEXT: 国内線
+:END:
+** Reading rd-1935660-001
+:PROPERTIES:
+:TEXT: こくないせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1935660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02ec37c34df30cf6003c8af19305c2994323abd1067345bb8476654780ed2b57
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- domestic air route
+- domestic airline (company)
+** Ukrainian glosses
+*** uk-s-1935660-001-001
+:PROPERTIES:
+:END:
+- text :: внутрішній рейс; внутрішня авіалінія
+** Learner notes
+*** note-s-1935660-001-001
+:PROPERTIES:
+:END:
+- UK :: Авіація.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1935660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国内線で札幌まで一時間半かかった。
+- READING :: こくないせんでさっぽろまでいちじかんはんかかった。
+- UK :: Внутрішнім рейсом до Саппоро летіли півтори години.
+- FOCUS :: 国内線
+
+* Sense s-1935660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3c45b6c7aa3fd37f8cf4c5745172920a1b2f41ef2ec839d8f130a0372013ab48
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1935660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inlandsfluglinie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1935660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1935660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こくないせん

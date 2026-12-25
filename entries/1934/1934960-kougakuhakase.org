@@ -1,0 +1,120 @@
+#+TITLE: 工学博士
+#+JMDICT_ID: 1934960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうがくはかせ
+#+ROMAJI: kougakuhakase
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1934960-001
+:PROPERTIES:
+:TEXT: 工学博士
+:END:
+** Reading rd-1934960-001
+:PROPERTIES:
+:TEXT: こうがくはかせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1934960-002
+:PROPERTIES:
+:TEXT: こうがくはくし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1934960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 009214a12f24745425179c77dfe9aaa6feeb0036244b12f9cf5088f1fd6f76d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Doctor of Engineering
+** Ukrainian glosses
+*** uk-s-1934960-001-001
+:PROPERTIES:
+:END:
+- text :: доктор технічних наук
+** Learner notes
+*** note-s-1934960-001-001
+:PROPERTIES:
+:END:
+- UK :: Науковий ступінь.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1934960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: おじは工学博士で、ロボットの研究をしている。
+- READING :: おじはこうがくはかせで、ろぼっとのけんきゅうをしている。
+- UK :: Мій дядько — доктор технічних наук, досліджує роботів.
+- FOCUS :: 工学博士
+
+* Sense s-1934960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 311b3fa68533a76f327a5deb85fbf86390997631329655fdd48190cb5c2178f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1934960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doktoringenieur
+*** en-s-1934960-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doktor der Ingenieurwissenschaften
+*** en-s-1934960-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dr.-Ing.
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1934960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1934960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こうがくはくし

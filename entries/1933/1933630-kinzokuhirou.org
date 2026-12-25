@@ -1,0 +1,97 @@
+#+TITLE: 金属疲労
+#+JMDICT_ID: 1933630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きんぞくひろう
+#+ROMAJI: kinzokuhirou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1933630-001
+:PROPERTIES:
+:TEXT: 金属疲労
+:END:
+** Reading rd-1933630-001
+:PROPERTIES:
+:TEXT: きんぞくひろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1933630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 57d93c113bf931b2a839ff9dfea0d2cb7643646722ecc181c87c9ef49f63e1d7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- metal fatigue
+** Ukrainian glosses
+*** uk-s-1933630-001-001
+:PROPERTIES:
+:END:
+- text :: утома металу
+** Learner notes
+*** note-s-1933630-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1933630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 橋の事故は金属疲労が原因だった。
+- READING :: はしのじこはきんぞくひろうがげんいんだった。
+- UK :: Причиною аварії на мосту була втома металу.
+- FOCUS :: 金属疲労
+
+* Sense s-1933630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6791beedb5e6409a8a79e915b2affea4acce4569c4deda77eafb2508fef3c9f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1933630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Metallermüdung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1933630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1933630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: きんぞくひろう

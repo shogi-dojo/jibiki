@@ -1,0 +1,98 @@
+#+TITLE: 指名通話
+#+JMDICT_ID: 1936450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しめいつうわ
+#+ROMAJI: shimeitsuuwa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1936450-001
+:PROPERTIES:
+:TEXT: 指名通話
+:END:
+** Reading rd-1936450-001
+:PROPERTIES:
+:TEXT: しめいつうわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1936450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 117fe30b71dfb2fd905c22640e4b6a2ce28154ac3c1c290fe14fa8bb797f79bd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- person-to-person call
+- personal call
+** Ukrainian glosses
+*** uk-s-1936450-001-001
+:PROPERTIES:
+:END:
+- text :: дзвінок на конкретну особу (через телефоністку)
+** Learner notes
+*** note-s-1936450-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: оплата лише в разі з'єднання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1936450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は指名通話を頼むと、相手が出たときだけ料金がかかった。
+- READING :: むかしはしめいつうわをたのむと、あいてがでたときだけりょうきんがかかった。
+- UK :: Колись, замовивши дзвінок на конкретну особу, платили лише тоді, коли та відповідала.
+- FOCUS :: 指名通話
+
+* Sense s-1936450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 85fb91fd4c9ed86b0f3bd2da51b316dc426c5a291320c10c68ff704d6af87cca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1936450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: R-Gespräch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1936450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1936450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しめいつうわ

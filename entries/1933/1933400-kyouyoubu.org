@@ -1,0 +1,101 @@
+#+TITLE: 教養部
+#+JMDICT_ID: 1933400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょうようぶ
+#+ROMAJI: kyouyoubu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1933400-001
+:PROPERTIES:
+:TEXT: 教養部
+:END:
+** Reading rd-1933400-001
+:PROPERTIES:
+:TEXT: きょうようぶ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1933400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06c39a39b0cc357de903ced54a74f50e0ffada9a464c16227387e86cd9c88510
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- general education division (at Japanese universities; phased out after the 1991 reforms)
+- department of general eduction
+- college of general education
+** Ukrainian glosses
+*** uk-s-1933400-001-001
+:PROPERTIES:
+:END:
+- text :: відділення загальної освіти (в університеті)
+** Learner notes
+*** note-s-1933400-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: скасоване після реформ 1991 р.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1933400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父の大学には昔、教養部があった。
+- READING :: ちちのだいがくにはむかし、きょうようぶがあった。
+- UK :: Колись у батьковому університеті було відділення загальної освіти.
+- FOCUS :: 教養部
+
+* Sense s-1933400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e90f46cf8deac331f2a02e2bb262d26828467982a8b98094521df2f1c9072690
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1933400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fakultät für allgemeine Bildung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1933400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1933400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: きょうようぶ

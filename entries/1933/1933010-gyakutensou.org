@@ -1,0 +1,97 @@
+#+TITLE: 逆転層
+#+JMDICT_ID: 1933010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎゃくてんそう
+#+ROMAJI: gyakutensou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1933010-001
+:PROPERTIES:
+:TEXT: 逆転層
+:END:
+** Reading rd-1933010-001
+:PROPERTIES:
+:TEXT: ぎゃくてんそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1933010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02860bf245124aedbe7081bc7972d90c1f1527351957bbdb62f2c0dd899d114c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inversion layer
+** Ukrainian glosses
+*** uk-s-1933010-001-001
+:PROPERTIES:
+:END:
+- text :: шар інверсії
+** Learner notes
+*** note-s-1933010-001-001
+:PROPERTIES:
+:END:
+- UK :: Метеорологія: теплий шар над холодним.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1933010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 逆転層ができると、町の上に煙がたまりやすい。
+- READING :: ぎゃくてんそうができると、まちのうえにけむりがたまりやすい。
+- UK :: Коли утворюється шар інверсії, дим легко збирається над містом.
+- FOCUS :: 逆転層
+
+* Sense s-1933010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 72add4d9a6247aaa3cff353b048e6e4804913e74b93ed5d48b8fccb2b0e67ea5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1933010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inversionsschicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1933010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1933010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ぎゃくてんそう

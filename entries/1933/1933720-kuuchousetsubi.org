@@ -1,0 +1,147 @@
+#+TITLE: 空調設備
+#+JMDICT_ID: 1933720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くうちょうせつび
+#+ROMAJI: kuuchousetsubi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1933720-001
+:PROPERTIES:
+:TEXT: 空調設備
+:END:
+** Reading rd-1933720-001
+:PROPERTIES:
+:TEXT: くうちょうせつび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1933720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 617b1129a522712f33b7ec026c9340d0f1bf7cd6975760e1fc2394343e586c34
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- air conditioner
+** Ukrainian glosses
+*** uk-s-1933720-001-001
+:PROPERTIES:
+:END:
+- text :: система кондиціонування повітря
+** Learner notes
+*** note-s-1933720-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівлі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1933720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このビルの空調設備は古くて、夏は暑い。
+- READING :: このびるのくうちょうせつびはふるくて、なつはあつい。
+- UK :: Система кондиціонування в цьому будинку стара, тож улітку там спекотно.
+- FOCUS :: 空調設備
+
+* Sense s-1933720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d7717de610036a090e676cef082211d2a0f975b3e9b496f19b0bba5fb2d273d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1933720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klimaanlage
+*** en-s-1933720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: raumlufttechnische Anlage
+*** en-s-1933720-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: RLT-Anlage
+*** en-s-1933720-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftkonditionierungssystem
+** Ukrainian glosses
+
+* Sense s-1933720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d0003299603d40f3f9bfedb4e97791713ce9223cdc3fd2a6d9b6995d204bd12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1933720-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: légkezelő
+*** en-s-1933720-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: légkondicionáló
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1933720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1933720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くうちょうせつび
