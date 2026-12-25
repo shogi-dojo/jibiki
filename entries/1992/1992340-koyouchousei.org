@@ -1,0 +1,105 @@
+#+TITLE: 雇用調整
+#+JMDICT_ID: 1992340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こようちょうせい
+#+ROMAJI: koyouchousei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1992340-001
+:PROPERTIES:
+:TEXT: 雇用調整
+:END:
+** Reading rd-1992340-001
+:PROPERTIES:
+:TEXT: こようちょうせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1992340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bf6cb660a683644a07ba689813b755cd7d2e8021ae7dcbe30d8ce8458635b0f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- employment adjustment
+*** en-s-1992340-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adjusting employment arrangements (staff numbers, overtime, etc.) to reflect changing business conditions
+** Ukrainian glosses
+*** uk-s-1992340-001-001
+:PROPERTIES:
+:END:
+- text :: коригування зайнятості
+** Learner notes
+*** note-s-1992340-001-001
+:PROPERTIES:
+:END:
+- UK :: Зміна чисельності штату, понаднормових тощо відповідно до ділової ситуації.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1992340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 売り上げが落ちて会社は雇用調整を始めた。
+- READING :: うりあげがおちてかいしゃはこようちょうせいをはじめた。
+- UK :: Продажі впали, і компанія почала скорочувати штат і години роботи.
+- FOCUS :: 雇用調整
+
+* Sense s-1992340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ada3a7302cc7e4c51f49198c4b7c3f5b90902c51c39ee8c02805a2d8349c9e52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1992340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beschäftigungsanpassung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1992340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1992340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こようちょうせい

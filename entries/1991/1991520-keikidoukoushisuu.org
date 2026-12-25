@@ -1,0 +1,115 @@
+#+TITLE: 景気動向指数
+#+JMDICT_ID: 1991520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいきどうこうしすう
+#+ROMAJI: keikidoukoushisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1991520-001
+:PROPERTIES:
+:TEXT: 景気動向指数
+:END:
+** Reading rd-1991520-001
+:PROPERTIES:
+:TEXT: けいきどうこうしすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1991520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3b0a818f41039d53041b9fb1cd8e06a2a510b759787cd71b9c80b15e08ac42e3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- diffusion index
+- DI
+** Ukrainian glosses
+*** uk-s-1991520-001-001
+:PROPERTIES:
+:END:
+- text :: індекс ділової активності
+** Learner notes
+*** note-s-1991520-001-001
+:PROPERTIES:
+:END:
+- UK :: Дифузний індекс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1991520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 景気動向指数が三か月連続で下がった。
+- READING :: けいきどうこうしすうがさんかげつれんぞくでさがった。
+- UK :: Індекс ділової активності знижувався три місяці поспіль.
+- FOCUS :: 景気動向指数
+
+* Sense s-1991520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 67a7b3c88ca2ad5a66ae11ae29fda4e309eb240bd7ff62a4a28235410c4739ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1991520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Diffusionsindex
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1991520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1991520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: けいきどうこうしすう
+** Accent accent-rd-1991520-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1991520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: けいきどうこうしすう

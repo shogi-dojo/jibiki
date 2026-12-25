@@ -1,0 +1,97 @@
+#+TITLE: 資本構成
+#+JMDICT_ID: 1994280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しほんこうせい
+#+ROMAJI: shihonkousei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1994280-001
+:PROPERTIES:
+:TEXT: 資本構成
+:END:
+** Reading rd-1994280-001
+:PROPERTIES:
+:TEXT: しほんこうせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1994280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3f9486f48b9052b2f908e14b498fe66b9df7da7e440ec6fe0cd6c62073b91c55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- capital structure
+** Ukrainian glosses
+*** uk-s-1994280-001-001
+:PROPERTIES:
+:END:
+- text :: структура капіталу
+** Learner notes
+*** note-s-1994280-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1994280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社は借金を減らして資本構成を改善した。
+- READING :: かいしゃはしゃっきんをへらしてしほんこうせいをかいぜんした。
+- UK :: Компанія зменшила борги й поліпшила структуру капіталу.
+- FOCUS :: 資本構成
+
+* Sense s-1994280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 140ffa26e8b17cda6ea3f9a4b8995abb3904ad0af35a7556e41137fa70917852
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1994280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kapitalstruktur
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1994280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1994280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しほんこうせい

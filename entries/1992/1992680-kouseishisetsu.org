@@ -1,0 +1,97 @@
+#+TITLE: 更正施設
+#+JMDICT_ID: 1992680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうせいしせつ
+#+ROMAJI: kouseishisetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1992680-001
+:PROPERTIES:
+:TEXT: 更正施設
+:END:
+** Reading rd-1992680-001
+:PROPERTIES:
+:TEXT: こうせいしせつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1992680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f78153f63d796c61f4da9d25f7d6110dbd17c00647c7293e757e683d903a398
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- correctional facility
+** Ukrainian glosses
+*** uk-s-1992680-001-001
+:PROPERTIES:
+:END:
+- text :: виправна установа
+** Learner notes
+*** note-s-1992680-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть 更生施設.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1992680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 少年は更正施設で一年を過ごした。
+- READING :: しょうねんはこうせいしせつでいちねんをすごした。
+- UK :: Хлопець провів рік у виправній установі.
+- FOCUS :: 更正施設
+
+* Sense s-1992680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c790e043eed18f9bcdb61e68592b34a32ee1c968a8425e6e8e34c6649212a432
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1992680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reha-Anstalt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1992680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1992680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こうせいしせつ
