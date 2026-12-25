@@ -1,0 +1,111 @@
+#+TITLE: 抗がん剤
+#+JMDICT_ID: 1951490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうがんざい
+#+ROMAJI: kouganzai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1951490-001
+:PROPERTIES:
+:TEXT: 抗がん剤
+:END:
+** Written form wf-1951490-002
+:PROPERTIES:
+:TEXT: 抗癌剤
+:END:
+** Written form wf-1951490-003
+:PROPERTIES:
+:TEXT: 抗ガン剤
+:END:
+** Reading rd-1951490-001
+:PROPERTIES:
+:TEXT: こうがんざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 抗がん剤
+- 抗癌剤
+** Reading rd-1951490-002
+:PROPERTIES:
+:TEXT: こうガンざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 抗ガン剤
+
+* Sense s-1951490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 50d011d3d3ec739fe024a327ff24ec495f4608ddd0afa1ab96266ee44a6057ac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- anticancer drug
+- anticancer agent
+** Ukrainian glosses
+*** uk-s-1951490-001-001
+:PROPERTIES:
+:END:
+- text :: протипухлинний препарат; хіміопрепарат
+** Learner notes
+*** note-s-1951490-001-001
+:PROPERTIES:
+:END:
+- UK :: Хіміотерапія — 抗がん剤治療; про побічні дії кажуть 副作用.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1951490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 抗がん剤の副作用で髪が抜けた。
+- READING :: こうがんざいのふくさようでかみがぬけた。
+- UK :: Через побічну дію хіміопрепаратів випало волосся.
+- FOCUS :: 抗がん剤
+
+* Sense s-1951490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b8ddd47a2697aa2c65a6b9f7d1e9672eac312d46d599a43c96dcc1efb2d38a7b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1951490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Karzinostatikum
+*** en-s-1951490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Krebsmittel
+*** en-s-1951490-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Krebsmedikament
+** Ukrainian glosses
