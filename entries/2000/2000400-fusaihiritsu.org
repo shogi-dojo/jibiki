@@ -1,0 +1,97 @@
+#+TITLE: 負債比率
+#+JMDICT_ID: 2000400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふさいひりつ
+#+ROMAJI: fusaihiritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2000400-001
+:PROPERTIES:
+:TEXT: 負債比率
+:END:
+** Reading rd-2000400-001
+:PROPERTIES:
+:TEXT: ふさいひりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2000400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 32a6673840d37d81aff4e4b3bb59d7f6bc1fedc1323081261172252a971d1053
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- debt ratio
+** Ukrainian glosses
+*** uk-s-2000400-001-001
+:PROPERTIES:
+:END:
+- text :: коефіцієнт заборгованості
+** Learner notes
+*** note-s-2000400-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2000400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この会社は負債比率が高い。
+- READING :: このかいしゃはふさいひりつがたかい。
+- UK :: Ця компанія має високий коефіцієнт заборгованості.
+- FOCUS :: 負債比率
+
+* Sense s-2000400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdaecfe629cc087979937469ca78398eed0025192f71a87e5548e66bf2034806
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2000400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schuldenrate
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2000400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2000400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ふさいひりつ

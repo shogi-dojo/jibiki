@@ -1,0 +1,114 @@
+#+TITLE: 先物市場
+#+JMDICT_ID: 1997210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さきものしじょう
+#+ROMAJI: sakimonoshijou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1997210-001
+:PROPERTIES:
+:TEXT: 先物市場
+:END:
+** Reading rd-1997210-001
+:PROPERTIES:
+:TEXT: さきものしじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1997210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6b356ef5cf3fd2bbf3b3fa611a5f34070e82203272dc45402e9bcb554a58d29b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- futures market
+- forward market
+** Ukrainian glosses
+*** uk-s-1997210-001-001
+:PROPERTIES:
+:END:
+- text :: ф'ючерсний ринок; форвардний ринок
+** Learner notes
+*** note-s-1997210-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1997210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小麦の値段は先物市場で決まる。
+- READING :: こむぎのねだんはさきものしじょうできまる。
+- UK :: Ціна пшениці формується на ф'ючерсному ринку.
+- FOCUS :: 先物市場
+
+* Sense s-1997210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0ecbd473fa0501d7aac72c199b379307bb6c2e808e741fe0d45a9c3c66d2d82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1997210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Futures-Markt
+*** en-s-1997210-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Terminmarkt
+*** en-s-1997210-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Terminkontraktmarkt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1997210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1997210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: さきものしじょう

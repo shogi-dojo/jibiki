@@ -1,0 +1,97 @@
+#+TITLE: 大衆薬
+#+JMDICT_ID: 1997910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいしゅうやく
+#+ROMAJI: taishuuyaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1997910-001
+:PROPERTIES:
+:TEXT: 大衆薬
+:END:
+** Reading rd-1997910-001
+:PROPERTIES:
+:TEXT: たいしゅうやく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1997910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1d961fda7e1d31abedc178406b516b9ff3f54eb7b5062bd28a42e724b12318e6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- over-the-counter drug
+** Ukrainian glosses
+*** uk-s-1997910-001-001
+:PROPERTIES:
+:END:
+- text :: безрецептурний препарат
+** Learner notes
+*** note-s-1997910-001-001
+:PROPERTIES:
+:END:
+- UK :: Аптека.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1997910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風邪をひいたので薬局で大衆薬を買った。
+- READING :: かぜをひいたのでやっきょくでたいしゅうやくをかった。
+- UK :: Я застудився й купив в аптеці ліки без рецепта.
+- FOCUS :: 大衆薬
+
+* Sense s-1997910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 270b0342cced74ba9b49208f5b49a7c691306bc83d4ba5ea893acfc9e2db36d6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1997910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verschreibungsfreie Arznei
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1997910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1997910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: たいしゅうやく
