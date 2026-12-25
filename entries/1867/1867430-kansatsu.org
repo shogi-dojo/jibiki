@@ -1,0 +1,79 @@
+#+TITLE: 簡札
+#+JMDICT_ID: 1867430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんさつ
+#+ROMAJI: kansatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1867430-001
+:PROPERTIES:
+:TEXT: 簡札
+:END:
+** Reading rd-1867430-001
+:PROPERTIES:
+:TEXT: かんさつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1867430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2f4da3daed8fb04f2f9e41d4de2c373f849a8ae4243a895d82d4605a01982f65
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wooden tag
+** Ukrainian glosses
+*** uk-s-1867430-001-001
+:PROPERTIES:
+:END:
+- text :: дерев'яна бирка
+** Learner notes
+*** note-s-1867430-001-001
+:PROPERTIES:
+:END:
+- UK :: Табличка з написом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1867430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 荷物に簡札を付けて送った。
+- READING :: にもつにかんさつをつけておくった。
+- UK :: Я прикріпив до посилки дерев'яну бирку й відправив.
+- FOCUS :: 簡札
+
+* Pronunciation
+** Accent accent-rd-1867430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1867430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんさつ
