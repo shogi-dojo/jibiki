@@ -1,0 +1,167 @@
+#+TITLE: アンゴラ兎
+#+JMDICT_ID: 1961440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アンゴラうさぎ
+#+ROMAJI: angorausagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961440-001
+:PROPERTIES:
+:TEXT: アンゴラ兎
+:END:
+** Reading rd-1961440-001
+:PROPERTIES:
+:TEXT: アンゴラうさぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1961440-002
+:PROPERTIES:
+:TEXT: アンゴラウサギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c99a1e5d64cf781c7d4978cc764ec6d3909527db14ab0e61b8e0f252c8bd2d05
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Angora rabbit
+** Ukrainian glosses
+*** uk-s-1961440-001-001
+:PROPERTIES:
+:END:
+- text :: ангорський кролик
+** Learner notes
+*** note-s-1961440-001-001
+:PROPERTIES:
+:END:
+- UK :: Порода кролів; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アンゴラ兎の毛で手袋を作った。
+- READING :: あんごらうさぎのけでてぶくろをつくった。
+- UK :: Я зв'язав рукавички з шерсті ангорського кролика.
+- FOCUS :: アンゴラ兎
+
+* Sense s-1961440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 622f7ee8ca2ee0a69f150ba6a6e3380e61cd674fb2975b13dba5d0367f8a9de0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961440-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} angorakonijn
+*** en-s-1961440-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: angora
+** Ukrainian glosses
+
+* Sense s-1961440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d38bccdaa8d799ed13bc23db2a1a0ad116162789cae26b56306bf14e07fd89e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961440-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: conejo de angora
+** Ukrainian glosses
+
+* Sense s-1961440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0303f3c7377195a86c455fa601ee7b5fd25c12bf170570147b553b76dc97b42f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961440-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: silkeshare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アンゴラうさぎ
+** Accent accent-rd-1961440-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1961440-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アンゴラウサギ

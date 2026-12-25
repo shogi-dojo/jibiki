@@ -1,0 +1,148 @@
+#+TITLE: インド象
+#+JMDICT_ID: 1961900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インドぞう
+#+ROMAJI: indozou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961900-001
+:PROPERTIES:
+:TEXT: インド象
+:END:
+** Reading rd-1961900-001
+:PROPERTIES:
+:TEXT: インドぞう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1961900-002
+:PROPERTIES:
+:TEXT: インドゾウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7ede642ba6297937d2423a72d1bab0241456872f4e92c1558e1b7287c6d9f600
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Indian elephant (Elephas maximus)
+- Asian elephant
+** Ukrainian glosses
+*** uk-s-1961900-001-001
+:PROPERTIES:
+:END:
+- text :: індійський слон
+** Learner notes
+*** note-s-1961900-001-001
+:PROPERTIES:
+:END:
+- UK :: Азійський слон.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: インド象はアフリカ象より耳が小さい。
+- READING :: いんどぞうはあふりかぞうよりみみがちいさい。
+- UK :: В індійського слона вуха менші, ніж в африканського.
+- FOCUS :: インド象
+
+* Sense s-1961900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 87af9aab5b3afd0cd6e55e6c372e53a31ec10559a771e3133f9ae0465a281138
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961900-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} Indische olifant
+*** en-s-1961900-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Elephas maximus indicus
+** Ukrainian glosses
+
+* Sense s-1961900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c97e43b898570e3b290872a0387fc260b070d671a9e464da0a8a3405c4eec3b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961900-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elefante indio, elefante asiático
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: インドぞう
+** Accent accent-rd-1961900-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1961900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: インドゾウ

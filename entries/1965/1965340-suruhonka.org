@@ -1,0 +1,106 @@
+#+TITLE: スルホン化
+#+JMDICT_ID: 1965340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スルホンか
+#+ROMAJI: suruhonka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1965340-001
+:PROPERTIES:
+:TEXT: スルホン化
+:END:
+** Reading rd-1965340-001
+:PROPERTIES:
+:TEXT: スルホンか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1965340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49a5281fc95cd7c4850375ec7ec687f185f46ae917970dc0324e87ee4d3ba147
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- sulfonation
+** Ukrainian glosses
+*** uk-s-1965340-001-001
+:PROPERTIES:
+:END:
+- text :: сульфування
+** Learner notes
+*** note-s-1965340-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімічна реакція.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1965340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ベンゼンをスルホン化して洗剤の原料を作る。
+- READING :: べんぜんをするほんかしてせんざいのげんりょうをつくる。
+- UK :: Сульфуванням бензену отримують сировину для мийних засобів.
+- FOCUS :: スルホン化
+
+* Sense s-1965340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 044775dfe7e549dc9b76f48dbbe7251f164e7ba4ef549d60b6389c4f439c80ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1965340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sulfonierung
+*** en-s-1965340-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sulfurierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1965340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1965340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: スルホンか

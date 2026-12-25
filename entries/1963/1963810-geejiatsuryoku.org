@@ -1,0 +1,115 @@
+#+TITLE: ゲージ圧力
+#+JMDICT_ID: 1963810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゲージあつりょく
+#+ROMAJI: geejiatsuryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963810-001
+:PROPERTIES:
+:TEXT: ゲージ圧力
+:END:
+** Reading rd-1963810-001
+:PROPERTIES:
+:TEXT: ゲージあつりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7bb259b66b20a77db95bc948bd0a07871555052adf9fc1b1b0754a2ff1bf792b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pressure gauge
+** Ukrainian glosses
+*** uk-s-1963810-001-001
+:PROPERTIES:
+:END:
+- text :: надлишковий тиск
+** Learner notes
+*** note-s-1963810-001-001
+:PROPERTIES:
+:END:
+- UK :: Тиск за манометром.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: タイヤのゲージ圧力を確かめた。
+- READING :: たいやのげーじあつりょくをたしかめた。
+- UK :: Я перевірив тиск у шинах за манометром.
+- FOCUS :: ゲージ圧力
+
+* Sense s-1963810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b61da1426447bca3411c904a66d13d0390b9ea483d8fc959e87fde036d26eb3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Manometerdruck
+** Ukrainian glosses
+
+* Sense s-1963810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3befc16cb8005d98eb80baf331540bb76a7695a793dc7b9391a4c76e3feb4a4c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963810-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tryckmätare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ゲージあつりょく

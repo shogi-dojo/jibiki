@@ -1,0 +1,113 @@
+#+TITLE: クレブス回路
+#+JMDICT_ID: 1963400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クレブスかいろ
+#+ROMAJI: kurebusukairo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963400-001
+:PROPERTIES:
+:TEXT: クレブス回路
+:END:
+** Reading rd-1963400-001
+:PROPERTIES:
+:TEXT: クレブスかいろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a56cf24b7bb49aa2c16a08658c5a1a63e47f6e4dbbf9b6c9c489a466060f106
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Krebs cycle
+** Ukrainian glosses
+*** uk-s-1963400-001-001
+:PROPERTIES:
+:END:
+- text :: цикл Кребса
+** Learner notes
+*** note-s-1963400-001-001
+:PROPERTIES:
+:END:
+- UK :: Біохімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クレブス回路は細胞のエネルギーを作る。
+- READING :: くれぶすかいろはさいぼうのえねるぎーをつくる。
+- UK :: Цикл Кребса виробляє енергію для клітини.
+- FOCUS :: クレブス回路
+
+* Sense s-1963400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d318e6a3eb9b0f86a7b4a2982f96fa99040bd6088e88ee1b70fa3e46d842842a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Krebs-Zyklus
+*** en-s-1963400-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zitronesäurezyklus
+*** en-s-1963400-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zitratzyklus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クレブスかいろ

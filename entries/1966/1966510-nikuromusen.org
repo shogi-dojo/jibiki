@@ -1,0 +1,97 @@
+#+TITLE: ニクロム線
+#+JMDICT_ID: 1966510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ニクロムせん
+#+ROMAJI: nikuromusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1966510-001
+:PROPERTIES:
+:TEXT: ニクロム線
+:END:
+** Reading rd-1966510-001
+:PROPERTIES:
+:TEXT: ニクロムせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1966510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 55139ce5b1e1a4d7e25bc7b3283a2a0754a3df10e8eea52509d214d208340b4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nichrome wire
+** Ukrainian glosses
+*** uk-s-1966510-001-001
+:PROPERTIES:
+:END:
+- text :: ніхромовий дріт
+** Learner notes
+*** note-s-1966510-001-001
+:PROPERTIES:
+:END:
+- UK :: Нагрівальний дріт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1966510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ニクロム線に電気を流すと熱くなる。
+- READING :: にくろむせんにでんきをながすとあつくなる。
+- UK :: Ніхромовий дріт розжарюється, коли через нього тече струм.
+- FOCUS :: ニクロム線
+
+* Sense s-1966510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6596d881a3f36757e5bd0e39b93792aa5c3158afb8d8f1f7435cf8bbda058a63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1966510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nickelchrom-Draht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1966510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1966510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ニクロムせん

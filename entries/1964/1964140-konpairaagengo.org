@@ -1,0 +1,97 @@
+#+TITLE: コンパイラー言語
+#+JMDICT_ID: 1964140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンパイラーげんご
+#+ROMAJI: konpairaagengo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1964140-001
+:PROPERTIES:
+:TEXT: コンパイラー言語
+:END:
+** Reading rd-1964140-001
+:PROPERTIES:
+:TEXT: コンパイラーげんご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1964140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cd4a14c0b68b6de79beaf12534b7e180b2a2620ea59a9730859983d9d62bece7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- compiler language
+** Ukrainian glosses
+*** uk-s-1964140-001-001
+:PROPERTIES:
+:END:
+- text :: компільована мова
+** Learner notes
+*** note-s-1964140-001-001
+:PROPERTIES:
+:END:
+- UK :: Мова програмування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1964140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この言語は代表的なコンパイラー言語だ。
+- READING :: このげんごはだいひょうてきなこんぱいらーげんごだ。
+- UK :: Ця мова — типова компільована мова.
+- FOCUS :: コンパイラー言語
+
+* Sense s-1964140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0d0afb67583ddba8742124fcbb2dd3f3940316e0b0e2ee51258d975cc86ed252
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1964140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Compiler-Sprache
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1964140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1964140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: コンパイラーげんご

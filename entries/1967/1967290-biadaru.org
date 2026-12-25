@@ -1,0 +1,126 @@
+#+TITLE: ビア樽
+#+JMDICT_ID: 1967290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ビアだる
+#+ROMAJI: biadaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1967290-001
+:PROPERTIES:
+:TEXT: ビア樽
+:END:
+** Written form wf-1967290-002
+:PROPERTIES:
+:TEXT: ビヤ樽
+:END:
+** Reading rd-1967290-001
+:PROPERTIES:
+:TEXT: ビアだる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ビア樽
+** Reading rd-1967290-002
+:PROPERTIES:
+:TEXT: ビヤだる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ビヤ樽
+
+* Sense s-1967290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 17d6b3c5818842d1a7d2ecf10bb47fa08113ceb8292f637448f1973c3f22f62e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- beer barrel
+** Ukrainian glosses
+*** uk-s-1967290-001-001
+:PROPERTIES:
+:END:
+- text :: пивна бочка
+** Learner notes
+*** note-s-1967290-001-001
+:PROPERTIES:
+:END:
+- UK :: Бочка для пива.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1967290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祭りの会場にビア樽が並んでいた。
+- READING :: まつりのかいじょうにびあだるがならんでいた。
+- UK :: На святі стояли рядами пивні бочки.
+- FOCUS :: ビア樽
+
+* Sense s-1967290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d9f0529aa0e278c21c02d6529c64793e5b9ccc1ec22efb6acf00cec731859888
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bierfass
+** Ukrainian glosses
+
+* Sense s-1967290-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 68aa9ca9e3f9c8293ebc5ab37e48d90689490815730849cbb36acc5907755de6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967290-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ett fat öl
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1967290-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1967290-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ビヤだる

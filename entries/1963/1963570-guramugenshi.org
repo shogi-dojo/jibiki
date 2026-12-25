@@ -1,0 +1,97 @@
+#+TITLE: グラム原子
+#+JMDICT_ID: 1963570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グラムげんし
+#+ROMAJI: guramugenshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963570-001
+:PROPERTIES:
+:TEXT: グラム原子
+:END:
+** Reading rd-1963570-001
+:PROPERTIES:
+:TEXT: グラムげんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: edd4ffa8c444b65d2ba94d09bfa6db84a82f40ca6eda66bad3277c4614e4182b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gram atom
+** Ukrainian glosses
+*** uk-s-1963570-001-001
+:PROPERTIES:
+:END:
+- text :: грам-атом
+** Learner notes
+*** note-s-1963570-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріла одиниця кількості речовини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: グラム原子は今ではモルと呼ばれる。
+- READING :: ぐらむげんしはいまではもるとよばれる。
+- UK :: Грам-атом тепер називають молем.
+- FOCUS :: グラム原子
+
+* Sense s-1963570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a4f9008dab465dc4f44b0c2c1d24395aef1bea97ff7ec2f342d888d9b41cc27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grammatom
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: グラムげんし

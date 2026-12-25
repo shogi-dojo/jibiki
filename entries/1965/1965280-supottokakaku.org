@@ -1,0 +1,115 @@
+#+TITLE: スポット価格
+#+JMDICT_ID: 1965280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スポットかかく
+#+ROMAJI: supottokakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1965280-001
+:PROPERTIES:
+:TEXT: スポット価格
+:END:
+** Reading rd-1965280-001
+:PROPERTIES:
+:TEXT: スポットかかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1965280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 504845dfc6084011d24365bf8fad313287a3503934038e8d49f3b5c2fd15216b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- spot price
+** Ukrainian glosses
+*** uk-s-1965280-001-001
+:PROPERTIES:
+:END:
+- text :: спотова ціна
+** Learner notes
+*** note-s-1965280-001-001
+:PROPERTIES:
+:END:
+- UK :: Ціна з негайним постачанням.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1965280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 原油のスポット価格が急に上がった。
+- READING :: げんゆのすぽっとかかくがきゅうにあがった。
+- UK :: Спотова ціна на нафту різко зросла.
+- FOCUS :: スポット価格
+
+* Sense s-1965280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a24d304c0c32e134b6be428ed30a06c8b6909dc77879dfd85a74765e3364334
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1965280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spotpreis
+** Ukrainian glosses
+
+* Sense s-1965280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 32b11b5ca1f49234349deff73d2d81f032c39d2e7aa164ee431210bc924b9f4c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1965280-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: spotpris
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1965280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1965280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: スポットかかく

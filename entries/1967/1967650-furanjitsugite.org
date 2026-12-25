@@ -1,0 +1,127 @@
+#+TITLE: フランジ継手
+#+JMDICT_ID: 1967650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フランジつぎて
+#+ROMAJI: furanjitsugite
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1967650-001
+:PROPERTIES:
+:TEXT: フランジ継手
+:END:
+** Written form wf-1967650-002
+:PROPERTIES:
+:TEXT: フランジ継ぎ手
+:END:
+** Reading rd-1967650-001
+:PROPERTIES:
+:TEXT: フランジつぎて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1967650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5dc4227463bb78605b3d2604869ae2868d300a845a99d695b1f219de40b49c29
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- flange fitting
+** Ukrainian glosses
+*** uk-s-1967650-001-001
+:PROPERTIES:
+:END:
+- text :: фланцеве з'єднання
+** Learner notes
+*** note-s-1967650-001-001
+:PROPERTIES:
+:END:
+- UK :: З'єднання труб.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1967650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水道管をフランジ継手でつないだ。
+- READING :: すいどうかんをふらんじつぎてでつないだ。
+- UK :: Водопровідні труби з'єднали фланцями.
+- FOCUS :: フランジ継手
+
+* Sense s-1967650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 38f5000bccf404ed39e881dd05dab91f2962949391799d3921883e3d69ef0fbf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flanschkupplung
+*** en-s-1967650-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flanschverbindung
+** Ukrainian glosses
+
+* Sense s-1967650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 85b87289d83e08e74e69a874ba49404b2d3f672bc7c1e945f85f7132538ca296
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967650-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: karimás csőcsatlakozó
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1967650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1967650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: フランジつぎて

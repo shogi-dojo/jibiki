@@ -1,0 +1,113 @@
+#+TITLE: オルニチン回路
+#+JMDICT_ID: 1962470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オルニチンかいろ
+#+ROMAJI: orunichinkairo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1962470-001
+:PROPERTIES:
+:TEXT: オルニチン回路
+:END:
+** Reading rd-1962470-001
+:PROPERTIES:
+:TEXT: オルニチンかいろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1962470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7607716d4ad6d2edd4052faa089e8f1ead896b96c90fe160eb9c7cb285907c6b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ornithine cycle
+** Ukrainian glosses
+*** uk-s-1962470-001-001
+:PROPERTIES:
+:END:
+- text :: орнітиновий цикл
+** Learner notes
+*** note-s-1962470-001-001
+:PROPERTIES:
+:END:
+- UK :: Біохімія: цикл сечовини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1962470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オルニチン回路で体はアンモニアを尿素に変える。
+- READING :: おるにちんかいろでからだはあんもにあをにょうそにかえる。
+- UK :: В орнітиновому циклі організм перетворює аміак на сечовину.
+- FOCUS :: オルニチン回路
+
+* Sense s-1962470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ffee0417f3b71b5cb9a4d912c533fc3365076e3f92caec77bbe022810958dd1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1962470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ornithinzyklus
+*** en-s-1962470-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Harnstoffzyklus
+*** en-s-1962470-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Krebs-Henseleit-Zyklus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1962470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1962470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: オルニチンかいろ

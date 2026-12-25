@@ -1,0 +1,133 @@
+#+TITLE: クロム鋼
+#+JMDICT_ID: 1963440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クロムこう
+#+ROMAJI: kuromukou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963440-001
+:PROPERTIES:
+:TEXT: クロム鋼
+:END:
+** Reading rd-1963440-001
+:PROPERTIES:
+:TEXT: クロムこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66936b40ada8a3ed7301c7cbaf5652ae2cdf488cfc2e4ba29840c70228e7cdd2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chrome steel
+- chromium steel
+** Ukrainian glosses
+*** uk-s-1963440-001-001
+:PROPERTIES:
+:END:
+- text :: хромиста сталь
+** Learner notes
+*** note-s-1963440-001-001
+:PROPERTIES:
+:END:
+- UK :: Сплав.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この工具はクロム鋼でできている。
+- READING :: このこうぐはくろむこうでできている。
+- UK :: Цей інструмент виготовлено з хромистої сталі.
+- FOCUS :: クロム鋼
+
+* Sense s-1963440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20f4c828ebe2507827bee2860a4be41a243c73304f702457df554f5ce6aab530
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chromstahl
+** Ukrainian glosses
+
+* Sense s-1963440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b86cc16491ff406a0976489a27f3e3577c2ca138ab0291f5f4b8a8f3b4914b0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963440-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: krómacél
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クロムこう
+** Accent accent-rd-1963440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1963440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クロムこう

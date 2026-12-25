@@ -1,0 +1,103 @@
+#+TITLE: インドシナ語族
+#+JMDICT_ID: 1961870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インドシナごぞく
+#+ROMAJI: indoshinagozoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961870-001
+:PROPERTIES:
+:TEXT: インドシナ語族
+:END:
+** Written form wf-1961870-002
+:PROPERTIES:
+:TEXT: インド・シナ語族
+:END:
+** Reading rd-1961870-001
+:PROPERTIES:
+:TEXT: インドシナごぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0503f83721ef8674ccae27a1d1e9821a9af2f8bfff7d687955d9dd76029378a0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- シナチベット諸語
+** English glosses
+- Indo-Chinese (family of languages)
+** Ukrainian glosses
+*** uk-s-1961870-001-001
+:PROPERTIES:
+:END:
+- text :: індокитайська мовна сім'я
+** Learner notes
+*** note-s-1961870-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріла класифікація мов.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: タイ語は昔インドシナ語族に分類された。
+- READING :: たいごはむかしいんどしなごぞくにぶんるいされた。
+- UK :: Тайську мову колись зараховували до індокитайської сім'ї.
+- FOCUS :: インドシナ語族
+
+* Sense s-1961870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cf2306728b5197fba2021c814322ef7d5f9631ec5c15d96ac192b7c744b93f40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sinotibetische Sprachen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: インドシナごぞく

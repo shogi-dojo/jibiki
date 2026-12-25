@@ -1,0 +1,101 @@
+#+TITLE: コード刺繍
+#+JMDICT_ID: 1963880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コードししゅう
+#+ROMAJI: koodoshishuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963880-001
+:PROPERTIES:
+:TEXT: コード刺繍
+:END:
+** Written form wf-1963880-002
+:PROPERTIES:
+:TEXT: コード刺しゅう
+:END:
+** Reading rd-1963880-001
+:PROPERTIES:
+:TEXT: コードししゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b347826138fa319d8afaaf074f3b6a0572c6189c55c6dc5700326d08b203b2c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cord embroidery
+** Ukrainian glosses
+*** uk-s-1963880-001-001
+:PROPERTIES:
+:END:
+- text :: вишивка шнуром
+** Learner notes
+*** note-s-1963880-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка вишивання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ドレスの胸元にコード刺繍が施されている。
+- READING :: どれすのむなもとにこーどししゅうがほどこされている。
+- UK :: Декольте сукні оздоблене вишивкою шнуром.
+- FOCUS :: コード刺繍
+
+* Sense s-1963880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 04e202721e0f9dd7f4a77891a8fd23effee3ecd6b9fa6853153c9fb8e334cd8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bandstickerei
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: コードししゅう

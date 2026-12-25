@@ -1,0 +1,127 @@
+#+TITLE: ガス銃
+#+JMDICT_ID: 1962870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガスじゅう
+#+ROMAJI: gasujuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1962870-001
+:PROPERTIES:
+:TEXT: ガス銃
+:END:
+** Reading rd-1962870-001
+:PROPERTIES:
+:TEXT: ガスじゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1962870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 225c776080a590311242694dd1a19e9e92d8c8fcff8d34356dd2c1cd59d08daf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tear-gas gun
+** Ukrainian glosses
+*** uk-s-1962870-001-001
+:PROPERTIES:
+:END:
+- text :: газовий пістолет
+** Learner notes
+*** note-s-1962870-001-001
+:PROPERTIES:
+:END:
+- UK :: Пістолет із сльозогінним газом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1962870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 警察はガス銃でデモ隊を散らした。
+- READING :: けいさつはがすじゅうででもたいをちらした。
+- UK :: Поліція розігнала демонстрантів газовими пістолетами.
+- FOCUS :: ガス銃
+
+* Sense s-1962870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 435ed9cb8efb4f0a5b938470b1e27b86555f2327bb77c3345bf9600cbf86c45b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gas gun (gun powered by compressed air)
+** Ukrainian glosses
+*** uk-s-1962870-002-001
+:PROPERTIES:
+:END:
+- text :: пневматична зброя
+** Learner notes
+*** note-s-1962870-002-001
+:PROPERTIES:
+:END:
+- UK :: На стисненому повітрі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1962870-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 857b48a77210359ae771f47faba87ef9fd465b629170dd9e81d250ff2c046c3f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ガスガン
+** English glosses
+- gas-powered airsoft gun
+** Ukrainian glosses
+*** uk-s-1962870-003-001
+:PROPERTIES:
+:END:
+- text :: газобалонна страйкбольна зброя
+** Learner notes
+*** note-s-1962870-003-001
+:PROPERTIES:
+:END:
+- UK :: Іграшкова зброя.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-1962870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1962870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ガスじゅう

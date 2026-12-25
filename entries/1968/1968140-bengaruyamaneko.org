@@ -1,0 +1,123 @@
+#+TITLE: ベンガル山猫
+#+JMDICT_ID: 1968140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベンガルやまねこ
+#+ROMAJI: bengaruyamaneko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1968140-001
+:PROPERTIES:
+:TEXT: ベンガル山猫
+:END:
+** Reading rd-1968140-001
+:PROPERTIES:
+:TEXT: ベンガルやまねこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1968140-002
+:PROPERTIES:
+:TEXT: ベンガルヤマネコ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1968140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4772e494f5927be205b3f88d1b29fc7fb3f84e590b7c2c8b158ee7e86f2362f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- leopard cat (Prionailurus bengalensis)
+** Ukrainian glosses
+*** uk-s-1968140-001-001
+:PROPERTIES:
+:END:
+- text :: бенгальська кішка (дика); леопардова кішка
+** Learner notes
+*** note-s-1968140-001-001
+:PROPERTIES:
+:END:
+- UK :: Prionailurus bengalensis; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1968140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ベンガルヤマネコはアジアの森にすんでいる。
+- READING :: べんがるやまねこはあじあのもりにすんでいる。
+- UK :: Бенгальська кішка живе в лісах Азії.
+- FOCUS :: ベンガルヤマネコ
+
+* Sense s-1968140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdca976d5f13a866fd3521370185e6823186af82448dfd307004189971f1d663
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1968140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bengalische Wildkatze
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1968140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1968140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ベンガルやまねこ
+** Accent accent-rd-1968140-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1968140-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ベンガルヤマネコ

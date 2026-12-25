@@ -1,0 +1,217 @@
+#+TITLE: ガス焜炉
+#+JMDICT_ID: 1962980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガスこんろ
+#+ROMAJI: gasukonro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1962980-001
+:PROPERTIES:
+:TEXT: ガス焜炉
+:END:
+*** Information
+- rK
+** Reading rd-1962980-001
+:PROPERTIES:
+:TEXT: ガスこんろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1962980-002
+:PROPERTIES:
+:TEXT: ガスコンロ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1962980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 52e4b8a42268bafe723c612e06f2a9e3acc9a461ea9e53dc8ca3d438104ff6b6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- gas stove
+- gas cooker
+- gas range
+** Ukrainian glosses
+*** uk-s-1962980-001-001
+:PROPERTIES:
+:END:
+- text :: газова плита
+** Learner notes
+*** note-s-1962980-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1962980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ガスこんろでお湯を沸かした。
+- READING :: がすこんろでおゆをわかした。
+- UK :: Я закип'ятив воду на газовій плиті.
+- FOCUS :: ガスこんろ
+
+* Sense s-1962980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1ab5c4c811512ddbce044fcf891ce9afc17ca1560aa1c850e5211cda58082022
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1962980-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gasfornuis
+*** en-s-1962980-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gasstel
+*** en-s-1962980-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gaskomfoor
+*** en-s-1962980-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gaskachel
+*** en-s-1962980-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gasbrander
+*** en-s-1962980-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Belg.N.} gasvuur
+*** en-s-1962980-002-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gasje
+*** en-s-1962980-002-008
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gaspit
+*** en-s-1962980-002-009
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gasbek
+*** en-s-1962980-002-010
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {verk.} gas
+** Ukrainian glosses
+
+* Sense s-1962980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3e030481d5701d6bf3804b308473bfe9919401a2e9e5e8b8c74ddcd460ed9ea8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1962980-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gasofen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1962980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1962980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ガスこんろ
+** Accent accent-rd-1962980-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1962980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ガスコンロ

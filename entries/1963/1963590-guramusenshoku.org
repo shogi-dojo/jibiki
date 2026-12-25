@@ -1,0 +1,97 @@
+#+TITLE: グラム染色
+#+JMDICT_ID: 1963590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グラムせんしょく
+#+ROMAJI: guramusenshoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963590-001
+:PROPERTIES:
+:TEXT: グラム染色
+:END:
+** Reading rd-1963590-001
+:PROPERTIES:
+:TEXT: グラムせんしょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fc8599273388d21295f9490060506e01a82d31394d84619380968ebd17c771f9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gram stain
+** Ukrainian glosses
+*** uk-s-1963590-001-001
+:PROPERTIES:
+:END:
+- text :: фарбування за Грамом
+** Learner notes
+*** note-s-1963590-001-001
+:PROPERTIES:
+:END:
+- UK :: Метод мікробіології.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: グラム染色で細菌の種類を見分けた。
+- READING :: ぐらむせんしょくでさいきんのしゅるいをみわけた。
+- UK :: Фарбуванням за Грамом визначили тип бактерій.
+- FOCUS :: グラム染色
+
+* Sense s-1963590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 840e143295ea2bfbfe3b1418007ce699cfcd6f226b3fe6bf9bd3caf39f8c1b09
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gramfärbung (zur Diagnose in der Bakteriologie)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: グラムせんしょく

@@ -1,0 +1,130 @@
+#+TITLE: インドゴムの木
+#+JMDICT_ID: 1961860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インドゴムのき
+#+ROMAJI: indogomunoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961860-001
+:PROPERTIES:
+:TEXT: インドゴムの木
+:END:
+** Reading rd-1961860-001
+:PROPERTIES:
+:TEXT: インドゴムのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1961860-002
+:PROPERTIES:
+:TEXT: インドゴムノキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a99e7c3f42616b4a2b808ad376fbf4850e313a011af3f77ae12320a218079c6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+** English glosses
+- India rubber tree (Ficus elastica)
+** Ukrainian glosses
+*** uk-s-1961860-001-001
+:PROPERTIES:
+:END:
+- text :: фікус каучуконосний
+** Learner notes
+*** note-s-1961860-001-001
+:PROPERTIES:
+:END:
+- UK :: Ficus elastica.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窓辺にインドゴムの木を置いた。
+- READING :: まどべにいんどごむのきをおいた。
+- UK :: Я поставив на підвіконні каучуконосний фікус.
+- FOCUS :: インドゴムの木
+
+* Sense s-1961860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8d29532c6bcce8bdd047c3d2ec19f005a422808f84cb499ed57a0ec9729dc6f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gummibaum
+*** en-s-1961860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ficus elastica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: インドゴムのき
+** Accent accent-rd-1961860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1961860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: インドゴムノキ

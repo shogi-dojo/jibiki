@@ -1,0 +1,131 @@
+#+TITLE: コンマ以下
+#+JMDICT_ID: 1964180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンマいか
+#+ROMAJI: konmaika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1964180-001
+:PROPERTIES:
+:TEXT: コンマ以下
+:END:
+** Reading rd-1964180-001
+:PROPERTIES:
+:TEXT: コンマいか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1964180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7b5d2d82fdd96651e2367561a6bef9d3aef050860b94160f7a70ac80ce288b13
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- after the decimal point
+- below the decimal
+** Ukrainian glosses
+*** uk-s-1964180-001-001
+:PROPERTIES:
+:END:
+- text :: після коми
+** Learner notes
+*** note-s-1964180-001-001
+:PROPERTIES:
+:END:
+- UK :: Десяткові знаки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1964180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c6142d3649bc9a3228c74600a1e5736f8c6cf5b2d56ab41a3a571fd3f310b7fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- adj-no
+** English glosses
+- of no account
+- beneath one's notice
+** Ukrainian glosses
+*** uk-s-1964180-002-001
+:PROPERTIES:
+:END:
+- text :: нікчемний
+** Learner notes
+*** note-s-1964180-002-001
+:PROPERTIES:
+:END:
+- UK :: Не вартий уваги.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1964180-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の意見なんてコンマ以下だ。
+- READING :: かれのいけんなんてこんまいかだ。
+- UK :: Його думка нічого не варта.
+- FOCUS :: コンマ以下
+
+* Sense s-1964180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 993513aac72c3e0dc0a1f2ae44c91c33761758314a4d72dd613c43bbdd305237
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1964180-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hinter dem Komma
+*** en-s-1964180-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (übertr.)etw., das vernachlässigt werden kann
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1964180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1964180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: コンマいか

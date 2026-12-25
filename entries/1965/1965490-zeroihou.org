@@ -1,0 +1,105 @@
+#+TITLE: ゼロ位法
+#+JMDICT_ID: 1965490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゼロいほう
+#+ROMAJI: zeroihou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1965490-001
+:PROPERTIES:
+:TEXT: ゼロ位法
+:END:
+** Reading rd-1965490-001
+:PROPERTIES:
+:TEXT: ゼロいほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1965490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9de7fac9e00f664044648ae9e8cb70d03dd4ef09988d751e7a15caf3d01ee5fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- zero method
+** Ukrainian glosses
+*** uk-s-1965490-001-001
+:PROPERTIES:
+:END:
+- text :: нульовий метод
+** Learner notes
+*** note-s-1965490-001-001
+:PROPERTIES:
+:END:
+- UK :: Метод вимірювання зрівноваженням.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1965490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゼロ位法では針がゼロになるように調整する。
+- READING :: ぜろいほうではりがぜろになるようにちょうせいする。
+- UK :: У нульовому методі стрілку зрівноважують на нулі.
+- FOCUS :: ゼロ位法
+
+* Sense s-1965490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0f38165da1a5111a15da03b93bf73fa2f289d4d5eca016038b4ea8844a9a2a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1965490-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nullára redukálás módszere
+*** en-s-1965490-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nullázó módszer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1965490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1965490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ゼロいほう

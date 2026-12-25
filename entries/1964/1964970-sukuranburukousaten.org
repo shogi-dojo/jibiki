@@ -1,0 +1,108 @@
+#+TITLE: スクランブル交差点
+#+JMDICT_ID: 1964970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スクランブルこうさてん
+#+ROMAJI: sukuranburukousaten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1964970-001
+:PROPERTIES:
+:TEXT: スクランブル交差点
+:END:
+** Reading rd-1964970-001
+:PROPERTIES:
+:TEXT: スクランブルこうさてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1964970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b32d50394c9b1b3d6d9364f02c3713203bf91bf3392ed98828a7de04a39bcb25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- scramble intersection
+- pedestrian scramble
+- X-crossing
+- diagonal crossing
+*** en-s-1964970-001-005
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: intersection allowing pedestrians to cross simultaneously in any direction
+** Ukrainian glosses
+*** uk-s-1964970-001-001
+:PROPERTIES:
+:END:
+- text :: діагональне перехрестя
+** Learner notes
+*** note-s-1964970-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехрестя, де пішоходи переходять в усіх напрямках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1964970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 渋谷のスクランブル交差点は人でいっぱいだ。
+- READING :: しぶやのすくらんぶるこうさてんはひとでいっぱいだ。
+- UK :: Діагональне перехрестя в Шібуї завжди переповнене людьми.
+- FOCUS :: スクランブル交差点
+
+* Sense s-1964970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9942e3b8a1544c67b2d5aa765f6ec6e1d722c663b258580781894c9a2185c3d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1964970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreuzung, bei der die Fußgänger die Straße in allen Richtungen überqueren dürfen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1964970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1964970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: スクランブルこうさてん

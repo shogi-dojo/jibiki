@@ -1,0 +1,115 @@
+#+TITLE: イオン半径
+#+JMDICT_ID: 1961690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イオンはんけい
+#+ROMAJI: ionhankei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961690-001
+:PROPERTIES:
+:TEXT: イオン半径
+:END:
+** Reading rd-1961690-001
+:PROPERTIES:
+:TEXT: イオンはんけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bf50d55cbc3e700f9eb8d653e8f0e4a6dd72a15df0ec052aad984e04359e950c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ionic radius
+** Ukrainian glosses
+*** uk-s-1961690-001-001
+:PROPERTIES:
+:END:
+- text :: йонний радіус
+** Learner notes
+*** note-s-1961690-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イオン半径は周期表の位置によって変わる。
+- READING :: いおんはんけいはしゅうきひょうのいちによってかわる。
+- UK :: Йонний радіус залежить від місця в періодичній таблиці.
+- FOCUS :: イオン半径
+
+* Sense s-1961690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 82248be7866902e89609a95c426473c6d508ca7f56b08d936bcba48822194e7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ionenradius
+** Ukrainian glosses
+
+* Sense s-1961690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d1dae38705a3477accae10be332721d527d559e4df5541151254cac0111e5e54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961690-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: radio iónico
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: イオンはんけい

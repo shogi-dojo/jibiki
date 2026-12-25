@@ -1,0 +1,124 @@
+#+TITLE: プリント配線
+#+JMDICT_ID: 1967920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: プリントはいせん
+#+ROMAJI: purintohaisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1967920-001
+:PROPERTIES:
+:TEXT: プリント配線
+:END:
+** Reading rd-1967920-001
+:PROPERTIES:
+:TEXT: プリントはいせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1967920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa9f16d57f2030ff2e39c5dc4b4e2a7ff9d12c3553394f9766b6c00f81114af8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- printed circuit
+- printed wiring
+** Ukrainian glosses
+*** uk-s-1967920-001-001
+:PROPERTIES:
+:END:
+- text :: друкований монтаж
+** Learner notes
+*** note-s-1967920-001-001
+:PROPERTIES:
+:END:
+- UK :: Друкована плата.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1967920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: テレビの中にはプリント配線の基板が入っている。
+- READING :: てれびのなかにはぷりんとはいせんのきばんがはいっている。
+- UK :: Усередині телевізора стоїть плата з друкованим монтажем.
+- FOCUS :: プリント配線
+
+* Sense s-1967920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 46bd45398fe0c0eeb37b3cd2159be778be5940abc7e2bf9415aa7a8e9ebbac04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967920-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} gedrukte bedrading
+** Ukrainian glosses
+
+* Sense s-1967920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 818ddc0b6cffcca219d0b48e6ca8d637e4599dd2abeb164c08fdcccc00e5e535
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967920-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedruckte Verdrahtung
+*** en-s-1967920-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedruckter Schaltkreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1967920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1967920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: プリントはいせん

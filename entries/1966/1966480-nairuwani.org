@@ -1,0 +1,105 @@
+#+TITLE: ナイル鰐
+#+JMDICT_ID: 1966480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ナイルわに
+#+ROMAJI: nairuwani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1966480-001
+:PROPERTIES:
+:TEXT: ナイル鰐
+:END:
+** Reading rd-1966480-001
+:PROPERTIES:
+:TEXT: ナイルわに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1966480-002
+:PROPERTIES:
+:TEXT: ナイルワニ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1966480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 546925f8bb8e1f133bc281e7a0118602e95b2cd1e9afb388ba9393ae580bb3a5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Nile crocodile (Crocodylus niloticus)
+** Ukrainian glosses
+*** uk-s-1966480-001-001
+:PROPERTIES:
+:END:
+- text :: нільський крокодил
+** Learner notes
+*** note-s-1966480-001-001
+:PROPERTIES:
+:END:
+- UK :: Crocodylus niloticus; зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1966480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 川岸でナイルワニが日光浴をしていた。
+- READING :: かわぎしでないるわにがにっこうよくをしていた。
+- UK :: На березі річки грівся на сонці нільський крокодил.
+- FOCUS :: ナイルワニ
+
+* Pronunciation
+** Accent accent-rd-1966480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1966480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ナイルわに
+** Accent accent-rd-1966480-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1966480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ナイルワニ

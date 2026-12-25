@@ -1,0 +1,113 @@
+#+TITLE: グラム分子
+#+JMDICT_ID: 1963600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グラムぶんし
+#+ROMAJI: guramubunshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1963600-001
+:PROPERTIES:
+:TEXT: グラム分子
+:END:
+** Reading rd-1963600-001
+:PROPERTIES:
+:TEXT: グラムぶんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1963600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 08c4295dd547a05d8ea3a62086f2c53c2f767cdff820dca8ed590afae9509b25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gram molecule
+** Ukrainian glosses
+*** uk-s-1963600-001-001
+:PROPERTIES:
+:END:
+- text :: грам-молекула
+** Learner notes
+*** note-s-1963600-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріла одиниця, моль.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1963600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水一グラム分子は十八グラムだ。
+- READING :: みずいちぐらむぶんしはじゅうはちぐらむだ。
+- UK :: Одна грам-молекула води важить вісімнадцять грамів.
+- FOCUS :: グラム分子
+
+* Sense s-1963600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d3111e3ce7af1eefa66dd31967c82e1760f0f90ade709c3bf32258b3fd3d3a62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1963600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grammmol
+*** en-s-1963600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grammmolekül
+*** en-s-1963600-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mol
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1963600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1963600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: グラムぶんし

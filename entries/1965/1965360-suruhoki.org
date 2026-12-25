@@ -1,0 +1,97 @@
+#+TITLE: スルホ基
+#+JMDICT_ID: 1965360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スルホき
+#+ROMAJI: suruhoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1965360-001
+:PROPERTIES:
+:TEXT: スルホ基
+:END:
+** Reading rd-1965360-001
+:PROPERTIES:
+:TEXT: スルホき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1965360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2b13fb04ab59babf028db1cfed895d970e06bc00b166d3a8521c669e9dd9bd7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sulfo group
+** Ukrainian glosses
+*** uk-s-1965360-001-001
+:PROPERTIES:
+:END:
+- text :: сульфогрупа
+** Learner notes
+*** note-s-1965360-001-001
+:PROPERTIES:
+:END:
+- UK :: Органічна хімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1965360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この分子にはスルホ基が付いている。
+- READING :: このぶんしにはするほきがついている。
+- UK :: До цієї молекули приєднана сульфогрупа.
+- FOCUS :: スルホ基
+
+* Sense s-1965360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2c4672a9f10c1638ef6907301337bac0dc426c93be09a854aa698b73e008511d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1965360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sulfogruppe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1965360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1965360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: スルホき

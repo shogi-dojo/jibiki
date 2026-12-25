@@ -1,0 +1,115 @@
+#+TITLE: ピアノ線
+#+JMDICT_ID: 1967300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ピアノせん
+#+ROMAJI: pianosen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1967300-001
+:PROPERTIES:
+:TEXT: ピアノ線
+:END:
+** Reading rd-1967300-001
+:PROPERTIES:
+:TEXT: ピアノせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1967300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 898fd2fc80b52e3332297270e0da268d8407c4760517339507ec85c88539ff00
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- piano wire
+** Ukrainian glosses
+*** uk-s-1967300-001-001
+:PROPERTIES:
+:END:
+- text :: рояльний дріт
+** Learner notes
+*** note-s-1967300-001-001
+:PROPERTIES:
+:END:
+- UK :: Сталевий дріт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1967300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 模型の飛行機をピアノ線でつるした。
+- READING :: もけいのひこうきをぴあのせんでつるした。
+- UK :: Модель літака підвісили на рояльному дроті.
+- FOCUS :: ピアノ線
+
+* Sense s-1967300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 590c5a1729d40de3f91f0fd2f1221740c4aa224c2580daa4738d9707e2997d8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klaviersaite
+** Ukrainian glosses
+
+* Sense s-1967300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 11d214dff1069041e14bb50b9c1f7c30dda9ce7f32cc1c46784f1e4ebe25a03b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1967300-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zongorahúr
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1967300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1967300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ピアノせん

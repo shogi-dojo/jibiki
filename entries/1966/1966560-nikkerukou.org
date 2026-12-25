@@ -1,0 +1,132 @@
+#+TITLE: ニッケル鋼
+#+JMDICT_ID: 1966560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ニッケルこう
+#+ROMAJI: nikkerukou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1966560-001
+:PROPERTIES:
+:TEXT: ニッケル鋼
+:END:
+** Reading rd-1966560-001
+:PROPERTIES:
+:TEXT: ニッケルこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1966560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d7e06bac6513081db7f9880a1a08345f970192d6848b5045334a225904baf8ef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nickel steel
+** Ukrainian glosses
+*** uk-s-1966560-001-001
+:PROPERTIES:
+:END:
+- text :: нікелева сталь
+** Learner notes
+*** note-s-1966560-001-001
+:PROPERTIES:
+:END:
+- UK :: Сплав.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1966560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ニッケル鋼は錆びにくい。
+- READING :: にっけるこうはさびにくい。
+- UK :: Нікелева сталь мало іржавіє.
+- FOCUS :: ニッケル鋼
+
+* Sense s-1966560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc91ea572d5dcf0bfaba325bd51169a0a01bb40b49dd8dffdf70fa0842bc09d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1966560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nickelstahl
+** Ukrainian glosses
+
+* Sense s-1966560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 81ed98aad4c93591eb071ca5e03d48b1679188ccede25c8cb724836cf006f9cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1966560-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nickelstål
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1966560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1966560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ニッケルこう
+** Accent accent-rd-1966560-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1966560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ニッケルこう

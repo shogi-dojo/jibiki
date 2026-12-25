@@ -1,0 +1,115 @@
+#+TITLE: イメージ管
+#+JMDICT_ID: 1961770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イメージかん
+#+ROMAJI: imeejikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1961770-001
+:PROPERTIES:
+:TEXT: イメージ管
+:END:
+** Reading rd-1961770-001
+:PROPERTIES:
+:TEXT: イメージかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1961770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 72425575ec5fc70b6e4754d9e343ad29b294b8c269b5b3956df5bbec7bbb5af4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- image tube
+** Ukrainian glosses
+*** uk-s-1961770-001-001
+:PROPERTIES:
+:END:
+- text :: електронно-оптичний перетворювач
+** Learner notes
+*** note-s-1961770-001-001
+:PROPERTIES:
+:END:
+- UK :: Електроніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1961770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 暗視装置にはイメージ管が使われている。
+- READING :: あんしそうちにはいめーじかんがつかわれている。
+- UK :: У приладах нічного бачення використовують електронно-оптичні перетворювачі.
+- FOCUS :: イメージ管
+
+* Sense s-1961770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: efbb66ad36461088136b1e6aa37d586e481cedf2d0dde60c2c6203d3a6033e5e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961770-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beeldbuis
+** Ukrainian glosses
+
+* Sense s-1961770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9184685f114867ecc4afa8c6e3372209d4aaa65e3ce891e5778ab442c581783c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1961770-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bildröhre
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1961770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1961770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: イメージかん
