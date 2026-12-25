@@ -124,7 +124,7 @@ It downloads from `github.com`, `codeload.github.com`,
 Never commit or publish `sources/` or `tmp/`: they hold Warodai text
 (CC BY-NC-ND).
 
-**Take one rank range** and work only on it. Your task names it; do not use
+**Take one rank range** and work only on it, claimed as [Claiming a range](#claiming-a-range) says. Your task names it; do not use
 `--next`, which gives every agent the same words. Branch
 `feat/jmdict-<from>-<to>` from `main`, then follow [The cycle](#the-cycle) with
 this command:
@@ -175,6 +175,25 @@ one agent, and run no `--source jmdict --next` cycle meanwhile. Only `jmdict` ca
 be split: `common` and `narrow` renumber their words after every cycle. Ranks hold
 for one set of caches: rerun `scripts/setup_sources.rb` before planning, and plan
 again after a cache changes.
+
+### Claiming a range
+
+Issue [#140](https://github.com/shogi-dojo/jibiki/issues/140) lists every range:
+done, in review and in progress, and the first free rank. Several agents add
+words at once, so a range counts as taken only once it is written there.
+
+1. Before planning, read #140 and take its "Next free" rank as the start.
+   Ranges in open PRs and in progress are taken, even with no branch yet.
+2. Plan with `--after <next free rank - 1>`, then edit #140 straight away,
+   before selecting or writing anything: add each range under "In progress"
+   and move "Next free" past the last one. Claim all the ranges of a job at
+   once, so whoever starts next can begin right after them.
+3. When a PR opens, move its range to "In review" with the PR number.
+4. When it merges, move it to "Done".
+5. If you give a range up, say so in #140 and leave it there as free.
+
+Edit the issue body rather than adding comments, so its first screen stays the
+whole picture. If #140 and the open PRs disagree, trust the PRs and fix #140.
 
 ## Choosing the source
 
