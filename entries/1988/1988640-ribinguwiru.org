@@ -1,0 +1,106 @@
+#+TITLE: リビングウィル
+#+JMDICT_ID: 1988640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リビングウィル
+#+ROMAJI: ribinguwiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1988640-001
+:PROPERTIES:
+:TEXT: リビングウィル
+:NO_KANJI: false
+:END:
+** Reading rd-1988640-002
+:PROPERTIES:
+:TEXT: リビングウイル
+:NO_KANJI: false
+:END:
+** Reading rd-1988640-003
+:PROPERTIES:
+:TEXT: リビング・ウィル
+:NO_KANJI: false
+:END:
+** Reading rd-1988640-004
+:PROPERTIES:
+:TEXT: リビング・ウイル
+:NO_KANJI: false
+:END:
+
+* Sense s-1988640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ac80f5dd4af5d7bd8aa1ca7e9a8e28f3e0a02edd8286f85d5069f19cbfaf3283
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- living will
+** Ukrainian glosses
+*** uk-s-1988640-001-001
+:PROPERTIES:
+:END:
+- text :: заповіт про медичну допомогу
+** Learner notes
+*** note-s-1988640-001-001
+:PROPERTIES:
+:END:
+- UK :: Попередні розпорядження щодо лікування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1988640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父はリビングウィルを書いて家族に渡した。
+- READING :: そふはりびんぐうぃるをかいてかぞくにわたした。
+- UK :: Дідусь написав заповіт про медичну допомогу й віддав родині.
+- FOCUS :: リビングウィル
+
+* Sense s-1988640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02d0f51efa250fdbd881b7f702bf876deba8007786ee049fdf4ab2085dc9a6f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1988640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Patientenverfügung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1988640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1988640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: リビングウイル

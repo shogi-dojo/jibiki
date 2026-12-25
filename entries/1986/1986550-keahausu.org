@@ -1,0 +1,123 @@
+#+TITLE: ケアハウス
+#+JMDICT_ID: 1986550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ケアハウス
+#+ROMAJI: keahausu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1986550-001
+:PROPERTIES:
+:TEXT: ケアハウス
+:NO_KANJI: false
+:END:
+** Reading rd-1986550-002
+:PROPERTIES:
+:TEXT: ケア・ハウス
+:NO_KANJI: false
+:END:
+
+* Sense s-1986550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 269071c1cc6e5f8d1fc7703c3485ae5d803b23177946d53efd0acbb66207b6c5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-1986550-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: care house
+** English glosses
+- nursing care center
+- nursing care centre
+** Ukrainian glosses
+*** uk-s-1986550-001-001
+:PROPERTIES:
+:END:
+- text :: будинок догляду
+** Learner notes
+*** note-s-1986550-001-001
+:PROPERTIES:
+:END:
+- UK :: Пансіонат для літніх.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1986550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父はケアハウスで暮らしている。
+- READING :: そふはけあはうすでくらしている。
+- UK :: Дідусь живе в будинку догляду.
+- FOCUS :: ケアハウス
+
+* Sense s-1986550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 70dda24514761e47dafcabb377f7586adf7a1e3ed31017138e13a358c2b64a50
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1986550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (kostengünstiges)Altenheim (in dem Dienste wie Versorgung mit Essen zur Verfügung gestellt werden)
+** Ukrainian glosses
+
+* Sense s-1986550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9169da8792e8df6420ed709aebd3fded7ae8e1da03986e1bae4accfebfd01aa8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1986550-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: asilo de ancianos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1986550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1986550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ケアハウス

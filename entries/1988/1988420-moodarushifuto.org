@@ -1,0 +1,96 @@
+#+TITLE: モーダルシフト
+#+JMDICT_ID: 1988420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: モーダルシフト
+#+ROMAJI: moodarushifuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1988420-001
+:PROPERTIES:
+:TEXT: モーダルシフト
+:NO_KANJI: false
+:END:
+** Reading rd-1988420-002
+:PROPERTIES:
+:TEXT: モーダル・シフト
+:NO_KANJI: false
+:END:
+
+* Sense s-1988420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cb9045071095f2cd3fca04c8b8b1e9369c368f76d5e328ae01ceb53d27d17cbb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- modal shift (esp. changes in freight transport, e.g. from air to sea)
+** Ukrainian glosses
+*** uk-s-1988420-001-001
+:PROPERTIES:
+:END:
+- text :: модальний зсув
+** Learner notes
+*** note-s-1988420-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехід вантажів на інший вид транспорту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1988420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トラックから鉄道へのモーダルシフトが進んでいる。
+- READING :: とらっくからてつどうへのもーだるしふとがすすんでいる。
+- UK :: Вантажі дедалі більше переходять з вантажівок на залізницю.
+- FOCUS :: モーダルシフト
+
+* Sense s-1988420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e9f676cbfea54fd3a2ca9aa9a3188a3f04f90ca39477645898fe471d552b51cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1988420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verschiebung von Transportverkehr von Lastwagen auf Fähren (um Kosten zu sparen und die Umwelt zu schützen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1988420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1988420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: モーダルシフト

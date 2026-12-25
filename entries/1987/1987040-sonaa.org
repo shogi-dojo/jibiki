@@ -1,0 +1,184 @@
+#+TITLE: ソナー
+#+JMDICT_ID: 1987040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ソナー
+#+ROMAJI: sonaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1987040-001
+:PROPERTIES:
+:TEXT: ソナー
+:NO_KANJI: false
+:END:
+** Reading rd-1987040-002
+:PROPERTIES:
+:TEXT: ソーナー
+:NO_KANJI: false
+:END:
+
+* Sense s-1987040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 988ec35a29ba4204aa25368efa198bc72309472fc22c236202c544759c503ad9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sonar
+** Ukrainian glosses
+*** uk-s-1987040-001-001
+:PROPERTIES:
+:END:
+- text :: сонар; гідролокатор
+** Learner notes
+*** note-s-1987040-001-001
+:PROPERTIES:
+:END:
+- UK :: Прилад.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1987040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 潜水艦はソナーで周りを調べる。
+- READING :: せんすいかんはそなーでまわりをしらべる。
+- UK :: Підводний човен обстежує довкілля гідролокатором.
+- FOCUS :: ソナー
+
+* Sense s-1987040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1db075b3604c6ca4bd5e0b24785ebaf8fb881ade5de4b9c7f0ab6888834e23cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1987040-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sonar
+** Ukrainian glosses
+
+* Sense s-1987040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 500aaa701582cef4af1c6d6fc8c4cac7571afa6f33a23818da44d3eee0a34376
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1987040-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sonar
+** Ukrainian glosses
+
+* Sense s-1987040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d081dc1e8ab1dafb278ae9b96cccb275c38a0812114f72cddf93844b939b6d30
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1987040-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hanglokátor
+*** en-s-1987040-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szonár
+*** en-s-1987040-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tengeralattjáró felderítő készülék
+** Ukrainian glosses
+
+* Sense s-1987040-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 609861beb98b8bea1b5e80711689b35078d003c6a2b7c973fcf74c533aedcb3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1987040-005-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) sonar) сонар, гидролокатор
+** Ukrainian glosses
+
+* Sense s-1987040-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: cca4145ea5f9d20c30a63803a748167282095012aa2b4b6746d70cbe5e230726
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1987040-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sonar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1987040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1987040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ソナー

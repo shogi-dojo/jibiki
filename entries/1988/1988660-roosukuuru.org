@@ -1,0 +1,96 @@
+#+TITLE: ロースクール
+#+JMDICT_ID: 1988660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロースクール
+#+ROMAJI: roosukuuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1988660-001
+:PROPERTIES:
+:TEXT: ロースクール
+:NO_KANJI: false
+:END:
+** Reading rd-1988660-002
+:PROPERTIES:
+:TEXT: ロー・スクール
+:NO_KANJI: false
+:END:
+
+* Sense s-1988660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aaee6173a54c69bcd1e60a82b45421686bbbd555169458cbaa9e0bbfce66ed36
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- law school
+** Ukrainian glosses
+*** uk-s-1988660-001-001
+:PROPERTIES:
+:END:
+- text :: юридична школа
+** Learner notes
+*** note-s-1988660-001-001
+:PROPERTIES:
+:END:
+- UK :: Магістратура з права.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1988660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は弁護士になるためにロースクールに通っている。
+- READING :: あねはべんごしになるためにろーすくーるにかよっている。
+- UK :: Сестра навчається в юридичній школі, щоб стати адвокатом.
+- FOCUS :: ロースクール
+
+* Sense s-1988660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f2938d64cbdde548c942cb2394d42770a569fd7188bbb37daf6341cd3022d59f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1988660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: juristische Fakultät
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1988660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1988660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ロースクール

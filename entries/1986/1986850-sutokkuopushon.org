@@ -1,0 +1,96 @@
+#+TITLE: ストックオプション
+#+JMDICT_ID: 1986850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ストックオプション
+#+ROMAJI: sutokkuopushon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1986850-001
+:PROPERTIES:
+:TEXT: ストックオプション
+:NO_KANJI: false
+:END:
+** Reading rd-1986850-002
+:PROPERTIES:
+:TEXT: ストック・オプション
+:NO_KANJI: false
+:END:
+
+* Sense s-1986850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 553217887b9d8b3352d0ce5eb171e22c5743402f6c957dc7efe8974ea9996e0e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stock option
+** Ukrainian glosses
+*** uk-s-1986850-001-001
+:PROPERTIES:
+:END:
+- text :: опціон на акції
+** Learner notes
+*** note-s-1986850-001-001
+:PROPERTIES:
+:END:
+- UK :: Винагорода працівникам.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1986850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 社員にストックオプションが与えられた。
+- READING :: しゃいんにすとっくおぷしょんがあたえられた。
+- UK :: Працівникам надали опціони на акції.
+- FOCUS :: ストックオプション
+
+* Sense s-1986850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d334d9969bf872b619471ef406ad457820a5fa5c1e0ad5358018a0680c4f4f39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1986850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aktienoption
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1986850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1986850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ストックオプション

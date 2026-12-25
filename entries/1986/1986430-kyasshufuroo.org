@@ -1,0 +1,96 @@
+#+TITLE: キャッシュフロー
+#+JMDICT_ID: 1986430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キャッシュフロー
+#+ROMAJI: kyasshufuroo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1986430-001
+:PROPERTIES:
+:TEXT: キャッシュフロー
+:NO_KANJI: false
+:END:
+** Reading rd-1986430-002
+:PROPERTIES:
+:TEXT: キャッシュ・フロー
+:NO_KANJI: false
+:END:
+
+* Sense s-1986430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e5da310e5efe83ea62f0f050f442ed2398824bc82cf18a577b2c318cf33c198
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cash flow
+** Ukrainian glosses
+*** uk-s-1986430-001-001
+:PROPERTIES:
+:END:
+- text :: грошовий потік
+** Learner notes
+*** note-s-1986430-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1986430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社はキャッシュフローが悪くなって困っている。
+- READING :: かいしゃはきゃっしゅふろーがわるくなってこまっている。
+- UK :: Грошовий потік компанії погіршився, і вона в скруті.
+- FOCUS :: キャッシュフロー
+
+* Sense s-1986430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7fa757b27063b1aa440be640f7cf7ae27fc0a7d8a35bb6b0c2c71e84d3a1ebee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1986430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cashflow (Überschuss nach Abzug aller Unkosten)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1986430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1986430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: キャッシュフロー

@@ -1,0 +1,105 @@
+#+TITLE: ヒートアイランド
+#+JMDICT_ID: 1987810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヒートアイランド
+#+ROMAJI: hiitoairando
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1987810-001
+:PROPERTIES:
+:TEXT: ヒートアイランド
+:NO_KANJI: false
+:END:
+** Reading rd-1987810-002
+:PROPERTIES:
+:TEXT: ヒート・アイランド
+:NO_KANJI: false
+:END:
+
+* Sense s-1987810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f5b83bd024426ec94069a7c31a871f5a0e38b894bf4c7457b7f547993e7c83c2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- heat island
+- urban heat island
+** Ukrainian glosses
+*** uk-s-1987810-001-001
+:PROPERTIES:
+:END:
+- text :: міський острів тепла
+** Learner notes
+*** note-s-1987810-001-001
+:PROPERTIES:
+:END:
+- UK :: Кліматологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1987810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 都市ではヒートアイランドで夜も暑い。
+- READING :: としではひーとあいらんどでよるもあつい。
+- UK :: Через ефект острова тепла в місті й уночі спекотно.
+- FOCUS :: ヒートアイランド
+
+* Sense s-1987810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 817d6c356cf1413a8acd38e1b2c28984390eb50d4294b9230092eeb088e1ef77
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1987810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wärmeinsel
+*** en-s-1987810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hitzeinsel (z.B. über einer Stadt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1987810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1987810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ヒートアイランド
