@@ -1,0 +1,150 @@
+#+TITLE: 臨時工
+#+JMDICT_ID: 1980430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんじこう
+#+ROMAJI: rinjikou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1980430-001
+:PROPERTIES:
+:TEXT: 臨時工
+:END:
+** Reading rd-1980430-001
+:PROPERTIES:
+:TEXT: りんじこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1980430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 120f7f275576173c99227d1c3686e36594fcb1fa6e4b07a27ac718c99a4a9ac6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- temporary worker
+** Ukrainian glosses
+*** uk-s-1980430-001-001
+:PROPERTIES:
+:END:
+- text :: тимчасовий робітник
+** Learner notes
+*** note-s-1980430-001-001
+:PROPERTIES:
+:END:
+- UK :: Працівник на тимчасовому контракті.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1980430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場では臨時工を募集している。
+- READING :: こうじょうではりんじこうをぼしゅうしている。
+- UK :: Завод набирає тимчасових робітників.
+- FOCUS :: 臨時工
+
+* Sense s-1980430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7d5233d70122ff4fcd992ce390f5b897c2377e79971cc6f38bf066f93b0cfb8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1980430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gelegenheitsarbeiter
+** Ukrainian glosses
+
+* Sense s-1980430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a8770575166a96da7e2915d29b1e0eaa8bcbe0bea5326152869303a7148c5817
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1980430-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: временный рабочий
+** Ukrainian glosses
+
+* Sense s-1980430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: dd38343751fdcc72b0f549becf511df3fb493bce8a910166cb82e684a420f884
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1980430-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trabajador temporal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1980430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1980430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: りんじこう
+** Accent accent-rd-1980430-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1980430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: りんじこう

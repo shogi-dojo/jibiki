@@ -1,0 +1,105 @@
+#+TITLE: 過渡現象
+#+JMDICT_ID: 1975800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かとげんしょう
+#+ROMAJI: katogenshou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1975800-001
+:PROPERTIES:
+:TEXT: 過渡現象
+:END:
+** Reading rd-1975800-001
+:PROPERTIES:
+:TEXT: かとげんしょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1975800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 51e92ab6812e56f680222312984a3f3cae91f4e361b6577391f5dcfe59ffe434
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- transient
+** Ukrainian glosses
+*** uk-s-1975800-001-001
+:PROPERTIES:
+:END:
+- text :: перехідний процес
+** Learner notes
+*** note-s-1975800-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1975800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スイッチを入れた直後に過渡現象が起きる。
+- READING :: すいっちをいれたちょくごにかとげんしょうがおきる。
+- UK :: Одразу після вмикання виникає перехідний процес.
+- FOCUS :: 過渡現象
+
+* Sense s-1975800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 624d84643d82fb6de72ececf7a885772bc80f9fad8dadddd3b7a816170669024
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1975800-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mulandó
+*** en-s-1975800-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tranziens (be- vagy kikapcsoláskor jelentkező áramlökés)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1975800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1975800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かとげんしょう

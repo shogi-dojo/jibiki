@@ -1,0 +1,113 @@
+#+TITLE: 核燃料サイクル
+#+JMDICT_ID: 1978230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくねんりょうサイクル
+#+ROMAJI: kakunenryousaikuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1978230-001
+:PROPERTIES:
+:TEXT: 核燃料サイクル
+:END:
+** Reading rd-1978230-001
+:PROPERTIES:
+:TEXT: かくねんりょうサイクル
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1978230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cd8b5f5517c4fd029989b3d132109ef1aae1f1f2e1a57a706276e437c07dba94
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nuclear fuel cycle
+** Ukrainian glosses
+*** uk-s-1978230-001-001
+:PROPERTIES:
+:END:
+- text :: ядерний паливний цикл
+** Learner notes
+*** note-s-1978230-001-001
+:PROPERTIES:
+:END:
+- UK :: Атомна енергетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1978230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 核燃料サイクルにはまだ多くの課題がある。
+- READING :: かくねんりょうさいくるにはまだおおくのかだいがある。
+- UK :: Ядерний паливний цикл досі має багато проблем.
+- FOCUS :: 核燃料サイクル
+
+* Sense s-1978230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ba600473bb2d428add4279036fd4ed41bb7c16c98877106cdecca7729054aa3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1978230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kernbrennstoffzyklus
+*** en-s-1978230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brennstoffkreislauf
+*** en-s-1978230-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nuklearer Kreislauf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1978230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1978230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かくねんりょうサイクル

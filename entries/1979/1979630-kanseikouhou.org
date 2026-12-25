@@ -1,0 +1,105 @@
+#+TITLE: 慣性航法
+#+JMDICT_ID: 1979630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんせいこうほう
+#+ROMAJI: kanseikouhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1979630-001
+:PROPERTIES:
+:TEXT: 慣性航法
+:END:
+** Reading rd-1979630-001
+:PROPERTIES:
+:TEXT: かんせいこうほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1979630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4329b33ef2740ef6ceb85343aedd88f4c05f07c081779b0b12600ddebd0fcd7f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inertial navigation system
+** Ukrainian glosses
+*** uk-s-1979630-001-001
+:PROPERTIES:
+:END:
+- text :: інерціальна навігація
+** Learner notes
+*** note-s-1979630-001-001
+:PROPERTIES:
+:END:
+- UK :: Навігаційна система.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1979630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 潜水艦は慣性航法で位置を知る。
+- READING :: せんすいかんはかんせいこうほうでいちをしる。
+- UK :: Підводний човен визначає своє місце за допомогою інерціальної навігації.
+- FOCUS :: 慣性航法
+
+* Sense s-1979630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c43b6eaeb2e0b43d34e695af9324f4264fc48845dd886900e55e6bdfa11a20dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1979630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trägheitsnavigation
+*** en-s-1979630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inertialnavigation
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1979630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1979630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんせいこうほう

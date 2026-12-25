@@ -1,0 +1,97 @@
+#+TITLE: 西和
+#+JMDICT_ID: 1983070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいわ
+#+ROMAJI: seiwa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1983070-001
+:PROPERTIES:
+:TEXT: 西和
+:END:
+** Reading rd-1983070-001
+:PROPERTIES:
+:TEXT: せいわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1983070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d6eb76414e2c883cf9c486049787298968f0175fafd4b2f712fc60580aa5f5ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- Spanish-Japanese
+** Ukrainian glosses
+*** uk-s-1983070-001-001
+:PROPERTIES:
+:END:
+- text :: іспансько-японський
+** Learner notes
+*** note-s-1983070-001-001
+:PROPERTIES:
+:END:
+- UK :: Про словник тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1983070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館で西和辞典を借りた。
+- READING :: としょかんでせいわじてんをかりた。
+- UK :: Я взяв у бібліотеці іспансько-японський словник.
+- FOCUS :: 西和
+
+* Sense s-1983070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 390bec03bb3ae33d44f28891e782022bf077f6629caeb83e9ab51ec19a576df6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1983070-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: español-japonés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1983070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1983070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: せいわ

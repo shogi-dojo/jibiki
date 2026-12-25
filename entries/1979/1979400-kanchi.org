@@ -1,0 +1,107 @@
+#+TITLE: 官治
+#+JMDICT_ID: 1979400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんち
+#+ROMAJI: kanchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1979400-001
+:PROPERTIES:
+:TEXT: 官治
+:END:
+** Reading rd-1979400-001
+:PROPERTIES:
+:TEXT: かんち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1979400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a584f0e0104425dae1b543bb0f2232a4e09e99b46babd3220b924ea0f935d8e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 自治・1
+** English glosses
+- direct administration by the government
+** Ukrainian glosses
+*** uk-s-1979400-001-001
+:PROPERTIES:
+:END:
+- text :: пряме державне управління
+** Learner notes
+*** note-s-1979400-001-001
+:PROPERTIES:
+:END:
+- UK :: Управління без місцевого самоврядування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1979400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦前の地方は官治の色が強かった。
+- READING :: せんぜんのちほうはかんちのいろがつよかった。
+- UK :: До війни на місцях панувало пряме державне управління.
+- FOCUS :: 官治
+
+* Sense s-1979400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bcfefcd5a94abf6b1c00e44625cd95463fdbe2701db50c57c9c8e913e601a487
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1979400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regierungsverwaltung
+*** en-s-1979400-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: direkte Verwaltung durch Staatsbehörden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1979400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1979400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんち

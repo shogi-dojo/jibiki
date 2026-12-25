@@ -1,0 +1,97 @@
+#+TITLE: 隔離病舎
+#+JMDICT_ID: 1978530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくりびょうしゃ
+#+ROMAJI: kakuribyousha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1978530-001
+:PROPERTIES:
+:TEXT: 隔離病舎
+:END:
+** Reading rd-1978530-001
+:PROPERTIES:
+:TEXT: かくりびょうしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1978530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01873577f6d35e2d5e206fe6e4c728b9f098774f45ff8392a02cb6c9035812f4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- isolation ward
+** Ukrainian glosses
+*** uk-s-1978530-001-001
+:PROPERTIES:
+:END:
+- text :: інфекційний барак; ізолятор
+** Learner notes
+*** note-s-1978530-001-001
+:PROPERTIES:
+:END:
+- UK :: Окреме приміщення лікарні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1978530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 患者は隔離病舎に移された。
+- READING :: かんじゃはかくりびょうしゃにうつされた。
+- UK :: Хворого перевели до інфекційного барака.
+- FOCUS :: 隔離病舎
+
+* Sense s-1978530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6ac1fdc831a707a922df51995536c9f54fcdfc7b9da6234d898a1853c659193c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1978530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Isolierstation
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1978530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1978530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かくりびょうしゃ

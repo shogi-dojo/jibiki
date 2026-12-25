@@ -1,0 +1,142 @@
+#+TITLE: 管継手
+#+JMDICT_ID: 1979810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くだつぎて
+#+ROMAJI: kudatsugite
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1979810-001
+:PROPERTIES:
+:TEXT: 管継手
+:END:
+** Written form wf-1979810-002
+:PROPERTIES:
+:TEXT: 管継ぎ手
+:END:
+*** Information
+- sK
+** Written form wf-1979810-003
+:PROPERTIES:
+:TEXT: 管接手
+:END:
+*** Information
+- sK
+** Reading rd-1979810-001
+:PROPERTIES:
+:TEXT: くだつぎて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1979810-002
+:PROPERTIES:
+:TEXT: かんつぎて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1979810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a8e8800ae7c504f8dcd9b02357d3479c680efc82c038102f5c3151d23125b191
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pipe joint
+- pipe fitting
+- pipe coupling
+** Ukrainian glosses
+*** uk-s-1979810-001-001
+:PROPERTIES:
+:END:
+- text :: трубне з'єднання; фітинг
+** Learner notes
+*** note-s-1979810-001-001
+:PROPERTIES:
+:END:
+- UK :: Сантехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1979810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水道管の管継手から水が漏れている。
+- READING :: すいどうかんのくだつぎてからみずがもれている。
+- UK :: З фітинга водопровідної труби тече вода.
+- FOCUS :: 管継手
+
+* Sense s-1979810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1be80636712efb63dc3b7b19013a2baa4061f2afb41cde74ad1d649fa5d1f082
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1979810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rohrverbindung
+*** en-s-1979810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rohrmuffe
+*** en-s-1979810-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rohrverschraubung
+*** en-s-1979810-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anschlussstück
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1979810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1979810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くだつぎて

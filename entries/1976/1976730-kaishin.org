@@ -1,0 +1,115 @@
+#+TITLE: 海震
+#+JMDICT_ID: 1976730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいしん
+#+ROMAJI: kaishin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1976730-001
+:PROPERTIES:
+:TEXT: 海震
+:END:
+** Reading rd-1976730-001
+:PROPERTIES:
+:TEXT: かいしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1976730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e45438bf23635f7f22657326a14c8180f50f2337e8e22952293cf6d3af4c739
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- seaquake
+** Ukrainian glosses
+*** uk-s-1976730-001-001
+:PROPERTIES:
+:END:
+- text :: моретрус
+** Learner notes
+*** note-s-1976730-001-001
+:PROPERTIES:
+:END:
+- UK :: Поштовх, відчутний на морі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1976730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船の上で海震を感じた。
+- READING :: ふねのうえでかいしんをかんじた。
+- UK :: На кораблі відчули моретрус.
+- FOCUS :: 海震
+
+* Sense s-1976730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6feb219ab1be6d6256d7a8a211e798864973e4de13335970359d5e97cbcc8f13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1976730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seebeben
+** Ukrainian glosses
+
+* Sense s-1976730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ea10dd5eeb6f0fa39dd0613292b9a68f0eae9a03215446e5c38a35018beb6e13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1976730-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: maremoto
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1976730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1976730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かいしん

@@ -1,0 +1,155 @@
+#+TITLE: すけこまし
+#+JMDICT_ID: 1980580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すけこまし
+#+ROMAJI: sukekomashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-1980580-001
+:PROPERTIES:
+:TEXT: すけこまし
+:NO_KANJI: false
+:END:
+** Reading rd-1980580-002
+:PROPERTIES:
+:TEXT: スケコマシ
+:NO_KANJI: false
+:END:
+
+* Sense s-1980580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41f0d179c4d2a1958fbc472e74d1eb4bbc2c03450a0446d2f35c637ae6d2edec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- philanderer
+- womanizer
+- man who takes advantage of women
+** Ukrainian glosses
+*** uk-s-1980580-001-001
+:PROPERTIES:
+:END:
+- text :: бабій; спокусник
+** Learner notes
+*** note-s-1980580-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, зневажливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1980580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は町ですけこましとして知られている。
+- READING :: かれはまちですけこましとしてしられている。
+- UK :: У місті його знають як бабія.
+- FOCUS :: すけこまし
+
+* Sense s-1980580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 66e19ac027b1149dc8352605057e3bb17d477d9f7562f5458533fa1aa9984165
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- womanizing
+- philandering
+** Ukrainian glosses
+*** uk-s-1980580-002-001
+:PROPERTIES:
+:END:
+- text :: волочіння за жінками
+** Learner notes
+*** note-s-1980580-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1980580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8a0186ec655fa35356045e9c847cc8c96aa4e9887740323f7222ef4ce8fd9811
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1980580-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nőbolondító
+*** en-s-1980580-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: széptevő
+*** en-s-1980580-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szívtipró
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1980580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1980580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: すけこまし
+** Accent accent-rd-1980580-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1980580-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: スケコマシ

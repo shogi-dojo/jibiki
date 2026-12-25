@@ -1,0 +1,141 @@
+#+TITLE: 冠鶴
+#+JMDICT_ID: 1979230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カンムリヅル
+#+ROMAJI: kanmurizuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1979230-001
+:PROPERTIES:
+:TEXT: 冠鶴
+:END:
+** Reading rd-1979230-001
+:PROPERTIES:
+:TEXT: カンムリヅル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1979230-002
+:PROPERTIES:
+:TEXT: かんむりづる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1979230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e807916c41369d9843bd168fbcc3efa18ce3983b3b31aeb72b77d720d052d7cb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- black crowned crane (Balearica pavonina)
+** Ukrainian glosses
+*** uk-s-1979230-001-001
+:PROPERTIES:
+:END:
+- text :: чорний вінценосний журавель
+** Learner notes
+*** note-s-1979230-001-001
+:PROPERTIES:
+:END:
+- UK :: Balearica pavonina; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1979230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動物園でカンムリヅルを見た。
+- READING :: どうぶつえんでかんむりづるをみた。
+- UK :: У зоопарку я бачив вінценосного журавля.
+- FOCUS :: カンムリヅル
+
+* Sense s-1979230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8eb7b402454478372c7523fb28cd68a95ca426c99039e16da0021c76a24a1d55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1979230-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: венценосный журавль, Balearica pavonina (L.)
+** Ukrainian glosses
+
+* Sense s-1979230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4e68e99dac640bfc33bee96028f5c127f6ec0e38c4a9853dbdcfb169640a64cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1979230-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grulla coronada
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1979230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1979230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: カンムリヅル
+** Accent accent-rd-1979230-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1979230-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんむりづる

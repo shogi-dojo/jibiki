@@ -1,0 +1,105 @@
+#+TITLE: 外書
+#+JMDICT_ID: 1977720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいしょ
+#+ROMAJI: gaisho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1977720-001
+:PROPERTIES:
+:TEXT: 外書
+:END:
+** Reading rd-1977720-001
+:PROPERTIES:
+:TEXT: がいしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1977720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54eeb2ff62732c2e6e89ccf0d33d56c36962bad85e47e43f5d75f0311f7707f2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- foreign book
+- foreign books
+** Ukrainian glosses
+*** uk-s-1977720-001-001
+:PROPERTIES:
+:END:
+- text :: іноземна книжка
+** Learner notes
+*** note-s-1977720-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжки з-за кордону.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1977720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父の本棚には外書が並んでいる。
+- READING :: ちちのほんだなにはがいしょがならんでいる。
+- UK :: На батьковій полиці стоять іноземні книжки.
+- FOCUS :: 外書
+
+* Sense s-1977720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 22487faf845b3b1f77920a490ac7e5ce9d256d66591922840c0138e1e324b238
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- Buddh
+** English glosses
+- non-Buddhist writings
+** Ukrainian glosses
+*** uk-s-1977720-002-001
+:PROPERTIES:
+:END:
+- text :: небуддійські писання
+** Learner notes
+*** note-s-1977720-002-001
+:PROPERTIES:
+:END:
+- UK :: Буддизм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-1977720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1977720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: がいしょ

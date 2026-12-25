@@ -1,0 +1,149 @@
+#+TITLE: 葛鬱金
+#+JMDICT_ID: 1978850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くずうこん
+#+ROMAJI: kuzuukon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1978850-001
+:PROPERTIES:
+:TEXT: 葛鬱金
+:END:
+** Reading rd-1978850-001
+:PROPERTIES:
+:TEXT: くずうこん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1978850-002
+:PROPERTIES:
+:TEXT: クズウコン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1978850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 705fe1de1b6e5393c135ae46c02a1ff59a4419afab85d9fe756b511ef66ad357
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- arrowroot (Maranta arundinacea)
+** Ukrainian glosses
+*** uk-s-1978850-001-001
+:PROPERTIES:
+:END:
+- text :: маранта очеретяна; арорут
+** Learner notes
+*** note-s-1978850-001-001
+:PROPERTIES:
+:END:
+- UK :: Maranta arundinacea; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1978850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クズウコンの根から上等なでんぷんが取れる。
+- READING :: くずうこんのねからじょうとうなでんぷんがとれる。
+- UK :: Із кореня маранти добувають якісний крохмаль.
+- FOCUS :: クズウコン
+
+* Sense s-1978850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 866dcfde05bc3b058ef408f5d09697fa72d6c5379c752f90c2ae9165a5038b24
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1978850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfeilwurz
+*** en-s-1978850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Maranta arundinacea
+** Ukrainian glosses
+
+* Sense s-1978850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 44da270abe4dbdcd7930ec6802cb7862d6372b0d1261bb292ccb9bc4b25fd03e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1978850-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arrowrot
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1978850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1978850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くずうこん
+** Accent accent-rd-1978850-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1978850-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クズウコン
