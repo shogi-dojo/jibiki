@@ -1,0 +1,106 @@
+#+TITLE: 畳韻
+#+JMDICT_ID: 1885790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょういん
+#+ROMAJI: jouin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1885790-001
+:PROPERTIES:
+:TEXT: 畳韻
+:END:
+** Reading rd-1885790-001
+:PROPERTIES:
+:TEXT: じょういん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1885790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e96081ff843f2e0b5667def7c74d91d7609f06ecf16f4cdd57ffa5ad8def5d3f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- repeated rhymes (in Chinese poetry)
+- recurring rhymes
+** Ukrainian glosses
+*** uk-s-1885790-001-001
+:PROPERTIES:
+:END:
+- text :: повторна рима
+** Learner notes
+*** note-s-1885790-001-001
+:PROPERTIES:
+:END:
+- UK :: Китайська поезія: два склади з однаковою римою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1885790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この漢詩には畳韻の言葉が使われている。
+- READING :: このかんしにはじょういんのことばがつかわれている。
+- UK :: У цьому китайському вірші вжито слова з повторною римою.
+- FOCUS :: 畳韻
+
+* Sense s-1885790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 62c54239fad548888b9037b0c8aba006f2b5be76d6057ad41a31ac2dbf2fe2da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1885790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufeinanderfolge zweier Kanji mit demselben Auslaut
+*** en-s-1885790-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jukugo aus zwei sich reimenden Kanji (z.B. kannan, metsuretsu oder shakuyaku)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1885790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1885790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: じょういん

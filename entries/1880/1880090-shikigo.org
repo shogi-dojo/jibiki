@@ -1,0 +1,150 @@
+#+TITLE: 識語
+#+JMDICT_ID: 1880090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しきご
+#+ROMAJI: shikigo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1880090-001
+:PROPERTIES:
+:TEXT: 識語
+:END:
+** Reading rd-1880090-001
+:PROPERTIES:
+:TEXT: しきご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1880090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2cf223307890de81355d9e54a573491e198426d19b89bf9fff7381d9cacd905
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- preface
+- editors note
+- postscript
+** Ukrainian glosses
+*** uk-s-1880090-001-001
+:PROPERTIES:
+:END:
+- text :: приписка; передмова; післямова
+** Learner notes
+*** note-s-1880090-001-001
+:PROPERTIES:
+:END:
+- UK :: Нотатка переписувача чи власника в старій книжці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1880090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い写本の最後に識語が書かれていた。
+- READING :: ふるいしゃほんのさいごにしきごがかかれていた。
+- UK :: Наприкінці старовинного рукопису була приписка.
+- FOCUS :: 識語
+
+* Sense s-1880090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f951d30c972c6750edfe13ce85f38493740c5bff74514c70f468a00542a04f9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1880090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorwort
+*** en-s-1880090-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachwort
+*** en-s-1880090-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anmerkungen des Herausgebers (Text vor oder nach dem Haupttext z.B. über den Ursprung und die Entstehungszeit eines Textes)
+** Ukrainian glosses
+
+* Sense s-1880090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8d77a7d5561abe71491b2e67216cadae553c642b6566508010c14c9cc4191041
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1880090-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bevezetés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1880090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1880090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しきご
+** Accent accent-rd-1880090-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1880090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しきご

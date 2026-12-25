@@ -1,0 +1,97 @@
+#+TITLE: 荘司
+#+JMDICT_ID: 1882630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうじ
+#+ROMAJI: shouji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1882630-001
+:PROPERTIES:
+:TEXT: 荘司
+:END:
+** Reading rd-1882630-001
+:PROPERTIES:
+:TEXT: しょうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1882630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c3a4fb43117a525440c67cc00f830f1cdbfbac9b17703838c8e12a7495656d60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- administrator of a manor
+** Ukrainian glosses
+*** uk-s-1882630-001-001
+:PROPERTIES:
+:END:
+- text :: управитель маєтку
+** Learner notes
+*** note-s-1882630-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: управитель шьоен.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1882630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 荘司は領主に代わって荘園を治めた。
+- READING :: しょうじはりょうしゅにかわってしょうえんをおさめた。
+- UK :: Управитель керував маєтком замість його власника.
+- FOCUS :: 荘司
+
+* Sense s-1882630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a9ec7ff422aaed422e634f86fc62b81d5c75290162f177acbf4b767e7c919a49
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1882630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gutsverwalter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1882630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1882630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しょうじ

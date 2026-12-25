@@ -1,0 +1,177 @@
+#+TITLE: 之繞
+#+JMDICT_ID: 1884150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんにょう
+#+ROMAJI: shinnyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1884150-001
+:PROPERTIES:
+:TEXT: 之繞
+:END:
+** Written form wf-1884150-002
+:PROPERTIES:
+:TEXT: 辶
+:END:
+** Written form wf-1884150-003
+:PROPERTIES:
+:TEXT: 辵
+:END:
+** Written form wf-1884150-004
+:PROPERTIES:
+:TEXT: ⻌
+:END:
+** Reading rd-1884150-001
+:PROPERTIES:
+:TEXT: しんにょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1884150-002
+:PROPERTIES:
+:TEXT: しんにゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1884150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f38d27f8ceeba6e3764b0c9759b799dbdaa8c99eec6615db70e580516f5da6b2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 之繞を掛ける
+** English glosses
+- kanji "road" or "advance" radical (radical 162)
+** Ukrainian glosses
+*** uk-s-1884150-001-001
+:PROPERTIES:
+:END:
+- text :: ключ «рух» (162)
+** Learner notes
+*** note-s-1884150-001-001
+:PROPERTIES:
+:END:
+- UK :: Ієрогліфічний ключ 辶, як у 道, 近.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1884150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この字は之繞の書き方が難しい。
+- READING :: このじはしんにょうのかきかたがむずかしい。
+- UK :: У цьому ієрогліфі важко правильно написати ключ «рух».
+- FOCUS :: 之繞
+
+* Sense s-1884150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d1c7105371c67f1fe913ee22172ff26ce4e781a8c20ab04e329b249c416903d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1884150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Radikal für Gehen bzw. Voranschreiten
+** Ukrainian glosses
+
+* Sense s-1884150-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a728eb574478b98b1ff059632278c9e6d1ace0b1660a331073316ff4d5ab4655
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1884150-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (уст.) 辵
+*** en-s-1884150-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (связ.:) しんにゅうをかけて言う (разг.) сильно преувеличивать
+*** en-s-1884150-003-003
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kも鈍物だがA はそれにしんにゅうをかけた様な男だ К тупица, но А туп вдвойне
+*** en-s-1884150-003-004
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) しんにゅう【しんにゅう】
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1884150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1884150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しんにょう
+** Accent accent-rd-1884150-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1884150-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: しんにゅう

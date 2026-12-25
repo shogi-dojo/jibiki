@@ -1,0 +1,151 @@
+#+TITLE: 胡麻ダレ
+#+JMDICT_ID: 1878080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごまダレ
+#+ROMAJI: gomadare
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1878080-001
+:PROPERTIES:
+:TEXT: 胡麻ダレ
+:END:
+** Written form wf-1878080-002
+:PROPERTIES:
+:TEXT: 胡麻だれ
+:END:
+** Written form wf-1878080-003
+:PROPERTIES:
+:TEXT: 胡麻タレ
+:END:
+** Written form wf-1878080-004
+:PROPERTIES:
+:TEXT: 胡麻たれ
+:END:
+** Written form wf-1878080-005
+:PROPERTIES:
+:TEXT: 胡麻垂れ
+:END:
+** Reading rd-1878080-001
+:PROPERTIES:
+:TEXT: ごまダレ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 胡麻ダレ
+** Reading rd-1878080-002
+:PROPERTIES:
+:TEXT: ごまだれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 胡麻だれ
+- 胡麻垂れ
+** Reading rd-1878080-003
+:PROPERTIES:
+:TEXT: ごまタレ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 胡麻タレ
+** Reading rd-1878080-004
+:PROPERTIES:
+:TEXT: ごまたれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 胡麻たれ
+- 胡麻垂れ
+** Reading rd-1878080-005
+:PROPERTIES:
+:TEXT: ゴマダレ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1878080-006
+:PROPERTIES:
+:TEXT: ゴマタレ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1878080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bdf969bf3e676d705f6776047e8bfa5289a2b7ba97f80949887c830f3587d6f8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- sesame sauce
+** Ukrainian glosses
+*** uk-s-1878080-001-001
+:PROPERTIES:
+:END:
+- text :: кунжутний соус
+** Learner notes
+*** note-s-1878080-001-001
+:PROPERTIES:
+:END:
+- UK :: Для шабу-шабу, салатів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1878080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: しゃぶしゃぶをごまダレにつけて食べた。
+- READING :: しゃぶしゃぶをごまだれにつけてたべた。
+- UK :: Я їв шабу-шабу, вмочуючи в кунжутний соус.
+- FOCUS :: ごまダレ
+
+* Pronunciation
+** Accent accent-rd-1878080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1878080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ごまだれ
+** Accent accent-rd-1878080-005-001
+:PROPERTIES:
+:TARGET_ID: rd-1878080-005
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ゴマダレ

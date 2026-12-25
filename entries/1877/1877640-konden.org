@@ -1,0 +1,105 @@
+#+TITLE: 墾田
+#+JMDICT_ID: 1877640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こんでん
+#+ROMAJI: konden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1877640-001
+:PROPERTIES:
+:TEXT: 墾田
+:END:
+** Reading rd-1877640-001
+:PROPERTIES:
+:TEXT: こんでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1877640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8a29a667f471f3823dbfab0bc1fbfcfb89bfcaff522e3a2a19e420311c54c6c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- new rice field
+** Ukrainian glosses
+*** uk-s-1877640-001-001
+:PROPERTIES:
+:END:
+- text :: нове рисове поле
+** Learner notes
+*** note-s-1877640-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: щойно розорана цілина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1877640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 奈良時代には墾田を私有することが認められた。
+- READING :: ならじだいにはこんでんをしゆうすることがみとめられた。
+- UK :: У добу Нара дозволили приватно володіти новими рисовими полями.
+- FOCUS :: 墾田
+
+* Sense s-1877640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f2fd58d5f819f81c45998f4ba9f4c00cb7a8ee345416147109156260e7ef7add
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1877640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: neugerodetes Feld
+*** en-s-1877640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: neuurbargemachtes Feld
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1877640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1877640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こんでん

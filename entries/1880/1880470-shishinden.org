@@ -1,0 +1,129 @@
+#+TITLE: 紫宸殿
+#+JMDICT_ID: 1880470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ししんでん
+#+ROMAJI: shishinden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1880470-001
+:PROPERTIES:
+:TEXT: 紫宸殿
+:END:
+** Written form wf-1880470-002
+:PROPERTIES:
+:TEXT: 紫震殿
+:END:
+*** Information
+- oK
+** Reading rd-1880470-001
+:PROPERTIES:
+:TEXT: ししんでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1880470-002
+:PROPERTIES:
+:TEXT: ししいでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1880470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 39c51c28a02c4a08797229f94048abaa2a7b98060f146b7e1d8f67674953b38f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 十七殿
+** English glosses
+- Hall for State Ceremonies (in Heian Palace, Kyoto Imperial Palace, etc.)
+** Ukrainian glosses
+*** uk-s-1880470-001-001
+:PROPERTIES:
+:END:
+- text :: Шішіндень
+** Learner notes
+*** note-s-1880470-001-001
+:PROPERTIES:
+:END:
+- UK :: Головна церемоніальна зала імператорського палацу в Кіото.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1880470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 天皇の即位の儀式は紫宸殿で行われた。
+- READING :: てんのうのそくいのぎしきはししんでんでおこなわれた。
+- UK :: Церемонію інтронізації імператора провели в залі Шішіндень.
+- FOCUS :: 紫宸殿
+
+* Sense s-1880470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ec33c8ee7c17d1ae07470fc7cd2477dc8e136661b079c8001ff731bf201b56a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1880470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halle für Staatszeremonien (im kaiserlichen Palast in Kyōto)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1880470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1880470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ししんでん
+** Accent accent-rd-1880470-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1880470-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ししいでん
