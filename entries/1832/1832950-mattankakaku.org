@@ -1,0 +1,124 @@
+#+TITLE: 末端価格
+#+JMDICT_ID: 1832950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まったんかかく
+#+ROMAJI: mattankakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1832950-001
+:PROPERTIES:
+:TEXT: 末端価格
+:END:
+** Reading rd-1832950-001
+:PROPERTIES:
+:TEXT: まったんかかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1832950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e37b70999009a203e16626ac640e43be8bb731590c709ebcb5e1dd994baaaa59
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- retail price
+- street price
+** Ukrainian glosses
+*** uk-s-1832950-001-001
+:PROPERTIES:
+:END:
+- text :: роздрібна ціна; вулична ціна
+** Learner notes
+*** note-s-1832950-001-001
+:PROPERTIES:
+:END:
+- UK :: Ціна для кінцевого покупця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1832950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 野菜の末端価格が上がっている。
+- READING :: やさいのまったんかかくがあがっている。
+- UK :: Роздрібні ціни на овочі зростають.
+- FOCUS :: 末端価格
+
+* Sense s-1832950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 46ac47596a4e17636108301922e4631a1048b05a5d1f42a130fd9c626db1a13e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1832950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endverkaufspreis
+*** en-s-1832950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Straßenpreis
+** Ukrainian glosses
+
+* Sense s-1832950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 70cd1d1e213b4f2f563087cd603558ea4d0da401d0c250d85f3e90dd68c94c1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1832950-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: detaljpris
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1832950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1832950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: まったんかかく

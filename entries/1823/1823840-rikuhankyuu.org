@@ -1,0 +1,97 @@
+#+TITLE: 陸半球
+#+JMDICT_ID: 1823840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りくはんきゅう
+#+ROMAJI: rikuhankyuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1823840-001
+:PROPERTIES:
+:TEXT: 陸半球
+:END:
+** Reading rd-1823840-001
+:PROPERTIES:
+:TEXT: りくはんきゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1823840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d929f596750cfa87b847c3f12bd3e94445b26bbf2b3c6bbfbda8163dade3db4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- land hemisphere
+** Ukrainian glosses
+*** uk-s-1823840-001-001
+:PROPERTIES:
+:END:
+- text :: материкова півкуля
+** Learner notes
+*** note-s-1823840-001-001
+:PROPERTIES:
+:END:
+- UK :: Півкуля з найбільшою площею суходолу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1823840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 陸半球の中心はフランスの近くにある。
+- READING :: りくはんきゅうのちゅうしんはふらんすのちかくにある。
+- UK :: Центр материкової півкулі розташований поблизу Франції.
+- FOCUS :: 陸半球
+
+* Sense s-1823840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 178e495a631f3c5f90f74b1c872fc8c931e10c6b80764b6637f4adcc1bfd3326
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1823840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nördliche Hemisphäre
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1823840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1823840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りくはんきゅう

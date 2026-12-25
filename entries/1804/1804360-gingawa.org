@@ -1,0 +1,115 @@
+#+TITLE: 銀側
+#+JMDICT_ID: 1804360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎんがわ
+#+ROMAJI: gingawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1804360-001
+:PROPERTIES:
+:TEXT: 銀側
+:END:
+** Reading rd-1804360-001
+:PROPERTIES:
+:TEXT: ぎんがわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1804360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ea1abf94cec38f17bb3c80773094eeaf53ddeb7f9bd6ce73aa66e1d9a2bf59b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- silver case
+** Ukrainian glosses
+*** uk-s-1804360-001-001
+:PROPERTIES:
+:END:
+- text :: срібний корпус
+** Learner notes
+*** note-s-1804360-001-001
+:PROPERTIES:
+:END:
+- UK :: Напр. годинника.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1804360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は銀側の懐中時計を大切にしている。
+- READING :: そふはぎんがわのかいちゅうどけいをたいせつにしている。
+- UK :: Дідусь дбайливо береже кишеньковий годинник у срібному корпусі.
+- FOCUS :: 銀側
+
+* Sense s-1804360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea28527f463e6ac8c59bbc200b385383d42c81b89d54e9317fa318de5efb8a51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: silbernes Gehäuse
+** Ukrainian glosses
+
+* Sense s-1804360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f25022e60a2841f650d9a182b977d459463b74482cff89db5018352ef3d2779c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804360-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: silberne Uhr (Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1804360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1804360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぎんがわ

@@ -1,0 +1,99 @@
+#+TITLE: 入漁
+#+JMDICT_ID: 1791800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にゅうぎょ
+#+ROMAJI: nyuugyo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1791800-001
+:PROPERTIES:
+:TEXT: 入漁
+:END:
+** Reading rd-1791800-001
+:PROPERTIES:
+:TEXT: にゅうぎょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1791800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f9e89c720f2727c1ae71b22b78ff1fa31b8196d3cd8b8ca980a4ed743c10d10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- fishing in restricted waters
+** Ukrainian glosses
+*** uk-s-1791800-001-001
+:PROPERTIES:
+:END:
+- text :: риболовля в чужих водах
+** Learner notes
+*** note-s-1791800-001-001
+:PROPERTIES:
+:END:
+- UK :: Риболовля в закритих водах за дозволом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1791800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この海域で入漁するには許可がいる。
+- READING :: このかいいきでにゅうぎょするにはきょかがいる。
+- UK :: Щоб ловити рибу в цій акваторії, потрібен дозвіл.
+- FOCUS :: 入漁
+
+* Sense s-1791800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bf5cb5c82a6150e90b74bcd814ee0796c532455ef465e1548047166af89aad5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Besitz eines Rechtes (insbes. des Rechtes in einen Fischfanggrund einzufahren und dort zu fischen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1791800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1791800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: にゅうぎょ

@@ -1,0 +1,105 @@
+#+TITLE: 甘茶蔓
+#+JMDICT_ID: 1790090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまちゃづる
+#+ROMAJI: amachazuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790090-001
+:PROPERTIES:
+:TEXT: 甘茶蔓
+:END:
+** Reading rd-1790090-001
+:PROPERTIES:
+:TEXT: あまちゃづる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1790090-002
+:PROPERTIES:
+:TEXT: アマチャヅル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b73a65a508d560af00f16b153e0c9df8590f8ec5418db1b50d06080272fb861
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- jiaogulan (species of herbaceous vine; Gynostemma pentaphyllum)
+** Ukrainian glosses
+*** uk-s-1790090-001-001
+:PROPERTIES:
+:END:
+- text :: гіностема п'ятилиста; джіаогулан
+** Learner notes
+*** note-s-1790090-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина Gynostemma pentaphyllum; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 甘茶蔓の葉でお茶を作った。
+- READING :: あまちゃづるのはでおちゃをつくった。
+- UK :: Я заварив чай із листя джіаогулану.
+- FOCUS :: 甘茶蔓
+
+* Pronunciation
+** Accent accent-rd-1790090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あまちゃづる
+** Accent accent-rd-1790090-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1790090-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: アマチャヅル

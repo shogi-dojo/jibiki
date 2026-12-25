@@ -1,0 +1,202 @@
+#+TITLE: 綿抜き
+#+JMDICT_ID: 1812760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わたぬき
+#+ROMAJI: watanuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1812760-001
+:PROPERTIES:
+:TEXT: 綿抜き
+:END:
+** Written form wf-1812760-002
+:PROPERTIES:
+:TEXT: 綿貫
+:END:
+** Reading rd-1812760-001
+:PROPERTIES:
+:TEXT: わたぬき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1812760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cb600d613219c3ada289b47a5132dfd64f564bf6e957bcba8c00d1f4b1c2858e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- unpadded kimono
+** Ukrainian glosses
+*** uk-s-1812760-001-001
+:PROPERTIES:
+:END:
+- text :: кімоно без вати
+** Learner notes
+*** note-s-1812760-001-001
+:PROPERTIES:
+:END:
+- UK :: Літнє кімоно без підбивки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1812760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 暖かくなったので綿抜きに着替えた。
+- READING :: あたたかくなったのでわたぬきにきがえた。
+- UK :: Потеплішало, тож я перевдягся в кімоно без вати.
+- FOCUS :: 綿抜き
+
+* Sense s-1812760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c4ba4dfcb8b44bd056821c417f66f02e5d4ad345d64bbb831dde5d489e895a5
+:END:
+** Applies to forms
+*** Written forms
+- 綿抜き
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- also written as 四月朔日
+*** Cross-references
+- 綿抜の朔日
+** English glosses
+- 1st day of the 4th month of the lunisolar calendar
+** Ukrainian glosses
+*** uk-s-1812760-002-001
+:PROPERTIES:
+:END:
+- text :: перший день четвертого місячного місяця
+** Learner notes
+*** note-s-1812760-002-001
+:PROPERTIES:
+:END:
+- UK :: Традиційний календар.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1812760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 94a5342acedde6b35fdc02713a9965919670a022c3044faef1101e048bb2ab25
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812760-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entfernen der Fütterung aus einem Kimono
+** Ukrainian glosses
+
+* Sense s-1812760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 77d95eb899c43d7f1599acebfdb5cda46177e8837e0ccc25fa1f04b2c1fd12b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812760-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kimono, aus dem die Fütterung entfernt wurde
+*** en-s-1812760-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leichter Kimono
+** Ukrainian glosses
+
+* Sense s-1812760-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: baacc54dce77c64017b2b2b0f65beec2a76c84a22fd2c72146ae0e3d4900db4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812760-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erster Tag des vierten Monats nach dem Mondkalender
+*** en-s-1812760-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Watanuki
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1812760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1812760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わたぬき
+** Accent accent-rd-1812760-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1812760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: わたぬき

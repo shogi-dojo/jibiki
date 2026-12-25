@@ -1,0 +1,181 @@
+#+TITLE: 押し麦
+#+JMDICT_ID: 1790320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おしむぎ
+#+ROMAJI: oshimugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790320-001
+:PROPERTIES:
+:TEXT: 押し麦
+:END:
+** Written form wf-1790320-002
+:PROPERTIES:
+:TEXT: 押麦
+:END:
+** Written form wf-1790320-003
+:PROPERTIES:
+:TEXT: 圧麦
+:END:
+** Reading rd-1790320-001
+:PROPERTIES:
+:TEXT: おしむぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1774f7f2c8c10d40a79629cfd3f549446361bdd3b77e9296e69972c16ae2f83a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rolled barley
+- rolled oats
+** Ukrainian glosses
+*** uk-s-1790320-001-001
+:PROPERTIES:
+:END:
+- text :: плющений ячмінь
+** Learner notes
+*** note-s-1790320-001-001
+:PROPERTIES:
+:END:
+- UK :: Пластівці зерна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ご飯に押し麦を混ぜて炊いた。
+- READING :: ごはんにおしむぎをまぜてたいた。
+- UK :: Я зварив рис, додавши плющеного ячменю.
+- FOCUS :: 押し麦
+
+* Sense s-1790320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 18d32f65663467d6d9791e93d134c308fbb7170f57b7b9259dcdac13e3230f3e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790320-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: havermout
+*** en-s-1790320-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: havervlokken
+*** en-s-1790320-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gerstevlokken
+*** en-s-1790320-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tarwevlokken
+** Ukrainian glosses
+
+* Sense s-1790320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 409fe2f4aba55215d4993678a7a49c4767856b933eae02c09783e249a026dc75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790320-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haferflocken
+*** en-s-1790320-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gerstenflocken
+*** en-s-1790320-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weizenflocken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おしむぎ
+** Accent accent-rd-1790320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1790320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おしむぎ

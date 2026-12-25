@@ -1,0 +1,98 @@
+#+TITLE: 欠陥車
+#+JMDICT_ID: 1833940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けっかんしゃ
+#+ROMAJI: kekkansha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1833940-001
+:PROPERTIES:
+:TEXT: 欠陥車
+:END:
+** Reading rd-1833940-001
+:PROPERTIES:
+:TEXT: けっかんしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1833940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c8b983abf2e0b6cc80d12ec412ffa3c604abc4fa84ee61a1876df3af14d05898
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- defective car
+- car with a (structural) defect
+** Ukrainian glosses
+*** uk-s-1833940-001-001
+:PROPERTIES:
+:END:
+- text :: автомобіль із дефектом
+** Learner notes
+*** note-s-1833940-001-001
+:PROPERTIES:
+:END:
+- UK :: Машина з конструктивною вадою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1833940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: メーカーは欠陥車を回収した。
+- READING :: めーかーはけっかんしゃをかいしゅうした。
+- UK :: Виробник відкликав автомобілі з дефектом.
+- FOCUS :: 欠陥車
+
+* Sense s-1833940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 53d4a085c91d47fda7a3b577adeb519469362b432c9df7eb37bfba07c00a96a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1833940-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mängelfahrzeug
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1833940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1833940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けっかんしゃ

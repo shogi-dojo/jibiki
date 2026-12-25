@@ -1,0 +1,101 @@
+#+TITLE: 川下り
+#+JMDICT_ID: 1811440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かわくだり
+#+ROMAJI: kawakudari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1811440-001
+:PROPERTIES:
+:TEXT: 川下り
+:END:
+** Written form wf-1811440-002
+:PROPERTIES:
+:TEXT: 川くだり
+:END:
+** Reading rd-1811440-001
+:PROPERTIES:
+:TEXT: かわくだり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1811440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b30c274dda9325ac9f5ea4965c550279cb596b226749a537f3f3fbf5c795f904
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- going downstream (in a boat)
+** Ukrainian glosses
+*** uk-s-1811440-001-001
+:PROPERTIES:
+:END:
+- text :: сплав униз по річці
+** Learner notes
+*** note-s-1811440-001-001
+:PROPERTIES:
+:END:
+- UK :: Подорож човном за течією.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1811440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏休みに家族で川下りを楽しんだ。
+- READING :: なつやすみにかぞくでかわくだりをたのしんだ。
+- UK :: На літніх канікулах ми всією родиною сплавлялися річкою.
+- FOCUS :: 川下り
+
+* Sense s-1811440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c62997bdca8c96ac30667c4dc91a778a734f300e3b81b354eaaae20b2714badb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1811440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stromabwärts-Fahren (insbes. über Stromschnellen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1811440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1811440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かわくだり

@@ -1,0 +1,115 @@
+#+TITLE: 接受国
+#+JMDICT_ID: 1815200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せつじゅこく
+#+ROMAJI: setsujukoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1815200-001
+:PROPERTIES:
+:TEXT: 接受国
+:END:
+** Reading rd-1815200-001
+:PROPERTIES:
+:TEXT: せつじゅこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1815200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dc2d5fd2cc3afe5b41a2c931bce0e2829b7d7846992810bf38a318d00ecb1125
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- receiving country
+- receiving state
+- host nation
+** Ukrainian glosses
+*** uk-s-1815200-001-001
+:PROPERTIES:
+:END:
+- text :: держава перебування
+** Learner notes
+*** note-s-1815200-001-001
+:PROPERTIES:
+:END:
+- UK :: Країна, що приймає дипломатів чи військових.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1815200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大使は接受国の法律を尊重しなければならない。
+- READING :: たいしはせつじゅこくのほうりつをそんちょうしなければならない。
+- UK :: Посол мусить шанувати закони держави перебування.
+- FOCUS :: 接受国
+
+* Sense s-1815200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3509473c78334e11205fea1d8333077db4d87bd1ba0701b629606c3099bcc049
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1815200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufnahmeland
+*** en-s-1815200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Empfangsstaat
+*** en-s-1815200-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bestimmungsland
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1815200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1815200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せつじゅこく

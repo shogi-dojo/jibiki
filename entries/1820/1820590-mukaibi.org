@@ -1,0 +1,114 @@
+#+TITLE: 向かい火
+#+JMDICT_ID: 1820590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むかいび
+#+ROMAJI: mukaibi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1820590-001
+:PROPERTIES:
+:TEXT: 向かい火
+:END:
+** Reading rd-1820590-001
+:PROPERTIES:
+:TEXT: むかいび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1820590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 26785566e6c8dcfe60462f298ceb3518dfb38c3f628866d37e2774d9eb7a07b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- backfire (to defend against forest fires)
+** Ukrainian glosses
+*** uk-s-1820590-001-001
+:PROPERTIES:
+:END:
+- text :: зустрічний вогонь
+** Learner notes
+*** note-s-1820590-001-001
+:PROPERTIES:
+:END:
+- UK :: Підпал назустріч пожежі, щоб її зупинити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1820590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 消防隊は向かい火で山火事を止めた。
+- READING :: しょうぼうたいはむかいびでやまかじをとめた。
+- UK :: Пожежники зупинили лісову пожежу зустрічним вогнем.
+- FOCUS :: 向かい火
+
+* Sense s-1820590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c15b1c837dab1b9b09bf050f971de6c105cbfdccb0f249d4b455d4c140fbcdcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820590-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: utógyújtás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1820590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1820590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むかいび
+** Accent accent-rd-1820590-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1820590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: むかいび

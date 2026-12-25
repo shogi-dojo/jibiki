@@ -1,0 +1,194 @@
+#+TITLE: 貸賃
+#+JMDICT_ID: 1825110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かしちん
+#+ROMAJI: kashichin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1825110-001
+:PROPERTIES:
+:TEXT: 貸賃
+:END:
+** Written form wf-1825110-002
+:PROPERTIES:
+:TEXT: 貸し賃
+:END:
+** Reading rd-1825110-001
+:PROPERTIES:
+:TEXT: かしちん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1825110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ec2077c347c9ed810c9a61ee0eef7c90aff767fb33a819326fb270e0d6055dd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rental fee
+- rent
+- hire charge
+** Ukrainian glosses
+*** uk-s-1825110-001-001
+:PROPERTIES:
+:END:
+- text :: плата за прокат
+** Learner notes
+*** note-s-1825110-001-001
+:PROPERTIES:
+:END:
+- UK :: Орендна плата.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1825110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 自転車の貸賃は一日五百円だ。
+- READING :: じてんしゃのかしちんはいちにちごひゃくえんだ。
+- UK :: Прокат велосипеда коштує п'ятсот єн на день.
+- FOCUS :: 貸賃
+
+* Sense s-1825110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9375151dc5652c2910d10bfa9c332f3c7ff16ae00fc91b4ca06f2a6d9dcec37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1825110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Miete
+*** en-s-1825110-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mietgeld
+*** en-s-1825110-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leihgebühr
+*** en-s-1825110-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pachtgebühr
+** Ukrainian glosses
+
+* Sense s-1825110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 676d5314e7a7b87984c6112fcf03841439bd0900e8999274aba386be1e1cb26b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1825110-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bérleti díj
+*** en-s-1825110-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: járadék
+*** en-s-1825110-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lakbér
+*** en-s-1825110-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szaggat
+*** en-s-1825110-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szakít
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1825110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1825110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かしちん
+** Accent accent-rd-1825110-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1825110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かしちん

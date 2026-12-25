@@ -1,0 +1,124 @@
+#+TITLE: 薬種
+#+JMDICT_ID: 1796800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくしゅ
+#+ROMAJI: yakushu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796800-001
+:PROPERTIES:
+:TEXT: 薬種
+:END:
+** Reading rd-1796800-001
+:PROPERTIES:
+:TEXT: やくしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d94ceaae0fc3a6b25f9051e1033f5b46665b3412669d447554fde155376bc5f8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- drugs
+- ingredients (for Chinese medicine)
+** Ukrainian glosses
+*** uk-s-1796800-001-001
+:PROPERTIES:
+:END:
+- text :: лікарська сировина
+** Learner notes
+*** note-s-1796800-001-001
+:PROPERTIES:
+:END:
+- UK :: Інгредієнти китайської медицини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店は昔、薬種を商っていた。
+- READING :: このみせはむかし、やくしゅをあきなっていた。
+- UK :: Колись ця крамниця торгувала лікарською сировиною.
+- FOCUS :: 薬種
+
+* Sense s-1796800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 31498331a0de77a378b4a609e295fc4fdc73b053e0a818978fe6809747c99c1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Arzneimittelgrundstoff
+** Ukrainian glosses
+
+* Sense s-1796800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 22c774001345f8504dacdc5987ddfe4157861d87b68220f2f763093395f712bd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Naturheilmittel
+*** en-s-1796800-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kräutermedizin
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: やくしゅ

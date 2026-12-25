@@ -1,0 +1,181 @@
+#+TITLE: 限外
+#+JMDICT_ID: 1803630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんがい
+#+ROMAJI: gengai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1803630-001
+:PROPERTIES:
+:TEXT: 限外
+:END:
+** Reading rd-1803630-001
+:PROPERTIES:
+:TEXT: げんがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1803630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec3e4230a0c29dcf763fd196f3f563b964f4fc4a08a9c6e904b14662a7bef391
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- excess
+- extra
+** Ukrainian glosses
+*** uk-s-1803630-001-001
+:PROPERTIES:
+:END:
+- text :: понад межу; надлишок
+** Learner notes
+*** note-s-1803630-001-001
+:PROPERTIES:
+:END:
+- UK :: Те, що виходить за встановлені рамки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1803630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 予算の限外の支出が問題になった。
+- READING :: よさんのげんがいのししゅつがもんだいになった。
+- UK :: Проблемою стали витрати понад бюджет.
+- FOCUS :: 限外
+
+* Sense s-1803630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f88998843892fc2d4fc76c2f1166ba9517b38061e6d3df54a23e0186038f224
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übermaß
+*** en-s-1803630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überschuss
+** Ukrainian glosses
+
+* Sense s-1803630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 977454757b6eda5ca48128ba2f1fc8d5cbeb2079390e30178bcbe038897f0a9d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803630-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: felesleg
+*** en-s-1803630-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kicsapongás
+*** en-s-1803630-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mértéktelenség
+*** en-s-1803630-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: többlet
+*** en-s-1803630-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: külön
+*** en-s-1803630-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: többlet-
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1803630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1803630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんがい
+** Accent accent-rd-1803630-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1803630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: げんがい

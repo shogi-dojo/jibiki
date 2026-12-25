@@ -1,0 +1,139 @@
+#+TITLE: 長須鯨
+#+JMDICT_ID: 1797760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ながすくじら
+#+ROMAJI: nagasukujira
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1797760-001
+:PROPERTIES:
+:TEXT: 長須鯨
+:END:
+** Written form wf-1797760-002
+:PROPERTIES:
+:TEXT: 長簀鯨
+:END:
+*** Information
+- rK
+** Reading rd-1797760-001
+:PROPERTIES:
+:TEXT: ながすくじら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1797760-002
+:PROPERTIES:
+:TEXT: ナガスクジラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1797760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e99b3e2d44d0994f53e1f60e9a87e5f71dd0f560fe8ac279f1d6919b4f65fb7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- fin whale
+- finback (whale)
+- razorback whale (Balaenoptera physalus)
+** Ukrainian glosses
+*** uk-s-1797760-001-001
+:PROPERTIES:
+:END:
+- text :: кит-фінвал
+** Learner notes
+*** note-s-1797760-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина Balaenoptera physalus; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1797760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 長須鯨は二番目に大きい鯨だ。
+- READING :: ながすくじらはにばんめにおおきいくじらだ。
+- UK :: Фінвал — другий за розміром кит.
+- FOCUS :: 長須鯨
+
+* Sense s-1797760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f8d8aab595e3bf230d7fa8eb49b17381bc7bc0e5fe6a2c25c9e516cef48fedf1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1797760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Finnwal
+*** en-s-1797760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Balaenoptera physalus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1797760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1797760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ながすくじら
+** Accent accent-rd-1797760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1797760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ナガスクジラ

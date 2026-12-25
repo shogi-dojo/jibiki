@@ -1,0 +1,105 @@
+#+TITLE: 連歌師
+#+JMDICT_ID: 1781980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れんがし
+#+ROMAJI: rengashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1781980-001
+:PROPERTIES:
+:TEXT: 連歌師
+:END:
+** Reading rd-1781980-001
+:PROPERTIES:
+:TEXT: れんがし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1781980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec89cee5791030d838f7c31adcaf782ca50e85373f25e890f645a1a08feae06f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- renga poet
+** Ukrainian glosses
+*** uk-s-1781980-001-001
+:PROPERTIES:
+:END:
+- text :: поет ренґа
+** Learner notes
+*** note-s-1781980-001-001
+:PROPERTIES:
+:END:
+- UK :: Майстер ланцюгових віршів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1781980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宗祇は室町時代の有名な連歌師だ。
+- READING :: そうぎはむろまちじだいのゆうめいなれんがしだ。
+- UK :: Соґі — відомий поет ренґа доби Муромачі.
+- FOCUS :: 連歌師
+
+* Sense s-1781980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 886090a84e4d5ca41201bf9a8e719af03d1792cfecff7baff62a9329b4650a66
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1781980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Renga-Dichter
+*** en-s-1781980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Renga-Meister
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1781980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1781980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: れんがし

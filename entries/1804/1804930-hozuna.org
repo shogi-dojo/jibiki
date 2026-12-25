@@ -1,0 +1,182 @@
+#+TITLE: 帆綱
+#+JMDICT_ID: 1804930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほづな
+#+ROMAJI: hozuna
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1804930-001
+:PROPERTIES:
+:TEXT: 帆綱
+:END:
+** Reading rd-1804930-001
+:PROPERTIES:
+:TEXT: ほづな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1804930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 056ffe48e1bf8dd71746b73a9a366ea0c47e43d5a6860f73c4972eb070c4226c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- halyard
+** Ukrainian glosses
+*** uk-s-1804930-001-001
+:PROPERTIES:
+:END:
+- text :: фал
+** Learner notes
+*** note-s-1804930-001-001
+:PROPERTIES:
+:END:
+- UK :: Мотузка для піднімання вітрила.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1804930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船員が帆綱を引いて帆を上げた。
+- READING :: せんいんがほづなをひいてほをあげた。
+- UK :: Матрос потягнув фал і підняв вітрило.
+- FOCUS :: 帆綱
+
+* Sense s-1804930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 29723797b889bd917f66590dc0c8f378810a0a614c728b5036e59cf8528d0830
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804930-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {scheepv.} zeilval
+*** en-s-1804930-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: val
+*** en-s-1804930-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {verzameln.} touwwerk
+*** en-s-1804930-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: takelage
+*** en-s-1804930-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: want
+** Ukrainian glosses
+
+* Sense s-1804930-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b09daeb29ab5fb46ba32f21376317d5ec5f0877cd46a6d3466802410c75ca32c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804930-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Segeltau
+** Ukrainian glosses
+
+* Sense s-1804930-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 47969a33b6e5f75810da74fe9db251c87360a6a608d764a672a4c0749c033776
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804930-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: felhúzó kötél
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1804930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1804930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほづな
+** Accent accent-rd-1804930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1804930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほづな

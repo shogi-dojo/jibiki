@@ -1,0 +1,156 @@
+#+TITLE: カド番
+#+JMDICT_ID: 1836830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カドばん
+#+ROMAJI: kadoban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1836830-001
+:PROPERTIES:
+:TEXT: カド番
+:END:
+** Written form wf-1836830-002
+:PROPERTIES:
+:TEXT: 角番
+:END:
+** Written form wf-1836830-003
+:PROPERTIES:
+:TEXT: かど番
+:END:
+** Reading rd-1836830-001
+:PROPERTIES:
+:TEXT: カドばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- カド番
+** Reading rd-1836830-002
+:PROPERTIES:
+:TEXT: かどばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 角番
+- かど番
+
+* Sense s-1836830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7d0f131d2b996259eaa4148148448320e7b4fc653a312f40cd6fedcb88e20cdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- make-or-break game in a go or shogi tournament
+** Ukrainian glosses
+*** uk-s-1836830-001-001
+:PROPERTIES:
+:END:
+- text :: вирішальна партія
+** Learner notes
+*** note-s-1836830-001-001
+:PROPERTIES:
+:END:
+- UK :: Ґо чи шьоґі: партія, що вирішує долю гравця в турнірі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1836830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名人はカド番に追い込まれた。
+- READING :: めいじんはかどばんにおいこまれた。
+- UK :: Мейджін опинився за одну поразку від утрати титулу.
+- FOCUS :: カド番
+
+* Sense s-1836830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6902e3c96df5e08dc1d9d48a74b626c90857d623a16090c10de7c1b75f1d928d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- sumo
+** English glosses
+- ozeki-ranked wrestler being in danger of losing his rank if he fails to win 8 or more bouts in a 15-day tournament
+** Ukrainian glosses
+*** uk-s-1836830-002-001
+:PROPERTIES:
+:END:
+- text :: загроза пониження озекі
+** Learner notes
+*** note-s-1836830-002-001
+:PROPERTIES:
+:END:
+- UK :: Сумо: озекі, що втратить ранг без восьми перемог.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1836830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d9271b2e4d79d16273760f8f02990fc89100a4a4741ef33451da305802730141
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1836830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spiel, bei dem es um den Sieg oder die Niederlage bei einem Turnier geht
+** Ukrainian glosses
+
+* Sense s-1836830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e502bfc6ee54d3274c3fcaf03faded2893eb99cdf452674f39ab711006956199
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1836830-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kampf, bei dem es um den Rangerhalt geht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1836830-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1836830-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かどばん

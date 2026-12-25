@@ -1,0 +1,103 @@
+#+TITLE: 天翔る
+#+JMDICT_ID: 1851680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまがける
+#+ROMAJI: amagakeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1851680-001
+:PROPERTIES:
+:TEXT: 天翔る
+:END:
+** Written form wf-1851680-002
+:PROPERTIES:
+:TEXT: 天駆ける
+:END:
+** Written form wf-1851680-003
+:PROPERTIES:
+:TEXT: 天かける
+:END:
+*** Information
+- sK
+** Written form wf-1851680-004
+:PROPERTIES:
+:TEXT: 天がける
+:END:
+*** Information
+- sK
+** Reading rd-1851680-001
+:PROPERTIES:
+:TEXT: あまがける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1851680-002
+:PROPERTIES:
+:TEXT: あまかける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1851680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae5512c3589eae7ad84a264fc7cc87a8c6f7985f650e22cf02eb21aacd2f74e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to soar (esp. of spirits and gods)
+** Ukrainian glosses
+*** uk-s-1851680-001-001
+:PROPERTIES:
+:END:
+- text :: ширяти в небі
+** Learner notes
+*** note-s-1851680-001-001
+:PROPERTIES:
+:END:
+- UK :: Про духів і богів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1851680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 伝説では、神々が天翔って地上に降りたという。
+- READING :: でんせつでは、かみがみがあまがけってちじょうにおりたという。
+- UK :: Легенда каже, що боги, ширяючи небом, зійшли на землю.
+- FOCUS :: 天翔って
+
+* Pronunciation
+** Accent accent-rd-1851680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1851680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あまがける

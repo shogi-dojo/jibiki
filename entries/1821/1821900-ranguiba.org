@@ -1,0 +1,105 @@
+#+TITLE: 乱杭歯
+#+JMDICT_ID: 1821900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: らんぐいば
+#+ROMAJI: ranguiba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1821900-001
+:PROPERTIES:
+:TEXT: 乱杭歯
+:END:
+** Reading rd-1821900-001
+:PROPERTIES:
+:TEXT: らんぐいば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1821900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a21aec92d6b710b8e79e7359f072f24c752a0fb63bd5784daf3ecdb168ee8ee4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- uneven teeth
+** Ukrainian glosses
+*** uk-s-1821900-001-001
+:PROPERTIES:
+:END:
+- text :: криві зуби
+** Learner notes
+*** note-s-1821900-001-001
+:PROPERTIES:
+:END:
+- UK :: Нерівно посаджені зуби.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1821900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもの乱杭歯を矯正した。
+- READING :: こどものらんぐいばをきょうせいした。
+- UK :: Дитині вирівняли криві зуби.
+- FOCUS :: 乱杭歯
+
+* Sense s-1821900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8bb28a0f8e4c4f41d3ebcc1dbff543e1e5559b35bc1bcb2adf981b0d45341ce2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1821900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unregelmäßige Zähne
+*** en-s-1821900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ungeordnet stehende Zähne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1821900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1821900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: らんぐいば

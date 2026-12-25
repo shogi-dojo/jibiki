@@ -1,0 +1,117 @@
+#+TITLE: 知らん振り
+#+JMDICT_ID: 1800170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しらんぷり
+#+ROMAJI: shiranpuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1800170-001
+:PROPERTIES:
+:TEXT: 知らん振り
+:END:
+** Written form wf-1800170-002
+:PROPERTIES:
+:TEXT: 知らんぷり
+:END:
+** Written form wf-1800170-003
+:PROPERTIES:
+:TEXT: 知らんふり
+:END:
+** Reading rd-1800170-001
+:PROPERTIES:
+:TEXT: しらんぷり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 知らん振り
+- 知らんぷり
+** Reading rd-1800170-002
+:PROPERTIES:
+:TEXT: しらんふり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 知らん振り
+- 知らんふり
+
+* Sense s-1800170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85e90ded0c6402f43f37e207cce2ea4cacfbd504813a5ff13b05ff37e9e07cfe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- pretending not to know
+- feigning ignorance
+** Ukrainian glosses
+*** uk-s-1800170-001-001
+:PROPERTIES:
+:END:
+- text :: удавати, що не знаєш
+** Learner notes
+*** note-s-1800170-001-001
+:PROPERTIES:
+:END:
+- UK :: Прикидатися, ніби нічого не помітив.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1800170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は呼ばれても知らん振りをした。
+- READING :: かれはよばれてもしらんぷりをした。
+- UK :: Його кликали, а він удав, що не чує.
+- FOCUS :: 知らん振り
+
+* Sense s-1800170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 588bcfd6d9397f78864718528ee93d36ef4384f7dfa23ce9d4bfe14e35047199
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1800170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorschützen von Unwissenheit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1800170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1800170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しらんぷり

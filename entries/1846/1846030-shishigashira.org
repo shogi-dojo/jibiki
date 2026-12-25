@@ -1,0 +1,176 @@
+#+TITLE: 獅子頭
+#+JMDICT_ID: 1846030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ししがしら
+#+ROMAJI: shishigashira
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1846030-001
+:PROPERTIES:
+:TEXT: 獅子頭
+:END:
+** Written form wf-1846030-002
+:PROPERTIES:
+:TEXT: しし頭
+:END:
+*** Information
+- sK
+** Written form wf-1846030-003
+:PROPERTIES:
+:TEXT: 獅子がしら
+:END:
+*** Information
+- sK
+** Reading rd-1846030-001
+:PROPERTIES:
+:TEXT: ししがしら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1846030-002
+:PROPERTIES:
+:TEXT: シシガシラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1846030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fcb87157e2d75476517da8280e921f2168e1c68e0f13be624f519d10eb15ca76
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lion mask
+** Ukrainian glosses
+*** uk-s-1846030-001-001
+:PROPERTIES:
+:END:
+- text :: маска лева
+** Learner notes
+*** note-s-1846030-001-001
+:PROPERTIES:
+:END:
+- UK :: Маска для танцю лева.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1846030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 正月に獅子頭をかぶって踊った。
+- READING :: しょうがつにししがしらをかぶっておどった。
+- UK :: На Новий рік ми танцювали в масці лева.
+- FOCUS :: 獅子頭
+
+* Sense s-1846030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4b9c5590d2a527a87932a851f951eb42609af63f3055c889b01519cf8a961adc
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese deer fern (Blechnum nipponicum)
+** Ukrainian glosses
+*** uk-s-1846030-002-001
+:PROPERTIES:
+:END:
+- text :: блехнум японський
+** Learner notes
+*** note-s-1846030-002-001
+:PROPERTIES:
+:END:
+- UK :: Папороть; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1846030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3957e603b7cde950842025fad37ba7292675d59f16136409ab46ecb9cb62f8a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846030-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Löwenmaske
+** Ukrainian glosses
+
+* Sense s-1846030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 90a17ef98f98afdab2afe934d339f3ea97801327bf049f35c90dae7f2023e371
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846030-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: máscara de león
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1846030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1846030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ししがしら
+** Accent accent-rd-1846030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1846030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: シシガシラ

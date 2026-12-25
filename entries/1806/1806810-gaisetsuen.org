@@ -1,0 +1,97 @@
+#+TITLE: 外接円
+#+JMDICT_ID: 1806810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいせつえん
+#+ROMAJI: gaisetsuen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1806810-001
+:PROPERTIES:
+:TEXT: 外接円
+:END:
+** Reading rd-1806810-001
+:PROPERTIES:
+:TEXT: がいせつえん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1806810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cffff470b3ef55d83a4e139e552d5bbf12ce6749c543da7590c6cc72035d543f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- circumscribed circle
+** Ukrainian glosses
+*** uk-s-1806810-001-001
+:PROPERTIES:
+:END:
+- text :: описане коло
+** Learner notes
+*** note-s-1806810-001-001
+:PROPERTIES:
+:END:
+- UK :: Геометрія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1806810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三角形の外接円をかいた。
+- READING :: さんかくけいのがいせつえんをかいた。
+- UK :: Я накреслив коло, описане навколо трикутника.
+- FOCUS :: 外接円
+
+* Sense s-1806810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 094088508cd9b1d0503ab4aa916da7395e8235d7d465c806d495abc0041ecb13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1806810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umkreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1806810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1806810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がいせつえん

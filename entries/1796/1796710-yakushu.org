@@ -1,0 +1,106 @@
+#+TITLE: 薬酒
+#+JMDICT_ID: 1796710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくしゅ
+#+ROMAJI: yakushu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796710-001
+:PROPERTIES:
+:TEXT: 薬酒
+:END:
+** Reading rd-1796710-001
+:PROPERTIES:
+:TEXT: やくしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7fc2afb1125e8688bae9d03ab06e115ba6ae8bc7c7e9852018f3d2078e83ccef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- alcoholic beverage for medicinal purposes
+- medicinal tincture
+** Ukrainian glosses
+*** uk-s-1796710-001-001
+:PROPERTIES:
+:END:
+- text :: лікувальна настоянка
+** Learner notes
+*** note-s-1796710-001-001
+:PROPERTIES:
+:END:
+- UK :: Ліки на спирту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この薬酒は高麗人参から作られる。
+- READING :: このやくしゅはこうらいにんじんからつくられる。
+- UK :: Цю лікувальну настоянку роблять із женьшеню.
+- FOCUS :: 薬酒
+
+* Sense s-1796710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 27af012f7188eb8da6373b1f478bd35b88c44a4c6dacf146cd1f6e9fb0e9d290
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kräuterwein
+*** en-s-1796710-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kräuterschnaps
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: やくしゅ

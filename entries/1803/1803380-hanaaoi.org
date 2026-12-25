@@ -1,0 +1,153 @@
+#+TITLE: 花葵
+#+JMDICT_ID: 1803380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなあおい
+#+ROMAJI: hanaaoi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1803380-001
+:PROPERTIES:
+:TEXT: 花葵
+:END:
+** Written form wf-1803380-002
+:PROPERTIES:
+:TEXT: 花アオイ
+:END:
+*** Information
+- sK
+** Written form wf-1803380-003
+:PROPERTIES:
+:TEXT: 花あおい
+:END:
+*** Information
+- sK
+** Reading rd-1803380-001
+:PROPERTIES:
+:TEXT: はなあおい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1803380-002
+:PROPERTIES:
+:TEXT: ハナアオイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1803380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6a47f2961bf13c01351a9e38147f02790864d374675a7ccb30e1f2043f5f0125
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- タチアオイ
+** English glosses
+- hollyhock (Althaea rosea)
+** Ukrainian glosses
+*** uk-s-1803380-001-001
+:PROPERTIES:
+:END:
+- text :: мальва; рожа
+** Learner notes
+*** note-s-1803380-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина Althaea rosea.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1803380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭に背の高い花葵が咲いている。
+- READING :: にわにせのたかいはなあおいがさいている。
+- UK :: У саду цвіте висока мальва.
+- FOCUS :: 花葵
+
+* Sense s-1803380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e258dde7f2fc98ada7c61de07d17ced28a82725457b4b23194a64ebb9b39340
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803380-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mályvarózsa
+** Ukrainian glosses
+
+* Sense s-1803380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e6f45fefbd4a98877de7eccfe4fac3a43636ffe5f3839a59ef2f9dd05f0a6c70
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803380-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stockros
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1803380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1803380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなあおい
+** Accent accent-rd-1803380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1803380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ハナアオイ

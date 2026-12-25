@@ -1,0 +1,97 @@
+#+TITLE: 塩基度
+#+JMDICT_ID: 1790510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんきど
+#+ROMAJI: enkido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790510-001
+:PROPERTIES:
+:TEXT: 塩基度
+:END:
+** Reading rd-1790510-001
+:PROPERTIES:
+:TEXT: えんきど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 125ec9ce0f62ddd30b52d943e182973039f051b9de077380185203b3397248c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- basicity
+** Ukrainian glosses
+*** uk-s-1790510-001-001
+:PROPERTIES:
+:END:
+- text :: основність
+** Learner notes
+*** note-s-1790510-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この酸の塩基度は二だ。
+- READING :: このさんのえんきどはにだ。
+- UK :: Основність цієї кислоти — два.
+- FOCUS :: 塩基度
+
+* Sense s-1790510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 906ca914bb20551ffa8b2e80890f87b9c9297aa2da4a70c5ecff678947284365
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790510-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: basicidad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: えんきど

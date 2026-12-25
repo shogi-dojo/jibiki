@@ -1,0 +1,105 @@
+#+TITLE: 老人病院
+#+JMDICT_ID: 1840380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろうじんびょういん
+#+ROMAJI: roujinbyouin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1840380-001
+:PROPERTIES:
+:TEXT: 老人病院
+:END:
+** Reading rd-1840380-001
+:PROPERTIES:
+:TEXT: ろうじんびょういん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1840380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85deada334148575d156cdab190e3c8436f0ad7efe667bdaa7abbd43125271b9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- geriatric hospital
+** Ukrainian glosses
+*** uk-s-1840380-001-001
+:PROPERTIES:
+:END:
+- text :: геріатрична лікарня
+** Learner notes
+*** note-s-1840380-001-001
+:PROPERTIES:
+:END:
+- UK :: Лікарня для літніх людей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1840380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は老人病院に入院している。
+- READING :: そぼはろうじんびょういんににゅういんしている。
+- UK :: Бабуся лежить у геріатричній лікарні.
+- FOCUS :: 老人病院
+
+* Sense s-1840380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3164b004fbd0c428f2fbd1d38d1b228f4c868873f8eccbda95bd2054e9c2a5c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geriatrisches Krankenhaus
+*** en-s-1840380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geriatrische Klinik
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1840380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1840380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろうじんびょういん

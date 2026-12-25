@@ -1,0 +1,97 @@
+#+TITLE: 押切帳
+#+JMDICT_ID: 1790270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おしきりちょう
+#+ROMAJI: oshikirichou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790270-001
+:PROPERTIES:
+:TEXT: 押切帳
+:END:
+** Reading rd-1790270-001
+:PROPERTIES:
+:TEXT: おしきりちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a82b763185bd631490b3482991d103fc42711d521f791c60804a69bbee3b25e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- notebook with records of monies received
+** Ukrainian glosses
+*** uk-s-1790270-001-001
+:PROPERTIES:
+:END:
+- text :: книга обліку грошових надходжень
+** Learner notes
+*** note-s-1790270-001-001
+:PROPERTIES:
+:END:
+- UK :: Записи про отримані гроші.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 店の主人は押切帳に入金を書き込んだ。
+- READING :: みせのしゅじんはおしきりちょうににゅうきんをかきこんだ。
+- UK :: Господар крамниці записав надходження до книги обліку.
+- FOCUS :: 押切帳
+
+* Sense s-1790270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 71b8c5775020c446240cd48a2d01a68964229cc8d66471f817bdbadb3e781a4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buch mit Stempeln als Bestätigung für Geldtransaktionen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おしきりちょう

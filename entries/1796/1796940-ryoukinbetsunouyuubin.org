@@ -1,0 +1,123 @@
+#+TITLE: 料金別納郵便
+#+JMDICT_ID: 1796940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうきんべつのうゆうびん
+#+ROMAJI: ryoukinbetsunouyuubin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796940-001
+:PROPERTIES:
+:TEXT: 料金別納郵便
+:END:
+** Reading rd-1796940-001
+:PROPERTIES:
+:TEXT: りょうきんべつのうゆうびん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a83f181fd4c2de857e5589367578ce43b40adfe3ebdf32d77cf5b97aee42171
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- postpaid mail
+- postage paid
+** Ukrainian glosses
+*** uk-s-1796940-001-001
+:PROPERTIES:
+:END:
+- text :: відправлення без марок з окремою оплатою
+** Learner notes
+*** note-s-1796940-001-001
+:PROPERTIES:
+:END:
+- UK :: Пошта, оплачена відправником заздалегідь.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社は案内状を料金別納郵便で送った。
+- READING :: かいしゃはあんないじょうをりょうきんべつのうゆうびんでおくった。
+- UK :: Компанія розіслала запрошення поштою без марок, оплативши пересилання окремо.
+- FOCUS :: 料金別納郵便
+
+* Sense s-1796940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fbd5a722bd92d189bfc96c31997b2ff4e45668480be187686395e21f617f5f64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796940-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (ohne Briefmarken) freigemachte Postsendung
+*** en-s-1796940-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: frankierte Post
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうきんべつのうゆうびん
+** Accent accent-rd-1796940-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1796940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうきんべつのうゆうびん

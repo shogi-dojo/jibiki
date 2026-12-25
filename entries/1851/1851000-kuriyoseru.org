@@ -1,0 +1,119 @@
+#+TITLE: 繰り寄せる
+#+JMDICT_ID: 1851000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くりよせる
+#+ROMAJI: kuriyoseru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1851000-001
+:PROPERTIES:
+:TEXT: 繰り寄せる
+:END:
+** Written form wf-1851000-002
+:PROPERTIES:
+:TEXT: 繰寄せる
+:END:
+** Reading rd-1851000-001
+:PROPERTIES:
+:TEXT: くりよせる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1851000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02e689adfe041b87261f7efab1f3f63e2df08db1b5050a09efe57c9862048792
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to draw towards
+** Ukrainian glosses
+*** uk-s-1851000-001-001
+:PROPERTIES:
+:END:
+- text :: підтягти до себе
+** Learner notes
+*** note-s-1851000-001-001
+:PROPERTIES:
+:END:
+- UK :: Тягнути за мотузку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1851000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漁師は網をゆっくり繰り寄せた。
+- READING :: りょうしはあみをゆっくりくりよせた。
+- UK :: Рибалка поволі підтягнув сіть до себе.
+- FOCUS :: 繰り寄せた
+
+* Sense s-1851000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d35ebbf002c116b459e08325bac85891f7fc490dd7783ff493b897c876373799
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1851000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heranziehen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1851000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1851000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くりよせる
+** Accent accent-rd-1851000-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1851000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: くりよせる

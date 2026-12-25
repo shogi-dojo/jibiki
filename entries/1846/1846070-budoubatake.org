@@ -1,0 +1,201 @@
+#+TITLE: ブドウ畑
+#+JMDICT_ID: 1846070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブドウばたけ
+#+ROMAJI: budoubatake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1846070-001
+:PROPERTIES:
+:TEXT: ブドウ畑
+:END:
+** Written form wf-1846070-002
+:PROPERTIES:
+:TEXT: ぶどう畑
+:END:
+** Written form wf-1846070-003
+:PROPERTIES:
+:TEXT: 葡萄畑
+:END:
+** Reading rd-1846070-001
+:PROPERTIES:
+:TEXT: ブドウばたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ブドウ畑
+** Reading rd-1846070-002
+:PROPERTIES:
+:TEXT: ぶどうばたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ぶどう畑
+- 葡萄畑
+
+* Sense s-1846070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c30124cc2f1db15f95c3e45b7cf2990842c51eb4b969b46bb2d6fceb4f5fc1a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vineyard
+- vinery
+- grape plantation
+** Ukrainian glosses
+*** uk-s-1846070-001-001
+:PROPERTIES:
+:END:
+- text :: виноградник
+** Learner notes
+*** note-s-1846070-001-001
+:PROPERTIES:
+:END:
+- UK :: Плантація винограду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1846070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 丘の斜面にブドウ畑が広がっている。
+- READING :: おかのしゃめんにぶどうばたけがひろがっている。
+- UK :: Схилом пагорба тягнуться виноградники.
+- FOCUS :: ブドウ畑
+
+* Sense s-1846070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0dac2dca24cabacdf433e8ed90e9743da27ddda2f2614b647ddf46d4bac89a94
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846070-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wijngaard
+*** en-s-1846070-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wijnberg
+*** en-s-1846070-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: druivenplantage
+*** en-s-1846070-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {w.g.} druivenboomgaard
+** Ukrainian glosses
+
+* Sense s-1846070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 565aed6e1ee1c5a1db0be53832e8a752f5280fcfd2c118d417cb1ea35ad96765
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846070-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weinberg
+*** en-s-1846070-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weingarten
+** Ukrainian glosses
+
+* Sense s-1846070-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2d8926e0b5092f5caa12e20751e220d864debfd7b9d46c0e8a62a316a896fd3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846070-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szőlőskert
+** Ukrainian glosses
+
+* Sense s-1846070-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 65779835d0de117550167ce7edc525f798260a129f81afc41d02b8bbdb761df4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846070-005-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vingård
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1846070-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1846070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぶどうばたけ

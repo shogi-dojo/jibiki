@@ -1,0 +1,130 @@
+#+TITLE: 漏刻
+#+JMDICT_ID: 1796990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろうこく
+#+ROMAJI: roukoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796990-001
+:PROPERTIES:
+:TEXT: 漏刻
+:END:
+** Written form wf-1796990-002
+:PROPERTIES:
+:TEXT: 漏剋
+:END:
+*** Information
+- rK
+** Reading rd-1796990-001
+:PROPERTIES:
+:TEXT: ろうこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33b59f4e8bdf238c111f04e34fa19e25835f1617d6b39470638a7452ded5bcd0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- water clock
+- clepsydra
+** Ukrainian glosses
+*** uk-s-1796990-001-001
+:PROPERTIES:
+:END:
+- text :: водяний годинник; клепсидра
+** Learner notes
+*** note-s-1796990-001-001
+:PROPERTIES:
+:END:
+- UK :: Давній прилад для лічби часу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古代の宮廷では漏刻で時を計った。
+- READING :: こだいのきゅうていではろうこくでときをはかった。
+- UK :: У давньому імператорському дворі час вимірювали водяним годинником.
+- FOCUS :: 漏刻
+
+* Sense s-1796990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b1872caf78303eeee857def1fe0e0dd6cf8481cc761680ca06907310169aff5a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasseruhr (zur Zeitmessung; nicht Wassermesser)
+** Ukrainian glosses
+
+* Sense s-1796990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b714187fc383fd8c8e6f911e5393f5697dde4fd5e71398aee59dfcab8d7efb6e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796990-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeit
+*** en-s-1796990-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Uhrzeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろうこく

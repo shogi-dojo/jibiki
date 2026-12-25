@@ -1,0 +1,165 @@
+#+TITLE: 大山椒魚
+#+JMDICT_ID: 1785280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおさんしょううお
+#+ROMAJI: oosanshouuo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1785280-001
+:PROPERTIES:
+:TEXT: 大山椒魚
+:END:
+** Reading rd-1785280-001
+:PROPERTIES:
+:TEXT: おおさんしょううお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1785280-002
+:PROPERTIES:
+:TEXT: オオサンショウウオ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1785280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 128a2d101bc69f04bbb8e3d41a99827a8280b301ec8f823c94ee8b21162c468a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese giant salamander (Andrias japonicus)
+** Ukrainian glosses
+*** uk-s-1785280-001-001
+:PROPERTIES:
+:END:
+- text :: японська велетенська саламандра
+** Learner notes
+*** note-s-1785280-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина Andrias japonicus; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1785280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この川には大山椒魚がすんでいる。
+- READING :: このかわにはおおさんしょううおがすんでいる。
+- UK :: У цій річці живе японська велетенська саламандра.
+- FOCUS :: 大山椒魚
+
+* Sense s-1785280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 953621a55109f5ed3a2bd0e1288ee44ccd1319772ea1814fac1ebfa4b730c9e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1785280-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} reuzensalamander
+*** en-s-1785280-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Andrias japonicus
+*** en-s-1785280-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {veroud.} Megalobatrachus japonicus
+** Ukrainian glosses
+
+* Sense s-1785280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c6f1fe7306ae1694eaf9b42871354d3f8ae5d08586b4453bc62314177c093add
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1785280-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Riesensalamander
+*** en-s-1785280-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Andrias japonicus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1785280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1785280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おおさんしょううお
+** Accent accent-rd-1785280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1785280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: オオサンショウウオ

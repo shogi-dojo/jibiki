@@ -1,0 +1,97 @@
+#+TITLE: 長期手形
+#+JMDICT_ID: 1797770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうきてがた
+#+ROMAJI: choukitegata
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1797770-001
+:PROPERTIES:
+:TEXT: 長期手形
+:END:
+** Reading rd-1797770-001
+:PROPERTIES:
+:TEXT: ちょうきてがた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1797770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 18c79a9c2c68ef4506f465dc981a2f51af59e08868d38c389fa7c24197db5422
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- long-term bill
+** Ukrainian glosses
+*** uk-s-1797770-001-001
+:PROPERTIES:
+:END:
+- text :: довгостроковий вексель
+** Learner notes
+*** note-s-1797770-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансове.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1797770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社は長期手形で支払った。
+- READING :: かいしゃはちょうきてがたでしはらった。
+- UK :: Компанія розрахувалася довгостроковим векселем.
+- FOCUS :: 長期手形
+
+* Sense s-1797770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a96c39bb8d1a1d9f1227e8c307187e3040ac0f43851b556f751c01e52a10225c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1797770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: langfristiger Wechsel (über sechs Monate)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1797770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1797770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ちょうきてがた

@@ -1,0 +1,127 @@
+#+TITLE: 洋蘭
+#+JMDICT_ID: 1794580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようらん
+#+ROMAJI: youran
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1794580-001
+:PROPERTIES:
+:TEXT: 洋蘭
+:END:
+** Written form wf-1794580-002
+:PROPERTIES:
+:TEXT: 洋ラン
+:END:
+** Reading rd-1794580-001
+:PROPERTIES:
+:TEXT: ようらん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 洋蘭
+** Reading rd-1794580-002
+:PROPERTIES:
+:TEXT: ようラン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 洋ラン
+
+* Sense s-1794580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24e50a9e5bbae0f159dd46d1e632563ac8dcae23cee8673233b29b1e1a98130e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- orchid of Western origin
+- tropical orchid
+** Ukrainian glosses
+*** uk-s-1794580-001-001
+:PROPERTIES:
+:END:
+- text :: тропічна орхідея
+** Learner notes
+*** note-s-1794580-001-001
+:PROPERTIES:
+:END:
+- UK :: Орхідея західного чи тропічного походження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1794580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は窓辺で洋蘭を育てている。
+- READING :: はははまどべでようらんをそだてている。
+- UK :: Мама вирощує на підвіконні тропічні орхідеї.
+- FOCUS :: 洋蘭
+
+* Sense s-1794580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1728940c3438f13c3dd7ea2fcc4cc8ec7c80fce75fde3fe49e46b706c3a212db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1794580-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: westerse orchidee
+** Ukrainian glosses
+
+* Sense s-1794580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6db24ce5c6694bd9b863922b2ca6f6d67258f72471db7d4eda673654a159b1b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1794580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: westliche Orchidee
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1794580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1794580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ようらん

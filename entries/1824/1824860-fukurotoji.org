@@ -1,0 +1,174 @@
+#+TITLE: 袋綴じ
+#+JMDICT_ID: 1824860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくろとじ
+#+ROMAJI: fukurotoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1824860-001
+:PROPERTIES:
+:TEXT: 袋綴じ
+:END:
+** Written form wf-1824860-002
+:PROPERTIES:
+:TEXT: 袋とじ
+:END:
+** Reading rd-1824860-001
+:PROPERTIES:
+:TEXT: ふくろとじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1824860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c778541fb97652b2d49a4a10d5a7cbbdb010df66f3c8c7af2866eed5f4b154ee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- double-leaved printing (traditional East Asian books)
+** Ukrainian glosses
+*** uk-s-1824860-001-001
+:PROPERTIES:
+:END:
+- text :: подвійні складені аркуші
+** Learner notes
+*** note-s-1824860-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційна східноазійська палітурка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1824860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 和本は袋綴じで作られている。
+- READING :: わほんはふくろとじでつくられている。
+- UK :: Японські книжки зшивають подвійними складеними аркушами.
+- FOCUS :: 袋綴じ
+
+* Sense s-1824860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5543b82e32453b5f5623489409e21397fad4e65a17a350a51caca6ba9629bc89
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sealed-page printing
+*** en-s-1824860-002-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: magazine (esp. pornographic) with long side or all three sides sealed to prevent browsing
+** Ukrainian glosses
+*** uk-s-1824860-002-001
+:PROPERTIES:
+:END:
+- text :: склеєні сторінки
+** Learner notes
+*** note-s-1824860-002-001
+:PROPERTIES:
+:END:
+- UK :: Запечатані сторінки журналу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1824860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9723b8c3d4d8f9bb0dca5bef5ff5b589dc02f69fa8ece024c64bb7306ba439b4
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- dual page
+** Ukrainian glosses
+*** uk-s-1824860-003-001
+:PROPERTIES:
+:END:
+- text :: розворот
+** Learner notes
+*** note-s-1824860-003-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютерне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1824860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 29fe14adedb346dadfc8b71fbb66511c041ab68eb55bc10b6475bf5c601b25cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1824860-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verdeckte Bindung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1824860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1824860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふくろとじ
+** Accent accent-rd-1824860-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1824860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ふくろとじ

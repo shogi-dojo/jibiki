@@ -1,0 +1,128 @@
+#+TITLE: 形声
+#+JMDICT_ID: 1820890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいせい
+#+ROMAJI: keisei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1820890-001
+:PROPERTIES:
+:TEXT: 形声
+:END:
+** Reading rd-1820890-001
+:PROPERTIES:
+:TEXT: けいせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1820890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b3363fd29a2d7f667af4c886d0d9a2759a4a99b37371ecfe64163e96e881e70
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- one of the six classes of Chinese characters
+*** Cross-references
+- 六書・1
+** English glosses
+- phono-semantic character
+- semasio-phonetic character
+*** en-s-1820890-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: character consisting of a phonetic and a semantic element
+** Ukrainian glosses
+*** uk-s-1820890-001-001
+:PROPERTIES:
+:END:
+- text :: фоносемантичний ієрогліф
+** Learner notes
+*** note-s-1820890-001-001
+:PROPERTIES:
+:END:
+- UK :: Знак із фонетичного й смислового елементів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1820890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢字の多くは形声でできている。
+- READING :: かんじのおおくはけいせいでできている。
+- UK :: Більшість ієрогліфів — фоносемантичні.
+- FOCUS :: 形声
+
+* Sense s-1820890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d16e67c3bbba011e4899185efa03719b88b4344f8d673cfd5bfe5daacaa69be9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: semasio-phonetische Kanji-Bildung (Bildung eines Kanji aus semantischem und phonetischem Bestandteil; eine der sechs Bildungsarten von Kanji)
+** Ukrainian glosses
+
+* Sense s-1820890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 942ffd5164898ed0741a95a9c9677b43a479349fa9ef911fe9d86a564afe9ac8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820890-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: formación de ideogramas chinos por el sonido
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1820890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1820890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいせい

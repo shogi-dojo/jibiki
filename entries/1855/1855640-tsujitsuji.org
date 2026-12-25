@@ -1,0 +1,102 @@
+#+TITLE: 辻辻
+#+JMDICT_ID: 1855640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つじつじ
+#+ROMAJI: tsujitsuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1855640-001
+:PROPERTIES:
+:TEXT: 辻辻
+:END:
+** Written form wf-1855640-002
+:PROPERTIES:
+:TEXT: 辻々
+:END:
+** Reading rd-1855640-001
+:PROPERTIES:
+:TEXT: つじつじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1855640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 16a20c055ddda2f1c95af68d394b85ac182f260529930e18e44b627800546bc8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- every street corner
+- every crossing
+** Ukrainian glosses
+*** uk-s-1855640-001-001
+:PROPERTIES:
+:END:
+- text :: кожне перехрестя
+** Learner notes
+*** note-s-1855640-001-001
+:PROPERTIES:
+:END:
+- UK :: На кожному розі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1855640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祭りの日には辻辻に提灯が飾られる。
+- READING :: まつりのひにはつじつじにちょうちんがかざられる。
+- UK :: На свято на кожному перехресті вішають ліхтарі.
+- FOCUS :: 辻辻
+
+* Sense s-1855640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 17ec210b9af8829a069c66cbcfe68433d9ad266a4cce6e78b657603097709b51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1855640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jede Straßenecke
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1855640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1855640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: つじつじ

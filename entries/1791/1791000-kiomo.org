@@ -1,0 +1,106 @@
+#+TITLE: 気重
+#+JMDICT_ID: 1791000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きおも
+#+ROMAJI: kiomo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1791000-001
+:PROPERTIES:
+:TEXT: 気重
+:END:
+** Reading rd-1791000-001
+:PROPERTIES:
+:TEXT: きおも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1791000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 571223dd6ac483eda59786741e7c89d5f56b722ea2a6d2232311c9616246154e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+- n
+** English glosses
+- heavy-hearted
+** Ukrainian glosses
+*** uk-s-1791000-001-001
+:PROPERTIES:
+:END:
+- text :: важко на душі
+** Learner notes
+*** note-s-1791000-001-001
+:PROPERTIES:
+:END:
+- UK :: Неохота щось робити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1791000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試験のことを考えると気重になる。
+- READING :: しけんのことをかんがえるときおもになる。
+- UK :: Коли думаю про іспит, стає важко на душі.
+- FOCUS :: 気重
+
+* Sense s-1791000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f25e5d1653e04b87049be179b50d300927f01112cf0b5601dad4d8491532bad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwermütig
+*** en-s-1791000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwermut
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1791000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1791000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きおも

@@ -1,0 +1,202 @@
+#+TITLE: 鏤刻
+#+JMDICT_ID: 1796540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: るこく
+#+ROMAJI: rukoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796540-001
+:PROPERTIES:
+:TEXT: 鏤刻
+:END:
+** Reading rd-1796540-001
+:PROPERTIES:
+:TEXT: るこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1796540-002
+:PROPERTIES:
+:TEXT: ろうこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a6275be518d97a45016acb697bee51eac45632c291d7427957bb56e40b177f53
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- engraving
+- carving (into)
+** Ukrainian glosses
+*** uk-s-1796540-001-001
+:PROPERTIES:
+:END:
+- text :: гравіювання; різьблення
+** Learner notes
+*** note-s-1796540-001-001
+:PROPERTIES:
+:END:
+- UK :: Вирізати на поверхні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 職人は銀の器に模様を鏤刻した。
+- READING :: しょくにんはぎんのうつわにもようをるこくした。
+- UK :: Майстер вигравіював візерунок на срібній посудині.
+- FOCUS :: 鏤刻
+
+* Sense s-1796540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14e471580e90c85b4cfe2c79a6b74c7cade6d705ad443b681473fa37b80479b7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- polishing (a piece of writing)
+- improving
+** Ukrainian glosses
+*** uk-s-1796540-002-001
+:PROPERTIES:
+:END:
+- text :: шліфування тексту
+** Learner notes
+*** note-s-1796540-002-001
+:PROPERTIES:
+:END:
+- UK :: Ретельно відточувати написане.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1796540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8fe3dc1d9971bf526b6921e3e839f7fc22ff8af52f1dcae8a109d62987a44a0d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gravieren
+*** en-s-1796540-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einschneiden (z.B. Zeichen oder ein Bild in Metall oder Holz)
+** Ukrainian glosses
+
+* Sense s-1796540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 15ed841d770f91fc876b55bdc7b23668cb88d0ecc0cf9c35c0bb74415e1f098f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796540-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überarbeitung eines Aufsatzes
+** Ukrainian glosses
+
+* Sense s-1796540-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 68f3ae6324c15d87c162db119cf5ac26af0cde5456d192a2d44533e58973bf01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796540-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alakzat
+*** en-s-1796540-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: forma
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: るこく
+** Accent accent-rd-1796540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1796540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ろうこく

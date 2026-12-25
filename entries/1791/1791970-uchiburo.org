@@ -1,0 +1,106 @@
+#+TITLE: 内風呂
+#+JMDICT_ID: 1791970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うちぶろ
+#+ROMAJI: uchiburo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1791970-001
+:PROPERTIES:
+:TEXT: 内風呂
+:END:
+** Reading rd-1791970-001
+:PROPERTIES:
+:TEXT: うちぶろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1791970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90f09452f6ac9d36212e0b3c4b1c47a8176a4dfa342bf8a38fa959674d805973
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- indoor bath
+- bath for family (not public) use
+** Ukrainian glosses
+*** uk-s-1791970-001-001
+:PROPERTIES:
+:END:
+- text :: домашня ванна
+** Learner notes
+*** note-s-1791970-001-001
+:PROPERTIES:
+:END:
+- UK :: Ванна вдома, а не громадська лазня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1791970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は内風呂のある家は少なかった。
+- READING :: むかしはうちぶろのあるいえはすくなかった。
+- UK :: Колись мало в яких домах була власна ванна.
+- FOCUS :: 内風呂
+
+* Sense s-1791970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 464436012de73fab082f2c322db6b02401e42370f1f4cd4ff741fcb39fff03f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1791970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bad im Haus
+*** en-s-1791970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: innengelegenes Bad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1791970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1791970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: うちぶろ

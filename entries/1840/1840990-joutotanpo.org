@@ -1,0 +1,203 @@
+#+TITLE: 譲渡担保
+#+JMDICT_ID: 1840990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうとたんぽ
+#+ROMAJI: joutotanpo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1840990-001
+:PROPERTIES:
+:TEXT: 譲渡担保
+:END:
+** Reading rd-1840990-001
+:PROPERTIES:
+:TEXT: じょうとたんぽ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1840990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ecdf438bd4d9d3a44b15cabe564ba5ff0199ec4dc2b4806449de10be6c287529
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mortgage
+** Ukrainian glosses
+*** uk-s-1840990-001-001
+:PROPERTIES:
+:END:
+- text :: забезпечення передачею права власності
+** Learner notes
+*** note-s-1840990-001-001
+:PROPERTIES:
+:END:
+- UK :: Застава, коли майно передають кредиторові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1840990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 銀行は機械を譲渡担保として受け取った。
+- READING :: ぎんこうはきかいをじょうとたんぽとしてうけとった。
+- UK :: Банк прийняв верстати як забезпечення з передачею права власності.
+- FOCUS :: 譲渡担保
+
+* Sense s-1840990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fe79a6561378374f7de5b876bb5b4878c2b51581b908ab62bec2f3ca755c1e91
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840990-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: overdracht tot zekerheid
+** Ukrainian glosses
+
+* Sense s-1840990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 515fbeeff9c426bbb8aa3f53e9070ebf90752f67e7c4fec87061098489549dd7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840990-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tot zekerheid overgedragen goed
+*** en-s-1840990-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: goederen
+** Ukrainian glosses
+
+* Sense s-1840990-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f56b3ea7cae681fa997338bdee3fb8333f0f1f59f9f008ba1f2ad027e0492ea4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840990-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sicherungsübereignung
+** Ukrainian glosses
+
+* Sense s-1840990-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: f892cdb913c6c8e3045fa8583c7646938f60d04180d4758476b7e55e3f8249f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840990-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: betáblázás
+*** en-s-1840990-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jelzálog
+** Ukrainian glosses
+
+* Sense s-1840990-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: c13c6e909819d4d15193628d16c3cb37487f4017acfed7d07a640cfce6f14202
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840990-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hipoteca
+** Ukrainian glosses
+
+* Sense s-1840990-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: 6342e04c69d8e766e5a0ce40d2b8cb02c81f864b6d209bc188d88ff561354463
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1840990-007-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inteckning
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1840990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1840990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じょうとたんぽ

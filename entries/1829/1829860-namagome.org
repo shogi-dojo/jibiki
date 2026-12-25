@@ -1,0 +1,96 @@
+#+TITLE: 生米
+#+JMDICT_ID: 1829860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なまごめ
+#+ROMAJI: namagome
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1829860-001
+:PROPERTIES:
+:TEXT: 生米
+:END:
+** Reading rd-1829860-001
+:PROPERTIES:
+:TEXT: なまごめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1829860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 414e26510bc629675eb5aaae6b49ee7583fca011d5b2a16a9c5c0f2418d08870
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- uncooked rice
+** Ukrainian glosses
+*** uk-s-1829860-001-001
+:PROPERTIES:
+:END:
+- text :: сирий рис
+** Learner notes
+*** note-s-1829860-001-001
+:PROPERTIES:
+:END:
+- UK :: Неварений рис.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1829860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 生米を水につけておいた。
+- READING :: なまごめをみずにつけておいた。
+- UK :: Я замочив сирий рис у воді.
+- FOCUS :: 生米
+
+* Pronunciation
+** Accent accent-rd-1829860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1829860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なまごめ
+** Accent accent-rd-1829860-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1829860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なまごめ

@@ -1,0 +1,107 @@
+#+TITLE: 艦載
+#+JMDICT_ID: 1815540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんさい
+#+ROMAJI: kansai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1815540-001
+:PROPERTIES:
+:TEXT: 艦載
+:END:
+** Reading rd-1815540-001
+:PROPERTIES:
+:TEXT: かんさい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1815540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7ea122ef0635ce0fa571e6a46411d63b76bdda8b069fc51169b1735d21fe1617
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- carrying aboard a warship
+** Ukrainian glosses
+*** uk-s-1815540-001-001
+:PROPERTIES:
+:END:
+- text :: розміщення на борту корабля
+** Learner notes
+*** note-s-1815540-001-001
+:PROPERTIES:
+:END:
+- UK :: Перевозити на військовому кораблі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1815540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この船はヘリコプターを艦載している。
+- READING :: このふねはへりこぷたーをかんさいしている。
+- UK :: Цей корабель має на борту гелікоптери.
+- FOCUS :: 艦載
+
+* Sense s-1815540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8475c81665e1cce7d155eaf8171b9842876ce645a134e7184ddda067e5f76c00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1815540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mitnahme an Bord eines Kriegsschiffes
+*** en-s-1815540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anbordnehmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1815540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1815540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かんさい

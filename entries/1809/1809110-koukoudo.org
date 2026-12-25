@@ -1,0 +1,101 @@
+#+TITLE: 高高度
+#+JMDICT_ID: 1809110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうこうど
+#+ROMAJI: koukoudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1809110-001
+:PROPERTIES:
+:TEXT: 高高度
+:END:
+** Written form wf-1809110-002
+:PROPERTIES:
+:TEXT: 高々度
+:END:
+** Reading rd-1809110-001
+:PROPERTIES:
+:TEXT: こうこうど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1809110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 554f0c0d9a7d9ba46f3bdffa20551623e8c925535d36893e316a7f1932e95ad6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- high altitude
+** Ukrainian glosses
+*** uk-s-1809110-001-001
+:PROPERTIES:
+:END:
+- text :: велика висота
+** Learner notes
+*** note-s-1809110-001-001
+:PROPERTIES:
+:END:
+- UK :: Висота польоту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1809110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 旅客機は高高度を飛ぶ。
+- READING :: りょかくきはこうこうどをとぶ。
+- UK :: Пасажирські літаки літають на великій висоті.
+- FOCUS :: 高高度
+
+* Sense s-1809110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bbd77cf39f74c7f96644949477e93f00944a8495380b8e981057ef223c29b99d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1809110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: große Höhe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1809110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1809110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こうこうど

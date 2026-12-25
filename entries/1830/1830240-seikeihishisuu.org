@@ -1,0 +1,114 @@
+#+TITLE: 生計費指数
+#+JMDICT_ID: 1830240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいけいひしすう
+#+ROMAJI: seikeihishisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1830240-001
+:PROPERTIES:
+:TEXT: 生計費指数
+:END:
+** Reading rd-1830240-001
+:PROPERTIES:
+:TEXT: せいけいひしすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1830240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d62c553eb82d94d7365c0dc40e754365db776225fb301fe0a2acdbf98c562dc9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cost of living index
+** Ukrainian glosses
+*** uk-s-1830240-001-001
+:PROPERTIES:
+:END:
+- text :: індекс вартості життя
+** Learner notes
+*** note-s-1830240-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний показник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1830240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 生計費指数が去年より上がった。
+- READING :: せいけいひしすうがきょねんよりあがった。
+- UK :: Індекс вартості життя зріс порівняно з минулим роком.
+- FOCUS :: 生計費指数
+
+* Sense s-1830240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b7741b8ea2f2be8b3803a86885196cd68c27b7c9712c0b6639d422d448236ceb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1830240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lebenshaltungskostenindex
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1830240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1830240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せいけいひしすう
+** Accent accent-rd-1830240-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1830240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せいけいひしすう

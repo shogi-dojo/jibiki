@@ -1,0 +1,109 @@
+#+TITLE: 形木
+#+JMDICT_ID: 1820800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かたぎ
+#+ROMAJI: katagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1820800-001
+:PROPERTIES:
+:TEXT: 形木
+:END:
+** Written form wf-1820800-002
+:PROPERTIES:
+:TEXT: 模
+:END:
+** Reading rd-1820800-001
+:PROPERTIES:
+:TEXT: かたぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1820800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d4c9302f023bde0bd4ecdb72acbbabcac30dcac4b98167973bc7891c2b69819
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wooden printing block
+** Ukrainian glosses
+*** uk-s-1820800-001-001
+:PROPERTIES:
+:END:
+- text :: дерев'яна друкарська дошка
+** Learner notes
+*** note-s-1820800-001-001
+:PROPERTIES:
+:END:
+- UK :: Дошка для набивання візерунків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1820800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 形木で布に模様を押した。
+- READING :: かたぎでぬのにもようをおした。
+- UK :: Дерев'яною дошкою набили візерунок на тканину.
+- FOCUS :: 形木
+
+* Sense s-1820800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6d78c1cfa2931b74a7769fd521694a3ed36aabee7c64e3f1a4c2db35506a7f2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Druckstock
+*** en-s-1820800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Holzschnitt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1820800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1820800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かたぎ

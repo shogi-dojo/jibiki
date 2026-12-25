@@ -1,0 +1,133 @@
+#+TITLE: 木ねじ
+#+JMDICT_ID: 1807730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もくねじ
+#+ROMAJI: mokuneji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1807730-001
+:PROPERTIES:
+:TEXT: 木ねじ
+:END:
+** Written form wf-1807730-002
+:PROPERTIES:
+:TEXT: 木ネジ
+:END:
+** Written form wf-1807730-003
+:PROPERTIES:
+:TEXT: 木螺子
+:END:
+*** Information
+- rK
+** Reading rd-1807730-001
+:PROPERTIES:
+:TEXT: もくねじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1807730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 25dab7fb0fdfc8f4ae0e6d9b454e928b050b8c3fa3c062f502636ae6a5316fc0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wood screw
+** Ukrainian glosses
+*** uk-s-1807730-001-001
+:PROPERTIES:
+:END:
+- text :: шуруп по дереву
+** Learner notes
+*** note-s-1807730-001-001
+:PROPERTIES:
+:END:
+- UK :: Кріплення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1807730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 棚を木ねじで壁に留めた。
+- READING :: たなをもくねじでかべにとめた。
+- UK :: Я прикрутив полицю до стіни шурупами.
+- FOCUS :: 木ねじ
+
+* Sense s-1807730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e823252d57454374457578fa02f5cebe3ab76e99b0d66d8eb520fdb33186e9c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1807730-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: houtschroef
+*** en-s-1807730-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schroefnagel
+** Ukrainian glosses
+
+* Sense s-1807730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3ab4164752fa2d75d858c3b3f1fa700b2adae01c8a278444bf1ed7f0f7df9d28
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1807730-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Holzschraube
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1807730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1807730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もくねじ

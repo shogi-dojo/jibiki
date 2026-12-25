@@ -1,0 +1,143 @@
+#+TITLE: 憚り様
+#+JMDICT_ID: 1801710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はばかりさま
+#+ROMAJI: habakarisama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1801710-001
+:PROPERTIES:
+:TEXT: 憚り様
+:END:
+** Reading rd-1801710-001
+:PROPERTIES:
+:TEXT: はばかりさま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1801710-002
+:PROPERTIES:
+:TEXT: はばかりさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1801710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6709183bd7000e10603838973a903cc6201f28fbc111c6198f844d8eefb4d965
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+- n
+*** Miscellaneous and register
+- form
+** English glosses
+- thank you for your trouble
+- unfortunately ...
+** Ukrainian glosses
+*** uk-s-1801710-001-001
+:PROPERTIES:
+:END:
+- text :: дякую за клопіт; на жаль
+** Learner notes
+*** note-s-1801710-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне, старомодне; часом іронічно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1801710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「憚り様でございました」と女将が言った。
+- READING :: 「はばかりさまでございました」とおかみがいった。
+- UK :: «Дякую вам за клопіт», — сказала господиня.
+- FOCUS :: 憚り様
+
+* Sense s-1801710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14c3c10ed9b19291b7618691b5b5c2106a4bf447b0327ca0b6e80abe2b2f115d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1801710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Es ist furchtbar nett von Ihnen!
+** Ukrainian glosses
+
+* Sense s-1801710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 622cdce41c68f8a064070623a600bed41a3ed92d59b02c5610f1ab96103873dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1801710-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sajnos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1801710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1801710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はばかりさま
+** Accent accent-rd-1801710-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1801710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はばかりさん

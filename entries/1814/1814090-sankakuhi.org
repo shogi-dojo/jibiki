@@ -1,0 +1,114 @@
+#+TITLE: 三角比
+#+JMDICT_ID: 1814090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんかくひ
+#+ROMAJI: sankakuhi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1814090-001
+:PROPERTIES:
+:TEXT: 三角比
+:END:
+** Reading rd-1814090-001
+:PROPERTIES:
+:TEXT: さんかくひ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1814090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e0014c4b9b20207522ae450218ab8ed63bc6c208b3e48445012977219008d3c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- trigonometric ratio
+** Ukrainian glosses
+*** uk-s-1814090-001-001
+:PROPERTIES:
+:END:
+- text :: тригонометричне відношення
+** Learner notes
+*** note-s-1814090-001-001
+:PROPERTIES:
+:END:
+- UK :: Синус, косинус тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1814090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三角比を使って木の高さを求めた。
+- READING :: さんかくひをつかってきのたかさをもとめた。
+- UK :: За допомогою тригонометричних відношень ми знайшли висоту дерева.
+- FOCUS :: 三角比
+
+* Sense s-1814090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 51c76d34c139e2967dbc78980b5124365ab3e8c130349af934a3e6a25404b6fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1814090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trigonometrisches Verhältnis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1814090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1814090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さんかくひ
+** Accent accent-rd-1814090-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1814090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さんかくひ

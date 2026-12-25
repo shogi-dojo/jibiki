@@ -1,0 +1,115 @@
+#+TITLE: 戦時公債
+#+JMDICT_ID: 1801900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんじこうさい
+#+ROMAJI: senjikousai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1801900-001
+:PROPERTIES:
+:TEXT: 戦時公債
+:END:
+** Reading rd-1801900-001
+:PROPERTIES:
+:TEXT: せんじこうさい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1801900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1f3cc5ae990719cbeecf7effa0d387c2aaeb7322773718d1eb643d2fbb13904
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- war loan
+** Ukrainian glosses
+*** uk-s-1801900-001-001
+:PROPERTIES:
+:END:
+- text :: воєнна позика
+** Learner notes
+*** note-s-1801900-001-001
+:PROPERTIES:
+:END:
+- UK :: Облігації для фінансування війни.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1801900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 政府は戦時公債を発行した。
+- READING :: せいふはせんじこうさいをはっこうした。
+- UK :: Уряд випустив воєнну позику.
+- FOCUS :: 戦時公債
+
+* Sense s-1801900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdb6bc423da413ebdc58fe7fb06334270b37c706cebfdf178d9f9e96befff8a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1801900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriegsanleihe
+** Ukrainian glosses
+
+* Sense s-1801900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bc153a5e8619bd52c38aa36e003027d1ebf52fc69d1061d68c5d73d2fe126a1b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1801900-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hadikölcsön
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1801900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1801900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せんじこうさい

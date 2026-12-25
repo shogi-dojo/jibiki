@@ -1,0 +1,179 @@
+#+TITLE: 面繋
+#+JMDICT_ID: 1812380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おもがい
+#+ROMAJI: omogai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1812380-001
+:PROPERTIES:
+:TEXT: 面繋
+:END:
+** Written form wf-1812380-002
+:PROPERTIES:
+:TEXT: 面懸
+:END:
+** Written form wf-1812380-003
+:PROPERTIES:
+:TEXT: 面掛
+:END:
+** Written form wf-1812380-004
+:PROPERTIES:
+:TEXT: 羈
+:END:
+** Reading rd-1812380-001
+:PROPERTIES:
+:TEXT: おもがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1812380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1898d616582eb6a4ae35034d577bbe7ad6d1799c571d96d36102bf8eef0b745c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- headstall
+- headgear
+** Ukrainian glosses
+*** uk-s-1812380-001-001
+:PROPERTIES:
+:END:
+- text :: оголів'я
+** Learner notes
+*** note-s-1812380-001-001
+:PROPERTIES:
+:END:
+- UK :: Частина вуздечки на голові коня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1812380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 馬に面繋を付けた。
+- READING :: うまにおもがいをつけた。
+- UK :: Коневі вдягли оголів'я.
+- FOCUS :: 面繋
+
+* Sense s-1812380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3fdca74104af1d5ac8a07a56106777dbc0180acd17a8f389a634179c36768a59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812380-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kopstuk
+*** en-s-1812380-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hoofdstel
+*** en-s-1812380-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: paardenhoofdstel
+** Ukrainian glosses
+
+* Sense s-1812380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b278c7dc48cd6850de3366395eca9f7767a29f966a02e7e12772606c0d4c758c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812380-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gurt zum Gebiss des Pferdes
+** Ukrainian glosses
+
+* Sense s-1812380-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 33e5d84dcb9cfd3c83d0bd0ded29bbce71fc1727d516a03e040e84ce72e06014
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1812380-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aknatorony
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1812380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1812380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おもがい
+** Accent accent-rd-1812380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1812380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おもがい

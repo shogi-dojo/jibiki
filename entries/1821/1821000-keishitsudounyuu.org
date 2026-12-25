@@ -1,0 +1,115 @@
+#+TITLE: 形質導入
+#+JMDICT_ID: 1821000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいしつどうにゅう
+#+ROMAJI: keishitsudounyuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1821000-001
+:PROPERTIES:
+:TEXT: 形質導入
+:END:
+** Reading rd-1821000-001
+:PROPERTIES:
+:TEXT: けいしつどうにゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1821000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b660a9efffd26649b87a299f9d3c343d7550b158af9a84c42d5616bc41a56a3d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- transduction
+** Ukrainian glosses
+*** uk-s-1821000-001-001
+:PROPERTIES:
+:END:
+- text :: трансдукція
+** Learner notes
+*** note-s-1821000-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологія: перенесення генів вірусом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1821000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウイルスによる形質導入を研究している。
+- READING :: ういるすによるけいしつどうにゅうをけんきゅうしている。
+- UK :: Я досліджую трансдукцію за допомогою вірусів.
+- FOCUS :: 形質導入
+
+* Sense s-1821000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f7e88414d65b4e77038c2eb233c235d1ebad87934aa891f192e64c627fb419c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1821000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Transduktion
+** Ukrainian glosses
+
+* Sense s-1821000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 089bc2a43ddba814e4949e0f86f42c31b2fc52ac1b10d2925d141c261765807a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1821000-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: transducción
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1821000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1821000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けいしつどうにゅう

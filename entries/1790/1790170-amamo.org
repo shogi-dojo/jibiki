@@ -1,0 +1,131 @@
+#+TITLE: 甘藻
+#+JMDICT_ID: 1790170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アマモ
+#+ROMAJI: amamo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790170-001
+:PROPERTIES:
+:TEXT: 甘藻
+:END:
+** Reading rd-1790170-001
+:PROPERTIES:
+:TEXT: アマモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1790170-002
+:PROPERTIES:
+:TEXT: あまも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 66c8ad4e8f79baa2972f635a52c3be580511ff39db58f39cfe21370bfafc713e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- eelgrass (Zostera marina)
+** Ukrainian glosses
+*** uk-s-1790170-001-001
+:PROPERTIES:
+:END:
+- text :: зостера морська
+** Learner notes
+*** note-s-1790170-001-001
+:PROPERTIES:
+:END:
+- UK :: Морська трава Zostera marina; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 浅い海に甘藻が茂っている。
+- READING :: あさいうみにあまもがしげっている。
+- UK :: На мілководді густо росте морська трава зостера.
+- FOCUS :: 甘藻
+
+* Sense s-1790170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5048bf0433f1d8db033dd518426511b99f981a8ef31cc955dec83b40730322c1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gemeines Seegras
+*** en-s-1790170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zostera marina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: アマモ
+** Accent accent-rd-1790170-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1790170-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あまも

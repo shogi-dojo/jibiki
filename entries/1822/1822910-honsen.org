@@ -1,0 +1,135 @@
+#+TITLE: 本戦
+#+JMDICT_ID: 1822910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんせん
+#+ROMAJI: honsen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1822910-001
+:PROPERTIES:
+:TEXT: 本戦
+:END:
+** Written form wf-1822910-002
+:PROPERTIES:
+:TEXT: 本選
+:END:
+** Reading rd-1822910-001
+:PROPERTIES:
+:TEXT: ほんせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1822910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 451be12efef14c7d574cb306aa55c9eb25c0a158779b7bd6645083de8ca27346
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- final selection (in a competition, match, etc.)
+** Ukrainian glosses
+*** uk-s-1822910-001-001
+:PROPERTIES:
+:END:
+- text :: основний турнір
+** Learner notes
+*** note-s-1822910-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінальна частина змагань.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1822910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 予選を勝ち抜いて本戦に進んだ。
+- READING :: よせんをかちぬいてほんせんにすすんだ。
+- UK :: Пройшовши відбір, ми вийшли в основний турнір.
+- FOCUS :: 本戦
+
+* Sense s-1822910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fad627b95654eca9c399025c0c057972e200614f4d57b3b3bd3ac895f00e0360
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822910-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eindselectie
+*** en-s-1822910-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eindronde
+*** en-s-1822910-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: finale
+** Ukrainian glosses
+
+* Sense s-1822910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 09ca4aea54773593f9946f788414776b7dae39b7b9833298c8dfdeb0adda7f0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1822910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endauswahl
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1822910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1822910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほんせん

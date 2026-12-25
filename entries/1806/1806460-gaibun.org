@@ -1,0 +1,99 @@
+#+TITLE: 外分
+#+JMDICT_ID: 1806460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいぶん
+#+ROMAJI: gaibun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1806460-001
+:PROPERTIES:
+:TEXT: 外分
+:END:
+** Reading rd-1806460-001
+:PROPERTIES:
+:TEXT: がいぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1806460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 07875ff841a9e37a729c3fd929d0cdaa07f32dfe7f8d12bb6738f8b2053eb8ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- exterior division
+** Ukrainian glosses
+*** uk-s-1806460-001-001
+:PROPERTIES:
+:END:
+- text :: зовнішній поділ
+** Learner notes
+*** note-s-1806460-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика: поділ відрізка зовнішньою точкою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1806460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 線分を二対一に外分する点を求めた。
+- READING :: せんぶんをにたいいちにがいぶんするてんをもとめた。
+- UK :: Ми знайшли точку, що зовні ділить відрізок у відношенні два до одного.
+- FOCUS :: 外分
+
+* Sense s-1806460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 84b661593d8f67824a29d417d381d8cfaa1e24b0bd3ae9948f5d4187cd677794
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1806460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: äußerer Teiler (teilende Punkt, der auf der Gerade aber nicht zwischen den die Gerade bestimmenden Punkten liegt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1806460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1806460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: がいぶん

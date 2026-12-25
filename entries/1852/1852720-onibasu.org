@@ -1,0 +1,141 @@
+#+TITLE: 鬼蓮
+#+JMDICT_ID: 1852720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オニバス
+#+ROMAJI: onibasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1852720-001
+:PROPERTIES:
+:TEXT: 鬼蓮
+:END:
+** Reading rd-1852720-001
+:PROPERTIES:
+:TEXT: オニバス
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1852720-002
+:PROPERTIES:
+:TEXT: おにばす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1852720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1124aaecdc5740be301aaa8e1e7fe292fe5612e90690f1d043890bbcb2ec9a20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- prickly waterlily (Euryale ferox)
+** Ukrainian glosses
+*** uk-s-1852720-001-001
+:PROPERTIES:
+:END:
+- text :: евріала
+** Learner notes
+*** note-s-1852720-001-001
+:PROPERTIES:
+:END:
+- UK :: Колюче латаття Euryale ferox; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1852720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 池にオニバスの大きな葉が浮かんでいる。
+- READING :: いけにおにばすのおおきなはがうかんでいる。
+- UK :: На ставку плавають величезні листки евріали.
+- FOCUS :: オニバス
+
+* Sense s-1852720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e157e99ba68b3f95cf200ccfa09e887351524b97e7ec98afd2537de12d148a16
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1852720-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} Euryale ferox
+** Ukrainian glosses
+
+* Sense s-1852720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f7640bd969826aa41a21b8fa90eae70dc989ffb7b65d408abaed5f96d47e9cbf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1852720-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: эвриале, Euryale ferox (Salisb. (водоплавающее растение, похожее на Викторию-регию, но меньшего размера)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1852720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1852720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: オニバス
+** Accent accent-rd-1852720-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1852720-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おにばす

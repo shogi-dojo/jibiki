@@ -1,0 +1,105 @@
+#+TITLE: 心因
+#+JMDICT_ID: 1793280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんいん
+#+ROMAJI: shinin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1793280-001
+:PROPERTIES:
+:TEXT: 心因
+:END:
+** Reading rd-1793280-001
+:PROPERTIES:
+:TEXT: しんいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1793280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e834d2e275707f60af8c6f6dfaa8aae60a733237571060fa70225bc14d43d6dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- psychogenesis
+** Ukrainian glosses
+*** uk-s-1793280-001-001
+:PROPERTIES:
+:END:
+- text :: психогенна причина
+** Learner notes
+*** note-s-1793280-001-001
+:PROPERTIES:
+:END:
+- UK :: Причина в психіці, а не в тілі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1793280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医者はこの頭痛の心因を探った。
+- READING :: いしゃはこのずつうのしんいんをさぐった。
+- UK :: Лікар шукав психогенну причину цього головного болю.
+- FOCUS :: 心因
+
+* Sense s-1793280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a62b56a6dd20bd215f94a20e9fa5f452408ded7c942c4d93917f6f9522333cfa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1793280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: psychischer Grund
+*** en-s-1793280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: seelischer Grund
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1793280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1793280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しんいん

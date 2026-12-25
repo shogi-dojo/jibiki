@@ -1,0 +1,133 @@
+#+TITLE: 甘海苔
+#+JMDICT_ID: 1790100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまのり
+#+ROMAJI: amanori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1790100-001
+:PROPERTIES:
+:TEXT: 甘海苔
+:END:
+** Written form wf-1790100-002
+:PROPERTIES:
+:TEXT: 甘苔
+:END:
+** Written form wf-1790100-003
+:PROPERTIES:
+:TEXT: 神仙菜
+:END:
+*** Information
+- oK
+** Reading rd-1790100-001
+:PROPERTIES:
+:TEXT: あまのり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1790100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: adea841f318c7d8b5469224a7cdc1ac3213dfc789b4b45aa3dd848ba9fc3fe1e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- laver
+** Ukrainian glosses
+*** uk-s-1790100-001-001
+:PROPERTIES:
+:END:
+- text :: порфіра; норі
+** Learner notes
+*** note-s-1790100-001-001
+:PROPERTIES:
+:END:
+- UK :: Червона водорість.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1790100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この浜では甘海苔がとれる。
+- READING :: このはまではあまのりがとれる。
+- UK :: На цьому березі збирають порфіру.
+- FOCUS :: 甘海苔
+
+* Sense s-1790100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b0f344df45c7d7ae92242137e84d28961afd28a1b2abe746feabb32b99f41f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Purpurtang
+*** en-s-1790100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Porphyra umbilicalis
+** Ukrainian glosses
+
+* Sense s-1790100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 433216f3113f21ee821e2bef397807f90f2410a7d3558692e465fcf0ccf1ecca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1790100-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lavadero
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1790100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1790100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あまのり

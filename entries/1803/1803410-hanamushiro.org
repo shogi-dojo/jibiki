@@ -1,0 +1,101 @@
+#+TITLE: 花筵
+#+JMDICT_ID: 1803410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなむしろ
+#+ROMAJI: hanamushiro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1803410-001
+:PROPERTIES:
+:TEXT: 花筵
+:END:
+** Written form wf-1803410-002
+:PROPERTIES:
+:TEXT: 花むしろ
+:END:
+** Reading rd-1803410-001
+:PROPERTIES:
+:TEXT: はなむしろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1803410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f60a9fabdfeeef6a69a741d80e0def138d8c33670463adc5b87b56df65befc4e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mat with a floral or bulrush pattern
+** Ukrainian glosses
+*** uk-s-1803410-001-001
+:PROPERTIES:
+:END:
+- text :: мата з квітковим візерунком
+** Learner notes
+*** note-s-1803410-001-001
+:PROPERTIES:
+:END:
+- UK :: Також килим опалих пелюсток.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1803410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 縁側に花筵を敷いてお茶を飲んだ。
+- READING :: えんがわにはなむしろをしいておちゃをのんだ。
+- UK :: Ми розстелили на веранді мату з квітковим візерунком і пили чай.
+- FOCUS :: 花筵
+
+* Sense s-1803410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 73fad59477e949576ac9f951e367b57fa4b5c9adc8588d9a99fc053025b8b904
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strohmatte mit Blumenmuster
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1803410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1803410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなむしろ

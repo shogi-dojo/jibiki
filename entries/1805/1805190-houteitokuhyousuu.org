@@ -1,0 +1,114 @@
+#+TITLE: 法定得票数
+#+JMDICT_ID: 1805190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうていとくひょうすう
+#+ROMAJI: houteitokuhyousuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1805190-001
+:PROPERTIES:
+:TEXT: 法定得票数
+:END:
+** Reading rd-1805190-001
+:PROPERTIES:
+:TEXT: ほうていとくひょうすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1805190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a6d93fbc647474bdb715a5565162187ce9e9ecc9c61f88e0c60eee38161ea079
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- minimum number of votes required to elect a candidate
+** Ukrainian glosses
+*** uk-s-1805190-001-001
+:PROPERTIES:
+:END:
+- text :: мінімальна кількість голосів для обрання
+** Learner notes
+*** note-s-1805190-001-001
+:PROPERTIES:
+:END:
+- UK :: Виборче право.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1805190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 候補者は法定得票数に届かなかった。
+- READING :: こうほしゃはほうていとくひょうすうにとどかなかった。
+- UK :: Кандидат не набрав мінімальної кількості голосів для обрання.
+- FOCUS :: 法定得票数
+
+* Sense s-1805190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d109f320e5788608236449dfedda207cc844764d30596efb2a7a84ae4359fcc2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1805190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gesetzliches Stimmenminimum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1805190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1805190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほうていとくひょうすう
+** Accent accent-rd-1805190-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1805190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ほうていとくひょうすう

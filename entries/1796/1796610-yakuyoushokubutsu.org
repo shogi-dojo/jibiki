@@ -1,0 +1,106 @@
+#+TITLE: 薬用植物
+#+JMDICT_ID: 1796610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくようしょくぶつ
+#+ROMAJI: yakuyoushokubutsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796610-001
+:PROPERTIES:
+:TEXT: 薬用植物
+:END:
+** Reading rd-1796610-001
+:PROPERTIES:
+:TEXT: やくようしょくぶつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd317d2b21bc8b916c148e30c27b090ae6ad8d94e86115b0a8c075423d1e99e9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- medicinal plant
+- medicinal herb
+** Ukrainian glosses
+*** uk-s-1796610-001-001
+:PROPERTIES:
+:END:
+- text :: лікарська рослина
+** Learner notes
+*** note-s-1796610-001-001
+:PROPERTIES:
+:END:
+- UK :: Цілюща трава.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この庭では薬用植物を育てている。
+- READING :: このにわではやくようしょくぶつをそだてている。
+- UK :: У цьому саду вирощують лікарські рослини.
+- FOCUS :: 薬用植物
+
+* Sense s-1796610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bdd95194f2972071794e5ebbe3074803971dd6bb43aaf6bc14e35945037345be
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heilpflanze
+*** en-s-1796610-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heilkraut
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: やくようしょくぶつ

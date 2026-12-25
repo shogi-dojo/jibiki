@@ -1,0 +1,128 @@
+#+TITLE: 差し固める
+#+JMDICT_ID: 1850010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さしかためる
+#+ROMAJI: sashikatameru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1850010-001
+:PROPERTIES:
+:TEXT: 差し固める
+:END:
+** Written form wf-1850010-002
+:PROPERTIES:
+:TEXT: 差固める
+:END:
+** Reading rd-1850010-001
+:PROPERTIES:
+:TEXT: さしかためる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1850010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b934a837bad20a89e38d96d12629be932ed1d915c1f0571c3b21bd252e3f8b1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to close or shut tight
+- to warn sharply
+** Ukrainian glosses
+*** uk-s-1850010-001-001
+:PROPERTIES:
+:END:
+- text :: щільно зачинити; суворо попередити
+** Learner notes
+*** note-s-1850010-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1850010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 門番は城の門を差し固めた。
+- READING :: もんばんはしろのもんをさしかためた。
+- UK :: Варта щільно зачинила замкову браму.
+- FOCUS :: 差し固めた
+
+* Sense s-1850010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 13d446f56a5058cc90f91cfbf925cfcfaf7e31caf522181b5745ff939a61016e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1850010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einen Eingang fest verschließen
+*** en-s-1850010-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einen Eingang streng bewachen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1850010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1850010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さしかためる
+** Accent accent-rd-1850010-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1850010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: さしかためる

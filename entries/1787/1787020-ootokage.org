@@ -1,0 +1,199 @@
+#+TITLE: 大トカゲ
+#+JMDICT_ID: 1787020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおトカゲ
+#+ROMAJI: ootokage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1787020-001
+:PROPERTIES:
+:TEXT: 大トカゲ
+:END:
+** Written form wf-1787020-002
+:PROPERTIES:
+:TEXT: 大蜥蜴
+:END:
+** Written form wf-1787020-003
+:PROPERTIES:
+:TEXT: 大とかげ
+:END:
+** Reading rd-1787020-001
+:PROPERTIES:
+:TEXT: おおトカゲ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 大トカゲ
+** Reading rd-1787020-002
+:PROPERTIES:
+:TEXT: おおとかげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 大蜥蜴
+- 大とかげ
+** Reading rd-1787020-003
+:PROPERTIES:
+:TEXT: オオトカゲ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1787020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3043ce0c0f2cbbebe5a7d669be4d58466a94a3bd07858c36e485e9aaf583f1e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- monitor lizard
+** Ukrainian glosses
+*** uk-s-1787020-001-001
+:PROPERTIES:
+:END:
+- text :: варан
+** Learner notes
+*** note-s-1787020-001-001
+:PROPERTIES:
+:END:
+- UK :: Великий ящір; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1787020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動物園で大トカゲを見た。
+- READING :: どうぶつえんでおおとかげをみた。
+- UK :: У зоопарку я бачив варана.
+- FOCUS :: 大トカゲ
+
+* Sense s-1787020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20b8a9f884c7ba443dd6393f68e44991b46ee9801e6851a834a03b32df29190f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1787020-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grote hagedis
+*** en-s-1787020-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reuzenhagedis
+*** en-s-1787020-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: varaan
+** Ukrainian glosses
+
+* Sense s-1787020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6591ae7c936a3886efa59261ed1b9d2de6ef7d279520395de805351f7948d099
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1787020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Waran
+*** en-s-1787020-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Varanidae
+** Ukrainian glosses
+
+* Sense s-1787020-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 09fa51bd2c3e9dcc9f1e8688a4af3d4e6729f8a74c6f4e5d721dd4083be13320
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1787020-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: большая ящерица (вообще); игуана; варан
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1787020-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1787020-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: おおとかげ
+** Accent accent-rd-1787020-003-001
+:PROPERTIES:
+:TARGET_ID: rd-1787020-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: オオトカゲ

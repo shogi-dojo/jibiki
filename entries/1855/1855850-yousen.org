@@ -1,0 +1,105 @@
+#+TITLE: 溶銑
+#+JMDICT_ID: 1855850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようせん
+#+ROMAJI: yousen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1855850-001
+:PROPERTIES:
+:TEXT: 溶銑
+:END:
+** Written form wf-1855850-002
+:PROPERTIES:
+:TEXT: 熔銑
+:END:
+** Written form wf-1855850-003
+:PROPERTIES:
+:TEXT: 鎔銑
+:END:
+** Reading rd-1855850-001
+:PROPERTIES:
+:TEXT: ようせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1855850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f5f87ace1546f7d991d0ffc9d73a616370ed143a15be1ddb3f73657764eb6d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- molten iron
+** Ukrainian glosses
+*** uk-s-1855850-001-001
+:PROPERTIES:
+:END:
+- text :: рідкий чавун
+** Learner notes
+*** note-s-1855850-001-001
+:PROPERTIES:
+:END:
+- UK :: Розплавлене залізо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1855850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高炉から溶銑が流れ出た。
+- READING :: こうろからようせんがながれでた。
+- UK :: З доменної печі витік рідкий чавун.
+- FOCUS :: 溶銑
+
+* Sense s-1855850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74572a684904d5f9445e884e63ff7cb5f76910d57375773321c29b2ae416b85f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1855850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geschmolzenes Eisen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1855850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1855850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ようせん

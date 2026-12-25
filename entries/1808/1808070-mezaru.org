@@ -1,0 +1,105 @@
+#+TITLE: 目笊
+#+JMDICT_ID: 1808070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めざる
+#+ROMAJI: mezaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1808070-001
+:PROPERTIES:
+:TEXT: 目笊
+:END:
+** Written form wf-1808070-002
+:PROPERTIES:
+:TEXT: 目ざる
+:END:
+** Written form wf-1808070-003
+:PROPERTIES:
+:TEXT: 目ザル
+:END:
+** Reading rd-1808070-001
+:PROPERTIES:
+:TEXT: めざる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1808070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 730ac320f0b00d7765f61397b72a55466a9f21aff312e4cef61932568fa45316
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- openwork bamboo basket
+** Ukrainian glosses
+*** uk-s-1808070-001-001
+:PROPERTIES:
+:END:
+- text :: бамбуковий кошик з рідким плетінням
+** Learner notes
+*** note-s-1808070-001-001
+:PROPERTIES:
+:END:
+- UK :: Решето.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1808070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 洗った野菜を目笊に上げた。
+- READING :: あらったやさいをめざるにあげた。
+- UK :: Я відкинув помиті овочі в бамбуковий кошик.
+- FOCUS :: 目笊
+
+* Sense s-1808070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7fc7c6762e527310ff2b3bb6329d20f11b34171890a8f06830942539a9ff9c67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1808070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grob geflochtener Korb
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1808070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1808070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: めざる

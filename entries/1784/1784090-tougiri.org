@@ -1,0 +1,97 @@
+#+TITLE: 当限
+#+JMDICT_ID: 1784090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうぎり
+#+ROMAJI: tougiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1784090-001
+:PROPERTIES:
+:TEXT: 当限
+:END:
+** Reading rd-1784090-001
+:PROPERTIES:
+:TEXT: とうぎり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1784090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a2bb37f239f3bb2940a238dbb949770c943fb23313da9a4089b2c1007d3bf136
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- current month delivery
+** Ukrainian glosses
+*** uk-s-1784090-001-001
+:PROPERTIES:
+:END:
+- text :: поставка поточного місяця
+** Learner notes
+*** note-s-1784090-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржове: ф'ючерс зі строком цього місяця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1784090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 当限の取引が終わった。
+- READING :: とうぎりのとりひきがおわった。
+- UK :: Торги контрактами поточного місяця завершилися.
+- FOCUS :: 当限
+
+* Sense s-1784090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 836de14899514a46882343d69b15e6958bff8898ec64090fff9669a405b2e6eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1784090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: laufende Monatslieferung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1784090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1784090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とうぎり

@@ -1,0 +1,105 @@
+#+TITLE: 支払い勘定
+#+JMDICT_ID: 1801000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しはらいかんじょう
+#+ROMAJI: shiharaikanjou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1801000-001
+:PROPERTIES:
+:TEXT: 支払い勘定
+:END:
+** Reading rd-1801000-001
+:PROPERTIES:
+:TEXT: しはらいかんじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1801000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7d429b4de76594e2fce43eb9190ee57742187bf25bec5a257fedd11ef0cc76c5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bill or account payable
+** Ukrainian glosses
+*** uk-s-1801000-001-001
+:PROPERTIES:
+:END:
+- text :: кредиторська заборгованість
+** Learner notes
+*** note-s-1801000-001-001
+:PROPERTIES:
+:END:
+- UK :: Рахунок до сплати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1801000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 月末に支払い勘定を整理した。
+- READING :: げつまつにしはらいかんじょうをせいりした。
+- UK :: Наприкінці місяця я впорядкував рахунки до сплати.
+- FOCUS :: 支払い勘定
+
+* Sense s-1801000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 90e05d6f77e9c28a2a4b5f2148762aa389d769655c88e85a157e3e98bcc9c62a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1801000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kreditoren
+*** en-s-1801000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbindlichkeiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1801000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1801000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しはらいかんじょう

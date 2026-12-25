@@ -1,0 +1,97 @@
+#+TITLE: 食糧管理制度
+#+JMDICT_ID: 1839850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょくりょうかんりせいど
+#+ROMAJI: shokuryoukanriseido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1839850-001
+:PROPERTIES:
+:TEXT: 食糧管理制度
+:END:
+** Reading rd-1839850-001
+:PROPERTIES:
+:TEXT: しょくりょうかんりせいど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1839850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fbc4d5af46e8768ee384c0580b69cb7fb354eddb08d503230787048eb12c8865
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- food control system
+** Ukrainian glosses
+*** uk-s-1839850-001-001
+:PROPERTIES:
+:END:
+- text :: система контролю за продовольством
+** Learner notes
+*** note-s-1839850-001-001
+:PROPERTIES:
+:END:
+- UK :: Державне регулювання торгівлі рисом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1839850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 食糧管理制度のもとで米の値段は国が決めていた。
+- READING :: しょくりょうかんりせいどのもとでこめのねだんはくにがきめていた。
+- UK :: За системи контролю за продовольством ціну на рис встановлювала держава.
+- FOCUS :: 食糧管理制度
+
+* Sense s-1839850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 28cc762c736054edcbfff906bf4a3344dd7466c4c876b5a21814e52a8deb991e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1839850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lebensmittelrationierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1839850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1839850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょくりょうかんりせいど

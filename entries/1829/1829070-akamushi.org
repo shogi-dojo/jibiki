@@ -1,0 +1,240 @@
+#+TITLE: 赤虫
+#+JMDICT_ID: 1829070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかむし
+#+ROMAJI: akamushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1829070-001
+:PROPERTIES:
+:TEXT: 赤虫
+:END:
+** Reading rd-1829070-001
+:PROPERTIES:
+:TEXT: あかむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1829070-002
+:PROPERTIES:
+:TEXT: アカムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1829070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f5b496439581504db681c0fa399ce07f930bbfad7310976c7543d3575e67c09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 揺蚊
+** English glosses
+- bloodworm (Halla okudai)
+** Ukrainian glosses
+*** uk-s-1829070-001-001
+:PROPERTIES:
+:END:
+- text :: мотиль
+** Learner notes
+*** note-s-1829070-001-001
+:PROPERTIES:
+:END:
+- UK :: Личинка комара; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1829070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 赤虫は金魚のえさになる。
+- READING :: あかむしはきんぎょのえさになる。
+- UK :: Мотиль іде на корм золотим рибкам.
+- FOCUS :: 赤虫
+
+* Sense s-1829070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a2e40ead221bac2f5e83b2a8ce3cd3189a62cc5b3ae0806b24bd932fc918c8c4
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 恙虫
+** English glosses
+- red mite (Trombicula akamushi)
+- chigger mite
+- harvest mite
+** Ukrainian glosses
+*** uk-s-1829070-002-001
+:PROPERTIES:
+:END:
+- text :: червоний кліщ
+** Learner notes
+*** note-s-1829070-002-001
+:PROPERTIES:
+:END:
+- UK :: Кліщ-червонотілка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1829070-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5759136e7bdf583fb2ee889f229ff208dda8c5fbabde64904eb2115283eab257
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1829070-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Larve einer Zuckmücke
+*** en-s-1829070-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Orthocladius akamusi
+** Ukrainian glosses
+
+* Sense s-1829070-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 86c33504937a8903db7c2aa549d51edcc4643716208e4b6a3f83ec91e6c728e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1829070-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rote Milbe
+** Ukrainian glosses
+
+* Sense s-1829070-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: ffd760710ab3803c07b57c78bd3962e827b06ef07a80dd8c96e8527e32bf278a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1829070-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Akamushi
+*** en-s-1829070-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halla okudai
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1829070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1829070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あかむし
+** Accent accent-rd-1829070-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1829070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: あかむし
+** Accent accent-rd-1829070-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1829070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: アカムシ
+** Accent accent-rd-1829070-002-002
+:PROPERTIES:
+:TARGET_ID: rd-1829070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: アカムシ

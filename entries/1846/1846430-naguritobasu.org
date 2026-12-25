@@ -1,0 +1,104 @@
+#+TITLE: 殴り飛ばす
+#+JMDICT_ID: 1846430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なぐりとばす
+#+ROMAJI: naguritobasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1846430-001
+:PROPERTIES:
+:TEXT: 殴り飛ばす
+:END:
+** Written form wf-1846430-002
+:PROPERTIES:
+:TEXT: 擲り飛ばす
+:END:
+** Reading rd-1846430-001
+:PROPERTIES:
+:TEXT: なぐりとばす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1846430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a458021fd06d9ed6ba372b378dc61813d37ff9c4228656300382011b18023e7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+** English glosses
+- to knock (a person) off his feet
+- to hit (something) hard
+- to send (someone) flying
+** Ukrainian glosses
+*** uk-s-1846430-001-001
+:PROPERTIES:
+:END:
+- text :: збити з ніг ударом
+** Learner notes
+*** note-s-1846430-001-001
+:PROPERTIES:
+:END:
+- UK :: Ударити так, що людина відлетить.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1846430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は酔っぱらいを殴り飛ばした。
+- READING :: かれはよっぱらいをなぐりとばした。
+- UK :: Він ударом збив п'яницю з ніг.
+- FOCUS :: 殴り飛ばした
+
+* Sense s-1846430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a286e2a94d5bc2cf8f682e72b8e4d197cd06fe1ccf94926a5f647c7e3c13042
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1846430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jmdn. umprügeln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1846430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1846430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: なぐりとばす

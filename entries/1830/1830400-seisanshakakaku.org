@@ -1,0 +1,105 @@
+#+TITLE: 生産者価格
+#+JMDICT_ID: 1830400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいさんしゃかかく
+#+ROMAJI: seisanshakakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1830400-001
+:PROPERTIES:
+:TEXT: 生産者価格
+:END:
+** Reading rd-1830400-001
+:PROPERTIES:
+:TEXT: せいさんしゃかかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1830400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 004598977d0be7e55d74d0e0d2e5e255ea992f9049a2283763bcd28ce1cea104
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- producer price
+** Ukrainian glosses
+*** uk-s-1830400-001-001
+:PROPERTIES:
+:END:
+- text :: ціна виробника
+** Learner notes
+*** note-s-1830400-001-001
+:PROPERTIES:
+:END:
+- UK :: Відпускна ціна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1830400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 米の生産者価格が下がった。
+- READING :: こめのせいさんしゃかかくがさがった。
+- UK :: Ціна виробника на рис знизилася.
+- FOCUS :: 生産者価格
+
+* Sense s-1830400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3db1fd7032a392e4afd7583c12c03b475f4c6f4a2acdec6d236fccbf540ece4a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1830400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Herstellerpreis
+*** en-s-1830400-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erzeugerpreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1830400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1830400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: せいさんしゃかかく

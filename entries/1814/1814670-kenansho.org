@@ -1,0 +1,130 @@
+#+TITLE: 検案書
+#+JMDICT_ID: 1814670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けんあんしょ
+#+ROMAJI: kenansho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1814670-001
+:PROPERTIES:
+:TEXT: 検案書
+:END:
+** Reading rd-1814670-001
+:PROPERTIES:
+:TEXT: けんあんしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1814670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a74155bc8a9523e12e640f369e8d8ec740843bde639b83afa7626aa881b3b9c0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- certificate of post-mortem
+** Ukrainian glosses
+*** uk-s-1814670-001-001
+:PROPERTIES:
+:END:
+- text :: акт огляду тіла
+** Learner notes
+*** note-s-1814670-001-001
+:PROPERTIES:
+:END:
+- UK :: Свідоцтво про смерть після огляду лікарем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1814670-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 医師が検案書を書いた。
+- READING :: いしがけんあんしょをかいた。
+- UK :: Лікар склав акт огляду тіла.
+- FOCUS :: 検案書
+
+* Sense s-1814670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c3df5c19539911b27ecdead3cde78dfc85356bea7fe0c66a84d7af0088d744ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1814670-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leichenschauschein
+*** en-s-1814670-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Totenschein
+*** en-s-1814670-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zertifikat über die ärztliche Bestätigung des Todes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1814670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1814670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けんあんしょ
+** Accent accent-rd-1814670-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1814670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: けんあんしょ

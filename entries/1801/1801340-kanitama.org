@@ -1,0 +1,105 @@
+#+TITLE: かに玉
+#+JMDICT_ID: 1801340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かにたま
+#+ROMAJI: kanitama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1801340-001
+:PROPERTIES:
+:TEXT: かに玉
+:END:
+** Written form wf-1801340-002
+:PROPERTIES:
+:TEXT: 蟹玉
+:END:
+** Written form wf-1801340-003
+:PROPERTIES:
+:TEXT: 蠏玉
+:END:
+** Reading rd-1801340-001
+:PROPERTIES:
+:TEXT: かにたま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1801340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c55db487bb5547d801b3fa78c2cc82530592f50cc73290ad02a1c6c154ec4bb0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Chinese dish with fried egg and crab
+** Ukrainian glosses
+*** uk-s-1801340-001-001
+:PROPERTIES:
+:END:
+- text :: омлет із крабом
+** Learner notes
+*** note-s-1801340-001-001
+:PROPERTIES:
+:END:
+- UK :: Китайська страва.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1801340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 中華料理店でかに玉を注文した。
+- READING :: ちゅうかりょうりてんでかにたまをちゅうもんした。
+- UK :: У китайському ресторані я замовив омлет із крабом.
+- FOCUS :: かに玉
+
+* Sense s-1801340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ff93070c8f9a980e160c0ee5dfae702714341efbd2f8c0e6f57b0827f3c3da9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1801340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kanitama (chin. Gericht mit gebratenen Eiern und Krabben)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1801340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1801340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かにたま

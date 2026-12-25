@@ -1,0 +1,105 @@
+#+TITLE: 庶流
+#+JMDICT_ID: 1829440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょりゅう
+#+ROMAJI: shoryuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1829440-001
+:PROPERTIES:
+:TEXT: 庶流
+:END:
+** Reading rd-1829440-001
+:PROPERTIES:
+:TEXT: しょりゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1829440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 23384592499cd5f9decc9e20fbd6ea6c06afbbbea48fad11c1f20003a3cbf35e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- illegitimate family lineage
+** Ukrainian glosses
+*** uk-s-1829440-001-001
+:PROPERTIES:
+:END:
+- text :: побічна гілка роду
+** Learner notes
+*** note-s-1829440-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінія від побічних дітей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1829440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は名門の庶流の出だ。
+- READING :: かれはめいもんのしょりゅうのでだ。
+- UK :: Він походить із побічної гілки знатного роду.
+- FOCUS :: 庶流
+
+* Sense s-1829440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc146eba5bf93f05713e690dbdcb1a84c4d2d9acfa5298fd0e0c7928cba47bf1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1829440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nebenlinie eines außerehelichen Kindes
+*** en-s-1829440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: illegitime Nebenlinie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1829440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1829440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しょりゅう

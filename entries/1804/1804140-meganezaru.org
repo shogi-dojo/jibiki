@@ -1,0 +1,177 @@
+#+TITLE: 眼鏡猿
+#+JMDICT_ID: 1804140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めがねざる
+#+ROMAJI: meganezaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1804140-001
+:PROPERTIES:
+:TEXT: 眼鏡猿
+:END:
+** Reading rd-1804140-001
+:PROPERTIES:
+:TEXT: めがねざる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1804140-002
+:PROPERTIES:
+:TEXT: メガネザル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1804140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7d2c50baa4a7d6236ef0604d9409f66ff2cadd9ad7596ef48f3345e3f5100a86
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- tarsier (Tarsius syrichta)
+- specter lemur
+- spectre lemur
+** Ukrainian glosses
+*** uk-s-1804140-001-001
+:PROPERTIES:
+:END:
+- text :: довгоп'ят
+** Learner notes
+*** note-s-1804140-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина Tarsius syrichta; звичайно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1804140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 眼鏡猿は大きな目を持っている。
+- READING :: めがねざるはおおきなめをもっている。
+- UK :: Довгоп'ят має величезні очі.
+- FOCUS :: 眼鏡猿
+
+* Sense s-1804140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cfa1af1157abea5488315e968aeb429ae1e0e5afd3d67d8e3bf24add5bb9e07d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brillenaffe
+*** en-s-1804140-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tapius spectrum
+** Ukrainian glosses
+
+* Sense s-1804140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 52a884c11655dabdf1c383b131157eb1f3507caf81114bd096cbdef5214ecf63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Koboldmakis
+*** en-s-1804140-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tarsiidae (Familie und Gattung der Primaten)
+** Ukrainian glosses
+
+* Sense s-1804140-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 03c675e8bc8ce7eddb14a5977365225b5e7b26cc9b2f2a5dff47517369c54fd5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804140-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pápaszemes maki
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1804140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1804140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: めがねざる
+** Accent accent-rd-1804140-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1804140-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: メガネザル

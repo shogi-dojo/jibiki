@@ -1,0 +1,132 @@
+#+TITLE: ドブ川
+#+JMDICT_ID: 1834020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どぶがわ
+#+ROMAJI: dobugawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1834020-001
+:PROPERTIES:
+:TEXT: ドブ川
+:END:
+** Written form wf-1834020-002
+:PROPERTIES:
+:TEXT: どぶ川
+:END:
+** Written form wf-1834020-003
+:PROPERTIES:
+:TEXT: 溝川
+:END:
+** Reading rd-1834020-001
+:PROPERTIES:
+:TEXT: どぶがわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1834020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45043b7a539922b3adf07566f12b74c595027e8960450b3596b0a6ec939dd34a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ditch with running water
+- drainage channel
+** Ukrainian glosses
+*** uk-s-1834020-001-001
+:PROPERTIES:
+:END:
+- text :: стічна канава
+** Learner notes
+*** note-s-1834020-001-001
+:PROPERTIES:
+:END:
+- UK :: Брудний рівчак із водою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1834020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、家の裏にドブ川が流れていた。
+- READING :: むかし、いえのうらにどぶがわがながれていた。
+- UK :: Колись за нашим будинком текла стічна канава.
+- FOCUS :: ドブ川
+
+* Sense s-1834020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7df7ffdd39d16f324cd42e2a6da8cf6e287d225ceff57ba3ef6a6b414a40cf86
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1834020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abwasserkanal
+*** en-s-1834020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abflusskanal
+** Ukrainian glosses
+
+* Sense s-1834020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ffbac1ab420963acdf24e3faca2a2816eac8def05446986895677a2df052ad78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1834020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schmutziger Fluss
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1834020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1834020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: どぶがわ

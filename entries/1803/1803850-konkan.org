@@ -1,0 +1,105 @@
+#+TITLE: 根冠
+#+JMDICT_ID: 1803850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こんかん
+#+ROMAJI: konkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1803850-001
+:PROPERTIES:
+:TEXT: 根冠
+:END:
+** Reading rd-1803850-001
+:PROPERTIES:
+:TEXT: こんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1803850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0690a1cc4ff5bec3d1b7915de3d2a8d9969423a1abcd94f386a8317d63c3d52c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- root cap
+** Ukrainian glosses
+*** uk-s-1803850-001-001
+:PROPERTIES:
+:END:
+- text :: кореневий чохлик
+** Learner notes
+*** note-s-1803850-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботаніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1803850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 根の先は根冠で守られている。
+- READING :: ねのさきはこんかんでまもられている。
+- UK :: Кінчик кореня захищає кореневий чохлик.
+- FOCUS :: 根冠
+
+* Sense s-1803850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 31f22311d85e080f48898870f6af8255839d66f1be2676ccb2a5c5342b1763e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kalyptra
+*** en-s-1803850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wurzelhaube (der Farn- u. Samenpflanzen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1803850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1803850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こんかん

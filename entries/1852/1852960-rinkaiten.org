@@ -1,0 +1,97 @@
+#+TITLE: 臨界点
+#+JMDICT_ID: 1852960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんかいてん
+#+ROMAJI: rinkaiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1852960-001
+:PROPERTIES:
+:TEXT: 臨界点
+:END:
+** Reading rd-1852960-001
+:PROPERTIES:
+:TEXT: りんかいてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1852960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 960a8c36da8a9849d6c1e9c78169ee9f3f74b8289d3990a9c8fb78b439d67141
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- critical point (temperature)
+** Ukrainian glosses
+*** uk-s-1852960-001-001
+:PROPERTIES:
+:END:
+- text :: критична точка
+** Learner notes
+*** note-s-1852960-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика: температура переходу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1852960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水は臨界点を超えると気体と液体の区別がなくなる。
+- READING :: みずはりんかいてんをこえるときたいとえきたいのくべつがなくなる。
+- UK :: Вище критичної точки різниця між парою й рідиною зникає.
+- FOCUS :: 臨界点
+
+* Sense s-1852960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebca81ebe2cde4dc008ca22dc9ca34a18af4b04e61005139a185229c9eecef13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1852960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kritischer Punkt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1852960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1852960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りんかいてん

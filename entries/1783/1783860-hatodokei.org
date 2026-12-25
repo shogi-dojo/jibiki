@@ -1,0 +1,105 @@
+#+TITLE: 鳩時計
+#+JMDICT_ID: 1783860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はとどけい
+#+ROMAJI: hatodokei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1783860-001
+:PROPERTIES:
+:TEXT: 鳩時計
+:END:
+** Written form wf-1783860-002
+:PROPERTIES:
+:TEXT: ハト時計
+:END:
+** Written form wf-1783860-003
+:PROPERTIES:
+:TEXT: はと時計
+:END:
+** Reading rd-1783860-001
+:PROPERTIES:
+:TEXT: はとどけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1783860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 26de0ff475fe222a2c86c21bf9dd5c87db4c081b1260252fd6331606b74c7b81
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cuckoo clock
+** Ukrainian glosses
+*** uk-s-1783860-001-001
+:PROPERTIES:
+:END:
+- text :: годинник із зозулею
+** Learner notes
+*** note-s-1783860-001-001
+:PROPERTIES:
+:END:
+- UK :: Настінний годинник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1783860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母の家の鳩時計が三時を知らせた。
+- READING :: そぼのいえのはとどけいがさんじをしらせた。
+- UK :: Годинник із зозулею в бабусі вибив третю.
+- FOCUS :: 鳩時計
+
+* Sense s-1783860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 709d9864fd492dd3ddf1d48fcec284edf1a621b87c2b8c96de06e3b74bd1c58e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1783860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kuckucksuhr
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1783860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1783860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はとどけい

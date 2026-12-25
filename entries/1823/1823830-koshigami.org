@@ -1,0 +1,149 @@
+#+TITLE: 漉し紙
+#+JMDICT_ID: 1823830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こしがみ
+#+ROMAJI: koshigami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1823830-001
+:PROPERTIES:
+:TEXT: 漉し紙
+:END:
+** Written form wf-1823830-002
+:PROPERTIES:
+:TEXT: こし紙
+:END:
+** Written form wf-1823830-003
+:PROPERTIES:
+:TEXT: 漉紙
+:END:
+** Reading rd-1823830-001
+:PROPERTIES:
+:TEXT: こしがみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1823830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b85586b0c6b25e31f26bd0afcf130a1d786b5dbc24746ead79ae84aec7d81a9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- filter paper
+** Ukrainian glosses
+*** uk-s-1823830-001-001
+:PROPERTIES:
+:END:
+- text :: фільтрувальний папір
+** Learner notes
+*** note-s-1823830-001-001
+:PROPERTIES:
+:END:
+- UK :: Папір для проціджування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1823830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漉し紙でコーヒーをこした。
+- READING :: こしがみでこーひーをこした。
+- UK :: Я процідив каву через фільтрувальний папір.
+- FOCUS :: 漉し紙
+
+* Sense s-1823830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b43ec1517ec60233030a94a58faa0a972d82ebfadd10cbd886d419ca166b37c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1823830-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: filtreerpapier
+*** en-s-1823830-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: filterpapier
+** Ukrainian glosses
+
+* Sense s-1823830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3249a68ded8229ecf63b6b941d7fa392c43f4539673929d7df49029670a4bc1a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1823830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Filterpapier
+** Ukrainian glosses
+
+* Sense s-1823830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 55f5204b15cee4d631a4cee49acc5db4a3296cca1cc4ae348a0ab6c18d006161
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1823830-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szűrőpapír
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1823830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1823830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: こしがみ

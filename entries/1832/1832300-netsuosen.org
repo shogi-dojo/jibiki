@@ -1,0 +1,121 @@
+#+TITLE: 熱汚染
+#+JMDICT_ID: 1832300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねつおせん
+#+ROMAJI: netsuosen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1832300-001
+:PROPERTIES:
+:TEXT: 熱汚染
+:END:
+** Reading rd-1832300-001
+:PROPERTIES:
+:TEXT: ねつおせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1832300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f5b7d5853da78d16e9dad829796c5b22b4c274708cde684d490a89984584d633
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- thermal pollution
+** Ukrainian glosses
+*** uk-s-1832300-001-001
+:PROPERTIES:
+:END:
+- text :: теплове забруднення
+** Learner notes
+*** note-s-1832300-001-001
+:PROPERTIES:
+:END:
+- UK :: Нагрівання довкілля скидами тепла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1832300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 発電所の温排水が熱汚染を起こしている。
+- READING :: はつでんしょのおんはいすいがねつおせんをおこしている。
+- UK :: Теплі стоки електростанції спричиняють теплове забруднення.
+- FOCUS :: 熱汚染
+
+* Sense s-1832300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 50e43b8d661edb96419c5750e982dbbbf1dd58414f635e669e060f120027d646
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1832300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wärmebelastung
+*** en-s-1832300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: thermische Belastung
+*** en-s-1832300-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: thermische Verschmutzung
+*** en-s-1832300-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umweltschädigung durch Wärme
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1832300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1832300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ねつおせん

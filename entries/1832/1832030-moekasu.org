@@ -1,0 +1,185 @@
+#+TITLE: 燃えカス
+#+JMDICT_ID: 1832030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もえかす
+#+ROMAJI: moekasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1832030-001
+:PROPERTIES:
+:TEXT: 燃えカス
+:END:
+** Written form wf-1832030-002
+:PROPERTIES:
+:TEXT: 燃えかす
+:END:
+** Written form wf-1832030-003
+:PROPERTIES:
+:TEXT: 燃え滓
+:END:
+*** Information
+- rK
+** Reading rd-1832030-001
+:PROPERTIES:
+:TEXT: もえかす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1832030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 89432b7cada18fb2d774414f7cea4adbff1f19ed7fc170c7decfc7f5ba5294f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cinders
+- ashes
+** Ukrainian glosses
+*** uk-s-1832030-001-001
+:PROPERTIES:
+:END:
+- text :: недогарки; попіл
+** Learner notes
+*** note-s-1832030-001-001
+:PROPERTIES:
+:END:
+- UK :: Те, що лишилося після горіння.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1832030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: たき火の燃えカスを片付けた。
+- READING :: たきびのもえかすをかたづけた。
+- UK :: Я прибрав недогарки після вогнища.
+- FOCUS :: 燃えカス
+
+* Sense s-1832030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d6814e7fe6d49da827f2af1978a8de653d43d0b563583efe486b4b32eae54047
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1832030-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sintels
+*** en-s-1832030-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: as
+** Ukrainian glosses
+
+* Sense s-1832030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ebc9bacb4be8e9ce0703b43c97455c58d683e3055722710866fd9edbc7da0487
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1832030-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Asche
+*** en-s-1832030-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schlacke
+*** en-s-1832030-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbrennungsrückstand
+** Ukrainian glosses
+
+* Sense s-1832030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 08a604609336c6131188774bcc940857b3c405142c5122130ff24602010977f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1832030-004-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: utbrända kol
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1832030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1832030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もえかす
+** Accent accent-rd-1832030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1832030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: もえかす

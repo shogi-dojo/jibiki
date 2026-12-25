@@ -1,0 +1,97 @@
+#+TITLE: 暫定予算
+#+JMDICT_ID: 1815030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざんていよさん
+#+ROMAJI: zanteiyosan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1815030-001
+:PROPERTIES:
+:TEXT: 暫定予算
+:END:
+** Reading rd-1815030-001
+:PROPERTIES:
+:TEXT: ざんていよさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1815030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a4d1bdd008cfc6df06c2f433ce64872b5174504b610b2087f88878d2edfdf8be
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- provisional budget
+** Ukrainian glosses
+*** uk-s-1815030-001-001
+:PROPERTIES:
+:END:
+- text :: тимчасовий бюджет
+** Learner notes
+*** note-s-1815030-001-001
+:PROPERTIES:
+:END:
+- UK :: Бюджет до ухвалення основного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1815030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国会は暫定予算を可決した。
+- READING :: こっかいはざんていよさんをかけつした。
+- UK :: Парламент ухвалив тимчасовий бюджет.
+- FOCUS :: 暫定予算
+
+* Sense s-1815030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 39e24f6a1dec6d94ff50b5515326c015f9659fc2bf9632218c74ceff4a0740dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1815030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorläufiges Budget
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1815030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1815030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ざんていよさん

@@ -1,0 +1,105 @@
+#+TITLE: 岩雲雀
+#+JMDICT_ID: 1839110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いわひばり
+#+ROMAJI: iwahibari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1839110-001
+:PROPERTIES:
+:TEXT: 岩雲雀
+:END:
+** Reading rd-1839110-001
+:PROPERTIES:
+:TEXT: いわひばり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1839110-002
+:PROPERTIES:
+:TEXT: イワヒバリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1839110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1585c6834d42f0ac6ade7997de245f9932c7ee5e1afa6c73a60d0f635302c439
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- alpine accentor (Prunella collaris)
+** Ukrainian glosses
+*** uk-s-1839110-001-001
+:PROPERTIES:
+:END:
+- text :: тинівка альпійська
+** Learner notes
+*** note-s-1839110-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах Prunella collaris; звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1839110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山の頂上で岩雲雀を見た。
+- READING :: やまのちょうじょうでいわひばりをみた。
+- UK :: На вершині гори я бачив альпійську тинівку.
+- FOCUS :: 岩雲雀
+
+* Pronunciation
+** Accent accent-rd-1839110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1839110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: いわひばり
+** Accent accent-rd-1839110-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1839110-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: イワヒバリ

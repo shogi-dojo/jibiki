@@ -1,0 +1,105 @@
+#+TITLE: 銀本位制
+#+JMDICT_ID: 1804180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎんほんいせい
+#+ROMAJI: ginhonisei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1804180-001
+:PROPERTIES:
+:TEXT: 銀本位制
+:END:
+** Reading rd-1804180-001
+:PROPERTIES:
+:TEXT: ぎんほんいせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1804180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: acf08feae9aef45ea1157e564d857efcefeb82d3d05d2c26cec264c573b8801f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- silver standard system
+** Ukrainian glosses
+*** uk-s-1804180-001-001
+:PROPERTIES:
+:END:
+- text :: срібний стандарт
+** Learner notes
+*** note-s-1804180-001-001
+:PROPERTIES:
+:END:
+- UK :: Грошова система на основі срібла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1804180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の中国は銀本位制だった。
+- READING :: むかしのちゅうごくはぎんほんいせいだった。
+- UK :: Колись Китай мав срібний стандарт.
+- FOCUS :: 銀本位制
+
+* Sense s-1804180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b06351e165853512d531669110771f15eef18acf41c8b5d39d481ad9b2084062
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1804180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Silberwährung
+*** en-s-1804180-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Silberstandard
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1804180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1804180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ぎんほんいせい

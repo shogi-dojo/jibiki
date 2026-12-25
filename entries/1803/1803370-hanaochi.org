@@ -1,0 +1,114 @@
+#+TITLE: 花落ち
+#+JMDICT_ID: 1803370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなおち
+#+ROMAJI: hanaochi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1803370-001
+:PROPERTIES:
+:TEXT: 花落ち
+:END:
+** Reading rd-1803370-001
+:PROPERTIES:
+:TEXT: はなおち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1803370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a2cc57bf2c6637c3563abfade2b5452094904a67e9e6ca7509fdb5854d56abd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- the part of the fruit from which the flower has dropped
+** Ukrainian glosses
+*** uk-s-1803370-001-001
+:PROPERTIES:
+:END:
+- text :: місце, де відпала квітка
+** Learner notes
+*** note-s-1803370-001-001
+:PROPERTIES:
+:END:
+- UK :: Верхівка плоду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1803370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トマトの花落ちの部分が黒くなった。
+- READING :: とまとのはなおちのぶぶんがくろくなった。
+- UK :: Верхівка помідора, де була квітка, почорніла.
+- FOCUS :: 花落ち
+
+* Sense s-1803370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 909caa589040c8dfe3943b4056498eb42ed3e87fe60e163e6f9220eea5346a4e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1803370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurz nach dem Abfallen der Blüten geerntete Gurken, Auberginen o.Ä
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1803370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1803370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなおち
+** Accent accent-rd-1803370-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1803370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: はなおち

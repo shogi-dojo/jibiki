@@ -1,0 +1,192 @@
+#+TITLE: 耳かき
+#+JMDICT_ID: 1817040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みみかき
+#+ROMAJI: mimikaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1817040-001
+:PROPERTIES:
+:TEXT: 耳かき
+:END:
+** Written form wf-1817040-002
+:PROPERTIES:
+:TEXT: 耳掻き
+:END:
+** Written form wf-1817040-003
+:PROPERTIES:
+:TEXT: 耳搔き
+:END:
+*** Information
+- sK
+** Reading rd-1817040-001
+:PROPERTIES:
+:TEXT: みみかき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1817040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2dbd843253df4f2585a84a075cedea6269242ce06e69243dd0b1e950c1e82b10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- earpick
+** Ukrainian glosses
+*** uk-s-1817040-001-001
+:PROPERTIES:
+:END:
+- text :: паличка для чищення вух
+** Learner notes
+*** note-s-1817040-001-001
+:PROPERTIES:
+:END:
+- UK :: Японська вушна ложечка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1817040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 竹の耳かきを買った。
+- READING :: たけのみみかきをかった。
+- UK :: Я купив бамбукову паличку для чищення вух.
+- FOCUS :: 耳かき
+
+* Sense s-1817040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dbf6522c1bb12888f06c4896035bf4926a66cd60a73fc4007c6bc9cdfefac156
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- ear cleaning (with an earpick)
+** Ukrainian glosses
+*** uk-s-1817040-002-001
+:PROPERTIES:
+:END:
+- text :: чищення вух
+** Learner notes
+*** note-s-1817040-002-001
+:PROPERTIES:
+:END:
+- UK :: Чистити вуха паличкою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1817040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 16a65baff009781f191ddecae6ff842f62d705aa2039e0ba508015604aaab373
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1817040-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oorstokje
+** Ukrainian glosses
+
+* Sense s-1817040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2b90f222087fa92787638ac1d63781deb8130a8f4835421afc4bff7ad45f2454
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1817040-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ohrlöffel
+*** en-s-1817040-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ohrstäbchen
+** Ukrainian glosses
+
+* Sense s-1817040-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: a889370c5cdcd55e88e9c8d5d818e03ecb6a32d4c87bd6b1cb84bd6b08ca9dc7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1817040-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: palito para limpiar las orejas
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1817040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1817040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みみかき
+** Accent accent-rd-1817040-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1817040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みみかき

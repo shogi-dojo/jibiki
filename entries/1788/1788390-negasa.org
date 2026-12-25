@@ -1,0 +1,84 @@
+#+TITLE: 値がさ
+#+JMDICT_ID: 1788390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねがさ
+#+ROMAJI: negasa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1788390-001
+:PROPERTIES:
+:TEXT: 値がさ
+:END:
+** Written form wf-1788390-002
+:PROPERTIES:
+:TEXT: 値嵩
+:END:
+** Reading rd-1788390-001
+:PROPERTIES:
+:TEXT: ねがさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1788390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7de05e39318012e392432778ab96eea7870cd9c0dddcfc25973146245c94c5f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- high price
+** Ukrainian glosses
+*** uk-s-1788390-001-001
+:PROPERTIES:
+:END:
+- text :: висока ціна
+** Learner notes
+*** note-s-1788390-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржове: дорогі акції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1788390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この株は値がさで、個人には買いにくい。
+- READING :: このかぶはねがさで、こじんにはかいにくい。
+- UK :: Ці акції дорогі, приватним інвесторам їх важко купити.
+- FOCUS :: 値がさ
+
+* Pronunciation
+** Accent accent-rd-1788390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1788390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ねがさ

@@ -1,0 +1,180 @@
+#+TITLE: 訥々
+#+JMDICT_ID: 1792260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とつとつ
+#+ROMAJI: totsutotsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1792260-001
+:PROPERTIES:
+:TEXT: 訥々
+:END:
+** Written form wf-1792260-002
+:PROPERTIES:
+:TEXT: 訥訥
+:END:
+** Written form wf-1792260-003
+:PROPERTIES:
+:TEXT: 吶々
+:END:
+** Written form wf-1792260-004
+:PROPERTIES:
+:TEXT: 吶吶
+:END:
+** Reading rd-1792260-001
+:PROPERTIES:
+:TEXT: とつとつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1792260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 04d2c7c4ff05a9b7abd3a6b57dd8282712095f51c83ad6d436be5709461015ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-t
+- adv-to
+** English glosses
+- halting (speech)
+- faltering
+- stammering
+** Ukrainian glosses
+*** uk-s-1792260-001-001
+:PROPERTIES:
+:END:
+- text :: затинаючись; невправно
+** Learner notes
+*** note-s-1792260-001-001
+:PROPERTIES:
+:END:
+- UK :: Про повільну, уривчасту мову.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1792260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は昔の話を訥々と語った。
+- READING :: そふはむかしのはなしをとつとつとかたった。
+- UK :: Дідусь затинаючись розповідав про давні часи.
+- FOCUS :: 訥々
+
+* Sense s-1792260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ff26b2e9d4c6c2967e2fe55d0af81c130083ef2a85baa1eb62914d9c06d10ec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1792260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stammelnd
+*** en-s-1792260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stockend
+*** en-s-1792260-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stotternd
+** Ukrainian glosses
+
+* Sense s-1792260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2ba778fc4bbc0ae647de6a7be6c153498179605581aa1565e7b2a32bff10e6b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1792260-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tétovázó
+** Ukrainian glosses
+
+* Sense s-1792260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7f360d57f0f35dbee69d17d7d4f2b0a78fdcc5dea21868035b4d9468b3281af5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1792260-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tartamudear
+*** en-s-1792260-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: balbucear
+*** en-s-1792260-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hablar de modo entrecortado
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1792260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1792260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: とつとつ

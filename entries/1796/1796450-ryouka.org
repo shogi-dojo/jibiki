@@ -1,0 +1,105 @@
+#+TITLE: 寮歌
+#+JMDICT_ID: 1796450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうか
+#+ROMAJI: ryouka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1796450-001
+:PROPERTIES:
+:TEXT: 寮歌
+:END:
+** Reading rd-1796450-001
+:PROPERTIES:
+:TEXT: りょうか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1796450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a9b7d715ad4cb78876d2855ac9173c26fc494433cd9bf295324219578e6df03a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dormitory song
+** Ukrainian glosses
+*** uk-s-1796450-001-001
+:PROPERTIES:
+:END:
+- text :: гуртожитська пісня
+** Learner notes
+*** note-s-1796450-001-001
+:PROPERTIES:
+:END:
+- UK :: Пісня студентського гуртожитку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1796450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 同窓会で昔の寮歌を歌った。
+- READING :: どうそうかいでむかしのりょうかをうたった。
+- UK :: На зустрічі випускників ми співали стару гуртожитську пісню.
+- FOCUS :: 寮歌
+
+* Sense s-1796450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 586f626edc2f3eb79b1fc921f980e9f1b5f923abf247a84989dae6762c87dae6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1796450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Internatshymne
+*** en-s-1796450-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wohnheimhymne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1796450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1796450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょうか

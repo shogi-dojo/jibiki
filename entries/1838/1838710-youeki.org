@@ -1,0 +1,114 @@
+#+TITLE: 葉腋
+#+JMDICT_ID: 1838710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようえき
+#+ROMAJI: youeki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1838710-001
+:PROPERTIES:
+:TEXT: 葉腋
+:END:
+** Reading rd-1838710-001
+:PROPERTIES:
+:TEXT: ようえき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1838710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d383e8b2671415fdc16f7a63626ff31d15c4cf84eeb3ef76f0b1d3929fee1eca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- leaf axil
+** Ukrainian glosses
+*** uk-s-1838710-001-001
+:PROPERTIES:
+:END:
+- text :: пазуха листка
+** Learner notes
+*** note-s-1838710-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботаніка: кут між листком і стеблом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1838710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この花は葉腋に咲く。
+- READING :: このはなはようえきにさく。
+- UK :: Ця квітка розпускається в пазусі листка.
+- FOCUS :: 葉腋
+
+* Sense s-1838710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a366bcbe89f8ab29b4a74a5efb7ea7b9fa3d246ce8ebe0e8b5628b01eb7e80a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1838710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blattachsel (Winkel zwischen Ast und Stamm)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1838710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1838710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ようえき
+** Accent accent-rd-1838710-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1838710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ようえき

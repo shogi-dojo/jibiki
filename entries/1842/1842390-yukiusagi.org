@@ -1,0 +1,177 @@
+#+TITLE: 雪兎
+#+JMDICT_ID: 1842390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆきうさぎ
+#+ROMAJI: yukiusagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1842390-001
+:PROPERTIES:
+:TEXT: 雪兎
+:END:
+** Written form wf-1842390-002
+:PROPERTIES:
+:TEXT: 雪うさぎ
+:END:
+** Written form wf-1842390-003
+:PROPERTIES:
+:TEXT: 雪ウサギ
+:END:
+*** Information
+- sK
+** Reading rd-1842390-001
+:PROPERTIES:
+:TEXT: ゆきうさぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1842390-002
+:PROPERTIES:
+:TEXT: ユキウサギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1842390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 06c74e03228e1ab5202b43d75d1c4b8f211f2d94509d2688a7f761f7bdd473c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- mountain hare (Lepus timidus)
+- blue hare
+- white hare
+- alpine hare
+** Ukrainian glosses
+*** uk-s-1842390-001-001
+:PROPERTIES:
+:END:
+- text :: заєць-біляк
+** Learner notes
+*** note-s-1842390-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайно каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1842390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北海道で雪兎の足跡を見つけた。
+- READING :: ほっかいどうでゆきうさぎのあしあとをみつけた。
+- UK :: На Хоккайдо я знайшов сліди зайця-біляка.
+- FOCUS :: 雪兎
+
+* Sense s-1842390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a364dd4badfc6b77830e6e4c4d5b5fb8b28cb4ca112f4dd4ceb9fd1567a53bc6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rabbit made of snow with leaves for ears and red berries for eyes
+** Ukrainian glosses
+*** uk-s-1842390-002-001
+:PROPERTIES:
+:END:
+- text :: сніговий зайчик
+** Learner notes
+*** note-s-1842390-002-001
+:PROPERTIES:
+:END:
+- UK :: Фігурка зі снігу з листочками-вухами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-1842390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 26f970adc1e154076a76914f54665230f601e4e9f1e4cc8c01915c5149d888c6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1842390-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneehase (Hase aus Schnee)
+** Ukrainian glosses
+
+* Sense s-1842390-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e3865a2595f50622a398ff74d82d61497d63a4f7e1a22ffa94400e6eccb570ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1842390-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneehase (Hase mit weißem Winterpelz)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1842390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1842390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ゆきうさぎ
+** Accent accent-rd-1842390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1842390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: ユキウサギ

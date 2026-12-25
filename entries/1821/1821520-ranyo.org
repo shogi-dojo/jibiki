@@ -1,0 +1,105 @@
+#+TITLE: 鸞輿
+#+JMDICT_ID: 1821520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: らんよ
+#+ROMAJI: ranyo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1821520-001
+:PROPERTIES:
+:TEXT: 鸞輿
+:END:
+** Reading rd-1821520-001
+:PROPERTIES:
+:TEXT: らんよ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1821520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8c5a3dc562a68c10f1f6f03283dddbcbd545803ad0cfaa29b218ef8760a6cd87
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- imperial conveyance
+** Ukrainian glosses
+*** uk-s-1821520-001-001
+:PROPERTIES:
+:END:
+- text :: імператорський паланкін
+** Learner notes
+*** note-s-1821520-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1821520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鸞輿が都の大通りを進んだ。
+- READING :: らんよがみやこのおおどおりをすすんだ。
+- UK :: Імператорський паланкін рушив головною вулицею столиці.
+- FOCUS :: 鸞輿
+
+* Sense s-1821520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 67825cd5af9b0d73cd9a8994414057821aaced8a625fe01160a2025bdc1ff702
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1821520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserliche Sänfte
+*** en-s-1821520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kaiserlicher Palankin
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1821520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1821520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: らんよ

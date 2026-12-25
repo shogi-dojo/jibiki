@@ -1,0 +1,105 @@
+#+TITLE: 耳疾
+#+JMDICT_ID: 1817010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じしつ
+#+ROMAJI: jishitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1817010-001
+:PROPERTIES:
+:TEXT: 耳疾
+:END:
+** Reading rd-1817010-001
+:PROPERTIES:
+:TEXT: じしつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1817010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b39682b035bbd1ac7187a163a65484b8611e0ee9bb54be71cfcc0ba036adaeea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- infections or diseases of the ear
+** Ukrainian glosses
+*** uk-s-1817010-001-001
+:PROPERTIES:
+:END:
+- text :: хвороба вуха
+** Learner notes
+*** note-s-1817010-001-001
+:PROPERTIES:
+:END:
+- UK :: Захворювання органів слуху.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1817010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は若い頃から耳疾に悩んでいた。
+- READING :: そふはわかいころからじしつになやんでいた。
+- UK :: Дідусь із молодості потерпав від хвороби вух.
+- FOCUS :: 耳疾
+
+* Sense s-1817010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dd6fd336ffd3320366c93b69740af7ccab92824369d2886fb51680de6f706d76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1817010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ohrkrankheit
+*** en-s-1817010-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erkrankung des Ohres
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1817010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1817010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: じしつ

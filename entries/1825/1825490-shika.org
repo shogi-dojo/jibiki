@@ -1,0 +1,115 @@
+#+TITLE: 糸価
+#+JMDICT_ID: 1825490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しか
+#+ROMAJI: shika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1825490-001
+:PROPERTIES:
+:TEXT: 糸価
+:END:
+** Reading rd-1825490-001
+:PROPERTIES:
+:TEXT: しか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1825490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3ad60b4e8c0de19ef8338576355aa540b2463162cf6062021265d06ba3216bdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- price of silk thread
+** Ukrainian glosses
+*** uk-s-1825490-001-001
+:PROPERTIES:
+:END:
+- text :: ціна шовкової нитки
+** Learner notes
+*** note-s-1825490-001-001
+:PROPERTIES:
+:END:
+- UK :: Економіка шовківництва.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1825490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦前は糸価が農家の暮らしを左右した。
+- READING :: せんぜんはしかがのうかのくらしをさゆうした。
+- UK :: До війни ціна шовкової нитки визначала життя селян.
+- FOCUS :: 糸価
+
+* Sense s-1825490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: abba3a96024256288783df63e7fbd0bf53b188d0fc4152268ad2f037f60ac4a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1825490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Preis für Rohseide
+** Ukrainian glosses
+
+* Sense s-1825490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8a38c88dd70133967cdcd960840fc816900d7b5d023d06c1232067d9237282bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1825490-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: precio del hilo de seda
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1825490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1825490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: しか

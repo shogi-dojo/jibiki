@@ -1,0 +1,121 @@
+#+TITLE: 緑十字
+#+JMDICT_ID: 1820080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょくじゅうじ
+#+ROMAJI: ryokujuuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1820080-001
+:PROPERTIES:
+:TEXT: 緑十字
+:END:
+** Reading rd-1820080-001
+:PROPERTIES:
+:TEXT: りょくじゅうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-1820080-002
+:PROPERTIES:
+:TEXT: みどりじゅうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1820080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 033e7097aea354fa0ad54fa0a3b031672d306ef68efef2b03b70857fadd9400d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- green cross (safety symbol)
+** Ukrainian glosses
+*** uk-s-1820080-001-001
+:PROPERTIES:
+:END:
+- text :: зелений хрест
+** Learner notes
+*** note-s-1820080-001-001
+:PROPERTIES:
+:END:
+- UK :: Символ безпеки праці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1820080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工事現場に緑十字の旗が立っている。
+- READING :: こうじげんばにりょくじゅうじのはたがたっている。
+- UK :: На будмайданчику майорить прапор із зеленим хрестом.
+- FOCUS :: 緑十字
+
+* Sense s-1820080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 36172bc14fa3003861ab70e5c121ffbe26cbb797566a2431fdec83cb9ef3043c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grünes Kreuz (in Japan u. a. ein Symbol für Arbeitssicherheit und die nationale Aufforstungsbewegung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1820080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1820080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: りょくじゅうじ
+** Accent accent-rd-1820080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-1820080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: みどりじゅうじ

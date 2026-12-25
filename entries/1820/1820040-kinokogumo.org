@@ -1,0 +1,115 @@
+#+TITLE: キノコ雲
+#+JMDICT_ID: 1820040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きのこぐも
+#+ROMAJI: kinokogumo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1820040-001
+:PROPERTIES:
+:TEXT: キノコ雲
+:END:
+** Written form wf-1820040-002
+:PROPERTIES:
+:TEXT: きのこ雲
+:END:
+** Written form wf-1820040-003
+:PROPERTIES:
+:TEXT: 茸雲
+:END:
+*** Information
+- rK
+** Reading rd-1820040-001
+:PROPERTIES:
+:TEXT: きのこぐも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1820040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37fcc42b332dea2e30c729b2554ec2b8e61c303c33700177e62df23653d47d17
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mushroom cloud (e.g. from a nuclear explosion)
+** Ukrainian glosses
+*** uk-s-1820040-001-001
+:PROPERTIES:
+:END:
+- text :: грибоподібна хмара
+** Learner notes
+*** note-s-1820040-001-001
+:PROPERTIES:
+:END:
+- UK :: Хмара від вибуху чи виверження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1820040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 噴火で大きなキノコ雲が上がった。
+- READING :: ふんかでおおきなきのこぐもがあがった。
+- UK :: Від виверження здійнялася велика грибоподібна хмара.
+- FOCUS :: キノコ雲
+
+* Sense s-1820040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b8a9532a13df750676704a18b7bf2efb9bf561355e428008a419b8ad6b9c3d68
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1820040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Atompilz
+*** en-s-1820040-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pilzwolke
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1820040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1820040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: きのこぐも

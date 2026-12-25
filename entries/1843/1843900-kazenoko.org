@@ -1,0 +1,121 @@
+#+TITLE: 風の子
+#+JMDICT_ID: 1843900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かぜのこ
+#+ROMAJI: kazenoko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-24
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1843900-001
+:PROPERTIES:
+:TEXT: 風の子
+:END:
+** Written form wf-1843900-002
+:PROPERTIES:
+:TEXT: かぜの子
+:END:
+*** Information
+- sK
+** Written form wf-1843900-003
+:PROPERTIES:
+:TEXT: 風のこ
+:END:
+*** Information
+- sK
+** Reading rd-1843900-001
+:PROPERTIES:
+:TEXT: かぜのこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1843900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a90a22220872ea32f2905fe30884465305c9ee5971f5ffe8b3138b52598d8b41
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- id
+** English glosses
+- (lively, tireless) children
+- kids
+** Ukrainian glosses
+*** uk-s-1843900-001-001
+:PROPERTIES:
+:END:
+- text :: діти (невтомні й бадьорі)
+** Learner notes
+*** note-s-1843900-001-001
+:PROPERTIES:
+:END:
+- UK :: Із приказки: діти — діти вітру, холоду не бояться.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1843900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもは風の子、寒くても外で遊ぶ。
+- READING :: こどもはかぜのこ、さむくてもそとであそぶ。
+- UK :: Діти холоду не бояться, гуляють надворі й у мороз.
+- FOCUS :: 風の子
+
+* Sense s-1843900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a309fe0692c6782f367c9219365bdfba786b04119c9becd6573e932db9f50a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1843900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gesundes Kind
+*** en-s-1843900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  ein Kind, das selbst bei Wind und Wetter draußen spielt (in der Wendung kodomo wa kaze no ko)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1843900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1843900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-24
+:END:
+- reading :: かぜのこ
