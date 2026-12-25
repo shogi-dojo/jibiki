@@ -70,8 +70,13 @@ class OrgLintTest < Minitest::Test
     skip 'emacs is not installed' unless system('command -v emacs >/dev/null 2>&1')
 
     with_mutants do |paths|
+      # An older Org has fewer checkers than the one OrgLint follows, so
+      # compare only the checkers this Emacs knows.
       elisp = <<~ELISP
         (progn (require 'org) (require 'org-lint)
+          (princ (format "checkers\\t%s\\n"
+                         (mapconcat (lambda (c) (symbol-name (org-lint-checker-name c)))
+                                    org-lint--checkers " ")))
           (dolist (path command-line-args-left)
             (with-current-buffer (find-file-noselect path)
               (dolist (r (org-lint))
@@ -81,12 +86,14 @@ class OrgLintTest < Minitest::Test
       ELISP
       stdout, stderr, status = Open3.capture3('emacs', '--batch', '--eval', elisp, *paths)
       assert status.success?, stderr
-      emacs = stdout.lines.map do |line|
+      header, *rows = stdout.lines
+      known = header.chomp.delete_prefix("checkers\t").split
+      emacs = rows.map do |line|
         name, n, checker = line.chomp.split("\t")
         [name, n.to_i, checker]
       end.sort
 
-      assert_equal emacs, native(paths)
+      assert_equal emacs, native(paths).select { |row| known.include?(row.last) }
     end
   end
 
