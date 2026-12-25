@@ -1,0 +1,122 @@
+#+TITLE: 寒の入り
+#+JMDICT_ID: 1867840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんのいり
+#+ROMAJI: kannoiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1867840-001
+:PROPERTIES:
+:TEXT: 寒の入り
+:END:
+** Reading rd-1867840-001
+:PROPERTIES:
+:TEXT: かんのいり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1867840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 260846a239160975e7d4986c3bf6c03ea4fb332db247a94f28a3e8f62063673f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- beginning of midwinter
+** Ukrainian glosses
+*** uk-s-1867840-001-001
+:PROPERTIES:
+:END:
+- text :: початок найхолоднішої пори
+** Learner notes
+*** note-s-1867840-001-001
+:PROPERTIES:
+:END:
+- UK :: Близько 5 січня, сезон сьоокан.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1867840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒の入りを過ぎると、寒さが厳しくなる。
+- READING :: かんのいりをすぎると、さむさがきびしくなる。
+- UK :: Після початку найхолоднішої пори морози дужчають.
+- FOCUS :: 寒の入り
+
+* Sense s-1867840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e6462873bd0177a86749eeace802e80f08e2c6d4ab37a153cb3c4737f1857f7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1867840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kälteeinbruch
+*** en-s-1867840-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beginn der Kälteperiode (um den 5., 6. Januar)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1867840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1867840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんのいり
+** Accent accent-rd-1867840-001-002
+:PROPERTIES:
+:TARGET_ID: rd-1867840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんのいり

@@ -1,0 +1,116 @@
+#+TITLE: 交絡
+#+JMDICT_ID: 1875840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうらく
+#+ROMAJI: kouraku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1875840-001
+:PROPERTIES:
+:TEXT: 交絡
+:END:
+** Reading rd-1875840-001
+:PROPERTIES:
+:TEXT: こうらく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1875840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1d7474d005cf22646ad64a8188f35d9ec1884ec93bceb5ba4a7c02ca65604c2d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- interrelationship
+- statistics confounding
+** Ukrainian glosses
+*** uk-s-1875840-001-001
+:PROPERTIES:
+:END:
+- text :: взаємозв'язок; змішування факторів (статистика)
+** Learner notes
+*** note-s-1875840-001-001
+:PROPERTIES:
+:END:
+- UK :: Конфаундинг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1875840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この調査では年齢との交絡に注意が必要だ。
+- READING :: このちょうさではねんれいとのこうらくにちゅういがひつようだ。
+- UK :: У цьому дослідженні треба зважати на змішування з віковим фактором.
+- FOCUS :: 交絡
+
+* Sense s-1875840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e812a2e14c91e2af9bdf7fb6cd51974edb9212efe738a1974fb61190301308b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1875840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konfundierung
+** Ukrainian glosses
+
+* Sense s-1875840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6fcd7aaa7b9a3a86d831540f4dbe1f521840bc3efa0a614512c660ccd55e7db3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1875840-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kölcsönös kapcsolat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1875840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1875840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こうらく

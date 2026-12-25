@@ -1,0 +1,106 @@
+#+TITLE: 国民皆保険
+#+JMDICT_ID: 1876300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こくみんかいほけん
+#+ROMAJI: kokuminkaihoken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1876300-001
+:PROPERTIES:
+:TEXT: 国民皆保険
+:END:
+** Reading rd-1876300-001
+:PROPERTIES:
+:TEXT: こくみんかいほけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1876300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a0cb39d5d4ddbc798d07ef8723f28dcc3d34b85448df4488438565296d827920
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- universal health insurance
+- universal healthcare
+** Ukrainian glosses
+*** uk-s-1876300-001-001
+:PROPERTIES:
+:END:
+- text :: загальне медичне страхування
+** Learner notes
+*** note-s-1876300-001-001
+:PROPERTIES:
+:END:
+- UK :: Охоплення всього населення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1876300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本は国民皆保険の国だ。
+- READING :: にほんはこくみんかいほけんのくにだ。
+- UK :: У Японії діє загальне медичне страхування.
+- FOCUS :: 国民皆保険
+
+* Sense s-1876300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0289e5011d6cc8643f976cf0e84d0dc0e9518ffd7dc603ec78d42113d7446050
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-1876300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: allgemeine Krankenversicherungspflicht
+*** en-s-1876300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gesetzliche Krankenversicherung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-1876300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1876300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こくみんかいほけん

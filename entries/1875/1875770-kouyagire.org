@@ -1,0 +1,83 @@
+#+TITLE: 高野切
+#+JMDICT_ID: 1875770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうやぎれ
+#+ROMAJI: kouyagire
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-1875770-001
+:PROPERTIES:
+:TEXT: 高野切
+:END:
+** Written form wf-1875770-002
+:PROPERTIES:
+:TEXT: 高野切れ
+:END:
+** Reading rd-1875770-001
+:PROPERTIES:
+:TEXT: こうやぎれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-1875770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 65f95d615569adee4db6d1ecbdc5f782dacd5f8f7f87e2b39bb72cc08174dae8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fragments from the old literary work kept at Mt. Koya
+** Ukrainian glosses
+*** uk-s-1875770-001-001
+:PROPERTIES:
+:END:
+- text :: фрагменти Коя
+** Learner notes
+*** note-s-1875770-001-001
+:PROPERTIES:
+:END:
+- UK :: Уривки рукопису «Кокіншю», що зберігалися на горі Коя.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-1875770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高野切は平安時代の美しい書として有名だ。
+- READING :: こうやぎれはへいあんじだいのうつくしいしょとしてゆうめいだ。
+- UK :: Фрагменти Коя відомі як чудові зразки каліграфії доби Хейан.
+- FOCUS :: 高野切
+
+* Pronunciation
+** Accent accent-rd-1875770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-1875770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こうやぎれ
