@@ -115,8 +115,9 @@ bundle exec ruby scripts/setup_sources.rb   # 5 to 10 minutes on 8 cores
 ```
 
 Run every script here with `bundle exec`: the `yanagi` gem comes from Git.
-With Emacs 30, `rake test` fails only `test_matches_emacs_org_lint_on_every_mutant`:
-its Org is older than the one `jb lint` follows.
+With an Org older than the one `jb lint` follows (Emacs 29 or 30),
+`test_matches_emacs_org_lint_on_every_mutant` compares only the checkers that
+Org has.
 
 It downloads from `github.com`, `codeload.github.com`,
 `raw.githubusercontent.com`, GitHub's release-asset host and `rubygems.org`.
