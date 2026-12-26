@@ -1,0 +1,180 @@
+#+TITLE: ささ身
+#+JMDICT_ID: 2127030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ささみ
+#+ROMAJI: sasami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2127030-001
+:PROPERTIES:
+:TEXT: ささ身
+:END:
+** Written form wf-2127030-002
+:PROPERTIES:
+:TEXT: 笹身
+:END:
+** Reading rd-2127030-001
+:PROPERTIES:
+:TEXT: ささみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2127030-002
+:PROPERTIES:
+:TEXT: ササミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2127030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 81aaa8eb388d870ded5559e6f2aa716059b496788afccc4a556e38a00383554d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- chicken tender
+- chicken tenderloin
+** Ukrainian glosses
+*** uk-s-2127030-001-001
+:PROPERTIES:
+:END:
+- text :: куряче філе; малий курячий філей
+** Learner notes
+*** note-s-2127030-001-001
+:PROPERTIES:
+:END:
+- UK :: Ніжна нежирна частина грудки; популярна в дієтичному харчуванні, часто подається відвареною в салатах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2127030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ダイエット中なので、ささみをゆでて食べている。
+- READING :: だいえっとちゅうなので、ささみをゆでてたべている。
+- UK :: Я на дієті, тому їм варене куряче філе.
+- FOCUS :: ささみ
+
+* Sense s-2127030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eecdce666aecfbdc467af1ad640e24e50a2cf13ca70410853ba91c4b46a30b26
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2127030-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} kipfilet
+*** en-s-2127030-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kippenborst
+** Ukrainian glosses
+
+* Sense s-2127030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 07377686c5e78de5fe2f620e11aa672a0ce32599bbfdc385eb4a756767145c46
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2127030-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weißes Brustfleisch
+*** en-s-2127030-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Innenfilet (vom Huhn)
+** Ukrainian glosses
+
+* Sense s-2127030-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9df5659861c2b8578031bb94e19823c4db1f5508774d8e47111c81d2501c1bda
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2127030-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pechuga
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2127030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2127030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ささみ
+** Accent accent-rd-2127030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2127030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ササミ

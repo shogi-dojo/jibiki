@@ -1,0 +1,109 @@
+#+TITLE: グロブリン
+#+JMDICT_ID: 2127230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グロブリン
+#+ROMAJI: guroburin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2127230-001
+:PROPERTIES:
+:TEXT: グロブリン
+:NO_KANJI: false
+:END:
+
+* Sense s-2127230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a07f2562b81aebea1f44965cab6adf546d20fdc57e26e6651f9c33d40a3cf5e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- globulin
+** Ukrainian glosses
+*** uk-s-2127230-001-001
+:PROPERTIES:
+:END:
+- text :: глобулін
+** Learner notes
+*** note-s-2127230-001-001
+:PROPERTIES:
+:END:
+- UK :: Група білків плазми крові; гамма-глобуліни (ガンマグロブリン) містять антитіла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2127230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 血液中のグロブリンの値を調べた。
+- READING :: けつえきちゅうのぐろぶりんのあたいをしらべた。
+- UK :: Перевірили рівень глобулінів у крові.
+- FOCUS :: グロブリン
+
+* Sense s-2127230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 941568d7cf40c34dc186f529d67062b40e3b279081ee5d4b99ed74e4cecc4bbb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2127230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Globulin (wichtiger Eiweißkörper)
+** Ukrainian glosses
+
+* Sense s-2127230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9a726d2554ee6c1d7fe6bfb1a24bdd949063a59f6ab3254cf069f8291daeed8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2127230-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: globulina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2127230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2127230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: グロブリン
