@@ -1,0 +1,172 @@
+#+TITLE: 仕掛品
+#+JMDICT_ID: 2154340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しかけひん
+#+ROMAJI: shikakehin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2154340-001
+:PROPERTIES:
+:TEXT: 仕掛品
+:END:
+** Written form wf-2154340-002
+:PROPERTIES:
+:TEXT: 仕掛り品
+:END:
+** Written form wf-2154340-003
+:PROPERTIES:
+:TEXT: 仕掛かり品
+:END:
+** Written form wf-2154340-004
+:PROPERTIES:
+:TEXT: 仕掛け品
+:END:
+** Reading rd-2154340-001
+:PROPERTIES:
+:TEXT: しかけひん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 仕掛品
+- 仕掛け品
+** Reading rd-2154340-002
+:PROPERTIES:
+:TEXT: しかかりひん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 仕掛品
+- 仕掛り品
+- 仕掛かり品
+
+* Sense s-2154340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 488ad7d9abc2b1da2541ee159fe386204e00055815a7091bb1bf194e09ef3df1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- work in progress
+- WIP
+- goods in process
+** Ukrainian glosses
+*** uk-s-2154340-001-001
+:PROPERTIES:
+:END:
+- text :: незавершене виробництво; напівготова продукція
+** Learner notes
+*** note-s-2154340-001-001
+:PROPERTIES:
+:END:
+- UK :: Бухгалтерський термін: продукція в процесі виготовлення, яку обліковують як запаси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2154340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 期末に仕掛品の在庫を数える。
+- READING :: きまつにしかけひんのざいこをかぞえる。
+- UK :: Наприкінці звітного періоду рахують залишки незавершеного виробництва.
+- FOCUS :: 仕掛品
+
+* Sense s-2154340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20a540e5f202b0cee5a660f394f60597ce43174064d32865069bb2acc0048d65
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2154340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Werkstück
+*** en-s-2154340-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unfertiges Erzeugnis
+*** en-s-2154340-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zwischenprodukt
+** Ukrainian glosses
+
+* Sense s-2154340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 02f281eec6ccbb5a0a8adfe1b1b94bcee8851e8f7cf0beb516ddb9bc3f70d438
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2154340-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: félkész termék
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2154340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2154340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しかけひん
+** Accent accent-rd-2154340-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2154340-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しかかりひん

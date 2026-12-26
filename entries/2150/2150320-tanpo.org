@@ -1,0 +1,115 @@
+#+TITLE: タンポ
+#+JMDICT_ID: 2150320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タンポ
+#+ROMAJI: tanpo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2150320-001
+:PROPERTIES:
+:TEXT: タンポ
+:NO_KANJI: false
+:END:
+** Reading rd-2150320-002
+:PROPERTIES:
+:TEXT: たんぽ
+:NO_KANJI: false
+:END:
+
+* Sense s-2150320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5cd3a7aaa1104a72f0a038f5a8b0a8214412b3944dfe436f1cbd2e93e5b1da72
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pad
+- wad
+- wadding
+** Ukrainian glosses
+*** uk-s-2150320-001-001
+:PROPERTIES:
+:END:
+- text :: подушечка; тампон; набивка
+** Learner notes
+*** note-s-2150320-001-001
+:PROPERTIES:
+:END:
+- UK :: Так називають подушечки клапанів духових інструментів, тампон для нанесення фарби чи м'який наконечник тренувального списа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2150320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フルートのタンポを交換してもらった。
+- READING :: ふるーとのたんぽをこうかんしてもらった。
+- UK :: Мені замінили подушечки клапанів на флейті.
+- FOCUS :: タンポ
+
+* Sense s-2150320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fa81aa11a1e55a964b3619d2f5e2bf03a096ed28a05ef7e2ce4c38b154b3a6a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2150320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit Stoff oder Leder umgebener Baumwollball (um Farbe etw. für einen Abklatsch aufzutragen oder um einen Speer für Übungen sicher zu machen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2150320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2150320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: タンポ
+** Accent accent-rd-2150320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2150320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: たんぽ

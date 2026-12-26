@@ -1,0 +1,90 @@
+#+TITLE: タペット
+#+JMDICT_ID: 2154620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タペット
+#+ROMAJI: tapetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2154620-001
+:PROPERTIES:
+:TEXT: タペット
+:NO_KANJI: false
+:END:
+
+* Sense s-2154620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 427da5639310205342aa1e52fe577eb5194a78d58cbd090f51a053fa192c09b0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tappet
+** Ukrainian glosses
+*** uk-s-2154620-001-001
+:PROPERTIES:
+:END:
+- text :: штовхач клапана
+** Learner notes
+*** note-s-2154620-001-001
+:PROPERTIES:
+:END:
+- UK :: Деталь двигуна, що передає рух від кулачка розподільного вала до клапана.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2154620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: エンジンからタペットの音がする。
+- READING :: えんじんからたぺっとのおとがする。
+- UK :: З двигуна чути стукіт штовхачів.
+- FOCUS :: タペット
+
+* Pronunciation
+** Accent accent-rd-2154620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2154620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: タペット
+** Accent accent-rd-2154620-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2154620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: タペット

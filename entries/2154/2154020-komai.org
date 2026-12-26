@@ -1,0 +1,165 @@
+#+TITLE: 氷下魚
+#+JMDICT_ID: 2154020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こまい
+#+ROMAJI: komai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2154020-001
+:PROPERTIES:
+:TEXT: 氷下魚
+:END:
+** Written form wf-2154020-002
+:PROPERTIES:
+:TEXT: 氷魚
+:END:
+** Reading rd-2154020-001
+:PROPERTIES:
+:TEXT: こまい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2154020-002
+:PROPERTIES:
+:TEXT: コマイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2154020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4af7ceb11cea0bfbe1362cc4d20493fd46db30ff0e163843fd1fd8d60ab80bff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- saffron cod (Eleginus gracilis)
+** Ukrainian glosses
+*** uk-s-2154020-001-001
+:PROPERTIES:
+:END:
+- text :: навага; далекосхідна навага
+** Learner notes
+*** note-s-2154020-001-001
+:PROPERTIES:
+:END:
+- UK :: Невелика тріскова риба північних морів; зазвичай пишуть コマイ, в'ялену їдять як закуску до пива.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2154020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 干したコマイをあぶってビールのつまみにする。
+- READING :: ほしたこまいをあぶってびーるのつまみにする。
+- UK :: Сушену навагу підсмажують і їдять як закуску до пива.
+- FOCUS :: コマイ
+
+* Sense s-2154020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 051f342630ed3c419a5910817a265040fd058e2afb129e714bacb255900a5f99
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- こまい
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- poet
+** English glosses
+- fish caught under ice
+** Ukrainian glosses
+*** uk-s-2154020-002-001
+:PROPERTIES:
+:END:
+- text :: риба, виловлена з-під льоду
+** Learner notes
+*** note-s-2154020-002-001
+:PROPERTIES:
+:END:
+- UK :: Поетичне; сезонне слово зими (кіґо) у хайку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2154020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c2233f3c74c5389c781a8a8ecec9b1a49c8fe9eb37bd392fbe8cd2167e18c272
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2154020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Safrankabeljau
+*** en-s-2154020-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eleginus gracilis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2154020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2154020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こまい
+** Accent accent-rd-2154020-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2154020-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コマイ

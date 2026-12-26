@@ -1,0 +1,97 @@
+#+TITLE: 後翅
+#+JMDICT_ID: 2150390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうし
+#+ROMAJI: koushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2150390-001
+:PROPERTIES:
+:TEXT: 後翅
+:END:
+** Reading rd-2150390-001
+:PROPERTIES:
+:TEXT: こうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2150390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9109d85d4a59b3bb452a2cd767d776b92559e60eab5b81fdad81f576526530e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hindwing
+** Ukrainian glosses
+*** uk-s-2150390-001-001
+:PROPERTIES:
+:END:
+- text :: заднє крило (комахи)
+** Learner notes
+*** note-s-2150390-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологічний термін; передні крила — 前翅. У жуків саме задні крила перетинчасті й служать для польоту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2150390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この蝶は後翅に目玉模様がある。
+- READING :: このちょうはこうしにめだまもようがある。
+- UK :: У цього метелика на задніх крилах є візерунок, схожий на очі.
+- FOCUS :: 後翅
+
+* Sense s-2150390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 376da06b761cc3fa9f3ac999ae363f00bc95682bc5eed8e229b2a9cc9de4fde7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2150390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hinterflügel (eines vierflügeligen Insektes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2150390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2150390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こうし

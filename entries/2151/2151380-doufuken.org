@@ -1,0 +1,116 @@
+#+TITLE: 道府県
+#+JMDICT_ID: 2151380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうふけん
+#+ROMAJI: doufuken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2151380-001
+:PROPERTIES:
+:TEXT: 道府県
+:END:
+** Reading rd-2151380-001
+:PROPERTIES:
+:TEXT: どうふけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2151380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9a926b876ac44ef990bc03941c0512c0a3bd0343a3c9b9f209bc9541022bfb24
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 都道府県
+** English glosses
+- prefectures (of Japan, excl. Tokyo)
+** Ukrainian glosses
+*** uk-s-2151380-001-001
+:PROPERTIES:
+:END:
+- text :: префектури Японії (крім Токіо)
+** Learner notes
+*** note-s-2151380-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається, коли столицю (都) згадують окремо; разом усі 47 одиниць — 都道府県.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2151380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 東京都と他の道府県では制度が少し違う。
+- READING :: とうきょうととほかのどうふけんではせいどがすこしちがう。
+- UK :: У Токіо й інших префектурах система дещо відрізняється.
+- FOCUS :: 道府県
+
+* Sense s-2151380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4cc51e0d941015ec8e63a8e8d58c97f8816350f205be51d8fed7dcb52bc3b409
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2151380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hokkaidō, die Stadtpräfekturen Kyōto und Ōsaka und alle anderen Präfekturen mit Ausnahme der Hauptstadtpräfektur Tōkyō
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2151380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2151380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: どうふけん
+** Accent accent-rd-2151380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2151380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: どうふけん
