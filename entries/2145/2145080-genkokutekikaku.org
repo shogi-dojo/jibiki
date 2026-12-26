@@ -1,0 +1,115 @@
+#+TITLE: 原告適格
+#+JMDICT_ID: 2145080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんこくてきかく
+#+ROMAJI: genkokutekikaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2145080-001
+:PROPERTIES:
+:TEXT: 原告適格
+:END:
+** Reading rd-2145080-001
+:PROPERTIES:
+:TEXT: げんこくてきかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2145080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 116b9cf90b15eabaed8796f4cf0e1824cf52ebb35f2e788126ad490cab0d0eb5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- standing (of a legal case, e.g. whether there are grounds to prosecute)
+** Ukrainian glosses
+*** uk-s-2145080-001-001
+:PROPERTIES:
+:END:
+- text :: право на позов; процесуальна легітимація позивача
+** Learner notes
+*** note-s-2145080-001-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний термін, особливо в адміністративних справах: чи має особа законний інтерес, щоб звернутися до суду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2145080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 裁判所は住民の原告適格を認めなかった。
+- READING :: さいばんしょはじゅうみんのげんこくてきかくをみとめなかった。
+- UK :: Суд не визнав за мешканцями права на позов.
+- FOCUS :: 原告適格
+
+* Sense s-2145080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e00bb77fcbfd9d3f8cdc086d9d1567e0caa6701f076f68da8bc910df97a890de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2145080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klagebefugnis
+** Ukrainian glosses
+
+* Sense s-2145080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2d0900fa117de327ee9f234b65d6d0ef634af691d88019af3313511e720a177b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2145080-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: legitimación activa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2145080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2145080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: げんこくてきかく

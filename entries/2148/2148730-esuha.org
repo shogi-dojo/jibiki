@@ -1,0 +1,136 @@
+#+TITLE: Ｓ波
+#+JMDICT_ID: 2148730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エスは
+#+ROMAJI: esuha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2148730-001
+:PROPERTIES:
+:TEXT: Ｓ波
+:END:
+** Written form wf-2148730-002
+:PROPERTIES:
+:TEXT: エス波
+:END:
+** Reading rd-2148730-001
+:PROPERTIES:
+:TEXT: エスは
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2148730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: abb030ca0bd2fbdf9108bade87bc547b8538681bef69eeb9728b85552d9c771f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- S-wave (e.g. of earthquake)
+- secondary wave
+** Ukrainian glosses
+*** uk-s-2148730-001-001
+:PROPERTIES:
+:END:
+- text :: S-хвиля; вторинна (поперечна) сейсмічна хвиля
+** Learner notes
+*** note-s-2148730-001-001
+:PROPERTIES:
+:END:
+- UK :: Повільніша за P-хвилю, але саме вона дає сильні поштовхи; не проходить крізь рідке зовнішнє ядро Землі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2148730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大きな揺れはＳ波が届いてから始まる。
+- READING :: おおきなゆれはえすはがとどいてからはじまる。
+- UK :: Сильні поштовхи починаються, коли надходить S-хвиля.
+- FOCUS :: Ｓ波
+
+* Sense s-2148730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ed96d58bf47fd393829db489a4c4898b77911045bc0bab8538d8779b77b4d342
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: S-Welle
+*** en-s-2148730-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sekundärwelle (transversale Erdbebenwellen)
+** Ukrainian glosses
+
+* Sense s-2148730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a891947ce3d4befe4e80d18041e19eb5c2b82351823762e5c35a3d76e8645ff8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148730-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onda-S (ej. de un terremotor)
+*** en-s-2148730-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onda secundaria
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2148730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2148730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: エスは

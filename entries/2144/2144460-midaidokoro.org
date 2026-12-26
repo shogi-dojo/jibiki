@@ -1,0 +1,114 @@
+#+TITLE: 御台所
+#+JMDICT_ID: 2144460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みだいどころ
+#+ROMAJI: midaidokoro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2144460-001
+:PROPERTIES:
+:TEXT: 御台所
+:END:
+** Reading rd-2144460-001
+:PROPERTIES:
+:TEXT: みだいどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2144460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f46a053fed2a0380991d3fc7b1b9e5ecb83aa25792d700b16034dabd4b2d783e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wife of a shogun or a highest-ranking nobleman
+** Ukrainian glosses
+*** uk-s-2144460-001-001
+:PROPERTIES:
+:END:
+- text :: дружина сьоґуна; дружина вельможі найвищого рангу
+** Learner notes
+*** note-s-2144460-001-001
+:PROPERTIES:
+:END:
+- UK :: Шаноблива історична назва; також скорочено 御台様.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2144460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 将軍の御台所は大奥で暮らしていた。
+- READING :: しょうぐんのみだいどころはおおおくでくらしていた。
+- UK :: Дружина сьоґуна жила в жіночій половині замку.
+- FOCUS :: 御台所
+
+* Sense s-2144460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8306adc53acef0539739dcc1df7f2bae1d361aad36e8a1b9ac476eff40253e13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2144460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ehefrau eines Shōgun, Ministers o.Ä (Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2144460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2144460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: みだいどころ
+** Accent accent-rd-2144460-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2144460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: みだいどころ

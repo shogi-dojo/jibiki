@@ -1,0 +1,119 @@
+#+TITLE: 大学芋
+#+JMDICT_ID: 2145950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいがくいも
+#+ROMAJI: daigakuimo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2145950-001
+:PROPERTIES:
+:TEXT: 大学芋
+:END:
+** Written form wf-2145950-002
+:PROPERTIES:
+:TEXT: 大学いも
+:END:
+** Reading rd-2145950-001
+:PROPERTIES:
+:TEXT: だいがくいも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2145950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 618bd0b2d2039cd2453c299558c7aef24ca2d36d2bb8d75038b6df2d7c07ea49
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- candied sweet potato
+** Ukrainian glosses
+*** uk-s-2145950-001-001
+:PROPERTIES:
+:END:
+- text :: батат у карамелі; смажений батат у солодкому сиропі
+** Learner notes
+*** note-s-2145950-001-001
+:PROPERTIES:
+:END:
+- UK :: Шматочки батату обсмажують, вкривають сиропом і посипають кунжутом; назву пов'язують із токійськими студентами початку XX століття.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2145950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: おやつに大学芋を作った。
+- READING :: おやつにだいがくいもをつくった。
+- UK :: На підвечірок приготували батат у карамелі.
+- FOCUS :: 大学芋
+
+* Sense s-2145950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ca4571b10f32b0355c5bb787e16b9d702e677bb36e5e87b1562118f824e332ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2145950-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} blokjes gebakken zoete aardappel met zoete saus en zwarte sesam toebereid
+** Ukrainian glosses
+
+* Sense s-2145950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 62f324cd06cfa43bccbce17c137b19274bfe2e0987bed81503245e44d55770eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2145950-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kandierte Süßkartoffel (war in Studentenvierteln zur Taishō- und Shōwa-Zeit beliebt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2145950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2145950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: だいがくいも

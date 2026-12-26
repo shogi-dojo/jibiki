@@ -1,0 +1,97 @@
+#+TITLE: 和仏辞典
+#+JMDICT_ID: 2148210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わふつじてん
+#+ROMAJI: wafutsujiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2148210-001
+:PROPERTIES:
+:TEXT: 和仏辞典
+:END:
+** Reading rd-2148210-001
+:PROPERTIES:
+:TEXT: わふつじてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2148210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 647a0a01a4d37edbe499a717612a6b9696fc1b20e4c79683a4066d9885179ca0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese-French dictionary
+** Ukrainian glosses
+*** uk-s-2148210-001-001
+:PROPERTIES:
+:END:
+- text :: японсько-французький словник
+** Learner notes
+*** note-s-2148210-001-001
+:PROPERTIES:
+:END:
+- UK :: Слова впорядковані за японською абеткою з перекладами французькою; пор. 仏和辞典.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2148210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フランス語の作文には和仏辞典が欠かせない。
+- READING :: ふらんすごのさくぶんにはわふつじてんがかかせない。
+- UK :: Для твору французькою без японсько-французького словника не обійтися.
+- FOCUS :: 和仏辞典
+
+* Sense s-2148210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0464fb3fdffa71fe84ff6006a230b344bd6fdeb56ec69b38c694d420104f9fda
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanisch-französisches Wörterbuch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2148210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2148210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: わふつじてん

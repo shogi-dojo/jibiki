@@ -1,0 +1,127 @@
+#+TITLE: 半幅
+#+JMDICT_ID: 2149380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんはば
+#+ROMAJI: hanhaba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2149380-001
+:PROPERTIES:
+:TEXT: 半幅
+:END:
+** Written form wf-2149380-002
+:PROPERTIES:
+:TEXT: 半巾
+:END:
+** Reading rd-2149380-001
+:PROPERTIES:
+:TEXT: はんはば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2149380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 743644314ea409066b13ba248bb55e5bef1a769901ecc7a5fd10d8467c4dbf56
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- half-width cloth (approx. 18 cm)
+** Ukrainian glosses
+*** uk-s-2149380-001-001
+:PROPERTIES:
+:END:
+- text :: тканина половинної ширини (бл. 18 см)
+** Learner notes
+*** note-s-2149380-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше в 半幅帯 — вузький пояс обі до юкати та повсякденного кімоно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2149380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 浴衣には半幅の帯がよく合う。
+- READING :: ゆかたにははんはばのおびがよくあう。
+- UK :: До юкати добре пасує вузький пояс половинної ширини.
+- FOCUS :: 半幅
+
+* Sense s-2149380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f2982693a7111294b720a0df4f82888c58812b237f03a621f00f28607c99f5f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2149380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hälfte der normalen Kimonobreite (18 cm)
+** Ukrainian glosses
+
+* Sense s-2149380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5fe0c1836e163f32f5a2907d8fd9a52e268c62379bb0d305d6fa3049e1fd0fde
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2149380-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halbwertbreite
+*** en-s-2149380-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halbwertsbreite
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2149380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2149380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: はんはば

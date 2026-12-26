@@ -1,0 +1,98 @@
+#+TITLE: 粘着テープ
+#+JMDICT_ID: 2147070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねんちゃくテープ
+#+ROMAJI: nenchakuteepu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2147070-001
+:PROPERTIES:
+:TEXT: 粘着テープ
+:END:
+** Reading rd-2147070-001
+:PROPERTIES:
+:TEXT: ねんちゃくテープ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2147070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 679917478c9708984f950f379283d0ad354d34240a9bff52785e600820b41c52
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- adhesive tape
+- sticky tape
+** Ukrainian glosses
+*** uk-s-2147070-001-001
+:PROPERTIES:
+:END:
+- text :: клейка стрічка; скотч
+** Learner notes
+*** note-s-2147070-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальний, трохи технічний термін; у побуті частіше кажуть ガムテープ (пакувальна) чи セロテープ (прозора канцелярська).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2147070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 段ボール箱を粘着テープでしっかり留めた。
+- READING :: だんぼーるばこをねんちゃくてーぷでしっかりとめた。
+- UK :: Я міцно заклеїв картонну коробку клейкою стрічкою.
+- FOCUS :: 粘着テープ
+
+* Sense s-2147070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0999b8542392717772da3257dbdf33eb60d72ccc19885e89c58a30634515f7b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2147070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klebeband
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2147070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2147070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ねんちゃくテープ

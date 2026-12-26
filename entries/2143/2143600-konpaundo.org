@@ -1,0 +1,99 @@
+#+TITLE: コンパウンド
+#+JMDICT_ID: 2143600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンパウンド
+#+ROMAJI: konpaundo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2143600-001
+:PROPERTIES:
+:TEXT: コンパウンド
+:NO_KANJI: false
+:END:
+
+* Sense s-2143600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9140e850bc8eb50e5128bb10b91f6f5cc20e2017a292ea2938a9495afb55cd36
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- compound
+** Ukrainian glosses
+*** uk-s-2143600-001-001
+:PROPERTIES:
+:END:
+- text :: компаунд; суміш; складова речовина
+** Learner notes
+*** note-s-2143600-001-001
+:PROPERTIES:
+:END:
+- UK :: У побуті найчастіше — полірувальна паста для авто; у техніці — полімерна суміш, як-от заливальний компаунд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2143600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コンパウンドで車の傷を磨いた。
+- READING :: こんぱうんどでくるまのきずをみがいた。
+- UK :: Подряпини на машині відполірували полірувальною пастою.
+- FOCUS :: コンパウンド
+
+* Sense s-2143600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4adc995298f33068ed039b82c23eacf39c0fc690bab7a84d981274884a422e61
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2143600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbund
+*** en-s-2143600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbindung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2143600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2143600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コンパウンド

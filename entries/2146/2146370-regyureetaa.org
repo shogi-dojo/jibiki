@@ -1,0 +1,122 @@
+#+TITLE: レギュレーター
+#+JMDICT_ID: 2146370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レギュレーター
+#+ROMAJI: regyureetaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2146370-001
+:PROPERTIES:
+:TEXT: レギュレーター
+:NO_KANJI: false
+:END:
+** Reading rd-2146370-002
+:PROPERTIES:
+:TEXT: レギュレータ
+:NO_KANJI: false
+:END:
+
+* Sense s-2146370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b6298b0de34f32974fb5c019aa30944d190bd657cc2ed22d0776d3bb7870a247
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- regulator
+** Ukrainian glosses
+*** uk-s-2146370-001-001
+:PROPERTIES:
+:END:
+- text :: регулятор
+** Learner notes
+*** note-s-2146370-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше про регулятор тиску газу чи повітря, напр. акваланга або газового балона; також регулятор напруги.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2146370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ダイビングの前にレギュレーターの点検をした。
+- READING :: だいびんぐのまえにれぎゅれーたーのてんけんをした。
+- UK :: Перед зануренням перевірили регулятор.
+- FOCUS :: レギュレーター
+
+* Sense s-2146370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7df4d8063c2461ca9bd59cb56036970c51d5d4d1a74b327a887500d63001359c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2146370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regulator
+*** en-s-2146370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regler
+** Ukrainian glosses
+
+* Sense s-2146370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 125c9575fa92c5feaae8076f310c6166219ed836e09c70a264c4c56d3f1b34a9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2146370-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyomásszabályzó szelep
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2146370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2146370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: レギュレーター

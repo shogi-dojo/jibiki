@@ -1,0 +1,97 @@
+#+TITLE: 小売値
+#+JMDICT_ID: 2144390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうりね
+#+ROMAJI: kourine
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2144390-001
+:PROPERTIES:
+:TEXT: 小売値
+:END:
+** Reading rd-2144390-001
+:PROPERTIES:
+:TEXT: こうりね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2144390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b39ffbee87ba2d803d6e72ffb7ec85e7ce69b742fa151fb181fa34633b9c9a0c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- retail price
+** Ukrainian glosses
+*** uk-s-2144390-001-001
+:PROPERTIES:
+:END:
+- text :: роздрібна ціна
+** Learner notes
+*** note-s-2144390-001-001
+:PROPERTIES:
+:END:
+- UK :: Протилежне — 卸値 (оптова ціна); у документах частіше пишуть 小売価格.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2144390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この商品の小売値は千円です。
+- READING :: このしょうひんのこうりねはせんえんです。
+- UK :: Роздрібна ціна цього товару — тисяча єн.
+- FOCUS :: 小売値
+
+* Sense s-2144390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f98ebdd13337b439a02870aa5fe9327d8467a126dd437844c48f57c317a0ed2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2144390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einzelhandelspreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2144390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2144390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こうりね

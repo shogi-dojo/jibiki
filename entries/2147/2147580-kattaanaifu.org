@@ -1,0 +1,129 @@
+#+TITLE: カッターナイフ
+#+JMDICT_ID: 2147580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カッターナイフ
+#+ROMAJI: kattaanaifu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2147580-001
+:PROPERTIES:
+:TEXT: カッターナイフ
+:NO_KANJI: false
+:END:
+** Reading rd-2147580-002
+:PROPERTIES:
+:TEXT: カッター・ナイフ
+:NO_KANJI: false
+:END:
+
+* Sense s-2147580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f5ae6945b58762a0b13e9050a77adf2841039eaec42c5d672b58e2f8f59ed1e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2147580-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: cutter knife
+** English glosses
+- box cutter
+- utility knife
+** Ukrainian glosses
+*** uk-s-2147580-001-001
+:PROPERTIES:
+:END:
+- text :: канцелярський ніж; ніж із висувним лезом
+** Learner notes
+*** note-s-2147580-001-001
+:PROPERTIES:
+:END:
+- UK :: Лезо поділене на сегменти, які відламують, коли затупляться; у розмові частіше просто カッター. Такий ніж винайшли саме в Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2147580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 段ボールをカッターナイフで切った。
+- READING :: だんぼーるをかったーないふできった。
+- UK :: Я розрізав картон канцелярським ножем.
+- FOCUS :: カッターナイフ
+
+* Sense s-2147580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 58778de52a3b50bf0f3f35e56f40ee0f706f5a360b226367d310e83f4fd6f033
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2147580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cuttermesser
+*** en-s-2147580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abbrechklingenmesser
+*** en-s-2147580-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cutter
+*** en-s-2147580-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teppichmesser
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2147580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2147580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: カッターナイフ
