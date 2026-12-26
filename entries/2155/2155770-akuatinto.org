@@ -1,0 +1,112 @@
+#+TITLE: アクアティント
+#+JMDICT_ID: 2155770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アクアティント
+#+ROMAJI: akuatinto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2155770-001
+:PROPERTIES:
+:TEXT: アクアティント
+:NO_KANJI: false
+:END:
+** Reading rd-2155770-002
+:PROPERTIES:
+:TEXT: アクアチント
+:NO_KANJI: false
+:END:
+
+* Sense s-2155770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5556fbafe23e22eee4b4d4ce40a8fd1d171a6287a75c7f7d1dc4c07773b2a6cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- aquatint
+** Ukrainian glosses
+*** uk-s-2155770-001-001
+:PROPERTIES:
+:END:
+- text :: акватинта
+** Learner notes
+*** note-s-2155770-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка гравюри травленням на металі, що дає м'які тональні переходи, схожі на акварель; також відбиток, виконаний у цій техніці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2155770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゴヤはアクアティントの技法で多くの版画を残した。
+- READING :: ごやはあくあてぃんとのぎほうでおおくのはんがをのこした。
+- UK :: Гойя залишив багато гравюр, виконаних у техніці акватинти.
+- FOCUS :: アクアティント
+
+* Sense s-2155770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 45aba2b74f7bbc8fc9143c41b8f60b6775ad2e1311577039bc55ea33ab1b325c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2155770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aquatinta
+*** en-s-2155770-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aquatinta
+*** en-s-2155770-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aquatintaarbeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2155770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2155770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: アクアチント

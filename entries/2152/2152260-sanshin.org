@@ -1,0 +1,105 @@
+#+TITLE: 三線
+#+JMDICT_ID: 2152260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんしん
+#+ROMAJI: sanshin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2152260-001
+:PROPERTIES:
+:TEXT: 三線
+:END:
+** Reading rd-2152260-001
+:PROPERTIES:
+:TEXT: さんしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2152260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 074de15950de62cf6e4a8403f38d9173d8c213eea8e2d8ca545e98af9d430e1a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sanshin
+*** en-s-2152260-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Okinawan traditional three-stringed instrument; precursor to the shamisen
+** Ukrainian glosses
+*** uk-s-2152260-001-001
+:PROPERTIES:
+:END:
+- text :: саншін (окінавський трострунний інструмент)
+** Learner notes
+*** note-s-2152260-001-001
+:PROPERTIES:
+:END:
+- UK :: Корпус обтягують зміїною шкірою; від нього походить японський шамісен.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2152260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 沖縄で三線の弾き方を習った。
+- READING :: おきなわでさんしんのひきかたをならった。
+- UK :: На Окінаві мене навчили грати на саншіні.
+- FOCUS :: 三線
+
+* Sense s-2152260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 349d3d06791210482eed9f30c87a984983b82c458acbe70976382ea3a9f6b011
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2152260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sanshin (okinawan. dreisaitiges Zupfinstrument; Resonanzkörper bespannt mit Schlangenhaut, gespielt mit großem Plektrum; Vorläufer der Shamisen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2152260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2152260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: さんしん

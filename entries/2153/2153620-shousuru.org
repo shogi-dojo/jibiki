@@ -1,0 +1,168 @@
+#+TITLE: 消する
+#+JMDICT_ID: 2153620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうする
+#+ROMAJI: shousuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2153620-001
+:PROPERTIES:
+:TEXT: 消する
+:END:
+** Written form wf-2153620-002
+:PROPERTIES:
+:TEXT: 銷する
+:END:
+** Reading rd-2153620-001
+:PROPERTIES:
+:TEXT: しょうする
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2153620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f16e790cf62c38a10dfb9e1a2ee7982db7ea5677612414c78396a24876f663c
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-s
+- vi
+** English glosses
+- to disappear
+** Ukrainian glosses
+*** uk-s-2153620-001-001
+:PROPERTIES:
+:END:
+- text :: зникати; щезати
+** Learner notes
+*** note-s-2153620-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, застаріле; у сучасній мові — 消える.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2153620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0d5ad850cf343f83594b6e41025b14eb4d110f22dee1b20e5379c152ba2286fc
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-s
+- vt
+** English glosses
+- to cause to disappear
+- to get rid of
+** Ukrainian glosses
+*** uk-s-2153620-002-001
+:PROPERTIES:
+:END:
+- text :: усувати; знищувати; позбуватися
+** Learner notes
+*** note-s-2153620-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; у звичайній мові відповідає 消す.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2153620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a7e2f040183d6b13123ea0391793e187b98a00f5d9d31b8cdef5d5197784fea9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-s
+- vt
+** English glosses
+- (of time) to pass
+- to while away
+** Ukrainian glosses
+*** uk-s-2153620-003-001
+:PROPERTIES:
+:END:
+- text :: проводити (час); коротати
+** Learner notes
+*** note-s-2153620-003-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, напр. 日を消する «коротати дні»; пор. 消光 «проведення часу» в листах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2153620-003-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 読書をして日を消するのが祖父の楽しみだった。
+- READING :: どくしょをしてひをしょうするのがそふのたのしみだった。
+- UK :: Коротати дні за читанням було дідовою втіхою.
+- FOCUS :: 消する
+
+* Sense s-2153620-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7e2b769f190b8860f9c3151131cb5a29e0e491c8f0b07ee205278db90f45d485
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2153620-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: extinguir
+*** en-s-2153620-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: borrar
+*** en-s-2153620-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: apagar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2153620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2153620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しょうする

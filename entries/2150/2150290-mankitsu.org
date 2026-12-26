@@ -1,0 +1,109 @@
+#+TITLE: 漫喫
+#+JMDICT_ID: 2150290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まんきつ
+#+ROMAJI: mankitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2150290-001
+:PROPERTIES:
+:TEXT: 漫喫
+:END:
+** Reading rd-2150290-001
+:PROPERTIES:
+:TEXT: まんきつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2150290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 853219b61e8993321074bbe3ca1ea6537c5c01da3c7ff7f94b33d259ed63ab8c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 漫画喫茶
+** English glosses
+- manga cafe
+*** en-s-2150290-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: coffee shop with a manga library (usu. has Internet facilities and charges by the hour)
+** Ukrainian glosses
+*** uk-s-2150290-001-001
+:PROPERTIES:
+:END:
+- text :: манґа-кафе
+** Learner notes
+*** note-s-2150290-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне скорочення від まんが喫茶. Такі кафе працюють цілодобово, тож там часто ночують ті, хто не встиг на останній поїзд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2150290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 終電を逃して漫喫に泊まった。
+- READING :: しゅうでんをのがしてまんきつにとまった。
+- UK :: Я не встиг на останній поїзд і заночував у манґа-кафе.
+- FOCUS :: 漫喫
+
+* Sense s-2150290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: de44d4a73e27d53e92b0e37bb62d8876236996f46c82109d43a801a48b1fd0a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2150290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Manga-Café (Coffeeshop mit einer Manga-Bibliothek; Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2150290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2150290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: まんきつ

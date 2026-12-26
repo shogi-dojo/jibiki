@@ -1,0 +1,119 @@
+#+TITLE: アイスミルク
+#+JMDICT_ID: 2155000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アイスミルク
+#+ROMAJI: aisumiruku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2155000-001
+:PROPERTIES:
+:TEXT: アイスミルク
+:NO_KANJI: false
+:END:
+** Reading rd-2155000-002
+:PROPERTIES:
+:TEXT: アイス・ミルク
+:NO_KANJI: false
+:END:
+
+* Sense s-2155000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1fc4db7556a9d7d61d73859295960dbbe3c7205eb16942a99c63d142a871d720
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Language sources
+**** Language source ls-s-2155000-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text ::
+** English glosses
+- ice milk
+*** en-s-2155000-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ice cream-like product (category) containing at least 10% milk solids and at least 3% milk fat
+** Ukrainian glosses
+*** uk-s-2155000-001-001
+:PROPERTIES:
+:END:
+- text :: молочне морозиво (нижчої жирності)
+** Learner notes
+*** note-s-2155000-001-001
+:PROPERTIES:
+:END:
+- UK :: Японська стандартна категорія: менше жиру, ніж в アイスクリーム, але більше, ніж у ラクトアイス; зазначається на етикетці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2155000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このアイスはアイスミルクに分類される。
+- READING :: このあいすはあいすみるくにぶんるいされる。
+- UK :: Це морозиво належить до категорії «молочне морозиво».
+- FOCUS :: アイスミルク
+
+* Sense s-2155000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2d0dd5fae04f594aedd2de868a559a800307c17fe6d7dfb5868fe5eb29d37ae5
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- iced milk
+** Ukrainian glosses
+*** uk-s-2155000-002-001
+:PROPERTIES:
+:END:
+- text :: холодне молоко; молоко з льодом
+** Learner notes
+*** note-s-2155000-002-001
+:PROPERTIES:
+:END:
+- UK :: Трапляється в меню кав'ярень; у побуті частіше кажуть 冷たい牛乳.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2155000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2155000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: アイスミルク

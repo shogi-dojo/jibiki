@@ -1,0 +1,151 @@
+#+TITLE: 暗黙知
+#+JMDICT_ID: 2150880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あんもくち
+#+ROMAJI: anmokuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2150880-001
+:PROPERTIES:
+:TEXT: 暗黙知
+:END:
+** Reading rd-2150880-001
+:PROPERTIES:
+:TEXT: あんもくち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2150880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b6338649e3d2624164672d756b24ada18d8281f3e2d88d3820961bd04e921c68
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 形式知
+** English glosses
+- tacit knowledge
+** Ukrainian glosses
+*** uk-s-2150880-001-001
+:PROPERTIES:
+:END:
+- text :: неявне знання; мовчазне знання
+** Learner notes
+*** note-s-2150880-001-001
+:PROPERTIES:
+:END:
+- UK :: Досвід і навички, які важко пояснити словами: чуття майстра, інтуїція. Протилежне — 形式知.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2150880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 職人の技は暗黙知なので、言葉で教えるのが難しい。
+- READING :: しょくにんのわざはあんもくちなので、ことばでおしえるのがむずかしい。
+- UK :: Майстерність ремісника — це неявне знання, тож навчити її словами важко.
+- FOCUS :: 暗黙知
+
+* Sense s-2150880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8b1964f057ab1a47d7a71d408adb41157fddfd2d6ccae2c9059e8a46c2622d3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2150880-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onbewuste
+*** en-s-2150880-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: impliciete kennis
+** Ukrainian glosses
+
+* Sense s-2150880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9d55e90b7cabf89b517c899e0192334e289b21576303a89ec1e2b07b9d4d289a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2150880-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: implizites Wissen
+*** en-s-2150880-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stilles Wissen
+** Ukrainian glosses
+
+* Sense s-2150880-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b7c25381f35633cceb8572ea55c4e9f384290f7f34315746c7f8a62816d8e704
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2150880-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: conocimiento tácito (terminología de la gestión del conocimiento)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2150880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2150880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: あんもくち

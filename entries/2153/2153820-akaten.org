@@ -1,0 +1,125 @@
+#+TITLE: 赤点
+#+JMDICT_ID: 2153820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかてん
+#+ROMAJI: akaten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2153820-001
+:PROPERTIES:
+:TEXT: 赤点
+:END:
+** Reading rd-2153820-001
+:PROPERTIES:
+:TEXT: あかてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2153820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b8ec8d6f4c9bd7f140b3dc296f945e5877f3abdb1db4184c735ae7bb501ddee9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 落第点
+** English glosses
+- failing mark (e.g. in exam)
+** Ukrainian glosses
+*** uk-s-2153820-001-001
+:PROPERTIES:
+:END:
+- text :: незадовільна оцінка; провальний бал
+** Learner notes
+*** note-s-2153820-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва від червоного чорнила, яким позначали такі бали; після 赤点 зазвичай чекає перескладання (追試) чи додаткові заняття (補習).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2153820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 数学で赤点を取って補習を受けることになった。
+- READING :: すうがくであかてんをとってほしゅうをうけることになった。
+- UK :: Я отримав незадовільну оцінку з математики, тож доведеться ходити на додаткові заняття.
+- FOCUS :: 赤点
+
+* Sense s-2153820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c6ed5256a43a261cca9dca9191661e66f3d56c07edb7d8502922c35b4c4b717
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2153820-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {onderw.} onvoldoende
+*** en-s-2153820-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: F
+** Ukrainian glosses
+
+* Sense s-2153820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 201ab77067174a3975c47a66f3b29620ab74cb29f919891cbc28c4f3966360ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2153820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ungenügende Zensur
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2153820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2153820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: あかてん

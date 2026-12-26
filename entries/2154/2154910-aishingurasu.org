@@ -1,0 +1,117 @@
+#+TITLE: アイシングラス
+#+JMDICT_ID: 2154910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アイシングラス
+#+ROMAJI: aishingurasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2154910-001
+:PROPERTIES:
+:TEXT: アイシングラス
+:NO_KANJI: false
+:END:
+** Reading rd-2154910-002
+:PROPERTIES:
+:TEXT: アイジングラス
+:NO_KANJI: false
+:END:
+** Reading rd-2154910-003
+:PROPERTIES:
+:TEXT: アイシンググラス
+:NO_KANJI: false
+:END:
+
+* Sense s-2154910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 44bb7134520e49277d5d59b5ec07d34528dd84db350ded806fcd313444028594
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- isinglass
+*** en-s-2154910-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gelatin made from swim bladders of fish
+** Ukrainian glosses
+*** uk-s-2154910-001-001
+:PROPERTIES:
+:END:
+- text :: риб'ячий клей; іхтіоколь
+** Learner notes
+*** note-s-2154910-001-001
+:PROPERTIES:
+:END:
+- UK :: Желатин із плавальних міхурів риб; застосовують для освітлення пива й вина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2154910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ビールの清澄にアイシングラスが使われることがある。
+- READING :: びーるのせいちょうにあいしんぐらすがつかわれることがある。
+- UK :: Для освітлення пива іноді використовують риб'ячий клей.
+- FOCUS :: アイシングラス
+
+* Sense s-2154910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 406aab484e0f37e2971e3d111bd007c4ae1042598e967b3fc07cd69c74382e7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2154910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hausenblase
+*** en-s-2154910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fischleim
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2154910-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2154910-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: アイジングラス
