@@ -1,0 +1,166 @@
+#+TITLE: ヒーヒー
+#+JMDICT_ID: 2097250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヒーヒー
+#+ROMAJI: hiihii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2097250-001
+:PROPERTIES:
+:TEXT: ヒーヒー
+:NO_KANJI: false
+:END:
+** Reading rd-2097250-002
+:PROPERTIES:
+:TEXT: ひいひい
+:NO_KANJI: false
+:END:
+
+* Sense s-2097250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a023784a889652c00574681317d9e07d844d327fea48eaaa31218e84faae525
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- whaa whaa
+*** en-s-2097250-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sound of a baby crying
+** Ukrainian glosses
+*** uk-s-2097250-001-001
+:PROPERTIES:
+:END:
+- text :: у-а, у-а (плач немовляти)
+** Learner notes
+*** note-s-2097250-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування; також про важке дихання від болю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2097250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 赤ちゃんが夜中にヒーヒー泣いた。
+- READING :: あかちゃんがよなかにひーひーないた。
+- UK :: Уночі немовля плакало «у-а, у-а».
+- FOCUS :: ヒーヒー
+
+* Sense s-2097250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6499b2c787c7ffbaa305d6ad8e021c55cbe742ab0e049368eb4617943a21baed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2097250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufheulen vor Schmerzen
+*** en-s-2097250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weinen
+** Ukrainian glosses
+
+* Sense s-2097250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ae02ec7f1ff5cf68bf804dc471de7c16563a410bfdc3e11f37e58772e791aa28
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2097250-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: escozor
+*** en-s-2097250-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: picor
+*** en-s-2097250-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ardor
+*** en-s-2097250-003-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onomatopeya del llanto
+*** en-s-2097250-003-005
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gritar de terror
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2097250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2097250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひいひい

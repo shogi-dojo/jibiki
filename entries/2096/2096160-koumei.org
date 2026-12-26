@@ -1,0 +1,115 @@
+#+TITLE: 校名
+#+JMDICT_ID: 2096160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうめい
+#+ROMAJI: koumei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2096160-001
+:PROPERTIES:
+:TEXT: 校名
+:END:
+** Reading rd-2096160-001
+:PROPERTIES:
+:TEXT: こうめい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2096160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 333efb62afe708cbf201a51bc53246945174ca289fbaea3c825f07df6f741cf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- name of a school
+** Ukrainian glosses
+*** uk-s-2096160-001-001
+:PROPERTIES:
+:END:
+- text :: назва школи
+** Learner notes
+*** note-s-2096160-001-001
+:PROPERTIES:
+:END:
+- UK :: Освіта.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2096160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二つの学校が合併して校名が変わった。
+- READING :: ふたつのがっこうががっぺいしてこうめいがかわった。
+- UK :: Дві школи об'єдналися, і назва змінилася.
+- FOCUS :: 校名
+
+* Sense s-2096160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad3c7da351fe90bf06f3f5b6904da8f4b60d6d5a9b0bfa502907987d8b09b3d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2096160-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schoolnaam
+** Ukrainian glosses
+
+* Sense s-2096160-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4223b81f5a71c4bc2416007ea291a22a7c2a820387757e3600a4e11d01370828
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2096160-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schulname
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2096160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2096160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こうめい

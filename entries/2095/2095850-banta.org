@@ -1,0 +1,107 @@
+#+TITLE: 番太
+#+JMDICT_ID: 2095850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばんた
+#+ROMAJI: banta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2095850-001
+:PROPERTIES:
+:TEXT: 番太
+:END:
+** Reading rd-2095850-001
+:PROPERTIES:
+:TEXT: ばんた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2095850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 022bc58716a969b27d19923b0179dfc5993706478edd26fd12e99b1d9df06438
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- vulg
+** English glosses
+- watchman (implies low rank or burakumin status)
+** Ukrainian glosses
+*** uk-s-2095850-001-001
+:PROPERTIES:
+:END:
+- text :: нічний сторож
+** Learner notes
+*** note-s-2095850-001-001
+:PROPERTIES:
+:END:
+- UK :: Вульгарне; натякало на низький статус чи походження з буракумін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2095850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 時代劇で「番太」という言葉が使われていた。
+- READING :: じだいげきで「ばんた」ということばがつかわれていた。
+- UK :: В історичній драмі вжили слово «банта».
+- FOCUS :: 番太
+
+* Sense s-2095850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 354042a8fbd341919c6805b232edf035ea348abb54ad196019bba06b7d3f9e18
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2095850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wächter
+*** en-s-2095850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachtwächter (überwiegend aus der untersten Schicht; in der Edo-Zeit)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2095850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2095850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ばんた

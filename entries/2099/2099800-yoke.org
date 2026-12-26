@@ -1,0 +1,216 @@
+#+TITLE: 除け
+#+JMDICT_ID: 2099800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よけ
+#+ROMAJI: yoke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2099800-001
+:PROPERTIES:
+:TEXT: 除け
+:END:
+** Written form wf-2099800-002
+:PROPERTIES:
+:TEXT: 避け
+:END:
+** Reading rd-2099800-001
+:PROPERTIES:
+:TEXT: よけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2099800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9a6dcb62456ce4abfeb6f8a778eaa09e741ce995b32583ee4ed0de94b47b0025
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n-suf
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- protection
+- repellent
+** Ukrainian glosses
+*** uk-s-2099800-001-001
+:PROPERTIES:
+:END:
+- text :: захист; засіб від чогось
+** Learner notes
+*** note-s-2099800-001-001
+:PROPERTIES:
+:END:
+- UK :: Суфікс: 虫よけ — засіб від комах. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2099800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山に行く前に虫よけのスプレーを買った。
+- READING :: やまにいくまえにむしよけのすぷれーをかった。
+- UK :: Перед походом у гори я купив спрей від комах.
+- FOCUS :: よけ
+
+* Sense s-2099800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ed9ac2076ba2e870aa139294caf6289bef029714ea08af5b46a5270762f4d7b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099800-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: afwering
+*** en-s-2099800-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: afweer
+*** en-s-2099800-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wering
+*** en-s-2099800-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bescherming
+*** en-s-2099800-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: scherm
+** Ukrainian glosses
+
+* Sense s-2099800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e7c21f59151590a5fb3b14c870c2b433befe7ee0633faa526a5c3d9836fdff98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099800-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: -wering
+*** en-s-2099800-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: -scherm
+** Ukrainian glosses
+
+* Sense s-2099800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b213563a839738a89746ee32f5f82dca6a1fa1c97ed511ae794eaef49e749bbc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099800-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (защитное приспособление любого типа)
+** Ukrainian glosses
+
+* Sense s-2099800-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 1d4289b2cd8dc00100ff5d323f48e91adb5442f882b9480c9b62ec00a3001bd7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099800-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: protección
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2099800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2099800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: よけ
+** Accent accent-rd-2099800-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2099800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: よけ
