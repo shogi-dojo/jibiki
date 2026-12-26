@@ -1,0 +1,118 @@
+#+TITLE: ニッカ
+#+JMDICT_ID: 2112810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ニッカ
+#+ROMAJI: nikka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2112810-001
+:PROPERTIES:
+:TEXT: ニッカ
+:NO_KANJI: false
+:END:
+** Reading rd-2112810-002
+:PROPERTIES:
+:TEXT: ニッカー
+:NO_KANJI: false
+:END:
+
+* Sense s-2112810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3bb217f16dbbc2a4c9470fbbd598a24dafd95a5fb5e38c8ba57fac382f5666cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- ニッカーボッカー
+** English glosses
+- knickerbockers
+** Ukrainian glosses
+*** uk-s-2112810-001-001
+:PROPERTIES:
+:END:
+- text :: бриджі; нікербокери
+** Learner notes
+*** note-s-2112810-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2112810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 登山の時はニッカをはく。
+- READING :: とざんのときはにっかをはく。
+- UK :: У гори я вдягаю бриджі.
+- FOCUS :: ニッカ
+
+* Sense s-2112810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 778ddef1d7be8ae1d4117a168c00f8ae5a4e6fef72bd0cb6da487cc8243afa4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2112810-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: térdnadrág
+** Ukrainian glosses
+
+* Sense s-2112810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 23bd059773da7d8bb8cd71ba0c0e197504b52b79000abc31a362b415f4a5c804
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2112810-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) knicker bockers) спортивные брюки
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2112810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2112810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ニッカー

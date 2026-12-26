@@ -1,0 +1,183 @@
+#+TITLE: 伊予柑
+#+JMDICT_ID: 2111760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いよかん
+#+ROMAJI: iyokan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2111760-001
+:PROPERTIES:
+:TEXT: 伊予柑
+:END:
+** Reading rd-2111760-001
+:PROPERTIES:
+:TEXT: いよかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2111760-002
+:PROPERTIES:
+:TEXT: イヨカン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2111760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 961cfba86fae4e58ffc5a0acb7fd46b9921e51addc0f79bdafe26e867edd78aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- iyokan (Citrus iyo)
+** Ukrainian glosses
+*** uk-s-2111760-001-001
+:PROPERTIES:
+:END:
+- text :: ійокан
+** Learner notes
+*** note-s-2111760-001-001
+:PROPERTIES:
+:END:
+- UK :: Японський цитрус. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2111760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 愛媛でイヨカンを買った。
+- READING :: えひめでいよかんをかった。
+- UK :: В Ехіме я купив ійокан.
+- FOCUS :: イヨカン
+
+* Sense s-2111760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d6f314643daad0d3f34184cace2199990723e9f9152b6ddbb44d35a893c686c1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2111760-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} Iyo-sinaasappel
+*** en-s-2111760-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Citrus iyo
+** Ukrainian glosses
+
+* Sense s-2111760-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3d4ff288fe068b7768638e2226682aa26b56581c678cfe49a5dd2b87b5b3fb17
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2111760-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Iyokan (immergrüner Zitrusfrucht-Strauch)
+** Ukrainian glosses
+
+* Sense s-2111760-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 72ff4d6ce43b5f4d07bca509ea8d8aee0d39271313d72cbca82f78cc8f9188c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2111760-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: iyokan
+*** en-s-2111760-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cítrico iyo
+*** en-s-2111760-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tipo de fruta cítrica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2111760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2111760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: いよかん
+** Accent accent-rd-2111760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2111760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: イヨカン

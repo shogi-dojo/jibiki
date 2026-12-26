@@ -1,0 +1,114 @@
+#+TITLE: 襤褸っちい
+#+JMDICT_ID: 2111720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぼろっちい
+#+ROMAJI: borotchii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2111720-001
+:PROPERTIES:
+:TEXT: 襤褸っちい
+:END:
+*** Information
+- rK
+** Reading rd-2111720-001
+:PROPERTIES:
+:TEXT: ぼろっちい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2111720-002
+:PROPERTIES:
+:TEXT: ボロっちい
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2111720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e25c260bc68cf224ab730b5ab6d034139bffb762abf1f82a7558c0d37cb254e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-i
+*** Miscellaneous and register
+- uk
+- col
+*** Cross-references
+- ボロい
+** English glosses
+- worn-out
+- run-down
+- beat-up
+- shabby
+- dilapidated
+** Ukrainian glosses
+*** uk-s-2111720-001-001
+:PROPERTIES:
+:END:
+- text :: пошарпаний; занедбаний
+** Learner notes
+*** note-s-2111720-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2111720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ぼろっちいアパートに住んでいる。
+- READING :: ぼろっちいあぱーとにすんでいる。
+- UK :: Я живу в пошарпаному будинку.
+- FOCUS :: ぼろっちい
+
+* Pronunciation
+** Accent accent-rd-2111720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2111720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぼろっちい
+** Accent accent-rd-2111720-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2111720-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ボロっちい

@@ -1,0 +1,161 @@
+#+TITLE: 一暴十寒
+#+JMDICT_ID: 2108980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いちばくじっかん
+#+ROMAJI: ichibakujikkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2108980-001
+:PROPERTIES:
+:TEXT: 一暴十寒
+:END:
+** Reading rd-2108980-001
+:PROPERTIES:
+:TEXT: いちばくじっかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2108980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5669855fd597de6a44784772dde9938bb596f7c80033db602ccd17e4d1cd09f7
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Miscellaneous and register
+- yoji
+*** Sense information
+- from Mencius
+** English glosses
+- bursts of exertion will fail to bear fruit if interrupted by long periods of idleness
+** Ukrainian glosses
+*** uk-s-2108980-001-001
+:PROPERTIES:
+:END:
+- text :: спалах зусиль марний, якщо за ним довгий відпочинок
+** Learner notes
+*** note-s-2108980-001-001
+:PROPERTIES:
+:END:
+- UK :: Чотириієрогліфний вираз.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2108980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6bfc195fdf6a38a821ca055cbec19599f71ffb0f525184efd080e77087339240
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Miscellaneous and register
+- yoji
+** English glosses
+- strenuous efforts, unless sustained, are to no avail
+** Ukrainian glosses
+*** uk-s-2108980-002-001
+:PROPERTIES:
+:END:
+- text :: зусилля без постійності марні
+** Learner notes
+*** note-s-2108980-002-001
+:PROPERTIES:
+:END:
+- UK :: Чотириієрогліфний вираз.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2108980-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎日少しずつ続けないと一暴十寒で終わってしまう。
+- READING :: まいにちすこしずつつづけないといちばくじっかんでおわってしまう。
+- UK :: Якщо не працювати потроху щодня, усі зусилля будуть марні.
+- FOCUS :: 一暴十寒
+
+* Sense s-2108980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: df3719e6e8c9892ded7a272b2927f5a246dce2e0d290b37eb007f1b5d5a1ab22
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2108980-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: los grandes esfuerzos para llevar fruta fallarán si se interrumpe por largos periodos de ociocidad
+** Ukrainian glosses
+
+* Sense s-2108980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5fad2ce45a962c46cfd828610914a34d0e024f5a02a4d898456c400f433721bc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2108980-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: esfuerzos agotadores, al menos sostenuido no son en vano(Mencius)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2108980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2108980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: いちばくじっかん
+** Accent accent-rd-2108980-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2108980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: いちばくじっかん

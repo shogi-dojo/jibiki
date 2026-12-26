@@ -1,0 +1,171 @@
+#+TITLE: 貝合わせ
+#+JMDICT_ID: 2112520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいあわせ
+#+ROMAJI: kaiawase
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2112520-001
+:PROPERTIES:
+:TEXT: 貝合わせ
+:END:
+** Written form wf-2112520-002
+:PROPERTIES:
+:TEXT: 貝合せ
+:END:
+** Reading rd-2112520-001
+:PROPERTIES:
+:TEXT: かいあわせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2112520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 60f2001829f606f68002dee0cd8b8dc02e0f9eefe766e4598325759909b1e676
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kai-awase
+*** en-s-2112520-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heian-period shell-matching game
+** Ukrainian glosses
+*** uk-s-2112520-001-001
+:PROPERTIES:
+:END:
+- text :: кайавасе (гра в пари мушель)
+** Learner notes
+*** note-s-2112520-001-001
+:PROPERTIES:
+:END:
+- UK :: Гра періоду Хейан.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2112520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 正月に家族で貝合わせをして遊んだ。
+- READING :: しょうがつにかぞくでかいあわせをしてあそんだ。
+- UK :: На Новий рік ми всією родиною грали в кайавасе.
+- FOCUS :: 貝合わせ
+
+* Sense s-2112520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 119cf9c52e3bd8a017046d1934dd203d7e63dde32c3bf3787abf79773151492c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- 物合わせ
+** English glosses
+- kai-awase
+*** en-s-2112520-002-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heian-period shell comparison game
+** Ukrainian glosses
+*** uk-s-2112520-002-001
+:PROPERTIES:
+:END:
+- text :: кайавасе (змагання мушель)
+** Learner notes
+*** note-s-2112520-002-001
+:PROPERTIES:
+:END:
+- UK :: Історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2112520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4ef6132d00e92475d4fe7d438bb550ce16883dd454f56541c2573a6a8b9dc1ee
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+- vulg
+** English glosses
+- tribadism
+- tribbing
+** Ukrainian glosses
+*** uk-s-2112520-003-001
+:PROPERTIES:
+:END:
+- text :: трибадизм
+** Learner notes
+*** note-s-2112520-003-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, вульгарне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2112520-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a151e0f434cde6a73e25db273549e781befa8634127493e287975e22d26b2ade
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2112520-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spiel mit Muscheln (der Adligen der Heian-Zeit)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2112520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2112520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かいあわせ

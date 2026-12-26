@@ -1,0 +1,102 @@
+#+TITLE: わあわあ
+#+JMDICT_ID: 2109040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わあわあ
+#+ROMAJI: waawaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2109040-001
+:PROPERTIES:
+:TEXT: わあわあ
+:NO_KANJI: false
+:END:
+
+* Sense s-2109040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 37d7731719aaf6ce67c95b49b9a8f336c796b31b5ccb28a0c8d38cc86e3e223b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- loudly (wailing, making a noise, etc.)
+** Ukrainian glosses
+*** uk-s-2109040-001-001
+:PROPERTIES:
+:END:
+- text :: галасливо; з плачем
+** Learner notes
+*** note-s-2109040-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2109040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもがわあわあ泣いている。
+- READING :: こどもがわあわあないている。
+- UK :: Дитина голосно плаче.
+- FOCUS :: わあわあ
+
+* Sense s-2109040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6329675d3a8e81c0a328b2586d2158f86ddfd0641e675aebf172dcf9add2093
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2109040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: laut redend
+*** en-s-2109040-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: laute Stimme
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2109040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2109040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: わあわあ
