@@ -1,0 +1,181 @@
+#+TITLE: オギャー
+#+JMDICT_ID: 2060550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オギャー
+#+ROMAJI: ogyaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2060550-001
+:PROPERTIES:
+:TEXT: オギャー
+:NO_KANJI: false
+:END:
+** Reading rd-2060550-002
+:PROPERTIES:
+:TEXT: おぎゃー
+:NO_KANJI: false
+:END:
+** Reading rd-2060550-003
+:PROPERTIES:
+:TEXT: おぎゃあ
+:NO_KANJI: false
+:END:
+
+* Sense s-2060550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 04edc461f0d81e0b37b1ca3921b78d665f1b8c65e8dc07b597d9ae537299ad2c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- whaaa
+- wah-wah
+- crying (of a newborn)
+- mewling
+- wailing
+** Ukrainian glosses
+*** uk-s-2060550-001-001
+:PROPERTIES:
+:END:
+- text :: уа-уа (плач немовляти)
+** Learner notes
+*** note-s-2060550-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2060550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 午前三時、赤ちゃんがオギャーと元気に生まれた。
+- READING :: ごぜんさんじ、あかちゃんがおぎゃーとげんきにうまれた。
+- UK :: О третій ночі з гучним «уа-уа» народилося немовля.
+- FOCUS :: オギャーと
+
+* Sense s-2060550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 518b2ec2e044f8e476a0770f131937b46ad3b479db6b3cee59c0e51526e06c9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060550-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gehuil van een baby
+** Ukrainian glosses
+
+* Sense s-2060550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e2dbac581eec428e6f3a758efcaf4700b978afc1b8534dc99b4e196aed93891d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rabäh!
+** Ukrainian glosses
+
+* Sense s-2060550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6bfb8a5262fad62eda2ffa28625044b7eef651c22b1464be0a2da2409a436195
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060550-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wäh! (weinen, weinende Stimme)
+** Ukrainian glosses
+
+* Sense s-2060550-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 2d619eafa64fa4e77afdf9ce83cdc69e6cb0f2706f98e6193c60e7656535983f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060550-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sírás
+** Ukrainian glosses
+
+* Sense s-2060550-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 873c9898c394858aca3bdc427d2c481aba211f7c284c5f1a353493cd3666d755
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060550-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ономат.) плача
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2060550-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2060550-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: おぎゃあ

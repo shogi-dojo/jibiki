@@ -1,0 +1,131 @@
+#+TITLE: 羽団扇楓
+#+JMDICT_ID: 2061910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はうちわかえで
+#+ROMAJI: hauchiwakaede
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2061910-001
+:PROPERTIES:
+:TEXT: 羽団扇楓
+:END:
+** Reading rd-2061910-001
+:PROPERTIES:
+:TEXT: はうちわかえで
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2061910-002
+:PROPERTIES:
+:TEXT: ハウチワカエデ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2061910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a65ed83c486812d3b15d3c1dbc8d86b0ebc44a12d38a05987a2ff22d026773d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese maple (Acer japonicum)
+** Ukrainian glosses
+*** uk-s-2061910-001-001
+:PROPERTIES:
+:END:
+- text :: клен японський
+** Learner notes
+*** note-s-2061910-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2061910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋になると、ハウチワカエデの葉が真っ赤になる。
+- READING :: あきになると、はうちわかえでのはがまっかになる。
+- UK :: Восени листя японського клена стає яскраво-червоним.
+- FOCUS :: ハウチワカエデ
+
+* Sense s-2061910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e49499844a0c2586647093b01c92b862d93e25eb59911353c08c88eb731da9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2061910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanischer Ahorn
+*** en-s-2061910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Acer japonicum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2061910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2061910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: はうちわかえで
+** Accent accent-rd-2061910-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2061910-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ハウチワカエデ

@@ -1,0 +1,116 @@
+#+TITLE: パサつく
+#+JMDICT_ID: 2065040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パサつく
+#+ROMAJI: pasatsuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2065040-001
+:PROPERTIES:
+:TEXT: パサつく
+:NO_KANJI: false
+:END:
+** Reading rd-2065040-002
+:PROPERTIES:
+:TEXT: ぱさつく
+:NO_KANJI: false
+:END:
+
+* Sense s-2065040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ade65f6d82538ea09f87954d04a8074d0f92f7befe6d382d24054602d30aaf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+** English glosses
+- to dry out
+- to become dry (and brittle)
+- to go stale
+** Ukrainian glosses
+*** uk-s-2065040-001-001
+:PROPERTIES:
+:END:
+- text :: пересихати; черствіти
+** Learner notes
+*** note-s-2065040-001-001
+:PROPERTIES:
+:END:
+- UK :: Про волосся, хліб.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2065040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬は空気が乾燥して、髪がパサつく。
+- READING :: ふゆはくうきがかんそうして、かみがぱさつく。
+- UK :: Узимку повітря сухе, і волосся пересихає.
+- FOCUS :: パサつく
+
+* Sense s-2065040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad45e233988dc92b7c591ba625136121704fb9aa3059d54f99f292b259be8aa5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2065040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: trocken und spröde sein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2065040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2065040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: パサつく
+** Accent accent-rd-2065040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2065040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぱさつく

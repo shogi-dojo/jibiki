@@ -1,0 +1,80 @@
+#+TITLE: 該
+#+JMDICT_ID: 2064100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がい
+#+ROMAJI: gai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2064100-001
+:PROPERTIES:
+:TEXT: 該
+:END:
+** Reading rd-2064100-001
+:PROPERTIES:
+:TEXT: がい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2064100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b984fbb6b15444bfb4ecc12e99e036f0f984ac8788ddee56277978103dc539dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pref
+** English glosses
+- said
+- matter in question
+** Ukrainian glosses
+*** uk-s-2064100-001-001
+:PROPERTIES:
+:END:
+- text :: зазначений; згаданий
+** Learner notes
+*** note-s-2064100-001-001
+:PROPERTIES:
+:END:
+- UK :: Префікс, офіційне: 該事件.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2064100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 警察は該事件について詳しく調べている。
+- READING :: けいさつはがいじけんについてくわしくしらべている。
+- UK :: Поліція ретельно розслідує зазначений випадок.
+- FOCUS :: 該
+
+* Pronunciation
+** Accent accent-rd-2064100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2064100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がい

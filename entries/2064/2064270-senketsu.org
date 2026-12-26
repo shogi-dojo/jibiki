@@ -1,0 +1,131 @@
+#+TITLE: 羶血
+#+JMDICT_ID: 2064270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんけつ
+#+ROMAJI: senketsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2064270-001
+:PROPERTIES:
+:TEXT: 羶血
+:END:
+** Written form wf-2064270-002
+:PROPERTIES:
+:TEXT: 膻血
+:END:
+*** Information
+- iK
+** Reading rd-2064270-001
+:PROPERTIES:
+:TEXT: せんけつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2064270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 74dd66e4202ebb76179c5fa7fe020a6bec9bd824f4b67b4fd8270cedd487ddbb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+** English glosses
+- stink of blood or meat
+** Ukrainian glosses
+*** uk-s-2064270-001-001
+:PROPERTIES:
+:END:
+- text :: сморід крові чи м'яса
+** Learner notes
+*** note-s-2064270-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідковживане.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2064270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 台所には、まだ羶血のにおいが残っていた。
+- READING :: だいどころには、まだせんけつのにおいがのこっていた。
+- UK :: На кухні ще стояв сморід сирого м'яса й крові.
+- FOCUS :: 羶血
+
+* Sense s-2064270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a9bcc324be8c7b57d7e705be7f23f666a8edadc5dbd070ce21abfcb78ef9153e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+- derog
+** English glosses
+- meat-eating barbarian
+- Westerner
+** Ukrainian glosses
+*** uk-s-2064270-002-001
+:PROPERTIES:
+:END:
+- text :: варвари-м'ясоїди (зневажливо про іноземців)
+** Learner notes
+*** note-s-2064270-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле, зневажливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2064270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2064270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: せんけつ
+** Accent accent-rd-2064270-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2064270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: せんけつ

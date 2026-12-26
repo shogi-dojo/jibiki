@@ -1,0 +1,118 @@
+#+TITLE: 脱磁
+#+JMDICT_ID: 2061880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だつじ
+#+ROMAJI: datsuji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2061880-001
+:PROPERTIES:
+:TEXT: 脱磁
+:END:
+** Reading rd-2061880-001
+:PROPERTIES:
+:TEXT: だつじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2061880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 72e923aca435b2df42bf4d0d3f4c891499c77c0eeae52c4ce1651309dae4b21b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- demagnetization
+- demagnetisation
+- degaussing
+** Ukrainian glosses
+*** uk-s-2061880-001-001
+:PROPERTIES:
+:END:
+- text :: розмагнічування
+** Learner notes
+*** note-s-2061880-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика; як дієслово — 脱磁する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2061880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 磁気を帯びたドライバーを脱磁した。
+- READING :: じきをおびたどらいばーをだつじした。
+- UK :: Я розмагнітив намагнічену викрутку.
+- FOCUS :: 脱磁した
+
+* Sense s-2061880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 438788bfde0f0df19ba4c04e7d7208b46561a3d5bf5bf929bd6168759558eb87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2061880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entmagnetisierung
+** Ukrainian glosses
+
+* Sense s-2061880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ee9f876f8107ab1dc2711016e8c4171850c3ee937e5388b035295d3aec3d9294
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2061880-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lemágnesezés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2061880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2061880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: だつじ

@@ -1,0 +1,174 @@
+#+TITLE: 園生
+#+JMDICT_ID: 2062510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんせい
+#+ROMAJI: ensei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2062510-001
+:PROPERTIES:
+:TEXT: 園生
+:END:
+** Reading rd-2062510-001
+:PROPERTIES:
+:TEXT: えんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2062510-002
+:PROPERTIES:
+:TEXT: そのう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2062510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f1830f4640004d2b38470a6528e7e6f03b340340e1bae14874509bef0418dcee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- garden (esp. with trees)
+- park
+** Ukrainian glosses
+*** uk-s-2062510-001-001
+:PROPERTIES:
+:END:
+- text :: сад; парк
+** Learner notes
+*** note-s-2062510-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, поетичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2062510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春の園生には、桜や桃の花が咲き乱れていた。
+- READING :: はるのえんせいには、さくらやもものはながさきみだれていた。
+- UK :: У весняному саду буйно цвіли сакури й персики.
+- FOCUS :: 園生
+
+* Sense s-2062510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3a72aab163d8a34da2938d628ba4ab3c3bbf0fda840968a6da171dc14f7ec075
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2062510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Garten (schmückende Bez.)
+*** en-s-2062510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ensei
+** Ukrainian glosses
+
+* Sense s-2062510-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ac77690b28ed3e1bb6976a2459f48fb66cc1e42f78c43d2c1b88ba8206a7ff96
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2062510-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vadaskert
+** Ukrainian glosses
+
+* Sense s-2062510-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: bcad06b42fdf873022ab1bc8b9978ed7dc1502a1d61f84869e2972fd654a2355
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2062510-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jardín (esp. con árboles)
+*** en-s-2062510-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: parque
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2062510-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2062510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: そのう
+** Accent accent-rd-2062510-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2062510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: そのう

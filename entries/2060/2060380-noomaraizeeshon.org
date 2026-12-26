@@ -1,0 +1,130 @@
+#+TITLE: ノーマライゼーション
+#+JMDICT_ID: 2060380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ノーマライゼーション
+#+ROMAJI: noomaraizeeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2060380-001
+:PROPERTIES:
+:TEXT: ノーマライゼーション
+:NO_KANJI: false
+:END:
+** Reading rd-2060380-002
+:PROPERTIES:
+:TEXT: ノーマリゼーション
+:NO_KANJI: false
+:END:
+
+* Sense s-2060380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a166a8c8185a20cf727b927b539e8ffb4c801a7e7ea3c5d3c4abc67c60d5cd65
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- normalization
+*** en-s-2060380-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: offering people with disabilities the same conditions as other people
+** Ukrainian glosses
+*** uk-s-2060380-001-001
+:PROPERTIES:
+:END:
+- text :: нормалізація (рівні умови для людей з інвалідністю)
+** Learner notes
+*** note-s-2060380-001-001
+:PROPERTIES:
+:END:
+- UK :: Соціальна політика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2060380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 町はノーマライゼーションの考えから、駅にエレベーターを付けた。
+- READING :: まちはのーまらいぜーしょんのかんがえから、えきにえれべーたーをつけた。
+- UK :: Дотримуючись принципу рівних можливостей, містечко встановило на станції ліфт.
+- FOCUS :: ノーマライゼーション
+
+* Sense s-2060380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c779cc5ea318c15eecdb7bba373926094aceb9a2b370119fa806bfc4d426117
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Normalisierung
+** Ukrainian glosses
+
+* Sense s-2060380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6919f87330cfb07e109863c8a91271f6061ef7aa2c51481124bea55d4c47c365
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060380-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: normalizáló izzítás
+*** en-s-2060380-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szabványosítás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2060380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2060380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ノーマリゼーション

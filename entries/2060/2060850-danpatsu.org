@@ -1,0 +1,102 @@
+#+TITLE: 弾発
+#+JMDICT_ID: 2060850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だんぱつ
+#+ROMAJI: danpatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2060850-001
+:PROPERTIES:
+:TEXT: 弾発
+:END:
+** Reading rd-2060850-001
+:PROPERTIES:
+:TEXT: だんぱつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2060850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 14e757081b3a962b952e6443b787b0d99aa2d2c53bdda42c3650814885c089cb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Sense information
+- from 弾力 and 発条
+** English glosses
+- elasticity
+- elastic material (spring, etc.)
+** Ukrainian glosses
+*** uk-s-2060850-001-001
+:PROPERTIES:
+:END:
+- text :: пружність; пружний матеріал
+** Learner notes
+*** note-s-2060850-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення, техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2060850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この椅子はばねの弾発で座り心地がいい。
+- READING :: このいすはばねのだんぱつですわりごこちがいい。
+- UK :: Завдяки пружності пружин на цьому стільці зручно сидіти.
+- FOCUS :: 弾発
+
+* Sense s-2060850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d44c29e39a839fcef18d4990fc2cb337c57988e9e6f4f45d76d9d5ee5c41a39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2060850-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyúlékonyság
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2060850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2060850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: だんぱつ

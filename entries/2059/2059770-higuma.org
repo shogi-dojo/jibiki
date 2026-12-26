@@ -1,0 +1,183 @@
+#+TITLE: 羆
+#+JMDICT_ID: 2059770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヒグマ
+#+ROMAJI: higuma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2059770-001
+:PROPERTIES:
+:TEXT: 羆
+:END:
+** Reading rd-2059770-001
+:PROPERTIES:
+:TEXT: ヒグマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2059770-002
+:PROPERTIES:
+:TEXT: ひぐま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2059770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 437df5bf903ca9f12d4e254d7a28332ad171f5b876638ac898dc48bbc1533f25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- brown bear (Ursus arctos)
+** Ukrainian glosses
+*** uk-s-2059770-001-001
+:PROPERTIES:
+:END:
+- text :: бурий ведмідь
+** Learner notes
+*** note-s-2059770-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2059770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北海道の山にはヒグマがすんでいる。
+- READING :: ほっかいどうのやまにはひぐまがすんでいる。
+- UK :: У горах Хоккайдо водяться бурі ведмеді.
+- FOCUS :: ヒグマ
+
+* Sense s-2059770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 86448b55e66689b3c394ae5e8915a5f49e623f28d0a0b3063d05d94f466f636a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2059770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Braunbär
+*** en-s-2059770-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ursus arctos
+** Ukrainian glosses
+
+* Sense s-2059770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cd8e996a83465954e93a3fbf93284eb9843d0ad70db377b805574e4a19a3c77b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2059770-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: бурый медведь, Ursus arctos yesoensis (Lydekker.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2059770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2059770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ヒグマ
+** Accent accent-rd-2059770-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2059770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ヒグマ
+** Accent accent-rd-2059770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2059770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひぐま
+** Accent accent-rd-2059770-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2059770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひぐま

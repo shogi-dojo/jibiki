@@ -1,0 +1,178 @@
+#+TITLE: ばらつく
+#+JMDICT_ID: 2065020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばらつく
+#+ROMAJI: baratsuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2065020-001
+:PROPERTIES:
+:TEXT: ばらつく
+:NO_KANJI: false
+:END:
+** Reading rd-2065020-002
+:PROPERTIES:
+:TEXT: バラつく
+:NO_KANJI: false
+:END:
+
+* Sense s-2065020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ab579715b5e8a527af2cb8ddae1d6257a13e559518708c2cfc86fc9bd3d8228d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+*** Cross-references
+- ばらばら
+** English glosses
+- to rain (drops on the large side)
+- to go to pieces
+- to be taken apart
+** Ukrainian glosses
+*** uk-s-2065020-001-001
+:PROPERTIES:
+:END:
+- text :: накрапати великими краплями; розлазитися
+** Learner notes
+*** note-s-2065020-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2065020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 空が暗くなって、雨がばらついてきた。
+- READING :: そらがくらくなって、あめがばらついてきた。
+- UK :: Небо потемніло, і почало накрапати великими краплями.
+- FOCUS :: ばらついて
+
+* Sense s-2065020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 23b290a44143632b15550f45140d2293eaaf807b8d75f4236519ff7b65293c08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2065020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: streuen
+*** en-s-2065020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwanken
+*** en-s-2065020-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ungleichmäßig sein
+** Ukrainian glosses
+
+* Sense s-2065020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8616edde34302e1eeacb9838aef64e02d151f09b2f7e13579f78cdee64f716a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2065020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besprengen
+** Ukrainian glosses
+
+* Sense s-2065020-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2a178ae46b6e3eaa4260f71a6396cdbe445d77f3fa8dbdeefe085a3cd656f095
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2065020-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elhalmoz
+*** en-s-2065020-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: záporoz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2065020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2065020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ばらつく
+** Accent accent-rd-2065020-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2065020-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: バラつく

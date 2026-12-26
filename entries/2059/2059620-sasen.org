@@ -1,0 +1,98 @@
+#+TITLE: 鎖線
+#+JMDICT_ID: 2059620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: させん
+#+ROMAJI: sasen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2059620-001
+:PROPERTIES:
+:TEXT: 鎖線
+:END:
+** Reading rd-2059620-001
+:PROPERTIES:
+:TEXT: させん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2059620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 89eaacc0b7f9b7f8216f1f9ccacecc97191e4f623c1ce2dbda5aa4b0ff2e31e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chain line
+- dot-dash line
+** Ukrainian glosses
+*** uk-s-2059620-001-001
+:PROPERTIES:
+:END:
+- text :: штрихпунктирна лінія
+** Learner notes
+*** note-s-2059620-001-001
+:PROPERTIES:
+:END:
+- UK :: Креслення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2059620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図面では、中心線を鎖線で書く。
+- READING :: ずめんでは、ちゅうしんせんをさせんでかく。
+- UK :: На кресленні осьову лінію позначають штрихпунктиром.
+- FOCUS :: 鎖線
+
+* Sense s-2059620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c91de845ea1aa194bd275a6553e1e3d54342b0242aa3285b129bcf74bdef8c04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2059620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strichpunktlinie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2059620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2059620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: させん

@@ -1,0 +1,114 @@
+#+TITLE: 泥舟
+#+JMDICT_ID: 2064560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どろぶね
+#+ROMAJI: dorobune
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2064560-001
+:PROPERTIES:
+:TEXT: 泥舟
+:END:
+** Written form wf-2064560-002
+:PROPERTIES:
+:TEXT: 泥船
+:END:
+** Reading rd-2064560-001
+:PROPERTIES:
+:TEXT: どろぶね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2064560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e395c5f8f77c405abb74d7ca8f998bd68efab61c35116842b933197e89fd59fe
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- boat for transporting mud
+** Ukrainian glosses
+*** uk-s-2064560-001-001
+:PROPERTIES:
+:END:
+- text :: баржа для перевезення мулу
+** Learner notes
+*** note-s-2064560-001-001
+:PROPERTIES:
+:END:
+- UK :: Буквально.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2064560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f7afb98abd72c51071ee9e755d9ba90f3f769cfd0a71c2b013a24de931f6b09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- boat made from mud (in folktales)
+*** en-s-2064560-002-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: fig
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sinking ship
+** Ukrainian glosses
+*** uk-s-2064560-002-001
+:PROPERTIES:
+:END:
+- text :: човен із глини; «потопаючий корабель»
+** Learner notes
+*** note-s-2064560-002-001
+:PROPERTIES:
+:END:
+- UK :: Із казки; переносно — приречена справа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2064560-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの会社は泥舟だから、早く辞めたほうがいい。
+- READING :: あのかいしゃはどろぶねだから、はやくやめたほうがいい。
+- UK :: Та компанія — потопаючий корабель, тож краще скоріше звідти піти.
+- FOCUS :: 泥舟
+
+* Pronunciation
+** Accent accent-rd-2064560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2064560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: どろぶね
