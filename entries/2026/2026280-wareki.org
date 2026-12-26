@@ -1,0 +1,136 @@
+#+TITLE: 和暦
+#+JMDICT_ID: 2026280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: われき
+#+ROMAJI: wareki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2026280-001
+:PROPERTIES:
+:TEXT: 和暦
+:END:
+** Reading rd-2026280-001
+:PROPERTIES:
+:TEXT: われき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2026280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9dfd4024297d3553513a1c4596bce97870b12741fc82183a5d35067884a19431
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese calendar
+** Ukrainian glosses
+*** uk-s-2026280-001-001
+:PROPERTIES:
+:END:
+- text :: японський календар
+** Learner notes
+*** note-s-2026280-001-001
+:PROPERTIES:
+:END:
+- UK :: Ширше значення: японська календарна система загалом, зокрема старий місячно-сонячний календар.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2026280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 07c86dd5540b8e4292eb80c1052fd339bafa0aed8fcab4cc31ea084331056e04
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese imperial year
+** Ukrainian glosses
+*** uk-s-2026280-002-001
+:PROPERTIES:
+:END:
+- text :: японське літочислення за ерами; рік за японською ерою
+** Learner notes
+*** note-s-2026280-002-001
+:PROPERTIES:
+:END:
+- UK :: Рахунок років за девізами правління (令和, 平成 тощо) на противагу 西暦; досі вживається в офіційних документах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2026280-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 書類の生年月日は和暦で記入してください。
+- READING :: しょるいのせいねんがっぴはわれきできにゅうしてください。
+- UK :: Дату народження в документах вкажіть за японським літочисленням.
+- FOCUS :: 和暦
+
+* Sense s-2026280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 41d4531830753a889d9a37530929ec420a2878517ba6db6b9b72977d1c3f00b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2026280-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Zeitrechnung
+*** en-s-2026280-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Nengō
+*** en-s-2026280-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeitrechnung seit Gründung des japanischen Reiches bzw. Thronbesteigung Kammu-tennōs (1872 auf das Jahr 660 vor Christus festgelegt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2026280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2026280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: われき

@@ -1,0 +1,78 @@
+#+TITLE: 末尾再帰
+#+JMDICT_ID: 2021740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まつびさいき
+#+ROMAJI: matsubisaiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2021740-001
+:PROPERTIES:
+:TEXT: 末尾再帰
+:END:
+** Reading rd-2021740-001
+:PROPERTIES:
+:TEXT: まつびさいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2021740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3533c384e76a5696382f01d3c1dc622deb872d4a9df7ed6f645e2edc5341a75f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tail recursion
+** Ukrainian glosses
+*** uk-s-2021740-001-001
+:PROPERTIES:
+:END:
+- text :: хвостова рекурсія
+** Learner notes
+*** note-s-2021740-001-001
+:PROPERTIES:
+:END:
+- UK :: Рекурсивний виклик — остання дія функції; компілятор може перетворити його на цикл (末尾再帰最適化).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2021740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この関数は末尾再帰で書き直せる。
+- READING :: このかんすうはまつびさいきでかきなおせる。
+- UK :: Цю функцію можна переписати з хвостовою рекурсією.
+- FOCUS :: 末尾再帰
+
+* Sense s-2021740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b96f592cdd68eccbe611d6482477383d8d4f361ce2c162f5483a0f4ef734f4da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2021740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Endrekursion
+** Ukrainian glosses

@@ -1,0 +1,138 @@
+#+TITLE: ホッキ貝
+#+JMDICT_ID: 2027190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホッキかい
+#+ROMAJI: hokkikai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2027190-001
+:PROPERTIES:
+:TEXT: ホッキ貝
+:END:
+** Written form wf-2027190-002
+:PROPERTIES:
+:TEXT: 北寄貝
+:END:
+** Reading rd-2027190-001
+:PROPERTIES:
+:TEXT: ホッキかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ホッキ貝
+** Reading rd-2027190-002
+:PROPERTIES:
+:TEXT: ほっきがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 北寄貝
+
+* Sense s-2027190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 21383a0a9cd64611c91c6f57a9aa4abd55d43082194373ce4f4e91262f1768ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 姥貝
+** English glosses
+- Sakhalin surf clam (Pseudocardium sachalinense)
+** Ukrainian glosses
+*** uk-s-2027190-001-001
+:PROPERTIES:
+:END:
+- text :: сахалінська спізула (їстівний морський молюск)
+** Learner notes
+*** note-s-2027190-001-001
+:PROPERTIES:
+:END:
+- UK :: Делікатес північної Японії: суші, сашімі, рис із молюском. Також пишуть 北寄貝 чи ホッキガイ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2027190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホッキ貝の刺身は甘みがあっておいしい。
+- READING :: ほっきがいのさしみはあまみがあっておいしい。
+- UK :: Сашімі зі спізули солодкаве й дуже смачне.
+- FOCUS :: ホッキ貝
+
+* Sense s-2027190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2a069b36174373481724c736297bc54a3bca95793e7893b0bb585a3ea838c5c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2027190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Uba・gai (eine Trogmuschel)
+*** en-s-2027190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spisula sachalinensis
+** Ukrainian glosses
+
+* Sense s-2027190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 94943dbcb9b6ddfe313996d689ea5ccc781811e9a412597c01b39a47ce411a2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2027190-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) うばがい
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2027190-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2027190-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ほっきがい

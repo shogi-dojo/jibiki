@@ -1,0 +1,106 @@
+#+TITLE: 歌物
+#+JMDICT_ID: 2025620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うたもの
+#+ROMAJI: utamono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2025620-001
+:PROPERTIES:
+:TEXT: 歌物
+:END:
+** Written form wf-2025620-002
+:PROPERTIES:
+:TEXT: 唄物
+:END:
+** Reading rd-2025620-001
+:PROPERTIES:
+:TEXT: うたもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2025620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4376e4cf023555aea16374683a4666516094b2346d897fcccba22420642d5ff0
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- an utai (noh chant) piece for recitation
+** Ukrainian glosses
+*** uk-s-2025620-001-001
+:PROPERTIES:
+:END:
+- text :: п'єса утай для декламації (наспіви но)
+** Learner notes
+*** note-s-2025620-001-001
+:PROPERTIES:
+:END:
+- UK :: Уривок наспівів театру но, який виконують окремо, без танцю й костюмів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2025620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e452f460a1721bbb1e450cdbae552895d213c1b9f4bbaddcbbd029ae28dcede5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- accompanied singing in which the singing is emphasized over the instrumental part (emphasised)
+** Ukrainian glosses
+*** uk-s-2025620-002-001
+:PROPERTIES:
+:END:
+- text :: вокальний твір із супроводом, де головне — спів
+** Learner notes
+*** note-s-2025620-002-001
+:PROPERTIES:
+:END:
+- UK :: Жанровий термін традиційної музики (наґаута, джіута); протиставляється оповідним 語り物.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2025620-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 長唄は歌物に分類される。
+- READING :: ながうたはうたものにぶんるいされる。
+- UK :: Наґаута належить до вокальних жанрів із супроводом, де головне — спів.
+- FOCUS :: 歌物
+
+* Pronunciation
+** Accent accent-rd-2025620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2025620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: うたもの

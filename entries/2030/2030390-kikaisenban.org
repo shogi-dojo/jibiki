@@ -1,0 +1,151 @@
+#+TITLE: 奇怪千万
+#+JMDICT_ID: 2030390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きかいせんばん
+#+ROMAJI: kikaisenban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2030390-001
+:PROPERTIES:
+:TEXT: 奇怪千万
+:END:
+** Reading rd-2030390-001
+:PROPERTIES:
+:TEXT: きかいせんばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2030390-002
+:PROPERTIES:
+:TEXT: きっかいせんばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2030390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 57c0d0c2eca2c7bf8f0943298295492106e0b3cb0cc1422587731bef0cc7f35a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-na
+*** Miscellaneous and register
+- yoji
+** English glosses
+- very strange (mysterious, weird)
+- bizarre
+- monstrous
+- outrageous
+** Ukrainian glosses
+*** uk-s-2030390-001-001
+:PROPERTIES:
+:END:
+- text :: украй дивний; дивовижний; обурливий; неймовірний
+** Learner notes
+*** note-s-2030390-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше висловлює обурення чужою поведінкою, а не просто подив.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2030390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 理由もなく契約を破棄するとは奇怪千万だ。
+- READING :: りゆうもなくけいやくをはきするとはきかいせんばんだ。
+- UK :: Розірвати угоду без жодної причини — це просто обурливо.
+- FOCUS :: 奇怪千万
+
+* Sense s-2030390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f6b05b760922b900d49aba746d4c94bd74e897e9f3ed1ab9d19a87640e1d4a9e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2030390-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: irtózatos
+*** en-s-2030390-002-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rettenetes
+*** en-s-2030390-002-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szörnyű
+*** en-s-2030390-002-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyötrő
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2030390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2030390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: きかいせんばん
+** Accent accent-rd-2030390-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2030390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: きかいせんばん

@@ -1,0 +1,149 @@
+#+TITLE: エクスルブリス
+#+JMDICT_ID: 2028740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エクスルブリス
+#+ROMAJI: ekusuruburisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2028740-001
+:PROPERTIES:
+:TEXT: エクスルブリス
+:NO_KANJI: false
+:END:
+** Reading rd-2028740-002
+:PROPERTIES:
+:TEXT: エクスリブリス
+:NO_KANJI: false
+:END:
+
+* Sense s-2028740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee389c1dbe8fba54fb1d4ebc2ebb62977c2b0aa2f14c42ef020ba0f315ddc179
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2028740-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- ex libris
+- bookplate
+** Ukrainian glosses
+*** uk-s-2028740-001-001
+:PROPERTIES:
+:END:
+- text :: екслібрис; книжковий знак
+** Learner notes
+*** note-s-2028740-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне запозичення з латини; частіше кажуть 蔵書票 або 蔵書印.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2028740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父の本にはエクスルブリスが貼ってある。
+- READING :: そふのほんにはえくするぶりすがはってある。
+- UK :: У дідусевих книжках наклеєно екслібриси.
+- FOCUS :: エクスルブリス
+
+* Sense s-2028740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2eaaccf4e1e484353d12379061e7743cc88ddf07317a783c64aed2b1efb8011e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2028740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Exlibris
+** Ukrainian glosses
+
+* Sense s-2028740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c655418d32cfeefd8c04ebca46d37de88d0a6cad6432c7848429d0e537a37760
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2028740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((лат.) ex libris) экслибрис
+** Ukrainian glosses
+
+* Sense s-2028740-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8cb377cc52880d74c4e039bb09b78357881d65dfaf787f98bedf965bcf7a847f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2028740-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ex libris (lat:)
+*** en-s-2028740-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: libris
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2028740-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2028740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: エクスリブリス

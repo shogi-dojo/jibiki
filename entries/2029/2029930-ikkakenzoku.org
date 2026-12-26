@@ -1,0 +1,120 @@
+#+TITLE: 一家眷属
+#+JMDICT_ID: 2029930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いっかけんぞく
+#+ROMAJI: ikkakenzoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2029930-001
+:PROPERTIES:
+:TEXT: 一家眷属
+:END:
+** Written form wf-2029930-002
+:PROPERTIES:
+:TEXT: 一家眷族
+:END:
+** Reading rd-2029930-001
+:PROPERTIES:
+:TEXT: いっかけんぞく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2029930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c4b69b35d0486ee52e346578514bdb2314de3bf5c2f9ef9e6ffb6e3e14ab3fc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- yoji
+** English glosses
+- one's family, relations, and followers
+** Ukrainian glosses
+*** uk-s-2029930-001-001
+:PROPERTIES:
+:END:
+- text :: уся родина з ріднею і челяддю; уся рідня
+** Learner notes
+*** note-s-2029930-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; сьогодні часто жартівливо про всю велику родину, що зібралася разом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2029930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 正月には一家眷属が本家に集まる。
+- READING :: しょうがつにはいっかけんぞくがほんけにあつまる。
+- UK :: На Новий рік уся рідня з'їжджається до головного родинного дому.
+- FOCUS :: 一家眷属
+
+* Sense s-2029930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1b163febaecd497fe2007ff9492a5cdeda5da52059f998ef3c6fe06b249bfe39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2029930-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: familia propia, parientes, y seguidores
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2029930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2029930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いっかけんぞく
+** Accent accent-rd-2029930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2029930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いっかけんぞく

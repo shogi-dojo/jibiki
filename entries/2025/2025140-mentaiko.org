@@ -1,0 +1,148 @@
+#+TITLE: 明太子
+#+JMDICT_ID: 2025140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めんたいこ
+#+ROMAJI: mentaiko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2025140-001
+:PROPERTIES:
+:TEXT: 明太子
+:END:
+** Written form wf-2025140-002
+:PROPERTIES:
+:TEXT: めんたい子
+:END:
+*** Information
+- sK
+** Reading rd-2025140-001
+:PROPERTIES:
+:TEXT: めんたいこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2025140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 63e7960dd5fedc11198bd76775d46463a75309dc2032d20127d9700018acd7b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 明太・1
+** English glosses
+- walleye pollack roe (generally served salted and spiced with red pepper)
+** Ukrainian glosses
+*** uk-s-2025140-001-001
+:PROPERTIES:
+:END:
+- text :: ментайко (солона ікра минтаю з червоним перцем)
+** Learner notes
+*** note-s-2025140-001-001
+:PROPERTIES:
+:END:
+- UK :: Особливо славиться ментайко з Фукуоки; без перцю це たらこ. Кладуть в онігірі, пасту, на рис.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2025140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: おにぎりの具は明太子が一番好きだ。
+- READING :: おにぎりのぐはめんたいこがいちばんすきだ。
+- UK :: З начинок для онігірі мені найбільше смакує ментайко.
+- FOCUS :: 明太子
+
+* Sense s-2025140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 90feacd552a49cd68088938b7c0ee9ffdfa247f0485c6939d0b77375ae35886f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2025140-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} gezouten en met rode paprika gekruide kuit van de pollak
+*** en-s-2025140-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kabeljauw
+** Ukrainian glosses
+
+* Sense s-2025140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e2e79054187c490edb7c0a574cf174a55a1f72fe81961a7a0d41f4707cc4f450
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2025140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (i. A. gesalzener und in rotem Pfeffer eingelegter)Seelachsrogen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2025140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2025140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: めんたいこ
+** Accent accent-rd-2025140-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2025140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: めんたいこ

@@ -1,0 +1,97 @@
+#+TITLE: 行楽日和
+#+JMDICT_ID: 2030880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうらくびより
+#+ROMAJI: kourakubiyori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2030880-001
+:PROPERTIES:
+:TEXT: 行楽日和
+:END:
+** Reading rd-2030880-001
+:PROPERTIES:
+:TEXT: こうらくびより
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2030880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f808f3b8845de56741c7f06ea159562bfb483cb1f331f119bc842c4f61cba3b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ideal weather for an outing
+** Ukrainian glosses
+*** uk-s-2030880-001-001
+:PROPERTIES:
+:END:
+- text :: чудова погода для прогулянок; погода для відпочинку на природі
+** Learner notes
+*** note-s-2030880-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичне в прогнозах погоди, особливо весною й восени: 絶好の行楽日和.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2030880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 週末は晴れて、絶好の行楽日和になりそうだ。
+- READING :: しゅうまつははれて、ぜっこうのこうらくびよりになりそうだ。
+- UK :: На вихідних обіцяють сонце — ідеальна погода для прогулянок.
+- FOCUS :: 行楽日和
+
+* Sense s-2030880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2819153ba7b7b5ed222ebe514d87cff7262527e3150a0942495d206af42a72a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2030880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausflugswetter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2030880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2030880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こうらくびより

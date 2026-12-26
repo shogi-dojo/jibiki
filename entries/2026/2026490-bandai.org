@@ -1,0 +1,102 @@
+#+TITLE: 番代
+#+JMDICT_ID: 2026490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばんだい
+#+ROMAJI: bandai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2026490-001
+:PROPERTIES:
+:TEXT: 番代
+:END:
+** Reading rd-2026490-001
+:PROPERTIES:
+:TEXT: ばんだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2026490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2f7162922bea6ccd577b1587f384a87c8651818b77bbfda05d7d2b11dc12a01a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- taking turns
+** Ukrainian glosses
+*** uk-s-2026490-001-001
+:PROPERTIES:
+:END:
+- text :: почерговість; черговість
+** Learner notes
+*** note-s-2026490-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле, книжне; нині кажуть 交代 чи 輪番. Вживається переважно у звороті 番代で — по черзі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2026490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の見張りは番代で務めることになった。
+- READING :: よるのみはりはばんだいでつとめることになった。
+- UK :: Вирішили нести нічну варту по черзі.
+- FOCUS :: 番代
+
+* Sense s-2026490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7d6df4b282dfc0ab1751be26bd5482c48bd1851bc3af52d9f6cf587b6d56a3a2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- relieving the guard
+** Ukrainian glosses
+*** uk-s-2026490-002-001
+:PROPERTIES:
+:END:
+- text :: зміна варти
+** Learner notes
+*** note-s-2026490-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: також той, хто заступає на варту замість попереднього.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2026490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2026490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ばんだい

@@ -1,0 +1,108 @@
+#+TITLE: 直帰
+#+JMDICT_ID: 2021750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょっき
+#+ROMAJI: chokki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2021750-001
+:PROPERTIES:
+:TEXT: 直帰
+:END:
+** Reading rd-2021750-001
+:PROPERTIES:
+:TEXT: ちょっき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2021750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80bc8b32a5f1263d48f9b23b4cbaaf7478d309c35a692b59f1f27586fc2299cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- going straight home (without first returning to one's workplace)
+- returning home directly
+** Ukrainian glosses
+*** uk-s-2021750-001-001
+:PROPERTIES:
+:END:
+- text :: повернення просто додому (без заходу в офіс)
+** Learner notes
+*** note-s-2021750-001-001
+:PROPERTIES:
+:END:
+- UK :: Діловий термін; у парі 直行直帰 — їхати з дому одразу до клієнта й звідти додому. Протилежне — 帰社.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2021750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日は取引先から直帰します。
+- READING :: きょうはとりひきさきからちょっきします。
+- UK :: Сьогодні від клієнта я поїду просто додому, до офісу не повертатимусь.
+- FOCUS :: 直帰します
+
+* Sense s-2021750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 65f51bd5eebab69500b9997970d5271b8fa7aa0e4b3a8fd235422f9c54db3320
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2021750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: von einer Dienstreise direkt nach Hause zurückkehren (also nicht erst noch in die Firma gehen)
+*** en-s-2021750-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: direkte Heimkehr von einer Dienstreise (d.h. man kommt am Rückkehrtag nicht mehr zur Firma zurück)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2021750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2021750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ちょっき

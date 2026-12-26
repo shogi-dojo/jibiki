@@ -1,0 +1,101 @@
+#+TITLE: 生け間
+#+JMDICT_ID: 2028210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いけま
+#+ROMAJI: ikema
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2028210-001
+:PROPERTIES:
+:TEXT: 生け間
+:END:
+** Written form wf-2028210-002
+:PROPERTIES:
+:TEXT: 活け間
+:END:
+** Reading rd-2028210-001
+:PROPERTIES:
+:TEXT: いけま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2028210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 71c8b0623cfcba6f5446fba5acb4b3500e7a74db99d7d494aa2cb54998727991
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- compartment in a fishing boat with seawater for reviving or keeping alive fresh fish or bait
+** Ukrainian glosses
+*** uk-s-2028210-001-001
+:PROPERTIES:
+:END:
+- text :: садок для живої риби (у рибальському човні); живильний відсік
+** Learner notes
+*** note-s-2028210-001-001
+:PROPERTIES:
+:END:
+- UK :: Відсік із проточною морською водою, де тримають живу рибу чи наживку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2028210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 釣った魚を生け間に入れておいた。
+- READING :: つったさかなをいけまにいれておいた。
+- UK :: Спійману рибу я пустив у садок на човні.
+- FOCUS :: 生け間
+
+* Sense s-2028210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 07e6ac95d708ddb04caa99b1dcb3a5c975e8c9816f6c59bf0644d8040cc413b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2028210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fischtank, in dem auf einem Boot Fische am leben gehalten werden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2028210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2028210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いけま

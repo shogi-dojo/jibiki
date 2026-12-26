@@ -1,0 +1,157 @@
+#+TITLE: 粗塩
+#+JMDICT_ID: 2029350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あらじお
+#+ROMAJI: arajio
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2029350-001
+:PROPERTIES:
+:TEXT: 粗塩
+:END:
+** Written form wf-2029350-002
+:PROPERTIES:
+:TEXT: あら塩
+:END:
+** Written form wf-2029350-003
+:PROPERTIES:
+:TEXT: 荒塩
+:END:
+** Reading rd-2029350-001
+:PROPERTIES:
+:TEXT: あらじお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2029350-002
+:PROPERTIES:
+:TEXT: あらしお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2029350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 094c0165240b5a80e133dc2fc8522adad2e493f5f8301759c6674fcabb7cec35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- coarse salt
+- unrefined salt
+** Ukrainian glosses
+*** uk-s-2029350-001-001
+:PROPERTIES:
+:END:
+- text :: крупна сіль; нерафінована морська сіль
+** Learner notes
+*** note-s-2029350-001-001
+:PROPERTIES:
+:END:
+- UK :: Вологіша й м'якша на смак за кухонну 食塩; уживають і в обрядах очищення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2029350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 肉に粗塩を振って焼いた。
+- READING :: にくにあらじおをふってやいた。
+- UK :: Я посипав м'ясо крупною сіллю й підсмажив.
+- FOCUS :: 粗塩
+
+* Sense s-2029350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f04952ea7f87cb42166506d6729029cabc5d9047e2747d04cbf42b281510c10d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2029350-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grof zout
+** Ukrainian glosses
+
+* Sense s-2029350-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8a7d3dc4fc7a0ab0c20d84c11c387d52033f940670d3480fbf6220025ea6ffb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2029350-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grobkörniges Salz
+** Ukrainian glosses
+
+* Sense s-2029350-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 44f0ee01b3547d5c0aecf83771d68b0d00c7ad86655794d08cb5746a2a50cb68
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2029350-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tengeri só
+*** en-s-2029350-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tengeri bepárolt só
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2029350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2029350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: あらじお

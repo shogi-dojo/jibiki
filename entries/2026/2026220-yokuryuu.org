@@ -1,0 +1,144 @@
+#+TITLE: 翼竜
+#+JMDICT_ID: 2026220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よくりゅう
+#+ROMAJI: yokuryuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2026220-001
+:PROPERTIES:
+:TEXT: 翼竜
+:END:
+** Written form wf-2026220-002
+:PROPERTIES:
+:TEXT: 翼龍
+:END:
+** Reading rd-2026220-001
+:PROPERTIES:
+:TEXT: よくりゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2026220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 92883b02f1a1df314202f4cc4b925848bdca6cc1d1f257212c7d6e136ccd46f8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pterosaur
+** Ukrainian glosses
+*** uk-s-2026220-001-001
+:PROPERTIES:
+:END:
+- text :: птерозавр; летючий ящір
+** Learner notes
+*** note-s-2026220-001-001
+:PROPERTIES:
+:END:
+- UK :: Птерозаври не належать до динозаврів, хоча жили поруч із ними; відомий приклад — プテラノドン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2026220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館の天井から翼竜の骨格がつり下げられている。
+- READING :: はくぶつかんのてんじょうからよくりゅうのこっかくがつりさげられている。
+- UK :: Зі стелі музею звисає скелет птерозавра.
+- FOCUS :: 翼竜
+
+* Sense s-2026220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1c61df8208725209c18c99abcb11e0f667fe15f1b73a2ede06be651d4e53cb9a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2026220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pterodaktylus
+*** en-s-2026220-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flugsaurier
+** Ukrainian glosses
+
+* Sense s-2026220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0232a69b9a732e66b4fabddfe9358999402b503da60133975fa060c8ef220913
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2026220-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pterosaurio
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2026220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2026220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よくりゅう
+** Accent accent-rd-2026220-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2026220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よくりゅう

@@ -1,0 +1,112 @@
+#+TITLE: タスマニアデビル
+#+JMDICT_ID: 2026140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タスマニアデビル
+#+ROMAJI: tasumaniadebiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2026140-001
+:PROPERTIES:
+:TEXT: タスマニアデビル
+:NO_KANJI: false
+:END:
+** Reading rd-2026140-002
+:PROPERTIES:
+:TEXT: タスマニア・デビル
+:NO_KANJI: false
+:END:
+
+* Sense s-2026140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e82fd2b29b84a99eed7625cd536c7417c8a23e5c368d8bf2b5baf4635586a78c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Tasmanian devil (Sarcophilus harrisii)
+** Ukrainian glosses
+*** uk-s-2026140-001-001
+:PROPERTIES:
+:END:
+- text :: тасманійський диявол
+** Learner notes
+*** note-s-2026140-001-001
+:PROPERTIES:
+:END:
+- UK :: Хижий сумчастий звір із Тасманії; вид під загрозою через пухлинну хворобу морди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2026140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 動物園で初めてタスマニアデビルを見た。
+- READING :: どうぶつえんではじめてたすまにあでびるをみた。
+- UK :: У зоопарку я вперше побачив тасманійського диявола.
+- FOCUS :: タスマニアデビル
+
+* Sense s-2026140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 42f81807dedcdeb0ca6262816039c37f4a7ab6de631bbe8a5d55fe7dd584ebb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2026140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beutelteufel
+*** en-s-2026140-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beutelwolf
+*** en-s-2026140-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tasmanischer Teufel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2026140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2026140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: タスマニアデビル
