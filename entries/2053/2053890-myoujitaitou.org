@@ -1,0 +1,104 @@
+#+TITLE: 苗字帯刀
+#+JMDICT_ID: 2053890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みょうじたいとう
+#+ROMAJI: myoujitaitou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2053890-001
+:PROPERTIES:
+:TEXT: 苗字帯刀
+:END:
+** Written form wf-2053890-002
+:PROPERTIES:
+:TEXT: 名字帯刀
+:END:
+** Reading rd-2053890-001
+:PROPERTIES:
+:TEXT: みょうじたいとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2053890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d243c8dddaee5d79178b4ea90b20ca59ed15dda8139be33ee9f84bf3af9d78d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+- yoji
+** English glosses
+- right to bear a surname and to wear a sword (during the Edo period)
+** Ukrainian glosses
+*** uk-s-2053890-001-001
+:PROPERTIES:
+:END:
+- text :: право мати прізвище й носити меч
+** Learner notes
+*** note-s-2053890-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне, доба Едо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2053890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その商人は功績を認められ、苗字帯刀を許された。
+- READING :: そのしょうにんはこうせきをみとめられ、みょうじたいとうをゆるされた。
+- UK :: За заслуги тому купцеві дозволили мати прізвище й носити меч.
+- FOCUS :: 苗字帯刀
+
+* Sense s-2053890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 51531cb2e93b90e62e44789ba582eed4e520c9fb1ff6d6a34a00e2f50abddf90
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2053890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: die Erlaubnis, einen Namen zu führen und ein Schwert bei sich zu führen (Edo-Zeit)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2053890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2053890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: みょうじたいとう

@@ -1,0 +1,132 @@
+#+TITLE: 内着
+#+JMDICT_ID: 2056500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うちぎ
+#+ROMAJI: uchigi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2056500-001
+:PROPERTIES:
+:TEXT: 内着
+:END:
+** Written form wf-2056500-002
+:PROPERTIES:
+:TEXT: 打ち着
+:END:
+** Reading rd-2056500-001
+:PROPERTIES:
+:TEXT: うちぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2056500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f55da68154a3340fecfdd15d4e3981e9c8ed049229994d66fc9fbb75417aa099
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- everyday clothes
+** Ukrainian glosses
+*** uk-s-2056500-001-001
+:PROPERTIES:
+:END:
+- text :: повсякденний одяг
+** Learner notes
+*** note-s-2056500-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2056500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は家では楽な内着で過ごしている。
+- READING :: そふはいえではらくなうちぎですごしている。
+- UK :: Удома дід ходить у зручному повсякденному одязі.
+- FOCUS :: 内着
+
+* Sense s-2056500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a753b37cfe6524f9f59a81a60963e0045392d2a311c42a3b358aefa1d17f25ef
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- underwear
+** Ukrainian glosses
+*** uk-s-2056500-002-001
+:PROPERTIES:
+:END:
+- text :: спідня білизна
+** Learner notes
+*** note-s-2056500-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2056500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 437ff0ec8509e62cd2d20fbedf5f0ee581a26342ace0352bf2ad745f045c720e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2056500-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alsónemű
+*** en-s-2056500-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fehérnemű
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2056500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2056500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: うちぎ

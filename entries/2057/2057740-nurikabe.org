@@ -1,0 +1,128 @@
+#+TITLE: 塗り壁
+#+JMDICT_ID: 2057740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぬりかべ
+#+ROMAJI: nurikabe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2057740-001
+:PROPERTIES:
+:TEXT: 塗り壁
+:END:
+** Written form wf-2057740-002
+:PROPERTIES:
+:TEXT: 塗壁
+:END:
+** Reading rd-2057740-001
+:PROPERTIES:
+:TEXT: ぬりかべ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2057740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 51bfd6383ffc043cb1dabd16468f83cbadcffdcd9047251e74f4af5fc726595e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- plaster or mortar-covered wall
+** Ukrainian glosses
+*** uk-s-2057740-001-001
+:PROPERTIES:
+:END:
+- text :: тинькована стіна
+** Learner notes
+*** note-s-2057740-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2057740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この古い家の塗り壁には細かいひびが入っている。
+- READING :: このふるいいえのぬりかべにはこまかいひびがはいっている。
+- UK :: На тинькованій стіні цього старого будинку з'явилися дрібні тріщини.
+- FOCUS :: 塗り壁
+
+* Sense s-2057740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ee8398d906cc32331b20d3b581cf599884a90540876f35cfc947c000736f3a9
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- jpmyth
+*** Sense information
+- esp. 塗壁
+** English glosses
+- yōkai resembling an invisible wall impeding or misdirecting people walking at night
+** Ukrainian glosses
+*** uk-s-2057740-002-001
+:PROPERTIES:
+:END:
+- text :: нурікабе (невидима стіна-йокай)
+** Learner notes
+*** note-s-2057740-002-001
+:PROPERTIES:
+:END:
+- UK :: Японська міфологія: заступає путь уночі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2057740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b56303a2aef6758eeaa0d0d0a31886a8701614a680b288cab8448effb6ace36d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2057740-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verputzte Wand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2057740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2057740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぬりかべ

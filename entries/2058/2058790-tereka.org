@@ -1,0 +1,145 @@
+#+TITLE: テレカ
+#+JMDICT_ID: 2058790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: テレカ
+#+ROMAJI: tereka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2058790-001
+:PROPERTIES:
+:TEXT: テレカ
+:NO_KANJI: false
+:END:
+
+* Sense s-2058790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aadf2f8762135dfa9ca88773bac5456f6dae46c295f6ec6b0b92607b79358e14
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- telephone card
+** Ukrainian glosses
+*** uk-s-2058790-001-001
+:PROPERTIES:
+:END:
+- text :: телефонна картка
+** Learner notes
+*** note-s-2058790-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від テレホンカード.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2058790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は公衆電話でテレカを使っていた。
+- READING :: むかしはこうしゅうでんわでてれかをつかっていた。
+- UK :: Колись у таксофонах користувалися телефонними картками.
+- FOCUS :: テレカ
+
+* Sense s-2058790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2c407b262d0ee65c1287569efaff76fda0529e392f1714672176de40f1670bc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2058790-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: telefoonkaart
+*** en-s-2058790-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Belg.N.} telekaart
+*** en-s-2058790-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: scopekaart
+** Ukrainian glosses
+
+* Sense s-2058790-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e39368b92b67832880d26e4d80330d8651365da0c4ecc1047d0541046da12bc0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2058790-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Telefonkarte
+** Ukrainian glosses
+
+* Sense s-2058790-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 274987ddadcd59441a9eb81f3019ff8c56c856c6a3afba19deb952c6d127dd39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2058790-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tarjeta telefónica (eng: telephone card)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2058790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2058790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: テレカ
