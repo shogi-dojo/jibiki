@@ -1,0 +1,112 @@
+#+TITLE: ポケットチーフ
+#+JMDICT_ID: 2118160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポケットチーフ
+#+ROMAJI: pokettochiifu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2118160-001
+:PROPERTIES:
+:TEXT: ポケットチーフ
+:NO_KANJI: false
+:END:
+** Reading rd-2118160-002
+:PROPERTIES:
+:TEXT: ポケット・チーフ
+:NO_KANJI: false
+:END:
+
+* Sense s-2118160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 60983f48a97b46b363ff3bd371aef0ce10d416e0771d4e20f81cb1daf772ceb8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2118160-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: pocket (handker)chief
+** English glosses
+- pocket square
+*** en-s-2118160-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: decorative handkerchief used as an accessory to a suit
+** Ukrainian glosses
+*** uk-s-2118160-001-001
+:PROPERTIES:
+:END:
+- text :: кишенькова хустинка (до костюма)
+** Learner notes
+*** note-s-2118160-001-001
+:PROPERTIES:
+:END:
+- UK :: Одяг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2118160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スーツの胸にポケットチーフを差した。
+- READING :: すーつのむねにぽけっとちーふをさした。
+- UK :: Я вставив кишенькову хустинку в нагрудну кишеню піджака.
+- FOCUS :: ポケットチーフ
+
+* Sense s-2118160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c01d85e546723588dbfd3b69fc19e43c0f33a0c50f96e3ddb1faf3242e863a76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2118160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einstecktuch (Taschentuch, das man als Schmuck in die Brusttasche des Sakkos steckt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2118160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2118160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ポケットチーフ
