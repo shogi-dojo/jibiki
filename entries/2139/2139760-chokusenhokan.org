@@ -1,0 +1,79 @@
+#+TITLE: 直線補間
+#+JMDICT_ID: 2139760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょくせんほかん
+#+ROMAJI: chokusenhokan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2139760-001
+:PROPERTIES:
+:TEXT: 直線補間
+:END:
+** Reading rd-2139760-001
+:PROPERTIES:
+:TEXT: ちょくせんほかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2139760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0264a0d4ac7617f7bb1dfe75e637582e6979c1ad169942f3f22c06d29429ccca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- linear interpolation
+- straight-line interpolation
+** Ukrainian glosses
+*** uk-s-2139760-001-001
+:PROPERTIES:
+:END:
+- text :: лінійна інтерполяція
+** Learner notes
+*** note-s-2139760-001-001
+:PROPERTIES:
+:END:
+- UK :: Найпростіший спосіб оцінити проміжне значення, з'єднавши дві відомі точки відрізком; поширена в графіці та анімації.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2139760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 欠けているデータは直線補間で求めた。
+- READING :: かけているでーたはちょくせんほかんでもとめた。
+- UK :: Пропущені дані ми обчислили лінійною інтерполяцією.
+- FOCUS :: 直線補間
+
+* Sense s-2139760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 825badcb2e5a63928bc3a6cbedcb9cb68b9ff8a809394a5bd2ee8d5af4f8c46c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2139760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Linearinterpolation
+** Ukrainian glosses

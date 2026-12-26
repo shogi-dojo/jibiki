@@ -1,0 +1,209 @@
+#+TITLE: コテコテ
+#+JMDICT_ID: 2138880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コテコテ
+#+ROMAJI: kotekote
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2138880-001
+:PROPERTIES:
+:TEXT: コテコテ
+:NO_KANJI: false
+:END:
+** Reading rd-2138880-002
+:PROPERTIES:
+:TEXT: こてこて
+:NO_KANJI: false
+:END:
+
+* Sense s-2138880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2020ca4dce2744a2d855711bc694253ccc1099b2e786768aeb071b8586922e3b
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+- adj-no
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- thickly
+- heavily
+- profusely
+- lavishly
+- gaudily
+** Ukrainian glosses
+*** uk-s-2138880-001-001
+:PROPERTIES:
+:END:
+- text :: густо; рясно; надмірно; кричуще
+** Learner notes
+*** note-s-2138880-001-001
+:PROPERTIES:
+:END:
+- UK :: Про товстий шар фарби, косметики, надмірну оздобу чи важку їжу: コテコテに塗る «щедро намазати».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2138880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8bd868df5a87d6aa32cddf5d44dd9d13a33199f4132b93ed9df470f331ea6e0e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- through and through
+- to the core
+- proper
+** Ukrainian glosses
+*** uk-s-2138880-002-001
+:PROPERTIES:
+:END:
+- text :: типовий до мозку кісток; стовідсотковий
+** Learner notes
+*** note-s-2138880-002-001
+:PROPERTIES:
+:END:
+- UK :: Перед іменником з の: コテコテの関西弁 «найсправжнісінький кансайський говір»; розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2138880-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はコテコテの関西弁で話す。
+- READING :: かれはこてこてのかんさいべんではなす。
+- UK :: Він розмовляє найсправжнісіньким кансайським говором.
+- FOCUS :: コテコテ
+
+* Sense s-2138880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: adab0edb6e52ec64fb4b92385e54bfc08fcdf9209b1d01c36cc1b8c1ce40d7ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2138880-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwer
+*** en-s-2138880-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dick
+** Ukrainian glosses
+
+* Sense s-2138880-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: dd409b795d0de3cd3418d7a425808b30093f49f714229e48008ca0d42ab594f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2138880-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) こってり
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2138880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2138880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コテコテ
+** Accent accent-rd-2138880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2138880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コテコテ
+** Accent accent-rd-2138880-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2138880-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こてこて
+** Accent accent-rd-2138880-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2138880-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こてこて

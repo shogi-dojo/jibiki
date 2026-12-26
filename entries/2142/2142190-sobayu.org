@@ -1,0 +1,153 @@
+#+TITLE: そば湯
+#+JMDICT_ID: 2142190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そばゆ
+#+ROMAJI: sobayu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2142190-001
+:PROPERTIES:
+:TEXT: そば湯
+:END:
+** Written form wf-2142190-002
+:PROPERTIES:
+:TEXT: 蕎麦湯
+:END:
+** Reading rd-2142190-001
+:PROPERTIES:
+:TEXT: そばゆ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2142190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a3c9972547c26fac5bcda3c684066fed163d808a819739a2c0a6aa0d692ad8d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soba water
+*** en-s-2142190-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: water left in the pot after one has boiled soba
+** Ukrainian glosses
+*** uk-s-2142190-001-001
+:PROPERTIES:
+:END:
+- text :: відвар з-під соби; вода, у якій варилася соба
+** Learner notes
+*** note-s-2142190-001-001
+:PROPERTIES:
+:END:
+- UK :: Після холодної соби його доливають у залишки соусу й випивають; вважається корисним.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2142190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ざるそばを食べ終わったら、そば湯をつゆに注いで飲む。
+- READING :: ざるそばをたべおわったら、そばゆをつゆにそそいでのむ。
+- UK :: Доївши холодну собу, у залишки соусу доливають відвар і п'ють.
+- FOCUS :: そば湯
+
+* Sense s-2142190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e463f90694ec1100cde6464387087923bf66631af6ba680a811a321205a84ab9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2142190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sobawasser
+*** en-s-2142190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasser, in dem man Soba gekocht hat
+** Ukrainian glosses
+
+* Sense s-2142190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 717e8a2192fe9553fed1de501d404685eb185364bc50ebca148a544c4219483a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2142190-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Getränk aus Sobawasser und Sobatunke
+** Ukrainian glosses
+
+* Sense s-2142190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: e82ada339e8c838551924ab2785f2f76426d7da9f9254ed92ef366f68cbfe897
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2142190-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Getränk aus in heißem Wasser gelöstem Buchweizenmehl
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2142190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2142190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: そばゆ

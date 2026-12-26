@@ -1,0 +1,86 @@
+#+TITLE: 検索文字列
+#+JMDICT_ID: 2141520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けんさくもじれつ
+#+ROMAJI: kensakumojiretsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2141520-001
+:PROPERTIES:
+:TEXT: 検索文字列
+:END:
+** Reading rd-2141520-001
+:PROPERTIES:
+:TEXT: けんさくもじれつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2141520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e711db98ea8f0c83213b90126fb927646ea3a4c81407bd45178bea226b7bd035
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- search string
+** Ukrainian glosses
+*** uk-s-2141520-001-001
+:PROPERTIES:
+:END:
+- text :: рядок для пошуку; шуканий рядок
+** Learner notes
+*** note-s-2141520-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування: послідовність символів, яку шукають у тексті чи базі даних; у звичайній мові частіше 検索ワード.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2141520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検索文字列に一致するファイルは見つかりませんでした。
+- READING :: けんさくもじれつにいっちするふぁいるはみつかりませんでした。
+- UK :: Файлів, що відповідають шуканому рядку, не знайдено.
+- FOCUS :: 検索文字列
+
+* Sense s-2141520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b979d000cc2f96862d6e0f00be7a4ec5512cf28ca36ac369a119dd386b45ea59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2141520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Suchstring
+*** en-s-2141520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gesuchte Zeichenkette
+** Ukrainian glosses
