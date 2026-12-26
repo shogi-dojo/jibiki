@@ -1,0 +1,104 @@
+#+TITLE: 転折
+#+JMDICT_ID: 2106860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんせつ
+#+ROMAJI: tensetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2106860-001
+:PROPERTIES:
+:TEXT: 転折
+:END:
+** Reading rd-2106860-001
+:PROPERTIES:
+:TEXT: てんせつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2106860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6e91274b378156e5fd29f951a2b95cab65768a8f54a1e7fb737ca3ffa345d037
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- changing direction (esp. of a ship)
+- turning
+** Ukrainian glosses
+*** uk-s-2106860-001-001
+:PROPERTIES:
+:END:
+- text :: зміна курсу; поворот
+** Learner notes
+*** note-s-2106860-001-001
+:PROPERTIES:
+:END:
+- UK :: Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2106860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b3b9b27098f93814b4ac90c7a36371a772ce946856fdd0a901fea87ccb82db02
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- brush movement where a horizontal line turns sharply downwards (in calligraphy)
+** Ukrainian glosses
+*** uk-s-2106860-002-001
+:PROPERTIES:
+:END:
+- text :: злам горизонтальної риски донизу (каліграфія)
+** Learner notes
+*** note-s-2106860-002-001
+:PROPERTIES:
+:END:
+- UK :: Каліграфія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2106860-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この字は転折のところを角ばらせて書く。
+- READING :: このじはてんせつのところをかくばらせてかく。
+- UK :: У цьому знаку злам риски донизу пишуть гостро.
+- FOCUS :: 転折
+
+* Pronunciation
+** Accent accent-rd-2106860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2106860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: てんせつ

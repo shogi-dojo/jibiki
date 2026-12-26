@@ -1,0 +1,97 @@
+#+TITLE: 截る
+#+JMDICT_ID: 2107690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きる
+#+ROMAJI: kiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2107690-001
+:PROPERTIES:
+:TEXT: 截る
+:END:
+** Reading rd-2107690-001
+:PROPERTIES:
+:TEXT: きる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2107690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9070217df2859a59123c7680f858fbb015d5dd146c52f1c7e9cb987692541398
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+** English glosses
+- to cut (e.g. cloth)
+** Ukrainian glosses
+*** uk-s-2107690-001-001
+:PROPERTIES:
+:END:
+- text :: кроїти; різати (тканину)
+** Learner notes
+*** note-s-2107690-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2107690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 型紙に合わせて布を截った。
+- READING :: かたがみにあわせてぬのをきった。
+- UK :: Я розкроїв тканину за викрійкою.
+- FOCUS :: 截った
+
+* Sense s-2107690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2fcb9867e60d53579518f196bbd86f8a2a61b35dd369c1ec9e2f4d34fd3b34ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2107690-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cortar (ropa)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2107690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2107690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: きる

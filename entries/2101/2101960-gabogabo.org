@@ -1,0 +1,149 @@
+#+TITLE: がぼがぼ
+#+JMDICT_ID: 2101960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がぼがぼ
+#+ROMAJI: gabogabo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2101960-001
+:PROPERTIES:
+:TEXT: がぼがぼ
+:NO_KANJI: false
+:END:
+** Reading rd-2101960-002
+:PROPERTIES:
+:TEXT: ガボガボ
+:NO_KANJI: false
+:END:
+
+* Sense s-2101960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c5e61b045a6498a97dd4126edbf8d8e7de5e18aadfa7ef9543bb5873491b2b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+** English glosses
+- squelching
+- gurgling
+- bubbling
+** Ukrainian glosses
+*** uk-s-2101960-001-001
+:PROPERTIES:
+:END:
+- text :: хлюпання; булькання
+** Learner notes
+*** note-s-2101960-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2101960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 長靴に水が入ってがぼがぼする。
+- READING :: ながぐつにみずがはいってがぼがぼする。
+- UK :: У гумаки набралася вода, і вона хлюпає.
+- FOCUS :: がぼがぼ
+
+* Sense s-2101960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 89e52e76e21e5c5a7d74c119e202106445df683c84b266186b03ec6f55aa46d4
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+** English glosses
+- raking in (money)
+- rolling in
+- hand over fist
+** Ukrainian glosses
+*** uk-s-2101960-002-001
+:PROPERTIES:
+:END:
+- text :: гребти гроші лопатою
+** Learner notes
+*** note-s-2101960-002-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2101960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fa89514735f3c0490d1f5a2ab244fd75252ad17b6a9161237f1b2c4caae91705
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101960-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blubbernd
+*** en-s-2101960-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: platschend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2101960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2101960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がぼがぼ
+** Accent accent-rd-2101960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2101960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ガボガボ

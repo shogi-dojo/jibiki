@@ -1,0 +1,119 @@
+#+TITLE: ゆかた地
+#+JMDICT_ID: 2108020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆかたじ
+#+ROMAJI: yukataji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2108020-001
+:PROPERTIES:
+:TEXT: ゆかた地
+:END:
+** Written form wf-2108020-002
+:PROPERTIES:
+:TEXT: 浴衣地
+:END:
+** Reading rd-2108020-001
+:PROPERTIES:
+:TEXT: ゆかたじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2108020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5a47a88c8b9d63f41854927d872dac8cc09084b3410b79c70452a42de8919e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- yukata cloth material
+- special light woven material 36-40cm wide for making yukata
+** Ukrainian glosses
+*** uk-s-2108020-001-001
+:PROPERTIES:
+:END:
+- text :: тканина для юкати
+** Learner notes
+*** note-s-2108020-001-001
+:PROPERTIES:
+:END:
+- UK :: Легка тканина завширшки 36–40 см.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2108020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゆかた地で夏のワンピースを縫った。
+- READING :: ゆかたじでなつのわんぴーすをぬった。
+- UK :: Із тканини для юкати я пошила літню сукню.
+- FOCUS :: ゆかた地
+
+* Sense s-2108020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebd14771470d8bfb9d637cc02e1110072e3d9ab3d7263701946790e33ce6b84a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2108020-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: katoenstof voor een zomerkimono
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2108020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2108020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ゆかたじ
+** Accent accent-rd-2108020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2108020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ゆかたじ

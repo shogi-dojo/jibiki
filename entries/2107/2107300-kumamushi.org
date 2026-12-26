@@ -1,0 +1,148 @@
+#+TITLE: 熊虫
+#+JMDICT_ID: 2107300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くまむし
+#+ROMAJI: kumamushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2107300-001
+:PROPERTIES:
+:TEXT: 熊虫
+:END:
+** Reading rd-2107300-001
+:PROPERTIES:
+:TEXT: くまむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2107300-002
+:PROPERTIES:
+:TEXT: クマムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2107300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ee9bb4e1b50322c47c617572490281ab2fe388cb26d115556006fa9eb3b2ee2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- tardigrade
+- water bear
+** Ukrainian glosses
+*** uk-s-2107300-001-001
+:PROPERTIES:
+:END:
+- text :: тихохідка
+** Learner notes
+*** note-s-2107300-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2107300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クマムシはとても強い生き物だ。
+- READING :: くまむしはとてもつよいいきものだ。
+- UK :: Тихохідки — надзвичайно витривалі створіння.
+- FOCUS :: クマムシ
+
+* Sense s-2107300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0cb64a021918dc8b2efda616e3e203dc26377e88a32d94aa119bb9bed7e84ac3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2107300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tardigrada
+*** en-s-2107300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tardigraden
+*** en-s-2107300-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bärtierchen
+*** en-s-2107300-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasserbären
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2107300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2107300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くまむし
+** Accent accent-rd-2107300-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2107300-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: クマムシ

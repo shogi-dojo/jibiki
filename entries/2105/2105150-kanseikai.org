@@ -1,0 +1,107 @@
+#+TITLE: 感性界
+#+JMDICT_ID: 2105150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんせいかい
+#+ROMAJI: kanseikai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2105150-001
+:PROPERTIES:
+:TEXT: 感性界
+:END:
+** Reading rd-2105150-001
+:PROPERTIES:
+:TEXT: かんせいかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2105150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 999d3fefdb303d882489bc1a42d61111ab7597c3c71be338e952847013927121
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- realm of the senses
+- sensible world
+- material world
+** Ukrainian glosses
+*** uk-s-2105150-001-001
+:PROPERTIES:
+:END:
+- text :: чуттєвий світ
+** Learner notes
+*** note-s-2105150-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2105150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カントは感性界と知性界を区別した。
+- READING :: かんとはかんせいかいとちせいかいをくべつした。
+- UK :: Кант розрізняв чуттєвий і умосяжний світи.
+- FOCUS :: 感性界
+
+* Sense s-2105150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e5f62eb4b5b0f849e33c3be77965b2a9336dc4f00c2cbd9841a39c4025a5ead
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2105150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sinnenwelt
+*** en-s-2105150-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mundus sensibilis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2105150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2105150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かんせいかい

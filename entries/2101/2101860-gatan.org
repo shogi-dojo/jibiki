@@ -1,0 +1,170 @@
+#+TITLE: がたん
+#+JMDICT_ID: 2101860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がたん
+#+ROMAJI: gatan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2101860-001
+:PROPERTIES:
+:TEXT: がたん
+:NO_KANJI: false
+:END:
+** Reading rd-2101860-002
+:PROPERTIES:
+:TEXT: ガタン
+:NO_KANJI: false
+:END:
+
+* Sense s-2101860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f75b7a739162a57c9f1246eb25fb6fbd251b2491f16cc1add2f2d999eec300b2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- with a bang
+- with a crash
+- with a bump
+- with a jolt
+** Ukrainian glosses
+*** uk-s-2101860-001-001
+:PROPERTIES:
+:END:
+- text :: з гуркотом; з поштовхом
+** Learner notes
+*** note-s-2101860-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2101860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電車ががたんと揺れて止まった。
+- READING :: でんしゃががたんとゆれてとまった。
+- UK :: Потяг різко смикнувся й зупинився.
+- FOCUS :: がたん
+
+* Sense s-2101860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9019ec101d0918bfd1d40f24de7584b212fcf1499a7c72a749559b642718d174
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- suddenly (fall)
+- sharply
+** Ukrainian glosses
+*** uk-s-2101860-002-001
+:PROPERTIES:
+:END:
+- text :: різко (впасти)
+** Learner notes
+*** note-s-2101860-002-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2101860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2127086b7f41d6b23e7ece627260bd7dda10ea478f3d45e795b3b83161a7c5ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101860-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit einem Ruck, mit einem Schlag
+** Ukrainian glosses
+
+* Sense s-2101860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 97f8a7d22982f73f5736e80b53a26d9dfee7f2380bcb2c3a35a2b5eea2cc03ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101860-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: estrepitosamente
+*** en-s-2101860-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onomatopeya de algo pesado al caer: ¡plom!, ¡plom!, ¡blam!
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2101860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2101860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がたん
+** Accent accent-rd-2101860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2101860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ガタン

@@ -1,0 +1,129 @@
+#+TITLE: イオマンテ
+#+JMDICT_ID: 2106220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イオマンテ
+#+ROMAJI: iomante
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2106220-001
+:PROPERTIES:
+:TEXT: イオマンテ
+:NO_KANJI: false
+:END:
+** Reading rd-2106220-002
+:PROPERTIES:
+:TEXT: イヨマンテ
+:NO_KANJI: false
+:END:
+
+* Sense s-2106220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c59520ea56bde40f688531132ac4e26fa54e914438f0710b3db95d05af6fbd84
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2106220-001-001
+:PROPERTIES:
+:LANG: ain
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Iomante
+*** en-s-2106220-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ainu ceremony in which a brown bear is raised for two years and then sacrificed
+** Ukrainian glosses
+*** uk-s-2106220-001-001
+:PROPERTIES:
+:END:
+- text :: іоманте
+** Learner notes
+*** note-s-2106220-001-001
+:PROPERTIES:
+:END:
+- UK :: Айнський обряд: ведмедя два роки вирощують, а тоді приносять у жертву.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2106220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館でイオマンテについての展示を見た。
+- READING :: はくぶつかんでいおまんてについてのてんじをみた。
+- UK :: У музеї я бачив виставку про обряд іоманте.
+- FOCUS :: イオマンテ
+
+* Sense s-2106220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1c5b8ba6670629bbfa7b4cb85adedd10f92bc97a87dcc694ffd530d205b100ee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2106220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bärenfest (der Ainu)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2106220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2106220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: イオマンテ
+** Accent accent-rd-2106220-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2106220-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: イヨマンテ

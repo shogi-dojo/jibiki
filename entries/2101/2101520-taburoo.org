@@ -1,0 +1,152 @@
+#+TITLE: タブロー
+#+JMDICT_ID: 2101520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タブロー
+#+ROMAJI: taburoo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2101520-001
+:PROPERTIES:
+:TEXT: タブロー
+:NO_KANJI: false
+:END:
+
+* Sense s-2101520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3f0f17bd8508ac3ef32ef42b80071e4ad5dae82e4ee980fe3c0cc7a746ba9e3f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 板絵
+*** Language sources
+**** Language source ls-s-2101520-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- tableau
+** Ukrainian glosses
+*** uk-s-2101520-001-001
+:PROPERTIES:
+:END:
+- text :: картина; полотно; живопис на дошці
+** Learner notes
+*** note-s-2101520-001-001
+:PROPERTIES:
+:END:
+- UK :: Мистецтво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2101520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 美術館で大きなタブローを見た。
+- READING :: びじゅつかんでおおきなたぶろーをみた。
+- UK :: У музеї я бачив велике полотно.
+- FOCUS :: タブロー
+
+* Sense s-2101520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad97855963f8ce9dd6625eff3d2380e21072128e2c0f323703e9ce5972aa92a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101520-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {schild.} tableau
+*** en-s-2101520-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tafereel
+*** en-s-2101520-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schilderij
+** Ukrainian glosses
+
+* Sense s-2101520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ed9d58109357649d3ef4bd099d925f6ea2cc0377e5d709ce61ab7921046d7a71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101520-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tableau
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2101520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2101520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: タブロー
+** Accent accent-rd-2101520-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2101520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: タブロー

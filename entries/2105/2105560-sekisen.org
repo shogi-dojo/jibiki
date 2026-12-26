@@ -1,0 +1,97 @@
+#+TITLE: 籍船
+#+JMDICT_ID: 2105560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せきせん
+#+ROMAJI: sekisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2105560-001
+:PROPERTIES:
+:TEXT: 籍船
+:END:
+** Reading rd-2105560-001
+:PROPERTIES:
+:TEXT: せきせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2105560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28c8b4a0645e3d17b81654ae0f03b3733b1b3c49f0e09ae8e2c7ae4c50376cc1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- suf
+** English glosses
+- ship registry
+** Ukrainian glosses
+*** uk-s-2105560-001-001
+:PROPERTIES:
+:END:
+- text :: реєстр суден; під прапором (країни)
+** Learner notes
+*** note-s-2105560-001-001
+:PROPERTIES:
+:END:
+- UK :: Суфікс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2105560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この船はパナマ籍船だ。
+- READING :: このふねはぱなませきせんだ。
+- UK :: Це судно ходить під панамським прапором.
+- FOCUS :: 籍船
+
+* Pronunciation
+** Accent accent-rd-2105560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2105560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: せきせん
+** Accent accent-rd-2105560-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2105560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: せきせん

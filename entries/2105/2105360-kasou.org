@@ -1,0 +1,104 @@
+#+TITLE: 架装
+#+JMDICT_ID: 2105360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かそう
+#+ROMAJI: kasou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2105360-001
+:PROPERTIES:
+:TEXT: 架装
+:END:
+** Reading rd-2105360-001
+:PROPERTIES:
+:TEXT: かそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2105360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7296b115007b1cf625cecb3fb0b75e49eb86b1931d118a6bdd54990d88f73fb
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (car) accessories
+- factory option
+** Ukrainian glosses
+*** uk-s-2105360-001-001
+:PROPERTIES:
+:END:
+- text :: додаткове обладнання (авто)
+** Learner notes
+*** note-s-2105360-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2105360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 21e220eea82c4fe0c2c51d243f4a3e1bdfb83169923ea3a67b47216a9f10499a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- customization (of a car)
+** Ukrainian glosses
+*** uk-s-2105360-002-001
+:PROPERTIES:
+:END:
+- text :: переобладнання автомобіля
+** Learner notes
+*** note-s-2105360-002-001
+:PROPERTIES:
+:END:
+- UK :: Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2105360-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トラックを冷凍車に架装した。
+- READING :: とらっくをれいとうしゃにかそうした。
+- UK :: Вантажівку переобладнали на рефрижератор.
+- FOCUS :: 架装した
+
+* Pronunciation
+** Accent accent-rd-2105360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2105360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かそう
