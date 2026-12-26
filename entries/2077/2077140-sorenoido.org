@@ -1,0 +1,125 @@
+#+TITLE: ソレノイド
+#+JMDICT_ID: 2077140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ソレノイド
+#+ROMAJI: sorenoido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2077140-001
+:PROPERTIES:
+:TEXT: ソレノイド
+:NO_KANJI: false
+:END:
+
+* Sense s-2077140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 645f3ca04f036130cee11732834a3f31b1c53db91a13f1a65fbce32119772b77
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- solenoid
+** Ukrainian glosses
+*** uk-s-2077140-001-001
+:PROPERTIES:
+:END:
+- text :: соленоїд
+** Learner notes
+*** note-s-2077140-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2077140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ソレノイドに電流を流すと、磁場が生まれる。
+- READING :: それのいどにでんりゅうをながすと、じばがうまれる。
+- UK :: Коли через соленоїд пропускають струм, виникає магнітне поле.
+- FOCUS :: ソレノイド
+
+* Sense s-2077140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c0f96e821b586e3d8a68890936a2e14c43331e2bca8c6f3915d6254e05c35c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2077140-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} solenoïde
+** Ukrainian glosses
+
+* Sense s-2077140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a59e03a655d5a7b283bd0d1f618c66da175848325614ffdb0d1d3d3397dfb9ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2077140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Drahtspule
+*** en-s-2077140-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Magnetspule
+*** en-s-2077140-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Solenoid
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2077140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2077140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ソレノイド

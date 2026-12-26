@@ -1,0 +1,151 @@
+#+TITLE: 片刃
+#+JMDICT_ID: 2077950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かたば
+#+ROMAJI: kataba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2077950-001
+:PROPERTIES:
+:TEXT: 片刃
+:END:
+** Reading rd-2077950-001
+:PROPERTIES:
+:TEXT: かたば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2077950-002
+:PROPERTIES:
+:TEXT: かたは
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2077950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 060838e53ea6a057cff623c1fbdcbc8fc12e4c7715a561cf31ba3054b2102111
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Cross-references
+- 諸刃・もろは・1
+** English glosses
+- single edge (e.g. sword blade)
+- single bevel (e.g. kitchen knife)
+** Ukrainian glosses
+*** uk-s-2077950-001-001
+:PROPERTIES:
+:END:
+- text :: однобічне лезо; однобічне заточування
+** Learner notes
+*** note-s-2077950-001-001
+:PROPERTIES:
+:END:
+- UK :: Ножі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2077950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 和包丁の多くは片刃になっている。
+- READING :: わぼうちょうのおおくはかたばになっている。
+- UK :: Більшість японських кухонних ножів мають однобічне заточування.
+- FOCUS :: 片刃
+
+* Sense s-2077950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa018664048c3aaac6440909de327eb39d5f67d66ef018294a2407a6fbc65f2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2077950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einschneidig
+*** en-s-2077950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einschneidigkeit
+** Ukrainian glosses
+
+* Sense s-2077950-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 522e4a5d3df9283529a20700a6b482f4e736adca52b35d71879f7d1f5d1429e0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2077950-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: нож (клинок), заточенный только с одной стороны
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2077950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2077950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かたば
+** Accent accent-rd-2077950-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2077950-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かたは

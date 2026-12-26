@@ -1,0 +1,212 @@
+#+TITLE: 鞭打ち
+#+JMDICT_ID: 2081220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むちうち
+#+ROMAJI: muchiuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2081220-001
+:PROPERTIES:
+:TEXT: 鞭打ち
+:END:
+** Written form wf-2081220-002
+:PROPERTIES:
+:TEXT: むち打ち
+:END:
+** Written form wf-2081220-003
+:PROPERTIES:
+:TEXT: 鞭ち
+:END:
+** Reading rd-2081220-001
+:PROPERTIES:
+:TEXT: むちうち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2081220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 64296c4c897a9902da5ee037e8ebab7f8337eb69807b7879b1db944d0077141d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- whipping
+- beating with a whip
+** Ukrainian glosses
+*** uk-s-2081220-001-001
+:PROPERTIES:
+:END:
+- text :: шмагання батогом
+** Learner notes
+*** note-s-2081220-001-001
+:PROPERTIES:
+:END:
+- UK :: Покарання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2081220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 96cf625b4d67b0d710b50095dc10a86a48953c6f11e9c195f014cbec1cfba587
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 鞭打ち症
+** English glosses
+- whiplash
+** Ukrainian glosses
+*** uk-s-2081220-002-001
+:PROPERTIES:
+:END:
+- text :: хлистова травма шиї
+** Learner notes
+*** note-s-2081220-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення, медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2081220-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 追突事故で、むち打ちになってしまった。
+- READING :: ついとつじこで、むちうちになってしまった。
+- UK :: Після того як у мене врізалися ззаду, я отримав хлистову травму шиї.
+- FOCUS :: むち打ち
+
+* Sense s-2081220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: acb838cf277433d614e590853e86e4aa3d6ab55e13fc9910ca8137c0716fa86c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2081220-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Peitschen
+** Ukrainian glosses
+
+* Sense s-2081220-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f4fd555d1c23cd4b0e3cdf83d1693772735239948ebdc6182a93abd2e3d8682b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2081220-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gepeitschte Stelle
+** Ukrainian glosses
+
+* Sense s-2081220-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 6635764e2c20aa10f277397fa615690d7adf12b3c3b4939278889c5392f6921e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2081220-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Peitschenschlagverletzung
+*** en-s-2081220-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schleudertrauma
+** Ukrainian glosses
+
+* Sense s-2081220-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: d3685e983fcc1f9361c4a04e38153d9b241897c0c1c78929f5ce28840724b11a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2081220-006-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: korbácsolás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2081220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2081220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: むちうち
+** Accent accent-rd-2081220-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2081220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: むちうち

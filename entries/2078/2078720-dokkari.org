@@ -1,0 +1,188 @@
+#+TITLE: どっかり
+#+JMDICT_ID: 2078720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どっかり
+#+ROMAJI: dokkari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2078720-001
+:PROPERTIES:
+:TEXT: どっかり
+:NO_KANJI: false
+:END:
+** Reading rd-2078720-002
+:PROPERTIES:
+:TEXT: ドッカリ
+:NO_KANJI: false
+:END:
+
+* Sense s-2078720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68b8c08c7bfc85265f4f2779a789422f8b01767b0ebe2186d5d75c6dfccf4763
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- plunking (down something heavy)
+- flumping (into a chair)
+** Ukrainian glosses
+*** uk-s-2078720-001-001
+:PROPERTIES:
+:END:
+- text :: важко (гепнутися, сісти)
+** Learner notes
+*** note-s-2078720-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2078720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父は帰ってくると、ソファにどっかりと座った。
+- READING :: ちちはかえってくると、そふぁにどっかりとすわった。
+- UK :: Повернувшись, батько важко гепнувся на диван.
+- FOCUS :: どっかりと
+
+* Sense s-2078720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6195ac3eb7bd8b0ea6e01b7e7d7c8c4a6db146086bf8ce5313b8021966912f63
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2078720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich plötzlich verändernd
+** Ukrainian glosses
+
+* Sense s-2078720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a3ee4d7f19ce25ec1ccd561a86f5d525f3a3e44b7ac26ff101b1f95e5ed167a0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2078720-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich schwer hinsetzend
+** Ukrainian glosses
+
+* Sense s-2078720-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a66ce1c02bfd68de0039ebd31796927b5de62d64be07482702408cf4c1bd605e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2078720-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rumpelnd (weil etwas schweres bewegt wird)
+** Ukrainian glosses
+
+* Sense s-2078720-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: f170f93fd7a62b89fe6e83f98c27f5b5702119b7a67b95786db35938b27c0421
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2078720-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: éles pengetés
+*** en-s-2078720-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erős pengetés
+*** en-s-2078720-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: váratlan ütés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2078720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2078720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: どっかり
+** Accent accent-rd-2078720-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2078720-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ドッカリ

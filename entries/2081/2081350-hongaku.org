@@ -1,0 +1,132 @@
+#+TITLE: 本学
+#+JMDICT_ID: 2081350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんがく
+#+ROMAJI: hongaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2081350-001
+:PROPERTIES:
+:TEXT: 本学
+:END:
+** Reading rd-2081350-001
+:PROPERTIES:
+:TEXT: ほんがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2081350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a934496028e6c1c1beea7009f8440ca97dc1d8917e42a77dada171b7795af98
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- this university
+- this educational establishment
+** Ukrainian glosses
+*** uk-s-2081350-001-001
+:PROPERTIES:
+:END:
+- text :: наш університет; цей навчальний заклад
+** Learner notes
+*** note-s-2081350-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2081350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本学の図書館は、夜九時まで開いています。
+- READING :: ほんがくのとしょかんは、よるくじまであいています。
+- UK :: Бібліотека нашого університету працює до дев'ятої вечора.
+- FOCUS :: 本学
+
+* Sense s-2081350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e0f6199c7d21bc8b7bbafab769ff185bb61c6248867937a48608ba6d7fbe433
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2081350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diese Schule
+*** en-s-2081350-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unsere Schule
+** Ukrainian glosses
+
+* Sense s-2081350-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0460520abefea6e2ff60c1ce7e74d844b86d59b0389543111a100182e05b9c28
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2081350-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diese Universität
+*** en-s-2081350-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unsere Universität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2081350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2081350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ほんがく

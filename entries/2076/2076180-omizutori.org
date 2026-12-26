@@ -1,0 +1,121 @@
+#+TITLE: お水取り
+#+JMDICT_ID: 2076180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おみずとり
+#+ROMAJI: omizutori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2076180-001
+:PROPERTIES:
+:TEXT: お水取り
+:END:
+** Written form wf-2076180-002
+:PROPERTIES:
+:TEXT: 御水取り
+:END:
+*** Information
+- sK
+** Reading rd-2076180-001
+:PROPERTIES:
+:TEXT: おみずとり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2076180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e688efa98a359c0692f65756f5099d70930b590555a7ea6961f2a7aed82e9119
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- water-drawing ceremony (performed at Tōdaiji on March 13)
+- rite of drawing sacred water
+** Ukrainian glosses
+*** uk-s-2076180-001-001
+:PROPERTIES:
+:END:
+- text :: обряд набирання священної води (у Тодайджі)
+** Learner notes
+*** note-s-2076180-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддизм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2076180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 奈良ではお水取りが終わると春が来ると言われる。
+- READING :: ならではおみずとりがおわるとはるがくるといわれる。
+- UK :: У Нарі кажуть, що після обряду набирання священної води приходить весна.
+- FOCUS :: お水取り
+
+* Sense s-2076180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7f87ec4453f28108a9952cac97ec74fa47ac5dc1f70593d67a250e13e4954723
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2076180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasserschöpffest (in Nara am 13. März)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2076180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2076180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: おみずとり
+** Accent accent-rd-2076180-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2076180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: おみずとり

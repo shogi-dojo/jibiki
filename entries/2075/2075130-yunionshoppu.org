@@ -1,0 +1,114 @@
+#+TITLE: ユニオンショップ
+#+JMDICT_ID: 2075130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ユニオンショップ
+#+ROMAJI: yunionshoppu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2075130-001
+:PROPERTIES:
+:TEXT: ユニオンショップ
+:NO_KANJI: false
+:END:
+** Reading rd-2075130-002
+:PROPERTIES:
+:TEXT: ユニオン・ショップ
+:NO_KANJI: false
+:END:
+
+* Sense s-2075130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 82132364129c9489862437ad21a7d05a824720ad171254876d326c164960b196
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- union shop
+** Ukrainian glosses
+*** uk-s-2075130-001-001
+:PROPERTIES:
+:END:
+- text :: юніон-шоп (обов'язковий вступ до профспілки після найму)
+** Learner notes
+*** note-s-2075130-001-001
+:PROPERTIES:
+:END:
+- UK :: Трудове право.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2075130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この会社はユニオンショップなので、入社したら組合に入る。
+- READING :: このかいしゃはゆにおんしょっぷなので、にゅうしゃしたらくみあいにはいる。
+- UK :: Ця компанія — юніон-шоп: після найму вступаєш до профспілки.
+- FOCUS :: ユニオンショップ
+
+* Sense s-2075130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d74c23abc6198041988724e7a2d0587054022bd462ffb10e30c9d0c5c19bf5af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2075130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: System, nach dem alle Arbeiter einer Firma Mitglied der Gewerkschaft werden müssen
+** Ukrainian glosses
+
+* Sense s-2075130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bd2fec16bc856794a55765ffc9ef30c6362f58960741b37ea59abf3f0b9182be
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2075130-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: магазины, где работают только члены профсоюза
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2075130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2075130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ユニオンショップ

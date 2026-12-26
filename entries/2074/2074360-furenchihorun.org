@@ -1,0 +1,96 @@
+#+TITLE: フレンチホルン
+#+JMDICT_ID: 2074360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フレンチホルン
+#+ROMAJI: furenchihorun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2074360-001
+:PROPERTIES:
+:TEXT: フレンチホルン
+:NO_KANJI: false
+:END:
+** Reading rd-2074360-002
+:PROPERTIES:
+:TEXT: フレンチ・ホルン
+:NO_KANJI: false
+:END:
+
+* Sense s-2074360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d9dcaea0c18d1ccf97e5787e5d63db07f5c2ad6b2946d1509e09388af2257afa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- French horn
+** Ukrainian glosses
+*** uk-s-2074360-001-001
+:PROPERTIES:
+:END:
+- text :: валторна
+** Learner notes
+*** note-s-2074360-001-001
+:PROPERTIES:
+:END:
+- UK :: Музичний інструмент.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2074360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は吹奏楽部でフレンチホルンを吹いている。
+- READING :: かれはすいそうがくぶでふれんちほるんをふいている。
+- UK :: Він грає на валторні в духовому оркестрі.
+- FOCUS :: フレンチホルン
+
+* Sense s-2074360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8bba68d32d1ddea1239e14f658d0e39980dee026fabe5a2435fd103d01697279
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2074360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Waldhorn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2074360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2074360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: フレンチホルン

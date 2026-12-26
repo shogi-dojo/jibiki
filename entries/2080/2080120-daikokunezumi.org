@@ -1,0 +1,152 @@
+#+TITLE: 大黒鼠
+#+JMDICT_ID: 2080120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいこくねずみ
+#+ROMAJI: daikokunezumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2080120-001
+:PROPERTIES:
+:TEXT: 大黒鼠
+:END:
+** Reading rd-2080120-001
+:PROPERTIES:
+:TEXT: だいこくねずみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2080120-002
+:PROPERTIES:
+:TEXT: ダイコクネズミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2080120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 96b995ff3abd3bf993db818cf8d7b2718a38a10b90c71840b766ad30f77c7377
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- white rat
+** Ukrainian glosses
+*** uk-s-2080120-001-001
+:PROPERTIES:
+:END:
+- text :: білий щур (лабораторний)
+** Learner notes
+*** note-s-2080120-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2080120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の人は、大黒鼠が出ると縁起がいいと喜んだ。
+- READING :: むかしのひとは、だいこくねずみがでるとえんぎがいいとよろこんだ。
+- UK :: Колись люди раділи, побачивши білого щура, бо вірили, що це на щастя.
+- FOCUS :: 大黒鼠
+
+* Sense s-2080120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2a6824e385d2fafd40c6c0c881cc49a0fd1258c1842a5e356aff7404f393f397
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- white rat that serves Daikoku (god of wealth)
+** Ukrainian glosses
+*** uk-s-2080120-002-001
+:PROPERTIES:
+:END:
+- text :: білий щур — посланець бога Дайкоку
+** Learner notes
+*** note-s-2080120-002-001
+:PROPERTIES:
+:END:
+- UK :: Міфологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2080120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b0158d05ad39b27d3f3fc767b3542d6e439a0105f13cb755f5ce7abe193f973a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2080120-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wanderratte
+*** en-s-2080120-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rattus norvegicus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2080120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2080120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: だいこくねずみ
+** Accent accent-rd-2080120-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2080120-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ダイコクネズミ

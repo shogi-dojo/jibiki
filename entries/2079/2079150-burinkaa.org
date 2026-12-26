@@ -1,0 +1,92 @@
+#+TITLE: ブリンカー
+#+JMDICT_ID: 2079150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブリンカー
+#+ROMAJI: burinkaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2079150-001
+:PROPERTIES:
+:TEXT: ブリンカー
+:NO_KANJI: false
+:END:
+
+* Sense s-2079150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: caa932d170444897d31746972df39cdeca284035263d67f4ae43a2e10148e502
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- blinkers (horse tack)
+- blinders
+** Ukrainian glosses
+*** uk-s-2079150-001-001
+:PROPERTIES:
+:END:
+- text :: шори (для коня)
+** Learner notes
+*** note-s-2079150-001-001
+:PROPERTIES:
+:END:
+- UK :: Кінна справа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2079150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 競馬では、周りを気にしやすい馬にブリンカーをつける。
+- READING :: けいばでは、まわりをきにしやすいうまにぶりんかーをつける。
+- UK :: На скачках коням, які легко відволікаються, надягають шори.
+- FOCUS :: ブリンカー
+
+* Sense s-2079150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a93ab8293d1f8ec218c79ca2ea6f712e843168c838d70dc58119cc7f635e979a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2079150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Scheuklappe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2079150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2079150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ブリンカー

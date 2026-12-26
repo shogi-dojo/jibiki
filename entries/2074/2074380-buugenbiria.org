@@ -1,0 +1,129 @@
+#+TITLE: ブーゲンビリア
+#+JMDICT_ID: 2074380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブーゲンビリア
+#+ROMAJI: buugenbiria
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2074380-001
+:PROPERTIES:
+:TEXT: ブーゲンビリア
+:NO_KANJI: false
+:END:
+** Reading rd-2074380-002
+:PROPERTIES:
+:TEXT: ブーゲンビレア
+:NO_KANJI: false
+:END:
+
+* Sense s-2074380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77c501a203b484c518901959997091510b682f342f741b96112604db78f6dffe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2074380-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- bougainvillea
+** Ukrainian glosses
+*** uk-s-2074380-001-001
+:PROPERTIES:
+:END:
+- text :: бугенвілея
+** Learner notes
+*** note-s-2074380-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2074380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 沖縄の家の庭には、ブーゲンビリアが咲いていた。
+- READING :: おきなわのいえのにわには、ぶーげんびりあがさいていた。
+- UK :: У садах Окінави цвіла бугенвілея.
+- FOCUS :: ブーゲンビリア
+
+* Sense s-2074380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d3aeb0bc81c3c8c6a9e8c1774cdc504d4ec26d56115d022a801669b10c3c57d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2074380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bougainvillea
+*** en-s-2074380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Drillingsblume
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2074380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2074380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ブーゲンビリア
+** Accent accent-rd-2074380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2074380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ブーゲンビレア

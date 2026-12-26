@@ -1,0 +1,97 @@
+#+TITLE: ホフマン方式
+#+JMDICT_ID: 2074590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホフマンほうしき
+#+ROMAJI: hofumanhoushiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2074590-001
+:PROPERTIES:
+:TEXT: ホフマン方式
+:END:
+** Reading rd-2074590-001
+:PROPERTIES:
+:TEXT: ホフマンほうしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2074590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd78e834a2a0cbf84a82af55a296fb184b392152d8530706a234bf309e06dcac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Hoffmann method
+** Ukrainian glosses
+*** uk-s-2074590-001-001
+:PROPERTIES:
+:END:
+- text :: метод Гофмана (розрахунок упущеного заробітку)
+** Learner notes
+*** note-s-2074590-001-001
+:PROPERTIES:
+:END:
+- UK :: Право: дисконтування майбутнього доходу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2074590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 裁判所はホフマン方式で将来の収入を計算した。
+- READING :: さいばんしょはほふまんほうしきでしょうらいのしゅうにゅうをけいさんした。
+- UK :: Суд обчислив майбутній дохід за методом Гофмана.
+- FOCUS :: ホフマン方式
+
+* Sense s-2074590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ef64da739271b77ffa439f9eab40a01df70c4e9c0a30ebc635ff48bc53964f97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2074590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hoffmann’sche Methode (zur Berechnung z.B. von Entschädigungen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2074590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2074590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ホフマンほうしき

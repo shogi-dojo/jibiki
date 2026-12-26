@@ -1,0 +1,96 @@
+#+TITLE: ロシアンルーレット
+#+JMDICT_ID: 2075460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ロシアンルーレット
+#+ROMAJI: roshianruuretto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2075460-001
+:PROPERTIES:
+:TEXT: ロシアンルーレット
+:NO_KANJI: false
+:END:
+** Reading rd-2075460-002
+:PROPERTIES:
+:TEXT: ロシアン・ルーレット
+:NO_KANJI: false
+:END:
+
+* Sense s-2075460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0017c3a31d541982c6f7657fcc66d64da1a4503426d28f03d2491fbd13111be8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Russian roulette
+** Ukrainian glosses
+*** uk-s-2075460-001-001
+:PROPERTIES:
+:END:
+- text :: російська рулетка
+** Learner notes
+*** note-s-2075460-001-001
+:PROPERTIES:
+:END:
+- UK :: Також у жартівливих іграх.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2075460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パーティーで、一つだけからしを入れたたこ焼きでロシアンルーレットをした。
+- READING :: ぱーてぃーで、ひとつだけからしをいれたたこやきでろしあんるーれっとをした。
+- UK :: На вечірці ми грали в «російську рулетку» з такоякі, в одну з яких поклали гірчицю.
+- FOCUS :: ロシアンルーレット
+
+* Sense s-2075460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63147ea7836a3ecbe9ed207037077c384fa37398fbde72f02a0e2a5e1264353c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2075460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: russisches Roulett
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2075460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2075460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ロシアンルーレット

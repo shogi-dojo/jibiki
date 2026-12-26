@@ -1,0 +1,116 @@
+#+TITLE: サタデー
+#+JMDICT_ID: 2080450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サタデー
+#+ROMAJI: satadee
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2080450-001
+:PROPERTIES:
+:TEXT: サタデー
+:NO_KANJI: false
+:END:
+** Reading rd-2080450-002
+:PROPERTIES:
+:TEXT: サタデイ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2080450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 616a9f771a8c9197372242f5256e4ff00932da1eb21aa3f962cccc6784599fa8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Saturday
+** Ukrainian glosses
+*** uk-s-2080450-001-001
+:PROPERTIES:
+:END:
+- text :: субота
+** Learner notes
+*** note-s-2080450-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, в назвах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2080450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店はサタデーとサンデーだけ営業している。
+- READING :: このみせはさたでーとさんでーだけえいぎょうしている。
+- UK :: Цей заклад працює лише в суботу й неділю.
+- FOCUS :: サタデー
+
+* Sense s-2080450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2bb9e6a067ac9e59c1dbbd790c0f857dc79259cf0be8a239926a84f40c2593f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2080450-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zaterdag
+** Ukrainian glosses
+
+* Sense s-2080450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5b39f5121b068a188055e47ce0836e5b7fae60404ae8d69447e12b6a7230233e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2080450-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sábado (eng: Saturday)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2080450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2080450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: サタデー
