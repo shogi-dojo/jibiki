@@ -1,0 +1,85 @@
+#+TITLE: ゆすり取る
+#+JMDICT_ID: 2084880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆすりとる
+#+ROMAJI: yusuritoru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2084880-001
+:PROPERTIES:
+:TEXT: ゆすり取る
+:END:
+** Written form wf-2084880-002
+:PROPERTIES:
+:TEXT: 強請り取る
+:END:
+** Reading rd-2084880-001
+:PROPERTIES:
+:TEXT: ゆすりとる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2084880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49fec20d8f537415e935bfdfbcac95601a8a2a7bf70f4c16b55cd01d5f9d09c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+** English glosses
+- to extort
+- to shake down (for money)
+** Ukrainian glosses
+*** uk-s-2084880-001-001
+:PROPERTIES:
+:END:
+- text :: вимагати (гроші); здирати
+** Learner notes
+*** note-s-2084880-001-001
+:PROPERTIES:
+:END:
+- UK :: Кримінал.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2084880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 男は知り合いから金をゆすり取って、警察に捕まった。
+- READING :: おとこはしりあいからかねをゆすりとって、けいさつにつかまった。
+- UK :: Чоловік вимагав у знайомого гроші, і його затримала поліція.
+- FOCUS :: ゆすり取って
+
+* Pronunciation
+** Accent accent-rd-2084880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2084880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ゆすりとる

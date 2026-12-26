@@ -1,0 +1,156 @@
+#+TITLE: かてて加えて
+#+JMDICT_ID: 2085280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かててくわえて
+#+ROMAJI: katetekuwaete
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2085280-001
+:PROPERTIES:
+:TEXT: かてて加えて
+:END:
+** Written form wf-2085280-002
+:PROPERTIES:
+:TEXT: 糅てて加えて
+:END:
+*** Information
+- rK
+** Reading rd-2085280-001
+:PROPERTIES:
+:TEXT: かててくわえて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2085280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0224599e77f6c85de49ee41f656c87f32a9ece378cc05a8d7daad6a8ddcc3992
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- moreover
+- besides
+- in addition
+- on top of that
+- to make matters worse
+** Ukrainian glosses
+*** uk-s-2085280-001-001
+:PROPERTIES:
+:END:
+- text :: до того ж; на додачу
+** Learner notes
+*** note-s-2085280-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2085280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 道に迷い、かてて加えて雨まで降ってきた。
+- READING :: みちにまよい、かててくわえてあめまでふってきた。
+- UK :: Ми заблукали, а на додачу ще й дощ пішов.
+- FOCUS :: かてて加えて
+
+* Sense s-2085280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f90e41b08ee40c3ec0e292de621a24ef9b89620584b2ee08cd851ee590899c73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2085280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: darüber hinaus
+*** en-s-2085280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: außerdem
+*** en-s-2085280-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: überdies
+*** en-s-2085280-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zudem
+*** en-s-2085280-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dazu noch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2085280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2085280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かててくわえて
+** Accent accent-rd-2085280-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2085280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かててくわえて

@@ -1,0 +1,135 @@
+#+TITLE: 薄闇
+#+JMDICT_ID: 2086190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うすやみ
+#+ROMAJI: usuyami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2086190-001
+:PROPERTIES:
+:TEXT: 薄闇
+:END:
+** Written form wf-2086190-002
+:PROPERTIES:
+:TEXT: うす闇
+:END:
+*** Information
+- sK
+** Reading rd-2086190-001
+:PROPERTIES:
+:TEXT: うすやみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2086190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 357dd96069c91098c808e99db22f40dce369032d344c75d3176ab39fffb80f6b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- very dim light
+** Ukrainian glosses
+*** uk-s-2086190-001-001
+:PROPERTIES:
+:END:
+- text :: сутінки; напівтемрява
+** Learner notes
+*** note-s-2086190-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2086190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夕方の薄闇の中で、猫の目が光っていた。
+- READING :: ゆうがたのうすやみのなかで、ねこのめがひかっていた。
+- UK :: У вечірніх сутінках світилися котячі очі.
+- FOCUS :: 薄闇
+
+* Sense s-2086190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f397ba2bcfa500a85666e113735c77727312c06079bf9107768aed9ede977d19
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2086190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dämmerung
+*** en-s-2086190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dunkelheit
+*** en-s-2086190-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Düsterheit
+*** en-s-2086190-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Düsterkeit
+*** en-s-2086190-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Düsternis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2086190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2086190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: うすやみ

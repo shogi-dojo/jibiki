@@ -1,0 +1,118 @@
+#+TITLE: 樫粉
+#+JMDICT_ID: 2085480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かしご
+#+ROMAJI: kashigo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2085480-001
+:PROPERTIES:
+:TEXT: 樫粉
+:END:
+** Reading rd-2085480-001
+:PROPERTIES:
+:TEXT: かしご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2085480-002
+:PROPERTIES:
+:TEXT: かしこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2085480-003
+:PROPERTIES:
+:TEXT: カシゴ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2085480-004
+:PROPERTIES:
+:TEXT: カシコ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2085480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6633208943cc5d72f5564054ab710d28a7ff7f43f803d7520ba44a8d6e0e2b39
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- oak flour (esp. as animal food)
+- acorn flour
+** Ukrainian glosses
+*** uk-s-2085480-001-001
+:PROPERTIES:
+:END:
+- text :: жолудеве борошно
+** Learner notes
+*** note-s-2085480-001-001
+:PROPERTIES:
+:END:
+- UK :: Сільське господарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2085480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、山の村では樫粉を家畜のえさにした。
+- READING :: むかし、やまのむらではかしごをかちくのえさにした。
+- UK :: Колись у гірських селах жолудевим борошном годували худобу.
+- FOCUS :: 樫粉
+
+* Pronunciation
+** Accent accent-rd-2085480-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2085480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かしこ
+** Accent accent-rd-2085480-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2085480-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: カシコ

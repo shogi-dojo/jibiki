@@ -1,0 +1,113 @@
+#+TITLE: 帰米
+#+JMDICT_ID: 2092790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きべい
+#+ROMAJI: kibei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2092790-001
+:PROPERTIES:
+:TEXT: 帰米
+:END:
+** Reading rd-2092790-001
+:PROPERTIES:
+:TEXT: きべい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2092790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f13a84374c4557f99f44c5dac2b1d9efa6a3fa359d6693724854c12c74832446
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- returning to the United States
+** Ukrainian glosses
+*** uk-s-2092790-001-001
+:PROPERTIES:
+:END:
+- text :: повернення до США
+** Learner notes
+*** note-s-2092790-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 帰米する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2092790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d87e58eb7242de2e36e69bf39778dd5d9bed6a44a2db1be864974207c84e9e55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 二世・にせい・1
+** English glosses
+- kibei
+*** en-s-2092790-002-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanese-American children (nisei) born prior to WWII who were sent to Japan for schooling before returning to America
+** Ukrainian glosses
+*** uk-s-2092790-002-001
+:PROPERTIES:
+:END:
+- text :: кібей (американці японського походження, що навчалися в Японії)
+** Learner notes
+*** note-s-2092790-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2092790-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は帰米で、子どもの頃は広島の学校に通っていた。
+- READING :: そふはきべいで、こどものころはひろしまのがっこうにかよっていた。
+- UK :: Дідусь був кібеєм: у дитинстві він ходив до школи в Хіросімі.
+- FOCUS :: 帰米
+
+* Pronunciation
+** Accent accent-rd-2092790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2092790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: きべい

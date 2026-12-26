@@ -1,0 +1,105 @@
+#+TITLE: 外字新聞
+#+JMDICT_ID: 2089120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいじしんぶん
+#+ROMAJI: gaijishinbun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2089120-001
+:PROPERTIES:
+:TEXT: 外字新聞
+:END:
+** Reading rd-2089120-001
+:PROPERTIES:
+:TEXT: がいじしんぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2089120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dbd3c1a9bb32f20ed4f5ddb383f0b7e2fdddc031a774fc9b547289f1ff8b99f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- foreign-language newspaper
+** Ukrainian glosses
+*** uk-s-2089120-001-001
+:PROPERTIES:
+:END:
+- text :: іншомовна газета
+** Learner notes
+*** note-s-2089120-001-001
+:PROPERTIES:
+:END:
+- UK :: ЗМІ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2089120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅の売店で、英語の外字新聞を買った。
+- READING :: えきのばいてんで、えいごのがいじしんぶんをかった。
+- UK :: У кіоску на станції я купив англомовну газету.
+- FOCUS :: 外字新聞
+
+* Sense s-2089120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f1feceb6151d7f0ead2c018432f7c26669b0a41fa98948071b8702fc3988c71b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auslandszeitung
+*** en-s-2089120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fremdsprachige Zeitung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2089120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2089120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がいじしんぶん

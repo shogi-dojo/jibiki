@@ -1,0 +1,115 @@
+#+TITLE: 統語
+#+JMDICT_ID: 2093230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうご
+#+ROMAJI: tougo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2093230-001
+:PROPERTIES:
+:TEXT: 統語
+:END:
+** Reading rd-2093230-001
+:PROPERTIES:
+:TEXT: とうご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2093230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c30b02293e6750cd8493b9c39f82bf85d017741107625320e0b76e9cb2580a09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-f
+** English glosses
+- syntactic
+** Ukrainian glosses
+*** uk-s-2093230-001-001
+:PROPERTIES:
+:END:
+- text :: синтаксичний
+** Learner notes
+*** note-s-2093230-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2093230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この研究は、日本語の統語構造を分析している。
+- READING :: このけんきゅうは、にほんごのとうごこうぞうをぶんせきしている。
+- UK :: Це дослідження аналізує синтаксичну будову японської мови.
+- FOCUS :: 統語
+
+* Sense s-2093230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 214739cd035cdc25b6e981e86e6503dfaa1c4af092ea9ca5282e2d929279a238
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2093230-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: syntagma
+** Ukrainian glosses
+
+* Sense s-2093230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 320e85803892de72e98d7249797835a14844e77bccc7ab8e63b2ed05dc2ef60c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2093230-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Syntax
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2093230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2093230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: とうご

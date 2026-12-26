@@ -1,0 +1,93 @@
+#+TITLE: かちゃり
+#+JMDICT_ID: 2085920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かちゃり
+#+ROMAJI: kachari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2085920-001
+:PROPERTIES:
+:TEXT: かちゃり
+:NO_KANJI: false
+:END:
+
+* Sense s-2085920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae9b0728302b62356107a16d034ccd986b4b1f3450c521d43d22f3d406c9fcbd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- with a clang or a clink
+- tinkle
+** Ukrainian glosses
+*** uk-s-2085920-001-001
+:PROPERTIES:
+:END:
+- text :: клац; дзень
+** Learner notes
+*** note-s-2085920-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2085920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ドアの鍵がかちゃりと開いた。
+- READING :: どあのかぎがかちゃりとあいた。
+- UK :: Замок на дверях клацнув і відімкнувся.
+- FOCUS :: かちゃりと
+
+* Pronunciation
+** Accent accent-rd-2085920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2085920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かちゃり
+** Accent accent-rd-2085920-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2085920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かちゃり

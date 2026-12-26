@@ -1,0 +1,130 @@
+#+TITLE: 小鰺刺
+#+JMDICT_ID: 2089310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こあじさし
+#+ROMAJI: koajisashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2089310-001
+:PROPERTIES:
+:TEXT: 小鰺刺
+:END:
+** Reading rd-2089310-001
+:PROPERTIES:
+:TEXT: こあじさし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2089310-002
+:PROPERTIES:
+:TEXT: コアジサシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2089310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb542da43ddeb4dc293e303dbb19a07cb9122a0c1e7f01a56b0f1b7a1f79695f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- little tern (the official bird of Chiba)
+- sterna albifrons
+** Ukrainian glosses
+*** uk-s-2089310-001-001
+:PROPERTIES:
+:END:
+- text :: мала крячка
+** Learner notes
+*** note-s-2089310-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2089310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏の浜辺で、小鰺刺が水に飛び込んで魚を捕っていた。
+- READING :: なつのはまべで、こあじさしがみずにとびこんでさかなをとっていた。
+- UK :: Улітку на узбережжі малі крячки пірнали у воду й ловили рибу.
+- FOCUS :: 小鰺刺
+
+* Sense s-2089310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0377a6173a58433f755e7e425b860c398e492697caecea6002f1cf1646366165
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2089310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zwergseeschwalbe
+*** en-s-2089310-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sterna albifrons
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2089310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2089310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こあじさし
+** Accent accent-rd-2089310-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2089310-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コアジサシ
