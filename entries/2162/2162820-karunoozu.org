@@ -1,0 +1,62 @@
+#+TITLE: カルノー図
+#+JMDICT_ID: 2162820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カルノーず
+#+ROMAJI: karunoozu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2162820-001
+:PROPERTIES:
+:TEXT: カルノー図
+:END:
+** Reading rd-2162820-001
+:PROPERTIES:
+:TEXT: カルノーず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2162820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f3c18081afd7c534ab9bc0203bb047d55f9b1275a831ae32214c937f33e2c21a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Karnaugh map
+- Karnaugh diagram (for mapping Boolean expressions)
+** Ukrainian glosses
+*** uk-s-2162820-001-001
+:PROPERTIES:
+:END:
+- text :: карта Карно; діаграма Карно
+** Learner notes
+*** note-s-2162820-001-001
+:PROPERTIES:
+:END:
+- UK :: Таблиця для спрощення булевих функцій у цифровій схемотехніці; також кажуть カルノーマップ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2162820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カルノー図を使えば論理式を簡単にできる。
+- READING :: かるのーずをつかえばろんりしきをかんたんにできる。
+- UK :: За допомогою карти Карно можна спростити логічний вираз.
+- FOCUS :: カルノー図
+
