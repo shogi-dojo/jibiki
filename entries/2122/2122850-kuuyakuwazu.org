@@ -1,0 +1,98 @@
+#+TITLE: 食うや食わず
+#+JMDICT_ID: 2122850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くうやくわず
+#+ROMAJI: kuuyakuwazu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2122850-001
+:PROPERTIES:
+:TEXT: 食うや食わず
+:END:
+** Reading rd-2122850-001
+:PROPERTIES:
+:TEXT: くうやくわず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2122850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e8a8e94541d74fe2828719a400591c671eeb897e1dada14c66b14244e8f191bc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- adj-no
+** English glosses
+- (living) from hand to mouth
+- living on the fringe of subsistence
+** Ukrainian glosses
+*** uk-s-2122850-001-001
+:PROPERTIES:
+:END:
+- text :: жити впроголодь; ледве зводити кінці з кінцями
+** Learner notes
+*** note-s-2122850-001-001
+:PROPERTIES:
+:END:
+- UK :: Типово 食うや食わずの生活/暮らし; розмовне, із грубуватим 食う.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2122850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 若い頃は食うや食わずの生活をしていた。
+- READING :: わかいころはくうやくわずのせいかつをしていた。
+- UK :: Замолоду доводилося жити впроголодь.
+- FOCUS :: 食うや食わず
+
+* Pronunciation
+** Accent accent-rd-2122850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2122850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くうやくわず
+** Accent accent-rd-2122850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2122850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くうやくわず
