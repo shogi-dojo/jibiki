@@ -1,0 +1,140 @@
+#+TITLE: 白鼻心
+#+JMDICT_ID: 2004460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハクビシン
+#+ROMAJI: hakubishin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2004460-001
+:PROPERTIES:
+:TEXT: 白鼻心
+:END:
+*** Information
+- rK
+** Written form wf-2004460-002
+:PROPERTIES:
+:TEXT: 白鼻芯
+:END:
+*** Information
+- rK
+** Reading rd-2004460-001
+:PROPERTIES:
+:TEXT: ハクビシン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2004460-002
+:PROPERTIES:
+:TEXT: はくびしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2004460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 91937df899cc9e36dd970013229b57dffc4bfa639acfc533a56c727fec217821
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- masked palm civet (Paguma larvata)
+- gem-faced civet
+** Ukrainian glosses
+*** uk-s-2004460-001-001
+:PROPERTIES:
+:END:
+- text :: гімалайська цивета; маскована пальмова цивета
+** Learner notes
+*** note-s-2004460-001-001
+:PROPERTIES:
+:END:
+- UK :: Нічна тварина з білою смугою на морді; в Японії — чужорідний вид, що часто селиться на горищах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2004460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 屋根裏にハクビシンが住み着いた。
+- READING :: やねうらにはくびしんがすみついた。
+- UK :: На горищі оселилася гімалайська цивета.
+- FOCUS :: ハクビシン
+
+* Sense s-2004460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5942612623c5fd3564b34ffb181acb5113cfc5ecf36c8a554e7f698b78eea296
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2004460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eine Zibetkatzenart (30 cm groß; Vorkommen in SO-Asien)
+*** en-s-2004460-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Paguma larvata
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2004460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2004460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ハクビシン
+** Accent accent-rd-2004460-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2004460-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: はくびしん

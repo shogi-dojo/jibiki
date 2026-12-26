@@ -1,0 +1,96 @@
+#+TITLE: グランドデザイン
+#+JMDICT_ID: 2010290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グランドデザイン
+#+ROMAJI: gurandodezain
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2010290-001
+:PROPERTIES:
+:TEXT: グランドデザイン
+:NO_KANJI: false
+:END:
+** Reading rd-2010290-002
+:PROPERTIES:
+:TEXT: グランド・デザイン
+:NO_KANJI: false
+:END:
+
+* Sense s-2010290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d728be803f9597debac60af31c67a84c1ecafb5b6e784542870a295ba7ede58d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- grand design
+** Ukrainian glosses
+*** uk-s-2010290-001-001
+:PROPERTIES:
+:END:
+- text :: генеральний план; загальна концепція; стратегічне бачення
+** Learner notes
+*** note-s-2010290-001-001
+:PROPERTIES:
+:END:
+- UK :: Про довгостроковий задум розвитку міста, країни, компанії: 国家のグランドデザインを描く.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2010290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 市は二十年後を見据えたグランドデザインを発表した。
+- READING :: しはにじゅうねんごをみすえたぐらんどでざいんをはっぴょうした。
+- UK :: Міська влада оприлюднила генеральний план розвитку на двадцять років уперед.
+- FOCUS :: グランドデザイン
+
+* Sense s-2010290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 15c5322ab7bcb5b6be07f6ecec8ae66dcff1d560083304fe12846a3a34d97316
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2010290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gesamtentwurf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2010290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2010290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: グランドデザイン

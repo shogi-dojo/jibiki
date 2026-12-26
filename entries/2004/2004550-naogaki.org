@@ -1,0 +1,106 @@
+#+TITLE: なお書き
+#+JMDICT_ID: 2004550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なおがき
+#+ROMAJI: naogaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2004550-001
+:PROPERTIES:
+:TEXT: なお書き
+:END:
+** Written form wf-2004550-002
+:PROPERTIES:
+:TEXT: なお書
+:END:
+** Written form wf-2004550-003
+:PROPERTIES:
+:TEXT: 尚書き
+:END:
+** Reading rd-2004550-001
+:PROPERTIES:
+:TEXT: なおがき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2004550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a975cb2ee94aca8dfb725a0e3f6dd4b2e6206e00eb6c93ef9a3713089c83d8b6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- proviso
+- explanatory note
+** Ukrainian glosses
+*** uk-s-2004550-001-001
+:PROPERTIES:
+:END:
+- text :: примітка; застереження
+** Learner notes
+*** note-s-2004550-001-001
+:PROPERTIES:
+:END:
+- UK :: У юридичних і ділових текстах — абзац, що починається з なお («крім того») і містить доповнення; пор. ただし書き — виняток.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2004550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 契約書のなお書きをよく読んでください。
+- READING :: けいやくしょのなおがきをよくよんでください。
+- UK :: Уважно прочитайте примітки в договорі.
+- FOCUS :: なお書き
+
+* Sense s-2004550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 44d1aa077cab3251a4e81db4cd595c1c8c815ee5df5b08873f9bce4fa6478ccf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2004550-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kikötés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2004550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2004550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: なおがき

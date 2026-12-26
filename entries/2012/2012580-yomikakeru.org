@@ -1,0 +1,160 @@
+#+TITLE: 読み掛ける
+#+JMDICT_ID: 2012580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よみかける
+#+ROMAJI: yomikakeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2012580-001
+:PROPERTIES:
+:TEXT: 読み掛ける
+:END:
+** Written form wf-2012580-002
+:PROPERTIES:
+:TEXT: 読掛ける
+:END:
+** Written form wf-2012580-003
+:PROPERTIES:
+:TEXT: 読みかける
+:END:
+** Reading rd-2012580-001
+:PROPERTIES:
+:TEXT: よみかける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2012580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 53a70bbb62f9893a8cd2c3e787cd1e05cdc5ab2d815f73da68885e43285cf9e6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to begin to read
+- to leaf through a book
+** Ukrainian glosses
+*** uk-s-2012580-001-001
+:PROPERTIES:
+:END:
+- text :: почати читати; взятися читати
+** Learner notes
+*** note-s-2012580-001-001
+:PROPERTIES:
+:END:
+- UK :: Мається на увазі, що читання не закінчено; частіше вживають іменник 読みかけ: 読みかけの本.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2012580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 読み掛けた本を電車に置き忘れてしまった。
+- READING :: よみかけたほんをでんしゃにおきわすれてしまった。
+- UK :: Я забув у поїзді книжку, яку почав читати.
+- FOCUS :: 読み掛けた
+
+* Sense s-2012580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1c971680a609d4a4249149bdbe735e7595098d7923036643aee8eb96ee3384b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2012580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anfangen, zu lesen
+** Ukrainian glosses
+
+* Sense s-2012580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 90da62894d181c1ffec8ffffa9e0d8ad7859b7bf68680b3f62c063185a7254e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2012580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ein Gedicht lesen und das Antwortgedicht darauf suchen
+** Ukrainian glosses
+
+* Sense s-2012580-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 2f975b2909c34cb2386c65214e57cf0d8d1a38ed9eabae525004778035470f3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2012580-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: átlapoz egy könyvet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2012580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2012580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よみかける
+** Accent accent-rd-2012580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2012580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よみかける

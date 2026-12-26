@@ -1,0 +1,136 @@
+#+TITLE: 片
+#+JMDICT_ID: 2003800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペンス
+#+ROMAJI: pensu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2003800-001
+:PROPERTIES:
+:TEXT: 片
+:END:
+*** Information
+- ateji
+- rK
+** Reading rd-2003800-001
+:PROPERTIES:
+:TEXT: ペンス
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2003800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 604997e60e81a7e6bc8182a72bb3160e88b12ff30aa616590f34f59edacedb5c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- pence (monetary unit)
+** Ukrainian glosses
+*** uk-s-2003800-001-001
+:PROPERTIES:
+:END:
+- text :: пенс; пенси
+** Learner notes
+*** note-s-2003800-001-001
+:PROPERTIES:
+:END:
+- UK :: Множина від ペニー; ієрогліф 片 — давнє позначення, нині пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2003800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この切手は五十ペンスだ。
+- READING :: このきってはごじゅうぺんすだ。
+- UK :: Ця марка коштує п'ятдесят пенсів.
+- FOCUS :: ペンス
+
+* Sense s-2003800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a99e926f9140b8d7d5f73ed5055241241a7d0d80384bf5f705e65f7463084b96
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2003800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pence
+*** en-s-2003800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: p.
+** Ukrainian glosses
+
+* Sense s-2003800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7f952e0095ae8a19c49096cd4f3026e1d6b170cb59d065337b2cb8fd6d5fd042
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2003800-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cserzővarga
+*** en-s-2003800-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tímár
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2003800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2003800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ペンス

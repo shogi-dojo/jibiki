@@ -1,0 +1,208 @@
+#+TITLE: 饑い
+#+JMDICT_ID: 2009540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひだるい
+#+ROMAJI: hidarui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2009540-001
+:PROPERTIES:
+:TEXT: 饑い
+:END:
+** Reading rd-2009540-001
+:PROPERTIES:
+:TEXT: ひだるい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2009540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1b4a851d4db93d7724b00119bb3556417647a5b97bdb521467befd19b5e0fedf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-i
+*** Miscellaneous and register
+- form
+- uk
+** English glosses
+- hungry
+** Ukrainian glosses
+*** uk-s-2009540-001-001
+:PROPERTIES:
+:END:
+- text :: голодний; зголоднілий
+** Learner notes
+*** note-s-2009540-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле книжне слово, трапляється в класичних текстах і діалектах; у сучасній мові — お腹が空いた.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2009540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝から何も食べず、ひだるくて歩けない。
+- READING :: あさからなにもたべず、ひだるくてあるけない。
+- UK :: З ранку нічого не їв — від голоду аж ноги не йдуть.
+- FOCUS :: ひだるくて
+
+* Sense s-2009540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fa7bb850e099f884f18918bb4fe05a0642c287b7a76e47186dbc870496ec3477
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2009540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hungrig
+** Ukrainian glosses
+
+* Sense s-2009540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 40ad873902a742283ef43707b7b3f01477a6841b4ab07cc08f38bc168345fd49
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2009540-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: áhító
+*** en-s-2009540-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: éhesek
+*** en-s-2009540-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: éhező
+*** en-s-2009540-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: éhezők
+*** en-s-2009540-003-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: éhséget keltő
+*** en-s-2009540-003-006
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: éhséget okozó
+*** en-s-2009540-003-007
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mohón vágyódó
+*** en-s-2009540-003-008
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyomorgók
+*** en-s-2009540-003-009
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szertelenül vágyakozó
+*** en-s-2009540-003-010
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szomjas
+** Ukrainian glosses
+
+* Sense s-2009540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 60ee319521d186ac0bde1a558ca4a38e463061b03c505402968f48dd4a824a07
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2009540-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hambriento
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2009540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2009540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひだるい

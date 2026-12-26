@@ -1,0 +1,134 @@
+#+TITLE: ぱらつく
+#+JMDICT_ID: 2009500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぱらつく
+#+ROMAJI: paratsuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2009500-001
+:PROPERTIES:
+:TEXT: ぱらつく
+:NO_KANJI: false
+:END:
+** Reading rd-2009500-002
+:PROPERTIES:
+:TEXT: パラつく
+:NO_KANJI: false
+:END:
+
+* Sense s-2009500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 07b63755722ec4c3df9ebe38b3030b2b2ee32e8be1d38c8a1a7728c384be21b2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+*** Cross-references
+- ぱらぱら・1
+** English glosses
+- to sprinkle (of rain, etc.)
+** Ukrainian glosses
+*** uk-s-2009500-001-001
+:PROPERTIES:
+:END:
+- text :: накрапати; сіятися (про дощ, сніг)
+** Learner notes
+*** note-s-2009500-001-001
+:PROPERTIES:
+:END:
+- UK :: Про легкі рідкі опади: 雨がぱらつく; у прогнозах — 小雨がぱらつく.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2009500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 午後から雨がぱらつき始めた。
+- READING :: ごごからあめがぱらつきはじめた。
+- UK :: Після обіду почав накрапати дощ.
+- FOCUS :: ぱらつき
+
+* Sense s-2009500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ddde30b84bd3f587bebf1fc5a6e5cf057af51a9b60044bc0a142923ce9a62b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2009500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tröpfeln
+** Ukrainian glosses
+
+* Sense s-2009500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5e528f2ce8ba0422375ff735f3b41546227c57f660857a05416d3b7d53a6bf7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2009500-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: meghint
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2009500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2009500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ぱらつく
+** Accent accent-rd-2009500-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2009500-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: パラつく

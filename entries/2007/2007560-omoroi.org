@@ -1,0 +1,183 @@
+#+TITLE: おもろい
+#+JMDICT_ID: 2007560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おもろい
+#+ROMAJI: omoroi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2007560-001
+:PROPERTIES:
+:TEXT: おもろい
+:NO_KANJI: false
+:END:
+** Reading rd-2007560-002
+:PROPERTIES:
+:TEXT: オモロイ
+:NO_KANJI: false
+:END:
+
+* Sense s-2007560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a82c5ee1b87c54a260ff5ee70dd75fc019dc8a53c02f185f2d3720a34266602
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-i
+*** Dialects
+- ksb
+*** Cross-references
+- 面白い・1
+** English glosses
+- interesting
+- fascinating
+- intriguing
+- enthralling
+** Ukrainian glosses
+*** uk-s-2007560-001-001
+:PROPERTIES:
+:END:
+- text :: цікавий; захопливий
+** Learner notes
+*** note-s-2007560-001-001
+:PROPERTIES:
+:END:
+- UK :: Кансайський відповідник 面白い; у розмові поширений по всій Японії, особливо завдяки комікам.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2007560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 31f6dbcbb7f0fe7952c77d5ed7e18fad7269a317f4e08e110141ffe8c57c3d7e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-i
+*** Dialects
+- ksb
+*** Cross-references
+- 面白い・2
+** English glosses
+- amusing
+- funny
+- comical
+** Ukrainian glosses
+*** uk-s-2007560-002-001
+:PROPERTIES:
+:END:
+- text :: смішний; кумедний; дотепний
+** Learner notes
+*** note-s-2007560-002-001
+:PROPERTIES:
+:END:
+- UK :: Для кансайців おもろいやつ — найвища похвала людині, тобто вміння розсмішити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2007560-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの芸人ほんまにおもろいなあ。
+- READING :: あのげいにんほんまにおもろいなあ。
+- UK :: Цей комік справді кумедний!
+- FOCUS :: おもろい
+
+* Sense s-2007560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9256be85ec3004b992f003a8931e7c23141d119786b4c477ed714134a7ed574d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2007560-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: interessant
+*** en-s-2007560-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: amüsant
+*** en-s-2007560-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unterhaltsam
+** Ukrainian glosses
+
+* Sense s-2007560-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 90575fbbb702fa1af7ae1beb5da99af1571b5c61299af64f388b7d9a892f8325
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2007560-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szórakoztató
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2007560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2007560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: おもろい
+** Accent accent-rd-2007560-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2007560-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: オモロイ

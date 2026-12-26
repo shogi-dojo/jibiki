@@ -1,0 +1,202 @@
+#+TITLE: ステイ
+#+JMDICT_ID: 2003170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ステイ
+#+ROMAJI: sutei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2003170-001
+:PROPERTIES:
+:TEXT: ステイ
+:NO_KANJI: false
+:END:
+** Reading rd-2003170-002
+:PROPERTIES:
+:TEXT: ステー
+:NO_KANJI: false
+:END:
+
+* Sense s-2003170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af8f3401b239d301948ca39ec8f5f758039c1eb6a6a9da45bcc0d6e45e45c8f7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- esp. ステイ
+** English glosses
+- stay
+- sojourn
+** Ukrainian glosses
+*** uk-s-2003170-001-001
+:PROPERTIES:
+:END:
+- text :: перебування; проживання
+** Learner notes
+*** note-s-2003170-001-001
+:PROPERTIES:
+:END:
+- UK :: Частіше у складних словах: ホームステイ — проживання в родині, ステイホーム — гасло «сиди вдома».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2003170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今回のステイは一週間の予定です。
+- READING :: こんかいのすていはいっしゅうかんのよていです。
+- UK :: Цього разу я пробуду тут тиждень.
+- FOCUS :: ステイ
+
+* Sense s-2003170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a611f879a05bba9a95654178659ac07e9db9b202e44ae2d3c50d7459988719db
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- esp. ステー
+** English glosses
+- stay
+- prop
+- support
+** Ukrainian glosses
+*** uk-s-2003170-002-001
+:PROPERTIES:
+:END:
+- text :: підпора; розпірка; штаг
+** Learner notes
+*** note-s-2003170-002-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін: деталь, що тримає конструкцію; у мореплавстві — снасть, яка утримує щоглу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2003170-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f9a17a5560b19f49c23b2c9fef97beca48511333bfb57210269b0fc666870d3e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2003170-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufenthalt
+*** en-s-2003170-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stag
+** Ukrainian glosses
+
+* Sense s-2003170-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c1e83e9dcc519c5064dde0a2275645b23f9e93ce82b2b7ff599122a9f5cffeb0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2003170-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strebe
+** Ukrainian glosses
+
+* Sense s-2003170-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 5eec0581ea948ed48c263e504b36d67ebfbac60fa5e43f5cde3b03d20c6e9c1e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2003170-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: árbocmerevítő kötél
+*** en-s-2003170-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kitartás
+*** en-s-2003170-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: támasz
+*** en-s-2003170-005-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tartó
+*** en-s-2003170-005-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tartóztatás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2003170-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2003170-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ステー

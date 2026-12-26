@@ -1,0 +1,97 @@
+#+TITLE: 忍具
+#+JMDICT_ID: 2004740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にんぐ
+#+ROMAJI: ningu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2004740-001
+:PROPERTIES:
+:TEXT: 忍具
+:END:
+** Reading rd-2004740-001
+:PROPERTIES:
+:TEXT: にんぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2004740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e8576d1fee2c2071d5caae28645b2d6602e1b4628ac403647e18349402eecdd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ninja implement (shuriken, etc.)
+** Ukrainian glosses
+*** uk-s-2004740-001-001
+:PROPERTIES:
+:END:
+- text :: знаряддя ніндзя; спорядження ніндзя
+** Learner notes
+*** note-s-2004740-001-001
+:PROPERTIES:
+:END:
+- UK :: Збірна назва для сюрікенів, кунаїв, бойових кігтів тощо; слово поширене в манґа й аніме.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2004740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館に本物の忍具が展示されている。
+- READING :: はくぶつかんにほんもののにんぐがてんじされている。
+- UK :: У музеї виставлено справжнє спорядження ніндзя.
+- FOCUS :: 忍具
+
+* Sense s-2004740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 927ec052d1feb10a88ca5fdce6bde984315b522a2a5234e0a9d65074010359b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2004740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ninjaausrüstung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2004740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2004740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: にんぐ

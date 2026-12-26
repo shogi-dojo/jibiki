@@ -1,0 +1,122 @@
+#+TITLE: 差し当たる
+#+JMDICT_ID: 2008260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さしあたる
+#+ROMAJI: sashiataru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2008260-001
+:PROPERTIES:
+:TEXT: 差し当たる
+:END:
+** Written form wf-2008260-002
+:PROPERTIES:
+:TEXT: 差し当る
+:END:
+*** Information
+- sK
+** Written form wf-2008260-003
+:PROPERTIES:
+:TEXT: 差当たる
+:END:
+*** Information
+- sK
+** Written form wf-2008260-004
+:PROPERTIES:
+:TEXT: 差当る
+:END:
+*** Information
+- sK
+** Reading rd-2008260-001
+:PROPERTIES:
+:TEXT: さしあたる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2008260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 76df86cc948a6a4fceb031481efdd89103a72f302fa884163798cd4021dd0538
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+*** Sense information
+- usu. as さしあたって or さしあたり
+*** Cross-references
+- さしあたって
+- さしあたり・1
+** English glosses
+- to face (a situation)
+- to encounter
+- to be confronted with
+** Ukrainian glosses
+*** uk-s-2008260-001-001
+:PROPERTIES:
+:END:
+- text :: зіткнутися (з чимось); опинитися перед (чимось); стояти перед (проблемою)
+** Learner notes
+*** note-s-2008260-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово вживається рідко; значно частіше прислівник 差し当たり або 差し当たって «поки що».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2008260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: まずは差し当たる問題から片付けよう。
+- READING :: まずはさしあたるもんだいからかたづけよう。
+- UK :: Спершу розв'яжімо проблеми, що постали просто зараз.
+- FOCUS :: 差し当たる
+
+* Pronunciation
+** Accent accent-rd-2008260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2008260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: さしあたる
+** Accent accent-rd-2008260-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2008260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: さしあたる

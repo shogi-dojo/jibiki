@@ -1,0 +1,185 @@
+#+TITLE: 物書き
+#+JMDICT_ID: 2013020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ものかき
+#+ROMAJI: monokaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2013020-001
+:PROPERTIES:
+:TEXT: 物書き
+:END:
+** Written form wf-2013020-002
+:PROPERTIES:
+:TEXT: もの書き
+:END:
+** Written form wf-2013020-003
+:PROPERTIES:
+:TEXT: 物書
+:END:
+** Reading rd-2013020-001
+:PROPERTIES:
+:TEXT: ものかき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2013020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6db22beb4b12634c349ccdb28f4091b38637a1b0359653a6c1c81150dd52e0ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- writer
+- author
+** Ukrainian glosses
+*** uk-s-2013020-001-001
+:PROPERTIES:
+:END:
+- text :: письменник; літератор; автор
+** Learner notes
+*** note-s-2013020-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, часто скромно про себе: 物書きの端くれ — «хоч і скромний, та все ж літератор»; ширше за 作家, бо охоплює й журналістів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2013020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女は物書きとして生計を立てている。
+- READING :: かのじょはものかきとしてせいけいをたてている。
+- UK :: Вона заробляє на життя письменництвом.
+- FOCUS :: 物書き
+
+* Sense s-2013020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b21cd7726fcaf4a7a24d447902ef09e593e73af6fc6fa0901a5ca204c5396947
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2013020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schriftstellerei
+** Ukrainian glosses
+
+* Sense s-2013020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3a707a87275068855200f2ec2ae84139d3b92f3464ef862b71cec6978c6f10bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2013020-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schriftsteller
+** Ukrainian glosses
+
+* Sense s-2013020-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5a76a35a390e421be2fe6ec068c97208098bd84aa2ffb8ef1f0e6e52e67b702e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2013020-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schreiber
+*** en-s-2013020-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sekretär
+** Ukrainian glosses
+
+* Sense s-2013020-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: c3477af022cc29305bb72a426621baf6f13feac8023278196ef7995f93d717ec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2013020-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: írnok
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2013020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2013020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ものかき
+** Accent accent-rd-2013020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2013020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ものかき

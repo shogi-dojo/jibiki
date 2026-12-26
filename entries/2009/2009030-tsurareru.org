@@ -1,0 +1,117 @@
+#+TITLE: 釣られる
+#+JMDICT_ID: 2009030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つられる
+#+ROMAJI: tsurareru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2009030-001
+:PROPERTIES:
+:TEXT: 釣られる
+:END:
+** Reading rd-2009030-001
+:PROPERTIES:
+:TEXT: つられる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2009030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f402433c79fce8b8671b1547692014fe9cdfff0b96629276b54e7ebc0cdba5d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+** English glosses
+- to be lured
+- to be enticed
+- to be drawn in
+- to be caught up in
+** Ukrainian glosses
+*** uk-s-2009030-001-001
+:PROPERTIES:
+:END:
+- text :: спокуситися; клюнути (на щось); піддатися (впливу)
+** Learner notes
+*** note-s-2009030-001-001
+:PROPERTIES:
+:END:
+- UK :: Пасив від 釣る, часто каною: 安さにつられる, 笑いにつられる «засміятися слідом за іншими».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2009030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 安さにつられて、いらない物まで買ってしまった。
+- READING :: やすさにつられて、いらないものまでかってしまった。
+- UK :: Спокусившись низькими цінами, я накупив навіть непотрібного.
+- FOCUS :: つられて
+
+* Sense s-2009030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ebb28cc31509df5ae9804d8a26ba9d23ff6cab908af96063e02a3352104784ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2009030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verlockt werden
+*** en-s-2009030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verleitet werden
+*** en-s-2009030-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verführt werden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2009030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2009030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: つられる

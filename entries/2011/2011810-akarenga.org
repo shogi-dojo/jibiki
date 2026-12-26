@@ -1,0 +1,117 @@
+#+TITLE: 赤煉瓦
+#+JMDICT_ID: 2011810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかれんが
+#+ROMAJI: akarenga
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2011810-001
+:PROPERTIES:
+:TEXT: 赤煉瓦
+:END:
+** Written form wf-2011810-002
+:PROPERTIES:
+:TEXT: 赤レンガ
+:END:
+** Reading rd-2011810-001
+:PROPERTIES:
+:TEXT: あかれんが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 赤煉瓦
+** Reading rd-2011810-002
+:PROPERTIES:
+:TEXT: あかレンガ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 赤レンガ
+
+* Sense s-2011810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e7f2797c49036ea35688a15dc111a309b156e4f144b2f0ef60aee931447f3b0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- red brick
+** Ukrainian glosses
+*** uk-s-2011810-001-001
+:PROPERTIES:
+:END:
+- text :: червона цегла
+** Learner notes
+*** note-s-2011810-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто пишеться 赤レンガ; асоціюється з будівлями доби Мейджі, як-от 赤レンガ倉庫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2011810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅の近くに赤煉瓦の古い倉庫がある。
+- READING :: えきのちかくにあかれんがのふるいそうこがある。
+- UK :: Біля станції стоїть старий склад із червоної цегли.
+- FOCUS :: 赤煉瓦
+
+* Sense s-2011810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea2c80bacdca06d145b9e67c6d790e6015fc70f0406fe16698686d4c4f99a987
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2011810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: roter Ziegel
+*** en-s-2011810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: roter Backstein
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2011810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2011810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: あかれんが
