@@ -1,0 +1,203 @@
+#+TITLE: 儂
+#+JMDICT_ID: 2015370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わし
+#+ROMAJI: washi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2015370-001
+:PROPERTIES:
+:TEXT: 儂
+:END:
+** Written form wf-2015370-002
+:PROPERTIES:
+:TEXT: 私
+:END:
+*** Information
+- rK
+** Reading rd-2015370-001
+:PROPERTIES:
+:TEXT: わし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2015370-002
+:PROPERTIES:
+:TEXT: ワシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2015370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 18d33c1d226e3e7a837dd3649cf395ac1c010474fdde63c3576225e51ea16739
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Miscellaneous and register
+- uk
+- male
+*** Sense information
+- used by elderly
+** English glosses
+- I
+- me
+** Ukrainian glosses
+*** uk-s-2015370-001-001
+:PROPERTIES:
+:END:
+- text :: я (у мовленні літніх чоловіків)
+** Learner notes
+*** note-s-2015370-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, часто діалектне; у манзі й аніме — типовий займенник дідусів і статечних старших чоловіків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2015370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: わしが若い頃は、この辺りは畑ばかりだった。
+- READING :: わしがわかいころは、このあたりははたけばかりだった。
+- UK :: Коли я був молодим, тут довкола були самі поля.
+- FOCUS :: わし
+
+* Sense s-2015370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2322d3219e8fe0baa9125540ccd7736058bd14734ca7e8e0be4ab4c5e4129663
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2015370-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {♂} ik {onbescheiden
+*** en-s-2015370-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aanmatigende variant van watashi 私
+*** en-s-2015370-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gebruikt t.o.v. ondergeschikten}
+** Ukrainian glosses
+
+* Sense s-2015370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a7cf047d939f76a460a97f70f340e8482fe057c53a86afdf84ad53ee75f7f01c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2015370-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ich (von älteren Männern gegenüber jüngeren verwendet, etwas arrogant)
+** Ukrainian glosses
+
+* Sense s-2015370-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0182b65e625bb49de8360462ba900897c95ad01c645f2c3c3351dc5358040fa0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2015370-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: én
+** Ukrainian glosses
+
+* Sense s-2015370-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 91dab9fd4cdb581b9eeb04fe4a1d53fca7afe1a8d52f21abfc4680c9b13dd6b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2015370-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: yo (usado por hombres de edad avanzada)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2015370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2015370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: わし
+** Accent accent-rd-2015370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2015370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ワシ

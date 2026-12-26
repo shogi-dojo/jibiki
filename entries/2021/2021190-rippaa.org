@@ -1,0 +1,190 @@
+#+TITLE: リッパー
+#+JMDICT_ID: 2021190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リッパー
+#+ROMAJI: rippaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2021190-001
+:PROPERTIES:
+:TEXT: リッパー
+:NO_KANJI: false
+:END:
+** Reading rd-2021190-002
+:PROPERTIES:
+:TEXT: リッパ
+:NO_KANJI: false
+:END:
+
+* Sense s-2021190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0bccd4e54b54190eddb20c12c2453e2f117aa9ac1f917694448e97c3552af024
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- seam ripper
+** Ukrainian glosses
+*** uk-s-2021190-001-001
+:PROPERTIES:
+:END:
+- text :: розпорювач (для швів)
+** Learner notes
+*** note-s-2021190-001-001
+:PROPERTIES:
+:END:
+- UK :: Невеликий швацький інструмент із гострим гачком, щоб розрізати нитки шва, не пошкодивши тканину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2021190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: リッパーで縫い目をほどいた。
+- READING :: りっぱーでぬいめをほどいた。
+- UK :: Я розпоров шов розпорювачем.
+- FOCUS :: リッパー
+
+* Sense s-2021190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 28db1f92ccb1e6a95547d1e58ce419459fefaa79172c4ac6a92aa7b233160d4f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ripper (bulldozer attachment)
+** Ukrainian glosses
+*** uk-s-2021190-002-001
+:PROPERTIES:
+:END:
+- text :: розпушувач; рипер (навісне обладнання бульдозера)
+** Learner notes
+*** note-s-2021190-002-001
+:PROPERTIES:
+:END:
+- UK :: Зубчасте навісне знаряддя, що розпушує мерзлий чи кам'янистий ґрунт перед зрізанням.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2021190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: eb1b2c82ad802ce7553d050a88c538e51c43dff57a194d4b2c2e889ef5dd189c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- ripper (software)
+** Ukrainian glosses
+*** uk-s-2021190-003-001
+:PROPERTIES:
+:END:
+- text :: рипер (програма для копіювання дисків)
+** Learner notes
+*** note-s-2021190-003-001
+:PROPERTIES:
+:END:
+- UK :: Програма, що копіює аудіо чи відео з CD або DVD у файли; сам процес — リッピング.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2021190-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d6603f1ebac66dcdb58a9e7b690081443b473bc7df4128c22301b212e9e6921d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- usu. リッパ
+*** Cross-references
+- リップソー
+** English glosses
+- rip saw (machine)
+- straight-line rip saw
+** Ukrainian glosses
+*** uk-s-2021190-004-001
+:PROPERTIES:
+:END:
+- text :: поздовжньопильний верстат
+** Learner notes
+*** note-s-2021190-004-001
+:PROPERTIES:
+:END:
+- UK :: Деревообробне обладнання для розпилювання дошок уздовж волокон по прямій лінії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2021190-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bae1ad01dbca3059a75b9fd24046b5ca053f8de6835d7888edf0aa3a0df0f80b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2021190-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufreißer
+** Ukrainian glosses
+
+* Sense s-2021190-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 0ae825f141484dad7025c05cdc29213d143576be7649886baaa7b9c7dcf10329
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2021190-006-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: потрошитель (en: ripper)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2021190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2021190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: リッパー

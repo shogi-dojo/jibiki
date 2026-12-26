@@ -1,0 +1,117 @@
+#+TITLE: ミルラ
+#+JMDICT_ID: 2014750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミルラ
+#+ROMAJI: mirura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2014750-001
+:PROPERTIES:
+:TEXT: ミルラ
+:NO_KANJI: false
+:END:
+
+* Sense s-2014750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c80fec7b23479f874f55918dd8115253f17e7359b8e80cd8dc920643b010373
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2014750-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text :: myrrha
+** English glosses
+- myrrh
+** Ukrainian glosses
+*** uk-s-2014750-001-001
+:PROPERTIES:
+:END:
+- text :: мирра
+** Learner notes
+*** note-s-2014750-001-001
+:PROPERTIES:
+:END:
+- UK :: Ароматна смола; традиційна японська назва — 没薬 (もつやく).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2014750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ミルラは古くから香料として使われてきた。
+- READING :: みるらはふるくからこうりょうとしてつかわれてきた。
+- UK :: Мирру здавна використовують як пахощі.
+- FOCUS :: ミルラ
+
+* Sense s-2014750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2e3d42fb7ffad74d5c4a854dbfc9da3c89c2250d349086dec96d65a523970e8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2014750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Myrrhe (ein aromatisches Harz)
+** Ukrainian glosses
+
+* Sense s-2014750-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 344ee428d02defeffb6975f43eb6563ed121ad3530945b475d8ed3e4b21cc887
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2014750-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: myrra
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2014750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2014750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ミルラ

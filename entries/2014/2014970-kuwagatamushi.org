@@ -1,0 +1,149 @@
+#+TITLE: 鍬形虫
+#+JMDICT_ID: 2014970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くわがたむし
+#+ROMAJI: kuwagatamushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2014970-001
+:PROPERTIES:
+:TEXT: 鍬形虫
+:END:
+** Reading rd-2014970-001
+:PROPERTIES:
+:TEXT: くわがたむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2014970-002
+:PROPERTIES:
+:TEXT: クワガタムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2014970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f3c8f96050f670f5d1b8d46b9279126f3bc5a0b6352991cc9c5fc2bce2fb5683
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- stag beetle
+** Ukrainian glosses
+*** uk-s-2014970-001-001
+:PROPERTIES:
+:END:
+- text :: жук-олень; рогач
+** Learner notes
+*** note-s-2014970-001-001
+:PROPERTIES:
+:END:
+- UK :: Улюбленець японських дітей, якого часто тримають удома; скорочено クワガタ, пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2014970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子供のころ、森でクワガタムシを捕まえた。
+- READING :: こどものころ、もりでくわがたむしをつかまえた。
+- UK :: У дитинстві мені вдалося впіймати в лісі жука-оленя.
+- FOCUS :: クワガタムシ
+
+* Sense s-2014970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3e0a4b7497ec63538d9e21d4edd65451644d9c4ad4a18cd3a7e8779e6828f975
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2014970-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} vliegende herten
+*** en-s-2014970-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lucanidae
+** Ukrainian glosses
+
+* Sense s-2014970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bc4912bfea5cdeaacceaad8e009ef7e699c025a542f34e22f186447966654fb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2014970-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hirschkäfer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2014970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2014970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くわがたむし
+** Accent accent-rd-2014970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2014970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: クワガタムシ

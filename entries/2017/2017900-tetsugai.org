@@ -1,0 +1,170 @@
+#+TITLE: 手番
+#+JMDICT_ID: 2017900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てつがい
+#+ROMAJI: tetsugai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2017900-001
+:PROPERTIES:
+:TEXT: 手番
+:END:
+** Written form wf-2017900-002
+:PROPERTIES:
+:TEXT: 手結
+:END:
+** Reading rd-2017900-001
+:PROPERTIES:
+:TEXT: てつがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2017900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 81d56674754b77bd1913887c5357b9a8a0d3bd9870c5ce91ff7314ab3a0a5a30
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- plan
+- arrangements
+** Ukrainian glosses
+*** uk-s-2017900-001-001
+:PROPERTIES:
+:END:
+- text :: план; підготовка; домовленість (як діяти)
+** Learner notes
+*** note-s-2017900-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле книжне слово, близьке до 手筈; не плутати з 手番 (てばん) — «черга ходу» в шьоґі та ґо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2017900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 敵を討つ手番はすでに整っている。
+- READING :: てきをうつてつがいはすでにととのっている。
+- UK :: План, як здолати ворога, уже готовий.
+- FOCUS :: 手番
+
+* Sense s-2017900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 981a674aa95dba12fab77373f422c162d6bb69b4fb5337604d7b9836d8a5a0b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auslosung der Gegner
+*** en-s-2017900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Paarung (z.B. der Gegner beim Sumō)
+** Ukrainian glosses
+
+* Sense s-2017900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 603c505ae54db210f6b331bdb37c587c7020c28e9dc6b61e17cab9eb94df9eaf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017900-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Planung
+*** en-s-2017900-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reihenfolge
+*** en-s-2017900-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Programm
+** Ukrainian glosses
+
+* Sense s-2017900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b028f7a39eb2630c24c410ce4625a3ee19bb442af9b90e9833e06819709b6fc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017900-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: felülnézet
+*** en-s-2017900-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: intézkedés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2017900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2017900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: てつがい

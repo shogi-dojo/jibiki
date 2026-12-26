@@ -1,0 +1,208 @@
+#+TITLE: 紙やすり
+#+JMDICT_ID: 2017800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かみやすり
+#+ROMAJI: kamiyasuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2017800-001
+:PROPERTIES:
+:TEXT: 紙やすり
+:END:
+** Written form wf-2017800-002
+:PROPERTIES:
+:TEXT: 紙ヤスリ
+:END:
+** Written form wf-2017800-003
+:PROPERTIES:
+:TEXT: 紙鑢
+:END:
+** Reading rd-2017800-001
+:PROPERTIES:
+:TEXT: かみやすり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 紙やすり
+- 紙鑢
+** Reading rd-2017800-002
+:PROPERTIES:
+:TEXT: かみヤスリ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 紙ヤスリ
+
+* Sense s-2017800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5fd6e4b67dd3306073bb5825c100923a621c9e76f40ab63f42be41caa3c31c68
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sandpaper
+- emery paper
+** Ukrainian glosses
+*** uk-s-2017800-001-001
+:PROPERTIES:
+:END:
+- text :: наждачний папір; шкурка
+** Learner notes
+*** note-s-2017800-001-001
+:PROPERTIES:
+:END:
+- UK :: Зернистість позначають номером (#240 тощо): що більший номер, то дрібніше зерно; синонім — サンドペーパー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2017800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 木の表面を紙やすりで滑らかにした。
+- READING :: きのひょうめんをかみやすりでなめらかにした。
+- UK :: Поверхню дерева відшліфували наждачним папером до гладкості.
+- FOCUS :: 紙やすり
+
+* Sense s-2017800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: baa0c6140ed30097ee5e0851f1413826928cda31ec099b0af13340509db954bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017800-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: polijstpapier
+*** en-s-2017800-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schuurpapier
+** Ukrainian glosses
+
+* Sense s-2017800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: eb61da48db3f97d7cdddd381ce64f923155d205495d7b379a59ca876df3dd599
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sandpapier
+*** en-s-2017800-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schmirgelpapier
+** Ukrainian glosses
+
+* Sense s-2017800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: da12debf67452377459679a08b48b4ad9b5be3ae86b6d51653c2a68b8e678494
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017800-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dörzspapír
+*** en-s-2017800-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: smirgli
+*** en-s-2017800-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csiszolópapír
+*** en-s-2017800-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: smirgli
+** Ukrainian glosses
+
+* Sense s-2017800-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 480cbcc85c4c90541292640e7e542c0325ad85d6ff3aada95d8a38485fe22025
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2017800-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: papel de lija
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2017800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2017800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かみやすり

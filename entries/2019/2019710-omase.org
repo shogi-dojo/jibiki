@@ -1,0 +1,204 @@
+#+TITLE: 御ませ
+#+JMDICT_ID: 2019710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おませ
+#+ROMAJI: omase
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2019710-001
+:PROPERTIES:
+:TEXT: 御ませ
+:END:
+** Written form wf-2019710-002
+:PROPERTIES:
+:TEXT: お老成
+:END:
+** Reading rd-2019710-001
+:PROPERTIES:
+:TEXT: おませ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2019710-002
+:PROPERTIES:
+:TEXT: おマセ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2019710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1718ff554f125c165ded909c316d3237d11a5b2ccb1dbd265a2c686c3ff72059
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+*** Miscellaneous and register
+- uk
+** English glosses
+- precocious
+** Ukrainian glosses
+*** uk-s-2019710-001-001
+:PROPERTIES:
+:END:
+- text :: не по літах дорослий; передчасно розвинений
+** Learner notes
+*** note-s-2019710-001-001
+:PROPERTIES:
+:END:
+- UK :: Про дітей, що поводяться чи говорять як дорослі; звучить лагідно-іронічно: おませな子.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2019710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: うちの娘はおませで、もう化粧に興味がある。
+- READING :: うちのむすめはおませで、もうけしょうにきょうみがある。
+- UK :: Наша донька не по літах доросла: її вже цікавить косметика.
+- FOCUS :: おませ
+
+* Sense s-2019710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d8e2e60d984dab63d02bb16954d4a51d4ef0d21935abbf07014967272403eb45
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- precocious child
+** Ukrainian glosses
+*** uk-s-2019710-002-001
+:PROPERTIES:
+:END:
+- text :: дитина, доросла не по літах; маленький мудрагель
+** Learner notes
+*** note-s-2019710-002-001
+:PROPERTIES:
+:END:
+- UK :: Іменникове вживання, часто з さん: うちのおませさん «наша маленька доросла»; звучить ласкаво-жартівливо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2019710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f432fb5df5553388891c87e75f2d378442484cc1eb8224c3c2c6119f464f9aeb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2019710-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Frühreife
+** Ukrainian glosses
+
+* Sense s-2019710-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4777a7b73e81fca61636a19386141001591590d65731555dd99087a3a8661fdc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2019710-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: frühreifes Kind
+** Ukrainian glosses
+
+* Sense s-2019710-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bf51b3e4185de5a3a78aacbdf085f90fae942d6cf9d1ba716f7e62102616e2ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2019710-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: idő előtt jelentkező
+*** en-s-2019710-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: korai
+*** en-s-2019710-005-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: koravén
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2019710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2019710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: おませ
+** Accent accent-rd-2019710-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2019710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: おマセ

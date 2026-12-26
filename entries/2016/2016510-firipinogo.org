@@ -1,0 +1,107 @@
+#+TITLE: フィリピノ語
+#+JMDICT_ID: 2016510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フィリピノご
+#+ROMAJI: firipinogo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2016510-001
+:PROPERTIES:
+:TEXT: フィリピノ語
+:END:
+** Reading rd-2016510-001
+:PROPERTIES:
+:TEXT: フィリピノご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2016510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a81c2e9c9460cbe729ca5e0f4a9bed6d4134f65c013b5904c727725e59cd2e09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- フィリピン語
+** English glosses
+- Filipino (standardized Tagalog, the national language of the Philippines)
+** Ukrainian glosses
+*** uk-s-2016510-001-001
+:PROPERTIES:
+:END:
+- text :: філіппінська мова; філіпіно
+** Learner notes
+*** note-s-2016510-001-001
+:PROPERTIES:
+:END:
+- UK :: Державна мова Філіппін на основі тагальської; у японській частіше трапляються назви フィリピン語 або タガログ語.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2016510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フィリピノ語で「ありがとう」は「サラマット」と言う。
+- READING :: ふぃりぴのごで「ありがとう」は「さらまっと」という。
+- UK :: Філіппінською «дякую» буде «саламат».
+- FOCUS :: フィリピノ語
+
+* Sense s-2016510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03c5578f3ac463c85213a8487b9c9d6e8218f836aa289deb2721f3aaaf1de331
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2016510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Filipino
+*** en-s-2016510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tagalog
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2016510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2016510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: フィリピノご

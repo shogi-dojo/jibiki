@@ -1,0 +1,124 @@
+#+TITLE: ペン胼胝
+#+JMDICT_ID: 2018660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペンだこ
+#+ROMAJI: pendako
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2018660-001
+:PROPERTIES:
+:TEXT: ペン胼胝
+:END:
+** Reading rd-2018660-001
+:PROPERTIES:
+:TEXT: ペンだこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2018660-002
+:PROPERTIES:
+:TEXT: ペンダコ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2018660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 644396ec2b390949428b41d51b65915a029210c486eb14136fcb00d9157235c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- writer's callus
+- writer's bump
+** Ukrainian glosses
+*** uk-s-2018660-001-001
+:PROPERTIES:
+:END:
+- text :: мозоля від ручки; мозоль на пальці від письма
+** Learner notes
+*** note-s-2018660-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай на середньому пальці; вважається ознакою старанного учня, що багато пише від руки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2018660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受験勉強で中指にペンだこができた。
+- READING :: じゅけんべんきょうでなかゆびにぺんだこができた。
+- UK :: Через підготовку до вступних іспитів на середньому пальці натерлася мозоля.
+- FOCUS :: ペンだこ
+
+* Sense s-2018660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bec65db359b7cced2bdd633827821756910a5d4146f05c8cce1523d2d896926a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2018660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwielen an den Händen vom vielen Schreiben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2018660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2018660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ペンだこ
+** Accent accent-rd-2018660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2018660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ペンダコ
