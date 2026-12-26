@@ -1,0 +1,135 @@
+#+TITLE: 静荷重
+#+JMDICT_ID: 2162320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいかじゅう
+#+ROMAJI: seikajuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2162320-001
+:PROPERTIES:
+:TEXT: 静荷重
+:END:
+** Reading rd-2162320-001
+:PROPERTIES:
+:TEXT: せいかじゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2162320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c8394ac9d8385ef747c4f49c37afe70bd78424587a8b1a1b50851e82d1e76a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 死荷重
+** English glosses
+- dead weight
+- dead load
+- static load
+** Ukrainian glosses
+*** uk-s-2162320-001-001
+:PROPERTIES:
+:END:
+- text :: статичне навантаження; постійне навантаження; власна вага (конструкції)
+** Learner notes
+*** note-s-2162320-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівельний і машинобудівний термін; протиставляють 動荷重 «динамічному навантаженню».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2162320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この棚の静荷重の上限を確認してください。
+- READING :: このたなのせいかじゅうのじょうげんをかくにんしてください。
+- UK :: Перевірте, яке граничне статичне навантаження має ця полиця.
+- FOCUS :: 静荷重
+
+* Sense s-2162320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6248df57b4c16fdf434f8f166f68e1ffcc8138a1933b8aa9df6dfa1f7f223aa3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2162320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ruhende Last
+*** en-s-2162320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: statische Last
+*** en-s-2162320-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Totlast
+** Ukrainian glosses
+
+* Sense s-2162320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f4f178a767a1d2d4e0b1dcbebb1433b9372b98dd98c0caa78ec64047b2014a8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2162320-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: statikus terhelés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2162320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2162320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: せいかじゅう

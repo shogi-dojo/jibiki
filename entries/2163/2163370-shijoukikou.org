@@ -1,0 +1,114 @@
+#+TITLE: 市場機構
+#+JMDICT_ID: 2163370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しじょうきこう
+#+ROMAJI: shijoukikou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2163370-001
+:PROPERTIES:
+:TEXT: 市場機構
+:END:
+** Reading rd-2163370-001
+:PROPERTIES:
+:TEXT: しじょうきこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2163370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 657d8419d6a5c1e7719b00699a895cf744a008b64b0c99a53d4b9574bd14cdb6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- market mechanism
+** Ukrainian glosses
+*** uk-s-2163370-001-001
+:PROPERTIES:
+:END:
+- text :: ринковий механізм
+** Learner notes
+*** note-s-2163370-001-001
+:PROPERTIES:
+:END:
+- UK :: Узгодження попиту й пропозиції через ціни без централізованого планування; близьке до 価格メカニズム.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2163370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 価格は市場機構を通じて決まる。
+- READING :: かかくはしじょうきこうをつうじてきまる。
+- UK :: Ціни визначаються через ринковий механізм.
+- FOCUS :: 市場機構
+
+* Sense s-2163370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f4ed9e7e743c042210a67413fadcd55b22f38f33cd7a64fa46b907d27d155607
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2163370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Marktmechanismus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2163370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2163370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しじょうきこう
+** Accent accent-rd-2163370-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2163370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しじょうきこう

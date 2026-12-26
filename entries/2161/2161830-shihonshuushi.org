@@ -1,0 +1,105 @@
+#+TITLE: 資本収支
+#+JMDICT_ID: 2161830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しほんしゅうし
+#+ROMAJI: shihonshuushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2161830-001
+:PROPERTIES:
+:TEXT: 資本収支
+:END:
+** Reading rd-2161830-001
+:PROPERTIES:
+:TEXT: しほんしゅうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2161830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: de102c7ea2f1a6a45ca1d3b96475875b48954be1e88b5c46d10333c547e694e3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- capital account balance
+** Ukrainian glosses
+*** uk-s-2161830-001-001
+:PROPERTIES:
+:END:
+- text :: сальдо рахунку операцій з капіталом; рахунок капіталу
+** Learner notes
+*** note-s-2161830-001-001
+:PROPERTIES:
+:END:
+- UK :: Показує рух капіталу між країною й рештою світу; у японській статистиці після 2014 р. замінений на 金融収支 і 資本移転等収支.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2161830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 資本収支は海外との資金の出入りを示す。
+- READING :: しほんしゅうしはかいがいとのしきんのでいりをしめす。
+- UK :: Сальдо рахунку капіталу показує рух коштів між країною та закордоном.
+- FOCUS :: 資本収支
+
+* Sense s-2161830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 641b9be79ee3a7cf284b061cda90f29fcc6316900ba3a9739ce5b6254480ea04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2161830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kapitalbilanz
+*** en-s-2161830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kapitalverkehrsbilanz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2161830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2161830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しほんしゅうし
