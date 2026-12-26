@@ -1,0 +1,107 @@
+#+TITLE: コモド大蜥蜴
+#+JMDICT_ID: 2070480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コモドおおとかげ
+#+ROMAJI: komodoootokage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2070480-001
+:PROPERTIES:
+:TEXT: コモド大蜥蜴
+:END:
+** Reading rd-2070480-001
+:PROPERTIES:
+:TEXT: コモドおおとかげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2070480-002
+:PROPERTIES:
+:TEXT: コモドオオトカゲ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2070480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2c4274878b1e6ae49b88bbf0db06a791c7a7a8903d010a81f3ac3298855f6ff1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- コモドドラゴン
+** English glosses
+- Komodo dragon (Varanus komodoensis)
+** Ukrainian glosses
+*** uk-s-2070480-001-001
+:PROPERTIES:
+:END:
+- text :: комодський варан
+** Learner notes
+*** note-s-2070480-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2070480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コモドオオトカゲは世界最大のトカゲだ。
+- READING :: こもどおおとかげはせかいさいだいのとかげだ。
+- UK :: Комодський варан — найбільша ящірка у світі.
+- FOCUS :: コモドオオトカゲ
+
+* Pronunciation
+** Accent accent-rd-2070480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2070480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コモドおおとかげ
+** Accent accent-rd-2070480-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2070480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: コモドオオトカゲ

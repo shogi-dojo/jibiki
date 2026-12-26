@@ -1,0 +1,87 @@
+#+TITLE: ボレーシュート
+#+JMDICT_ID: 2070830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ボレーシュート
+#+ROMAJI: boreeshuuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2070830-001
+:PROPERTIES:
+:TEXT: ボレーシュート
+:NO_KANJI: false
+:END:
+** Reading rd-2070830-002
+:PROPERTIES:
+:TEXT: ボレー・シュート
+:NO_KANJI: false
+:END:
+
+* Sense s-2070830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d4cec4327bd6bf20cf1bc28a5da18b720d7ed2b430c4981862161cfbc0fb8da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Language sources
+**** Language source ls-s-2070830-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: volley shoot
+** English glosses
+- kicking a ball in mid-air (soccer, football)
+** Ukrainian glosses
+*** uk-s-2070830-001-001
+:PROPERTIES:
+:END:
+- text :: удар з льоту (футбол)
+** Learner notes
+*** note-s-2070830-001-001
+:PROPERTIES:
+:END:
+- UK :: Спорт; як дієслово — ボレーシュートする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2070830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼のボレーシュートが見事にゴールに決まった。
+- READING :: かれのぼれーしゅーとがみごとにごーるにきまった。
+- UK :: Його удар з льоту чудово влучив у ворота.
+- FOCUS :: ボレーシュート
+
+* Pronunciation
+** Accent accent-rd-2070830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2070830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ボレーシュート

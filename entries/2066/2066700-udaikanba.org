@@ -1,0 +1,132 @@
+#+TITLE: 鵜松明樺
+#+JMDICT_ID: 2066700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うだいかんば
+#+ROMAJI: udaikanba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2066700-001
+:PROPERTIES:
+:TEXT: 鵜松明樺
+:END:
+** Reading rd-2066700-001
+:PROPERTIES:
+:TEXT: うだいかんば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2066700-002
+:PROPERTIES:
+:TEXT: ウダイカンバ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2066700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 028daa5f63edcec88f6352ee81b7ff9422abc6e01b3b32935067439e86d6bbc6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- monarch birch (Betula maximowicziana)
+- Japanese birch
+** Ukrainian glosses
+*** uk-s-2066700-001-001
+:PROPERTIES:
+:END:
+- text :: береза Максимовича
+** Learner notes
+*** note-s-2066700-001-001
+:PROPERTIES:
+:END:
+- UK :: Дерево; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2066700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウダイカンバの樹皮は、昔たいまつに使われた。
+- READING :: うだいかんばのじゅひは、むかしたいまつにつかわれた。
+- UK :: Кору берези Максимовича колись використовували для смолоскипів.
+- FOCUS :: ウダイカンバ
+
+* Sense s-2066700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 49cbddc5a66cc344e65f3a3e75a7abddc7f83f869bb480e1b1d52ff735437926
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2066700-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} grootbladige berk
+*** en-s-2066700-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Betula maximowicziana
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2066700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2066700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: うだいかんば
+** Accent accent-rd-2066700-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2066700-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ウダイカンバ

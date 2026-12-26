@@ -1,0 +1,136 @@
+#+TITLE: 妓生
+#+JMDICT_ID: 2069880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キーセン
+#+ROMAJI: kiisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2069880-001
+:PROPERTIES:
+:TEXT: 妓生
+:END:
+** Reading rd-2069880-001
+:PROPERTIES:
+:TEXT: キーセン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2069880-002
+:PROPERTIES:
+:TEXT: キーサン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2069880-003
+:PROPERTIES:
+:TEXT: ぎせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2069880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 730c7ac5b488937924065ded5c7c348e03ccf96cf51ca9c597394e16e3d6c070
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2069880-001-001
+:PROPERTIES:
+:LANG: kor
+:TYPE: full
+:WASEI: false
+:END:
+- text :: gisaeng
+** English glosses
+- kisaeng (Korean female entertainer)
+** Ukrainian glosses
+*** uk-s-2069880-001-001
+:PROPERTIES:
+:END:
+- text :: кісен (корейська артистка-розважальниця)
+** Learner notes
+*** note-s-2069880-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2069880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝鮮時代の妓生は、歌や踊り、詩にも優れていた。
+- READING :: ちょうせんじだいのきーせんは、うたやおどり、しにもすぐれていた。
+- UK :: Кісен доби Чосон були вправні у співі, танцях і поезії.
+- FOCUS :: 妓生
+
+* Sense s-2069880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ff1386d081f4a82b792c071017c0fab5c27f38237e676ddc3b9157494237c08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2069880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: koreanische Geisha
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2069880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2069880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: キーセン
+** Accent accent-rd-2069880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2069880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: キーセン

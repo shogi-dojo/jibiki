@@ -1,0 +1,136 @@
+#+TITLE: 外挿
+#+JMDICT_ID: 2066280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいそう
+#+ROMAJI: gaisou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2066280-001
+:PROPERTIES:
+:TEXT: 外挿
+:END:
+** Written form wf-2066280-002
+:PROPERTIES:
+:TEXT: 外そう
+:END:
+** Reading rd-2066280-001
+:PROPERTIES:
+:TEXT: がいそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2066280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c5e637b6839c1b07b76bfeb671f65be92a6eb85808251593ceab45aac2eec0a8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- extrapolation
+** Ukrainian glosses
+*** uk-s-2066280-001-001
+:PROPERTIES:
+:END:
+- text :: екстраполяція
+** Learner notes
+*** note-s-2066280-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика; як дієслово — 外挿する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2066280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 過去のデータを外挿して、来年の売り上げを予測した。
+- READING :: かこのでーたをがいそうして、らいねんのうりあげをよそくした。
+- UK :: Ми екстраполювали минулі дані й спрогнозували продажі на наступний рік.
+- FOCUS :: 外挿して
+
+* Sense s-2066280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a915e03a8b16785ccd8dcd3eb59c2c07e1a75e836dd51e53430c8a4e22925fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2066280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Extrapolation
+*** en-s-2066280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: extrapolieren
+** Ukrainian glosses
+
+* Sense s-2066280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5b23f8b3cd02d98b995ed896414d4f3b02d1f56831fb737c4d223859626435f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2066280-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: extrapoláció
+*** en-s-2066280-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: extrapolálás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2066280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2066280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がいそう

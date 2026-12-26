@@ -1,0 +1,133 @@
+#+TITLE: クローブ
+#+JMDICT_ID: 2070020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クローブ
+#+ROMAJI: kuroobu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2070020-001
+:PROPERTIES:
+:TEXT: クローブ
+:NO_KANJI: false
+:END:
+
+* Sense s-2070020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 97b2e73025ec69d814667e8dc884b3ac1644ae85804776ee6115a4f8de790a63
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- clove
+** Ukrainian glosses
+*** uk-s-2070020-001-001
+:PROPERTIES:
+:END:
+- text :: гвоздика (прянощі)
+** Learner notes
+*** note-s-2070020-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2070020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カレーにクローブを少し入れると、香りがよくなる。
+- READING :: かれーにくろーぶをすこしいれると、かおりがよくなる。
+- UK :: Якщо додати в карі трохи гвоздики, аромат стане кращим.
+- FOCUS :: クローブ
+
+* Sense s-2070020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8540a7a81ee7804b215765962998ce9c29468258584684641dee2b896f6d1b36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nelke
+*** en-s-2070020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gewürznelke
+** Ukrainian glosses
+
+* Sense s-2070020-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ce7e8137b96493afa7687296f16379ce6bfc857df74ce16bec0ebe0d1df95b8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070020-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ragaszkodik
+*** en-s-2070020-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: szegfűszeg
+*** en-s-2070020-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tapad
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2070020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2070020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: クローブ

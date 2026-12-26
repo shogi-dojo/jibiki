@@ -1,0 +1,157 @@
+#+TITLE: ダグアウト
+#+JMDICT_ID: 2071970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ダグアウト
+#+ROMAJI: daguauto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2071970-001
+:PROPERTIES:
+:TEXT: ダグアウト
+:NO_KANJI: false
+:END:
+** Reading rd-2071970-002
+:PROPERTIES:
+:TEXT: ダッグアウト
+:NO_KANJI: false
+:END:
+
+* Sense s-2071970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ecbbe0abf6fdb277ae07231232fad585ecce76fb74aae8baff3881fc2e2b25ab
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dugout
+** Ukrainian glosses
+*** uk-s-2071970-001-001
+:PROPERTIES:
+:END:
+- text :: дагаут (лава запасних у бейсболі)
+** Learner notes
+*** note-s-2071970-001-001
+:PROPERTIES:
+:END:
+- UK :: Спорт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2071970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試合に勝って、選手たちはダグアウトから飛び出した。
+- READING :: しあいにかって、せんしゅたちはだぐあうとからとびだした。
+- UK :: Здобувши перемогу, гравці вибігли з дагауту.
+- FOCUS :: ダグアウト
+
+* Sense s-2071970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 19a60569f65ceb72691bfb5e11f89530ff4ff870c848111c9d8492ee65bdf92d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2071970-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {sportt.} dug-out
+** Ukrainian glosses
+
+* Sense s-2071970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5879e43c734359442d4ba91263e5f0cadcca220e749d02b6f182ab69b9435aed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2071970-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dugout
+*** en-s-2071970-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ersatzbank im Baseball
+** Ukrainian glosses
+
+* Sense s-2071970-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 3ebe52cbcdccc6aadb715dbcda83e8fc7c3384920c75f1e0867f8b1c107049c7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2071970-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fatörzsből vájt csónak
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2071970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2071970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ダグアウト
+** Accent accent-rd-2071970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2071970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ダッグアウト

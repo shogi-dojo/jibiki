@@ -1,0 +1,211 @@
+#+TITLE: ちまちま
+#+JMDICT_ID: 2067570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちまちま
+#+ROMAJI: chimachima
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2067570-001
+:PROPERTIES:
+:TEXT: ちまちま
+:NO_KANJI: false
+:END:
+** Reading rd-2067570-002
+:PROPERTIES:
+:TEXT: チマチマ
+:NO_KANJI: false
+:END:
+
+* Sense s-2067570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4d6986baf2bf1bf43f5fd7acc705f2f693b371a19be21faf4be52ae5fa666b06
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- adv
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- small
+- compact
+** Ukrainian glosses
+*** uk-s-2067570-001-001
+:PROPERTIES:
+:END:
+- text :: дрібненький; маленький і акуратний
+** Learner notes
+*** note-s-2067570-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування, розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2067570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女のノートは、ちまちました字で埋まっている。
+- READING :: かのじょののーとは、ちまちましたじでうまっている。
+- UK :: Її зошит списаний дрібненьким почерком.
+- FOCUS :: ちまちました
+
+* Sense s-2067570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ec4128ec17af678a65364526bf701c8dd36c4d65da9a59090b5295b6805518ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2067570-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: klein maar fijn
+*** en-s-2067570-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: keurig
+*** en-s-2067570-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snoezig
+*** en-s-2067570-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: popperig
+** Ukrainian glosses
+
+* Sense s-2067570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4d61d800a26b881c5c97b9155628ced371b25840ad9d6a921f09147080206a98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2067570-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: compact
+*** en-s-2067570-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedetailleerd
+** Ukrainian glosses
+
+* Sense s-2067570-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: eb91a4dc23f492b47427b1f698ad5555385efaf31e503c5b4fd95e12e194b3a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2067570-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: klein und gemütlich
+** Ukrainian glosses
+
+* Sense s-2067570-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bdb18157ef32a61752c2ae9f9c3cb771e597ef6bb3fbea0e4d336500efe10c2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2067570-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: megállapodás
+*** en-s-2067570-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tömött
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2067570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2067570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ちまちま
+** Accent accent-rd-2067570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2067570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: チマチマ

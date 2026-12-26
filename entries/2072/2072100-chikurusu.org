@@ -1,0 +1,171 @@
+#+TITLE: チクルス
+#+JMDICT_ID: 2072100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: チクルス
+#+ROMAJI: chikurusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2072100-001
+:PROPERTIES:
+:TEXT: チクルス
+:NO_KANJI: false
+:END:
+** Reading rd-2072100-002
+:PROPERTIES:
+:TEXT: ツィクルス
+:NO_KANJI: false
+:END:
+
+* Sense s-2072100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 73132685dd408debb6e47fb715f976bf8229ac9e26da196035d876a595d0d03a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2072100-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Zyklus
+** English glosses
+- cycle (e.g. of songs)
+** Ukrainian glosses
+*** uk-s-2072100-001-001
+:PROPERTIES:
+:END:
+- text :: цикл (концертів, пісень)
+** Learner notes
+*** note-s-2072100-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2072100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オーケストラはベートーベンの交響曲のチクルスを始めた。
+- READING :: おーけすとらはべーとーべんのこうきょうきょくのちくるすをはじめた。
+- UK :: Оркестр розпочав цикл концертів із симфоній Бетховена.
+- FOCUS :: チクルス
+
+* Sense s-2072100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c76c33df415492a1f9f704d5ad47891238a59f3ef24da5d6310435e9c60c7e02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2072100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zyklus
+*** en-s-2072100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zyklus (inhaltlich zusammenhängender literarischer, musikalischer u.a. Werke oder Darbietungen)
+** Ukrainian glosses
+
+* Sense s-2072100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 145754b1581d9e3e06979f3809e5a211be1bc632a3f041c1889bf76d100c3c52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2072100-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bringa
+*** en-s-2072100-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dalciklus
+*** en-s-2072100-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mondakör
+*** en-s-2072100-003-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ütem
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2072100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2072100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: チクルス
+** Accent accent-rd-2072100-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2072100-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ツィクルス

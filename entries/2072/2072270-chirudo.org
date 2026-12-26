@@ -1,0 +1,91 @@
+#+TITLE: チルド
+#+JMDICT_ID: 2072270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: チルド
+#+ROMAJI: chirudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2072270-001
+:PROPERTIES:
+:TEXT: チルド
+:NO_KANJI: false
+:END:
+
+* Sense s-2072270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 52a9ce325b7d0c69799b5354a88561cff3996b723d40eb8bf1bc036f3d6ddc22
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-f
+** English glosses
+- chilled
+** Ukrainian glosses
+*** uk-s-2072270-001-001
+:PROPERTIES:
+:END:
+- text :: охолоджений (близько 0°)
+** Learner notes
+*** note-s-2072270-001-001
+:PROPERTIES:
+:END:
+- UK :: Про продукти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2072270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この肉はチルド室で保存してください。
+- READING :: このにくはちるどしつでほぞんしてください。
+- UK :: Зберігайте це м'ясо в камері охолодження.
+- FOCUS :: チルド
+
+* Sense s-2072270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d750eef967bab20d409925b3a790024b115dfa1f56938b52dbe4d332239264d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2072270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gekühlt (z.B. Nahrungsmittel)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2072270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2072270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: チルド

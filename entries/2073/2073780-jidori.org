@@ -1,0 +1,172 @@
+#+TITLE: 地鳥
+#+JMDICT_ID: 2073780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じどり
+#+ROMAJI: jidori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2073780-001
+:PROPERTIES:
+:TEXT: 地鳥
+:END:
+** Written form wf-2073780-002
+:PROPERTIES:
+:TEXT: 地鶏
+:END:
+** Reading rd-2073780-001
+:PROPERTIES:
+:TEXT: じどり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2073780-002
+:PROPERTIES:
+:TEXT: じとり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2073780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aff23d8e9be03c642c809c1b6044952933a014fe54fdb131f01b43bb8c3b0f6d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- nationally protected chicken breed
+- free-range local traditional pedigree chicken
+- chicken meat from same
+** Ukrainian glosses
+*** uk-s-2073780-001-001
+:PROPERTIES:
+:END:
+- text :: традиційна місцева порода курей
+** Learner notes
+*** note-s-2073780-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія, тваринництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2073780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名古屋コーチンは有名な地鳥の一つだ。
+- READING :: なごやこーちんはゆうめいなじどりのひとつだ。
+- UK :: Наґоя-кочін — одна з відомих традиційних місцевих порід курей.
+- FOCUS :: 地鳥
+
+* Sense s-2073780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b43a0b0c75f3e3daa94d527fec9a7e63a9abf91becea1bf273b231059cf4031
+:END:
+** Applies to forms
+*** Written forms
+- 地鳥
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- locally raised chicken
+** Ukrainian glosses
+*** uk-s-2073780-002-001
+:PROPERTIES:
+:END:
+- text :: курка місцевого вирощування
+** Learner notes
+*** note-s-2073780-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2073780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 49ac37272d6366995521bea7847e2c98dd7bbb11010ce9a2f407b837a822aa2f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2073780-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanisches Huhn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2073780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2073780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: じどり
+** Accent accent-rd-2073780-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2073780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: じどり
+** Accent accent-rd-2073780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2073780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: じとり

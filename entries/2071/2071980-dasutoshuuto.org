@@ -1,0 +1,125 @@
+#+TITLE: ダストシュート
+#+JMDICT_ID: 2071980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ダストシュート
+#+ROMAJI: dasutoshuuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2071980-001
+:PROPERTIES:
+:TEXT: ダストシュート
+:NO_KANJI: false
+:END:
+** Reading rd-2071980-002
+:PROPERTIES:
+:TEXT: ダスト・シュート
+:NO_KANJI: false
+:END:
+
+* Sense s-2071980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a7b1c6bdfa759d645a5153e218f6ee27c39eb4a57867dec8947d24050edd097
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2071980-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: dust chute
+** English glosses
+- garbage chute
+- trash chute
+- rubbish chute
+- refuse chute
+** Ukrainian glosses
+*** uk-s-2071980-001-001
+:PROPERTIES:
+:END:
+- text :: сміттєпровід
+** Learner notes
+*** note-s-2071980-001-001
+:PROPERTIES:
+:END:
+- UK :: Житло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2071980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このマンションには各階にダストシュートがある。
+- READING :: このまんしょんにはかくかいにだすとしゅーとがある。
+- UK :: У цьому будинку на кожному поверсі є сміттєпровід.
+- FOCUS :: ダストシュート
+
+* Sense s-2071980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 45b370c8ba50642c46bf41a3d6bd2342a326ff3356c54de80feec5c755bd66c1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2071980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Müllschlucker
+** Ukrainian glosses
+
+* Sense s-2071980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6edb5564d5ec908889e05ddbe7692bbc59f791bacd1c26f42ef23c5a542424fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2071980-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) dust chute) мусоропровод
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2071980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2071980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ダストシュート

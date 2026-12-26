@@ -1,0 +1,111 @@
+#+TITLE: アメリカ山法師
+#+JMDICT_ID: 2066180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アメリカヤマボウシ
+#+ROMAJI: amerikayamaboushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2066180-001
+:PROPERTIES:
+:TEXT: アメリカ山法師
+:END:
+** Written form wf-2066180-002
+:PROPERTIES:
+:TEXT: 亜米利加山法師
+:END:
+** Reading rd-2066180-001
+:PROPERTIES:
+:TEXT: アメリカヤマボウシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2066180-002
+:PROPERTIES:
+:TEXT: アメリカやまぼうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2066180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d62cce55d3af7540eff06e2424c0fad5bc5b2d80bc4a2ff24af782222c68abf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- ハナミズキ
+** English glosses
+- flowering dogwood (Cornus florida)
+** Ukrainian glosses
+*** uk-s-2066180-001-001
+:PROPERTIES:
+:END:
+- text :: кизил квітучий
+** Learner notes
+*** note-s-2066180-001-001
+:PROPERTIES:
+:END:
+- UK :: Дерево; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2066180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になると、公園のアメリカヤマボウシが白い花を咲かせる。
+- READING :: はるになると、こうえんのあめりかやまぼうしがしろいはなをさかせる。
+- UK :: Навесні в парку розквітає білими квітами кизил квітучий.
+- FOCUS :: アメリカヤマボウシ
+
+* Pronunciation
+** Accent accent-rd-2066180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2066180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: アメリカヤマボウシ
+** Accent accent-rd-2066180-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2066180-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: アメリカやまぼうし

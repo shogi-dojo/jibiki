@@ -1,0 +1,158 @@
+#+TITLE: 引っ張り応力
+#+JMDICT_ID: 2070630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひっぱりおうりょく
+#+ROMAJI: hippariouryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2070630-001
+:PROPERTIES:
+:TEXT: 引っ張り応力
+:END:
+** Reading rd-2070630-001
+:PROPERTIES:
+:TEXT: ひっぱりおうりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2070630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a1441e827be4d7743078b4bce993a747d464d67b1d0fe8449ece7c2024c4cc06
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tensile strain
+- tensile stress
+** Ukrainian glosses
+*** uk-s-2070630-001-001
+:PROPERTIES:
+:END:
+- text :: напруження розтягу
+** Learner notes
+*** note-s-2070630-001-001
+:PROPERTIES:
+:END:
+- UK :: Механіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2070630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 橋の設計では、引っ張り応力に耐えられる材料を選ぶ。
+- READING :: はしのせっけいでは、ひっぱりおうりょくにたえられるざいりょうをえらぶ。
+- UK :: Проєктуючи міст, обирають матеріали, що витримують напруження розтягу.
+- FOCUS :: 引っ張り応力
+
+* Sense s-2070630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 26247bae37c9f7006d11b3af69f359dca0d788927615a1443e2d3cc49ef43108
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zugspannung
+*** en-s-2070630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zugbelastung
+*** en-s-2070630-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zugbeanspruchung
+** Ukrainian glosses
+
+* Sense s-2070630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 001d83c2ea09a55352eb9c2c196441b8f6616195af36d937479b103df5b92487
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070630-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: húzófeszültség
+** Ukrainian glosses
+
+* Sense s-2070630-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 70ad69a2bf2d6c05abc1aa12dc8c8e4363a64f4eeffc8278432feaa87b93f3ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070630-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tensión de estiramiento
+*** en-s-2070630-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tensión de estrés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2070630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2070630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひっぱりおうりょく

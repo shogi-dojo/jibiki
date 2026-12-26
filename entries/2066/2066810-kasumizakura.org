@@ -1,0 +1,105 @@
+#+TITLE: 霞桜
+#+JMDICT_ID: 2066810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かすみざくら
+#+ROMAJI: kasumizakura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2066810-001
+:PROPERTIES:
+:TEXT: 霞桜
+:END:
+** Reading rd-2066810-001
+:PROPERTIES:
+:TEXT: かすみざくら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2066810-002
+:PROPERTIES:
+:TEXT: カスミザクラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2066810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d5bf6575f6809fd04786de7d8db496fc0d65e018fb88b5d58829fc7e4bbd071e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Korean hill cherry (Prunus verecunda)
+** Ukrainian glosses
+*** uk-s-2066810-001-001
+:PROPERTIES:
+:END:
+- text :: корейська гірська вишня
+** Learner notes
+*** note-s-2066810-001-001
+:PROPERTIES:
+:END:
+- UK :: Prunus verecunda; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2066810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カスミザクラは、山桜より少し遅れて咲く。
+- READING :: かすみざくらは、やまざくらよりすこしおくれてさく。
+- UK :: Корейська гірська вишня цвіте трохи пізніше за звичайну гірську.
+- FOCUS :: カスミザクラ
+
+* Pronunciation
+** Accent accent-rd-2066810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2066810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かすみざくら
+** Accent accent-rd-2066810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2066810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: カスミザクラ

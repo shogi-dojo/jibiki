@@ -1,0 +1,132 @@
+#+TITLE: クローズドショップ
+#+JMDICT_ID: 2070000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クローズドショップ
+#+ROMAJI: kuroozudoshoppu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2070000-001
+:PROPERTIES:
+:TEXT: クローズドショップ
+:NO_KANJI: false
+:END:
+** Reading rd-2070000-002
+:PROPERTIES:
+:TEXT: クローズド・ショップ
+:NO_KANJI: false
+:END:
+
+* Sense s-2070000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c0e3d33235a7bb4dd18d9e8ca70402c42379426d388d9cce46dc2bc38f22a2e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- closed shop
+** Ukrainian glosses
+*** uk-s-2070000-001-001
+:PROPERTIES:
+:END:
+- text :: «закритий цех» (найм лише членів профспілки)
+** Learner notes
+*** note-s-2070000-001-001
+:PROPERTIES:
+:END:
+- UK :: Трудове право.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2070000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その工場はクローズドショップで、組合員しか雇わない。
+- READING :: そのこうじょうはくろーずどしょっぷで、くみあいいんしかやとわない。
+- UK :: Та фабрика — «закритий цех»: наймає лише членів профспілки.
+- FOCUS :: クローズドショップ
+
+* Sense s-2070000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d49901d5ece81d1c834bb201030e32077eaec3d0280f52435cae999779ca1760
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Closed Shop (kein Zwang beim Betriebseintritt auch in eine Gewerkschaft einzutreten)
+** Ukrainian glosses
+
+* Sense s-2070000-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6f4ed7901011ab0b1118520630267a616f7ff2147197bb4ea996903fda517834
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070000-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nur von Beauftragten zu benutzendes Rechenzentrum
+** Ukrainian glosses
+
+* Sense s-2070000-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 49d78c74fc9ccf7417aae79429f19cd14d3be67dadc1b02f041780155d8b5e9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2070000-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) closed shop) предприятие с закрытым приёмом (куда принимаются на работу только члены профсоюза)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2070000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2070000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: クローズドショップ

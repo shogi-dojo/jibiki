@@ -1,0 +1,99 @@
+#+TITLE: タコグラフ
+#+JMDICT_ID: 2071740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タコグラフ
+#+ROMAJI: takogurafu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2071740-001
+:PROPERTIES:
+:TEXT: タコグラフ
+:NO_KANJI: false
+:END:
+
+* Sense s-2071740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 836437a7365c68a760362909e2d08ee4e345e67c3bcc2d0b675394737537f45d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tachograph
+** Ukrainian glosses
+*** uk-s-2071740-001-001
+:PROPERTIES:
+:END:
+- text :: тахограф
+** Learner notes
+*** note-s-2071740-001-001
+:PROPERTIES:
+:END:
+- UK :: Транспорт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2071740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トラックのタコグラフで、運転時間を確認した。
+- READING :: とらっくのたこぐらふで、うんてんじかんをかくにんした。
+- UK :: За тахографом вантажівки перевірили час водіння.
+- FOCUS :: タコグラフ
+
+* Sense s-2071740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fdb067276e2648f7fede51a7cf9da1b8a967bfc6b23157a9e23b5f193cde2db6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2071740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fahrtschreiber
+*** en-s-2071740-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tachograph
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2071740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2071740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: タコグラフ
