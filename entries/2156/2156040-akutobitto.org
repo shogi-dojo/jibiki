@@ -1,0 +1,60 @@
+#+TITLE: アクトビット
+#+JMDICT_ID: 2156040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アクトビット
+#+ROMAJI: akutobitto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2156040-001
+:PROPERTIES:
+:TEXT: アクトビット
+:NO_KANJI: false
+:END:
+** Reading rd-2156040-002
+:PROPERTIES:
+:TEXT: アクト・ビット
+:NO_KANJI: false
+:END:
+
+* Sense s-2156040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 097695d73aa719f73a11a7629ea6ebc9c62a467bcadda14e8d63c714d01863f7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- activation bit
+** Ukrainian glosses
+*** uk-s-2156040-001-001
+:PROPERTIES:
+:END:
+- text :: біт активації
+** Learner notes
+*** note-s-2156040-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін IT: службовий біт, який показує, чи увімкнено певний елемент, запис або функцію.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2156040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アクトビットを立てると割り込みが有効になる。
+- READING :: あくとびっとをたてるとわりこみがゆうこうになる。
+- UK :: Якщо встановити біт активації, переривання вмикається.
+- FOCUS :: アクトビット
+
