@@ -1,0 +1,142 @@
+#+TITLE: 熱水
+#+JMDICT_ID: 2129440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねっすい
+#+ROMAJI: nessui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2129440-001
+:PROPERTIES:
+:TEXT: 熱水
+:END:
+** Reading rd-2129440-001
+:PROPERTIES:
+:TEXT: ねっすい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2129440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a9bdb3ff0cca3d5a1ab2fe9db6deeebf38a1c092a808a34eea91bea2a2fbb8a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hot water
+- boiling water
+** Ukrainian glosses
+*** uk-s-2129440-001-001
+:PROPERTIES:
+:END:
+- text :: гаряча вода; окріп
+** Learner notes
+*** note-s-2129440-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічніше за お湯: 熱水消毒 — дезінфекція гарячою водою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2129440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 食器を熱水で消毒する。
+- READING :: しょっきをねっすいでしょうどくする。
+- UK :: Посуд дезінфікують гарячою водою.
+- FOCUS :: 熱水
+
+* Sense s-2129440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4a9175ccabb2ec1414e8d7b2a0612531741268a79cdf2ac5d4de2590c3d45c4c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- geol
+** English glosses
+- hydrothermal water
+- hydrothermal solution
+** Ukrainian glosses
+*** uk-s-2129440-002-001
+:PROPERTIES:
+:END:
+- text :: гідротермальна вода; гідротермальний розчин
+** Learner notes
+*** note-s-2129440-002-001
+:PROPERTIES:
+:END:
+- UK :: Геологічний термін: 熱水噴出孔 — гідротермальне джерело на дні океану.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2129440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7ec4652bf367416997520e093adbe12286467e367176c01050298a87920d712c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2129440-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heißes Wasser
+** Ukrainian glosses
+
+* Sense s-2129440-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8707f35f303e96b25879f13784c50006b9a70b1d24b0ebec99674fe93d1b103d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2129440-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hydrothermische Lösung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2129440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2129440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ねっすい

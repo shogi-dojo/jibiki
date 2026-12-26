@@ -1,0 +1,131 @@
+#+TITLE: パックスアメリカーナ
+#+JMDICT_ID: 2132440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パックスアメリカーナ
+#+ROMAJI: pakkusuamerikaana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2132440-001
+:PROPERTIES:
+:TEXT: パックスアメリカーナ
+:NO_KANJI: false
+:END:
+** Reading rd-2132440-002
+:PROPERTIES:
+:TEXT: パクスアメリカーナ
+:NO_KANJI: false
+:END:
+** Reading rd-2132440-003
+:PROPERTIES:
+:TEXT: パックス・アメリカーナ
+:NO_KANJI: false
+:END:
+** Reading rd-2132440-004
+:PROPERTIES:
+:TEXT: パクス・アメリカーナ
+:NO_KANJI: false
+:END:
+
+* Sense s-2132440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7e39592dcb2fd6db6f4aabc1d0f3fbbfc73b16886e89ea4b25d7b3e31b25cbf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2132440-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Pax Americana
+** Ukrainian glosses
+*** uk-s-2132440-001-001
+:PROPERTIES:
+:END:
+- text :: Pax Americana; американський світовий порядок
+** Learner notes
+*** note-s-2132440-001-001
+:PROPERTIES:
+:END:
+- UK :: Латинський вираз за зразком Pax Romana: період відносного миру під гегемонією США після 1945 року.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2132440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冷戦後はパックスアメリカーナの時代と呼ばれた。
+- READING :: れいせんごはぱっくすあめりかーなのじだいとよばれた。
+- UK :: Період після холодної війни називали добою Pax Americana.
+- FOCUS :: パックスアメリカーナ
+
+* Sense s-2132440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ccd125cbdb9798bde0e629a952d3ce8daec5fa5690e6f8cd80adaf3031fd24f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2132440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pax Americana
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2132440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2132440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: パックスアメリカーナ
+** Accent accent-rd-2132440-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2132440-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: パクスアメリカーナ

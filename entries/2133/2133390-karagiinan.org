@@ -1,0 +1,125 @@
+#+TITLE: カラギーナン
+#+JMDICT_ID: 2133390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カラギーナン
+#+ROMAJI: karagiinan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2133390-001
+:PROPERTIES:
+:TEXT: カラギーナン
+:NO_KANJI: false
+:END:
+** Reading rd-2133390-002
+:PROPERTIES:
+:TEXT: カラギナン
+:NO_KANJI: false
+:END:
+** Reading rd-2133390-003
+:PROPERTIES:
+:TEXT: カラゲナン
+:NO_KANJI: false
+:END:
+
+* Sense s-2133390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8254e26e4a70781a03c5620c3528220993a42d67bf19bfdaa7498a3dca36bfb5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- carrageenan (seaweed-based emulsifying agent)
+** Ukrainian glosses
+*** uk-s-2133390-001-001
+:PROPERTIES:
+:END:
+- text :: карагінан
+** Learner notes
+*** note-s-2133390-001-001
+:PROPERTIES:
+:END:
+- UK :: Харчова добавка E407 з червоних водоростей; згущувач і желеутворювач у десертах, молочних продуктах, ковбасах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2133390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このゼリーにはカラギーナンが使われている。
+- READING :: このぜりーにはからぎーなんがつかわれている。
+- UK :: У цьому желе використано карагінан.
+- FOCUS :: カラギーナン
+
+* Sense s-2133390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 79214f5b9018c1df8e2a0d91d105ad13886c117fd95d8a2a800b311e8d1280c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2133390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Karrageen
+*** en-s-2133390-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Karraghenmoos
+*** en-s-2133390-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Irländisches Moos
+*** en-s-2133390-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Irisches Moos (z.B. als Stabilisator in Lebensmitteln verwendet)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2133390-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2133390-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: カラゲナン

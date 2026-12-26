@@ -1,0 +1,104 @@
+#+TITLE: フリーライダー
+#+JMDICT_ID: 2130040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フリーライダー
+#+ROMAJI: furiiraidaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2130040-001
+:PROPERTIES:
+:TEXT: フリーライダー
+:NO_KANJI: false
+:END:
+** Reading rd-2130040-002
+:PROPERTIES:
+:TEXT: フリー・ライダー
+:NO_KANJI: false
+:END:
+
+* Sense s-2130040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 07dba957964197c6275b0ae2168548b71aba01c13b8bce04163391ae4c259fce
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- free rider
+** Ukrainian glosses
+*** uk-s-2130040-001-001
+:PROPERTIES:
+:END:
+- text :: безбілетник; той, хто користується чужими зусиллями
+** Learner notes
+*** note-s-2130040-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний термін: хто отримує вигоду від спільного блага, нічого не вкладаючи. Також про ледачих членів команди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2130040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: グループ課題でフリーライダーがいると不公平だ。
+- READING :: ぐるーぷかだいでふりーらいだーがいるとふこうへいだ。
+- UK :: Коли в груповому завданні хтось їде на чужому горбу, це несправедливо.
+- FOCUS :: フリーライダー
+
+* Sense s-2130040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f8098554636e1944520919f6f66e99a5ed0515039da925c87406373ec9ef3478
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trittbrettfahrer
+*** en-s-2130040-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwarzfahrer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2130040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2130040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: フリーライダー

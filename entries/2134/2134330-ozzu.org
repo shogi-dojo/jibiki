@@ -1,0 +1,92 @@
+#+TITLE: オッズ
+#+JMDICT_ID: 2134330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オッズ
+#+ROMAJI: ozzu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2134330-001
+:PROPERTIES:
+:TEXT: オッズ
+:NO_KANJI: false
+:END:
+
+* Sense s-2134330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e3d7176b436eb0e633ee7e56555673c8b122b0a18f95b23adb37c767b863446
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chances of winning (a bet)
+- odds
+** Ukrainian glosses
+*** uk-s-2134330-001-001
+:PROPERTIES:
+:END:
+- text :: коефіцієнт (ставки); шанси на виграш
+** Learner notes
+*** note-s-2134330-001-001
+:PROPERTIES:
+:END:
+- UK :: Про перегони, лотереї, букмекерство: オッズが高い — високий коефіцієнт, тобто більший виграш, але менші шанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2134330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この馬のオッズはかなり高い。
+- READING :: このうまのおっずはかなりたかい。
+- UK :: Коефіцієнт на цього коня досить високий.
+- FOCUS :: オッズ
+
+* Sense s-2134330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8c5a854244db74f56a234d319b3bf87fcb95c35ffa945a24de9fa2ff42cf9e56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2134330-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verhouding tussen de inzetten bij weddenschap
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2134330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2134330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: オッズ

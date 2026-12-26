@@ -1,0 +1,89 @@
+#+TITLE: 椀子そば
+#+JMDICT_ID: 2132000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わんこそば
+#+ROMAJI: wankosoba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2132000-001
+:PROPERTIES:
+:TEXT: 椀子そば
+:END:
+*** Information
+- rK
+** Written form wf-2132000-002
+:PROPERTIES:
+:TEXT: 椀子蕎麦
+:END:
+*** Information
+- rK
+** Reading rd-2132000-001
+:PROPERTIES:
+:TEXT: わんこそば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2132000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e744dced09735f05ebde2129f8028d628890281785ec515559eeb8f7834e5ad8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- soba noodles in broth served continuously so that the customer never has an empty bowl
+** Ukrainian glosses
+*** uk-s-2132000-001-001
+:PROPERTIES:
+:END:
+- text :: ванко-соба (локшина соба, яку безперервно докладають у мисочку)
+** Learner notes
+*** note-s-2132000-001-001
+:PROPERTIES:
+:END:
+- UK :: Місцева страва префектури Івате; офіціант підкладає порції, доки гість не накриє мисочку кришкою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2132000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 旅行先でわんこそばに挑戦して、五十杯も食べた。
+- READING :: りょこうさきでわんこそばにちょうせんして、ごじゅっぱいもたべた。
+- UK :: У подорожі я спробував ванко-соба і з'їв аж п'ятдесят мисочок.
+- FOCUS :: わんこそば
+
+* Pronunciation
+** Accent accent-rd-2132000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2132000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: わんこそば

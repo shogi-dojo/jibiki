@@ -1,0 +1,130 @@
+#+TITLE: エキノコックス
+#+JMDICT_ID: 2133940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エキノコックス
+#+ROMAJI: ekinokokkusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2133940-001
+:PROPERTIES:
+:TEXT: エキノコックス
+:NO_KANJI: false
+:END:
+** Reading rd-2133940-002
+:PROPERTIES:
+:TEXT: エキノコッカス
+:NO_KANJI: false
+:END:
+
+* Sense s-2133940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b90d5f4a1c1c181420b6cfebf4fcc46a9bb3f8024c3fdbcd199b60a68bd4dec4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2133940-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- echinococcus
+** Ukrainian glosses
+*** uk-s-2133940-001-001
+:PROPERTIES:
+:END:
+- text :: ехінокок
+** Learner notes
+*** note-s-2133940-001-001
+:PROPERTIES:
+:END:
+- UK :: Стьожковий черв'як, якого поширюють лисиці; у Японії зараження трапляється переважно на Хоккайдо, тому там не радять пити сиру джерельну воду.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2133940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キツネに触るとエキノコックスに感染するおそれがある。
+- READING :: きつねにさわるとえきのこっくすにかんせんするおそれがある。
+- UK :: Торкаючись лисиць, можна заразитися ехінококом.
+- FOCUS :: エキノコックス
+
+* Sense s-2133940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 76a6a5f1d49ee7d52c0a9854af263767f8d726b9ffad88078a10b69519b012f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2133940-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Echinokokkus
+*** en-s-2133940-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bandwurm
+** Ukrainian glosses
+
+* Sense s-2133940-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 39094e252308ac40649e97fefe2d74a7237b13ed920cc67ce58ff7d112f8791a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2133940-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: echinococcus (lat:)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2133940-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2133940-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: エキノコッカス
