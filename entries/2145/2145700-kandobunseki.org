@@ -1,0 +1,61 @@
+#+TITLE: 感度分析
+#+JMDICT_ID: 2145700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんどぶんせき
+#+ROMAJI: kandobunseki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2145700-001
+:PROPERTIES:
+:TEXT: 感度分析
+:END:
+** Reading rd-2145700-001
+:PROPERTIES:
+:TEXT: かんどぶんせき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2145700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 11fca731d643e8b22ca6563ce6ab8e0f87f949b072db96fd5933e51716f1fac1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sensitivity analysis (e.g. in simulations)
+** Ukrainian glosses
+*** uk-s-2145700-001-001
+:PROPERTIES:
+:END:
+- text :: аналіз чутливості
+** Learner notes
+*** note-s-2145700-001-001
+:PROPERTIES:
+:END:
+- UK :: Показує, як змінюється результат моделі чи розрахунку, коли змінюються вхідні параметри; уживають в економіці, інженерії, фінансах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2145700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 金利の変化について感度分析を行った。
+- READING :: きんりのへんかについてかんどぶんせきをおこなった。
+- UK :: Провели аналіз чутливості до зміни відсоткових ставок.
+- FOCUS :: 感度分析
+
