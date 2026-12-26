@@ -1,0 +1,106 @@
+#+TITLE: 廃駅
+#+JMDICT_ID: 2108620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいえき
+#+ROMAJI: haieki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2108620-001
+:PROPERTIES:
+:TEXT: 廃駅
+:END:
+** Reading rd-2108620-001
+:PROPERTIES:
+:TEXT: はいえき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2108620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4c4f448db2a629c826cf477fe0bdce305eca002281b5e6225f168ec7bec0c506
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- abandoned station
+- closed station
+** Ukrainian glosses
+*** uk-s-2108620-001-001
+:PROPERTIES:
+:END:
+- text :: закрита станція; покинута станція
+** Learner notes
+*** note-s-2108620-001-001
+:PROPERTIES:
+:END:
+- UK :: Транспорт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2108620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山の中に古い廃駅が残っている。
+- READING :: やまのなかにふるいはいえきがのこっている。
+- UK :: У горах лишилася стара покинута станція.
+- FOCUS :: 廃駅
+
+* Sense s-2108620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 99a1939f017de65a4d916141e281a1dd1c4ec65851a7ddab283e10bf2078a84a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2108620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geschlossene Station
+*** en-s-2108620-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stillgelegter Bahnhof
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2108620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2108620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: はいえき

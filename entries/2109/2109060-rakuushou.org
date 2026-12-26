@@ -1,0 +1,123 @@
+#+TITLE: 落羽松
+#+JMDICT_ID: 2109060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ラクウショウ
+#+ROMAJI: rakuushou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2109060-001
+:PROPERTIES:
+:TEXT: 落羽松
+:END:
+** Reading rd-2109060-001
+:PROPERTIES:
+:TEXT: ラクウショウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2109060-002
+:PROPERTIES:
+:TEXT: らくうしょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2109060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c0d153070c197ff0cab98815ef542f90909411cce4990d60fd02ccfd5fc3134
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- bald cypress (Taxodium distichum)
+** Ukrainian glosses
+*** uk-s-2109060-001-001
+:PROPERTIES:
+:END:
+- text :: таксодій дворядний; болотяний кипарис
+** Learner notes
+*** note-s-2109060-001-001
+:PROPERTIES:
+:END:
+- UK :: Дерево. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2109060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公園のラクウショウが秋に赤くなった。
+- READING :: こうえんのらくうしょうがあきにあかくなった。
+- UK :: Восени болотяний кипарис у парку почервонів.
+- FOCUS :: ラクウショウ
+
+* Sense s-2109060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 63ae6c4a6aec0b245a800cd087845ee4438b58b73841990aceafa1a2f102ee1c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2109060-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: таксодиум, болотный кипарис, Taxodium distichum (Rich.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2109060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2109060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ラクウショウ
+** Accent accent-rd-2109060-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2109060-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: らくうしょう

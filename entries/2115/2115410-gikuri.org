@@ -1,0 +1,227 @@
+#+TITLE: ギクリ
+#+JMDICT_ID: 2115410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ギクリ
+#+ROMAJI: gikuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2115410-001
+:PROPERTIES:
+:TEXT: ギクリ
+:NO_KANJI: false
+:END:
+** Reading rd-2115410-002
+:PROPERTIES:
+:TEXT: ぎくり
+:NO_KANJI: false
+:END:
+
+* Sense s-2115410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe0cafe62d209a0f0d0946872b2f06d51a4c2af11d5f45a75bcecaf02c3b2e6b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- with a start
+- in a fright
+- alarmedly
+** Ukrainian glosses
+*** uk-s-2115410-001-001
+:PROPERTIES:
+:END:
+- text :: здригнувшись; злякано
+** Learner notes
+*** note-s-2115410-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2115410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名前を呼ばれてギクリとした。
+- READING :: なまえをよばれてぎくりとした。
+- UK :: Коли назвали моє ім'я, я злякано здригнувся.
+- FOCUS :: ギクリ
+
+* Sense s-2115410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8e8166543762dfebc661791211d6aa8f7c907150251efaeefdcea381c56697f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2115410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufschreckend
+*** en-s-2115410-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erschreckend
+*** en-s-2115410-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusammenfahrend
+** Ukrainian glosses
+
+* Sense s-2115410-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a204431a76ba1b17732d734971f49731c9a10411b1e60e21dabdafb2a23b7143
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2115410-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (ономат.:)
+*** en-s-2115410-003-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～とする} содрогнуться, вздрогнуть (от испуга)
+** Ukrainian glosses
+
+* Sense s-2115410-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 38c82afac9971fffd5b96192fc5de8c3009cbe406e3f593fc668c3dd4f01ff51
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2115410-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sorpresivamente
+*** en-s-2115410-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: con sobresalto
+*** en-s-2115410-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inesperadamente
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2115410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2115410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ギクリ
+** Accent accent-rd-2115410-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2115410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ギクリ
+** Accent accent-rd-2115410-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2115410-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぎくり
+** Accent accent-rd-2115410-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2115410-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぎくり

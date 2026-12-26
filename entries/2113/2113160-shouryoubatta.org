@@ -1,0 +1,137 @@
+#+TITLE: 精霊飛蝗
+#+JMDICT_ID: 2113160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ショウリョウバッタ
+#+ROMAJI: shouryoubatta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2113160-001
+:PROPERTIES:
+:TEXT: 精霊飛蝗
+:END:
+** Written form wf-2113160-002
+:PROPERTIES:
+:TEXT: 精霊バッタ
+:END:
+*** Information
+- sK
+** Reading rd-2113160-001
+:PROPERTIES:
+:TEXT: ショウリョウバッタ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2113160-002
+:PROPERTIES:
+:TEXT: しょうりょうばった
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2113160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e4c827566e9cec2b6c64bf71f45503a65430544247f7adc2fb9dcbd0d0ddb31b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Oriental longheaded locust (Acrida cinerea)
+** Ukrainian glosses
+*** uk-s-2113160-001-001
+:PROPERTIES:
+:END:
+- text :: акрида (довгоголова сарана)
+** Learner notes
+*** note-s-2113160-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2113160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 草むらでショウリョウバッタを捕まえた。
+- READING :: くさむらでしょうりょうばったをつかまえた。
+- UK :: У траві я впіймав акриду.
+- FOCUS :: ショウリョウバッタ
+
+* Sense s-2113160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d7512ffbfb912aea92885c008c4100b6d6ae7e26a338179be55100662c12364f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2113160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: langköpfige Heuschrecke
+*** en-s-2113160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Acrida chinerea
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2113160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2113160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ショウリョウバッタ
+** Accent accent-rd-2113160-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2113160-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しょうりょうばった
