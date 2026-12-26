@@ -1,0 +1,97 @@
+#+TITLE: 消費者余剰
+#+JMDICT_ID: 2162100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうひしゃよじょう
+#+ROMAJI: shouhishayojou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2162100-001
+:PROPERTIES:
+:TEXT: 消費者余剰
+:END:
+** Reading rd-2162100-001
+:PROPERTIES:
+:TEXT: しょうひしゃよじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2162100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 890b36f31e7a51c65eea1d62b06a0b839667877f5a313b1d7e1d5ea3bd491626
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- consumer surplus
+** Ukrainian glosses
+*** uk-s-2162100-001-001
+:PROPERTIES:
+:END:
+- text :: надлишок споживача; споживчий надлишок
+** Learner notes
+*** note-s-2162100-001-001
+:PROPERTIES:
+:END:
+- UK :: Різниця між тим, скільки покупець готовий заплатити, і ринковою ціною; на графіку — площа під кривою попиту над ціною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2162100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 値下げによって消費者余剰が増えた。
+- READING :: ねさげによってしょうひしゃよじょうがふえた。
+- UK :: Через зниження ціни надлишок споживача зріс.
+- FOCUS :: 消費者余剰
+
+* Sense s-2162100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dae556059a46ef227981ae1785173068db62b6d7f2531326028c87f2a1db6b8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2162100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konsumentenrente
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2162100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2162100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しょうひしゃよじょう

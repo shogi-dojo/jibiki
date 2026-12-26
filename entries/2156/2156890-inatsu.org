@@ -1,0 +1,123 @@
+#+TITLE: 陰圧
+#+JMDICT_ID: 2156890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いんあつ
+#+ROMAJI: inatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2156890-001
+:PROPERTIES:
+:TEXT: 陰圧
+:END:
+** Reading rd-2156890-001
+:PROPERTIES:
+:TEXT: いんあつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2156890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85f84ebfac8ec2e1fc2cb812434a85873cf5744d8236be369ae465b3f4d15fe5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- negative pressure
+** Ukrainian glosses
+*** uk-s-2156890-001-001
+:PROPERTIES:
+:END:
+- text :: від'ємний тиск; негативний тиск; розрідження
+** Learner notes
+*** note-s-2156890-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін медицини й техніки: тиск, нижчий за довколишній, напр. в ізоляційній палаті, щоб повітря не виходило назовні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2156890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 感染症の患者は陰圧の病室に入院します。
+- READING :: かんせんしょうのかんじゃはいんあつのびょうしつににゅういんします。
+- UK :: Пацієнтів з інфекційними хворобами кладуть у палати з від'ємним тиском.
+- FOCUS :: 陰圧
+
+* Sense s-2156890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d91c08488166ccdc400614006b7e81d75aa025a4d487799544cc69aa6e580a76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2156890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterdruck
+*** en-s-2156890-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: negativer Druck
+** Ukrainian glosses
+
+* Sense s-2156890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 853adc6d9257c469384128d0f0e56c3d8c12daa70c80ecc8dfef1740abdd18d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2156890-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: presión negativa
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2156890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2156890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: いんあつ

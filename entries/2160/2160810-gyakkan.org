@@ -1,0 +1,121 @@
+#+TITLE: 逆換
+#+JMDICT_ID: 2160810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎゃっかん
+#+ROMAJI: gyakkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2160810-001
+:PROPERTIES:
+:TEXT: 逆換
+:END:
+** Reading rd-2160810-001
+:PROPERTIES:
+:TEXT: ぎゃっかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2160810-002
+:PROPERTIES:
+:TEXT: ぎゃくかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2160810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 956297538dc25209444748087fb55bc680d6ab0145caf5a391c4433e5c1a4172
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (logical) inversion
+** Ukrainian glosses
+*** uk-s-2160810-001-001
+:PROPERTIES:
+:END:
+- text :: інверсія (логічна)
+** Learner notes
+*** note-s-2160810-001-001
+:PROPERTIES:
+:END:
+- UK :: Безпосереднє умовивідування в традиційній логіці, коли заперечують і суб'єкт, і предикат судження. Читається ぎゃっかん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2160810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 逆換は伝統的論理学の直接推理の一つだ。
+- READING :: ぎゃっかんはでんとうてきろんりがくのちょくせつすいりのひとつだ。
+- UK :: Інверсія — один із видів безпосереднього умовиводу в традиційній логіці.
+- FOCUS :: 逆換
+
+* Sense s-2160810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8aef5df56f4e1b930f0841dd6971acfa230b68e97f9fa2bc0659ae5c888da6d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inversion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2160810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2160810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぎゃっかん
+** Accent accent-rd-2160810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2160810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ぎゃくかん

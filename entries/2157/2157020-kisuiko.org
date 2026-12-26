@@ -1,0 +1,97 @@
+#+TITLE: 汽水湖
+#+JMDICT_ID: 2157020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きすいこ
+#+ROMAJI: kisuiko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2157020-001
+:PROPERTIES:
+:TEXT: 汽水湖
+:END:
+** Reading rd-2157020-001
+:PROPERTIES:
+:TEXT: きすいこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2157020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 92f6708b4a9f54ac0996b2d0991285d343939fe500437ecb240e45b889fd2212
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- brackish lake
+** Ukrainian glosses
+*** uk-s-2157020-001-001
+:PROPERTIES:
+:END:
+- text :: солонуватоводне озеро; озеро із солонуватою водою
+** Learner notes
+*** note-s-2157020-001-001
+:PROPERTIES:
+:END:
+- UK :: Озеро, де прісна вода змішується з морською, напр. лагуна біля узбережжя; там часто добувають корбікул (シジミ).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2157020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この汽水湖ではシジミがたくさん採れる。
+- READING :: このきすいこではしじみがたくさんとれる。
+- UK :: У цьому солонуватому озері добувають багато корбікул.
+- FOCUS :: 汽水湖
+
+* Sense s-2157020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2559435eac31bf55ce06baf68f994365daddf6c693089094f9ae3e5b4697b678
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2157020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brackwassersee
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2157020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2157020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: きすいこ

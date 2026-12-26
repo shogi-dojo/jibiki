@@ -1,0 +1,96 @@
+#+TITLE: ブルテリア
+#+JMDICT_ID: 2157540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブルテリア
+#+ROMAJI: buruteria
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2157540-001
+:PROPERTIES:
+:TEXT: ブルテリア
+:NO_KANJI: false
+:END:
+** Reading rd-2157540-002
+:PROPERTIES:
+:TEXT: ブル・テリア
+:NO_KANJI: false
+:END:
+
+* Sense s-2157540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3cb01e734eae871f7e8bde1379b3c68835b08dbc337ea45ea69d778dac437456
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bull terrier (dog breed)
+** Ukrainian glosses
+*** uk-s-2157540-001-001
+:PROPERTIES:
+:END:
+- text :: бультер'єр
+** Learner notes
+*** note-s-2157540-001-001
+:PROPERTIES:
+:END:
+- UK :: Порода собак, виведена в Англії, з характерною видовженою яйцеподібною головою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2157540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 隣の家でブルテリアを飼っている。
+- READING :: となりのいえでぶるてりあをかっている。
+- UK :: Сусіди тримають бультер'єра.
+- FOCUS :: ブルテリア
+
+* Sense s-2157540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 239733e8b7d83ed7d5652713d329241e40329fb12bc760e28a8f234ff6b3ae4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2157540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bullterrier (Mischung aus Bulldogge u. Terrier)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2157540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2157540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ブルテリア

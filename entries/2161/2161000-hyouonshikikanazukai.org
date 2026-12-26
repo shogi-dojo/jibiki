@@ -1,0 +1,97 @@
+#+TITLE: 表音式仮名遣い
+#+JMDICT_ID: 2161000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうおんしきかなづかい
+#+ROMAJI: hyouonshikikanazukai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2161000-001
+:PROPERTIES:
+:TEXT: 表音式仮名遣い
+:END:
+** Reading rd-2161000-001
+:PROPERTIES:
+:TEXT: ひょうおんしきかなづかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2161000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b8f250c675bd6c1e722fce7144705dd7a21645795c664a1aad5e5be7e1e05162
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- phonetic kana usage
+** Ukrainian glosses
+*** uk-s-2161000-001-001
+:PROPERTIES:
+:END:
+- text :: фонетичний правопис кани
+** Learner notes
+*** note-s-2161000-001-001
+:PROPERTIES:
+:END:
+- UK :: Протиставляється історичному правопису 歴史的仮名遣い; сучасний правопис здебільшого фонетичний, але зберігає は, へ, を.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2161000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 表音式仮名遣いでは「けふ」を「きょう」と書く。
+- READING :: ひょうおんしきかなづかいでは「けふ」を「きょう」とかく。
+- UK :: За фонетичним правописом «кефу» пишуть як «кьо».
+- FOCUS :: 表音式仮名遣い
+
+* Sense s-2161000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2909bc6435e1b5904e63943b0ceb4567328ef939a78c4eeede87edd3f743e146
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2161000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: phonetische verwendung von Kana
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2161000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2161000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひょうおんしきかなづかい

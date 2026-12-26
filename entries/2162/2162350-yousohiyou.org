@@ -1,0 +1,97 @@
+#+TITLE: 要素費用
+#+JMDICT_ID: 2162350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようそひよう
+#+ROMAJI: yousohiyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2162350-001
+:PROPERTIES:
+:TEXT: 要素費用
+:END:
+** Reading rd-2162350-001
+:PROPERTIES:
+:TEXT: ようそひよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2162350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2c1c1cdc8fd3a6960eccc4c07bc004e5a77eaea0cff01839e0851c3c95721ff9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- factor cost
+** Ukrainian glosses
+*** uk-s-2162350-001-001
+:PROPERTIES:
+:END:
+- text :: факторна вартість; вартість за витратами чинників виробництва
+** Learner notes
+*** note-s-2162350-001-001
+:PROPERTIES:
+:END:
+- UK :: Оцінка продукції без непрямих податків і з урахуванням субсидій, на відміну від ринкових цін (市場価格).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2162350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国民所得は要素費用で表示されることが多い。
+- READING :: こくみんしょとくはようそひようでひょうじされることがおおい。
+- UK :: Національний дохід часто обчислюють за факторною вартістю.
+- FOCUS :: 要素費用
+
+* Sense s-2162350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3f85612a1fa3eec0180978ef08d5f24761ead07327a4c2e51017fc484970090f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2162350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Faktorkosten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2162350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2162350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ようそひよう

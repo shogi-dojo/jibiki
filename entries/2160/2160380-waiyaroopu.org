@@ -1,0 +1,166 @@
+#+TITLE: ワイヤロープ
+#+JMDICT_ID: 2160380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワイヤロープ
+#+ROMAJI: waiyaroopu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2160380-001
+:PROPERTIES:
+:TEXT: ワイヤロープ
+:NO_KANJI: false
+:END:
+** Reading rd-2160380-002
+:PROPERTIES:
+:TEXT: ワイヤーロープ
+:NO_KANJI: false
+:END:
+** Reading rd-2160380-003
+:PROPERTIES:
+:TEXT: ワイヤ・ロープ
+:NO_KANJI: false
+:END:
+** Reading rd-2160380-004
+:PROPERTIES:
+:TEXT: ワイヤー・ロープ
+:NO_KANJI: false
+:END:
+
+* Sense s-2160380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8634de6d096f4fcdc7fbb82f7f6c1b405347a9153df75a26c3f38295b8bc7a8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wire rope
+** Ukrainian glosses
+*** uk-s-2160380-001-001
+:PROPERTIES:
+:END:
+- text :: сталевий трос; дротяний канат
+** Learner notes
+*** note-s-2160380-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічне слово з будівництва, кранів і ліфтів; також пишуть ワイヤーロープ або коротко ワイヤ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2160380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クレーンはワイヤロープで鉄骨を吊り上げた。
+- READING :: くれーんはわいやろーぷでてっこつをつりあげた。
+- UK :: Кран підняв сталеву балку на тросі.
+- FOCUS :: ワイヤロープ
+
+* Sense s-2160380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 780ffae3ed5a4ff92fd3d25b660d657f4be7040d447da8f1d1ef4bf02f8f3ed9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160380-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: draadkabel
+*** en-s-2160380-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kabel
+*** en-s-2160380-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: staaldraadkabel
+*** en-s-2160380-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: staalkabel
+** Ukrainian glosses
+
+* Sense s-2160380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c0fb26c23fad0ee904c803a0b726b689158801af5d2973899ec70c46a6d7e197
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160380-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Drahtseil
+** Ukrainian glosses
+
+* Sense s-2160380-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 13f3426d366a5edaab62925ab0787b5a9dcd9330c89c490f22f2f531ada5110d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160380-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) wire rope) стальной трос, проволочный канат
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2160380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2160380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ワイヤロープ

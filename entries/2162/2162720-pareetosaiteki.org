@@ -1,0 +1,115 @@
+#+TITLE: パレート最適
+#+JMDICT_ID: 2162720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パレートさいてき
+#+ROMAJI: pareetosaiteki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2162720-001
+:PROPERTIES:
+:TEXT: パレート最適
+:END:
+** Reading rd-2162720-001
+:PROPERTIES:
+:TEXT: パレートさいてき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2162720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9c21369b54e05358452f8620e5151f13291f9bdeddc8d28487268c812e1150e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Pareto optimum
+** Ukrainian glosses
+*** uk-s-2162720-001-001
+:PROPERTIES:
+:END:
+- text :: оптимум за Парето; Парето-оптимальність
+** Learner notes
+*** note-s-2162720-001-001
+:PROPERTIES:
+:END:
+- UK :: Стан, коли нікому не можна покращити становище, не погіршивши чийогось іншого; також パレート効率性.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2162720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この配分はパレート最適になっている。
+- READING :: このはいぶんはぱれーとさいてきになっている。
+- UK :: Цей розподіл є оптимальним за Парето.
+- FOCUS :: パレート最適
+
+* Sense s-2162720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 485504b6938d828b4d37ebca9dde9473b98007f5c9812cc9376094ba82ea1788
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2162720-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {econ.} Pareto-optimum
+** Ukrainian glosses
+
+* Sense s-2162720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d6f43672919542d0545dc59c8f527848b387fdd38c5e659065508f8d6cf8bfec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2162720-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pareto-Optimum (Zustand, bei dem Produktion und Einkommensverteilung nicht verändert werden können, ohne dass bei der Umverteilung ein Wirtschaftssubjekt seinen Nutzen auf Kosten eines anderen erhöht)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2162720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2162720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: パレートさいてき

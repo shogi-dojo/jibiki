@@ -1,0 +1,116 @@
+#+TITLE: こいさん
+#+JMDICT_ID: 2160570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こいさん
+#+ROMAJI: koisan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2160570-001
+:PROPERTIES:
+:TEXT: こいさん
+:NO_KANJI: false
+:END:
+
+* Sense s-2160570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a0bd861381ddaebf2533027ada83e5866a8e08d42ca3b0579ad46f47783aee25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+*** Dialects
+- ksb
+*** Sense information
+- from 小いとさん
+*** Cross-references
+- いとさん
+** English glosses
+- youngest daughter (of a good family)
+** Ukrainian glosses
+*** uk-s-2160570-001-001
+:PROPERTIES:
+:END:
+- text :: наймолодша панночка; молодша донька (із заможної родини)
+** Learner notes
+*** note-s-2160570-001-001
+:PROPERTIES:
+:END:
+- UK :: Осакське слово, пара до いとさん; походить від 小いとさん. Відоме з роману «Снігопад» Танідзакі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2160570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: こいさんは姉たちにかわいがられている。
+- READING :: こいさんはあねたちにかわいがられている。
+- UK :: Наймолодшу панночку пестять старші сестри.
+- FOCUS :: こいさん
+
+* Sense s-2160570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 85c92960a0afe94f8bbde3183ee120b9ceba977cd79c38d460e995c745272373
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2160570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jüngster Tochter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2160570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2160570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こいさん
+** Accent accent-rd-2160570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2160570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: こいさん

@@ -1,0 +1,138 @@
+#+TITLE: つつき回す
+#+JMDICT_ID: 2161070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つつきまわす
+#+ROMAJI: tsutsukimawasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2161070-001
+:PROPERTIES:
+:TEXT: つつき回す
+:END:
+** Written form wf-2161070-002
+:PROPERTIES:
+:TEXT: 突き回す
+:END:
+** Reading rd-2161070-001
+:PROPERTIES:
+:TEXT: つつきまわす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2161070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a212b29fd871ff11890f1028426c365d68b6373340a61922b432883f86324f80
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to poke around
+** Ukrainian glosses
+*** uk-s-2161070-001-001
+:PROPERTIES:
+:END:
+- text :: тицяти й тицяти; колупати; порпатися
+** Learner notes
+*** note-s-2161070-001-001
+:PROPERTIES:
+:END:
+- UK :: Дієслово 回す надає відтінку безладної, повторюваної дії; можливе написання 突つき回す.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2161070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもが皿の料理を箸でつつき回している。
+- READING :: こどもがさらのりょうりをはしでつつきまわしている。
+- UK :: Дитина колупає паличками їжу в тарілці.
+- FOCUS :: つつき回している
+
+* Sense s-2161070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 06a5244e53651d90357005785d7400e2dd66111349654e97cb398a570c37c984
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2161070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: herumstochern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2161070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2161070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: つつきまわす
+** Accent accent-rd-2161070-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2161070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: つつきまわす
+** Accent accent-rd-2161070-001-003
+:PROPERTIES:
+:TARGET_ID: rd-2161070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: つつきまわす
