@@ -1,0 +1,181 @@
+#+TITLE: くすん
+#+JMDICT_ID: 2130690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くすん
+#+ROMAJI: kusun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2130690-001
+:PROPERTIES:
+:TEXT: くすん
+:NO_KANJI: false
+:END:
+** Reading rd-2130690-002
+:PROPERTIES:
+:TEXT: ぐすん
+:NO_KANJI: false
+:END:
+** Reading rd-2130690-003
+:PROPERTIES:
+:TEXT: グスン
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-2130690-004
+:PROPERTIES:
+:TEXT: クスン
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2130690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e4b09e6ce4e82d67075389121b1f0e8b9e08b2eb78640f1ac6ec260f60872714
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- sniffling
+- sniffing
+** Ukrainian glosses
+*** uk-s-2130690-001-001
+:PROPERTIES:
+:END:
+- text :: шмиг (носом); схлип
+** Learner notes
+*** note-s-2130690-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування тихого шмигання носом, коли людина ледь стримує сльози; ще くすんくすん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2130690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 少女はくすんと鼻を鳴らした。
+- READING :: しょうじょはくすんとはなをならした。
+- UK :: Дівчинка тихенько шморгнула носом.
+- FOCUS :: くすん
+
+* Sense s-2130690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 60a8f564da4bd0d40830d97076096909de8ce0dd2c2d406a3378c020c68a528d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130690-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sniffend
+*** en-s-2130690-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: snuivend
+*** en-s-2130690-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lichtjes jankend
+*** en-s-2130690-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～と笑う} gniffelend
+*** en-s-2130690-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: grinnikend
+** Ukrainian glosses
+
+* Sense s-2130690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 26060ab7c946d1240264b757b3fc326b9e9e65d040693014c6f04909d1aaaf66
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130690-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geräusch, wenn man die Nase hochzieht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2130690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2130690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くすん
+** Accent accent-rd-2130690-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2130690-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: クスン

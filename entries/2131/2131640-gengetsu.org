@@ -1,0 +1,101 @@
+#+TITLE: 幻月
+#+JMDICT_ID: 2131640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんげつ
+#+ROMAJI: gengetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2131640-001
+:PROPERTIES:
+:TEXT: 幻月
+:END:
+** Reading rd-2131640-001
+:PROPERTIES:
+:TEXT: げんげつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2131640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee3195938acb25959b3d025e76685b4f78d724ab7677b21b9f9a29fcea8697b2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 幻日
+** English glosses
+- paraselene
+- moon dog
+- moondog (bright spot on either side of the Moon caused by refraction of moonlight through ice crystals in the atmosphere)
+** Ukrainian glosses
+*** uk-s-2131640-001-001
+:PROPERTIES:
+:END:
+- text :: параселена; хибний місяць
+** Learner notes
+*** note-s-2131640-001-001
+:PROPERTIES:
+:END:
+- UK :: Атмосферне оптичне явище, нічний відповідник 幻日 (паргелій, хибне сонце); помітне при яскравому місяці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2131640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い夜、月の両側に幻月が現れた。
+- READING :: さむいよる、つきのりょうがわにげんげつがあらわれた。
+- UK :: Морозної ночі обабіч місяця з'явилися хибні місяці.
+- FOCUS :: 幻月
+
+* Sense s-2131640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e7087187576813d9bceb7f4cb5d536bf33bd3e76623b456694ecfd484dab0d93
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2131640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nebenmond (durch Eiskristallwolken hervorgerufene optische Erscheinung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2131640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2131640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: げんげつ

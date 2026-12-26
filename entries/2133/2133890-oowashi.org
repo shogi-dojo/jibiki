@@ -1,0 +1,131 @@
+#+TITLE: 大鷲
+#+JMDICT_ID: 2133890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおわし
+#+ROMAJI: oowashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2133890-001
+:PROPERTIES:
+:TEXT: 大鷲
+:END:
+** Reading rd-2133890-001
+:PROPERTIES:
+:TEXT: おおわし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2133890-002
+:PROPERTIES:
+:TEXT: オオワシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2133890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 26f853255db7500f328e7092f5e12960837c91f76e3f982a5d321f5a8084bb45
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Steller's sea eagle (Haliaeetus pelagicus)
+** Ukrainian glosses
+*** uk-s-2133890-001-001
+:PROPERTIES:
+:END:
+- text :: білоплечий орлан (Haliaeetus pelagicus); тихоокеанський орлан
+** Learner notes
+*** note-s-2133890-001-001
+:PROPERTIES:
+:END:
+- UK :: Один із найбільших орланів світу; зимує на Хоккайдо, у Японії охороняється як природна пам'ятка. Зазвичай пишуть オオワシ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2133890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の北海道ではオオワシが見られる。
+- READING :: ふゆのほっかいどうではおおわしがみられる。
+- UK :: Узимку на Хоккайдо можна побачити білоплечого орлана.
+- FOCUS :: オオワシ
+
+* Sense s-2133890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fe265dab62f71a00c6be970969881ba74098cbfbc668ef21718fa0cb7e3f00d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2133890-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} Stellers zeearend
+*** en-s-2133890-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haliaeetus pelagicus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2133890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2133890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: おおわし
+** Accent accent-rd-2133890-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2133890-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: オオワシ

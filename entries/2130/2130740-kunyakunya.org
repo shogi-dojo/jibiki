@@ -1,0 +1,211 @@
+#+TITLE: クニャクニャ
+#+JMDICT_ID: 2130740
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クニャクニャ
+#+ROMAJI: kunyakunya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2130740-001
+:PROPERTIES:
+:TEXT: クニャクニャ
+:NO_KANJI: false
+:END:
+** Reading rd-2130740-002
+:PROPERTIES:
+:TEXT: くにゃくにゃ
+:NO_KANJI: false
+:END:
+
+* Sense s-2130740-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca9cebba0f073815c0fcf48b33c68cde53cee5bbf4f4d8060d432ae725fdc097
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- (the impression of being) soft and flexible
+** Ukrainian glosses
+*** uk-s-2130740-001-001
+:PROPERTIES:
+:END:
+- text :: м'який і гнучкий; гнучко (вигинатися); податливий
+** Learner notes
+*** note-s-2130740-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідувальне; про гуму, тісто, ляльку чи тіло без кісток; близьке до ぐにゃぐにゃ, але легше за відтінком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2130740-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この人形は体がクニャクニャ曲がる。
+- READING :: このにんぎょうはからだがくにゃくにゃまがる。
+- UK :: Тіло цієї ляльки гнучко вигинається на всі боки.
+- FOCUS :: クニャクニャ
+
+* Sense s-2130740-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c3cd6281aaa2acfa9f36cf3c90960d58a653f3e396901ee5c6f609870b1a553f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130740-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Biegsamkeit
+** Ukrainian glosses
+
+* Sense s-2130740-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dfe180d39e9fed571a792b29b7a8b01307a15c81bd5e27834884cd14d4d70f71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130740-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: : {～になる} а) колыхаться (об отражении в воде и т. п.); б) размякнуть (о ком-л.)
+** Ukrainian glosses
+
+* Sense s-2130740-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 82504d3c1b17b2800dc3869502b7a23f2f4f489587f12838dfadfe61e4caefe9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130740-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arquearse
+*** en-s-2130740-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: encorvarse
+*** en-s-2130740-004-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: curvarse
+*** en-s-2130740-004-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: combarse
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2130740-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2130740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: クニャクニャ
+** Accent accent-rd-2130740-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2130740-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: クニャクニャ
+** Accent accent-rd-2130740-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2130740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くにゃくにゃ
+** Accent accent-rd-2130740-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2130740-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くにゃくにゃ

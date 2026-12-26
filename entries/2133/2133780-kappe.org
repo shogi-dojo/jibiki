@@ -1,0 +1,204 @@
+#+TITLE: かっぺ
+#+JMDICT_ID: 2133780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かっぺ
+#+ROMAJI: kappe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2133780-001
+:PROPERTIES:
+:TEXT: かっぺ
+:NO_KANJI: false
+:END:
+** Reading rd-2133780-002
+:PROPERTIES:
+:TEXT: カッペ
+:NO_KANJI: false
+:END:
+
+* Sense s-2133780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a915d9b16e2d88100e29b8fdeb9c56339ff2a7cb824708a74b1974c6fe2b086
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+- derog
+*** Cross-references
+- 田舎っぺ
+** English glosses
+- country bumpkin
+- yokel
+- hick
+** Ukrainian glosses
+*** uk-s-2133780-001-001
+:PROPERTIES:
+:END:
+- text :: селюк; сільський телепень; провінціал (зневажл.)
+** Learner notes
+*** note-s-2133780-001-001
+:PROPERTIES:
+:END:
+- UK :: Зневажливе розмовне скорочення від 田舎っぺ; образливе для людини з провінції, тож у ввічливій мові його уникають.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2133780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 都会の人にかっぺと言われて腹が立った。
+- READING :: とかいのひとにかっぺといわれてはらがたった。
+- UK :: Мене розлютило, що міські назвали мене селюком.
+- FOCUS :: かっぺ
+
+* Sense s-2133780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 369356c6f3ac89105331e1bb4031aa640228c2cfe4d283d28d6afd77973b324b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2133780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Querbalken zur Stützung des Gewölbes über einem Stollen
+** Ukrainian glosses
+
+* Sense s-2133780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e3caffe52aab217ed22bfa99a165827a258e74502c3bc0894b5a2c6df53990f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2133780-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: palurdo
+*** en-s-2133780-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: paleto
+*** en-s-2133780-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pueblerino
+*** en-s-2133780-003-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cateto
+*** en-s-2133780-003-005
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cazurro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2133780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2133780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かっぺ
+** Accent accent-rd-2133780-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2133780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かっぺ
+** Accent accent-rd-2133780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2133780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: カッペ
+** Accent accent-rd-2133780-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2133780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: カッペ

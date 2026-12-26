@@ -1,0 +1,97 @@
+#+TITLE: 長期記憶
+#+JMDICT_ID: 2130130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうききおく
+#+ROMAJI: choukikioku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2130130-001
+:PROPERTIES:
+:TEXT: 長期記憶
+:END:
+** Reading rd-2130130-001
+:PROPERTIES:
+:TEXT: ちょうききおく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2130130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7af079595c650f44f5aeab0834b62fabf275f0a80baa35363d19a3b727e13987
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- long-term memory
+** Ukrainian glosses
+*** uk-s-2130130-001-001
+:PROPERTIES:
+:END:
+- text :: довготривала пам'ять
+** Learner notes
+*** note-s-2130130-001-001
+:PROPERTIES:
+:END:
+- UK :: Зберігає знання й спогади роками; повторення допомагає перевести інформацію з 短期記憶.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2130130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 繰り返し復習すると、長期記憶に残りやすい。
+- READING :: くりかえしふくしゅうすると、ちょうききおくにのこりやすい。
+- UK :: Якщо регулярно повторювати матеріал, він краще закріплюється в довготривалій пам'яті.
+- FOCUS :: 長期記憶
+
+* Sense s-2130130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c777d0a676eda01665815645b0bc7c5b3ff738e2beacba3606277022f1569ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2130130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Langzeitgedächtnis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2130130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2130130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ちょうききおく

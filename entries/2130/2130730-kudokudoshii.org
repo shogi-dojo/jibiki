@@ -1,0 +1,87 @@
+#+TITLE: 諄諄しい
+#+JMDICT_ID: 2130730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くどくどしい
+#+ROMAJI: kudokudoshii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2130730-001
+:PROPERTIES:
+:TEXT: 諄諄しい
+:END:
+** Written form wf-2130730-002
+:PROPERTIES:
+:TEXT: 諄々しい
+:END:
+** Reading rd-2130730-001
+:PROPERTIES:
+:TEXT: くどくどしい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2130730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e015b2fbd74704d5b784362a780f1110e23f7a0c1b06300cc774cd538a328ce2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-i
+*** Miscellaneous and register
+- uk
+** English glosses
+- wordy
+- verbose
+- prolix
+** Ukrainian glosses
+*** uk-s-2130730-001-001
+:PROPERTIES:
+:END:
+- text :: велемовний; багатослівний; набридливо довгий
+** Learner notes
+*** note-s-2130730-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться каною; має відтінок роздратування. Пор. прислівник くどくど «нудно, знов і знов».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2130730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の説明はくどくどしくて分かりにくい。
+- READING :: かれのせつめいはくどくどしくてわかりにくい。
+- UK :: Його пояснення таке багатослівне, що важко зрозуміти.
+- FOCUS :: くどくどしくて
+
+* Pronunciation
+** Accent accent-rd-2130730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2130730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: くどくどしい
