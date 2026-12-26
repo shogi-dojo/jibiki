@@ -1,0 +1,104 @@
+#+TITLE: ガスメーター
+#+JMDICT_ID: 2116550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガスメーター
+#+ROMAJI: gasumeetaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2116550-001
+:PROPERTIES:
+:TEXT: ガスメーター
+:NO_KANJI: false
+:END:
+** Reading rd-2116550-002
+:PROPERTIES:
+:TEXT: ガス・メーター
+:NO_KANJI: false
+:END:
+
+* Sense s-2116550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5d3afc05ecb10149a21a7455343328ccfb6fdd17bdc4cc28a428cfc300a85995
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gas meter
+** Ukrainian glosses
+*** uk-s-2116550-001-001
+:PROPERTIES:
+:END:
+- text :: газовий лічильник
+** Learner notes
+*** note-s-2116550-001-001
+:PROPERTIES:
+:END:
+- UK :: Побут.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2116550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ガスメーターの数字を確認した。
+- READING :: がすめーたーのすうじをかくにんした。
+- UK :: Я перевірив показання газового лічильника.
+- FOCUS :: ガスメーター
+
+* Sense s-2116550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 794d2553c045dcda84dc5ae5396d41f6f723ebe9ecd9c496fdbe0208f72ce4e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2116550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gaszähler
+*** en-s-2116550-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gasuhr
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2116550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2116550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ガスメーター

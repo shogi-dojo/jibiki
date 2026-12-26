@@ -1,0 +1,98 @@
+#+TITLE: 無足人
+#+JMDICT_ID: 2120980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むそくにん
+#+ROMAJI: musokunin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2120980-001
+:PROPERTIES:
+:TEXT: 無足人
+:END:
+** Reading rd-2120980-001
+:PROPERTIES:
+:TEXT: むそくにん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2120980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b26ad6e70d7112b1399f00db563607c4b0baa5133cd6cc526e5d760b2424072
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- low-status samurai without land
+- low-status farmer without land
+** Ukrainian glosses
+*** uk-s-2120980-001-001
+:PROPERTIES:
+:END:
+- text :: безземельний самурай чи селянин низького стану
+** Learner notes
+*** note-s-2120980-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2120980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 無足人は土地を持たない身分の低い武士だった。
+- READING :: むそくにんはとちをもたないみぶんのひくいぶしだった。
+- UK :: Мусокунін були безземельними самураями низького стану.
+- FOCUS :: 無足人
+
+* Sense s-2120980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cdc098d05e565201a70209caa677043ac8659e3e52c47df07f196c84af39ade0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2120980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Samurai ohne Lehen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2120980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2120980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: むそくにん

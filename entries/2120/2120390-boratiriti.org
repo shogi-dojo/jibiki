@@ -1,0 +1,96 @@
+#+TITLE: ボラティリティ
+#+JMDICT_ID: 2120390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ボラティリティ
+#+ROMAJI: boratiriti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2120390-001
+:PROPERTIES:
+:TEXT: ボラティリティ
+:NO_KANJI: false
+:END:
+** Reading rd-2120390-002
+:PROPERTIES:
+:TEXT: ボラティリティー
+:NO_KANJI: false
+:END:
+
+* Sense s-2120390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b2945b6268dbf3c44b3eca633c35eb1ce82227927f75cb1e054a52767410b5df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- volatility (esp. of a financial market)
+** Ukrainian glosses
+*** uk-s-2120390-001-001
+:PROPERTIES:
+:END:
+- text :: волатильність
+** Learner notes
+*** note-s-2120390-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2120390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 最近は株価のボラティリティが高い。
+- READING :: さいきんはかぶかのぼらてぃりてぃがたかい。
+- UK :: Останнім часом волатильність акцій висока.
+- FOCUS :: ボラティリティ
+
+* Sense s-2120390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 82908f37463e538753c32720a1859b912d961097ea87ffb9b5ccd0431be218d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2120390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Volatilität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2120390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2120390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ボラティリティ

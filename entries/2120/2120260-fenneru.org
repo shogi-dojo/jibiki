@@ -1,0 +1,121 @@
+#+TITLE: フェンネル
+#+JMDICT_ID: 2120260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フェンネル
+#+ROMAJI: fenneru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2120260-001
+:PROPERTIES:
+:TEXT: フェンネル
+:NO_KANJI: false
+:END:
+** Reading rd-2120260-002
+:PROPERTIES:
+:TEXT: フェネル
+:NO_KANJI: false
+:END:
+
+* Sense s-2120260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8ce93f0d5dccc07f010e5e4bc4632659e950fcb804f07bf38ff5d2195100c4a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fennel
+** Ukrainian glosses
+*** uk-s-2120260-001-001
+:PROPERTIES:
+:END:
+- text :: фенхель
+** Learner notes
+*** note-s-2120260-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина, приправа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2120260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 魚料理にフェンネルを添えた。
+- READING :: さかなりょうりにふぇんねるをそえた。
+- UK :: До рибної страви я додав фенхель.
+- FOCUS :: フェンネル
+
+* Sense s-2120260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f065da8c485bddb6030babe101cee46f6e9733be8db24c895de955e94590989
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2120260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fenchel
+*** en-s-2120260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Foeniculum vulgare
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2120260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2120260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: フェンネル
+** Accent accent-rd-2120260-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2120260-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: フェネル
