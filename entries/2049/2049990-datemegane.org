@@ -1,0 +1,175 @@
+#+TITLE: 伊達メガネ
+#+JMDICT_ID: 2049990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だてめがね
+#+ROMAJI: datemegane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2049990-001
+:PROPERTIES:
+:TEXT: 伊達メガネ
+:END:
+** Written form wf-2049990-002
+:PROPERTIES:
+:TEXT: 伊達眼鏡
+:END:
+** Written form wf-2049990-003
+:PROPERTIES:
+:TEXT: 伊達めがね
+:END:
+*** Information
+- sK
+** Written form wf-2049990-004
+:PROPERTIES:
+:TEXT: ダテ眼鏡
+:END:
+*** Information
+- sK
+** Reading rd-2049990-001
+:PROPERTIES:
+:TEXT: だてめがね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2049990-002
+:PROPERTIES:
+:TEXT: ダテメガネ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-2049990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c762315a776eb5f391765611a0376687449154f9f67876e2af27afa9c270978
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- non-prescription glasses (worn as a fashion accessory)
+- fake glasses
+- lensless glasses
+** Ukrainian glosses
+*** uk-s-2049990-001-001
+:PROPERTIES:
+:END:
+- text :: окуляри для краси; окуляри без діоптрій
+** Learner notes
+*** note-s-2049990-001-001
+:PROPERTIES:
+:END:
+- UK :: Модний аксесуар.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2049990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女はおしゃれのために伊達メガネをかけている。
+- READING :: かのじょはおしゃれのためにだてめがねをかけている。
+- UK :: Вона носить окуляри без діоптрій заради стилю.
+- FOCUS :: 伊達メガネ
+
+* Sense s-2049990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ff50a2b3b99fe9166b7b6ebe7b904081e93a98ecb5736d93585c7145bce906f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2049990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aus Affektiertheit getragene Brille
+** Ukrainian glosses
+
+* Sense s-2049990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 67da72cdcf1c1c275020711590767635fd69126abb38a1c661017566958c14ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2049990-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gafas para el espectáculo
+*** en-s-2049990-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gafas de moda para apariciones con sake
+*** en-s-2049990-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gafas sin lentes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2049990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2049990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: だてめがね
+** Accent accent-rd-2049990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2049990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ダテメガネ
