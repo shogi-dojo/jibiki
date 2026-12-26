@@ -1,0 +1,204 @@
+#+TITLE: ムスリム
+#+JMDICT_ID: 2099300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ムスリム
+#+ROMAJI: musurimu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2099300-001
+:PROPERTIES:
+:TEXT: ムスリム
+:NO_KANJI: false
+:END:
+** Reading rd-2099300-002
+:PROPERTIES:
+:TEXT: モスリム
+:NO_KANJI: false
+:END:
+** Reading rd-2099300-003
+:PROPERTIES:
+:TEXT: モスレム
+:NO_KANJI: false
+:END:
+
+* Sense s-2099300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fa952fb4da91fd642b4553166b34b88952613a77102af2b70c3fe688a09e7a0d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2099300-001-001
+:PROPERTIES:
+:LANG: ara
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Muslim
+** Ukrainian glosses
+*** uk-s-2099300-001-001
+:PROPERTIES:
+:END:
+- text :: мусульманин
+** Learner notes
+*** note-s-2099300-001-001
+:PROPERTIES:
+:END:
+- UK :: Релігія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2099300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本に住むムスリムのためにモスクが建てられた。
+- READING :: にほんにすむむすりむのためにもすくがたてられた。
+- UK :: Для мусульман, що живуть в Японії, збудували мечеть.
+- FOCUS :: ムスリム
+
+* Sense s-2099300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 133585913dc9f8248792147c98b6737bd2297720797f5d8b5bfcc403e9b77b02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099300-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: moslim
+** Ukrainian glosses
+
+* Sense s-2099300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 77d3b6ace6a8cfd74b83259fa6f894ca09c157a903e050d402a6baaac788494f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Muslim
+** Ukrainian glosses
+
+* Sense s-2099300-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a99f06b20900bb54a4a8c3b4e246b393a2d21574be4b90be2c75347e08a3cfd5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099300-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((англ.) Moslem) мусульманин, мусульманка
+** Ukrainian glosses
+
+* Sense s-2099300-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 99b36158f20157d2202ee9a4734cfc83007440689554a77a6ad775931b25ad8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2099300-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: musulmán
+*** en-s-2099300-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mahometano
+*** en-s-2099300-005-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: islamita
+*** en-s-2099300-005-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: moro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2099300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2099300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ムスリム
+** Accent accent-rd-2099300-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2099300-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: モスレム

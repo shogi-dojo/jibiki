@@ -1,0 +1,130 @@
+#+TITLE: ごね得
+#+JMDICT_ID: 2095050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごねどく
+#+ROMAJI: gonedoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2095050-001
+:PROPERTIES:
+:TEXT: ごね得
+:END:
+** Written form wf-2095050-002
+:PROPERTIES:
+:TEXT: ゴネ得
+:END:
+** Reading rd-2095050-001
+:PROPERTIES:
+:TEXT: ごねどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ごね得
+** Reading rd-2095050-002
+:PROPERTIES:
+:TEXT: ゴネどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ゴネ得
+
+* Sense s-2095050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4574395f2c444600c7572bc735f5583281a2ce2b4968f87c4143d3cf1ffea134
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+** English glosses
+- getting what one wants by complaining or grumbling
+- profiting by holding out or taking a hard line
+- getting more by raising a ruckus
+** Ukrainian glosses
+*** uk-s-2095050-001-001
+:PROPERTIES:
+:END:
+- text :: вигода від скарг; хто більше ниє, той більше отримує
+** Learner notes
+*** note-s-2095050-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2095050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ごね得を許すと、まじめな人が損をする。
+- READING :: ごねどくをゆるすと、まじめなひとがそんをする。
+- UK :: Якщо дозволяти вигоду від скарг, чесні люди програють.
+- FOCUS :: ごね得
+
+* Sense s-2095050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c168bf703c4cc6573a8a46b2e88dfdb8701147bca39b2c182f987c0e8f63e51f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2095050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mühe, um einen Vorteil zu erlangen
+** Ukrainian glosses
+
+* Sense s-2095050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d4755cd049e5695f5281bd90e8a0ed02dd69b91aa162f8205fd8ff9ecb36313b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2095050-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((от) ごねる (и) 得 току) чем больше торговаться, тем больше выгода
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2095050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2095050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ごねどく

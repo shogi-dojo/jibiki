@@ -1,0 +1,135 @@
+#+TITLE: 中華まんじゅう
+#+JMDICT_ID: 2094890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうかまんじゅう
+#+ROMAJI: chuukamanjuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2094890-001
+:PROPERTIES:
+:TEXT: 中華まんじゅう
+:END:
+** Written form wf-2094890-002
+:PROPERTIES:
+:TEXT: 中華饅頭
+:END:
+** Reading rd-2094890-001
+:PROPERTIES:
+:TEXT: ちゅうかまんじゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2094890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 055c5363dd1ef4868fbde3c4d8671cfa06fffdc4349a6478d3bb95a878c8bd04
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sweet crescent-shaped confection of pancake-like sponge cake filled with adzuki paste
+** Ukrainian glosses
+*** uk-s-2094890-001-001
+:PROPERTIES:
+:END:
+- text :: китайська манджю
+** Learner notes
+*** note-s-2094890-001-001
+:PROPERTIES:
+:END:
+- UK :: Солодка напівкругла випічка з бісквітного тіста з пастою адзукі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2094890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6c41eeac641aa43b3332a7e8a387845d32adaf987be40e4032543bf5bb629062
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 中華まん
+** English glosses
+- Chinese dumpling
+- Chinese steamed bun
+** Ukrainian glosses
+*** uk-s-2094890-002-001
+:PROPERTIES:
+:END:
+- text :: китайська парова булочка
+** Learner notes
+*** note-s-2094890-002-001
+:PROPERTIES:
+:END:
+- UK :: Пампушка з начинкою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2094890-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い日にコンビニで中華まんじゅうを買った。
+- READING :: さむいひにこんびにでちゅうかまんじゅうをかった。
+- UK :: У холодний день я купив у мінімаркеті парову булочку.
+- FOCUS :: 中華まんじゅう
+
+* Sense s-2094890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 733bb2241bb0e3ecbd91a361804f49d67db24b02d6e9d441f3e3087ead10c193
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2094890-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} Chinese bapao
+*** en-s-2094890-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bāozi 包子 {gestoomd broodje met vleesvulling}
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2094890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2094890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ちゅうかまんじゅう

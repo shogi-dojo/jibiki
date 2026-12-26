@@ -1,0 +1,95 @@
+#+TITLE: バリ
+#+JMDICT_ID: 2099810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: バリ
+#+ROMAJI: bari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2099810-001
+:PROPERTIES:
+:TEXT: バリ
+:NO_KANJI: false
+:END:
+** Reading rd-2099810-002
+:PROPERTIES:
+:TEXT: ばり
+:NO_KANJI: false
+:END:
+
+* Sense s-2099810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 99adcc7ff71adf88bb084a94d9f4712c7714c4141a1638b2dbc1f2b7e783f64f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- burr (e.g. on a machined edge)
+** Ukrainian glosses
+*** uk-s-2099810-001-001
+:PROPERTIES:
+:END:
+- text :: задирка
+** Learner notes
+*** note-s-2099810-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка: на краю обробленої деталі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2099810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 切った金属の端のバリを取った。
+- READING :: きったきんぞくのはしのばりをとった。
+- UK :: Я зняв задирки з краю відрізаного металу.
+- FOCUS :: バリ
+
+* Pronunciation
+** Accent accent-rd-2099810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2099810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: バリ
+** Accent accent-rd-2099810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2099810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ばり
