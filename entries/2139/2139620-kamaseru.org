@@ -1,0 +1,172 @@
+#+TITLE: 噛ませる
+#+JMDICT_ID: 2139620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かませる
+#+ROMAJI: kamaseru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2139620-001
+:PROPERTIES:
+:TEXT: 噛ませる
+:END:
+** Written form wf-2139620-002
+:PROPERTIES:
+:TEXT: 嚼ませる
+:END:
+** Written form wf-2139620-003
+:PROPERTIES:
+:TEXT: 咬ませる
+:END:
+** Reading rd-2139620-001
+:PROPERTIES:
+:TEXT: かませる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2139620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1aa2e12a8ecfd48fc309f4cc3ba59cdb9f3f3986736988cdc60bf0af37c62270
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to force someone to clamp with their teeth
+- to force into someone's mouth (e.g. a gag)
+** Ukrainian glosses
+*** uk-s-2139620-001-001
+:PROPERTIES:
+:END:
+- text :: дати затиснути в зубах; вставити в рот (кляп, вудила)
+** Learner notes
+*** note-s-2139620-001-001
+:PROPERTIES:
+:END:
+- UK :: Каузатив від 噛む; про предмет, який змушують тримати зубами, напр. кляп або вудила коня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2139620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b41dbe2aa7c950dc8eb148fc3c354f2620ab5fe49585644ae58924eef63fe8dd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to wedge into a space
+** Ukrainian glosses
+*** uk-s-2139620-002-001
+:PROPERTIES:
+:END:
+- text :: підкласти; вклинити; прокласти
+** Learner notes
+*** note-s-2139620-002-001
+:PROPERTIES:
+:END:
+- UK :: Про клин, прокладку чи упор, щоб щось не зсувалося або не зачинялося: くさびをかませる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2139620-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ドアが閉まらないように、すき間にくさびをかませた。
+- READING :: どあがしまらないように、すきまにくさびをかませた。
+- UK :: Щоб двері не зачинялися, я підклав у щілину клин.
+- FOCUS :: かませた
+
+* Sense s-2139620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 40c2c08d29a98bccd051ae7771d498f8e4af13a3f5a39b3201954108406ac558
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to inflict (a blow)
+- to deal (a hit)
+** Ukrainian glosses
+*** uk-s-2139620-003-001
+:PROPERTIES:
+:END:
+- text :: завдати (удару); заїхати
+** Learner notes
+*** note-s-2139620-003-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, часто 一発かませる — «вліпити як слід»; близьке за змістом かます.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2139620-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c86858e73b66f779810cb0ecb9899aa0b9b447674da38ca986a60581b2a8296a
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+*** Miscellaneous and register
+- uk
+** English glosses
+- to pull (a joke)
+- to say or do (something stupid)
+- to try (a bluff)
+** Ukrainian glosses
+*** uk-s-2139620-004-001
+:PROPERTIES:
+:END:
+- text :: утнути (жарт, дурницю); узяти на понт
+** Learner notes
+*** note-s-2139620-004-001
+:PROPERTIES:
+:END:
+- UK :: Сленгове: ボケをかませる, はったりをかませる; передає зухвалість чи раптовість вчинку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2139620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2139620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: かませる

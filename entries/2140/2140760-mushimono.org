@@ -1,0 +1,130 @@
+#+TITLE: 蒸し物
+#+JMDICT_ID: 2140760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むしもの
+#+ROMAJI: mushimono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2140760-001
+:PROPERTIES:
+:TEXT: 蒸し物
+:END:
+** Written form wf-2140760-002
+:PROPERTIES:
+:TEXT: 蒸しもの
+:END:
+** Written form wf-2140760-003
+:PROPERTIES:
+:TEXT: 蒸物
+:END:
+** Reading rd-2140760-001
+:PROPERTIES:
+:TEXT: むしもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2140760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 421d6e7c6d81063aa0d1b7e4212ae0c8c9d46d9486858008cddaf182d10db331
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- food cooked by steaming
+** Ukrainian glosses
+*** uk-s-2140760-001-001
+:PROPERTIES:
+:END:
+- text :: страва, приготована на пару
+** Learner notes
+*** note-s-2140760-001-001
+:PROPERTIES:
+:END:
+- UK :: Один із розділів японського меню поряд із 焼き物 і 煮物; типовий приклад — 茶碗蒸し.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2140760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 体が温まる蒸し物が食べたい。
+- READING :: からだがあたたまるむしものがたべたい。
+- UK :: Хочеться якоїсь страви на пару, щоб зігрітися.
+- FOCUS :: 蒸し物
+
+* Sense s-2140760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6f331856e9d5b0756c565ed8f33aefb4d5c8677ee03b30762e2f6ed387f29687
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2140760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedämpftes
+*** en-s-2140760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedämpfter Kuchen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2140760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2140760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: むしもの
+** Accent accent-rd-2140760-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2140760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: むしもの

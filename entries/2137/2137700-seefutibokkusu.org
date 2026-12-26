@@ -1,0 +1,121 @@
+#+TITLE: セーフティボックス
+#+JMDICT_ID: 2137700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: セーフティボックス
+#+ROMAJI: seefutibokkusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2137700-001
+:PROPERTIES:
+:TEXT: セーフティボックス
+:NO_KANJI: false
+:END:
+** Reading rd-2137700-002
+:PROPERTIES:
+:TEXT: セーフティーボックス
+:NO_KANJI: false
+:END:
+** Reading rd-2137700-003
+:PROPERTIES:
+:TEXT: セーフティ・ボックス
+:NO_KANJI: false
+:END:
+** Reading rd-2137700-004
+:PROPERTIES:
+:TEXT: セーフティー・ボックス
+:NO_KANJI: false
+:END:
+
+* Sense s-2137700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 47af0186f80e4df5fc06732c9109597cd91118ddfeec435071af5c394ad33ef2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2137700-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: safety box
+** English glosses
+- (hotel room) safe
+** Ukrainian glosses
+*** uk-s-2137700-001-001
+:PROPERTIES:
+:END:
+- text :: сейф (у готельному номері)
+** Learner notes
+*** note-s-2137700-001-001
+:PROPERTIES:
+:END:
+- UK :: Також セーフティーボックス; у готелях іноді кажуть просто 金庫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2137700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 貴重品は部屋のセーフティボックスに入れてください。
+- READING :: きちょうひんはへやのせーふてぃぼっくすにいれてください。
+- UK :: Цінні речі, будь ласка, кладіть у сейф у номері.
+- FOCUS :: セーフティボックス
+
+* Sense s-2137700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 61f324b4a6feae122369b138af06882eb6846a6cf2c89d226fbfe88acbdfff8c
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 貸金庫
+** English glosses
+- safe-deposit box
+** Ukrainian glosses
+*** uk-s-2137700-002-001
+:PROPERTIES:
+:END:
+- text :: банківська скринька; депозитна комірка
+** Learner notes
+*** note-s-2137700-002-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні в банках частіше 貸金庫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2137700-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2137700-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: セーフティーボックス

@@ -1,0 +1,104 @@
+#+TITLE: ワンセット
+#+JMDICT_ID: 2140500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワンセット
+#+ROMAJI: wansetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2140500-001
+:PROPERTIES:
+:TEXT: ワンセット
+:NO_KANJI: false
+:END:
+** Reading rd-2140500-002
+:PROPERTIES:
+:TEXT: ワン・セット
+:NO_KANJI: false
+:END:
+
+* Sense s-2140500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7b25fe5e8c6b7e15d653e57dde5e65bed07273f756bf464bd2deece011ebb6e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- one set
+** Ukrainian glosses
+*** uk-s-2140500-001-001
+:PROPERTIES:
+:END:
+- text :: один комплект; набір
+** Learner notes
+*** note-s-2140500-001-001
+:PROPERTIES:
+:END:
+- UK :: Також переносно про щось нерозлучне: 二人はいつもワンセットだ — «ці двоє завжди разом».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2140500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 食器をワンセット買った。
+- READING :: しょっきをわんせっとかった。
+- UK :: Ми купили один набір посуду.
+- FOCUS :: ワンセット
+
+* Sense s-2140500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e0049e91eb0f9b0f89d82e69f52b55c7293988c861ada77e3692354583df6bc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2140500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ensemble
+*** en-s-2140500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anzug
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2140500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2140500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ワンセット
