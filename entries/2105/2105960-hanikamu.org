@@ -1,0 +1,122 @@
+#+TITLE: ハニカム
+#+JMDICT_ID: 2105960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハニカム
+#+ROMAJI: hanikamu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2105960-001
+:PROPERTIES:
+:TEXT: ハニカム
+:NO_KANJI: false
+:END:
+** Reading rd-2105960-002
+:PROPERTIES:
+:TEXT: ハネカム
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2105960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2eac71214565d436d81e2df8fe9f0b0a18837ad5d7bc0433a1fdbb9ef48bfbb5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- honeycomb
+** Ukrainian glosses
+*** uk-s-2105960-001-001
+:PROPERTIES:
+:END:
+- text :: стільники
+** Learner notes
+*** note-s-2105960-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2105960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このマットはハニカムの形をしている。
+- READING :: このまっとははにかむのかたちをしている。
+- UK :: Цей килимок має форму стільників.
+- FOCUS :: ハニカム
+
+* Sense s-2105960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b7f2a0732c857e4a127e0f6a501443b0282502490a3bcb1a9538d9a9311cbd2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2105960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bienenwabe
+*** en-s-2105960-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Honigwabe
+*** en-s-2105960-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wabe
+*** en-s-2105960-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wabe (bei Konstruktionen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2105960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2105960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ハニカム

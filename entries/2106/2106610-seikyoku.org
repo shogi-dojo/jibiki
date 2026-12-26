@@ -1,0 +1,133 @@
+#+TITLE: 正極
+#+JMDICT_ID: 2106610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいきょく
+#+ROMAJI: seikyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2106610-001
+:PROPERTIES:
+:TEXT: 正極
+:END:
+** Reading rd-2106610-001
+:PROPERTIES:
+:TEXT: せいきょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2106610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 24d7d69746959c0860a18f844379da6d7e8e1bd2e11d3c634f2d372e3a99f017
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cathode
+- positive pole
+- positive electrode
+** Ukrainian glosses
+*** uk-s-2106610-001-001
+:PROPERTIES:
+:END:
+- text :: позитивний полюс; позитивний електрод
+** Learner notes
+*** note-s-2106610-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2106610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電池の正極と負極を間違えないように。
+- READING :: でんちのせいきょくとふきょくをまちがえないように。
+- UK :: Не переплутайте позитивний і негативний полюси батарейки.
+- FOCUS :: 正極
+
+* Sense s-2106610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6d96ab4ab4961615c8b16aa640adb12965b209f5b7fd1076a20931da785ba1a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2106610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anode
+*** en-s-2106610-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: positive Elektrode
+*** en-s-2106610-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pluspol
+** Ukrainian glosses
+
+* Sense s-2106610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: adf4412d45156f3a5747942294efd4ec57c0d1fddebd5ccd9405d7215542e30e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2106610-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: magnetischer Nordpol
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2106610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2106610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: せいきょく

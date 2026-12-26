@@ -1,0 +1,97 @@
+#+TITLE: 表計算ソフト
+#+JMDICT_ID: 2108080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうけいさんソフト
+#+ROMAJI: hyoukeisansofuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2108080-001
+:PROPERTIES:
+:TEXT: 表計算ソフト
+:END:
+** Reading rd-2108080-001
+:PROPERTIES:
+:TEXT: ひょうけいさんソフト
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2108080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: de7693b8e9149dbebee73213693c67279df021b481c169b23a5bf7cc6fbae980
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- spreadsheet program
+** Ukrainian glosses
+*** uk-s-2108080-001-001
+:PROPERTIES:
+:END:
+- text :: програма для електронних таблиць
+** Learner notes
+*** note-s-2108080-001-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютери.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2108080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 家計簿は表計算ソフトで付けている。
+- READING :: かけいぼはひょうけいさんそふとでつけている。
+- UK :: Домашній бюджет я веду в програмі для електронних таблиць.
+- FOCUS :: 表計算ソフト
+
+* Sense s-2108080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 192717e6b6b7dfc4bbbfc459a842cd92150b0a00495f1a2cbcbbc79c01f13096
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2108080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tabellenkalkulationsprogramm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2108080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2108080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひょうけいさんソフト

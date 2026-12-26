@@ -1,0 +1,117 @@
+#+TITLE: ガタゴト
+#+JMDICT_ID: 2101850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガタゴト
+#+ROMAJI: gatagoto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2101850-001
+:PROPERTIES:
+:TEXT: ガタゴト
+:NO_KANJI: false
+:END:
+** Reading rd-2101850-002
+:PROPERTIES:
+:TEXT: がたごと
+:NO_KANJI: false
+:END:
+
+* Sense s-2101850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bb0d7c20192503f696ac9c57d1fbededadec7fdb66110c7fffc51c503be92d19
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- rattling
+- clattering
+** Ukrainian glosses
+*** uk-s-2101850-001-001
+:PROPERTIES:
+:END:
+- text :: туркіт; гуркіт
+** Learner notes
+*** note-s-2101850-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2101850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古いバスがガタゴトと山道を走っていく。
+- READING :: ふるいばすががたごととやまみちをはしっていく。
+- UK :: Старий автобус із туркотом їде гірською дорогою.
+- FOCUS :: ガタゴト
+
+* Sense s-2101850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e1a0b47d40d9f8635468f229925f9b0267608f24c952bded0c387dc11c285a25
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rattern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2101850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2101850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ガタゴト
+** Accent accent-rd-2101850-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2101850-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がたごと

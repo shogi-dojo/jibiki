@@ -1,0 +1,108 @@
+#+TITLE: がれ
+#+JMDICT_ID: 2103420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がれ
+#+ROMAJI: gare
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2103420-001
+:PROPERTIES:
+:TEXT: がれ
+:NO_KANJI: false
+:END:
+
+* Sense s-2103420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 427a1fa9bfb8101c344f073b8436788be7982f82a1e86a10b96d01793df74a05
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- scree
+** Ukrainian glosses
+*** uk-s-2103420-001-001
+:PROPERTIES:
+:END:
+- text :: осип; дрібне каміння
+** Learner notes
+*** note-s-2103420-001-001
+:PROPERTIES:
+:END:
+- UK :: Альпінізм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2103420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山頂近くはがれで歩きにくかった。
+- READING :: さんちょうちかくはがれであるきにくかった。
+- UK :: Біля вершини було повно осипу, і йти було важко.
+- FOCUS :: がれ
+
+* Sense s-2103420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02fd4bdd3f37a3ed89d9dfc3be23c90036d4e65ab8b862a0174dfd00fea009da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2103420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schutt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2103420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2103420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がれ
+** Accent accent-rd-2103420-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2103420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: がれ

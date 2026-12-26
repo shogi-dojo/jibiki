@@ -1,0 +1,141 @@
+#+TITLE: ウラウラ
+#+JMDICT_ID: 2104750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウラウラ
+#+ROMAJI: uraura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2104750-001
+:PROPERTIES:
+:TEXT: ウラウラ
+:NO_KANJI: false
+:END:
+** Reading rd-2104750-002
+:PROPERTIES:
+:TEXT: うらうら
+:NO_KANJI: false
+:END:
+
+* Sense s-2104750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cad5b37302677eaca8ac37bd19fe0aaf3c446c5082d61d0d3831d13813aeeea9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- gently and clearly shining (like the sun in springtime)
+** Ukrainian glosses
+*** uk-s-2104750-001-001
+:PROPERTIES:
+:END:
+- text :: лагідно (сяяти), по-весняному
+** Learner notes
+*** note-s-2104750-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2104750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春の日がウラウラと照っている。
+- READING :: はるのひがうらうらとてっている。
+- UK :: Лагідно сяє весняне сонце.
+- FOCUS :: ウラウラ
+
+* Sense s-2104750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 860fd945bf321a7a9bc93b368bc2794745ae5742732c2d48fc7e38b9cd07065c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2104750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: friedlich leuchtend (Sonnenstrahlen)
+** Ukrainian glosses
+
+* Sense s-2104750-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ccb664836cc22181451419e96f8d8e0d85fdda50c8e4ec05abbf648f7c83ba08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2104750-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: calidez
+*** en-s-2104750-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: suaves rayos de sol
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2104750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2104750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ウラウラ
+** Accent accent-rd-2104750-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2104750-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: うらうら

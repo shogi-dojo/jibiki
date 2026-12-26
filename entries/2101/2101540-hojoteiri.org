@@ -1,0 +1,99 @@
+#+TITLE: 補助定理
+#+JMDICT_ID: 2101540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほじょていり
+#+ROMAJI: hojoteiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2101540-001
+:PROPERTIES:
+:TEXT: 補助定理
+:END:
+** Reading rd-2101540-001
+:PROPERTIES:
+:TEXT: ほじょていり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2101540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c6cdb8067e324be0f374946d66c15df5f8545ee08102dc9bcdf4d122f937f9f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- レンマ
+** English glosses
+- lemma
+** Ukrainian glosses
+*** uk-s-2101540-001-001
+:PROPERTIES:
+:END:
+- text :: лема
+** Learner notes
+*** note-s-2101540-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2101540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この定理を証明するには補助定理が必要だ。
+- READING :: このていりをしょうめいするにはほじょていりがひつようだ。
+- UK :: Щоб довести цю теорему, потрібна лема.
+- FOCUS :: 補助定理
+
+* Sense s-2101540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c8c1b2c3ad2a45f58de1f7fd356089347453730e237dfb63ca4b25d50f54b6ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2101540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lemma (Hilfssatz bei Beweisen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2101540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2101540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ほじょていり

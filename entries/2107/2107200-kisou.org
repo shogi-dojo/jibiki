@@ -1,0 +1,108 @@
+#+TITLE: 帰巣
+#+JMDICT_ID: 2107200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きそう
+#+ROMAJI: kisou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2107200-001
+:PROPERTIES:
+:TEXT: 帰巣
+:END:
+** Reading rd-2107200-001
+:PROPERTIES:
+:TEXT: きそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2107200-002
+:PROPERTIES:
+:TEXT: きすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ik
+
+* Sense s-2107200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b41cbd2d138cd1ebb932f160d45629e96c5ef6c119734acd5625525a6633bf59
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- homing (instinct)
+** Ukrainian glosses
+*** uk-s-2107200-001-001
+:PROPERTIES:
+:END:
+- text :: повернення додому (інстинкт)
+** Learner notes
+*** note-s-2107200-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологія. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2107200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鳩は遠く離れた場所からでも帰巣する。
+- READING :: はとはとおくはなれたばしょからでもきそうする。
+- UK :: Голуби повертаються додому навіть здалеку.
+- FOCUS :: 帰巣
+
+* Sense s-2107200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c71f7a9da0debd5a3fee57638de06c2be1fd91577388245be144bdb30f069491
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2107200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heimkehr eines Tieres in sein Nest, seinen Bau etc.
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2107200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2107200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: きそう
