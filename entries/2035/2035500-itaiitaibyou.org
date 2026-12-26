@@ -1,0 +1,131 @@
+#+TITLE: イタイイタイ病
+#+JMDICT_ID: 2035500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イタイイタイびょう
+#+ROMAJI: itaiitaibyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2035500-001
+:PROPERTIES:
+:TEXT: イタイイタイ病
+:END:
+** Written form wf-2035500-002
+:PROPERTIES:
+:TEXT: 痛い痛い病
+:END:
+** Reading rd-2035500-001
+:PROPERTIES:
+:TEXT: イタイイタイびょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2035500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: daac88bc98623c427014f789dce0d142c3f3aaeb9b1307207dd08c4c4b58f8c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- 痛い・1
+** English glosses
+- itai-itai disease
+*** en-s-2035500-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mass cadmium poisoning in Toyama Prefecture starting in the 1910s caused by industrial waste
+** Ukrainian glosses
+*** uk-s-2035500-001-001
+:PROPERTIES:
+:END:
+- text :: хвороба ітай-ітай (масове отруєння кадмієм)
+** Learner notes
+*** note-s-2035500-001-001
+:PROPERTIES:
+:END:
+- UK :: Одна з чотирьох великих хвороб від забруднення довкілля в Японії; назва від криків хворих «боляче, боляче!» через крихкі кістки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2035500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イタイイタイ病は日本の四大公害病の一つだ。
+- READING :: いたいいたいびょうはにほんのよんだいこうがいびょうのひとつだ。
+- UK :: Хвороба ітай-ітай — одна з чотирьох головних хвороб, спричинених забрудненням довкілля в Японії.
+- FOCUS :: イタイイタイ病
+
+* Sense s-2035500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b597da984b18d2e5076942368d81ae021e6235648d521c0a50318404c65eb28d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035500-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {geneesk.} itai-itai-ziekte
+** Ukrainian glosses
+
+* Sense s-2035500-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a7a541bc13abe76e3498f02aab6eb4a70af222334415a69e56d69c521c08d448
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035500-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Itai-itai-Krankheit (durch Kadmium-Vergiftung hervorgerufene Krankheit; Schädigung der Leber und Schwächung der Knochen; aufgrund von Knochenbrüchen leiden die Geschädigten unter starken Schmerzen, woher die Krankheit ihren Namen hat; etwa: Aua-Aua-Krankheit; seit 1956 in der Toyama-Gegend)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2035500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2035500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: イタイイタイびょう

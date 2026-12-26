@@ -1,0 +1,242 @@
+#+TITLE: 選りすぐる
+#+JMDICT_ID: 2036570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よりすぐる
+#+ROMAJI: yorisuguru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2036570-001
+:PROPERTIES:
+:TEXT: 選りすぐる
+:END:
+** Reading rd-2036570-001
+:PROPERTIES:
+:TEXT: よりすぐる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2036570-002
+:PROPERTIES:
+:TEXT: えりすぐる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2036570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c36e78e1e03bebd4785704d5692f4c21d60fd599f01f3e14ac9c88d89730251
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+** English glosses
+- to choose the best
+- to select carefully
+- to handpick
+** Ukrainian glosses
+*** uk-s-2036570-001-001
+:PROPERTIES:
+:END:
+- text :: добирати найкраще; ретельно відбирати
+** Learner notes
+*** note-s-2036570-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто у формі 選りすぐりの — добірний, найкращий: 選りすぐりのワイン. Читається також えりすぐる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2036570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 当店では選りすぐった食材だけを使っています。
+- READING :: とうてんではよりすぐったしょくざいだけをつかっています。
+- UK :: У нашому закладі ми використовуємо лише ретельно дібрані продукти.
+- FOCUS :: 選りすぐった
+
+* Sense s-2036570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: edf4e8b5d64626b840260361d1dbb38fe96d4028c93202a6f0d8cc847d364ae2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2036570-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het allerbeste kiezen
+*** en-s-2036570-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zorgvuldig kiezen
+*** en-s-2036570-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: er als beste uitplukken
+** Ukrainian glosses
+
+* Sense s-2036570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: da838cea2f96fd6c60dc0d582ef00162641afb448cada5c7c4abf9c884286ce1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2036570-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: auswählen
+*** en-s-2036570-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: auswählen
+*** en-s-2036570-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: selektieren
+*** en-s-2036570-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aussortieren
+** Ukrainian glosses
+
+* Sense s-2036570-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 59bed3385fb560938b2e127899ad5499bffacc68483fb86bc4d1c2e0bed14625
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2036570-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: seleccionar concienzudamente
+*** en-s-2036570-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: escoger escrupulosamente
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2036570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2036570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よりすぐる
+** Accent accent-rd-2036570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2036570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: よりすぐる
+** Accent accent-rd-2036570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2036570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えりすぐる
+** Accent accent-rd-2036570-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2036570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えりすぐる

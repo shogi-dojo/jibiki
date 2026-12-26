@@ -1,0 +1,121 @@
+#+TITLE: レンズ豆
+#+JMDICT_ID: 2038380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レンズまめ
+#+ROMAJI: renzumame
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2038380-001
+:PROPERTIES:
+:TEXT: レンズ豆
+:END:
+** Reading rd-2038380-001
+:PROPERTIES:
+:TEXT: レンズまめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2038380-002
+:PROPERTIES:
+:TEXT: レンズマメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2038380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a68293e4580e352fdec64eb9bbb5ce1a799882af5cddff73e4500b706a6f658f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lentil (Lens culinaris)
+** Ukrainian glosses
+*** uk-s-2038380-001-001
+:PROPERTIES:
+:END:
+- text :: сочевиця
+** Learner notes
+*** note-s-2038380-001-001
+:PROPERTIES:
+:END:
+- UK :: Найуживаніша назва в крамницях; від форми зерна (лат. lens) отримала назву й оптична лінза.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2038380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今夜はレンズ豆のスープにした。
+- READING :: こんやはれんずまめのすーぷにした。
+- UK :: Сьогодні на вечерю в нас суп із сочевиці.
+- FOCUS :: レンズ豆
+
+* Sense s-2038380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1282ed8f47a2fc7713571902f9aa6b2a9b9e6d3b537c2ad8032e0a6ab94be501
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2038380-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lenteja
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2038380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2038380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: レンズまめ
+** Accent accent-rd-2038380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2038380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: レンズマメ

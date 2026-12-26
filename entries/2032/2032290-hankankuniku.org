@@ -1,0 +1,116 @@
+#+TITLE: 反間苦肉
+#+JMDICT_ID: 2032290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんかんくにく
+#+ROMAJI: hankankuniku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2032290-001
+:PROPERTIES:
+:TEXT: 反間苦肉
+:END:
+** Reading rd-2032290-001
+:PROPERTIES:
+:TEXT: はんかんくにく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2032290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 259f69294c09cccaf271c6bd0a529c5bb6ecb9390e2e86228f592c775e1e5d1e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- yoji
+** English glosses
+- stratagem for causing a rift in the enemy camp by using a seditious plot
+** Ukrainian glosses
+*** uk-s-2032290-001-001
+:PROPERTIES:
+:END:
+- text :: хитрощі для розколу у ворожому таборі; підступний задум посіяти розбрат
+** Learner notes
+*** note-s-2032290-001-001
+:PROPERTIES:
+:END:
+- UK :: Поєднує дві стратагеми: 反間 — використати ворожих шпигунів, 苦肉 — завдати шкоди собі, щоб увести ворога в оману.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2032290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 敵の結束を崩すため、軍師は反間苦肉の策を用いた。
+- READING :: てきのけっそくをくずすため、ぐんしははんかんくにくのさくをもちいた。
+- UK :: Щоб розладнати єдність ворога, військовий радник удався до хитрощів, аби посіяти розбрат.
+- FOCUS :: 反間苦肉
+
+* Sense s-2032290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9856ff1e08bcbb350e7ad84ddb5ed4662b1cd749991fe960c2cac25016a5c1de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2032290-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sembrar la discordia entre los enemigos
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2032290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2032290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: はんかんくにく
+** Accent accent-rd-2032290-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2032290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: はんかんくにく

@@ -1,0 +1,149 @@
+#+TITLE: 餡饅
+#+JMDICT_ID: 2035210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あんまん
+#+ROMAJI: anman
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2035210-001
+:PROPERTIES:
+:TEXT: 餡饅
+:END:
+** Reading rd-2035210-001
+:PROPERTIES:
+:TEXT: あんまん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2035210-002
+:PROPERTIES:
+:TEXT: アンマン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2035210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9a120332f2fa69818fb55b702a3b0bffe2941ec297e75f089eadcafe171a886
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- steamed bun with sesame oil and anko filling
+** Ukrainian glosses
+*** uk-s-2035210-001-001
+:PROPERTIES:
+:END:
+- text :: паровий пиріжок із солодкою бобовою пастою
+** Learner notes
+*** note-s-2035210-001-001
+:PROPERTIES:
+:END:
+- UK :: Зимова класика японських мінімаркетів, солодкий «брат» 肉まん (пиріжка з м'ясом). Зазвичай пишеться каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2035210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い日にコンビニであんまんを買って食べた。
+- READING :: さむいひにこんびにであんまんをかってたべた。
+- UK :: Холодного дня я купив у мінімаркеті паровий пиріжок із бобовою пастою й з'їв його.
+- FOCUS :: あんまん
+
+* Sense s-2035210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b83f95d345c885b6b530685891a7013a91a3a9abebefba84a7148892cc037712
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (chin.)Hefekloß mit Bohnenmus-Füllung
+*** en-s-2035210-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amman (Hptst. von Jordanien)
+** Ukrainian glosses
+
+* Sense s-2035210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 416127c711d6b5af14892220b49ffeb0091283414336f0ad620a288fffe5290d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035210-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (г.) Амман
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2035210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2035210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: あんまん
+** Accent accent-rd-2035210-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2035210-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: アンマン

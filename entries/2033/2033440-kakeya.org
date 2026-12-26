@@ -1,0 +1,100 @@
+#+TITLE: 賭け屋
+#+JMDICT_ID: 2033440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かけや
+#+ROMAJI: kakeya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2033440-001
+:PROPERTIES:
+:TEXT: 賭け屋
+:END:
+** Reading rd-2033440-001
+:PROPERTIES:
+:TEXT: かけや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2033440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3ab29c8ba1c057962186d8226e7d6abcd33f1e53a274df863534bcff1367ed40
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bookmaker
+- taker of bets
+- ringman
+- bookie
+** Ukrainian glosses
+*** uk-s-2033440-001-001
+:PROPERTIES:
+:END:
+- text :: букмекер; той, хто приймає ставки
+** Learner notes
+*** note-s-2033440-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне; офіційно — ブックメーカー. Приватні ставки в Японії незаконні, тож часто йдеться про підпільних букмекерів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2033440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は競馬の賭け屋に借金がある。
+- READING :: かれはけいばのかけやにしゃっきんがある。
+- UK :: Він винен букмекерові, що приймає ставки на перегони.
+- FOCUS :: 賭け屋
+
+* Sense s-2033440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b904f185e8387ea4e15c59288a49d85720b48c18accb70536469e0061d4c9614
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2033440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buchmacher
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2033440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2033440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かけや

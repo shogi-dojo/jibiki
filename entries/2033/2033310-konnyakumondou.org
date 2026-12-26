@@ -1,0 +1,132 @@
+#+TITLE: こんにゃく問答
+#+JMDICT_ID: 2033310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こんにゃくもんどう
+#+ROMAJI: konnyakumondou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2033310-001
+:PROPERTIES:
+:TEXT: こんにゃく問答
+:END:
+** Written form wf-2033310-002
+:PROPERTIES:
+:TEXT: 蒟蒻問答
+:END:
+** Reading rd-2033310-001
+:PROPERTIES:
+:TEXT: こんにゃくもんどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2033310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bbfe9e4069137e5da1268641c7a80d798d2d20ef30e6f32866d04410cc507e92
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- id
+- yoji
+** English glosses
+- irrelevant and incoherent dialogue
+- meaningless parlor debate
+- dialogue at cross purposes
+** Ukrainian glosses
+*** uk-s-2033310-001-001
+:PROPERTIES:
+:END:
+- text :: безглузда розмова; розмова невпопад; балачки ні про що
+** Learner notes
+*** note-s-2033310-001-001
+:PROPERTIES:
+:END:
+- UK :: Від оповідки ракуґо, де торговець коняку, удаючи ченця, «відповідає» на питання жестами; кажуть, коли кожен говорить про своє.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2033310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二人の議論はこんにゃく問答で、結論が出なかった。
+- READING :: ふたりのぎろんはこんにゃくもんどうで、けつろんがでなかった。
+- UK :: Їхня суперечка була розмовою невпопад, і висновку так і не дійшли.
+- FOCUS :: こんにゃく問答
+
+* Sense s-2033310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 05ba6c0450ba2bc50d80ad49b14405201c1164ed67865d0fd4efaca8cab6f451
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2033310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konnyaku・mondō (eine Rakugo-Geschichte)
+** Ukrainian glosses
+
+* Sense s-2033310-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 92ab99ddd799b2173fcd0d4043cd966543287fd82c5d097abe9fe9f5fb350679
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2033310-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blödsinniger Dialog
+*** en-s-2033310-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unsinnige Antwort
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2033310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2033310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こんにゃくもんどう

@@ -1,0 +1,189 @@
+#+TITLE: 道聴塗説
+#+JMDICT_ID: 2032120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうちょうとせつ
+#+ROMAJI: douchoutosetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2032120-001
+:PROPERTIES:
+:TEXT: 道聴塗説
+:END:
+** Written form wf-2032120-002
+:PROPERTIES:
+:TEXT: 道聴途説
+:END:
+*** Information
+- iK
+** Reading rd-2032120-001
+:PROPERTIES:
+:TEXT: どうちょうとせつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2032120-002
+:PROPERTIES:
+:TEXT: どうていとせつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ik
+
+* Sense s-2032120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ae7a24ed643b1ac7a39a18d888e17ba3633303cccf87d7fc405624af452cb76
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- yoji
+** English glosses
+- shallow-minded mouthing of secondhand information
+** Ukrainian glosses
+*** uk-s-2032120-001-001
+:PROPERTIES:
+:END:
+- text :: переказування почутих чуток; поверхове повторювання чужих слів
+** Learner notes
+*** note-s-2032120-001-001
+:PROPERTIES:
+:END:
+- UK :: З Конфуція: почути дорогою й одразу переказати, не осмисливши. Осуд легковажних пліток.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2032120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ネットの情報を確かめずに話すのは道聴塗説だ。
+- READING :: ねっとのじょうほうをたしかめずにはなすのはどうちょうとせつだ。
+- UK :: Переказувати інформацію з мережі, не перевіривши, — це просто повторювати чутки.
+- FOCUS :: 道聴塗説
+
+* Sense s-2032120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7372ef7256f0d4631df2b666ae523941169c3f06c46acaad4fa0c5ce3ec62627
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2032120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erzählung aus zweiter Hand
+*** en-s-2032120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sofortiges Weitererzählen von etw. Gehörtem
+** Ukrainian glosses
+
+* Sense s-2032120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: cbfd9d9d5470926cbd368ee61a4ffeab151970dd40f3c4d27a6ceb03bc71f814
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2032120-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: saber de oídas
+*** en-s-2032120-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: saber de segunda mano
+*** en-s-2032120-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: limitarse a repetir jactanciosamente lo que uno ha oído de otros
+*** en-s-2032120-003-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: habladuría
+*** en-s-2032120-003-005
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rumor infundado
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2032120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2032120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: どうちょうとせつ
+** Accent accent-rd-2032120-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2032120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: どうちょうとせつ

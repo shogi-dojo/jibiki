@@ -1,0 +1,152 @@
+#+TITLE: あに図らんや
+#+JMDICT_ID: 2034920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あにはからんや
+#+ROMAJI: anihakaranya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2034920-001
+:PROPERTIES:
+:TEXT: あに図らんや
+:END:
+** Written form wf-2034920-002
+:PROPERTIES:
+:TEXT: 豈図らんや
+:END:
+** Reading rd-2034920-001
+:PROPERTIES:
+:TEXT: あにはからんや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2034920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d3d52bbcbc4db6db0cb4e062f76783e64459c186fcf617e9cc858fa1c1c7f72
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- contrary to one's expectations
+- to one's surprise
+** Ukrainian glosses
+*** uk-s-2034920-001-001
+:PROPERTIES:
+:END:
+- text :: усупереч сподіванням; хто б міг подумати; як не дивно
+** Learner notes
+*** note-s-2034920-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, з класичної мови (букв. «хіба ж передбачиш?»); стоїть перед несподіваним поворотом подій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2034920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 楽勝だと思ったが、あに図らんや、大差で負けてしまった。
+- READING :: らくしょうだとおもったが、あにはからんや、たいさでまけてしまった。
+- UK :: Здавалося, перемога в кишені, та, хто б міг подумати, ми програли з великим розривом.
+- FOCUS :: あに図らんや
+
+* Sense s-2034920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 977ef60c8f3fe6034b44360e48bbc04f76cde2b7a79085174f702c6c355bd20f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2034920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wider alles Erwarten
+*** en-s-2034920-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unerwarteterweise
+** Ukrainian glosses
+
+* Sense s-2034920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 532cb0a4ed479b68d5a631258357fc2fe37686850045e7b446d0b5947fa34068
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2034920-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inesperadamente
+*** en-s-2034920-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inopinadamente
+*** en-s-2034920-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: contra todo pronóstico
+*** en-s-2034920-003-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: al contrario de lo que era de esperar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2034920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2034920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: あにはからんや

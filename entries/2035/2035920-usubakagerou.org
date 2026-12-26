@@ -1,0 +1,165 @@
+#+TITLE: 薄羽蜉蝣
+#+JMDICT_ID: 2035920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウスバカゲロウ
+#+ROMAJI: usubakagerou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2035920-001
+:PROPERTIES:
+:TEXT: 薄羽蜉蝣
+:END:
+*** Information
+- rK
+** Written form wf-2035920-002
+:PROPERTIES:
+:TEXT: 薄翅蜉蝣
+:END:
+*** Information
+- rK
+** Written form wf-2035920-003
+:PROPERTIES:
+:TEXT: 薄羽かげろう
+:END:
+*** Information
+- sK
+** Reading rd-2035920-001
+:PROPERTIES:
+:TEXT: ウスバカゲロウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2035920-002
+:PROPERTIES:
+:TEXT: うすばかげろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2035920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b7f844efc9610ccbd6be34e0aa1abc9ec45453b3046d7ddf21aaad36def8e156
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 蟻地獄・1
+** English glosses
+- antlion (esp. species Hagenomyia micans)
+** Ukrainian glosses
+*** uk-s-2035920-001-001
+:PROPERTIES:
+:END:
+- text :: мурашиний лев (доросла комаха)
+** Learner notes
+*** note-s-2035920-001-001
+:PROPERTIES:
+:END:
+- UK :: Личинку, що риє в піску пастки-лійки, звуть アリジゴク. Схожа на бабку, але не родичка одноденок 蜉蝣. Зазвичай пишеться катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2035920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏の夜、街灯の近くでウスバカゲロウが飛んでいた。
+- READING :: なつのよる、がいとうのちかくでうすばかげろうがとんでいた。
+- UK :: Літнього вечора біля ліхтаря літав мурашиний лев.
+- FOCUS :: ウスバカゲロウ
+
+* Sense s-2035920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bb3619ff11ea0c20db775f25f167ce44e35f60826587d3f4fe606912ce3c95f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ameisenlöwe
+*** en-s-2035920-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Myrmeleontidae
+** Ukrainian glosses
+
+* Sense s-2035920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e6ea8ffc7f191eec837c63029645fa2f63070377b7a8ecff99a86d1095edafb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035920-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (энт.) муравьиный лев, Hagenomyia micans (Maclachlan.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2035920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2035920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ウスバカゲロウ
+** Accent accent-rd-2035920-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2035920-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: うすばかげろう

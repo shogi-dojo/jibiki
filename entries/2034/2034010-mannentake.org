@@ -1,0 +1,160 @@
+#+TITLE: 万年茸
+#+JMDICT_ID: 2034010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まんねんたけ
+#+ROMAJI: mannentake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2034010-001
+:PROPERTIES:
+:TEXT: 万年茸
+:END:
+** Reading rd-2034010-001
+:PROPERTIES:
+:TEXT: まんねんたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2034010-002
+:PROPERTIES:
+:TEXT: マンネンタケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2034010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 96b52fde3eb3370f3acb2dbe5895151a451a5f0b929adaf13357e1c994c40cee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 霊芝
+** English glosses
+- bracket fungus (Ganoderma lucidum)
+- reishi mushroom
+** Ukrainian glosses
+*** uk-s-2034010-001-001
+:PROPERTIES:
+:END:
+- text :: трутовик лакований; рейші; лінчжи
+** Learner notes
+*** note-s-2034010-001-001
+:PROPERTIES:
+:END:
+- UK :: Здавна цінується в китайській медицині як «гриб довголіття»; зазвичай пишуть マンネンタケ або 霊芝 (れいし).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2034010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の古い切り株にマンネンタケが生えていた。
+- READING :: にわのふるいきりかぶにまんねんたけがはえていた。
+- UK :: На старому пні в саду виріс лакований трутовик.
+- FOCUS :: マンネンタケ
+
+* Sense s-2034010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc1c15e0c6055d767e02bad73e5a280c2937cb3c3ea4c5d68c97c2d5c23280d6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2034010-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} reishi-paddenstoel
+*** en-s-2034010-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ganoderma lucidum
+** Ukrainian glosses
+
+* Sense s-2034010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: da12f0944b1e7d91518a4bcbc649d156d7c604ce7be761fb6af95a9d0782fb52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2034010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mannen・take (ein Ständerpilz)
+*** en-s-2034010-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ganoderma lucidum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2034010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2034010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: まんねんたけ
+** Accent accent-rd-2034010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2034010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: マンネンタケ

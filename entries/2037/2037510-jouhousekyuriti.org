@@ -1,0 +1,100 @@
+#+TITLE: 情報セキュリティ
+#+JMDICT_ID: 2037510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうほうセキュリティ
+#+ROMAJI: jouhousekyuriti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2037510-001
+:PROPERTIES:
+:TEXT: 情報セキュリティ
+:END:
+** Written form wf-2037510-002
+:PROPERTIES:
+:TEXT: 情報セキュリティー
+:END:
+*** Information
+- sK
+** Reading rd-2037510-001
+:PROPERTIES:
+:TEXT: じょうほうセキュリティ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2037510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7de8ab6b23b656e6fadde0759f0b43f148a050bee03961844f0788db6f2f381
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- information security
+** Ukrainian glosses
+*** uk-s-2037510-001-001
+:PROPERTIES:
+:END:
+- text :: інформаційна безпека
+** Learner notes
+*** note-s-2037510-001-001
+:PROPERTIES:
+:END:
+- UK :: Охоплює захист даних від витоку, зламу й утрати; типове слово корпоративних правил. Пишуть також 情報セキュリティー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2037510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社で情報セキュリティの研修を受けた。
+- READING :: かいしゃでじょうほうせきゅりてぃのけんしゅうをうけた。
+- UK :: На роботі я пройшов навчання з інформаційної безпеки.
+- FOCUS :: 情報セキュリティ
+
+* Sense s-2037510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c1e3d6ad84f5853c5838922dd63b4e63154917d3c34f681b4d4ca790806634cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2037510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Informationssicherheit
+*** en-s-2037510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Datensicherheit
+*** en-s-2037510-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachrichtensicherheit
+** Ukrainian glosses

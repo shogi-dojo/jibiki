@@ -1,0 +1,101 @@
+#+TITLE: 人ごと
+#+JMDICT_ID: 2039320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとごと
+#+ROMAJI: hitogoto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2039320-001
+:PROPERTIES:
+:TEXT: 人ごと
+:END:
+** Written form wf-2039320-002
+:PROPERTIES:
+:TEXT: 人毎
+:END:
+** Reading rd-2039320-001
+:PROPERTIES:
+:TEXT: ひとごと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2039320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ff1c231c990f854394f160a77bbd702df6d9e9b33eb9ee709e09452571080d45
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+** English glosses
+- with each person
+- with everyone
+** Ukrainian glosses
+*** uk-s-2039320-001-001
+:PROPERTIES:
+:END:
+- text :: у кожної людини; з кожним
+** Learner notes
+*** note-s-2039320-001-001
+:PROPERTIES:
+:END:
+- UK :: Не плутати з омонімом 人事 / 他人事 (ひとごと) — «чужа справа»; тут ごと означає «кожен окремо».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2039320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 考え方は人ごとに違う。
+- READING :: かんがえかたはひとごとにちがう。
+- UK :: Кожна людина мислить по-своєму.
+- FOCUS :: 人ごと
+
+* Pronunciation
+** Accent accent-rd-2039320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2039320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひとごと
+** Accent accent-rd-2039320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2039320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ひとごと

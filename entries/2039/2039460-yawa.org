@@ -1,0 +1,209 @@
+#+TITLE: 柔
+#+JMDICT_ID: 2039460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やわ
+#+ROMAJI: yawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2039460-001
+:PROPERTIES:
+:TEXT: 柔
+:END:
+** Written form wf-2039460-002
+:PROPERTIES:
+:TEXT: 和
+:END:
+*** Information
+- rK
+** Reading rd-2039460-001
+:PROPERTIES:
+:TEXT: やわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2039460-002
+:PROPERTIES:
+:TEXT: ヤワ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2039460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d3d750e10368869d3c01eb72d9172e0fbf9eef656e5c8926c579fb5ef4be0f20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+*** Miscellaneous and register
+- uk
+** English glosses
+- soft
+- weak
+- fragile
+- poorly built
+- insubstantial
+** Ukrainian glosses
+*** uk-s-2039460-001-001
+:PROPERTIES:
+:END:
+- text :: кволий; хиткий; ненадійний; м'який
+** Learner notes
+*** note-s-2039460-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, зазвичай каною й з відтінком зневаги: やわな体 — кволе тіло, やわな作り — хлипка конструкція.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2039460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: そんなやわな体じゃ、山登りは無理だよ。
+- READING :: そんなやわなからだじゃ、やまのぼりはむりだよ。
+- UK :: Із таким кволим тілом у гори тобі не піднятися.
+- FOCUS :: やわな
+
+* Sense s-2039460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 478fcfa729eeaf9d2a807f9fe3143fa76a265f2b036660db4eb868243b67b170
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2039460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zerbrechlich
+** Ukrainian glosses
+
+* Sense s-2039460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6eac63e97645bdfad82871182b7588034d6aec732bd908bd44562f2aca83965f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2039460-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weich
+*** en-s-2039460-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sanft
+** Ukrainian glosses
+
+* Sense s-2039460-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: c926d6e84a69736d1ab4ddf546b3cfe3d2367697f989c949502c4c5cd2098f59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2039460-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: egyes osztályzat
+*** en-s-2039460-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gyarló
+*** en-s-2039460-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: híg
+*** en-s-2039460-004-004
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lényeg nélküli
+*** en-s-2039460-004-005
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: testetlen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2039460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2039460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: やわ
+** Accent accent-rd-2039460-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2039460-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ヤワ

@@ -1,0 +1,115 @@
+#+TITLE: 浮きドック
+#+JMDICT_ID: 2035830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うきドック
+#+ROMAJI: ukidokku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2035830-001
+:PROPERTIES:
+:TEXT: 浮きドック
+:END:
+** Reading rd-2035830-001
+:PROPERTIES:
+:TEXT: うきドック
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2035830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c466778ebe466cbda995be37c13fa00da6e7aed71af7c51079251cd5d01a3de0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- floating dock
+** Ukrainian glosses
+*** uk-s-2035830-001-001
+:PROPERTIES:
+:END:
+- text :: плавучий док
+** Learner notes
+*** note-s-2035830-001-001
+:PROPERTIES:
+:END:
+- UK :: Занурюється, щоб прийняти судно, а потім спливає й піднімає його з води; на відміну від сухого доку 乾ドック.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2035830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船は修理のため浮きドックに入った。
+- READING :: ふねはしゅうりのためうきどっくにはいった。
+- UK :: Судно стало в плавучий док на ремонт.
+- FOCUS :: 浮きドック
+
+* Sense s-2035830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3046bc3f6ed1831ecb089ebb72c408212ae29781f01a5f5699f6651f63e70607
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035830-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: drijvend dok
+** Ukrainian glosses
+
+* Sense s-2035830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1198955208ebbb05a97baa22118c3482501723056df693a8f8d4444f496e8b18
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwimmdock
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2035830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2035830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: うきドック

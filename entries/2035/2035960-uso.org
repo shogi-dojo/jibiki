@@ -1,0 +1,184 @@
+#+TITLE: 鷽
+#+JMDICT_ID: 2035960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウソ
+#+ROMAJI: uso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2035960-001
+:PROPERTIES:
+:TEXT: 鷽
+:END:
+** Reading rd-2035960-001
+:PROPERTIES:
+:TEXT: ウソ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2035960-002
+:PROPERTIES:
+:TEXT: うそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2035960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 92ffd4c40544410884a03e3b142368caf1d67d60bb4d32901c50749c0e55650c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Eurasian bullfinch (Pyrrhula pyrrhula)
+- Japanese bullfinch
+** Ukrainian glosses
+*** uk-s-2035960-001-001
+:PROPERTIES:
+:END:
+- text :: снігур
+** Learner notes
+*** note-s-2035960-001-001
+:PROPERTIES:
+:END:
+- UK :: Омонім 嘘 (брехня); на храмовому святі うそ替え міняють дерев'яних снігурів, щоб «обміняти» торішні негаразди на удачу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2035960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の庭にウソが来て、桜のつぼみをついばんでいた。
+- READING :: ふゆのにわにうそがきて、さくらのつぼみをついばんでいた。
+- UK :: Узимку в сад прилетів снігур і клював бруньки сакури.
+- FOCUS :: ウソ
+
+* Sense s-2035960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a2e94923f54dee71b7f909d93aef441c96e8231d4305ae5f97791f3e2bfd224d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035960-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} goudvink
+*** en-s-2035960-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pyrrhula pyrrhula
+** Ukrainian glosses
+
+* Sense s-2035960-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 029d71b70e0f11ec0a9396198a184147f2a47f0de3f969347e60ba7d579e113e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035960-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gimpel
+*** en-s-2035960-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dompfaff
+*** en-s-2035960-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pyrrhula pyrrhula
+** Ukrainian glosses
+
+* Sense s-2035960-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: de75f9964866016534a0371d2c4204d555c5e5cbd6aa9e7878e802e539f2b0f0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2035960-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: уссурийский снегирь, Pyrrhula pyrrhula griseventris (Lafresnaye.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2035960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2035960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: ウソ
+** Accent accent-rd-2035960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2035960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: うそ

@@ -1,0 +1,142 @@
+#+TITLE: 猿梨
+#+JMDICT_ID: 2034050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さるなし
+#+ROMAJI: sarunashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2034050-001
+:PROPERTIES:
+:TEXT: 猿梨
+:END:
+** Reading rd-2034050-001
+:PROPERTIES:
+:TEXT: さるなし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2034050-002
+:PROPERTIES:
+:TEXT: サルナシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2034050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f33091ea0dd629e0aa353068dc8627a81ccfd1ba44d2bc6c03578888211a297
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- hardy kiwi (Actinidia arguta)
+- kiwi berry
+- tara vine
+- bower vine
+** Ukrainian glosses
+*** uk-s-2034050-001-001
+:PROPERTIES:
+:END:
+- text :: актинідія гостра (аргута); міні-ківі
+** Learner notes
+*** note-s-2034050-001-001
+:PROPERTIES:
+:END:
+- UK :: Дикий родич ківі з дрібними гладенькими ягодами; їдять сирими, варять варення чи настоюють наливку. Записують зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2034050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山でサルナシの実を摘んで食べた。
+- READING :: やまでさるなしのみをつんでたべた。
+- UK :: У горах ми назбирали ягід актинідії й поласували ними.
+- FOCUS :: サルナシ
+
+* Pronunciation
+** Accent accent-rd-2034050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2034050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: さるなし
+** Accent accent-rd-2034050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2034050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: さるなし
+** Accent accent-rd-2034050-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2034050-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: サルナシ
+** Accent accent-rd-2034050-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2034050-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: サルナシ

@@ -1,0 +1,129 @@
+#+TITLE: 英トン
+#+JMDICT_ID: 2036440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えいトン
+#+ROMAJI: eiton
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2036440-001
+:PROPERTIES:
+:TEXT: 英トン
+:END:
+** Written form wf-2036440-002
+:PROPERTIES:
+:TEXT: 英屯
+:END:
+*** Information
+- ateji
+- rK
+** Written form wf-2036440-003
+:PROPERTIES:
+:TEXT: 英噸
+:END:
+*** Information
+- ateji
+- rK
+** Reading rd-2036440-001
+:PROPERTIES:
+:TEXT: えいトン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2036440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: df5041894697e8001190a8960e65e4378942159b44f065d668f325004100eb68
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- long ton
+- British ton
+** Ukrainian glosses
+*** uk-s-2036440-001-001
+:PROPERTIES:
+:END:
+- text :: довга тонна; англійська тонна
+** Learner notes
+*** note-s-2036440-001-001
+:PROPERTIES:
+:END:
+- UK :: Дорівнює 2240 фунтам, тобто близько 1016 кг; на відміну від метричної トン і короткої американської 米トン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2036440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 英トンはメートル法のトンより少し重い。
+- READING :: えいとんはめーとるほうのとんよりすこしおもい。
+- UK :: Англійська тонна трохи важча за метричну.
+- FOCUS :: 英トン
+
+* Sense s-2036440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6e23fb1303c4c513d2b2211f8037afb4880dc7a5e3c4ba17d4ce880fc7ecbaf5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2036440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: englische Tonne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2036440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2036440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えいトン
+** Accent accent-rd-2036440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2036440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: えいトン
