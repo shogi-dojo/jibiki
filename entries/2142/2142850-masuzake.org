@@ -1,0 +1,124 @@
+#+TITLE: 升酒
+#+JMDICT_ID: 2142850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ますざけ
+#+ROMAJI: masuzake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2142850-001
+:PROPERTIES:
+:TEXT: 升酒
+:END:
+** Written form wf-2142850-002
+:PROPERTIES:
+:TEXT: 枡酒
+:END:
+** Written form wf-2142850-003
+:PROPERTIES:
+:TEXT: 桝酒
+:END:
+** Reading rd-2142850-001
+:PROPERTIES:
+:TEXT: ますざけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2142850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0696c3edf91461246f88ca5a4f9760c9adaa2fa90526b9587804da3a2702fc72
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- alcohol (esp. sake) served in a small wooden box
+- alcohol (esp. sake) sold in a small wooden box
+** Ukrainian glosses
+*** uk-s-2142850-001-001
+:PROPERTIES:
+:END:
+- text :: саке в дерев'яній мірці масу; саке, що продається в дерев'яному коробі
+** Learner notes
+*** note-s-2142850-001-001
+:PROPERTIES:
+:END:
+- UK :: Масу — квадратна кедрова мірка; її часто ставлять на блюдце й наливають саке через край на знак щедрості.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2142850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 居酒屋で升酒を注文した。
+- READING :: いざかやでますざけをちゅうもんした。
+- UK :: В ізакаї ми замовили саке в дерев'яному масу.
+- FOCUS :: 升酒
+
+* Sense s-2142850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fee44d99ecaea6f6e04c9721b7db6a805e411ebc0ae7614b81181fe7c372470
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2142850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in viereckigen Kästchen servierter Sake
+** Ukrainian glosses
+
+* Sense s-2142850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e20c88966e05528bb61bc43f98e1e92c2c7299dd6609a147795c741db4173782
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2142850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in viereckigen Kästchen verkaufter Sake
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2142850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2142850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ますざけ

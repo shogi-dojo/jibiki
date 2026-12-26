@@ -1,0 +1,119 @@
+#+TITLE: 引き据える
+#+JMDICT_ID: 2148660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひきすえる
+#+ROMAJI: hikisueru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2148660-001
+:PROPERTIES:
+:TEXT: 引き据える
+:END:
+** Written form wf-2148660-002
+:PROPERTIES:
+:TEXT: 引据える
+:END:
+** Reading rd-2148660-001
+:PROPERTIES:
+:TEXT: ひきすえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2148660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 293fb6017032abfb906e17422dbca7ab0528c5ab1f039dbc9af10e61f46c60a9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+** English glosses
+- to (physically) force someone to sit down
+** Ukrainian glosses
+*** uk-s-2148660-001-001
+:PROPERTIES:
+:END:
+- text :: силоміць посадити; змусити сісти
+** Learner notes
+*** note-s-2148660-001-001
+:PROPERTIES:
+:END:
+- UK :: Про грубе фізичне примушування, напр. затриманого чи полоненого; слово переважно книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2148660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 男は警官に腕をつかまれ、椅子に引き据えられた。
+- READING :: おとこはけいかんにうでをつかまれ、いすにひきすえられた。
+- UK :: Поліцейський схопив чоловіка за руку й силоміць посадив на стілець.
+- FOCUS :: 引き据えられた
+
+* Sense s-2148660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 824174a4a69fe8f766256e0dc3bf52f08806f42ecb2e918e278d5223bd4c622c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jmdn. festnehmen und hinsetzen lassen
+** Ukrainian glosses
+
+* Sense s-2148660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d270ad9ab1a97315447ac4df2fbde7995a166ba1eb4fceb548cbd471c442a5d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148660-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: forzar a alguien (físicamente) a sentarse
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2148660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2148660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ひきすえる

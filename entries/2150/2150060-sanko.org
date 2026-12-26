@@ -1,0 +1,106 @@
+#+TITLE: 三鼓
+#+JMDICT_ID: 2150060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんこ
+#+ROMAJI: sanko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2150060-001
+:PROPERTIES:
+:TEXT: 三鼓
+:END:
+** Reading rd-2150060-001
+:PROPERTIES:
+:TEXT: さんこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2150060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 30360c04fe93bee9c004d3c44de782c83ce8b649a97b284766afe708f41232d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+** English glosses
+- the three types of gagaku drums
+** Ukrainian glosses
+*** uk-s-2150060-001-001
+:PROPERTIES:
+:END:
+- text :: три види барабанів ґаґаку
+** Learner notes
+*** note-s-2150060-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісний термін придворної музики; йдеться про ударні, що задають ритм ансамблю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2150060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雅楽の演奏では三鼓が拍子をとる。
+- READING :: ががくのえんそうではさんこがひょうしをとる。
+- UK :: У виконанні ґаґаку ритм задають три види барабанів.
+- FOCUS :: 三鼓
+
+* Sense s-2150060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ef782fe1da9ad1b4daecfca973ae78721e87000cb6b2e539e1d1adb5a3f460b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- third division of the night (approx. 11pm to 1am)
+** Ukrainian glosses
+*** uk-s-2150060-002-001
+:PROPERTIES:
+:END:
+- text :: третя нічна стража (бл. 23:00–1:00)
+** Learner notes
+*** note-s-2150060-002-001
+:PROPERTIES:
+:END:
+- UK :: Ніч ділили на п'ять страж, які оголошували барабанним боєм; синонім — 三更.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2150060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2150060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: さんこ

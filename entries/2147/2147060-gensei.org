@@ -1,0 +1,80 @@
+#+TITLE: 元姓
+#+JMDICT_ID: 2147060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんせい
+#+ROMAJI: gensei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2147060-001
+:PROPERTIES:
+:TEXT: 元姓
+:END:
+** Reading rd-2147060-001
+:PROPERTIES:
+:TEXT: げんせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2147060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d1b9f1487b91aa719168533bdcddedf72899c60d963cdf5eed9a2eee3a27ce23
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- former surname
+- original surname
+** Ukrainian glosses
+*** uk-s-2147060-001-001
+:PROPERTIES:
+:END:
+- text :: колишнє прізвище; дівоче прізвище
+** Learner notes
+*** note-s-2147060-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційніше й рідше за 旧姓; трапляється в документах і анкетах, коли прізвище змінилося через шлюб чи всиновлення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2147060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 申請書には元姓も記入してください。
+- READING :: しんせいしょにはげんせいもきにゅうしてください。
+- UK :: У заяві вкажіть також ваше колишнє прізвище.
+- FOCUS :: 元姓
+
+* Pronunciation
+** Accent accent-rd-2147060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2147060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: げんせい

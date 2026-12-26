@@ -1,0 +1,105 @@
+#+TITLE: 津波警報
+#+JMDICT_ID: 2144110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つなみけいほう
+#+ROMAJI: tsunamikeihou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2144110-001
+:PROPERTIES:
+:TEXT: 津波警報
+:END:
+** Reading rd-2144110-001
+:PROPERTIES:
+:TEXT: つなみけいほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2144110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3cb0ef74ac2e15fbde72203665dbe7d79c799484d732ac28bbc079ae8083efd0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tsunami warning
+** Ukrainian glosses
+*** uk-s-2144110-001-001
+:PROPERTIES:
+:END:
+- text :: попередження про цунамі
+** Learner notes
+*** note-s-2144110-001-001
+:PROPERTIES:
+:END:
+- UK :: Оголошує Японське метеорологічне агентство; слабший рівень — 津波注意報, найвищий — 大津波警報.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2144110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 津波警報が出たら、すぐに高台へ逃げてください。
+- READING :: つなみけいほうがでたら、すぐにたかだいへにげてください。
+- UK :: Якщо оголосили попередження про цунамі, негайно тікайте на підвищення.
+- FOCUS :: 津波警報
+
+* Sense s-2144110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8d00ba60b3f9c51b4362a5649a40858f70f5cf045d37a81800cb2faf148dff3c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2144110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tsunami-Warnung
+*** en-s-2144110-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tsunami-Alarm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2144110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2144110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: つなみけいほう

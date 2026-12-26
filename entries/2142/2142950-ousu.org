@@ -1,0 +1,105 @@
+#+TITLE: お薄
+#+JMDICT_ID: 2142950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おうす
+#+ROMAJI: ousu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2142950-001
+:PROPERTIES:
+:TEXT: お薄
+:END:
+** Written form wf-2142950-002
+:PROPERTIES:
+:TEXT: 御薄
+:END:
+*** Information
+- sK
+** Reading rd-2142950-001
+:PROPERTIES:
+:TEXT: おうす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2142950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c0b23d56cc67380af06f49a775ab4117f68b979f09efc8c96bc0529fbf8a76e4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 抹茶
+** English glosses
+- weak matcha
+** Ukrainian glosses
+*** uk-s-2142950-001-001
+:PROPERTIES:
+:END:
+- text :: рідкий матча; легкий збитий чай
+** Learner notes
+*** note-s-2142950-001-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливе скорочення від 薄茶; протиставляється густому 濃茶. Його збивають віничком до легкої піни.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2142950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お菓子と一緒にお薄をどうぞ。
+- READING :: おかしといっしょにおうすをどうぞ。
+- UK :: Прошу, ось рідкий матча до солодощів.
+- FOCUS :: お薄
+
+* Sense s-2142950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 37384ca8ce4866c7d1cfe6a43b262c1673c2b2e0f96522ee286707e814e26801
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2142950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schwacher Tee-Aufguss
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2142950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2142950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: おうす

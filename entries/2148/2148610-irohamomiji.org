@@ -1,0 +1,157 @@
+#+TITLE: 以呂波紅葉
+#+JMDICT_ID: 2148610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いろはもみじ
+#+ROMAJI: irohamomiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2148610-001
+:PROPERTIES:
+:TEXT: 以呂波紅葉
+:END:
+** Reading rd-2148610-001
+:PROPERTIES:
+:TEXT: いろはもみじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2148610-002
+:PROPERTIES:
+:TEXT: イロハモミジ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2148610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 683691fe267ffc829bb8ad1957a5f946e951dcc6ee729ad657c7c412babc5c1d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese maple (Acer palmatum)
+** Ukrainian glosses
+*** uk-s-2148610-001-001
+:PROPERTIES:
+:END:
+- text :: клен долонеподібний (Acer palmatum); японський клен
+** Learner notes
+*** note-s-2148610-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва イロハモミジ поширеніша за イロハカエデ; головна окраса осіннього милування листям, у садівництві має сотні сортів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2148610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋になると、寺の境内のイロハモミジが真っ赤になる。
+- READING :: あきになると、てらのけいだいのいろはもみじがまっかになる。
+- UK :: Восени клени на території храму стають яскраво-червоними.
+- FOCUS :: イロハモミジ
+
+* Sense s-2148610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 43557a3f9019c52d3433e4714bd035923a47d8951e84a27619b7bbd9f5e8c804
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fächerahorn
+*** en-s-2148610-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Iroha-Ahorn
+*** en-s-2148610-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Acer palmatum Thunb.
+** Ukrainian glosses
+
+* Sense s-2148610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 24741493bc407a033a92a6db7ac7e6ae3e4321bd7b52f82080e364eeff3ed889
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2148610-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: arce japonés (Acer palmatum)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2148610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2148610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: いろはもみじ
+** Accent accent-rd-2148610-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2148610-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: イロハモミジ

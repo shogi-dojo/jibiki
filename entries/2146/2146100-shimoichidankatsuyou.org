@@ -1,0 +1,115 @@
+#+TITLE: 下一段活用
+#+JMDICT_ID: 2146100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しもいちだんかつよう
+#+ROMAJI: shimoichidankatsuyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2146100-001
+:PROPERTIES:
+:TEXT: 下一段活用
+:END:
+** Reading rd-2146100-001
+:PROPERTIES:
+:TEXT: しもいちだんかつよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2146100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e62519f100fa918aeeaf0682c014c3951494ccc86015f0f336f96129b172d610
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- conjugation (inflection, declension) of ichidan verbs ending in "eru"
+** Ukrainian glosses
+*** uk-s-2146100-001-001
+:PROPERTIES:
+:END:
+- text :: нижня одноступенева дієвідміна (дієслова на -еру)
+** Learner notes
+*** note-s-2146100-001-001
+:PROPERTIES:
+:END:
+- UK :: Основа закінчується голосним ряду え: 食べる, 寝る; разом із верхньою одноступеневою становить «ру-дієслова».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2146100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「食べる」は下一段活用の動詞だ。
+- READING :: 「たべる」はしもいちだんかつようのどうしだ。
+- UK :: «Таберу» — дієслово нижньої одноступеневої дієвідміни.
+- FOCUS :: 下一段活用
+
+* Sense s-2146100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 06b274a61d3b662d89192ede11fcedf1b44bd60f5caeac0c2fce795432805175
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2146100-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Jap.spraakk.} lagere eentrapsflexie
+** Ukrainian glosses
+
+* Sense s-2146100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ed630c6aa0194664845d7d9f3f0f272a761f81eaa8c08ac910b49e008f20462a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2146100-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vokalische Konjugation japanischer Verben auf -e
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2146100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2146100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: しもいちだんかつよう

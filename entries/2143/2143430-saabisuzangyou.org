@@ -1,0 +1,97 @@
+#+TITLE: サービス残業
+#+JMDICT_ID: 2143430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サービスざんぎょう
+#+ROMAJI: saabisuzangyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2143430-001
+:PROPERTIES:
+:TEXT: サービス残業
+:END:
+** Reading rd-2143430-001
+:PROPERTIES:
+:TEXT: サービスざんぎょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2143430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1e6e67a408d97d1b94c9f06578e52c6729925062f33385e75d857e1a1148f42a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- unpaid overtime
+** Ukrainian glosses
+*** uk-s-2143430-001-001
+:PROPERTIES:
+:END:
+- text :: неоплачувана понаднормова робота
+** Learner notes
+*** note-s-2143430-001-001
+:PROPERTIES:
+:END:
+- UK :: «Сервіс» тут означає «безплатно»; незаконна, але поширена практика, яку часто згадують у критиці японської трудової культури.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2143430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎日のようにサービス残業をさせられている。
+- READING :: まいにちのようにさーびすざんぎょうをさせられている。
+- UK :: Мене майже щодня змушують перепрацьовувати без оплати.
+- FOCUS :: サービス残業
+
+* Sense s-2143430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0705e406706fc0cc2575578b32100f6f7c4cd9714ae2d3d9e95d8f527c9610ac
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2143430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unbezahlte Überstunden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2143430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2143430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: サービスざんぎょう

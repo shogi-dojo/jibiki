@@ -1,0 +1,143 @@
+#+TITLE: 生剥
+#+JMDICT_ID: 2143570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なまはげ
+#+ROMAJI: namahage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2143570-001
+:PROPERTIES:
+:TEXT: 生剥
+:END:
+** Written form wf-2143570-002
+:PROPERTIES:
+:TEXT: 生剥げ
+:END:
+** Written form wf-2143570-003
+:PROPERTIES:
+:TEXT: 生剝
+:END:
+** Written form wf-2143570-004
+:PROPERTIES:
+:TEXT: 生剝げ
+:END:
+** Reading rd-2143570-001
+:PROPERTIES:
+:TEXT: なまはげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2143570-002
+:PROPERTIES:
+:TEXT: ナマハゲ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2143570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 328dcb4cdcbcb883e8044febe2060e6400df7101f7fb942abd7e0b872ce03f31
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- namahage
+*** en-s-2143570-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: folklore demon of the Oga Peninsula (people dress up as them on New Year's Eve to admonish children)
+** Ukrainian glosses
+*** uk-s-2143570-001-001
+:PROPERTIES:
+:END:
+- text :: намахаґе (демон з фольклору півострова Оґа)
+** Learner notes
+*** note-s-2143570-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться каною; ряджені в масках обходять оселі з вигуками про ледарів; обряд внесено до списку ЮНЕСКО.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2143570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大晦日になまはげが家々を回る。
+- READING :: おおみそかになまはげがいえいえをまわる。
+- UK :: Напередодні Нового року намахаґе обходять оселі.
+- FOCUS :: なまはげ
+
+* Sense s-2143570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cf186f996d30cb9ce9a8aa4994b1f192d9edecfa43fc6dd42fa854dfc1ee7e8f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2143570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Namahage (Tradition zu Neujahr, urspr. der Oga-Halbinsel, Präf. Akita, wo sich Erwachsene als Monster, die Namahage, verkleiden und auf der Suche nach unartigen Kindern durch die Häuser gehen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2143570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2143570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: なまはげ
+** Accent accent-rd-2143570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2143570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: ナマハゲ

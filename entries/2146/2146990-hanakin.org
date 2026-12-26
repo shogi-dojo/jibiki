@@ -1,0 +1,97 @@
+#+TITLE: 花金
+#+JMDICT_ID: 2146990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなきん
+#+ROMAJI: hanakin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-26
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2146990-001
+:PROPERTIES:
+:TEXT: 花金
+:END:
+** Written form wf-2146990-002
+:PROPERTIES:
+:TEXT: 華金
+:END:
+** Written form wf-2146990-003
+:PROPERTIES:
+:TEXT: ハナ金
+:END:
+*** Information
+- sK
+** Written form wf-2146990-004
+:PROPERTIES:
+:TEXT: 花キン
+:END:
+*** Information
+- sK
+** Reading rd-2146990-001
+:PROPERTIES:
+:TEXT: はなきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2146990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9a29492812d77dee9450be017ea118b51208fc16e7cf332cc962291fe59dba88
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- from 花の金曜日
+** English glosses
+- Friday (when one feels excited about the weekend)
+** Ukrainian glosses
+*** uk-s-2146990-001-001
+:PROPERTIES:
+:END:
+- text :: п'ятниця перед вихідними; «квітуча п'ятниця»
+** Learner notes
+*** note-s-2146990-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне слово 1980-х, нині звучить трохи старомодно; натякає на вечір із друзями чи в барі. Пор. англ. TGIF.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2146990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日は花金だから、みんなで飲みに行こう。
+- READING :: きょうははなきんだから、みんなでのみにいこう。
+- UK :: Сьогодні ж п'ятниця, тож ходімо всі разом випити!
+- FOCUS :: 花金
+
+* Pronunciation
+** Accent accent-rd-2146990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2146990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-26
+:END:
+- reading :: はなきん
