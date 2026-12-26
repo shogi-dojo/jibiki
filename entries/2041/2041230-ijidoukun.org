@@ -1,0 +1,135 @@
+#+TITLE: 異字同訓
+#+JMDICT_ID: 2041230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いじどうくん
+#+ROMAJI: ijidoukun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2041230-001
+:PROPERTIES:
+:TEXT: 異字同訓
+:END:
+** Reading rd-2041230-001
+:PROPERTIES:
+:TEXT: いじどうくん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2041230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f0bc7d2f4de67051c618136907d2af97679e28fa4ad73483a3972f69e0cee12
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- e.g. 暑い and 熱い, 油 and 脂
+*** Cross-references
+- 同訓異字
+** English glosses
+- (words with) different kanji but the same Japanese reading (and usu. a similar meaning)
+** Ukrainian glosses
+*** uk-s-2041230-001-001
+:PROPERTIES:
+:END:
+- text :: різні ієрогліфи з однаковим кунним читанням
+** Learner notes
+*** note-s-2041230-001-001
+:PROPERTIES:
+:END:
+- UK :: Напр., 会う і 合う.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2041230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「会う」と「合う」のような異字同訓は、使い分けが難しい。
+- READING :: 「あう」と「あう」のようないじどうくんは、つかいわけがむずかしい。
+- UK :: Слова з однаковим читанням і різними ієрогліфами, як 会う й 合う, важко розрізняти.
+- FOCUS :: 異字同訓
+
+* Sense s-2041230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4320a9da148f0edbdb878d6656edb94cd1d831ad2f73f44261cd882ae799cf2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2041230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anderes Kanji mit gleicher Kun-Lesung
+** Ukrainian glosses
+
+* Sense s-2041230-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9e63613ea4ef65ac2408198b9d02c2308573365c4d31456ec989d30c006f97c3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2041230-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: carácter homófono chino
+*** en-s-2041230-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: un carácter (chino) con la misma lectura (pronunciación) que el otro pero de escritura diferente
+*** en-s-2041230-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kanji diferente con la misma lectura japonesa (y usu. Un significado similar)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2041230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2041230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: いじどうくん

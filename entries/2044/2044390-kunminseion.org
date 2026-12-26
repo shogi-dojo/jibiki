@@ -1,0 +1,107 @@
+#+TITLE: 訓民正音
+#+JMDICT_ID: 2044390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くんみんせいおん
+#+ROMAJI: kunminseion
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2044390-001
+:PROPERTIES:
+:TEXT: 訓民正音
+:END:
+** Reading rd-2044390-001
+:PROPERTIES:
+:TEXT: くんみんせいおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2044390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c41680856adb0888a4271c9a9a57f1d47671833efb2eb18e2ab1c203a599e0e0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Hunmin-jongum
+- the Hankul (Hangul) alphabet (of Korea)
+- the Onmun (Enmun)
+** Ukrainian glosses
+*** uk-s-2044390-001-001
+:PROPERTIES:
+:END:
+- text :: Хунмін чоным; корейська абетка хангиль
+** Learner notes
+*** note-s-2044390-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне: указ 1446 р.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2044390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 訓民正音は十五世紀に朝鮮で作られた文字だ。
+- READING :: くんみんせいおんはじゅうごせいきにちょうせんでつくられたもじだ。
+- UK :: Хунмін чоным — письмо, створене в Кореї в п'ятнадцятому столітті.
+- FOCUS :: 訓民正音
+
+* Sense s-2044390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a0f046643f397145f0910f73ca7472eb30130dbc9873f0bb035b5edee8cc28cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2044390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hangul
+*** en-s-2044390-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: koreanisches Alphabet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2044390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2044390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: くんみんせいおん

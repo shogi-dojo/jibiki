@@ -1,0 +1,107 @@
+#+TITLE: 甲骨文字
+#+JMDICT_ID: 2044890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうこつもじ
+#+ROMAJI: koukotsumoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2044890-001
+:PROPERTIES:
+:TEXT: 甲骨文字
+:END:
+** Reading rd-2044890-001
+:PROPERTIES:
+:TEXT: こうこつもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2044890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 61bc3ec4fa23ca66fbbd5d254b1835f6a851ce94ae1b5be9edf2a5ddd7148022
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 亀甲獣骨文字
+** English glosses
+- oracle bone script
+** Ukrainian glosses
+*** uk-s-2044890-001-001
+:PROPERTIES:
+:END:
+- text :: письмо на гадальних кістках
+** Learner notes
+*** note-s-2044890-001-001
+:PROPERTIES:
+:END:
+- UK :: Найдавніше китайське письмо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2044890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 甲骨文字は漢字のいちばん古い形の一つだ。
+- READING :: こうこつもじはかんじのいちばんふるいかたちのひとつだ。
+- UK :: Письмо на гадальних кістках — одна з найдавніших форм ієрогліфів.
+- FOCUS :: 甲骨文字
+
+* Sense s-2044890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cfb048fef32d7e3a65ff5eaf5460d41f24c55105124e7057b852bc3eef542f9e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2044890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Knochenschrift
+*** en-s-2044890-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schrift auf Schildkrötenpanzern und Knochen (älteste Form der Kanji)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2044890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2044890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: こうこつもじ

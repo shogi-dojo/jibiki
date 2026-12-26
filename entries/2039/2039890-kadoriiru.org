@@ -1,0 +1,135 @@
+#+TITLE: カドリール
+#+JMDICT_ID: 2039890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カドリール
+#+ROMAJI: kadoriiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2039890-001
+:PROPERTIES:
+:TEXT: カドリール
+:NO_KANJI: false
+:END:
+** Reading rd-2039890-002
+:PROPERTIES:
+:TEXT: カドリーユ
+:NO_KANJI: false
+:END:
+** Reading rd-2039890-003
+:PROPERTIES:
+:TEXT: カドリユ
+:NO_KANJI: false
+:END:
+
+* Sense s-2039890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7186e12c0f832b49b3e36b73056f949e42d1b64e8b9bb370ef5d6b1247ace545
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- quadrille
+** Ukrainian glosses
+*** uk-s-2039890-001-001
+:PROPERTIES:
+:END:
+- text :: кадриль
+** Learner notes
+*** note-s-2039890-001-001
+:PROPERTIES:
+:END:
+- UK :: Танець.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2039890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 舞踏会では最初にカドリールが踊られた。
+- READING :: ぶとうかいではさいしょにかどりーるがおどられた。
+- UK :: На балу спершу танцювали кадриль.
+- FOCUS :: カドリール
+
+* Sense s-2039890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 874305c9a8fdda7cf519b8de2fba594a618990ef83e4d585faef5e259994bf4a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2039890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Quadrille
+** Ukrainian glosses
+
+* Sense s-2039890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6197552512db37535bec37cd89072d2835957a2543d374488325dc4ad92a8db1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2039890-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: francianégyes
+*** en-s-2039890-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: négyes kártyajáték
+*** en-s-2039890-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: négyes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2039890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2039890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: カドリール

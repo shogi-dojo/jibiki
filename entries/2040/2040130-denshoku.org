@@ -1,0 +1,111 @@
+#+TITLE: 電食
+#+JMDICT_ID: 2040130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんしょく
+#+ROMAJI: denshoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2040130-001
+:PROPERTIES:
+:TEXT: 電食
+:END:
+** Written form wf-2040130-002
+:PROPERTIES:
+:TEXT: 電喰
+:END:
+*** Information
+- iK
+** Reading rd-2040130-001
+:PROPERTIES:
+:TEXT: でんしょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2040130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d6646d2c1d17203c5ae4f03c73f316e889d730a66b7aa7e84fe1e936f8fcc2cd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- electrolytic corrosion
+** Ukrainian glosses
+*** uk-s-2040130-001-001
+:PROPERTIES:
+:END:
+- text :: електрокорозія; електролітична корозія
+** Learner notes
+*** note-s-2040130-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2040130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 地下の水道管が電食で傷んでいた。
+- READING :: ちかのすいどうかんがでんしょくでいたんでいた。
+- UK :: Підземні водопровідні труби пошкодила електрокорозія.
+- FOCUS :: 電食
+
+* Sense s-2040130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f13244a5930fa67558531871f8e707d2eeb2262d8b9c15693dec730060262b66
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2040130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrolytische Korrosion
+*** en-s-2040130-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: elektrochemische Korrosion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2040130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2040130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: でんしょく

@@ -1,0 +1,98 @@
+#+TITLE: 細工師
+#+JMDICT_ID: 2040100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいくし
+#+ROMAJI: saikushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2040100-001
+:PROPERTIES:
+:TEXT: 細工師
+:END:
+** Reading rd-2040100-001
+:PROPERTIES:
+:TEXT: さいくし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2040100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0a67219a043e9180907d321e84d958faee9422c823d4aa862a45e15e536fe0f0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- craftsman
+- artisan
+** Ukrainian glosses
+*** uk-s-2040100-001-001
+:PROPERTIES:
+:END:
+- text :: ремісник; майстер дрібних виробів
+** Learner notes
+*** note-s-2040100-001-001
+:PROPERTIES:
+:END:
+- UK :: Різьблення, інкрустація тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2040100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この町には昔から腕のいい細工師が多い。
+- READING :: このまちにはむかしからうでのいいさいくしがおおい。
+- UK :: У цьому місті здавна багато вправних майстрів.
+- FOCUS :: 細工師
+
+* Sense s-2040100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f8067ead5c3230378ccbb9acc3e5e19c8d914d182d6203a6dfad879bc55ded03
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2040100-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kézműves
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2040100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2040100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: さいくし

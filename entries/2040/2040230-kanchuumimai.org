@@ -1,0 +1,110 @@
+#+TITLE: 寒中見舞
+#+JMDICT_ID: 2040230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんちゅうみまい
+#+ROMAJI: kanchuumimai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2040230-001
+:PROPERTIES:
+:TEXT: 寒中見舞
+:END:
+** Written form wf-2040230-002
+:PROPERTIES:
+:TEXT: 寒中見舞い
+:END:
+** Reading rd-2040230-001
+:PROPERTIES:
+:TEXT: かんちゅうみまい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2040230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1a7370a56fbf07407127a5530fb38d46dd354acf8a06902721f42f502026302
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- winter greeting card
+- inquiring after someone's health in the cold season
+** Ukrainian glosses
+*** uk-s-2040230-001-001
+:PROPERTIES:
+:END:
+- text :: зимове вітання; листівка про здоров'я в холодну пору
+** Learner notes
+*** note-s-2040230-001-001
+:PROPERTIES:
+:END:
+- UK :: Надсилають у січні–лютому.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2040230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 喪中の友人には年賀状の代わりに寒中見舞を送った。
+- READING :: もちゅうのゆうじんにはねんがじょうのかわりにかんちゅうみまいをおくった。
+- UK :: Другові, що був у жалобі, я надіслав зимову листівку замість новорічної.
+- FOCUS :: 寒中見舞
+
+* Sense s-2040230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 78c4a2cd1dbca406df1e3ab3dc3ace797b756a945ac68f83d6a1a98baa163ae5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2040230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wintergrüße
+*** en-s-2040230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erkundigung nach jmds. Befinden während der kältesten Tage
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2040230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2040230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: かんちゅうみまい

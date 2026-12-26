@@ -1,0 +1,84 @@
+#+TITLE: 無双仕立
+#+JMDICT_ID: 2040810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むそうじたて
+#+ROMAJI: musoujitate
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-25
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2040810-001
+:PROPERTIES:
+:TEXT: 無双仕立
+:END:
+** Written form wf-2040810-002
+:PROPERTIES:
+:TEXT: 無双仕立て
+:END:
+** Reading rd-2040810-001
+:PROPERTIES:
+:TEXT: むそうじたて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2040810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 27bfb255710b41452d9c40266a138afaaedd61872cc956e45a3cf014d1860fac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- making a piece of clothing with the same cloth inside and out
+- making a kimono with lining of the same fabric
+** Ukrainian glosses
+*** uk-s-2040810-001-001
+:PROPERTIES:
+:END:
+- text :: одяг з однаковою тканиною зовні й зсередини
+** Learner notes
+*** note-s-2040810-001-001
+:PROPERTIES:
+:END:
+- UK :: Кімоно з підкладкою з тієї самої тканини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2040810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この着物は無双仕立で、裏地も表と同じ生地だ。
+- READING :: このきものはむそうじたてで、うらじもおもてとおなじきじだ。
+- UK :: Це кімоно пошите так, що підкладка з тієї самої тканини, що й верх.
+- FOCUS :: 無双仕立
+
+* Pronunciation
+** Accent accent-rd-2040810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2040810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-25
+:END:
+- reading :: むそうじたて
