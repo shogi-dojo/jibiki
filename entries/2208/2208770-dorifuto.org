@@ -1,0 +1,119 @@
+#+TITLE: ドリフト
+#+JMDICT_ID: 2208770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ドリフト
+#+ROMAJI: dorifuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2208770-001
+:PROPERTIES:
+:TEXT: ドリフト
+:NO_KANJI: false
+:END:
+
+* Sense s-2208770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f226b3e15dd31a42314966a3a1fc6641b11ed07256db49d2ed4aff1d1d20746
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- drift
+** Ukrainian glosses
+*** uk-s-2208770-001-001
+:PROPERTIES:
+:END:
+- text :: дрейф
+** Learner notes
+*** note-s-2208770-001-001
+:PROPERTIES:
+:END:
+- UK :: Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2208770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小さな船が沖へドリフトしていった。
+- READING :: ちいさなふねがおきへどりふとしていった。
+- UK :: Невеликий човен дрейфував у відкрите море.
+- FOCUS :: ドリフトして
+
+* Sense s-2208770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c47cf785f4d29ae0434daf6ab8cd3ca09134549f707f6dc328bd7c4f3fe8a980
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- drifting (driving technique)
+- controlled skid
+** Ukrainian glosses
+*** uk-s-2208770-002-001
+:PROPERTIES:
+:END:
+- text :: дрифт (керований занос автомобіля)
+** Learner notes
+*** note-s-2208770-002-001
+:PROPERTIES:
+:END:
+- UK :: Автоспорт. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2208770-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 74aacb4fd60b4d2f2716f025c22691d14b1f3f8c79020720199cfaf2d25e197b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2208770-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Drift
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2208770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2208770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ドリフト

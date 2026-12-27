@@ -1,0 +1,82 @@
+#+TITLE: 二の字点
+#+JMDICT_ID: 2213360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にのじてん
+#+ROMAJI: ninojiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2213360-001
+:PROPERTIES:
+:TEXT: 二の字点
+:END:
+** Reading rd-2213360-001
+:PROPERTIES:
+:TEXT: にのじてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2213360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a4a5c19cfc9a46112b12ef72d5fc0cad7afdc6d204ef4ce723679424c9cc82d0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 〻・おなじ
+- 踊り字
+** English glosses
+- iteration mark used to represent repetition of the previous kanji (to be read using its kun'yomi)
+** Ukrainian glosses
+*** uk-s-2213360-001-001
+:PROPERTIES:
+:END:
+- text :: знак повтору попереднього ієрогліфа (з кун-читанням)
+** Learner notes
+*** note-s-2213360-001-001
+:PROPERTIES:
+:END:
+- UK :: Письмо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2213360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二の字点は今ではほとんど使われない。
+- READING :: にのじてんはいまではほとんどつかわれない。
+- UK :: Цей знак повтору нині майже не вживають.
+- FOCUS :: 二の字点
+
+* Pronunciation
+** Accent accent-rd-2213360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2213360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: にのじてん

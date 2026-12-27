@@ -1,0 +1,105 @@
+#+TITLE: 自然免疫
+#+JMDICT_ID: 2212950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しぜんめんえき
+#+ROMAJI: shizenmeneki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2212950-001
+:PROPERTIES:
+:TEXT: 自然免疫
+:END:
+** Reading rd-2212950-001
+:PROPERTIES:
+:TEXT: しぜんめんえき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2212950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 43111b84d2c21a51e391d7e4d1ff7f637b4a94df5c403cf1979bd780e0f0908c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- natural immunity
+** Ukrainian glosses
+*** uk-s-2212950-001-001
+:PROPERTIES:
+:END:
+- text :: природний (вроджений) імунітет
+** Learner notes
+*** note-s-2212950-001-001
+:PROPERTIES:
+:END:
+- UK :: Імунологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2212950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 自然免疫は生まれつき備わっている。
+- READING :: しぜんめんえきはうまれつきそなわっている。
+- UK :: Природний імунітет є від народження.
+- FOCUS :: 自然免疫
+
+* Sense s-2212950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 378407d7f2c6a3d5b941a430cbaff1a883f2a85a488d791b1f11832239c7aecf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2212950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: natürliche Immunität
+*** en-s-2212950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: angeborene Immunität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2212950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2212950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しぜんめんえき

@@ -1,0 +1,97 @@
+#+TITLE: ジフテリア菌
+#+JMDICT_ID: 2212590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ジフテリアきん
+#+ROMAJI: jifuteriakin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2212590-001
+:PROPERTIES:
+:TEXT: ジフテリア菌
+:END:
+** Reading rd-2212590-001
+:PROPERTIES:
+:TEXT: ジフテリアきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2212590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8528ab9ee0e20292d05f4b9c74350b5d1ea8f7fd39fc8709df0743de50962206
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Corynebacterium diphtheriae (bacterium that causes diphtheria)
+** Ukrainian glosses
+*** uk-s-2212590-001-001
+:PROPERTIES:
+:END:
+- text :: дифтерійна паличка
+** Learner notes
+*** note-s-2212590-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2212590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ジフテリア菌は毒素を出す。
+- READING :: じふてりあきんはどくそをだす。
+- UK :: Дифтерійна паличка виділяє токсин.
+- FOCUS :: ジフテリア菌
+
+* Sense s-2212590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d99e3fb9ee8643cca580c918926a3d231b262630790e35dad7b67ea12460ab05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2212590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Corynebacterium diphtheriae (Erreger der Diphtherie)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2212590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2212590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ジフテリアきん

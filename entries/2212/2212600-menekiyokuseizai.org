@@ -1,0 +1,99 @@
+#+TITLE: 免疫抑制剤
+#+JMDICT_ID: 2212600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めんえきよくせいざい
+#+ROMAJI: menekiyokuseizai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2212600-001
+:PROPERTIES:
+:TEXT: 免疫抑制剤
+:END:
+** Reading rd-2212600-001
+:PROPERTIES:
+:TEXT: めんえきよくせいざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2212600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7c4c3a1fe633f68878e312f0c1837d3393a6f32b7ea89815efeba4ad0b02966f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 免疫賦活剤
+** English glosses
+- immunosuppressant (drug)
+** Ukrainian glosses
+*** uk-s-2212600-001-001
+:PROPERTIES:
+:END:
+- text :: імунодепресант
+** Learner notes
+*** note-s-2212600-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2212600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 移植の後は免疫抑制剤を飲み続ける。
+- READING :: いしょくのあとはめんえきよくせいざいをのみつづける。
+- UK :: Після пересадки постійно приймають імунодепресанти.
+- FOCUS :: 免疫抑制剤
+
+* Sense s-2212600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d99cdbe6a70907910f522795702e98aa5baf0fa0f0b614a6423a453a0f200b9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2212600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Immunsuppressivum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2212600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2212600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: めんえきよくせいざい

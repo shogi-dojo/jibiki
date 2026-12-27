@@ -1,0 +1,99 @@
+#+TITLE: 同の字点
+#+JMDICT_ID: 2213370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうのじてん
+#+ROMAJI: dounojiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2213370-001
+:PROPERTIES:
+:TEXT: 同の字点
+:END:
+** Reading rd-2213370-001
+:PROPERTIES:
+:TEXT: どうのじてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2213370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f1139a5958610c3eb12da1f6f37d4924c2d3c2641f4140cf2a20220b45e6e7e0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 々
+** English glosses
+- kanji iteration mark
+** Ukrainian glosses
+*** uk-s-2213370-001-001
+:PROPERTIES:
+:END:
+- text :: знак повтору ієрогліфа (々)
+** Learner notes
+*** note-s-2213370-001-001
+:PROPERTIES:
+:END:
+- UK :: Письмо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2213370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「人々」の二つ目の字は同の字点だ。
+- READING :: 「ひとびと」のふたつめのじはどうのじてんだ。
+- UK :: Другий знак у слові «хітобіто» — це знак повтору ієрогліфа.
+- FOCUS :: 同の字点
+
+* Sense s-2213370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c11a5b7cb5822b9039ebcbfa6b2ca711bb169762742f999267adf09c5d5ad367
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2213370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wiederholungszeichen für Kanji (entsprechender Anlaut wird in der Wiederholung manchmal stimmhaft)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2213370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2213370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: どうのじてん

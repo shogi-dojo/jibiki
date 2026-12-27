@@ -1,0 +1,133 @@
+#+TITLE: ゆらり
+#+JMDICT_ID: 2209220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆらり
+#+ROMAJI: yurari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2209220-001
+:PROPERTIES:
+:TEXT: ゆらり
+:NO_KANJI: false
+:END:
+
+* Sense s-2209220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 72c4e64c777ea5e700000273e126c4beae0949989062ff89dc84159f7239beea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+** English glosses
+- swaying (only once, in a large, slow motion)
+** Ukrainian glosses
+*** uk-s-2209220-001-001
+:PROPERTIES:
+:END:
+- text :: гойднувшись (один раз, повільно)
+** Learner notes
+*** note-s-2209220-001-001
+:PROPERTIES:
+:END:
+- UK :: Прислівник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2209220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風で旗がゆらりと揺れた。
+- READING :: かぜではたがゆらりとゆれた。
+- UK :: Від вітру прапор повільно гойднувся.
+- FOCUS :: ゆらりと
+
+* Sense s-2209220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9e9115b5a6b7c3d064a9c5d23fcc0878a5c5ecb675c97e6265fd8378c538f29d
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+** English glosses
+- relaxedly
+** Ukrainian glosses
+*** uk-s-2209220-002-001
+:PROPERTIES:
+:END:
+- text :: невимушено; розслаблено
+** Learner notes
+*** note-s-2209220-002-001
+:PROPERTIES:
+:END:
+- UK :: Прислівник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2209220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d95227ea87bf87ca4707a9ab9e1b229f006975226965910c867bc173c09d023f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2209220-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: langsam bewegend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2209220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2209220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆらり
+** Accent accent-rd-2209220-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2209220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆらり

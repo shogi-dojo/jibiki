@@ -1,0 +1,139 @@
+#+TITLE: 弓弭
+#+JMDICT_ID: 2210790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆはず
+#+ROMAJI: yuhazu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2210790-001
+:PROPERTIES:
+:TEXT: 弓弭
+:END:
+** Written form wf-2210790-002
+:PROPERTIES:
+:TEXT: 弓筈
+:END:
+** Written form wf-2210790-003
+:PROPERTIES:
+:TEXT: 弓彇
+:END:
+*** Information
+- rK
+** Written form wf-2210790-004
+:PROPERTIES:
+:TEXT: 弓はず
+:END:
+*** Information
+- sK
+** Reading rd-2210790-001
+:PROPERTIES:
+:TEXT: ゆはず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2210790-002
+:PROPERTIES:
+:TEXT: ゆみはず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2210790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29514ee810598b96da49f8d480a6aeef8cdc2785d6ece2182415f2bed15b5f3f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 弭・2
+** English glosses
+- nock (of a bow)
+** Ukrainian glosses
+*** uk-s-2210790-001-001
+:PROPERTIES:
+:END:
+- text :: кінчик лука (для тятиви)
+** Learner notes
+*** note-s-2210790-001-001
+:PROPERTIES:
+:END:
+- UK :: Стрільба з лука.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2210790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弓弭に弦をかけた。
+- READING :: ゆはずにつるをかけた。
+- UK :: Я накинув тятиву на кінчик лука.
+- FOCUS :: 弓弭
+
+* Sense s-2210790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a7ff37d22da22938f17f4065e528d8ea1a3bbfdd6b64830821b701fbe1c7d7d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2210790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kerben für die Sehne an den Bogenenden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2210790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2210790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆはず
+** Accent accent-rd-2210790-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2210790-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆみはず

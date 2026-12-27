@@ -1,0 +1,97 @@
+#+TITLE: 屋久杉
+#+JMDICT_ID: 2209710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくすぎ
+#+ROMAJI: yakusugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2209710-001
+:PROPERTIES:
+:TEXT: 屋久杉
+:END:
+** Reading rd-2209710-001
+:PROPERTIES:
+:TEXT: やくすぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2209710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b1e94ffeb824ab4f10c151e4b011aed57b5b937b496c00062cb3e61636b6456
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Yakushima cedar (esp. one over 1000 years old)
+** Ukrainian glosses
+*** uk-s-2209710-001-001
+:PROPERTIES:
+:END:
+- text :: криптомерія з острова Якушіма (тисячолітня)
+** Learner notes
+*** note-s-2209710-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2209710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 屋久島で樹齢数千年の屋久杉を見た。
+- READING :: やくしまでじゅれいすうせんねんのやくすぎをみた。
+- UK :: На острові Якушіма я бачив криптомерію віком у кілька тисяч років.
+- FOCUS :: 屋久杉
+
+* Sense s-2209710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1fe9d79098254e80182cbda7767c7a66bdb027789242aeb54fa1d3786745cb0d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2209710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Yaku-Zeder (Zedern auf Yakushima, Präf. Kagoshima, die älter als 1000 Jahre sind)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2209710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2209710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やくすぎ

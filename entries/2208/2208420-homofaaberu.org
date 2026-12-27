@@ -1,0 +1,124 @@
+#+TITLE: ホモファーベル
+#+JMDICT_ID: 2208420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホモファーベル
+#+ROMAJI: homofaaberu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2208420-001
+:PROPERTIES:
+:TEXT: ホモファーベル
+:NO_KANJI: false
+:END:
+** Reading rd-2208420-002
+:PROPERTIES:
+:TEXT: ホモファベル
+:NO_KANJI: false
+:END:
+** Reading rd-2208420-003
+:PROPERTIES:
+:TEXT: ホモ・ファーベル
+:NO_KANJI: false
+:END:
+** Reading rd-2208420-004
+:PROPERTIES:
+:TEXT: ホモ・ファベル
+:NO_KANJI: false
+:END:
+
+* Sense s-2208420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 74b9710404a4be6245475d3c1c5974efd1c6eddd464e5eda769d800e7b5ddc1e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ホモルーデンス
+*** Language sources
+**** Language source ls-s-2208420-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- homo faber
+** Ukrainian glosses
+*** uk-s-2208420-001-001
+:PROPERTIES:
+:END:
+- text :: людина-творець (homo faber)
+** Learner notes
+*** note-s-2208420-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2208420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 人間はホモファーベル、つまり道具を作る存在だ。
+- READING :: にんげんはほもふぁーべる、つまりどうぐをつくるそんざいだ。
+- UK :: Людина — homo faber, тобто істота, що виготовляє знаряддя.
+- FOCUS :: ホモファーベル
+
+* Sense s-2208420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9c5a3785c859cf3ea235117764a1a494f710503475b17089eaeb70ad68a701ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2208420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Homo faber
+*** en-s-2208420-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Homo Faber (Mensch, der sich durch die Fähigkeit Werkzeuge herzustellen und zu benutzen definiert)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2208420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2208420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ホモファベル

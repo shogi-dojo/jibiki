@@ -1,0 +1,103 @@
+#+TITLE: 木馬
+#+JMDICT_ID: 2212230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きうま
+#+ROMAJI: kiuma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2212230-001
+:PROPERTIES:
+:TEXT: 木馬
+:END:
+** Reading rd-2212230-001
+:PROPERTIES:
+:TEXT: きうま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2212230-002
+:PROPERTIES:
+:TEXT: きんま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2212230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02752af760be14ec8ebe46223ad13bf2f4ef5925ff7465b9bd1c29e43c61ac19
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wood sledge
+** Ukrainian glosses
+*** uk-s-2212230-001-001
+:PROPERTIES:
+:END:
+- text :: дерев'яні сани (для перевезення колод)
+** Learner notes
+*** note-s-2212230-001-001
+:PROPERTIES:
+:END:
+- UK :: Ремесла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2212230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は木馬で山から木材を運んだ。
+- READING :: むかしはきうまでやまからもくざいをはこんだ。
+- UK :: Колись колоди спускали з гір на дерев'яних санях.
+- FOCUS :: 木馬
+
+* Pronunciation
+** Accent accent-rd-2212230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2212230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きうま
+** Accent accent-rd-2212230-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2212230-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きんま

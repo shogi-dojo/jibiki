@@ -1,0 +1,212 @@
+#+TITLE: 歩き
+#+JMDICT_ID: 2213200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あるき
+#+ROMAJI: aruki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2213200-001
+:PROPERTIES:
+:TEXT: 歩き
+:END:
+** Reading rd-2213200-001
+:PROPERTIES:
+:TEXT: あるき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2213200-002
+:PROPERTIES:
+:TEXT: ありき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2213200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 832c67acd9f1650623839291bffccec49d4a11ebbd231f918dcb163e796a141a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- walk
+- walking
+** Ukrainian glosses
+*** uk-s-2213200-001-001
+:PROPERTIES:
+:END:
+- text :: ходьба; пішки
+** Learner notes
+*** note-s-2213200-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2213200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅まで歩きで十分かかる。
+- READING :: えきまであるきでじゅっぷんかかる。
+- UK :: До вокзалу пішки десять хвилин.
+- FOCUS :: 歩き
+
+* Sense s-2213200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ea29ea24838a7990c9e51d5e7551010bcc614cd4aeaec2fc1b918fac769ffb87
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- あるき
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- foot messenger (of a town, village, etc.)
+** Ukrainian glosses
+*** uk-s-2213200-002-001
+:PROPERTIES:
+:END:
+- text :: посильний (у селі, місті)
+** Learner notes
+*** note-s-2213200-002-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2213200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 790c739c84a3d813fd99b66f8611276d52bacc1e5c33282ef45e2b18eb50e219
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2213200-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: het gaan
+*** en-s-2213200-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lopen
+*** en-s-2213200-003-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gang
+*** en-s-2213200-003-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {～で} te voet
+** Ukrainian glosses
+
+* Sense s-2213200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5626c403dac224d728a3e943623ff9d1cd3233988dc69f8159f00af5e8a4adc5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2213200-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: loopjongen
+*** en-s-2213200-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bezorger
+** Ukrainian glosses
+
+* Sense s-2213200-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 78bcedb9b3eb09610f241229b1621eb751c33d78b824f5d9c506395208609b0f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2213200-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gehen
+*** en-s-2213200-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Laufen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2213200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2213200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あるき

@@ -1,0 +1,100 @@
+#+TITLE: 文字言語
+#+JMDICT_ID: 2208390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もじげんご
+#+ROMAJI: mojigengo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2208390-001
+:PROPERTIES:
+:TEXT: 文字言語
+:END:
+** Reading rd-2208390-001
+:PROPERTIES:
+:TEXT: もじげんご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2208390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83a6a9f5015172b5cc72ff7144bd61802f2bd34e2c1dfd3092b612c29518aa0e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 書記言語
+** English glosses
+- written language
+- literary language
+** Ukrainian glosses
+*** uk-s-2208390-001-001
+:PROPERTIES:
+:END:
+- text :: писемна мова
+** Learner notes
+*** note-s-2208390-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2208390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 文字言語と音声言語には違いがある。
+- READING :: もじげんごとおんせいげんごにはちがいがある。
+- UK :: Між писемною й усною мовою є відмінності.
+- FOCUS :: 文字言語
+
+* Sense s-2208390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a6f08a5bf1faa00dbcf96aef287355a3dd28f5c36cdcf13d26e10cb542b62b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2208390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niedergeschriebene Sprache
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2208390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2208390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: もじげんご
