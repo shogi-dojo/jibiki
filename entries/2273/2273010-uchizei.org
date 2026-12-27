@@ -1,0 +1,126 @@
+#+TITLE: 内税
+#+JMDICT_ID: 2273010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うちぜい
+#+ROMAJI: uchizei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2273010-001
+:PROPERTIES:
+:TEXT: 内税
+:END:
+** Reading rd-2273010-001
+:PROPERTIES:
+:TEXT: うちぜい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2273010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d51ba7b91381346d1e419a71f2941d93c59c7bbb192ba6d772e6a96546608492
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Cross-references
+- 外税・1
+** English glosses
+- tax-inclusive pricing
+** Ukrainian glosses
+*** uk-s-2273010-001-001
+:PROPERTIES:
+:END:
+- text :: ціни з податком
+** Learner notes
+*** note-s-2273010-001-001
+:PROPERTIES:
+:END:
+- UK :: Торгівля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2273010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b520fe30370977c903658436e8411acc4c68928ad27cf91bf89a9654ef322ac9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Cross-references
+- 外税・2
+** English glosses
+- tax included in a price
+** Ukrainian glosses
+*** uk-s-2273010-002-001
+:PROPERTIES:
+:END:
+- text :: податок, включений у ціну
+** Learner notes
+*** note-s-2273010-002-001
+:PROPERTIES:
+:END:
+- UK :: Торгівля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2273010-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この店の値段は内税なので、表示どおりに払えばいい。
+- READING :: このみせのねだんはうちぜいなので、ひょうじどおりにはらえばいい。
+- UK :: Ціни в цій крамниці з податком, тож платиш, скільки написано.
+- FOCUS :: 内税
+
+* Sense s-2273010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6ed7deba4a3d28410c78e5da10064fa8b964c9cda27dbb4ab610068ec3c5111f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Einschluss der Steuern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2273010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2273010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: うちぜい

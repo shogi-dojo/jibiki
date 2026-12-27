@@ -1,0 +1,135 @@
+#+TITLE: 現の証拠
+#+JMDICT_ID: 2273300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんのしょうこ
+#+ROMAJI: gennoshouko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2273300-001
+:PROPERTIES:
+:TEXT: 現の証拠
+:END:
+** Written form wf-2273300-002
+:PROPERTIES:
+:TEXT: 験の証拠
+:END:
+** Reading rd-2273300-001
+:PROPERTIES:
+:TEXT: げんのしょうこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2273300-002
+:PROPERTIES:
+:TEXT: ゲンノショウコ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2273300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c855c31ae3ff20b65b5306e388122d6942bc4b9a72f59adcc9c490ec50cae0e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Thunberg's geranium (Geranium thunbergii)
+** Ukrainian glosses
+*** uk-s-2273300-001-001
+:PROPERTIES:
+:END:
+- text :: герань Тунберга (лікарська)
+** Learner notes
+*** note-s-2273300-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2273300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゲンノショウコは、昔からおなかの薬として使われてきた。
+- READING :: げんのしょうこは、むかしからおなかのくすりとしてつかわれてきた。
+- UK :: Герань Тунберга здавна використовують як ліки для шлунку.
+- FOCUS :: ゲンノショウコ
+
+* Sense s-2273300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2c45978d9261b331be871866398418c41213a020f642df261d1a35d6b5da9578
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Storchschnabel (Heilpflanze; getrocknet gegen Durchfall)
+*** en-s-2273300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geranium thunbergii
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2273300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2273300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: げんのしょうこ
+** Accent accent-rd-2273300-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2273300-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゲンノショウコ

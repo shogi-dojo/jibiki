@@ -1,0 +1,124 @@
+#+TITLE: 標目
+#+JMDICT_ID: 2275270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうもく
+#+ROMAJI: hyoumoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2275270-001
+:PROPERTIES:
+:TEXT: 標目
+:END:
+** Reading rd-2275270-001
+:PROPERTIES:
+:TEXT: ひょうもく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2275270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1c5ac27f04f5fcf7b6afd06330460e3a76ae27ec00611fd9a8d4c81a86d8c607
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- entry heading
+- access point
+** Ukrainian glosses
+*** uk-s-2275270-001-001
+:PROPERTIES:
+:END:
+- text :: рубрика (заголовок запису); точка доступу
+** Learner notes
+*** note-s-2275270-001-001
+:PROPERTIES:
+:END:
+- UK :: Бібліотечна справа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2275270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館の目録では、著者名が標目になっている。
+- READING :: としょかんのもくろくでは、ちょしゃめいがひょうもくになっている。
+- UK :: У бібліотечному каталозі рубрикою слугує ім'я автора.
+- FOCUS :: 標目
+
+* Sense s-2275270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4760c4733723d2b5c7d2a5ad75a8c45b320ed2239338f5f5732e04863372208b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2275270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Markierung
+** Ukrainian glosses
+
+* Sense s-2275270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6c87cc5df9630619af1357670a70aad485783e3b137322489326e7b7bb772b6e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2275270-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verzeichnis
+*** en-s-2275270-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Register
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2275270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2275270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひょうもく

@@ -1,0 +1,113 @@
+#+TITLE: 手ぶれ
+#+JMDICT_ID: 2273150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てぶれ
+#+ROMAJI: tebure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2273150-001
+:PROPERTIES:
+:TEXT: 手ぶれ
+:END:
+** Written form wf-2273150-002
+:PROPERTIES:
+:TEXT: 手振れ
+:END:
+** Written form wf-2273150-003
+:PROPERTIES:
+:TEXT: 手ブレ
+:END:
+** Reading rd-2273150-001
+:PROPERTIES:
+:TEXT: てぶれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 手ぶれ
+- 手振れ
+** Reading rd-2273150-002
+:PROPERTIES:
+:TEXT: てブレ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 手ブレ
+
+* Sense s-2273150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 31b533f28660b65c1013dff04216054f3612ab94a5d44862840a19462243726d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- camera shake
+** Ukrainian glosses
+*** uk-s-2273150-001-001
+:PROPERTIES:
+:END:
+- text :: тремтіння камери (змазаність)
+** Learner notes
+*** note-s-2273150-001-001
+:PROPERTIES:
+:END:
+- UK :: Фото.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2273150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 暗い場所では、手ぶれしないように気をつけて撮った。
+- READING :: くらいばしょでは、てぶれしないようにきをつけてとった。
+- UK :: У темряві я знімав обережно, щоб фото не змазалося.
+- FOCUS :: 手ぶれしない
+
+* Sense s-2273150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b71a372147029b3f6f250aa6e8ab42d790e518ad66356acb310d4a0a25aff5b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2273150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verwackeln der Aufnahme (durch Bewegung der Hand beim Auslösen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2273150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2273150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: てぶれ

@@ -1,0 +1,96 @@
+#+TITLE: ガントチャート
+#+JMDICT_ID: 2276510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガントチャート
+#+ROMAJI: gantochaato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2276510-001
+:PROPERTIES:
+:TEXT: ガントチャート
+:NO_KANJI: false
+:END:
+** Reading rd-2276510-002
+:PROPERTIES:
+:TEXT: ガント・チャート
+:NO_KANJI: false
+:END:
+
+* Sense s-2276510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 18dc10bebd97724b4de39f3184f65f27aea5c7ec456be8cc1756c248559508d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Gantt chart
+** Ukrainian glosses
+*** uk-s-2276510-001-001
+:PROPERTIES:
+:END:
+- text :: діаграма Ґанта
+** Learner notes
+*** note-s-2276510-001-001
+:PROPERTIES:
+:END:
+- UK :: Управління проєктами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2276510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ガントチャートを見れば、作業の進み具合が一目で分かる。
+- READING :: がんとちゃーとをみれば、さぎょうのすすみぐあいがひとめでわかる。
+- UK :: Із діаграми Ґанта одразу видно, як просувається робота.
+- FOCUS :: ガントチャート
+
+* Sense s-2276510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c8a28ae2f954e00f118aa7f94fae9ab019923f0367cc7ed3009e33f695897898
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2276510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gantt-Diagramm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2276510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2276510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ガントチャート

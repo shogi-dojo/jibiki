@@ -1,0 +1,122 @@
+#+TITLE: 給気
+#+JMDICT_ID: 2276820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きゅうき
+#+ROMAJI: kyuuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2276820-001
+:PROPERTIES:
+:TEXT: 給気
+:END:
+** Reading rd-2276820-001
+:PROPERTIES:
+:TEXT: きゅうき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2276820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01b0cda66a7721da8c80aa531c076e9f538dc01bae9ac32b8919f32eb22b912a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- air supply
+- aeration
+** Ukrainian glosses
+*** uk-s-2276820-001-001
+:PROPERTIES:
+:END:
+- text :: подача повітря; аерація
+** Learner notes
+*** note-s-2276820-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2276820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この部屋は、給気と排気の換気扇が付いている。
+- READING :: このへやは、きゅうきとはいきのかんきせんがついている。
+- UK :: У цій кімнаті є вентилятори для подачі й витяжки повітря.
+- FOCUS :: 給気
+
+* Sense s-2276820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 89f0a46edead4b0149c9798ac86449061f0f0a17a4703037df4f39603af48520
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2276820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftversorgung
+*** en-s-2276820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Belüftung
+*** en-s-2276820-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftzufuhr
+*** en-s-2276820-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftzuführung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2276820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2276820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きゅうき

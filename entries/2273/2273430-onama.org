@@ -1,0 +1,91 @@
+#+TITLE: お生
+#+JMDICT_ID: 2273430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おなま
+#+ROMAJI: onama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2273430-001
+:PROPERTIES:
+:TEXT: お生
+:END:
+** Written form wf-2273430-002
+:PROPERTIES:
+:TEXT: 御生
+:END:
+*** Information
+- sK
+** Reading rd-2273430-001
+:PROPERTIES:
+:TEXT: おなま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2273430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c591fa66ee9f042f70dbad6d1c5751af9746ca81e15c1edaa54791f5a6d02e90
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-na
+*** Miscellaneous and register
+- fem
+*** Cross-references
+- 生・なま・6
+** English glosses
+- impudence
+- sauciness
+** Ukrainian glosses
+*** uk-s-2273430-001-001
+:PROPERTIES:
+:END:
+- text :: зухвалість; нахабство
+** Learner notes
+*** note-s-2273430-001-001
+:PROPERTIES:
+:END:
+- UK :: Жіноче.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2273430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: まあ、子どものくせにお生なことを言うのね。
+- READING :: まあ、こどものくせにおなまなことをいうのね。
+- UK :: Ото ще, мале, а таке зухвале каже.
+- FOCUS :: お生な
+
+* Pronunciation
+** Accent accent-rd-2273430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2273430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おなま

@@ -1,0 +1,115 @@
+#+TITLE: 仄声
+#+JMDICT_ID: 2276220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そくせい
+#+ROMAJI: sokusei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2276220-001
+:PROPERTIES:
+:TEXT: 仄声
+:END:
+** Reading rd-2276220-001
+:PROPERTIES:
+:TEXT: そくせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2276220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a2354f8cf65f3233788c0695249a974fb175b529bae35c74803b9299a55989c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 平声・1
+** English glosses
+- oblique tones (the three tones of Chinese that exclude the high-level, or first, tone)
+** Ukrainian glosses
+*** uk-s-2276220-001-001
+:PROPERTIES:
+:END:
+- text :: «косі» тони (у китайській віршовій просодії)
+** Learner notes
+*** note-s-2276220-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістика, поетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2276220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢詩では、平声と仄声を正しく並べる必要がある。
+- READING :: かんしでは、ひょうしょうとそくせいをただしくならべるひつようがある。
+- UK :: У китайських віршах треба правильно чергувати рівні й косі тони.
+- FOCUS :: 仄声
+
+* Sense s-2276220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ff58df717c29be2d35779864287cd687af1a81ba123517a005a80b66e3901bbe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2276220-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Chin.taalk.} zèshēng {"oneffen tonen"
+*** en-s-2276220-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: omvat de tonen shàngshēng 上声
+*** en-s-2276220-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: qùshēng 去声 en rùshēng 入声}
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2276220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2276220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そくせい
