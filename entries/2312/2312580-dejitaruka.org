@@ -1,0 +1,132 @@
+#+TITLE: デジタル化
+#+JMDICT_ID: 2312580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デジタルか
+#+ROMAJI: dejitaruka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2312580-001
+:PROPERTIES:
+:TEXT: デジタル化
+:END:
+** Reading rd-2312580-001
+:PROPERTIES:
+:TEXT: デジタルか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2312580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 330485c2c6c7ee59e6fbcd2576c9cfe15bc99073dae8ef23659762f1d9d0d25c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- digitization
+** Ukrainian glosses
+*** uk-s-2312580-001-001
+:PROPERTIES:
+:END:
+- text :: оцифрування
+** Learner notes
+*** note-s-2312580-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — デジタル化する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2312580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館は、古い本のデジタル化を進めている。
+- READING :: としょかんは、ふるいほんのでじたるかをすすめている。
+- UK :: Бібліотека поступово оцифровує старі книжки.
+- FOCUS :: デジタル化
+
+* Sense s-2312580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc7bcccbd7d8740d868675b851fb8ad9498425597477b22c9d301a7aaf04cef7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- digital transformation
+** Ukrainian glosses
+*** uk-s-2312580-002-001
+:PROPERTIES:
+:END:
+- text :: цифрова трансформація
+** Learner notes
+*** note-s-2312580-002-001
+:PROPERTIES:
+:END:
+- UK :: Суспільство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2312580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7ba0a1f91dab50edf18d18a9d05c30fdd768a62dd92b2414514535e5fc79a36a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2312580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: digitalisieren
+*** en-s-2312580-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Digitalisierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2312580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2312580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: デジタルか

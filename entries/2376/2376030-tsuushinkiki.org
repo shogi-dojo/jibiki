@@ -1,0 +1,98 @@
+#+TITLE: 通信機器
+#+JMDICT_ID: 2376030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つうしんきき
+#+ROMAJI: tsuushinkiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2376030-001
+:PROPERTIES:
+:TEXT: 通信機器
+:END:
+** Reading rd-2376030-001
+:PROPERTIES:
+:TEXT: つうしんきき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2376030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62194424f28953d7a36216999c989d23a7da80b3985e9c6631a7af8fc65ff6d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- telecommunications equipment
+- communication device
+** Ukrainian glosses
+*** uk-s-2376030-001-001
+:PROPERTIES:
+:END:
+- text :: телекомунікаційне обладнання; засоби зв'язку
+** Learner notes
+*** note-s-2376030-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2376030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 災害に備えて、役所は通信機器を点検した。
+- READING :: さいがいにそなえて、やくしょはつうしんききをてんけんした。
+- UK :: Готуючись до стихійних лих, мерія перевірила засоби зв'язку.
+- FOCUS :: 通信機器
+
+* Sense s-2376030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1528c21849150918572d9dce14e252294961449d98d2720b4f22a0180dc2659a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2376030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kommunikationsgerät
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2376030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2376030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つうしんきき

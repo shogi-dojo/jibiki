@@ -1,0 +1,184 @@
+#+TITLE: サードパーティ
+#+JMDICT_ID: 2298330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サードパーティ
+#+ROMAJI: saadopaati
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2298330-001
+:PROPERTIES:
+:TEXT: サードパーティ
+:NO_KANJI: false
+:END:
+** Reading rd-2298330-002
+:PROPERTIES:
+:TEXT: サードパーティー
+:NO_KANJI: false
+:END:
+** Reading rd-2298330-003
+:PROPERTIES:
+:TEXT: サード・パーティ
+:NO_KANJI: false
+:END:
+** Reading rd-2298330-004
+:PROPERTIES:
+:TEXT: サード・パーティー
+:NO_KANJI: false
+:END:
+
+* Sense s-2298330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ab42362490e88aa805fb056c73d948d03c8bb380ace1018a86fcfa51157ad7c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- third party
+** Ukrainian glosses
+*** uk-s-2298330-001-001
+:PROPERTIES:
+:END:
+- text :: третя сторона; сторонній розробник
+** Learner notes
+*** note-s-2298330-001-001
+:PROPERTIES:
+:END:
+- UK :: Бізнес, ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2298330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このソフトは、サードパーティの会社が作った。
+- READING :: このそふとは、さーどぱーてぃのかいしゃがつくった。
+- UK :: Цю програму створила стороння компанія.
+- FOCUS :: サードパーティ
+
+* Sense s-2298330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7af2b96b08ab434a30f8237ccd2a5769c88cb4c47cd97dd55b8f0249fba38223
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2298330-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: derde
+** Ukrainian glosses
+
+* Sense s-2298330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7bf09aca7c8e1e0a187e812c4dcb4e5d2d41829a9ee1469ab683ed6b39ddff71
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2298330-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dritte
+*** en-s-2298330-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dritter
+*** en-s-2298330-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dritte Person (im juristischen Sinne)
+** Ukrainian glosses
+
+* Sense s-2298330-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 10823b1eb09ffb83df9ae22d95e0d6cf29843761b759442c1233588cee2a5142
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2298330-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dritte Partei
+*** en-s-2298330-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dritte Kraft (in einem Zweiparteiensystem)
+** Ukrainian glosses
+
+* Sense s-2298330-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 7e2366d0e9e201b9e54e4579f00e78086cc00b97e20383eae30a9475d78e36d6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2298330-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unabhängiger Hersteller (von Soft- oder Hardware)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2298330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2298330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サードパーティー

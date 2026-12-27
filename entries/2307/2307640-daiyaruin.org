@@ -1,0 +1,94 @@
+#+TITLE: ダイヤルイン
+#+JMDICT_ID: 2307640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ダイヤルイン
+#+ROMAJI: daiyaruin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2307640-001
+:PROPERTIES:
+:TEXT: ダイヤルイン
+:NO_KANJI: false
+:END:
+
+* Sense s-2307640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b95e616fd42b515b47ccd3a7f797d9740e7dbb2d0c7c9d202fbfd6af9757c25
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- direct dialing
+- direct inward dialing
+- direct dial-in
+- in-dial
+** Ukrainian glosses
+*** uk-s-2307640-001-001
+:PROPERTIES:
+:END:
+- text :: прямий номер (без комутатора)
+** Learner notes
+*** note-s-2307640-001-001
+:PROPERTIES:
+:END:
+- UK :: Телефонія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2307640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 担当者には、ダイヤルインの番号で直接かけてください。
+- READING :: たんとうしゃには、だいやるいんのばんごうでちょくせつかけてください。
+- UK :: Дзвоніть відповідальній особі напряму за прямим номером.
+- FOCUS :: ダイヤルイン
+
+* Sense s-2307640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6d47d8a90ef76f7e85de8f5fcfa3dc81af88c5f473a3cb01db52bd0cd2826ce2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2307640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Direktwahl
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2307640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2307640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ダイヤルイン

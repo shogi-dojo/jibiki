@@ -1,0 +1,106 @@
+#+TITLE: コンピュータネットワーク
+#+JMDICT_ID: 2297790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンピュータネットワーク
+#+ROMAJI: konpyuutanettowaaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2297790-001
+:PROPERTIES:
+:TEXT: コンピュータネットワーク
+:NO_KANJI: false
+:END:
+** Reading rd-2297790-002
+:PROPERTIES:
+:TEXT: コンピューターネットワーク
+:NO_KANJI: false
+:END:
+** Reading rd-2297790-003
+:PROPERTIES:
+:TEXT: コンピュータ・ネットワーク
+:NO_KANJI: false
+:END:
+** Reading rd-2297790-004
+:PROPERTIES:
+:TEXT: コンピューター・ネットワーク
+:NO_KANJI: false
+:END:
+
+* Sense s-2297790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b09c7d9e1ba6247269049214f616ff9d9991b272cbddf9da804bf8414ae21d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- computer network
+** Ukrainian glosses
+*** uk-s-2297790-001-001
+:PROPERTIES:
+:END:
+- text :: комп'ютерна мережа
+** Learner notes
+*** note-s-2297790-001-001
+:PROPERTIES:
+:END:
+- UK :: ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2297790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 学校のパソコンは、すべてコンピュータネットワークでつながっている。
+- READING :: がっこうのぱそこんは、すべてこんぴゅーたねっとわーくでつながっている。
+- UK :: Усі шкільні комп'ютери з'єднані в комп'ютерну мережу.
+- FOCUS :: コンピュータネットワーク
+
+* Sense s-2297790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4aa9e1cff19e830186d31d3fb3febf05f65e8dfe29c5e08f5940e576d6aa1be3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2297790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Computer-Netzwerk
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2297790-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2297790-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 10
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: コンピューターネットワーク

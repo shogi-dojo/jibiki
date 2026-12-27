@@ -1,0 +1,118 @@
+#+TITLE: オープン価格
+#+JMDICT_ID: 2288970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オープンかかく
+#+ROMAJI: oopunkakaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2288970-001
+:PROPERTIES:
+:TEXT: オープン価格
+:END:
+** Reading rd-2288970-001
+:PROPERTIES:
+:TEXT: オープンかかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2288970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8ab19d11c50d0658748b7863340f81fd37553827f8bc4460ecab30d8ff365670
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- オープンプライス
+** English glosses
+- discretionary price
+- price a retailer can set at its discretion
+** Ukrainian glosses
+*** uk-s-2288970-001-001
+:PROPERTIES:
+:END:
+- text :: вільна ціна
+** Learner notes
+*** note-s-2288970-001-001
+:PROPERTIES:
+:END:
+- UK :: Торгівля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2288970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しいテレビは、オープン価格で売られている。
+- READING :: あたらしいてれびは、おーぷんかかくでうられている。
+- UK :: Новий телевізор продають за вільною ціною.
+- FOCUS :: オープン価格
+
+* Sense s-2288970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 672805656430dd217e33766861056305361033a5542bff5c5fb214a510e12c56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2288970-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: open prijs
+** Ukrainian glosses
+
+* Sense s-2288970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8b9b424ae1eb52fccae7a7d5484b748d456aba08e64f8594d2cd3fa19bcccbbb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2288970-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht gebundener Preis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2288970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2288970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オープンかかく

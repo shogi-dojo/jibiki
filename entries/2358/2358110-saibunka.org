@@ -1,0 +1,117 @@
+#+TITLE: 細分化
+#+JMDICT_ID: 2358110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいぶんか
+#+ROMAJI: saibunka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2358110-001
+:PROPERTIES:
+:TEXT: 細分化
+:END:
+** Reading rd-2358110-001
+:PROPERTIES:
+:TEXT: さいぶんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2358110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35f6e8a3c50a6467948841c2c78eff48c02a27ed702d8eb8786528c68ed7a696
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- subdivision
+- segmentation
+- fractionalization
+- fragmentation
+** Ukrainian glosses
+*** uk-s-2358110-001-001
+:PROPERTIES:
+:END:
+- text :: поділ на дрібніші частини; сегментація; фрагментація
+** Learner notes
+*** note-s-2358110-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 細分化する.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2358110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 仕事を細分化して、みんなで分けた。
+- READING :: しごとをさいぶんかして、みんなでわけた。
+- UK :: Ми розбили роботу на дрібні частини й розподілили між усіма.
+- FOCUS :: 細分化
+
+* Sense s-2358110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f04e14f931c6c4e5ee411b7df0b551284ce05fc0c39d8b5fe0bdadc3fdd8f46c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2358110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unterteilen
+*** en-s-2358110-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in kleine Teile teilen
+*** en-s-2358110-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unterteilung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2358110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2358110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さいぶんか

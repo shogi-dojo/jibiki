@@ -1,0 +1,104 @@
+#+TITLE: 住居表示
+#+JMDICT_ID: 2363470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅうきょひょうじ
+#+ROMAJI: juukyohyouji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2363470-001
+:PROPERTIES:
+:TEXT: 住居表示
+:END:
+** Reading rd-2363470-001
+:PROPERTIES:
+:TEXT: じゅうきょひょうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2363470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 82cf082c17fd24d76a97a60a8e6b6adba25a353a14bd229dccd74f014fda5274
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese addressing system (district-block-lot)
+** Ukrainian glosses
+*** uk-s-2363470-001-001
+:PROPERTIES:
+:END:
+- text :: японська система адрес (квартал-блок-ділянка)
+** Learner notes
+*** note-s-2363470-001-001
+:PROPERTIES:
+:END:
+- UK :: Адміністрування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2363470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この町は、住居表示で番地が変わった。
+- READING :: このまちは、じゅうきょひょうじでばんちがかわった。
+- UK :: Через нову систему адрес у цьому районі змінилися номери будинків.
+- FOCUS :: 住居表示
+
+* Sense s-2363470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f843a1e7738d89a1d7815dfebbda567799c9e313dc04ab732f828613a8e17ad7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- displayed address
+** Ukrainian glosses
+*** uk-s-2363470-002-001
+:PROPERTIES:
+:END:
+- text :: відображувана адреса
+** Learner notes
+*** note-s-2363470-002-001
+:PROPERTIES:
+:END:
+- UK :: ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2363470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2363470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: じゅうきょひょうじ

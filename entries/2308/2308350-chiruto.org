@@ -1,0 +1,208 @@
+#+TITLE: チルト
+#+JMDICT_ID: 2308350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: チルト
+#+ROMAJI: chiruto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2308350-001
+:PROPERTIES:
+:TEXT: チルト
+:NO_KANJI: false
+:END:
+** Reading rd-2308350-002
+:PROPERTIES:
+:TEXT: ティルト
+:NO_KANJI: false
+:END:
+
+* Sense s-2308350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95b5ff3135ba200fcb414612f5a3f95f6cae4e3137ba39e560043e490a18bdd2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tilt
+** Ukrainian glosses
+*** uk-s-2308350-001-001
+:PROPERTIES:
+:END:
+- text :: нахил
+** Learner notes
+*** note-s-2308350-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2308350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このモニターは、チルトで画面の角度を変えられる。
+- READING :: このもにたーは、ちるとでがめんのかくどをかえられる。
+- UK :: У цього монітора можна змінювати нахил екрана.
+- FOCUS :: チルト
+
+* Sense s-2308350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9dcd255999398e41c3a1eb25724b7599b207aca4343ac5d18e3ffdc6e3c9cd1f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- film
+** English glosses
+- tilting (a camera)
+** Ukrainian glosses
+*** uk-s-2308350-002-001
+:PROPERTIES:
+:END:
+- text :: панорамування вертикально (рух камери)
+** Learner notes
+*** note-s-2308350-002-001
+:PROPERTIES:
+:END:
+- UK :: Кіно.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2308350-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: da2e447bc58999ca1aa7c04eed1adb7d1558eadbefd46746f79601728600a765
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2308350-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vertikaler Kameraschwenk
+*** en-s-2308350-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: senkrechter Schwenk
+** Ukrainian glosses
+
+* Sense s-2308350-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 09b753c4fe9798f1567a2382b31451ece5f3c5266aebb1806ccf1341696b5e2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2308350-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kippen
+** Ukrainian glosses
+
+* Sense s-2308350-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 41cd1982a8ce01c5362c9754b786e586c168b1efc9f202bbcf5c3dbca45e692a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2308350-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Neigung der Lenksäule
+** Ukrainian glosses
+
+* Sense s-2308350-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 53f5894d3c8e251d4059c755f451ec334333fd149f7094d1e0d17bd9148547fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2308350-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schräglage
+*** en-s-2308350-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Neigung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2308350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2308350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: チルト
+** Accent accent-rd-2308350-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2308350-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ティルト

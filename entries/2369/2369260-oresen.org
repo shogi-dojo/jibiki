@@ -1,0 +1,168 @@
+#+TITLE: 折れ線
+#+JMDICT_ID: 2369260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おれせん
+#+ROMAJI: oresen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2369260-001
+:PROPERTIES:
+:TEXT: 折れ線
+:END:
+** Reading rd-2369260-001
+:PROPERTIES:
+:TEXT: おれせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2369260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9899ae09b8ccdf73d744cabd590f4bba70041362f5303b14ca49dc32b091d430
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- polyline
+** Ukrainian glosses
+*** uk-s-2369260-001-001
+:PROPERTIES:
+:END:
+- text :: полілінія
+** Learner notes
+*** note-s-2369260-001-001
+:PROPERTIES:
+:END:
+- UK :: ІТ, графіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2369260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 170b58a1289f842edd9617825afcd5f011b120213922b06d37e776d4a85e32f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- broken line
+- zigzag
+- polygonal line
+** Ukrainian glosses
+*** uk-s-2369260-002-001
+:PROPERTIES:
+:END:
+- text :: ламана лінія
+** Learner notes
+*** note-s-2369260-002-001
+:PROPERTIES:
+:END:
+- UK :: Математика, графіки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2369260-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 一年の気温の変化を、折れ線のグラフにした。
+- READING :: いちねんのきおんのへんかを、おれせんのぐらふにした。
+- UK :: Зміни температури за рік я показав ламаною лінією на графіку.
+- FOCUS :: 折れ線
+
+* Sense s-2369260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 25478049a564948395eaa635cb765a6c5a76ee475fd6af938149ace859a5d5fc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2369260-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Liniengraph
+** Ukrainian glosses
+
+* Sense s-2369260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6afc36929fa68c1adefa0c5649ca66cf1ea6c23be4016080e202199c49a1a092
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2369260-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: törött vezeték
+** Ukrainian glosses
+
+* Sense s-2369260-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 16f22d97a6f72b649e166fa84fd99d2d88c9ad79f804706df833ed11431334ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2369260-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: línea zigzagueante
+*** en-s-2369260-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: línea quebrada
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2369260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2369260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おれせん

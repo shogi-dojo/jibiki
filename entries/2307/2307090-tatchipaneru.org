@@ -1,0 +1,114 @@
+#+TITLE: タッチパネル
+#+JMDICT_ID: 2307090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タッチパネル
+#+ROMAJI: tatchipaneru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2307090-001
+:PROPERTIES:
+:TEXT: タッチパネル
+:NO_KANJI: false
+:END:
+** Reading rd-2307090-002
+:PROPERTIES:
+:TEXT: タッチ・パネル
+:NO_KANJI: false
+:END:
+
+* Sense s-2307090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e55ed527aa0c763d670d883e67824eac16e7e84b080022a59f71b943f1b5c587
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- touch panel
+** Ukrainian glosses
+*** uk-s-2307090-001-001
+:PROPERTIES:
+:END:
+- text :: сенсорна панель
+** Learner notes
+*** note-s-2307090-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2307090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅の券売機は、タッチパネルで操作する。
+- READING :: えきのけんばいきは、たっちぱねるでそうさする。
+- UK :: Квитковим автоматом на станції керують через сенсорну панель.
+- FOCUS :: タッチパネル
+
+* Sense s-2307090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f0ca8ae9c6a9a4b27957bb23af7b1cb1b0947867927a527ff9c5b31a1b4307de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2307090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Touchscreen
+** Ukrainian glosses
+
+* Sense s-2307090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f7cfce75c228f495cfdefaa45c19bd5eb71b0338970e448e526a46fa781a7674
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2307090-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: érintőképernyő
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2307090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2307090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: タッチパネル

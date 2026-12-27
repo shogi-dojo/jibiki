@@ -1,0 +1,158 @@
+#+TITLE: 人工言語
+#+JMDICT_ID: 2367170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じんこうげんご
+#+ROMAJI: jinkougengo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2367170-001
+:PROPERTIES:
+:TEXT: 人工言語
+:END:
+** Reading rd-2367170-001
+:PROPERTIES:
+:TEXT: じんこうげんご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2367170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 31a6eca1b5e17adc0ec854b6fbbfb0716e27e94c39a196a44f62b59f5508b64f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- artificial language (e.g. Esperanto)
+- constructed language
+- conlang
+** Ukrainian glosses
+*** uk-s-2367170-001-001
+:PROPERTIES:
+:END:
+- text :: штучна мова (наприклад, есперанто)
+** Learner notes
+*** note-s-2367170-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2367170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: エスペラントは、世界で一番有名な人工言語だ。
+- READING :: えすぺらんとは、せかいでいちばんゆうめいなじんこうげんごだ。
+- UK :: Есперанто — найвідоміша у світі штучна мова.
+- FOCUS :: 人工言語
+
+* Sense s-2367170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7174ada44bb144ac4c7c6c3c886e7609da7bdc75c24c052a6ac4ec6a98c24b66
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- language for defining structures, logic, etc. (e.g. XML, HTML, etc.)
+** Ukrainian glosses
+*** uk-s-2367170-002-001
+:PROPERTIES:
+:END:
+- text :: мова розмітки (XML, HTML тощо)
+** Learner notes
+*** note-s-2367170-002-001
+:PROPERTIES:
+:END:
+- UK :: ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2367170-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bae7e56f3652a5ccf64140894461b1d40443d7e961d06a39c83f7f4f99a93b0c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2367170-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: künstliche Sprache
+*** en-s-2367170-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kunstsprache
+** Ukrainian glosses
+
+* Sense s-2367170-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 83454bedca67830cc23605bf60cc1c68098bd1a5ffc836cbe28e203c0d1111df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2367170-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Computersprache
+*** en-s-2367170-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Programmiersprache
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2367170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2367170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: じんこうげんご

@@ -1,0 +1,88 @@
+#+TITLE: 外部結合
+#+JMDICT_ID: 2346230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいぶけつごう
+#+ROMAJI: gaibuketsugou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2346230-001
+:PROPERTIES:
+:TEXT: 外部結合
+:END:
+** Reading rd-2346230-001
+:PROPERTIES:
+:TEXT: がいぶけつごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2346230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fdb8c399c9012d6176085c67ed7aea27a8588f1240e65e4ed485932273005edb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- outer join (e.g. in relational database)
+- left outer join
+** Ukrainian glosses
+*** uk-s-2346230-001-001
+:PROPERTIES:
+:END:
+- text :: зовнішнє з'єднання (outer join у БД)
+** Learner notes
+*** note-s-2346230-001-001
+:PROPERTIES:
+:END:
+- UK :: ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2346230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二つの表を、外部結合でまとめた。
+- READING :: ふたつのひょうを、がいぶけつごうでまとめた。
+- UK :: Я об'єднав дві таблиці зовнішнім з'єднанням.
+- FOCUS :: 外部結合
+
+* Sense s-2346230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bc1646482c949f4744b5b8ba9b85b6aeb410eb2a92f3fdc01d66a8030ce7f15f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- external coupling
+- external linkage
+** Ukrainian glosses
+*** uk-s-2346230-002-001
+:PROPERTIES:
+:END:
+- text :: зовнішнє зв'язування
+** Learner notes
+*** note-s-2346230-002-001
+:PROPERTIES:
+:END:
+- UK :: ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+

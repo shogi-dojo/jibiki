@@ -1,0 +1,127 @@
+#+TITLE: ボイスメール
+#+JMDICT_ID: 2330320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ボイスメール
+#+ROMAJI: boisumeeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2330320-001
+:PROPERTIES:
+:TEXT: ボイスメール
+:NO_KANJI: false
+:END:
+** Reading rd-2330320-002
+:PROPERTIES:
+:TEXT: ボイス・メール
+:NO_KANJI: false
+:END:
+** Reading rd-2330320-003
+:PROPERTIES:
+:TEXT: ヴォイスメール
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-2330320-004
+:PROPERTIES:
+:TEXT: ボイスメイル
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2330320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db30ea5cc5ac58295d79cd3bc5fc83d207c89cea79818f96df02469fde33c793
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- voice mail
+- voicemail
+** Ukrainian glosses
+*** uk-s-2330320-001-001
+:PROPERTIES:
+:END:
+- text :: голосова пошта
+** Learner notes
+*** note-s-2330320-001-001
+:PROPERTIES:
+:END:
+- UK :: Телефонія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2330320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電話に出られなかったので、ボイスメールを聞いた。
+- READING :: でんわにでられなかったので、ぼいすめーるをきいた。
+- UK :: Я не зміг відповісти на дзвінок, тож прослухав голосову пошту.
+- FOCUS :: ボイスメール
+
+* Sense s-2330320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d4efdd8934c2b3b3f13707aa73622a7d7c5d9c49d42a6b58942d59de21b76727
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2330320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sprachpost
+*** en-s-2330320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sprachnachricht
+*** en-s-2330320-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Voicemail
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2330320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2330320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ボイスメール
