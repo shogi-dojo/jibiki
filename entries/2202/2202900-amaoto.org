@@ -1,0 +1,133 @@
+#+TITLE: 雨音
+#+JMDICT_ID: 2202900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまおと
+#+ROMAJI: amaoto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2202900-001
+:PROPERTIES:
+:TEXT: 雨音
+:END:
+** Reading rd-2202900-001
+:PROPERTIES:
+:TEXT: あまおと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2202900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ed05d58c72c560f850bca0698970518960648ad0539e26b29cf8bb0e021bd74
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sound of rainfall
+** Ukrainian glosses
+*** uk-s-2202900-001-001
+:PROPERTIES:
+:END:
+- text :: шум дощу
+** Learner notes
+*** note-s-2202900-001-001
+:PROPERTIES:
+:END:
+- UK :: Природа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2202900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨音を聞きながら本を読んだ。
+- READING :: あまおとをききながらほんをよんだ。
+- UK :: Я читав книжку під шум дощу.
+- FOCUS :: 雨音
+
+* Sense s-2202900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5e711dff2551a0b6e9d365425a7da2e4b442758a97a34c067a7fbe666680aba1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2202900-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geluid van de regen
+** Ukrainian glosses
+
+* Sense s-2202900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 29887229b390b82c33c841adc32745a995b818975c508c40dbc7e4ed6733476d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2202900-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geräusch des Regens (z.B. auf dem Dach od. am Fenster)
+** Ukrainian glosses
+
+* Sense s-2202900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f3079c881d7028cd742b1c188874203d701fafe7c60b4c5bdf82ee2a6fefdb0c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2202900-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sonido de la lluvia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2202900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2202900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あまおと

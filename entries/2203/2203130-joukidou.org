@@ -1,0 +1,106 @@
+#+TITLE: 上気道
+#+JMDICT_ID: 2203130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうきどう
+#+ROMAJI: joukidou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2203130-001
+:PROPERTIES:
+:TEXT: 上気道
+:END:
+** Reading rd-2203130-001
+:PROPERTIES:
+:TEXT: じょうきどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2203130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 38ec83d885b3418a6372fd3b09dc5574c7027ad7ede7fa45ec5566d64d38f362
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- upper respiratory tract
+- upper airway
+** Ukrainian glosses
+*** uk-s-2203130-001-001
+:PROPERTIES:
+:END:
+- text :: верхні дихальні шляхи
+** Learner notes
+*** note-s-2203130-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2203130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風邪は上気道の感染症だ。
+- READING :: かぜはじょうきどうのかんせんしょうだ。
+- UK :: Застуда — інфекція верхніх дихальних шляхів.
+- FOCUS :: 上気道
+
+* Sense s-2203130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 96045c82bd6706ebbb4f35ab276d2387376eff040f6f9fdf88255b9a606ca003
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2203130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: obere Luftwege
+*** en-s-2203130-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: obere Atemwege
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2203130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2203130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: じょうきどう

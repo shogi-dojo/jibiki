@@ -1,0 +1,132 @@
+#+TITLE: 当帰
+#+JMDICT_ID: 2201530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうき
+#+ROMAJI: touki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2201530-001
+:PROPERTIES:
+:TEXT: 当帰
+:END:
+** Reading rd-2201530-001
+:PROPERTIES:
+:TEXT: とうき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2201530-002
+:PROPERTIES:
+:TEXT: トウキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2201530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f626575ecd66183fffd48a7ae27ca9afce0275be585ed9db9dc8f6d60d99804e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- dong dang gui (aromatic herb similar to dong quai, Angelica acutiloba)
+** Ukrainian glosses
+*** uk-s-2201530-001-001
+:PROPERTIES:
+:END:
+- text :: дягель гострочастковий (токі)
+** Learner notes
+*** note-s-2201530-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина, ліки. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2201530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トウキの根は冷え性の薬になる。
+- READING :: とうきのねはひえしょうのくすりになる。
+- UK :: Корінь токі використовують як ліки від мерзлякуватості.
+- FOCUS :: トウキ
+
+* Sense s-2201530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 66f10009b56697e6b6e33a7d34f685929fdfef3a7e8a273470f58411b750b5db
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+*** Cross-references
+- 唐当帰
+** English glosses
+- dong quai (aromatic herb used to treat various gynecological symptoms, Angelica sinensis)
+** Ukrainian glosses
+*** uk-s-2201530-002-001
+:PROPERTIES:
+:END:
+- text :: дягель китайський
+** Learner notes
+*** note-s-2201530-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідковживане.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2201530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2201530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とうき
+** Accent accent-rd-2201530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2201530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トウキ

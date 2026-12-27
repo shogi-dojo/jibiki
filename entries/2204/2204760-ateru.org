@@ -1,0 +1,126 @@
+#+TITLE: 中てる
+#+JMDICT_ID: 2204760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あてる
+#+ROMAJI: ateru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2204760-001
+:PROPERTIES:
+:TEXT: 中てる
+:END:
+** Reading rd-2204760-001
+:PROPERTIES:
+:TEXT: あてる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2204760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0aaf2308760627b6d61eda8ecabca91f827f9b71d683b3ba7f63b1aa488baac3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+*** Cross-references
+- 当てる・1
+- 当てる・6
+** English glosses
+- to hit something aimed at (maliciously)
+- to hit a prize (lottery, etc.)
+** Ukrainian glosses
+*** uk-s-2204760-001-001
+:PROPERTIES:
+:END:
+- text :: влучити (у ціль); виграти (в лотерею)
+** Learner notes
+*** note-s-2204760-001-001
+:PROPERTIES:
+:END:
+- UK :: Дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2204760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: くじで一等を中てた。
+- READING :: くじでいっとうをあてた。
+- UK :: Я виграв у лотерею перший приз.
+- FOCUS :: 中てた
+
+* Sense s-2204760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f4b1deb135b1f9d981bb46c10d9d0381e9b87090986bcc4d7a86e44e3f848214
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2204760-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: acertar
+*** en-s-2204760-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: dar en
+*** en-s-2204760-002-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: atinar
+*** en-s-2204760-002-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adivinar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2204760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2204760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あてる

@@ -1,0 +1,131 @@
+#+TITLE: 唐人稗
+#+JMDICT_ID: 2202310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうじんびえ
+#+ROMAJI: toujinbie
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2202310-001
+:PROPERTIES:
+:TEXT: 唐人稗
+:END:
+** Reading rd-2202310-001
+:PROPERTIES:
+:TEXT: とうじんびえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2202310-002
+:PROPERTIES:
+:TEXT: トウジンビエ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2202310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca444785190692d02db070ffb10c9ef4aa96f80bcf7a78139f7af8222034e2e9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- pearl millet (Pennisetum glaucum)
+** Ukrainian glosses
+*** uk-s-2202310-001-001
+:PROPERTIES:
+:END:
+- text :: просо перлове (пеніцилярія)
+** Learner notes
+*** note-s-2202310-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2202310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トウジンビエはアフリカで主食にされている。
+- READING :: とうじんびえはあふりかでしゅしょくにされている。
+- UK :: В Африці перлове просо — основна їжа.
+- FOCUS :: トウジンビエ
+
+* Sense s-2202310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3afa6719f28841faa6d948fa21107c84a7c5fe348426e993133c5e42df36639f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2202310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Perlhirse
+*** en-s-2202310-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pennisetum glaucum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2202310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2202310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とうじんびえ
+** Accent accent-rd-2202310-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2202310-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トウジンビエ

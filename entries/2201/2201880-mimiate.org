@@ -1,0 +1,179 @@
+#+TITLE: 耳あて
+#+JMDICT_ID: 2201880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みみあて
+#+ROMAJI: mimiate
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2201880-001
+:PROPERTIES:
+:TEXT: 耳あて
+:END:
+** Written form wf-2201880-002
+:PROPERTIES:
+:TEXT: 耳当て
+:END:
+** Reading rd-2201880-001
+:PROPERTIES:
+:TEXT: みみあて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2201880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90954586bcf4275485b0549992abe24e11dbafe2d958c53431a0e5d2e7e57106
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- earmuffs (for protection against cold)
+- ear warmers
+** Ukrainian glosses
+*** uk-s-2201880-001-001
+:PROPERTIES:
+:END:
+- text :: навушники від холоду
+** Learner notes
+*** note-s-2201880-001-001
+:PROPERTIES:
+:END:
+- UK :: Одяг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2201880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒いので耳あてをして出かけた。
+- READING :: さむいのでみみあてをしてでかけた。
+- UK :: Було холодно, тож я вийшов у навушниках від морозу.
+- FOCUS :: 耳あて
+
+* Sense s-2201880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c605818db6cd9394ba5c1b91ece3b74f8c03930d09c3b2a887c826fcd7361c99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2201880-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oorklep
+*** en-s-2201880-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oorlap
+*** en-s-2201880-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oorbeschermer
+** Ukrainian glosses
+
+* Sense s-2201880-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 12e67103719621afd5fdbc9a46562a45aa5cb5d1878e08f4a7e94415803bff6a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2201880-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oorwarmer
+** Ukrainian glosses
+
+* Sense s-2201880-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7a988f8bd402d770772483ebf9075fa209cc45137ac32ba93b0c523cd10b0a67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2201880-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ohrenklappe
+*** en-s-2201880-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ohrenschützer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2201880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2201880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: みみあて
+** Accent accent-rd-2201880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2201880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: みみあて

@@ -1,0 +1,98 @@
+#+TITLE: エクスクラメーションマーク
+#+JMDICT_ID: 2203870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エクスクラメーションマーク
+#+ROMAJI: ekusukurameeshonmaaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2203870-001
+:PROPERTIES:
+:TEXT: エクスクラメーションマーク
+:NO_KANJI: false
+:END:
+** Reading rd-2203870-002
+:PROPERTIES:
+:TEXT: エクスクラメーション・マーク
+:NO_KANJI: false
+:END:
+
+* Sense s-2203870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e265763acf67a27732abb7d825129645483667640e3c075cd57dd2c7e4fba73d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 感嘆符
+** English glosses
+- exclamation mark
+** Ukrainian glosses
+*** uk-s-2203870-001-001
+:PROPERTIES:
+:END:
+- text :: знак оклику
+** Learner notes
+*** note-s-2203870-001-001
+:PROPERTIES:
+:END:
+- UK :: Друкарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2203870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 文の最後にエクスクラメーションマークを付けた。
+- READING :: ぶんのさいごにえくすくらめーしょんまーくをつけた。
+- UK :: Я поставив у кінці речення знак оклику.
+- FOCUS :: エクスクラメーションマーク
+
+* Sense s-2203870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7eb33413351c373ef50c461ea23ee18845c6f78398513f8c5255c7a4c4297535
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2203870-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: signo de exclamación
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2203870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2203870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 10
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: エクスクラメーションマーク

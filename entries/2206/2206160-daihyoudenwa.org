@@ -1,0 +1,121 @@
+#+TITLE: 代表電話
+#+JMDICT_ID: 2206160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいひょうでんわ
+#+ROMAJI: daihyoudenwa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2206160-001
+:PROPERTIES:
+:TEXT: 代表電話
+:END:
+** Reading rd-2206160-001
+:PROPERTIES:
+:TEXT: だいひょうでんわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2206160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ffb15a7bd01373fec15320e3b4eb0b8859eb45629b9bdd6fc9aa734ac578d22e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- switchboard
+** Ukrainian glosses
+*** uk-s-2206160-001-001
+:PROPERTIES:
+:END:
+- text :: комутатор; головний телефон установи
+** Learner notes
+*** note-s-2206160-001-001
+:PROPERTIES:
+:END:
+- UK :: Робота.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2206160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社の代表電話に問い合わせた。
+- READING :: かいしゃのだいひょうでんわにといあわせた。
+- UK :: Я зателефонував на головний номер компанії.
+- FOCUS :: 代表電話
+
+* Sense s-2206160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9e84fde1f03ad0bda6eb3c582522a6be6018b55b4f8568f5025004bc8e8f28d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2206160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hauptrufnummer
+*** en-s-2206160-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hauptnummer
+*** en-s-2206160-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zentrale Telefonnummer
+*** en-s-2206160-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sammelrufnummer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2206160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2206160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: だいひょうでんわ

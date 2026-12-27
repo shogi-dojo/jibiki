@@ -1,0 +1,105 @@
+#+TITLE: 放射年代
+#+JMDICT_ID: 2205730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうしゃねんだい
+#+ROMAJI: houshanendai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2205730-001
+:PROPERTIES:
+:TEXT: 放射年代
+:END:
+** Reading rd-2205730-001
+:PROPERTIES:
+:TEXT: ほうしゃねんだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2205730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a055af3c09c7a60242e258684d5f07f1b2b0fe09414b748b52f441d8ed9dc18
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- radiometric age
+** Ukrainian glosses
+*** uk-s-2205730-001-001
+:PROPERTIES:
+:END:
+- text :: радіометричний вік
+** Learner notes
+*** note-s-2205730-001-001
+:PROPERTIES:
+:END:
+- UK :: Геологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2205730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 岩石の放射年代を測定した。
+- READING :: がんせきのほうしゃねんだいをそくていした。
+- UK :: Визначили радіометричний вік гірської породи.
+- FOCUS :: 放射年代
+
+* Sense s-2205730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 37c0a25fad7f105cbed52d4ec370bff670000367f8c1bc8b30495d5ec6969e8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2205730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: radiometrisches Alter
+*** en-s-2205730-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: absolutes Alter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2205730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2205730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほうしゃねんだい

@@ -1,0 +1,105 @@
+#+TITLE: ゴート語
+#+JMDICT_ID: 2205070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゴートご
+#+ROMAJI: gootogo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2205070-001
+:PROPERTIES:
+:TEXT: ゴート語
+:END:
+** Reading rd-2205070-001
+:PROPERTIES:
+:TEXT: ゴートご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2205070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80fa6c248c00d3e3652d9dd45276086f515f0e4efe18be7a7af3bb8c47bdafbe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Gothic (language)
+** Ukrainian glosses
+*** uk-s-2205070-001-001
+:PROPERTIES:
+:END:
+- text :: готська мова
+** Learner notes
+*** note-s-2205070-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2205070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゴート語は聖書の翻訳で知られている。
+- READING :: ごーとごはせいしょのほんやくでしられている。
+- UK :: Готська мова відома завдяки перекладу Біблії.
+- FOCUS :: ゴート語
+
+* Sense s-2205070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a5c03122f4eb766abd0c7bd8457430243d7b3ae542529cd306f81fcb564e5d54
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2205070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gotisch
+*** en-s-2205070-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gotische Sprache
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2205070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2205070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゴートご

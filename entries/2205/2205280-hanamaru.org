@@ -1,0 +1,139 @@
+#+TITLE: 花丸
+#+JMDICT_ID: 2205280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなまる
+#+ROMAJI: hanamaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2205280-001
+:PROPERTIES:
+:TEXT: 花丸
+:END:
+** Written form wf-2205280-002
+:PROPERTIES:
+:TEXT: 花まる
+:END:
+** Written form wf-2205280-003
+:PROPERTIES:
+:TEXT: 花マル
+:END:
+*** Information
+- sK
+** Reading rd-2205280-001
+:PROPERTIES:
+:TEXT: はなまる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2205280-002
+:PROPERTIES:
+:TEXT: ハナマル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2205280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 73da98936cceb0b852b55cd6d10091b75501e425604965469f6698c424cf5c6f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- encircled flower seal (equiv. of a gold star awarded to children for good work at school)
+** Ukrainian glosses
+*** uk-s-2205280-001-001
+:PROPERTIES:
+:END:
+- text :: «ханамару» (квіточка-печатка за гарну роботу в школі)
+** Learner notes
+*** note-s-2205280-001-001
+:PROPERTIES:
+:END:
+- UK :: Освіта.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2205280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生がノートに花丸をつけてくれた。
+- READING :: せんせいがのーとにはなまるをつけてくれた。
+- UK :: У зошиті мені поставили квіточку за гарну роботу.
+- FOCUS :: 花丸
+
+* Sense s-2205280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e7f115eddc870f2429b64955a702466901df4507fb2abcc6d2f17e74bd3a58b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2205280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blütenkreis
+*** en-s-2205280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bienchen (als Lob für gute Leistungen eines Kindes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2205280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2205280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はなまる
+** Accent accent-rd-2205280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2205280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハナマル

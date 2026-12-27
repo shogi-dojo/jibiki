@@ -1,0 +1,107 @@
+#+TITLE: ディアスポラ
+#+JMDICT_ID: 2205150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ディアスポラ
+#+ROMAJI: diasupora
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2205150-001
+:PROPERTIES:
+:TEXT: ディアスポラ
+:NO_KANJI: false
+:END:
+
+* Sense s-2205150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b8a1c8c0cd01880192d06c40fcd00f5c75929271fc4d6d20eb2d74d5a8dabe34
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2205150-001-001
+:PROPERTIES:
+:LANG: gre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- diaspora
+** Ukrainian glosses
+*** uk-s-2205150-001-001
+:PROPERTIES:
+:END:
+- text :: діаспора
+** Learner notes
+*** note-s-2205150-001-001
+:PROPERTIES:
+:END:
+- UK :: Суспільство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2205150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カナダには大きなウクライナ人のディアスポラがある。
+- READING :: かなだにはおおきなうくらいなじんのでぃあすぽらがある。
+- UK :: У Канаді велика українська діаспора.
+- FOCUS :: ディアスポラ
+
+* Sense s-2205150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 845945e193488085a5c82ee39c9fa52bc1098167fc0da2db68746c5c2a44c54c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2205150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Diaspora (religiöse, konfessionelle und
+*** en-s-2205150-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: oder nationale Minderheit; insbes. der Juden)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2205150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2205150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ディアスポラ
