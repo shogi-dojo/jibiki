@@ -1,0 +1,139 @@
+#+TITLE: 真昆布
+#+JMDICT_ID: 2420300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まこんぶ
+#+ROMAJI: makonbu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2420300-001
+:PROPERTIES:
+:TEXT: 真昆布
+:END:
+** Reading rd-2420300-001
+:PROPERTIES:
+:TEXT: まこんぶ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2420300-002
+:PROPERTIES:
+:TEXT: マコンブ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2420300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 52529f2890e25c6a071e5f898455d8e05a138df53846ba6f67f87a36d046d4e9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese kelp (Laminaria japonica)
+** Ukrainian glosses
+*** uk-s-2420300-001-001
+:PROPERTIES:
+:END:
+- text :: японська ламінарія (комбу)
+** Learner notes
+*** note-s-2420300-001-001
+:PROPERTIES:
+:END:
+- UK :: Водорості; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2420300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マコンブは、だしを取るのによく使われる。
+- READING :: まこんぶは、だしをとるのによくつかわれる。
+- UK :: Японську ламінарію часто використовують для бульйону даші.
+- FOCUS :: マコンブ
+
+* Sense s-2420300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8718810b2b5bddf649af8bdb100df487ad35ac6aa4c85ad8ae738704e306dcb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2420300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ma・konbu
+*** en-s-2420300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Laminaria
+*** en-s-2420300-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Laminaria japonica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2420300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2420300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まこんぶ
+** Accent accent-rd-2420300-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2420300-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: マコンブ

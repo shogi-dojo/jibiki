@@ -1,0 +1,99 @@
+#+TITLE: 神楽歌
+#+JMDICT_ID: 2415260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かぐらうた
+#+ROMAJI: kagurauta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2415260-001
+:PROPERTIES:
+:TEXT: 神楽歌
+:END:
+** Reading rd-2415260-001
+:PROPERTIES:
+:TEXT: かぐらうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2415260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d75531130c4ee146d952a110e69c9ed90f8c154e4a5aaa0ab4174deb1a6e2f0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 神楽
+** English glosses
+- kagura song
+** Ukrainian glosses
+*** uk-s-2415260-001-001
+:PROPERTIES:
+:END:
+- text :: кагура-ута (пісня обрядових танців кагура)
+** Learner notes
+*** note-s-2415260-001-001
+:PROPERTIES:
+:END:
+- UK :: Синто, музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2415260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 神社のお祭りで、古い神楽歌が歌われた。
+- READING :: じんじゃのおまつりで、ふるいかぐらうたがうたわれた。
+- UK :: На святі в святилищі виконали старовинну пісню кагура.
+- FOCUS :: 神楽歌
+
+* Sense s-2415260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d4e9592eefeafed593afa410f0ffddfdc9f78ec863e26ed6a89a7d2f5879fd7c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2415260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lied für Kagura
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2415260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2415260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かぐらうた

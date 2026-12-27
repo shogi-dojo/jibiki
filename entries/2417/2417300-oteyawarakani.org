@@ -1,0 +1,179 @@
+#+TITLE: お手柔らかに
+#+JMDICT_ID: 2417300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おてやわらかに
+#+ROMAJI: oteyawarakani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2417300-001
+:PROPERTIES:
+:TEXT: お手柔らかに
+:END:
+** Written form wf-2417300-002
+:PROPERTIES:
+:TEXT: 御手柔らかに
+:END:
+*** Information
+- sK
+** Reading rd-2417300-001
+:PROPERTIES:
+:TEXT: おてやわらかに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2417300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e78e04a379ecd4013663876c2efb7d0fc2a27036b198b7294d56d2d6242ffdb7
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+** English glosses
+- gently
+- mildly
+- leniently
+** Ukrainian glosses
+*** uk-s-2417300-001-001
+:PROPERTIES:
+:END:
+- text :: лагідно; м'яко
+** Learner notes
+*** note-s-2417300-001-001
+:PROPERTIES:
+:END:
+- UK :: Прислівник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2417300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 69427fb381cb6dd0883b74bf0ab4a2f8fefe5683588dac6a3febb0b404f23574
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- don't be too hard on me (us, them)
+- go easy on me
+** Ukrainian glosses
+*** uk-s-2417300-002-001
+:PROPERTIES:
+:END:
+- text :: «не будьте зі мною надто суворі»
+** Learner notes
+*** note-s-2417300-002-001
+:PROPERTIES:
+:END:
+- UK :: Ввічливий вислів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2417300-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 初めての試合なので、どうかお手柔らかにお願いします。
+- READING :: はじめてのしあいなので、どうかおてやわらかにおねがいします。
+- UK :: Це мій перший матч, тож, будь ласка, не будьте надто суворі.
+- FOCUS :: お手柔らかに
+
+* Sense s-2417300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2ca3702eaaed46a8b5ce340510ae06e4f5e5834a3a53c01f30dac1c5f840230f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2417300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sanft
+*** en-s-2417300-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: freundlich
+*** en-s-2417300-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht streng
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2417300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2417300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 7
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おてやわらかに
+** Accent accent-rd-2417300-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2417300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おてやわらかに
+** Accent accent-rd-2417300-001-003
+:PROPERTIES:
+:TARGET_ID: rd-2417300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おてやわらかに

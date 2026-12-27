@@ -1,0 +1,101 @@
+#+TITLE: カミン
+#+JMDICT_ID: 2415620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カミン
+#+ROMAJI: kamin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2415620-001
+:PROPERTIES:
+:TEXT: カミン
+:NO_KANJI: false
+:END:
+
+* Sense s-2415620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 857791af3175db21364db8a03e1f21ec911d209464249389b3898d0ca4b59156
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- チムニー
+*** Language sources
+**** Language source ls-s-2415620-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Kamin
+** English glosses
+- chimney (narrow cleft used to climb a rock face)
+** Ukrainian glosses
+*** uk-s-2415620-001-001
+:PROPERTIES:
+:END:
+- text :: комин (вузька розщелина для лазіння)
+** Learner notes
+*** note-s-2415620-001-001
+:PROPERTIES:
+:END:
+- UK :: Альпінізм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2415620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カミンの中は狭くて、ザックが引っかかった。
+- READING :: かみんのなかはせまくて、ざっくがひっかかった。
+- UK :: У комині було тісно, і наплічник зачепився.
+- FOCUS :: カミン
+
+* Sense s-2415620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 363ebd3d1cb4b6c398f3414c5783b699804ffdb0283e2bea3bd851eb99765534
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2415620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kamin (steile und enge Felsenspalte)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2415620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2415620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カミン

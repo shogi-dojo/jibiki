@@ -1,0 +1,85 @@
+#+TITLE: 才取会員
+#+JMDICT_ID: 2416200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいとりかいいん
+#+ROMAJI: saitorikaiin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2416200-001
+:PROPERTIES:
+:TEXT: 才取会員
+:END:
+** Written form wf-2416200-002
+:PROPERTIES:
+:TEXT: 才取り会員
+:END:
+** Reading rd-2416200-001
+:PROPERTIES:
+:TEXT: さいとりかいいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2416200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 862536e1980178933417738a46b81b65ea16aae24643382319ff7820ec458ac8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Dialects
+- ktb
+** English glosses
+- stock exchange member who facilitates trading by matching buy and sell orders (similar to an NYSE specialist)
+** Ukrainian glosses
+*** uk-s-2416200-001-001
+:PROPERTIES:
+:END:
+- text :: член біржі-посередник (зводить заявки купівлі й продажу)
+** Learner notes
+*** note-s-2416200-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2416200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の証券取引所では、才取会員が売りと買いを結びつけていた。
+- READING :: むかしのしょうけんとりひきじょでは、さいとりかいいんがうりとかいをむすびつけていた。
+- UK :: Колись на фондовій біржі посередники зводили заявки на купівлю й продаж.
+- FOCUS :: 才取会員
+
+* Pronunciation
+** Accent accent-rd-2416200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2416200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さいとりかいいん

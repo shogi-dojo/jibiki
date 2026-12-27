@@ -1,0 +1,159 @@
+#+TITLE: シュルント
+#+JMDICT_ID: 2415660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シュルント
+#+ROMAJI: shurunto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2415660-001
+:PROPERTIES:
+:TEXT: シュルント
+:NO_KANJI: false
+:END:
+
+* Sense s-2415660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f2752060cc78f366c1380c301aecc19862d194406a59c4796e4ebc8c583e52a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ベルクシュルント
+*** Language sources
+**** Language source ls-s-2415660-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- schrund (crevasse, esp. a bergschrund, a crevasse near the head of a glacier)
+** Ukrainian glosses
+*** uk-s-2415660-001-001
+:PROPERTIES:
+:END:
+- text :: шрунд (тріщина, переважно бергшрунд)
+** Learner notes
+*** note-s-2415660-001-001
+:PROPERTIES:
+:END:
+- UK :: Альпінізм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2415660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雪に隠れたシュルントに、足を取られそうになった。
+- READING :: ゆきにかくれたしゅるんとに、あしをとられそうになった。
+- UK :: Я ледь не провалився в засипаний снігом шрунд.
+- FOCUS :: シュルント
+
+* Sense s-2415660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5a8f7996ce85540515ed516b286ab18d54fb5ed95270f1b512227a67e70b10ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2415660-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: crevasse
+*** en-s-2415660-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gletsjerspleet
+*** en-s-2415660-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bergspleet
+** Ukrainian glosses
+
+* Sense s-2415660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 13c6689d077a6f3e671e5e660817c2dbf7f251028a28290f598d3c1776f4b371
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2415660-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bergschrund
+*** en-s-2415660-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schrunde
+*** en-s-2415660-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schrund
+*** en-s-2415660-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gletscherspalte (an der Grenze zwischen bewegtem und am Fels festgefrorenem Eis eines Gletschers)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2415660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2415660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シュルント

@@ -1,0 +1,102 @@
+#+TITLE: 神典
+#+JMDICT_ID: 2415240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんてん
+#+ROMAJI: shinten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2415240-001
+:PROPERTIES:
+:TEXT: 神典
+:END:
+** Reading rd-2415240-001
+:PROPERTIES:
+:TEXT: しんてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2415240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 659b84531ee44b33ab92a431f9330fd0b61aed741ba9fb085ca67c4918be9fc7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- writings about the gods
+** Ukrainian glosses
+*** uk-s-2415240-001-001
+:PROPERTIES:
+:END:
+- text :: писання про богів
+** Learner notes
+*** note-s-2415240-001-001
+:PROPERTIES:
+:END:
+- UK :: Релігія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2415240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b43d0060f3ade4634c954d8ff09d7c5119cf65a6d357038729c14500717af8c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Shinto scripture (e.g. the Kojiki)
+** Ukrainian glosses
+*** uk-s-2415240-002-001
+:PROPERTIES:
+:END:
+- text :: синтоїстські писання (напр. «Кодзікі»)
+** Learner notes
+*** note-s-2415240-002-001
+:PROPERTIES:
+:END:
+- UK :: Синто.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2415240-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古事記は、大切な神典の一つとされている。
+- READING :: こじきは、たいせつなしんてんのひとつとされている。
+- UK :: «Кодзікі» вважають одним із важливих синтоїстських писань.
+- FOCUS :: 神典
+
+* Pronunciation
+** Accent accent-rd-2415240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2415240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しんてん

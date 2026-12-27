@@ -1,0 +1,215 @@
+#+TITLE: 仇する
+#+JMDICT_ID: 2414490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あだする
+#+ROMAJI: adasuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2414490-001
+:PROPERTIES:
+:TEXT: 仇する
+:END:
+** Written form wf-2414490-002
+:PROPERTIES:
+:TEXT: 寇する
+:END:
+** Reading rd-2414490-001
+:PROPERTIES:
+:TEXT: あだする
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2414490-002
+:PROPERTIES:
+:TEXT: あたする
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2414490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3efc2ffa3fc1d7f8956e7a541e740e4eb96d0aa5db1bc63f77ac0fefa50ea070
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-i
+- vi
+- vt
+** English glosses
+- to harm
+- to injure
+- to damage
+** Ukrainian glosses
+*** uk-s-2414490-001-001
+:PROPERTIES:
+:END:
+- text :: шкодити; кривдити
+** Learner notes
+*** note-s-2414490-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2414490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 親切のつもりが、かえって彼に仇する結果になった。
+- READING :: しんせつのつもりが、かえってかれにあだするけっかになった。
+- UK :: Хотів зробити добро, а вийшло навпаки — тільки нашкодив йому.
+- FOCUS :: 仇する
+
+* Sense s-2414490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bd17031f1f60beb17281da624a33e2fcb9f99625322a2de57cc3ca5f2a17ed0a
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-i
+- vi
+- vt
+** English glosses
+- to invade
+- to raid
+** Ukrainian glosses
+*** uk-s-2414490-002-001
+:PROPERTIES:
+:END:
+- text :: нападати
+** Learner notes
+*** note-s-2414490-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2414490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 61e3a6ab7b7a29556d61e29830ab5cc6fb80dce637a16ff8d520ef1fabce1eac
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-i
+- vi
+- vt
+** English glosses
+- to oppose
+- to rise against
+** Ukrainian glosses
+*** uk-s-2414490-003-001
+:PROPERTIES:
+:END:
+- text :: повставати проти
+** Learner notes
+*** note-s-2414490-003-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2414490-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4c68e64d0d3cfeeb1850579fe26de8688def7470e63bb805117e33d9cea401cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2414490-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schaden
+*** en-s-2414490-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schaden zufügen
+** Ukrainian glosses
+
+* Sense s-2414490-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 49da21bafe3c0b75dd97e870e97cad99145da52f0e108237cad8d8503112bfcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2414490-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eindringen
+*** en-s-2414490-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einfallen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2414490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2414490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あだする
+** Accent accent-rd-2414490-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2414490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あだする

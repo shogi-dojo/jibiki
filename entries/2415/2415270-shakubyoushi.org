@@ -1,0 +1,108 @@
+#+TITLE: 笏拍子
+#+JMDICT_ID: 2415270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃくびょうし
+#+ROMAJI: shakubyoushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2415270-001
+:PROPERTIES:
+:TEXT: 笏拍子
+:END:
+** Written form wf-2415270-002
+:PROPERTIES:
+:TEXT: 尺拍子
+:END:
+** Reading rd-2415270-001
+:PROPERTIES:
+:TEXT: しゃくびょうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2415270-002
+:PROPERTIES:
+:TEXT: さくほうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2415270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d25f32c3851d681b6ff94cd4a7cc63b0be95ffdf7cf18ad6d43179c66692fdf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- clapper (two long pieces of wood that are clapped together; used in gagaku, etc.)
+** Ukrainian glosses
+*** uk-s-2415270-001-001
+:PROPERTIES:
+:END:
+- text :: сяку-бьосі (дерев'яні тріскачки для ґаґаку)
+** Learner notes
+*** note-s-2415270-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2415270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 歌い手は、笏拍子を打ちながら歌った。
+- READING :: うたいては、しゃくびょうしをうちながらうたった。
+- UK :: Співак виконував пісню, вистукуючи ритм дерев'яними тріскачками.
+- FOCUS :: 笏拍子
+
+* Sense s-2415270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9ac77f5c9505cae43bb43f3e33e6a8db108bf0b9910ac07e613c11d95399f527
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2415270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shaku・byōshi (trad. japan. Schlaginstrument)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2415270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2415270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しゃくびょうし

@@ -1,0 +1,115 @@
+#+TITLE: こま結び
+#+JMDICT_ID: 2414640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こまむすび
+#+ROMAJI: komamusubi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2414640-001
+:PROPERTIES:
+:TEXT: こま結び
+:END:
+** Written form wf-2414640-002
+:PROPERTIES:
+:TEXT: 細結び
+:END:
+** Written form wf-2414640-003
+:PROPERTIES:
+:TEXT: 小間結び
+:END:
+** Reading rd-2414640-001
+:PROPERTIES:
+:TEXT: こまむすび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2414640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2aaf2d259ee026764d09c02d8b00d308a477bae4a80482c9c48f7ab04536bdb5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reef knot
+- flat knot
+- square knot
+** Ukrainian glosses
+*** uk-s-2414640-001-001
+:PROPERTIES:
+:END:
+- text :: прямий (рифовий) вузол
+** Learner notes
+*** note-s-2414640-001-001
+:PROPERTIES:
+:END:
+- UK :: Побут.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2414640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ふろしきの端を、こま結びでしっかり結んだ。
+- READING :: ふろしきのはしを、こまむすびでしっかりむすんだ。
+- UK :: Я міцно зав'язав кінці фурошікі прямим вузлом.
+- FOCUS :: こま結び
+
+* Sense s-2414640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 494160c39f071a359bea643c5ba23f8727355ab895c8c05a17604626570848d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2414640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fester Knoten
+*** en-s-2414640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doppelknoten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2414640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2414640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こまむすび
