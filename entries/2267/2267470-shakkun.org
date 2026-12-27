@@ -1,0 +1,79 @@
+#+TITLE: 借訓
+#+JMDICT_ID: 2267470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃっくん
+#+ROMAJI: shakkun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2267470-001
+:PROPERTIES:
+:TEXT: 借訓
+:END:
+** Reading rd-2267470-001
+:PROPERTIES:
+:TEXT: しゃっくん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2267470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ca62c9a0a08bd91e5c81b13a5a8f95e8ae1b046abd5416570d400a3ec7236757
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- using the Japanese-reading of kanji to represent native Japanese words (irrespective of the kanji's actual meaning)
+** Ukrainian glosses
+*** uk-s-2267470-001-001
+:PROPERTIES:
+:END:
+- text :: фонетичне використання японського читання ієрогліфа
+** Learner notes
+*** note-s-2267470-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістика; манйоґана.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2267470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 万葉集には、借訓を使った遊びのような書き方もある。
+- READING :: まんようしゅうには、しゃっくんをつかったあそびのようなかきかたもある。
+- UK :: У «Манйосю» трапляються й грайливі записи, де японське читання ієрогліфа використано лише як звук.
+- FOCUS :: 借訓
+
+* Pronunciation
+** Accent accent-rd-2267470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2267470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しゃっくん

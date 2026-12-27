@@ -1,0 +1,165 @@
+#+TITLE: 漬く
+#+JMDICT_ID: 2262520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つく
+#+ROMAJI: tsuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262520-001
+:PROPERTIES:
+:TEXT: 漬く
+:END:
+** Written form wf-2262520-002
+:PROPERTIES:
+:TEXT: 浸く
+:END:
+** Reading rd-2262520-001
+:PROPERTIES:
+:TEXT: つく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3b7251fcf2e5cd62672ffde72ea3ef7afb592ca021e0ba2c776a3523d0a8e893
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+** English glosses
+- to be immersed
+** Ukrainian glosses
+*** uk-s-2262520-001-001
+:PROPERTIES:
+:END:
+- text :: бути зануреним
+** Learner notes
+*** note-s-2262520-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2262520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b01070fcbf7783e44006a4b4ae27cc45c38d156b53106113ebd201c284713c96
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- 漬く
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- v5k
+- vi
+** English glosses
+- to be pickled
+** Ukrainian glosses
+*** uk-s-2262520-002-001
+:PROPERTIES:
+:END:
+- text :: засолитися; замаринуватися
+** Learner notes
+*** note-s-2262520-002-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262520-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母のぬか漬けが、ちょうどよく漬いた。
+- READING :: ははのぬかづけが、ちょうどよくついた。
+- UK :: Мамині соління в рисових висівках саме добре засолилися.
+- FOCUS :: 漬いた
+
+* Sense s-2262520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9c9f91cea173039bf47974c4c707aa4235c4a4797e38afc7465eec0f31a08994
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262520-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: eingetaucht werden
+*** en-s-2262520-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nass werden
+** Ukrainian glosses
+
+* Sense s-2262520-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7ec0ccdea09f8650c7abc00740d490e7cca3abcae3f073476087b88cb231058e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262520-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einlegen
+*** en-s-2262520-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: marinieren
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つく

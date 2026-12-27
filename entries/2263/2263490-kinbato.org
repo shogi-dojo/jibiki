@@ -1,0 +1,105 @@
+#+TITLE: 金鳩
+#+JMDICT_ID: 2263490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きんばと
+#+ROMAJI: kinbato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263490-001
+:PROPERTIES:
+:TEXT: 金鳩
+:END:
+** Reading rd-2263490-001
+:PROPERTIES:
+:TEXT: きんばと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2263490-002
+:PROPERTIES:
+:TEXT: キンバト
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 42ab3ef8cbe20f1db7bde6b4a88bfde3284842245f90f2e91e2d621aee0fd44f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- emerald dove (Chalcophaps indica)
+** Ukrainian glosses
+*** uk-s-2263490-001-001
+:PROPERTIES:
+:END:
+- text :: смарагдовий голуб
+** Learner notes
+*** note-s-2263490-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 沖縄の森で、緑色のキンバトを見かけた。
+- READING :: おきなわのもりで、みどりいろのきんばとをみかけた。
+- UK :: В окінавському лісі я помітив зеленого смарагдового голуба.
+- FOCUS :: キンバト
+
+* Pronunciation
+** Accent accent-rd-2263490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きんばと
+** Accent accent-rd-2263490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2263490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キンバト

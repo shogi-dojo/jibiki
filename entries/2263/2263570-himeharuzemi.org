@@ -1,0 +1,105 @@
+#+TITLE: 姫春蝉
+#+JMDICT_ID: 2263570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひめはるぜみ
+#+ROMAJI: himeharuzemi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263570-001
+:PROPERTIES:
+:TEXT: 姫春蝉
+:END:
+** Reading rd-2263570-001
+:PROPERTIES:
+:TEXT: ひめはるぜみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2263570-002
+:PROPERTIES:
+:TEXT: ヒメハルゼミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a1e3bd29a5c6573a51413f281f4f25386bba454370c03ac2c9452c3d5c7d33fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Euterpnosia chibensis (species of cicada)
+** Ukrainian glosses
+*** uk-s-2263570-001-001
+:PROPERTIES:
+:END:
+- text :: цикада Euterpnosia chibensis
+** Learner notes
+*** note-s-2263570-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 初夏の林で、ヒメハルゼミが一斉に鳴き始めた。
+- READING :: しょかのはやしで、ひめはるぜみがいっせいになきはじめた。
+- UK :: На початку літа в гаю раптом разом застрекотали цикади.
+- FOCUS :: ヒメハルゼミ
+
+* Pronunciation
+** Accent accent-rd-2263570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひめはるぜみ
+** Accent accent-rd-2263570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2263570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヒメハルゼミ

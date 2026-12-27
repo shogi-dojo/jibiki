@@ -1,0 +1,118 @@
+#+TITLE: 出隅
+#+JMDICT_ID: 2262550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ですみ
+#+ROMAJI: desumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262550-001
+:PROPERTIES:
+:TEXT: 出隅
+:END:
+** Written form wf-2262550-002
+:PROPERTIES:
+:TEXT: 出角
+:END:
+** Reading rd-2262550-001
+:PROPERTIES:
+:TEXT: ですみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2262550-002
+:PROPERTIES:
+:TEXT: でずみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1ddc75aed60d992f44be0018fd4c5e86ebf09df02f0bd8fe94d9897eb48cf425
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 入隅
+** English glosses
+- external corner angle of two walls, planes, etc.
+** Ukrainian glosses
+*** uk-s-2262550-001-001
+:PROPERTIES:
+:END:
+- text :: зовнішній кут (стін)
+** Learner notes
+*** note-s-2262550-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 壁の出隅に、保護用のテープを貼った。
+- READING :: かべのですみに、ほごようのてーぷをはった。
+- UK :: На зовнішній кут стіни я наклеїв захисну стрічку.
+- FOCUS :: 出隅
+
+* Sense s-2262550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e52cc512827701e2095fa50f7ad50a80121b5103ef4f0a355e3e09c6e515a0ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Außenwinkel
+*** en-s-2262550-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Außenecke
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ですみ

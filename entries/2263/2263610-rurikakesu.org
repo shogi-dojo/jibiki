@@ -1,0 +1,105 @@
+#+TITLE: 瑠璃懸巣
+#+JMDICT_ID: 2263610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: るりかけす
+#+ROMAJI: rurikakesu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263610-001
+:PROPERTIES:
+:TEXT: 瑠璃懸巣
+:END:
+** Reading rd-2263610-001
+:PROPERTIES:
+:TEXT: るりかけす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2263610-002
+:PROPERTIES:
+:TEXT: ルリカケス
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 824a324c29eb45f48879d480152aada21249f8bf90e1c44343f33a5ddf7021df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Lidth's jay (Garrulus lidthi)
+** Ukrainian glosses
+*** uk-s-2263610-001-001
+:PROPERTIES:
+:END:
+- text :: сойка Лідта
+** Learner notes
+*** note-s-2263610-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 奄美大島の森で、青く美しいルリカケスを見た。
+- READING :: あまみおおしまのもりで、あおくうつくしいるりかけすをみた。
+- UK :: У лісі на Амамі-Осіма я бачив гарну синю сойку Лідта.
+- FOCUS :: ルリカケス
+
+* Pronunciation
+** Accent accent-rd-2263610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: るりかけす
+** Accent accent-rd-2263610-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2263610-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ルリカケス

@@ -1,0 +1,105 @@
+#+TITLE: 丸葉朝顔
+#+JMDICT_ID: 2262840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まるばあさがお
+#+ROMAJI: marubaasagao
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262840-001
+:PROPERTIES:
+:TEXT: 丸葉朝顔
+:END:
+** Reading rd-2262840-001
+:PROPERTIES:
+:TEXT: まるばあさがお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2262840-002
+:PROPERTIES:
+:TEXT: マルバアサガオ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f1e87ca81b6960473813a96a3027be3243709d369e9405145fd8bce868ea518
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common morning glory (Ipomoea purpurea)
+** Ukrainian glosses
+*** uk-s-2262840-001-001
+:PROPERTIES:
+:END:
+- text :: іпомея пурпурова
+** Learner notes
+*** note-s-2262840-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マルバアサガオは、丸い葉が特徴だ。
+- READING :: まるばあさがおは、まるいはがとくちょうだ。
+- UK :: Пурпурову іпомею легко впізнати за круглим листям.
+- FOCUS :: マルバアサガオ
+
+* Pronunciation
+** Accent accent-rd-2262840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まるばあさがお
+** Accent accent-rd-2262840-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2262840-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: マルバアサガオ

@@ -1,0 +1,113 @@
+#+TITLE: 我にもなく
+#+JMDICT_ID: 2263640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: われにもなく
+#+ROMAJI: warenimonaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263640-001
+:PROPERTIES:
+:TEXT: 我にもなく
+:END:
+** Written form wf-2263640-002
+:PROPERTIES:
+:TEXT: 我にも無く
+:END:
+** Reading rd-2263640-001
+:PROPERTIES:
+:TEXT: われにもなく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2554f1e9f635ae38e4a85147c4e23c63bf447bb6d91e574195b7ac877105f291
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Cross-references
+- 我にも非ず
+** English glosses
+- in spite of oneself
+- absently
+- involuntarily
+** Ukrainian glosses
+*** uk-s-2263640-001-001
+:PROPERTIES:
+:END:
+- text :: мимоволі; сам того не бажаючи
+** Learner notes
+*** note-s-2263640-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その話を聞いて、我にもなく涙がこぼれた。
+- READING :: そのはなしをきいて、われにもなくなみだがこぼれた。
+- UK :: Почувши ту історію, я мимоволі заплакав.
+- FOCUS :: 我にもなく
+
+* Sense s-2263640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6cd96b72b31dd75aa7e4b5da8574a1d8768ad580fe062eb03ca38130e7eec8da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unwillkürlich
+*** en-s-2263640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nicht umhin können
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2263640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: われにもなく

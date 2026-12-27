@@ -1,0 +1,127 @@
+#+TITLE: 伊集
+#+JMDICT_ID: 2262770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いじゅ
+#+ROMAJI: iju
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262770-001
+:PROPERTIES:
+:TEXT: 伊集
+:END:
+** Reading rd-2262770-001
+:PROPERTIES:
+:TEXT: いじゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2262770-002
+:PROPERTIES:
+:TEXT: イジュ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 60333ce9bbe4ee4f2963886d04839fa12f565431438f5b486deb497c41836782
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Dialects
+- rkb
+*** Cross-references
+- 姫椿
+** English glosses
+- Chinese guger tree (Schima wallichii)
+** Ukrainian glosses
+*** uk-s-2262770-001-001
+:PROPERTIES:
+:END:
+- text :: схима Валліча
+** Learner notes
+*** note-s-2262770-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 初夏の山に、イジュの白い花が咲いていた。
+- READING :: しょかのやまに、いじゅのしろいはながさいていた。
+- UK :: На початку літа в горах цвіли білі квіти схими.
+- FOCUS :: イジュ
+
+* Sense s-2262770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6be8c3e34184ed3488fd1c39d7e2aa6e87b7446d75c356801d9045713518ff98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262770-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chinese guger tree (especie de árbol de hoja perenne, Schima wallichii)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いじゅ
+** Accent accent-rd-2262770-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2262770-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イジュ

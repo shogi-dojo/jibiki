@@ -1,0 +1,105 @@
+#+TITLE: 擬宝珠虫
+#+JMDICT_ID: 2265530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎぼしむし
+#+ROMAJI: giboshimushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2265530-001
+:PROPERTIES:
+:TEXT: 擬宝珠虫
+:END:
+** Reading rd-2265530-001
+:PROPERTIES:
+:TEXT: ぎぼしむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2265530-002
+:PROPERTIES:
+:TEXT: ギボシムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2265530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cf9414e5f101da6f48af83fd048ea153de75784c34bc07d493c5f1324dfe8566
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- acorn worm (any hemichordate of class Enteropneusta)
+** Ukrainian glosses
+*** uk-s-2265530-001-001
+:PROPERTIES:
+:END:
+- text :: кишководишні (жолудевий черв)
+** Learner notes
+*** note-s-2265530-001-001
+:PROPERTIES:
+:END:
+- UK :: Зоологія; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2265530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 干潟の砂の中に、ギボシムシがすんでいる。
+- READING :: ひがたのすなのなかに、ぎぼしむしがすんでいる。
+- UK :: У піску на мілині живуть кишководишні черви.
+- FOCUS :: ギボシムシ
+
+* Pronunciation
+** Accent accent-rd-2265530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2265530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぎぼしむし
+** Accent accent-rd-2265530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2265530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ギボシムシ

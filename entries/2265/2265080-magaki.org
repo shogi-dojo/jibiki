@@ -1,0 +1,165 @@
+#+TITLE: 真牡蠣
+#+JMDICT_ID: 2265080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まがき
+#+ROMAJI: magaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2265080-001
+:PROPERTIES:
+:TEXT: 真牡蠣
+:END:
+** Reading rd-2265080-001
+:PROPERTIES:
+:TEXT: まがき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2265080-002
+:PROPERTIES:
+:TEXT: マガキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2265080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 903f8a65c88c0acde5608b2e9d198dd278e7b13c5b379a1af42e7b2157d0df96
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Pacific oyster (Crassostrea gigas)
+** Ukrainian glosses
+*** uk-s-2265080-001-001
+:PROPERTIES:
+:END:
+- text :: устриця тихоокеанська
+** Learner notes
+*** note-s-2265080-001-001
+:PROPERTIES:
+:END:
+- UK :: Молюск; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2265080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この湾では、マガキの養殖が盛んだ。
+- READING :: このわんでは、まがきのようしょくがさかんだ。
+- UK :: У цій затоці активно розводять тихоокеанських устриць.
+- FOCUS :: マガキ
+
+* Sense s-2265080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a9e7d78c4d5764f4657b756c7ada961d1cb73370dfdd7dbc927585ac502b683
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2265080-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanse oester
+*** en-s-2265080-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: creuse
+*** en-s-2265080-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Crassostrea gigas
+** Ukrainian glosses
+
+* Sense s-2265080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d5c5a56df0fe2d5e3f844939bc8dbe510e90f9a175959fcf1fc79b9e5218bbd2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2265080-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pazifische Felsenauster
+*** en-s-2265080-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Crassostrea gigas
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2265080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2265080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まがき
+** Accent accent-rd-2265080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2265080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: マガキ

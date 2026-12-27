@@ -1,0 +1,117 @@
+#+TITLE: ケーソン
+#+JMDICT_ID: 2263820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ケーソン
+#+ROMAJI: keeson
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2263820-001
+:PROPERTIES:
+:TEXT: ケーソン
+:NO_KANJI: false
+:END:
+
+* Sense s-2263820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 35c553deaf4b95959456a3ef84ba637d488dcfa2ea5595ccd2e44f3f7577ef91
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- caisson
+** Ukrainian glosses
+*** uk-s-2263820-001-001
+:PROPERTIES:
+:END:
+- text :: кесон
+** Learner notes
+*** note-s-2263820-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 橋の土台は、ケーソンを川底に沈めて作られた。
+- READING :: はしのどだいは、けーそんをかわぞこにしずめてつくられた。
+- UK :: Основу мосту зробили, опустивши на дно річки кесони.
+- FOCUS :: ケーソン
+
+* Sense s-2263820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b17f661a21d86fa7ef239e73c8047929cad67e6d03225f3061eceb6adef98deb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Caisson
+*** en-s-2263820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Senkkasten (zur Arbeit unter Wasser)
+** Ukrainian glosses
+
+* Sense s-2263820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0f94a0d883a0212a372642fcbc8611fe2698a014801f056d61f4d76556744101
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Torschiff
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2263820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ケーソン

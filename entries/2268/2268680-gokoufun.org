@@ -1,0 +1,119 @@
+#+TITLE: 五香粉
+#+JMDICT_ID: 2268680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごこうふん
+#+ROMAJI: gokoufun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2268680-001
+:PROPERTIES:
+:TEXT: 五香粉
+:END:
+** Reading rd-2268680-001
+:PROPERTIES:
+:TEXT: ごこうふん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2268680-002
+:PROPERTIES:
+:TEXT: ウーシャンフェン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2268680-003
+:PROPERTIES:
+:TEXT: ウーシャンフン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2268680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7466b1ae40a4f6bfccbf1df41ff87a774060103362788b7f3d797ce357bec6d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2268680-001-001
+:PROPERTIES:
+:LANG: chi
+:TYPE: full
+:WASEI: false
+:END:
+- text :: wǔxiāngfěn
+** English glosses
+- five-spice powder
+** Ukrainian glosses
+*** uk-s-2268680-001-001
+:PROPERTIES:
+:END:
+- text :: суміш п'яти спецій
+** Learner notes
+*** note-s-2268680-001-001
+:PROPERTIES:
+:END:
+- UK :: Китайська кухня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2268680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 豚肉に五香粉をまぶして焼いた。
+- READING :: ぶたにくにごこうふんをまぶしてやいた。
+- UK :: Я обсипав свинину сумішшю п'яти спецій і запік.
+- FOCUS :: 五香粉
+
+* Sense s-2268680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6c4eb93e2e9c725527e0a64389e9b63f2d6a4e518d5ceea2505d3502cd767beb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2268680-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} vijfkruidenpoeder
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2268680-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2268680-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ウーシャンフン

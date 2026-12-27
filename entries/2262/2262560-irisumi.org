@@ -1,0 +1,127 @@
+#+TITLE: 入隅
+#+JMDICT_ID: 2262560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いりすみ
+#+ROMAJI: irisumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262560-001
+:PROPERTIES:
+:TEXT: 入隅
+:END:
+** Written form wf-2262560-002
+:PROPERTIES:
+:TEXT: 入り角
+:END:
+** Written form wf-2262560-003
+:PROPERTIES:
+:TEXT: 入角
+:END:
+** Written form wf-2262560-004
+:PROPERTIES:
+:TEXT: 入り隅
+:END:
+** Reading rd-2262560-001
+:PROPERTIES:
+:TEXT: いりすみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 70c5e2f4c5e61dc164d3de404ba794328299e75981aee2eec959140eba8f849f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- internal angle of two walls, planes, etc.
+** Ukrainian glosses
+*** uk-s-2262560-001-001
+:PROPERTIES:
+:END:
+- text :: внутрішній кут (стін)
+** Learner notes
+*** note-s-2262560-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部屋の入隅に、ほこりがたまりやすい。
+- READING :: へやのいりすみに、ほこりがたまりやすい。
+- UK :: У внутрішніх кутах кімнати легко збирається пил.
+- FOCUS :: 入隅
+
+* Sense s-2262560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 04f383404f69009a2df2f3ea2604bccf78475cde04c3945df12bbe1a2ca7e8f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: innerer Winkel (von zwei auf einander treffenden Wänden oder Brettern)
+** Ukrainian glosses
+
+* Sense s-2262560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5d89c897be4a8cd8822e7209302554d6d545dbc738ca6f39f0e040f19f6b5643
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262560-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abschneiden der vier Ecken eines Viereckes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いりすみ

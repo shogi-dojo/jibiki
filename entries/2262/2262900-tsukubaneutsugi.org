@@ -1,0 +1,131 @@
+#+TITLE: 衝羽根空木
+#+JMDICT_ID: 2262900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つくばねうつぎ
+#+ROMAJI: tsukubaneutsugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262900-001
+:PROPERTIES:
+:TEXT: 衝羽根空木
+:END:
+** Reading rd-2262900-001
+:PROPERTIES:
+:TEXT: つくばねうつぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2262900-002
+:PROPERTIES:
+:TEXT: ツクバネウツギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b873981af80de32c29b951cb4941e9d3757844cb90295747054e4ec83daec04
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- twin-flowering abelia (Abelia spathulata)
+** Ukrainian glosses
+*** uk-s-2262900-001-001
+:PROPERTIES:
+:END:
+- text :: абелія лопатева
+** Learner notes
+*** note-s-2262900-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山道で、ツクバネウツギの白い花を見つけた。
+- READING :: やまみちで、つくばねうつぎのしろいはなをみつけた。
+- UK :: На гірській стежці я помітив білі квіти абелії.
+- FOCUS :: ツクバネウツギ
+
+* Sense s-2262900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c71ce34c16886c5bc97648f713bf002028d21b217ac35b2438e5dddf890be25b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tsukubane・utsugi
+*** en-s-2262900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abelia spathulata
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つくばねうつぎ
+** Accent accent-rd-2262900-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2262900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ツクバネウツギ

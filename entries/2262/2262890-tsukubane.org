@@ -1,0 +1,137 @@
+#+TITLE: 衝羽根
+#+JMDICT_ID: 2262890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つくばね
+#+ROMAJI: tsukubane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262890-001
+:PROPERTIES:
+:TEXT: 衝羽根
+:END:
+** Written form wf-2262890-002
+:PROPERTIES:
+:TEXT: つく羽根
+:END:
+*** Information
+- sK
+** Reading rd-2262890-001
+:PROPERTIES:
+:TEXT: つくばね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2262890-002
+:PROPERTIES:
+:TEXT: ツクバネ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f76a075e14d9b3f44d6ef63b3acf55809709c5e87cdee14577e6b368dc6f3be5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Buckleya lanceolata (species of parasitic deciduous shrub)
+** Ukrainian glosses
+*** uk-s-2262890-001-001
+:PROPERTIES:
+:END:
+- text :: баклея (напівпаразитичний кущ)
+** Learner notes
+*** note-s-2262890-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ツクバネの実には、羽根つきの羽根のような形の葉がついている。
+- READING :: つくばねのみには、はねつきのはねのようなかたちのはがついている。
+- UK :: Плоди баклеї мають приквітки, схожі на волан для гри ханецукі.
+- FOCUS :: ツクバネ
+
+* Sense s-2262890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f317928117951e35f169b722cb10a57f175497a29526c6fb01dcaaed146c28ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tsukubane
+*** en-s-2262890-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bukleya joan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つくばね
+** Accent accent-rd-2262890-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2262890-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ツクバネ

@@ -1,0 +1,133 @@
+#+TITLE: 紐虫
+#+JMDICT_ID: 2265280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひもむし
+#+ROMAJI: himomushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2265280-001
+:PROPERTIES:
+:TEXT: 紐虫
+:END:
+** Reading rd-2265280-001
+:PROPERTIES:
+:TEXT: ひもむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2265280-002
+:PROPERTIES:
+:TEXT: ヒモムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2265280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a55db7668a3c14f5bc99a7d0684f577a0613dd5b317107806ee571332d8a4259
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 紐形動物
+** English glosses
+- ribbon worm (any worm of phylum Nemertea)
+** Ukrainian glosses
+*** uk-s-2265280-001-001
+:PROPERTIES:
+:END:
+- text :: немертина (стьожковий черв)
+** Learner notes
+*** note-s-2265280-001-001
+:PROPERTIES:
+:END:
+- UK :: Зоологія; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2265280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海辺の石の下で、細長いヒモムシを見つけた。
+- READING :: うみべのいしのしたで、ほそながいひもむしをみつけた。
+- UK :: Під камінцем на березі я знайшов довгу немертину.
+- FOCUS :: ヒモムシ
+
+* Sense s-2265280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fd6186c03cca966745b1bc828ebfc890965c7b1171df5c2a0d93348bbc16a0f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2265280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schnurwürmer
+*** en-s-2265280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nemertini
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2265280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2265280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひもむし
+** Accent accent-rd-2265280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2265280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヒモムシ

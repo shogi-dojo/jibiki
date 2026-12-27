@@ -1,0 +1,128 @@
+#+TITLE: 国造
+#+JMDICT_ID: 2264630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くにのみやつこ
+#+ROMAJI: kuninomiyatsuko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2264630-001
+:PROPERTIES:
+:TEXT: 国造
+:END:
+** Reading rd-2264630-001
+:PROPERTIES:
+:TEXT: くにのみやつこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2264630-002
+:PROPERTIES:
+:TEXT: くにつこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2264630-003
+:PROPERTIES:
+:TEXT: こくぞう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2264630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4becbd660f9a16bdf4baeaac0735165aef3d648d6b85147b02c3a97aed06fc95
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- regional administrator (pre-Taika hereditary title)
+** Ukrainian glosses
+*** uk-s-2264630-001-001
+:PROPERTIES:
+:END:
+- text :: куні-но мияцуко (спадковий намісник до реформ Тайка)
+** Learner notes
+*** note-s-2264630-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2264630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大和政権は、地方の豪族を国造に任じて治めさせた。
+- READING :: やまとせいけんは、ちほうのごうぞくをくにのみやつこににんじておさめさせた。
+- UK :: Ямато призначало місцеву знать намісниками куні-но мияцуко.
+- FOCUS :: 国造
+
+* Sense s-2264630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc4b9756f3e3638ecc383c55126ad83aa0c07ecb14ead54034e0d18c7873eba3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2264630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Familie, die die Verwaltung einer Provinz erblich inne hat (in der Yamato-Zeit)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2264630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2264630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くにのみやつこ
+** Accent accent-rd-2264630-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2264630-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こくぞう

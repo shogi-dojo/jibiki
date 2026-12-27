@@ -1,0 +1,130 @@
+#+TITLE: ホーリー
+#+JMDICT_ID: 2265180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホーリー
+#+ROMAJI: hoorii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2265180-001
+:PROPERTIES:
+:TEXT: ホーリー
+:NO_KANJI: false
+:END:
+** Reading rd-2265180-002
+:PROPERTIES:
+:TEXT: ホリー
+:NO_KANJI: false
+:END:
+
+* Sense s-2265180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5ebdb959a2574f34a8b35726bf14ade07db165365700803f186812e412cf149
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 西洋柊
+** English glosses
+- English holly (Ilex aquifolium)
+** Ukrainian glosses
+*** uk-s-2265180-001-001
+:PROPERTIES:
+:END:
+- text :: падуб звичайний
+** Learner notes
+*** note-s-2265180-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2265180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クリスマスに、ホーリーの枝で玄関を飾った。
+- READING :: くりすますに、ほーりーのえだでげんかんをかざった。
+- UK :: На Різдво ми прикрасили вхід гілками падуба.
+- FOCUS :: ホーリー
+
+* Sense s-2265180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b4649bd590008c7eb031dfc4a394fefbd0f98b02d9f9ec8406ef9db6eee64dd0
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- n-pref
+** English glosses
+- holy
+** Ukrainian glosses
+*** uk-s-2265180-002-001
+:PROPERTIES:
+:END:
+- text :: святий
+** Learner notes
+*** note-s-2265180-002-001
+:PROPERTIES:
+:END:
+- UK :: Префікс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2265180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 819c105c688be3c68ddf6b42e42fea65d9ce37cad792f68e21a673ed3048633c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2265180-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stechpalme
+*** en-s-2265180-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Osmanthus aquifolium
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2265180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2265180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ホーリー

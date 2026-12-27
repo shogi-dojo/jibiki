@@ -1,0 +1,108 @@
+#+TITLE: 西洋カボチャ
+#+JMDICT_ID: 2262950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいようカボチャ
+#+ROMAJI: seiyoukabocha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262950-001
+:PROPERTIES:
+:TEXT: 西洋カボチャ
+:END:
+** Written form wf-2262950-002
+:PROPERTIES:
+:TEXT: 西洋南瓜
+:END:
+** Reading rd-2262950-001
+:PROPERTIES:
+:TEXT: せいようカボチャ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 西洋カボチャ
+** Reading rd-2262950-002
+:PROPERTIES:
+:TEXT: せいようかぼちゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 西洋南瓜
+
+* Sense s-2262950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 42fec7d95ebe5c93001e75509e94c42ed6f59b26dd8e684ce9a8e791c520dcd1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- buttercup squash (Cucurbita maxima)
+** Ukrainian glosses
+*** uk-s-2262950-001-001
+:PROPERTIES:
+:END:
+- text :: гарбуз великоплідний
+** Learner notes
+*** note-s-2262950-001-001
+:PROPERTIES:
+:END:
+- UK :: Овоч.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スーパーで売られているカボチャの多くは、西洋カボチャだ。
+- READING :: すーぱーでうられているかぼちゃのおおくは、せいようかぼちゃだ。
+- UK :: Більшість гарбузів у супермаркетах — великоплідні.
+- FOCUS :: 西洋カボチャ
+
+* Sense s-2262950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e0d3ad6360baa3aea1bc567d99fa423847115e62d73625773b18b67938bd53a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262950-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: тыква, Cucurbita pepo (L.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せいようカボチャ

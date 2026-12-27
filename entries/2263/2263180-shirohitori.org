@@ -1,0 +1,149 @@
+#+TITLE: 白灯蛾
+#+JMDICT_ID: 2263180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろひとり
+#+ROMAJI: shirohitori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263180-001
+:PROPERTIES:
+:TEXT: 白灯蛾
+:END:
+** Reading rd-2263180-001
+:PROPERTIES:
+:TEXT: しろひとり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2263180-002
+:PROPERTIES:
+:TEXT: シロヒトリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6229c04508a95bc4f9a4715a3c54392356d827a2cc0ab646acb5da9aa33070eb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Chionarctia nivea (species of ermine moth)
+** Ukrainian glosses
+*** uk-s-2263180-001-001
+:PROPERTIES:
+:END:
+- text :: сніжна ведмедиця (метелик)
+** Learner notes
+*** note-s-2263180-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜、白いシロヒトリが窓の明かりに集まってきた。
+- READING :: よる、しろいしろひとりがまどのあかりにあつまってきた。
+- UK :: Уночі на світло у вікні злетілися білі ведмедиці.
+- FOCUS :: シロヒトリ
+
+* Sense s-2263180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ce58f086a1fa8ab9e91a20d6352a1adc23a660f7b782db3bfd401d6eeb60981
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263180-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} Chionarctia nivea
+** Ukrainian glosses
+
+* Sense s-2263180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 69b1b721c393840fc548dc062745acd1f35d17c155ebc89997443b5ca0c13311
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263180-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shiro・hitori (eine Mottenart)
+*** en-s-2263180-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chionarctia nivea
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2263180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しろひとり
+** Accent accent-rd-2263180-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2263180-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シロヒトリ

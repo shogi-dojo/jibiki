@@ -1,0 +1,131 @@
+#+TITLE: 残留応力
+#+JMDICT_ID: 2263970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざんりゅうおうりょく
+#+ROMAJI: zanryuuouryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263970-001
+:PROPERTIES:
+:TEXT: 残留応力
+:END:
+** Reading rd-2263970-001
+:PROPERTIES:
+:TEXT: ざんりゅうおうりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eb8235af6c5adf53c3c299b3a4b932129d8889c46426a595cc8cf43c83546a4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- residual stress
+** Ukrainian glosses
+*** uk-s-2263970-001-001
+:PROPERTIES:
+:END:
+- text :: залишкове напруження
+** Learner notes
+*** note-s-2263970-001-001
+:PROPERTIES:
+:END:
+- UK :: Механіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 溶接した部分には、残留応力が残りやすい。
+- READING :: ようせつしたぶぶんには、ざんりゅうおうりょくがのこりやすい。
+- UK :: У зварених місцях легко лишається залишкове напруження.
+- FOCUS :: 残留応力
+
+* Sense s-2263970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9042b37351b51d612f4b9a4933e850d00c6873a206677a4bb193205674669eb0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Restspannung
+** Ukrainian glosses
+
+* Sense s-2263970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4e29ab738275d19817a93093b25bc700a4d6cd29184e3cf3ddadff18c1022b99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263970-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: maradékfeszültség
+*** en-s-2263970-003-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: remanens feszültség
+*** en-s-2263970-003-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: belső feszültség
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2263970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ざんりゅうおうりょく

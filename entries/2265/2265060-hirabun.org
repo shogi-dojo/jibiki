@@ -1,0 +1,148 @@
+#+TITLE: 平文
+#+JMDICT_ID: 2265060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひらぶん
+#+ROMAJI: hirabun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2265060-001
+:PROPERTIES:
+:TEXT: 平文
+:END:
+** Reading rd-2265060-001
+:PROPERTIES:
+:TEXT: ひらぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2265060-002
+:PROPERTIES:
+:TEXT: へいぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2265060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ad3bdfdff6d0f27585163770988d5f00f72fb25d4d269bc525417d35296ea78f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- plain text
+- unciphered text
+** Ukrainian glosses
+*** uk-s-2265060-001-001
+:PROPERTIES:
+:END:
+- text :: відкритий (незашифрований) текст
+** Learner notes
+*** note-s-2265060-001-001
+:PROPERTIES:
+:END:
+- UK :: ІТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2265060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パスワードを平文で保存するのは危ない。
+- READING :: ぱすわーどをひらぶんでほぞんするのはあぶない。
+- UK :: Зберігати паролі відкритим текстом небезпечно.
+- FOCUS :: 平文
+
+* Sense s-2265060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 71581bc7623911b9911238fdc1e7775b94985ec3b79c1ba8f52066b33707e173
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2265060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klartext
+*** en-s-2265060-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nichthervorgehobener Text (im Gegensatz zu fett, kursiv etc.)
+** Ukrainian glosses
+
+* Sense s-2265060-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a1a41afb0657bf58f3a7294996ae90c62a842ca4998477c5cec0f2f96628b013
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2265060-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (воен.) нешифрованный (открытый) текст
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2265060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2265060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひらぶん
+** Accent accent-rd-2265060-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2265060-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: へいぶん

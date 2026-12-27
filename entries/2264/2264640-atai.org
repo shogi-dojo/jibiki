@@ -1,0 +1,119 @@
+#+TITLE: 直
+#+JMDICT_ID: 2264640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あたい
+#+ROMAJI: atai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2264640-001
+:PROPERTIES:
+:TEXT: 直
+:END:
+** Written form wf-2264640-002
+:PROPERTIES:
+:TEXT: 費
+:END:
+** Written form wf-2264640-003
+:PROPERTIES:
+:TEXT: 費直
+:END:
+*** Information
+- sK
+** Reading rd-2264640-001
+:PROPERTIES:
+:TEXT: あたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2264640-002
+:PROPERTIES:
+:TEXT: あたえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2264640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d2b7c54431bc70f8597fbd292b2e094936041e92b77e584f5f7bf4ce43f1dad5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- 国造
+- 姓・かばね・1
+** English glosses
+- Atai (post-Taika reform hereditary title often given to regional administrators)
+** Ukrainian glosses
+*** uk-s-2264640-001-001
+:PROPERTIES:
+:END:
+- text :: атаї (спадковий титул)
+** Learner notes
+*** note-s-2264640-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2264640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その地方の豪族は、朝廷から直の姓を与えられた。
+- READING :: そのちほうのごうぞくは、ちょうていからあたいのかばねをあたえられた。
+- UK :: Місцевий рід отримав від двору спадковий титул атаї.
+- FOCUS :: 直
+
+* Sense s-2264640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c4db3f752845ec5b393f813abff21ce9a0d825af74858197d2fd73b335f533d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2264640-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Jap.gesch.} atai {= erfelijke titel tussen kimi 君 en obito 首}
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2264640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2264640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あたえ

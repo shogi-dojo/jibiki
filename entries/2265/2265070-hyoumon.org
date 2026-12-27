@@ -1,0 +1,103 @@
+#+TITLE: 平文
+#+JMDICT_ID: 2265070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうもん
+#+ROMAJI: hyoumon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2265070-001
+:PROPERTIES:
+:TEXT: 平文
+:END:
+** Reading rd-2265070-001
+:PROPERTIES:
+:TEXT: ひょうもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2265070-002
+:PROPERTIES:
+:TEXT: ひらもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2265070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 729f0e111f9164a788100bd7d09c9f5c47441f181e32265de28f25c15eaf5f88
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- type of lacquer ware
+** Ukrainian glosses
+*** uk-s-2265070-001-001
+:PROPERTIES:
+:END:
+- text :: хьомон (лакова техніка з металевими вставками)
+** Learner notes
+*** note-s-2265070-001-001
+:PROPERTIES:
+:END:
+- UK :: Ремесла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2265070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この漆の箱には、金の平文が施されている。
+- READING :: このうるしのはこには、きんのひょうもんがほどこされている。
+- UK :: Цю лакову скриньку оздоблено золотими вставками хьомон.
+- FOCUS :: 平文
+
+* Pronunciation
+** Accent accent-rd-2265070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2265070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひょうもん
+** Accent accent-rd-2265070-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2265070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひらもん

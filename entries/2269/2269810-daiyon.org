@@ -1,0 +1,120 @@
+#+TITLE: 第四
+#+JMDICT_ID: 2269810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいよん
+#+ROMAJI: daiyon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2269810-001
+:PROPERTIES:
+:TEXT: 第四
+:END:
+** Written form wf-2269810-002
+:PROPERTIES:
+:TEXT: 第４
+:END:
+** Reading rd-2269810-001
+:PROPERTIES:
+:TEXT: だいよん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2269810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d3c05071480ff24bcb224ded6f0f96be31c7f1dbf3d30e159ec9a500de82b629
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- fourth
+** Ukrainian glosses
+*** uk-s-2269810-001-001
+:PROPERTIES:
+:END:
+- text :: четвертий
+** Learner notes
+*** note-s-2269810-001-001
+:PROPERTIES:
+:END:
+- UK :: Порядковий числівник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2269810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日は、教科書の第四章を勉強した。
+- READING :: きょうは、きょうかしょのだいよんしょうをべんきょうした。
+- UK :: Сьогодні ми вивчали четвертий розділ підручника.
+- FOCUS :: 第四
+
+* Sense s-2269810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5cd88bdbf203d069bd976369ec0efec7c22ba3d78ec6cdcb2dde214ca7490857
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2269810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Viertes
+** Ukrainian glosses
+
+* Sense s-2269810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 704655a16ab9d5f24f3c35f00520e3d924b208ff5ba04c98164e5b9cd80809da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2269810-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: четвёртый
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2269810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2269810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: だいよん

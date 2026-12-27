@@ -1,0 +1,224 @@
+#+TITLE: 細ら
+#+JMDICT_ID: 2268920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ささら
+#+ROMAJI: sasara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2268920-001
+:PROPERTIES:
+:TEXT: 細ら
+:END:
+** Written form wf-2268920-002
+:PROPERTIES:
+:TEXT: 細れ
+:END:
+** Written form wf-2268920-003
+:PROPERTIES:
+:TEXT: 細
+:END:
+** Reading rd-2268920-001
+:PROPERTIES:
+:TEXT: ささら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 細ら
+- 細
+** Reading rd-2268920-002
+:PROPERTIES:
+:TEXT: さざら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 細ら
+- 細
+** Reading rd-2268920-003
+:PROPERTIES:
+:TEXT: さざれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 細れ
+- 細
+
+* Sense s-2268920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ff4caa9fdeb7f2bbaa7426f15ab598a2e3585d0f3d9b2745342e3d15c15aed64
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pref
+*** Miscellaneous and register
+- uk
+** English glosses
+- small
+- little
+- fine
+** Ukrainian glosses
+*** uk-s-2268920-001-001
+:PROPERTIES:
+:END:
+- text :: дрібний; тонкий (префікс)
+** Learner notes
+*** note-s-2268920-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетичне; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2268920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風が吹いて、池にささら波が立った。
+- READING :: かぜがふいて、いけにささらなみがたった。
+- UK :: Подув вітер, і по ставку пробігли брижі.
+- FOCUS :: ささら
+
+* Sense s-2268920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6c4559a0dc79d504f65e897af79796a96fcff4d62c487a2149679cb4a866fa93
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- ささら
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+*** Cross-references
+- 細形
+** English glosses
+- fine pattern
+** Ukrainian glosses
+*** uk-s-2268920-002-001
+:PROPERTIES:
+:END:
+- text :: дрібний візерунок
+** Learner notes
+*** note-s-2268920-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2268920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 701d0b9030df384b562cf054b466e98c1381515481baaeebc0c3bbfd0fbbd9e6
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- さざれ
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 細石・1
+** English glosses
+- pebble
+** Ukrainian glosses
+*** uk-s-2268920-003-001
+:PROPERTIES:
+:END:
+- text :: камінчик
+** Learner notes
+*** note-s-2268920-003-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле, скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2268920-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f23c29017bb792a2ffcaeee81c34c98569beddd53140ec43ca5ada11901a71fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2268920-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) мелкие камешки, галька, щебень
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2268920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2268920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ささら
+** Accent accent-rd-2268920-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2268920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ささら
+** Accent accent-rd-2268920-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2268920-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さざれ

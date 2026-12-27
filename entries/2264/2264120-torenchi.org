@@ -1,0 +1,117 @@
+#+TITLE: トレンチ
+#+JMDICT_ID: 2264120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: トレンチ
+#+ROMAJI: torenchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2264120-001
+:PROPERTIES:
+:TEXT: トレンチ
+:NO_KANJI: false
+:END:
+
+* Sense s-2264120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a2f6362a96ffc4e690bbc8bd3ad046bd5f0d758b3ce7d17994cc45a5bd66eb7e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- trench
+** Ukrainian glosses
+*** uk-s-2264120-001-001
+:PROPERTIES:
+:END:
+- text :: траншея; канава
+** Learner notes
+*** note-s-2264120-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2264120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水道管を入れるために、道路にトレンチを掘った。
+- READING :: すいどうかんをいれるために、どうろにとれんちをほった。
+- UK :: Щоб прокласти водогін, на дорозі викопали траншею.
+- FOCUS :: トレンチ
+
+* Sense s-2264120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 253b37800722673b7730a3cab74c18504ade9aa8072f131ad2a9a80ac4449125
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2264120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schützengraben
+*** en-s-2264120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schanzgraben
+** Ukrainian glosses
+
+* Sense s-2264120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 763da8cae77df54f6e4424f3db05972fa8b08d3bc3418129eb40b5f6201f0bf8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2264120-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Probegraben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2264120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2264120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トレンチ

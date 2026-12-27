@@ -1,0 +1,132 @@
+#+TITLE: 女学院
+#+JMDICT_ID: 2266620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょがくいん
+#+ROMAJI: jogakuin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2266620-001
+:PROPERTIES:
+:TEXT: 女学院
+:END:
+** Reading rd-2266620-001
+:PROPERTIES:
+:TEXT: じょがくいん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2266620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b3cd0bf07252ef5dabb15c2d99ccc5ae66fcbf6313f821ab3e6435545bfd64ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- girls college (esp. in names of Christian schools)
+** Ukrainian glosses
+*** uk-s-2266620-001-001
+:PROPERTIES:
+:END:
+- text :: жіночий коледж (часто християнський)
+** Learner notes
+*** note-s-2266620-001-001
+:PROPERTIES:
+:END:
+- UK :: Освіта; часто в назвах шкіл.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2266620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は、横浜の女学院に通っている。
+- READING :: あねは、よこはまのじょがくいんにかよっている。
+- UK :: Старша сестра навчається в жіночому коледжі в Йокогамі.
+- FOCUS :: 女学院
+
+* Sense s-2266620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0921638745ed35cc4ca791c80706a4273cb04df8b7c07732d0c7e0efc4a14f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2266620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: private Mädchenschule
+** Ukrainian glosses
+
+* Sense s-2266620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ba7c452ec74e594b06ab0638ac4ee4ed2911c0879b0cb15a896750fab0944d97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2266620-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: colegio de niñas (usado esp. en nombres de escuelas cristianas)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2266620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2266620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: じょがくいん
+** Accent accent-rd-2266620-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2266620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: じょがくいん

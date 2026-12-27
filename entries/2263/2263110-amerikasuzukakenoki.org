@@ -1,0 +1,134 @@
+#+TITLE: アメリカ篠懸の木
+#+JMDICT_ID: 2263110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アメリカすずかけのき
+#+ROMAJI: amerikasuzukakenoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263110-001
+:PROPERTIES:
+:TEXT: アメリカ篠懸の木
+:END:
+** Reading rd-2263110-001
+:PROPERTIES:
+:TEXT: アメリカすずかけのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2263110-002
+:PROPERTIES:
+:TEXT: アメリカスズカケノキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 87a0d6eacf056b594bebcad402239a00be7a0d8f1f8b15c21d2a6bc3e7399e42
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- ボタンの木
+** English glosses
+- American sycamore (Platanus occidentalis)
+** Ukrainian glosses
+*** uk-s-2263110-001-001
+:PROPERTIES:
+:END:
+- text :: платан західний
+** Learner notes
+*** note-s-2263110-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アメリカスズカケノキは、北アメリカ原産の木だ。
+- READING :: あめりかすずかけのきは、きたあめりかげんさんのきだ。
+- UK :: Західний платан походить із Північної Америки.
+- FOCUS :: アメリカスズカケノキ
+
+* Sense s-2263110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0cba74c47dd014b6c28baa8309ccbbb49eda3115d77195fd209883058cd22aea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2263110-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} westerse plataan
+*** en-s-2263110-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Platanus occidentalis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2263110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アメリカすずかけのき
+** Accent accent-rd-2263110-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2263110-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アメリカスズカケノキ

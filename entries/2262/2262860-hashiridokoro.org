@@ -1,0 +1,105 @@
+#+TITLE: 走野老
+#+JMDICT_ID: 2262860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はしりどころ
+#+ROMAJI: hashiridokoro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262860-001
+:PROPERTIES:
+:TEXT: 走野老
+:END:
+** Reading rd-2262860-001
+:PROPERTIES:
+:TEXT: はしりどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2262860-002
+:PROPERTIES:
+:TEXT: ハシリドコロ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 43b94a6870e7c40a2417d8e10bbde96d15622968702e29b58d5b710465552eeb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese belladonna (Scopolia japonica)
+** Ukrainian glosses
+*** uk-s-2262860-001-001
+:PROPERTIES:
+:END:
+- text :: скополія японська
+** Learner notes
+*** note-s-2262860-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою; отруйна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ハシリドコロは毒があるので、山菜と間違えないように。
+- READING :: はしりどころはどくがあるので、さんさいとまちがえないように。
+- UK :: Скополія отруйна, тож не сплутайте її з їстівними травами.
+- FOCUS :: ハシリドコロ
+
+* Pronunciation
+** Accent accent-rd-2262860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はしりどころ
+** Accent accent-rd-2262860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2262860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハシリドコロ

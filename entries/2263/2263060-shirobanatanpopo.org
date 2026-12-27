@@ -1,0 +1,105 @@
+#+TITLE: 白花蒲公英
+#+JMDICT_ID: 2263060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろばなたんぽぽ
+#+ROMAJI: shirobanatanpopo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2263060-001
+:PROPERTIES:
+:TEXT: 白花蒲公英
+:END:
+** Reading rd-2263060-001
+:PROPERTIES:
+:TEXT: しろばなたんぽぽ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2263060-002
+:PROPERTIES:
+:TEXT: シロバナタンポポ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2263060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae9d927c128c38126dfd9c681ace6e00fc54fc63a6ceee3f639f5dc6124f1d26
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Taraxacum albidum (species of white dandelion)
+** Ukrainian glosses
+*** uk-s-2263060-001-001
+:PROPERTIES:
+:END:
+- text :: кульбаба біла (Taraxacum albidum)
+** Learner notes
+*** note-s-2263060-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2263060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 九州の野原で、白いシロバナタンポポを見つけた。
+- READING :: きゅうしゅうののはらで、しろいしろばなたんぽぽをみつけた。
+- UK :: На лузі на Кюсю я знайшов білу кульбабу.
+- FOCUS :: シロバナタンポポ
+
+* Pronunciation
+** Accent accent-rd-2263060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2263060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しろばなたんぽぽ
+** Accent accent-rd-2263060-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2263060-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シロバナタンポポ
