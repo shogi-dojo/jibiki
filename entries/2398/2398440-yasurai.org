@@ -1,0 +1,125 @@
+#+TITLE: 休らい
+#+JMDICT_ID: 2398440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やすらい
+#+ROMAJI: yasurai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2398440-001
+:PROPERTIES:
+:TEXT: 休らい
+:END:
+** Written form wf-2398440-002
+:PROPERTIES:
+:TEXT: 安らい
+:END:
+** Reading rd-2398440-001
+:PROPERTIES:
+:TEXT: やすらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2398440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 406f6611acbe1c3beb5215d717e97fbc2ccb709719d3b878dd2e1a0e16a1b530
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- resting
+- relaxing
+** Ukrainian glosses
+*** uk-s-2398440-001-001
+:PROPERTIES:
+:END:
+- text :: відпочинок; перепочинок
+** Learner notes
+*** note-s-2398440-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2398440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 木の下で、しばしの休らいを楽しんだ。
+- READING :: きのしたで、しばしのやすらいをたのしんだ。
+- UK :: Я насолодився коротким перепочинком під деревом.
+- FOCUS :: 休らい
+
+* Sense s-2398440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 495fee53bd577d7322e88770a03244daacb0075d7ed336ee919b9700c0defde8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hesitating
+- loitering
+** Ukrainian glosses
+*** uk-s-2398440-002-001
+:PROPERTIES:
+:END:
+- text :: вагання; тинятися
+** Learner notes
+*** note-s-2398440-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2398440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2398440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やすらい
+** Accent accent-rd-2398440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2398440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やすらい

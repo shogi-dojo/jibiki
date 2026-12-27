@@ -1,0 +1,104 @@
+#+TITLE: 豊後梅
+#+JMDICT_ID: 2400240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんごうめ
+#+ROMAJI: bungoume
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2400240-001
+:PROPERTIES:
+:TEXT: 豊後梅
+:END:
+** Reading rd-2400240-001
+:PROPERTIES:
+:TEXT: ぶんごうめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2400240-002
+:PROPERTIES:
+:TEXT: ブンゴウメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2400240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6e2af0f9681c822c6f5dc2a18f8307a558cc4e86a392d496c9a4cf3dcc459a4c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Bungo Japanese apricot
+- Prunus mume var. bungo
+** Ukrainian glosses
+*** uk-s-2400240-001-001
+:PROPERTIES:
+:END:
+- text :: слива бунґо (Prunus mume var. bungo)
+** Learner notes
+*** note-s-2400240-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2400240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 豊後梅は、実が大きくて梅干しに向いている。
+- READING :: ぶんごうめは、みがおおきくてうめぼしにむいている。
+- UK :: Слива бунґо має великі плоди, які добре годяться для умебосі.
+- FOCUS :: 豊後梅
+
+* Pronunciation
+** Accent accent-rd-2400240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2400240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぶんごうめ
+** Accent accent-rd-2400240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2400240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ブンゴウメ

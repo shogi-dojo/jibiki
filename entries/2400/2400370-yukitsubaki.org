@@ -1,0 +1,147 @@
+#+TITLE: 雪椿
+#+JMDICT_ID: 2400370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆきつばき
+#+ROMAJI: yukitsubaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2400370-001
+:PROPERTIES:
+:TEXT: 雪椿
+:END:
+** Written form wf-2400370-002
+:PROPERTIES:
+:TEXT: 雪つばき
+:END:
+** Written form wf-2400370-003
+:PROPERTIES:
+:TEXT: 雪ツバキ
+:END:
+*** Information
+- sK
+** Reading rd-2400370-001
+:PROPERTIES:
+:TEXT: ゆきつばき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2400370-002
+:PROPERTIES:
+:TEXT: ユキツバキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2400370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c5435a0737e8c10e46cb34703e6c53829ee80edac46e389d4a0e67ef85031f96
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- snow camellia (Camellia japonica subsp. rusticana)
+** Ukrainian glosses
+*** uk-s-2400370-001-001
+:PROPERTIES:
+:END:
+- text :: снігова камелія (Camellia japonica subsp. rusticana)
+** Learner notes
+*** note-s-2400370-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2400370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雪の多い山には、背の低い雪椿が生えている。
+- READING :: ゆきのおおいやまには、せのひくいゆきつばきがはえている。
+- UK :: У сніжних горах ростуть низенькі снігові камелії.
+- FOCUS :: 雪椿
+
+* Sense s-2400370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6918477dd97b8bb6a51c7760f2702e48dcef4a36c20aaf7a5716ec9906ee7af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2400370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneekamelie
+*** en-s-2400370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kamelie
+*** en-s-2400370-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Camellia japonica var. decumbens
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2400370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2400370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆきつばき
+** Accent accent-rd-2400370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2400370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ユキツバキ

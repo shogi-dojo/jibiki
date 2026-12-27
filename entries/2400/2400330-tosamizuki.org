@@ -1,0 +1,105 @@
+#+TITLE: 土佐水木
+#+JMDICT_ID: 2400330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とさみずき
+#+ROMAJI: tosamizuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2400330-001
+:PROPERTIES:
+:TEXT: 土佐水木
+:END:
+** Reading rd-2400330-001
+:PROPERTIES:
+:TEXT: とさみずき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2400330-002
+:PROPERTIES:
+:TEXT: トサミズキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2400330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 876d75c69fa58b9ec9162e9ef47eee55c999ef77e59c9119ab7570b0996ed1e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- spike winter hazel (Corylopsis spicata)
+** Ukrainian glosses
+*** uk-s-2400330-001-001
+:PROPERTIES:
+:END:
+- text :: корилопсис колосистий (Corylopsis spicata)
+** Learner notes
+*** note-s-2400330-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2400330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春の初めに、トサミズキが薄い黄色の花をつけた。
+- READING :: はるのはじめに、とさみずきがうすいきいろのはなをつけた。
+- UK :: Ранньою весною корилопсис вкрився блідо-жовтим цвітом.
+- FOCUS :: トサミズキ
+
+* Pronunciation
+** Accent accent-rd-2400330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2400330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とさみずき
+** Accent accent-rd-2400330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2400330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トサミズキ

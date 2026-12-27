@@ -1,0 +1,107 @@
+#+TITLE: お叱り
+#+JMDICT_ID: 2395960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おしかり
+#+ROMAJI: oshikari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2395960-001
+:PROPERTIES:
+:TEXT: お叱り
+:END:
+** Written form wf-2395960-002
+:PROPERTIES:
+:TEXT: 御叱り
+:END:
+*** Information
+- sK
+** Reading rd-2395960-001
+:PROPERTIES:
+:TEXT: おしかり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2395960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 526c48d748b71e8c946dc833bd25cfac4c74d614c11a8ea1622d344c46c428d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+*** Cross-references
+- 叱り
+** English glosses
+- scolding
+** Ukrainian glosses
+*** uk-s-2395960-001-001
+:PROPERTIES:
+:END:
+- text :: догана; зауваження (шанобливо)
+** Learner notes
+*** note-s-2395960-001-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2395960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お客様からお叱りを受けて、すぐに謝った。
+- READING :: おきゃくさまからおしかりをうけて、すぐにあやまった。
+- UK :: Отримавши зауваження від клієнта, я одразу вибачився.
+- FOCUS :: お叱り
+
+* Sense s-2395960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4020aa8cf1c1d29c9feda7ce689d3da18852001616019154c7fa3af4f42637ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2395960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tadel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2395960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2395960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おしかり

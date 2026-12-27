@@ -1,0 +1,132 @@
+#+TITLE: 小手毬
+#+JMDICT_ID: 2398680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こでまり
+#+ROMAJI: kodemari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2398680-001
+:PROPERTIES:
+:TEXT: 小手毬
+:END:
+** Reading rd-2398680-001
+:PROPERTIES:
+:TEXT: こでまり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2398680-002
+:PROPERTIES:
+:TEXT: コデマリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2398680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68cf3ecd7666ae60e34e59f41db3f765435c02d3818eabfbd2384e97fbf12fd3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Reeve's spirea (Spiraea cantoniensis)
+- May bush
+** Ukrainian glosses
+*** uk-s-2398680-001-001
+:PROPERTIES:
+:END:
+- text :: таволга кантонська (Spiraea cantoniensis)
+** Learner notes
+*** note-s-2398680-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2398680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になると、庭のこでまりが白い花をたくさん咲かせる。
+- READING :: はるになると、にわのこでまりがしろいはなをたくさんさかせる。
+- UK :: Навесні таволга в саду рясно вкривається білим цвітом.
+- FOCUS :: こでまり
+
+* Sense s-2398680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6e489d9b2dd67ebe43aab3fe12b7996e042393aad6110fda2dc30f28499880db
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2398680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kantonspierstrauch
+*** en-s-2398680-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spiraea cantoniensis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2398680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2398680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こでまり
+** Accent accent-rd-2398680-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2398680-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: コデマリ

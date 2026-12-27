@@ -1,0 +1,134 @@
+#+TITLE: 野梅
+#+JMDICT_ID: 2400190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やばい
+#+ROMAJI: yabai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2400190-001
+:PROPERTIES:
+:TEXT: 野梅
+:END:
+** Reading rd-2400190-001
+:PROPERTIES:
+:TEXT: やばい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2400190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4146477990fd3f77abdcd32e8ce8ccac286cae9a0f07373cdc92027a2b226c5e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 梅・うめ・1
+** English glosses
+- wild Japanese apricot
+** Ukrainian glosses
+*** uk-s-2400190-001-001
+:PROPERTIES:
+:END:
+- text :: дика японська слива (уме)
+** Learner notes
+*** note-s-2400190-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2400190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山の野梅が、白い花を咲かせていた。
+- READING :: やまのやばいが、しろいはなをさかせていた。
+- UK :: Дика слива в горах укрилася білим цвітом.
+- FOCUS :: 野梅
+
+* Sense s-2400190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f315c353678daa735d917b7f904bc07613239b868da6a0713e344a735ac948a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2400190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wildwachsende Pflaume
+** Ukrainian glosses
+
+* Sense s-2400190-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 668210bb6c96f50e89b95413436438fde49d3cd910a1af7b14be23ce9c6279d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2400190-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ciruela salvaje
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2400190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2400190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やばい
+** Accent accent-rd-2400190-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2400190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やばい

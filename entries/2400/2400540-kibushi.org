@@ -1,0 +1,144 @@
+#+TITLE: 木五倍子
+#+JMDICT_ID: 2400540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きぶし
+#+ROMAJI: kibushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2400540-001
+:PROPERTIES:
+:TEXT: 木五倍子
+:END:
+** Written form wf-2400540-002
+:PROPERTIES:
+:TEXT: 木付子
+:END:
+** Reading rd-2400540-001
+:PROPERTIES:
+:TEXT: きぶし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2400540-002
+:PROPERTIES:
+:TEXT: キブシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2400540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3cdebc15dd3c1054780207abbb0ed1ab38bdad2ceb1b47e51091dfe1875525d4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- early stachyurus (Stachyurus praecox)
+- early spiketail
+** Ukrainian glosses
+*** uk-s-2400540-001-001
+:PROPERTIES:
+:END:
+- text :: стахіурус ранній (Stachyurus praecox)
+** Learner notes
+*** note-s-2400540-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2400540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山道で、キブシの花が房のように下がっていた。
+- READING :: やまみちで、きぶしのはながふさのようにさがっていた。
+- UK :: На гірській стежці звисали китиці квітів стахіуруса.
+- FOCUS :: キブシ
+
+* Pronunciation
+** Accent accent-rd-2400540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2400540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きぶし
+** Accent accent-rd-2400540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2400540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きぶし
+** Accent accent-rd-2400540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2400540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キブシ
+** Accent accent-rd-2400540-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2400540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キブシ

@@ -1,0 +1,114 @@
+#+TITLE: 指紋押捺
+#+JMDICT_ID: 2396840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しもんおうなつ
+#+ROMAJI: shimonounatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2396840-001
+:PROPERTIES:
+:TEXT: 指紋押捺
+:END:
+** Reading rd-2396840-001
+:PROPERTIES:
+:TEXT: しもんおうなつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2396840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 775e4db0087cf716375bc154654f0552deeef114f410513684960cb937141cc2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fingerprinting
+** Ukrainian glosses
+*** uk-s-2396840-001-001
+:PROPERTIES:
+:END:
+- text :: дактилоскопія (зняття відбитків пальців)
+** Learner notes
+*** note-s-2396840-001-001
+:PROPERTIES:
+:END:
+- UK :: Право.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2396840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、外国人の登録には指紋押捺が必要だった。
+- READING :: むかし、がいこくじんのとうろくにはしもんおうなつがひつようだった。
+- UK :: Колись для реєстрації іноземців вимагали знімати відбитки пальців.
+- FOCUS :: 指紋押捺
+
+* Sense s-2396840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ff0c1489b1d1225fe3300b4c9f237f78c7abfe95567dd7f353e22a9a3db825b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2396840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abgabe von Fingerabdrücken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2396840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2396840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しもんおうなつ
+** Accent accent-rd-2396840-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2396840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しもんおうなつ

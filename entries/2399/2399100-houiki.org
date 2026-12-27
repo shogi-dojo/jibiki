@@ -1,0 +1,123 @@
+#+TITLE: 法域
+#+JMDICT_ID: 2399100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほういき
+#+ROMAJI: houiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2399100-001
+:PROPERTIES:
+:TEXT: 法域
+:END:
+** Reading rd-2399100-001
+:PROPERTIES:
+:TEXT: ほういき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2399100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9fa5ad9862370fd8a5928c0569155933684a1ae202ba4d7fe54199a91037f09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- jurisdiction
+** Ukrainian glosses
+*** uk-s-2399100-001-001
+:PROPERTIES:
+:END:
+- text :: юрисдикція
+** Learner notes
+*** note-s-2399100-001-001
+:PROPERTIES:
+:END:
+- UK :: Право.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2399100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この事件は、二つの国の法域にまたがっている。
+- READING :: このじけんは、ふたつのくにのほういきにまたがっている。
+- UK :: Ця справа зачіпає юрисдикції двох країн.
+- FOCUS :: 法域
+
+* Sense s-2399100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 041fdbe0a211564732f1cffa03447f1c1331b88dd27cf319ee3cdda2e386f8e6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2399100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gültigkeitsgebiet eines Gesetzes
+*** en-s-2399100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anwendungsgebiet eines Gesetzes
+** Ukrainian glosses
+
+* Sense s-2399100-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 77fa9d7ee2957370c859c9dfdf772e9e3886132dd8e402a131fb62b5caedb6bb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2399100-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jurisdicción
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2399100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2399100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほういき
