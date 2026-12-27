@@ -1,0 +1,114 @@
+#+TITLE: 風炉
+#+JMDICT_ID: 2410930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふろ
+#+ROMAJI: furo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2410930-001
+:PROPERTIES:
+:TEXT: 風炉
+:END:
+** Reading rd-2410930-001
+:PROPERTIES:
+:TEXT: ふろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2410930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a3b98dadcbe8020c07e70769e85bb0a822a718ac53f88db0b5e02aa9038743ab
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- portable stove used for tea ceremonies during the summer
+** Ukrainian glosses
+*** uk-s-2410930-001-001
+:PROPERTIES:
+:END:
+- text :: фуро (переносна жаровня для літньої чайної церемонії)
+** Learner notes
+*** note-s-2410930-001-001
+:PROPERTIES:
+:END:
+- UK :: Чайна церемонія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2410930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏の茶会では、炉ではなく風炉を使う。
+- READING :: なつのちゃかいでは、ろではなくふろをつかう。
+- UK :: На літніх чайних церемоніях використовують не вбудоване вогнище, а переносну жаровню.
+- FOCUS :: 風炉
+
+* Sense s-2410930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1122c13cfc1a1fa397563832cec64b22df18d961c058c7676eee5445e82f1bbd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2410930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (tragbares)Kohlefeuerbecken (für die Teezeremonie)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2410930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2410930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふろ
+** Accent accent-rd-2410930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2410930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふろ

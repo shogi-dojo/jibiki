@@ -1,0 +1,111 @@
+#+TITLE: 賭す
+#+JMDICT_ID: 2410280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とす
+#+ROMAJI: tosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2410280-001
+:PROPERTIES:
+:TEXT: 賭す
+:END:
+** Reading rd-2410280-001
+:PROPERTIES:
+:TEXT: とす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2410280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 00f089458c4fb0473b7782e8dbc439ed55ccfc0b76ef671f3e880f3098d929a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Cross-references
+- 賭する
+** English glosses
+- to stake
+- to risk
+- to bet
+- to wager
+** Ukrainian glosses
+*** uk-s-2410280-001-001
+:PROPERTIES:
+:END:
+- text :: ставити на карту; ризикувати
+** Learner notes
+*** note-s-2410280-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; часто 命を賭して.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2410280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 消防士は、命を賭して子どもを助けた。
+- READING :: しょうぼうしは、いのちをとしてこどもをたすけた。
+- UK :: Пожежник, ризикуючи життям, урятував дитину.
+- FOCUS :: 賭して
+
+* Sense s-2410280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9525417282c384e815a87ff401ae974940e7ca4c92ec61cab37c3557b5bdf2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2410280-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: riskieren
+*** en-s-2410280-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verwetten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2410280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2410280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とす

@@ -1,0 +1,105 @@
+#+TITLE: 嚏の木
+#+JMDICT_ID: 2411460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はなひりのき
+#+ROMAJI: hanahirinoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2411460-001
+:PROPERTIES:
+:TEXT: 嚏の木
+:END:
+** Reading rd-2411460-001
+:PROPERTIES:
+:TEXT: はなひりのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2411460-002
+:PROPERTIES:
+:TEXT: ハナヒリノキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2411460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4cff6de109393250c405c16f963c77529b7ec44a0907312f2b9b6e4c1cf4f5be
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Leucothoe grayana (species of ericaceous plant)
+** Ukrainian glosses
+*** uk-s-2411460-001-001
+:PROPERTIES:
+:END:
+- text :: леукотое Ґрея (Leucothoe grayana)
+** Learner notes
+*** note-s-2411460-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2411460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ハナヒリノキの葉の粉は、くしゃみを起こすと言われる。
+- READING :: はなひりのきのはのこなは、くしゃみをおこすといわれる。
+- UK :: Кажуть, що порошок із листя леукотое викликає чхання.
+- FOCUS :: ハナヒリノキ
+
+* Pronunciation
+** Accent accent-rd-2411460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2411460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 6
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はなひりのき
+** Accent accent-rd-2411460-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2411460-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 6
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハナヒリノキ

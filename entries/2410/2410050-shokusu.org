@@ -1,0 +1,120 @@
+#+TITLE: 嘱す
+#+JMDICT_ID: 2410050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょくす
+#+ROMAJI: shokusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2410050-001
+:PROPERTIES:
+:TEXT: 嘱す
+:END:
+** Written form wf-2410050-002
+:PROPERTIES:
+:TEXT: 属す
+:END:
+** Reading rd-2410050-001
+:PROPERTIES:
+:TEXT: しょくす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2410050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5aab7280898bad5944a6114bdadfd194e8c0ecefec61bd041f539d49c07b2360
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Miscellaneous and register
+- form
+*** Cross-references
+- 嘱する・1
+** English glosses
+- to entrust (someone) with
+- to pin one's hopes on (someone's future)
+- to have great expectations for
+** Ukrainian glosses
+*** uk-s-2410050-001-001
+:PROPERTIES:
+:END:
+- text :: покладати надії; доручати
+** Learner notes
+*** note-s-2410050-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2410050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生は、彼の将来を嘱していた。
+- READING :: せんせいは、かれのしょうらいをしょくしていた。
+- UK :: Учитель покладав великі надії на його майбутнє.
+- FOCUS :: 嘱して
+
+* Sense s-2410050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2e462c5ca1318c1dbc60e0637fac68de3f990179f2b4ec32e8009b5ae72d468a
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vt
+*** Miscellaneous and register
+- form
+*** Cross-references
+- 嘱する・2
+** English glosses
+- to have (someone) deliver (a letter, etc.)
+- to leave (a message)
+- to send word
+** Ukrainian glosses
+*** uk-s-2410050-002-001
+:PROPERTIES:
+:END:
+- text :: передати (лист, повідомлення)
+** Learner notes
+*** note-s-2410050-002-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2410050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2410050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しょくす

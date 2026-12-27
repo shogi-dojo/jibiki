@@ -1,0 +1,128 @@
+#+TITLE: 翌々月
+#+JMDICT_ID: 2409020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よくよくげつ
+#+ROMAJI: yokuyokugetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2409020-001
+:PROPERTIES:
+:TEXT: 翌々月
+:END:
+** Written form wf-2409020-002
+:PROPERTIES:
+:TEXT: 翌翌月
+:END:
+** Reading rd-2409020-001
+:PROPERTIES:
+:TEXT: よくよくげつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2409020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fff1ac84add125fb0c7a603fed05d5a9f60077e40bad9abb0c08e8b119640a4b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adv
+** English glosses
+- two months later
+- the month after next
+** Ukrainian glosses
+*** uk-s-2409020-001-001
+:PROPERTIES:
+:END:
+- text :: через місяць (позанаступний місяць)
+** Learner notes
+*** note-s-2409020-001-001
+:PROPERTIES:
+:END:
+- UK :: Також як прислівник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2409020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 注文した家具は、翌々月に届く予定だ。
+- READING :: ちゅうもんしたかぐは、よくよくげつにとどくよていだ。
+- UK :: Замовлені меблі мають привезти через два місяці.
+- FOCUS :: 翌々月
+
+* Sense s-2409020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 11e518fb16877cbbce0bcd7cf169143873c1593e16452451539b010feb159a0b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2409020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: übernächster Monat
+*** en-s-2409020-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in zwei Monaten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2409020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2409020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: よくよくげつ
+** Accent accent-rd-2409020-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2409020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: よくよくげつ

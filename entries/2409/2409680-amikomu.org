@@ -1,0 +1,106 @@
+#+TITLE: 編み込む
+#+JMDICT_ID: 2409680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あみこむ
+#+ROMAJI: amikomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2409680-001
+:PROPERTIES:
+:TEXT: 編み込む
+:END:
+** Written form wf-2409680-002
+:PROPERTIES:
+:TEXT: 編みこむ
+:END:
+** Written form wf-2409680-003
+:PROPERTIES:
+:TEXT: 編込む
+:END:
+** Reading rd-2409680-001
+:PROPERTIES:
+:TEXT: あみこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2409680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 93b3b7d409812cd9d527a9097b04813990b11142d0a9f6bc9ca1aeb897bc74eb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vt
+** English glosses
+- to weave in (a pattern, colour, material, etc.)
+** Ukrainian glosses
+*** uk-s-2409680-001-001
+:PROPERTIES:
+:END:
+- text :: вплітати (візерунок, колір, нитку)
+** Learner notes
+*** note-s-2409680-001-001
+:PROPERTIES:
+:END:
+- UK :: Перехідне дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2409680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は、セーターに雪の模様を編み込んだ。
+- READING :: ははは、せーたーにゆきのもようをあみこんだ。
+- UK :: Мама вплела у светр візерунок зі сніжинок.
+- FOCUS :: 編み込んだ
+
+* Sense s-2409680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: afbf6b337ffb64d87405c98abd6ceb83b05bd5f6fc0904c66a5bea5123a6abf1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2409680-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ein Muster stricken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2409680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2409680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あみこむ

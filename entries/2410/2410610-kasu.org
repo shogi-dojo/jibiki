@@ -1,0 +1,105 @@
+#+TITLE: 嫁す
+#+JMDICT_ID: 2410610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かす
+#+ROMAJI: kasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2410610-001
+:PROPERTIES:
+:TEXT: 嫁す
+:END:
+** Reading rd-2410610-001
+:PROPERTIES:
+:TEXT: かす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2410610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 73b140d8581ff33b157fd56ab83947397e7c693e216301c22b24d0274a8a7867
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+*** Cross-references
+- 嫁する
+** English glosses
+- to wed
+- to be married
+** Ukrainian glosses
+*** uk-s-2410610-001-001
+:PROPERTIES:
+:END:
+- text :: виходити заміж
+** Learner notes
+*** note-s-2410610-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2410610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cbb061093f7fda76fdd011ceebb24ce6a7858f22091532268c0826ee5e217192
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+** English glosses
+- to shift blame to someone else
+** Ukrainian glosses
+*** uk-s-2410610-002-001
+:PROPERTIES:
+:END:
+- text :: перекладати (провину) на інших
+** Learner notes
+*** note-s-2410610-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2410610-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は、失敗の責任を部下に嫁した。
+- READING :: かれは、しっぱいのせきにんをぶかにかした。
+- UK :: Він переклав відповідальність за невдачу на підлеглих.
+- FOCUS :: 嫁した
+
+* Pronunciation
+** Accent accent-rd-2410610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2410610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かす

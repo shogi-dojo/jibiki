@@ -1,0 +1,106 @@
+#+TITLE: 彙類
+#+JMDICT_ID: 2412890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いるい
+#+ROMAJI: irui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2412890-001
+:PROPERTIES:
+:TEXT: 彙類
+:END:
+** Reading rd-2412890-001
+:PROPERTIES:
+:TEXT: いるい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2412890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 76c5682c576b57d3749cf2bf16f4dbd6ad7f12cbaa4290f77172392de341a385
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- same kind or class
+- classification
+** Ukrainian glosses
+*** uk-s-2412890-001-001
+:PROPERTIES:
+:END:
+- text :: однорідна група; класифікація
+** Learner notes
+*** note-s-2412890-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2412890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この辞書は、言葉を彙類に分けて並べている。
+- READING :: このじしょは、ことばをいるいにわけてならべている。
+- UK :: У цьому словнику слова розподілено за тематичними групами.
+- FOCUS :: 彙類
+
+* Sense s-2412890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1f27afacf6117e0896c5b8fc9ba3391a2850b60dc1e655ac2abbcb29e5098ca3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2412890-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mismo género
+*** en-s-2412890-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: misma especie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2412890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2412890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いるい

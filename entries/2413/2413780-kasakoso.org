@@ -1,0 +1,116 @@
+#+TITLE: かさこそ
+#+JMDICT_ID: 2413780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かさこそ
+#+ROMAJI: kasakoso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2413780-001
+:PROPERTIES:
+:TEXT: かさこそ
+:NO_KANJI: false
+:END:
+** Reading rd-2413780-002
+:PROPERTIES:
+:TEXT: カサコソ
+:NO_KANJI: false
+:END:
+
+* Sense s-2413780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4a8a42392b864920bb32c6e3c20771bffdc47718b977693cf005661e62447c37
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- rustlingly
+** Ukrainian glosses
+*** uk-s-2413780-001-001
+:PROPERTIES:
+:END:
+- text :: шурхотливо
+** Learner notes
+*** note-s-2413780-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2413780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜中に、台所でかさこそと音がした。
+- READING :: よなかに、だいどころでかさこそとおとがした。
+- UK :: Уночі на кухні щось зашурхотіло.
+- FOCUS :: かさこそ
+
+* Sense s-2413780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 97e67a858e4604af7761ce8bb62159cf297e63f96311701c5bf90938d718fbb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2413780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rascheln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2413780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2413780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かさこそ
+** Accent accent-rd-2413780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2413780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カサコソ
