@@ -1,0 +1,222 @@
+#+TITLE: お手
+#+JMDICT_ID: 2256560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おて
+#+ROMAJI: ote
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2256560-001
+:PROPERTIES:
+:TEXT: お手
+:END:
+** Written form wf-2256560-002
+:PROPERTIES:
+:TEXT: 御手
+:END:
+*** Information
+- sK
+** Reading rd-2256560-001
+:PROPERTIES:
+:TEXT: おて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2256560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 022b57a2f1628a1b6d06460147b142af3253f0e976c4be9cd56ea960e554949e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+*** Cross-references
+- 手・1
+** English glosses
+- hand
+- arm
+** Ukrainian glosses
+*** uk-s-2256560-001-001
+:PROPERTIES:
+:END:
+- text :: рука
+** Learner notes
+*** note-s-2256560-001-001
+:PROPERTIES:
+:END:
+- UK :: Ввічливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2256560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0901c8f541c59d4246c6cc4c9fc5f21de2811c70f9560b4d92f94a2a4ec8ce8d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hon
+** English glosses
+- handwriting
+- penmanship
+** Ukrainian glosses
+*** uk-s-2256560-002-001
+:PROPERTIES:
+:END:
+- text :: почерк
+** Learner notes
+*** note-s-2256560-002-001
+:PROPERTIES:
+:END:
+- UK :: Шанобливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2256560-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 08a62a5f7572c1aa97fb83ef07ef60e23cfce14eff1200f06d449f235ed0b9b0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+*** Sense information
+- dog command
+*** Cross-references
+- おかわり・2
+** English glosses
+- paw!
+- shake!
+** Ukrainian glosses
+*** uk-s-2256560-003-001
+:PROPERTIES:
+:END:
+- text :: лапу!
+** Learner notes
+*** note-s-2256560-003-001
+:PROPERTIES:
+:END:
+- UK :: Команда собаці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2256560-003-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 犬に「お手」と言うと、すぐに前足を出した。
+- READING :: いぬに「おて」というと、すぐにまえあしをだした。
+- UK :: Коли я сказав собаці «Лапу!», вона одразу подала лапу.
+- FOCUS :: お手
+
+* Sense s-2256560-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 15803b96cf790c718bc77b909254573d5df55f404f9d13d5211bacdc133a4e82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256560-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {hoff.} uw hand
+*** en-s-2256560-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: handen
+** Ukrainian glosses
+
+* Sense s-2256560-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: fa723009461182b1f86359f50850cbca602f9b864d0f3c8ac3edff8776f31bfb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256560-005-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geef eens een poot
+*** en-s-2256560-005-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pootje!
+** Ukrainian glosses
+
+* Sense s-2256560-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 5d479f1edeebc204800a88bdb358e32c49d6d2f763ef807efb4214bf278f7165
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256560-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mano
+*** en-s-2256560-006-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ¡dame la patita!
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2256560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2256560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おて

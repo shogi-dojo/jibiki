@@ -1,0 +1,113 @@
+#+TITLE: キャビンアテンダント
+#+JMDICT_ID: 2262140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キャビンアテンダント
+#+ROMAJI: kyabinatendanto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2262140-001
+:PROPERTIES:
+:TEXT: キャビンアテンダント
+:NO_KANJI: false
+:END:
+** Reading rd-2262140-002
+:PROPERTIES:
+:TEXT: キャビン・アテンダント
+:NO_KANJI: false
+:END:
+
+* Sense s-2262140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 95bc12b1e1b6353cbb3d1757494d34c225824308419995cf40747b9ff3ccde4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cabin attendant
+- flight attendant
+** Ukrainian glosses
+*** uk-s-2262140-001-001
+:PROPERTIES:
+:END:
+- text :: бортпровідник; стюардеса
+** Learner notes
+*** note-s-2262140-001-001
+:PROPERTIES:
+:END:
+- UK :: Авіація.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉は、航空会社でキャビンアテンダントとして働いている。
+- READING :: あねは、こうくうがいしゃできゃびんあてんだんととしてはたらいている。
+- UK :: Сестра працює бортпровідницею в авіакомпанії.
+- FOCUS :: キャビンアテンダント
+
+* Sense s-2262140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2164ca8795dbd0ceaab846a602829fef553f2d738f0c0ea37ceacc1c1a2e4b84
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262140-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flugbegleiter
+*** en-s-2262140-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stewardess
+*** en-s-2262140-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steward
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キャビンアテンダント

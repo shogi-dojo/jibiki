@@ -1,0 +1,131 @@
+#+TITLE: 野口啄木鳥
+#+JMDICT_ID: 2258220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: のぐちげら
+#+ROMAJI: noguchigera
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258220-001
+:PROPERTIES:
+:TEXT: 野口啄木鳥
+:END:
+** Reading rd-2258220-001
+:PROPERTIES:
+:TEXT: のぐちげら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2258220-002
+:PROPERTIES:
+:TEXT: ノグチゲラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a20bcf2ca8055b3fba181f9ae1e5a29b8a8989c51c6ec0c609954f815723ea18
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Okinawa woodpecker (Sapheopipo noguchii)
+** Ukrainian glosses
+*** uk-s-2258220-001-001
+:PROPERTIES:
+:END:
+- text :: окінавський дятел
+** Learner notes
+*** note-s-2258220-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ノグチゲラは、沖縄の山の森にしかいない。
+- READING :: のぐちげらは、おきなわのやまのもりにしかいない。
+- UK :: Окінавський дятел живе лише в гірських лісах Окінави.
+- FOCUS :: ノグチゲラ
+
+* Sense s-2258220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a00b0ae4073fd814281448cea49f04dfaa22d0347cae5cadf93b4c509a51314
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Okinawaspecht
+*** en-s-2258220-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sapheopipo noguchii
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: のぐちげら
+** Accent accent-rd-2258220-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2258220-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ノグチゲラ

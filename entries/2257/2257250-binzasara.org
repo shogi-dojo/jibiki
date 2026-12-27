@@ -1,0 +1,109 @@
+#+TITLE: 編木
+#+JMDICT_ID: 2257250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: びんざさら
+#+ROMAJI: binzasara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2257250-001
+:PROPERTIES:
+:TEXT: 編木
+:END:
+** Written form wf-2257250-002
+:PROPERTIES:
+:TEXT: 拍板
+:END:
+** Reading rd-2257250-001
+:PROPERTIES:
+:TEXT: びんざさら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2257250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3a0eb1ff668b6f2dae04a28ffe7bda89bd888817a4adcf01c2d10a6c3b1036c7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- percussion instrument made of small pieces wood strung together
+** Ukrainian glosses
+*** uk-s-2257250-001-001
+:PROPERTIES:
+:END:
+- text :: біндзасара (тріскачка з дерев'яних пластинок)
+** Learner notes
+*** note-s-2257250-001-001
+:PROPERTIES:
+:END:
+- UK :: Музичні інструменти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2257250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田楽の踊りでは、編木を鳴らしてリズムをとる。
+- READING :: でんがくのおどりでは、びんざさらをならしてりずむをとる。
+- UK :: У танцях денґаку ритм відбивають тріскачкою біндзасара.
+- FOCUS :: 編木
+
+* Sense s-2257250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: adf81fca1e9c8ef4fe581d9a634b9101b9650fe2cfabb26f9142ba8ea90f1a8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2257250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bin・zasara
+*** en-s-2257250-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reihenklapper (Idiophon aus einer Reihe von Plättchen, die durch Schnüre verbunden sind)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2257250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2257250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: びんざさら

@@ -1,0 +1,143 @@
+#+TITLE: シュンと
+#+JMDICT_ID: 2261910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シュンと
+#+ROMAJI: shunto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2261910-001
+:PROPERTIES:
+:TEXT: シュンと
+:NO_KANJI: false
+:END:
+** Reading rd-2261910-002
+:PROPERTIES:
+:TEXT: しゅんと
+:NO_KANJI: false
+:END:
+
+* Sense s-2261910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 168da9d305b4fe20d8d229ff7a468344b73db1118040153216237e279fc9c0d2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- dejectedly
+- dispiritedly
+- despondently
+- gloomily
+** Ukrainian glosses
+*** uk-s-2261910-001-001
+:PROPERTIES:
+:END:
+- text :: понуро; засмучено
+** Learner notes
+*** note-s-2261910-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2261910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生に叱られて、弟はシュンとしてしまった。
+- READING :: せんせいにしかられて、おとうとはしゅんとしてしまった。
+- UK :: Учитель насварив братика, і той понуро притих.
+- FOCUS :: シュンと
+
+* Sense s-2261910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8bcbe16152a32095e247e95024a7f16ef1042dd66aeda6546b0374f1b6854757
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2261910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: deprimiert
+*** en-s-2261910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: entmutigt
+*** en-s-2261910-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: finster
+*** en-s-2261910-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: düster
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2261910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2261910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シュンと
+** Accent accent-rd-2261910-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2261910-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しゅんと

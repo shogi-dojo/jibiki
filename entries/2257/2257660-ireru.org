@@ -1,0 +1,133 @@
+#+TITLE: 煎れる
+#+JMDICT_ID: 2257660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いれる
+#+ROMAJI: ireru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2257660-001
+:PROPERTIES:
+:TEXT: 煎れる
+:END:
+** Written form wf-2257660-002
+:PROPERTIES:
+:TEXT: 炒れる
+:END:
+** Written form wf-2257660-003
+:PROPERTIES:
+:TEXT: 熬れる
+:END:
+** Reading rd-2257660-001
+:PROPERTIES:
+:TEXT: いれる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2257660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3a5f115e1cc9121f79aeb7b8c22e288d41152fb60907afc46fff6b38a7166bd4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+** English glosses
+- to be roasted
+- to be parched
+** Ukrainian glosses
+*** uk-s-2257660-001-001
+:PROPERTIES:
+:END:
+- text :: підсмажитися; обсмажитися
+** Learner notes
+*** note-s-2257660-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2257660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 豆がよく煎れたら、すぐに火を止める。
+- READING :: まめがよくいれたら、すぐにひをとめる。
+- UK :: Щойно боби добре підсмажаться, одразу вимикай вогонь.
+- FOCUS :: 煎れたら
+
+* Sense s-2257660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 78d4581993d644499b048b3a75b57f9e69a0df3e0cf4c61c30b1327bbf7cf2ed
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+*** Miscellaneous and register
+- arch
+** English glosses
+- to be irritated
+- to be annoyed
+** Ukrainian glosses
+*** uk-s-2257660-002-001
+:PROPERTIES:
+:END:
+- text :: дратуватися
+** Learner notes
+*** note-s-2257660-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2257660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2257660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いれる
+** Accent accent-rd-2257660-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2257660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いれる

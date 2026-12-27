@@ -1,0 +1,95 @@
+#+TITLE: 山言葉
+#+JMDICT_ID: 2258560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やまことば
+#+ROMAJI: yamakotoba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258560-001
+:PROPERTIES:
+:TEXT: 山言葉
+:END:
+** Written form wf-2258560-002
+:PROPERTIES:
+:TEXT: 山詞
+:END:
+** Written form wf-2258560-003
+:PROPERTIES:
+:TEXT: 山ことば
+:END:
+** Reading rd-2258560-001
+:PROPERTIES:
+:TEXT: やまことば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a5444c47318a1ec35d7fda9355300b33fcc2cf8c4eb9d9dc53850edcb00e960f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- euphemisms used by hunters, lumberjacks, etc. when in the wild
+*** en-s-2258560-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: lit
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mountain language
+** Ukrainian glosses
+*** uk-s-2258560-001-001
+:PROPERTIES:
+:END:
+- text :: мова мисливців (табуйовані слова в горах)
+** Learner notes
+*** note-s-2258560-001-001
+:PROPERTIES:
+:END:
+- UK :: Етнографія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マタギは山に入ると、山言葉を使って話す。
+- READING :: またぎはやまにはいると、やまことばをつかってはなす。
+- UK :: Ввійшовши в гори, мисливці матаґі розмовляють особливою мисливською мовою.
+- FOCUS :: 山言葉
+
+* Pronunciation
+** Accent accent-rd-2258560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やまことば

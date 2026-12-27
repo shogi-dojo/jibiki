@@ -1,0 +1,138 @@
+#+TITLE: 筍貝
+#+JMDICT_ID: 2256390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: タケノコガイ
+#+ROMAJI: takenokogai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2256390-001
+:PROPERTIES:
+:TEXT: 筍貝
+:END:
+** Written form wf-2256390-002
+:PROPERTIES:
+:TEXT: タケノコ貝
+:END:
+*** Information
+- sK
+** Reading rd-2256390-001
+:PROPERTIES:
+:TEXT: タケノコガイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2256390-002
+:PROPERTIES:
+:TEXT: たけのこがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2256390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7337b4031cbfbfd7851b9b944d06e95d78efbebdb1654d599c3e0bf1aeba527d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- auger shell (Terebra subulata)
+- terebra
+** Ukrainian glosses
+*** uk-s-2256390-001-001
+:PROPERTIES:
+:END:
+- text :: теребра (черепашка)
+** Learner notes
+*** note-s-2256390-001-001
+:PROPERTIES:
+:END:
+- UK :: Молюск; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2256390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 浜辺で、細長いタケノコガイの貝殻を拾った。
+- READING :: はまべで、ほそながいたけのこがいのかいがらをひろった。
+- UK :: На пляжі я підняв видовжену черепашку теребри.
+- FOCUS :: タケノコガイ
+
+* Sense s-2256390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f22c05002802e26ee164cb9cc25b97c479f885dfd581e43f3dad2c2ff2471880
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Takenoko・gai
+*** en-s-2256390-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Terebra subulata
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2256390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2256390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: タケノコガイ
+** Accent accent-rd-2256390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2256390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: たけのこがい

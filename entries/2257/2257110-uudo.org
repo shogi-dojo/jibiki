@@ -1,0 +1,99 @@
+#+TITLE: ウード
+#+JMDICT_ID: 2257110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウード
+#+ROMAJI: uudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2257110-001
+:PROPERTIES:
+:TEXT: ウード
+:NO_KANJI: false
+:END:
+
+* Sense s-2257110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d33ed412276387b7f3d9541c61cc3c7ec1bd0f56dda50fd196a2a5f8e86fbf20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2257110-001-001
+:PROPERTIES:
+:LANG: ara
+:TYPE: full
+:WASEI: false
+:END:
+- text :: ūd
+** English glosses
+- oud (lute-like instrument of Arab and Turkish origin)
+** Ukrainian glosses
+*** uk-s-2257110-001-001
+:PROPERTIES:
+:END:
+- text :: уд
+** Learner notes
+*** note-s-2257110-001-001
+:PROPERTIES:
+:END:
+- UK :: Музичні інструменти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2257110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウードは、ギターの祖先とも言われる楽器だ。
+- READING :: うーどは、ぎたーのそせんともいわれるがっきだ。
+- UK :: Уд вважають одним із предків гітари.
+- FOCUS :: ウード
+
+* Sense s-2257110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3648e0a92a1a26d65493119ecb13dab5c4f17f1bbfe2529439650f324943b6d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2257110-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: laúd
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2257110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2257110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ウード

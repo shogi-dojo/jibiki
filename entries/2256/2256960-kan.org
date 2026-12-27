@@ -1,0 +1,105 @@
+#+TITLE: 稈
+#+JMDICT_ID: 2256960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かん
+#+ROMAJI: kan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2256960-001
+:PROPERTIES:
+:TEXT: 稈
+:END:
+** Reading rd-2256960-001
+:PROPERTIES:
+:TEXT: かん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2256960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a310cffc80e634f340275f8d7be376029f1f488472cd8a7edbf44234b7fc1dad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- culm (hollow stem of a grass)
+** Ukrainian glosses
+*** uk-s-2256960-001-001
+:PROPERTIES:
+:END:
+- text :: соломина; стебло злаків
+** Learner notes
+*** note-s-2256960-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботаніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2256960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 竹の稈は、中が空洞になっている。
+- READING :: たけのかんは、なかがくうどうになっている。
+- UK :: Стебло бамбука всередині порожнисте.
+- FOCUS :: 稈
+
+* Sense s-2256960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cb65fcb28a5468f495f90755346447294b9860f48d6ccd1c33feb9374cd17a5b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256960-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: culmo
+*** en-s-2256960-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: caña
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2256960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2256960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かん

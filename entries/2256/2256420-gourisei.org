@@ -1,0 +1,91 @@
+#+TITLE: 郷里制
+#+JMDICT_ID: 2256420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごうりせい
+#+ROMAJI: gourisei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2256420-001
+:PROPERTIES:
+:TEXT: 郷里制
+:END:
+** Reading rd-2256420-001
+:PROPERTIES:
+:TEXT: ごうりせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2256420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9884da264fff702e4923a4ef18d60fc7731accafcbe2176b74cda786fbe3a8e7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- 国郡里制
+** English glosses
+- township-neighbourhood system
+*** en-s-2256420-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: system in use between 715-740 CE which redefined the province-district-neighbourhood system, establishing 50-home townships of 2-3 neighbourhoods each
+** Ukrainian glosses
+*** uk-s-2256420-001-001
+:PROPERTIES:
+:END:
+- text :: система ґорі (715-740)
+** Learner notes
+*** note-s-2256420-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2256420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 郷里制は、二十年ほどで廃止された。
+- READING :: ごうりせいは、にじゅうねんほどではいしされた。
+- UK :: Систему ґорі скасували приблизно через двадцять років.
+- FOCUS :: 郷里制
+
+* Pronunciation
+** Accent accent-rd-2256420-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2256420-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ごうりせい

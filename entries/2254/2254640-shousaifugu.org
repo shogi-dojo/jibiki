@@ -1,0 +1,109 @@
+#+TITLE: 潮前河豚
+#+JMDICT_ID: 2254640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうさいふぐ
+#+ROMAJI: shousaifugu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2254640-001
+:PROPERTIES:
+:TEXT: 潮前河豚
+:END:
+** Written form wf-2254640-002
+:PROPERTIES:
+:TEXT: 潮際河豚
+:END:
+** Reading rd-2254640-001
+:PROPERTIES:
+:TEXT: しょうさいふぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2254640-002
+:PROPERTIES:
+:TEXT: ショウサイフグ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2254640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cb071ea58e7c0ae173411f1f3b59247e907b90a4b7845b6fed6f62d26a9d0e89
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Takifugu snyderi (species of pufferfish)
+** Ukrainian glosses
+*** uk-s-2254640-001-001
+:PROPERTIES:
+:END:
+- text :: фугу Снайдера (Takifugu snyderi)
+** Learner notes
+*** note-s-2254640-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2254640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ショウサイフグは、専門の店で安全に料理してもらう。
+- READING :: しょうさいふぐは、せんもんのみせであんぜんにりょうりしてもらう。
+- UK :: Фугу Снайдера безпечно готують лише у спеціальних ресторанах.
+- FOCUS :: ショウサイフグ
+
+* Pronunciation
+** Accent accent-rd-2254640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2254640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しょうさいふぐ
+** Accent accent-rd-2254640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2254640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ショウサイフグ

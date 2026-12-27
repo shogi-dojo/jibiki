@@ -1,0 +1,169 @@
+#+TITLE: 翳
+#+JMDICT_ID: 2260970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さしは
+#+ROMAJI: sashiha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2260970-001
+:PROPERTIES:
+:TEXT: 翳
+:END:
+** Written form wf-2260970-002
+:PROPERTIES:
+:TEXT: 刺羽
+:END:
+** Written form wf-2260970-003
+:PROPERTIES:
+:TEXT: 指羽
+:END:
+** Reading rd-2260970-001
+:PROPERTIES:
+:TEXT: さしは
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2260970-002
+:PROPERTIES:
+:TEXT: さしば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2260970-003
+:PROPERTIES:
+:TEXT: えい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 翳
+** Reading rd-2260970-004
+:PROPERTIES:
+:TEXT: は
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 翳
+
+* Sense s-2260970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2659d16fa54c459a90f237d2d6f0300e180b9c012629f9ea5e148693d2767c34
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- large fan-shaped object held by an attendant and used to conceal the face of a noble, etc.
+** Ukrainian glosses
+*** uk-s-2260970-001-001
+:PROPERTIES:
+:END:
+- text :: сасіха (великий віялоподібний щит, що закриває обличчя знатної особи)
+** Learner notes
+*** note-s-2260970-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2260970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 行列では、従者が翳を持って貴人の顔を隠した。
+- READING :: ぎょうれつでは、じゅうしゃがさしはをもってきじんのかおをかくした。
+- UK :: У процесії слуги прикривали обличчя знатної особи великим віялом-щитом.
+- FOCUS :: 翳
+
+* Sense s-2260970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6fbe05a3974785f29bcc50af62b8fa072f579cedf17cd296badebbb938e0d7d2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2260970-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ceremoniële waaier
+*** en-s-2260970-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ± flabellum
+** Ukrainian glosses
+
+* Sense s-2260970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fe3c21f3d667f668c3bc9b3d85d26518dd4e8e6cb8ced3877ad9867a83a187bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2260970-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: "sashiha": una especie de abanico para taparse el rostro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2260970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2260970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さしば
+** Accent accent-rd-2260970-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2260970-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: えい

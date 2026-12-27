@@ -1,0 +1,139 @@
+#+TITLE: アクセント記号
+#+JMDICT_ID: 2258330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アクセントきごう
+#+ROMAJI: akusentokigou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258330-001
+:PROPERTIES:
+:TEXT: アクセント記号
+:END:
+** Reading rd-2258330-001
+:PROPERTIES:
+:TEXT: アクセントきごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b0ed3d96724f5fd05aca4a7d70a7dded5b846dc186fc6d620af5acb410a2817
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- accent mark
+** Ukrainian glosses
+*** uk-s-2258330-001-001
+:PROPERTIES:
+:END:
+- text :: знак наголосу
+** Learner notes
+*** note-s-2258330-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 辞書では、強く読むところにアクセント記号が付いている。
+- READING :: じしょでは、つよくよむところにあくせんときごうがついている。
+- UK :: У словнику наголошені склади позначено знаком наголосу.
+- FOCUS :: アクセント記号
+
+* Sense s-2258330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 73c1c921bd991ed4f37d7e5021bab06aa0562dd5ca9a341032993db20fc675ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258330-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {taalk.} accentteken
+*** en-s-2258330-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: klemtoonteken
+*** en-s-2258330-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: accent
+** Ukrainian glosses
+
+* Sense s-2258330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4475c37210cb1777bd634a15bd221fed9e47b211825c333c4b76d163859a3be0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258330-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Akzentzeichen
+*** en-s-2258330-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Akzent
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アクセントきごう

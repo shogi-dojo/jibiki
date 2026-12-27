@@ -1,0 +1,192 @@
+#+TITLE: 奄美の黒兎
+#+JMDICT_ID: 2258270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あまみのくろうさぎ
+#+ROMAJI: amaminokurousagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258270-001
+:PROPERTIES:
+:TEXT: 奄美の黒兎
+:END:
+** Reading rd-2258270-001
+:PROPERTIES:
+:TEXT: あまみのくろうさぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2258270-002
+:PROPERTIES:
+:TEXT: アマミノクロウサギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c62876d2d9dd749e9da30c7ff9e4ca5161f496abfa3266d3dd2ce1526c6db422
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Amami rabbit (Pentalagus furnessi)
+- Ryukyu rabbit
+** Ukrainian glosses
+*** uk-s-2258270-001-001
+:PROPERTIES:
+:END:
+- text :: амамійський кролик
+** Learner notes
+*** note-s-2258270-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アマミノクロウサギは、奄美大島と徳之島にしかいない。
+- READING :: あまみのくろうさぎは、あまみおおしまととくのしまにしかいない。
+- UK :: Амамійський кролик живе лише на островах Амамі-Осіма й Токуносіма.
+- FOCUS :: アマミノクロウサギ
+
+* Sense s-2258270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a5383f21f5692524199b24b2458623efd7a43f95495006bd6df73de1d6b1842a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amami-Hase
+*** en-s-2258270-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ryūkyū-Hase
+*** en-s-2258270-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pentalagus furnessi
+** Ukrainian glosses
+
+* Sense s-2258270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fc3ff68a96db0bfe09f118c0e7bff41e4ba0da04c2e08244a03c3818996dc332
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258270-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: una especie de liebre
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あまみのくろうさぎ
+** Accent accent-rd-2258270-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2258270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あまみのくろうさぎ
+** Accent accent-rd-2258270-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2258270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アマミノクロウサギ
+** Accent accent-rd-2258270-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2258270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アマミノクロウサギ

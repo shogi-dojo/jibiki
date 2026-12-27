@@ -1,0 +1,124 @@
+#+TITLE: 別体
+#+JMDICT_ID: 2257370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: べったい
+#+ROMAJI: bettai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2257370-001
+:PROPERTIES:
+:TEXT: 別体
+:END:
+** Reading rd-2257370-001
+:PROPERTIES:
+:TEXT: べったい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2257370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a865bf49c84faeded76c91a42d42e055155f5d3ea6e293f4a039f28d9a5d460
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- different form
+- different shape
+** Ukrainian glosses
+*** uk-s-2257370-001-001
+:PROPERTIES:
+:END:
+- text :: інша форма; варіант
+** Learner notes
+*** note-s-2257370-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2257370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この漢字には、いくつかの別体がある。
+- READING :: このかんじには、いくつかのべったいがある。
+- UK :: У цього ієрогліфа є кілька варіантів написання.
+- FOCUS :: 別体
+
+* Sense s-2257370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 974dd259f2e949a35190d6aacaf25fe0a3ac5b46bfce3dbfe1af9e71a0e4920b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2257370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: andere Gestalt
+*** en-s-2257370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: andere Form
+** Ukrainian glosses
+
+* Sense s-2257370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 34cbebbbe70e1b42a7b01f72a2a871c727d4c8d9d475dde9bbba468fe9087bc2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2257370-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: veraltete, abgekürzte oder inoffizielle Form eines Kanji
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2257370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2257370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: べったい

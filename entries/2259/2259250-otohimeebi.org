@@ -1,0 +1,111 @@
+#+TITLE: 乙姫海老
+#+JMDICT_ID: 2259250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おとひめえび
+#+ROMAJI: otohimeebi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2259250-001
+:PROPERTIES:
+:TEXT: 乙姫海老
+:END:
+** Written form wf-2259250-002
+:PROPERTIES:
+:TEXT: 乙姫蝦
+:END:
+** Reading rd-2259250-001
+:PROPERTIES:
+:TEXT: おとひめえび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2259250-002
+:PROPERTIES:
+:TEXT: オトヒメエビ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2259250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6aef1744e18b7904d189a807da1fdda643e22aef3271f540d0504f2af708531d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- banded coral shrimp (Stenopus hispidus)
+- coral banded shrimp
+- banded boxer shrimp
+** Ukrainian glosses
+*** uk-s-2259250-001-001
+:PROPERTIES:
+:END:
+- text :: креветка-боксер смугаста
+** Learner notes
+*** note-s-2259250-001-001
+:PROPERTIES:
+:END:
+- UK :: Ракоподібне; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2259250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水槽の岩陰に、赤と白のオトヒメエビが隠れていた。
+- READING :: すいそうのいわかげに、あかとしろのおとひめえびがかくれていた。
+- UK :: За каменем в акваріумі ховалася червоно-біла креветка-боксер.
+- FOCUS :: オトヒメエビ
+
+* Pronunciation
+** Accent accent-rd-2259250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2259250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おとひめえび
+** Accent accent-rd-2259250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2259250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オトヒメエビ

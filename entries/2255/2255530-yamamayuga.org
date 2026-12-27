@@ -1,0 +1,107 @@
+#+TITLE: 山繭蛾
+#+JMDICT_ID: 2255530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やままゆが
+#+ROMAJI: yamamayuga
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2255530-001
+:PROPERTIES:
+:TEXT: 山繭蛾
+:END:
+** Reading rd-2255530-001
+:PROPERTIES:
+:TEXT: やままゆが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2255530-002
+:PROPERTIES:
+:TEXT: ヤママユガ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2255530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ddd39b1cdf9f25680d7031254f6718f2a3f6b2a75a07ab1fd30216c9614abd2c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 山繭
+** English glosses
+- Japanese oak silkmoth (Antheraea yamamai)
+** Ukrainian glosses
+*** uk-s-2255530-001-001
+:PROPERTIES:
+:END:
+- text :: японський дубовий шовкопряд
+** Learner notes
+*** note-s-2255530-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2255530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヤママユガの繭からは、緑色の美しい糸がとれる。
+- READING :: やままゆがのまゆからは、みどりいろのうつくしいいとがとれる。
+- UK :: З коконів японського дубового шовкопряда отримують гарну зелену нитку.
+- FOCUS :: ヤママユガ
+
+* Pronunciation
+** Accent accent-rd-2255530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2255530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やままゆが
+** Accent accent-rd-2255530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2255530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヤママユガ

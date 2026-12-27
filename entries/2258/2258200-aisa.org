@@ -1,0 +1,140 @@
+#+TITLE: 秋沙
+#+JMDICT_ID: 2258200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいさ
+#+ROMAJI: aisa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258200-001
+:PROPERTIES:
+:TEXT: 秋沙
+:END:
+** Reading rd-2258200-001
+:PROPERTIES:
+:TEXT: あいさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2258200-002
+:PROPERTIES:
+:TEXT: あきさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ok
+** Reading rd-2258200-003
+:PROPERTIES:
+:TEXT: アイサ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb8f0385685be572a3fb578f0e496eecb6310890616b69b83a72c5482df53e1c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- merganser (any duck of genus Mergus)
+** Ukrainian glosses
+*** uk-s-2258200-001-001
+:PROPERTIES:
+:END:
+- text :: крохаль (качка)
+** Learner notes
+*** note-s-2258200-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の川に、アイサの群れが来ていた。
+- READING :: ふゆのかわに、あいさのむれがきていた。
+- UK :: На зимову річку прилетіла зграя крохалів.
+- FOCUS :: アイサ
+
+* Sense s-2258200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d7539d744e7f9978206d9d76d84dd6cb8de2cec9f33ca1ae07db2259773154e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Säger (gänsegroße Entenart)
+*** en-s-2258200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mergus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あいさ
+** Accent accent-rd-2258200-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2258200-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アイサ

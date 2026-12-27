@@ -1,0 +1,131 @@
+#+TITLE: 大海烏
+#+JMDICT_ID: 2254490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおうみがらす
+#+ROMAJI: ooumigarasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2254490-001
+:PROPERTIES:
+:TEXT: 大海烏
+:END:
+** Reading rd-2254490-001
+:PROPERTIES:
+:TEXT: おおうみがらす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2254490-002
+:PROPERTIES:
+:TEXT: オオウミガラス
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2254490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aec429c1f01b49e4b98ef6d13d766c5b953d433b74b6b5f406ec03a4e92ce2bb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- great auk (Pinguinus impennis)
+** Ukrainian glosses
+*** uk-s-2254490-001-001
+:PROPERTIES:
+:END:
+- text :: безкрила гагарка
+** Learner notes
+*** note-s-2254490-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах, вимерлий; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2254490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オオウミガラスは、十九世紀に絶滅してしまった。
+- READING :: おおうみがらすは、じゅうきゅうせいきにぜつめつしてしまった。
+- UK :: Безкрилу гагарку винищили в XIX столітті.
+- FOCUS :: オオウミガラス
+
+* Sense s-2254490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 23353d5a74bc14f9c6286ae4d84748625a2185df4e5706d28061a71eb0814fcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2254490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Riesenalk
+*** en-s-2254490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pinguinus impennis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2254490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2254490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おおうみがらす
+** Accent accent-rd-2254490-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2254490-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オオウミガラス

@@ -1,0 +1,207 @@
+#+TITLE: 県
+#+JMDICT_ID: 2259800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あがた
+#+ROMAJI: agata
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2259800-001
+:PROPERTIES:
+:TEXT: 県
+:END:
+** Written form wf-2259800-002
+:PROPERTIES:
+:TEXT: 縣
+:END:
+*** Information
+- oK
+** Reading rd-2259800-001
+:PROPERTIES:
+:TEXT: あがた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2259800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5c2acfcd346d8c378cbc18e9c52dd0dd26724119618ea32f32c4381fd690f1e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- territory (pre-Taika: under the Yamato court; Heian: under a provincial governor, etc.)
+** Ukrainian glosses
+*** uk-s-2259800-001-001
+:PROPERTIES:
+:END:
+- text :: володіння (адміністративна одиниця давньої Японії)
+** Learner notes
+*** note-s-2259800-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2259800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大和政権の頃、県は朝廷が直接治める土地だった。
+- READING :: やまとせいけんのころ、あがたはちょうていがちょくせつおさめるとちだった。
+- UK :: За доби Ямато аґата були землями під прямим управлінням двору.
+- FOCUS :: 県
+
+* Sense s-2259800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ee16569a3a6c4cf64233c1f6b6c4b4f6c97506042cbbae6c24e07d6126bfce10
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- countryside
+** Ukrainian glosses
+*** uk-s-2259800-002-001
+:PROPERTIES:
+:END:
+- text :: провінція; сільська місцевість
+** Learner notes
+*** note-s-2259800-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2259800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: acf38b8f1ef210cab9efe1d510472bce3c99b7f25b5f305959bc562be33372a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Provinz unter Kontrolle der kaiserlichen Familie (vor der Taika-Reform)
+** Ukrainian glosses
+
+* Sense s-2259800-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 5ce1d9f1d407ebb081dde62a31ce8b7ece44b822473523c0e545b63d8ea0f777
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259800-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Provinz
+*** en-s-2259800-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verwaltungsbezirk
+** Ukrainian glosses
+
+* Sense s-2259800-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 56a5301bf7f938722a2a73f82211cd4b6e75f4d2f048a1b23ee851992b81badf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259800-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Provinz
+*** en-s-2259800-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Land
+*** en-s-2259800-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ländliches Gebiet
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2259800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2259800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あがた
+** Accent accent-rd-2259800-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2259800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あがた

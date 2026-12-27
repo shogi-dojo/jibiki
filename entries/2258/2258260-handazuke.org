@@ -1,0 +1,142 @@
+#+TITLE: ハンダ付け
+#+JMDICT_ID: 2258260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんだづけ
+#+ROMAJI: handazuke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258260-001
+:PROPERTIES:
+:TEXT: ハンダ付け
+:END:
+** Written form wf-2258260-002
+:PROPERTIES:
+:TEXT: 半田付け
+:END:
+** Written form wf-2258260-003
+:PROPERTIES:
+:TEXT: はんだ付け
+:END:
+** Reading rd-2258260-001
+:PROPERTIES:
+:TEXT: はんだづけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0025ecaa1555b62fe3d26bc32e35b05856f13a9e8dcdaedc00efb2f069059918
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+- adj-no
+** English glosses
+- soldering
+** Ukrainian glosses
+*** uk-s-2258260-001-001
+:PROPERTIES:
+:END:
+- text :: паяння
+** Learner notes
+*** note-s-2258260-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — ハンダ付けする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 技術の授業で、電子回路のハンダ付けをした。
+- READING :: ぎじゅつのじゅぎょうで、でんしかいろのはんだづけをした。
+- UK :: На уроці технології ми паяли електронну схему.
+- FOCUS :: ハンダ付け
+
+* Sense s-2258260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6a63412cce28bc7693d8459ca95f7eeaeda61abe0138bb261863d011cf5224f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: löten
+*** en-s-2258260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weichlöten
+*** en-s-2258260-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Löten
+** Ukrainian glosses
+
+* Sense s-2258260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1d2e67c9b159bcd58a46253cb3b4a7314bc25c993113033f3c7e6ccec7dcb8ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258260-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lágyforrasztás (ónnal)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はんだづけ

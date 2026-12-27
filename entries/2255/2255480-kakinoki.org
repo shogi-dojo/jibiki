@@ -1,0 +1,149 @@
+#+TITLE: 柿の木
+#+JMDICT_ID: 2255480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かきのき
+#+ROMAJI: kakinoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2255480-001
+:PROPERTIES:
+:TEXT: 柿の木
+:END:
+** Reading rd-2255480-001
+:PROPERTIES:
+:TEXT: かきのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2255480-002
+:PROPERTIES:
+:TEXT: カキノキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2255480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 403b7d013a6376340a1b2a3ef267cded4f528db10cdfbe5e971b21b74d0c68fe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese persimmon (Diospyros kaki)
+- Chinese persimmon
+- kaki
+** Ukrainian glosses
+*** uk-s-2255480-001-001
+:PROPERTIES:
+:END:
+- text :: хурма (дерево)
+** Learner notes
+*** note-s-2255480-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2255480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋になると、庭の柿の木にたくさん実がなる。
+- READING :: あきになると、にわのかきのきにたくさんみがなる。
+- UK :: Восени хурма в саду рясно вкривається плодами.
+- FOCUS :: 柿の木
+
+* Sense s-2255480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fd73da9b57e243bb0b284f5b0e3b21f696aa744addab45be4539c159c8cd3d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2255480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kakibaum
+** Ukrainian glosses
+
+* Sense s-2255480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 03f694bd84553dcedd27bb8544b8e1c8f15b7af010534a54de4071126a8bffd4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2255480-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ebenaceae
+*** en-s-2255480-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ebenáceas (orden Ebenales) (sistemática vegetal)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2255480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2255480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かきのき
+** Accent accent-rd-2255480-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2255480-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カキノキ

@@ -1,0 +1,143 @@
+#+TITLE: 朝型
+#+JMDICT_ID: 2256720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あさがた
+#+ROMAJI: asagata
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2256720-001
+:PROPERTIES:
+:TEXT: 朝型
+:END:
+** Reading rd-2256720-001
+:PROPERTIES:
+:TEXT: あさがた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2256720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d319f23189ff62aee956843f148f1a533d5f7f00b9ae76cb191322a972f9b833
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+*** Antonyms
+- 夜型
+** English glosses
+- morning (person)
+** Ukrainian glosses
+*** uk-s-2256720-001-001
+:PROPERTIES:
+:END:
+- text :: «жайворонок» (ранкова людина)
+** Learner notes
+*** note-s-2256720-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2256720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 私は朝型なので、早起きはつらくない。
+- READING :: わたしはあさがたなので、はやおきはつらくない。
+- UK :: Я «жайворонок», тож рано вставати мені не важко.
+- FOCUS :: 朝型
+
+* Sense s-2256720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2af1c008b79b59f88e803b8abdb994d26de5f59c9d1d05e9cf780a3c2719a9cc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256720-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ochtendtype
+*** en-s-2256720-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {i.h.b.} ochtendmens
+** Ukrainian glosses
+
+* Sense s-2256720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 93c135e8b8b0fdb79dca1518ba878000ad144da59fc9c589f526f9151fc76fca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2256720-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: frühes Aufstehen und frühes Zubettgehen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2256720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2256720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あさがた
+** Accent accent-rd-2256720-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2256720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あさがた

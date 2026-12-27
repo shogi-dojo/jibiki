@@ -1,0 +1,142 @@
+#+TITLE: 民部省
+#+JMDICT_ID: 2258970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みんぶしょう
+#+ROMAJI: minbushou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258970-001
+:PROPERTIES:
+:TEXT: 民部省
+:END:
+** Reading rd-2258970-001
+:PROPERTIES:
+:TEXT: みんぶしょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2258970-002
+:PROPERTIES:
+:TEXT: たみのつかさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 284dcf65cea952cf0f7cb85f70819bfe5da942ab5d9a30e751c35d37edd77d98
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- みんぶしょう
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Ministry of Popular Affairs (1869-1871)
+** Ukrainian glosses
+*** uk-s-2258970-001-001
+:PROPERTIES:
+:END:
+- text :: Міністерство народних справ (1869-1871)
+** Learner notes
+*** note-s-2258970-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2258970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eebb293eb07db4b330a7009c6e442b29e186087413222e414d3f3ba8aa15e29f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 律令制
+** English glosses
+- Ministry of Popular Affairs (under the ritsuryō system)
+** Ukrainian glosses
+*** uk-s-2258970-002-001
+:PROPERTIES:
+:END:
+- text :: Міністерство народних справ (за рицурьо)
+** Learner notes
+*** note-s-2258970-002-001
+:PROPERTIES:
+:END:
+- UK :: Історія Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258970-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 民部省は、戸籍や税を管理していた。
+- READING :: みんぶしょうは、こせきやぜいをかんりしていた。
+- UK :: Міністерство народних справ відало реєстрами й податками.
+- FOCUS :: 民部省
+
+* Sense s-2258970-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0a23eacde3f51ae123b2300f9e41d9714d40742790a851df06a9ddba810d40a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258970-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Minbushō
+*** en-s-2258970-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ministerium für öffentliche Angelegenheiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: みんぶしょう

@@ -1,0 +1,215 @@
+#+TITLE: グチョグチョ
+#+JMDICT_ID: 2255130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グチョグチョ
+#+ROMAJI: guchogucho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2255130-001
+:PROPERTIES:
+:TEXT: グチョグチョ
+:NO_KANJI: false
+:END:
+** Reading rd-2255130-002
+:PROPERTIES:
+:TEXT: ぐしょぐしょ
+:NO_KANJI: false
+:END:
+** Reading rd-2255130-003
+:PROPERTIES:
+:TEXT: グショグショ
+:NO_KANJI: false
+:END:
+** Reading rd-2255130-004
+:PROPERTIES:
+:TEXT: ぐちょぐちょ
+:NO_KANJI: false
+:END:
+
+* Sense s-2255130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 97530fa0b13221bb2c975ed50b4fbde1bc80d61803b455f0bd7a7186146e74c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Miscellaneous and register
+- on-mim
+*** Cross-references
+- ぐしょ濡れ
+** English glosses
+- sopping
+- soaking
+** Ukrainian glosses
+*** uk-s-2255130-001-001
+:PROPERTIES:
+:END:
+- text :: наскрізь мокрий; хлюпкий
+** Learner notes
+*** note-s-2255130-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2255130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨の中を歩いて、靴の中までグチョグチョになった。
+- READING :: あめのなかをあるいて、くつのなかまでぐちょぐちょになった。
+- UK :: Я йшов під дощем, і навіть у черевиках хлюпало.
+- FOCUS :: グチョグチョ
+
+* Sense s-2255130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 64add8eebe5203e9add56076c1859d26212c50357a2f259729c2e033951e9da7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2255130-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pitsch-patsch nass
+*** en-s-2255130-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nass bis auf die Haut
+** Ukrainian glosses
+
+* Sense s-2255130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8bd1b286b9b20458b6888bce474333c75545783f8c96b479d3236d2ca69ba5b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2255130-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (см.) びしょびしょ
+** Ukrainian glosses
+
+* Sense s-2255130-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fc53f53f959addde1d7c7db21819d8eb2ac68f94f91628fd8a1fc06a7ce8bb05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2255130-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: empapado
+*** en-s-2255130-004-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: encharcado
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2255130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2255130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: グチョグチョ
+** Accent accent-rd-2255130-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2255130-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぐしょぐしょ
+** Accent accent-rd-2255130-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2255130-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: グショグショ
+** Accent accent-rd-2255130-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2255130-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぐちょぐちょ

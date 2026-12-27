@@ -1,0 +1,83 @@
+#+TITLE: 高麗笛
+#+JMDICT_ID: 2257020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こまぶえ
+#+ROMAJI: komabue
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2257020-001
+:PROPERTIES:
+:TEXT: 高麗笛
+:END:
+** Written form wf-2257020-002
+:PROPERTIES:
+:TEXT: 狛笛
+:END:
+** Reading rd-2257020-001
+:PROPERTIES:
+:TEXT: こまぶえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2257020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 966d118c5cca85bca0fb7ac9e28f095530263e8494202e25bd3440eea69394e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Korean flute (horizontal bamboo flute with six holes; highest-pitched flute used in gagaku)
+** Ukrainian glosses
+*** uk-s-2257020-001-001
+:PROPERTIES:
+:END:
+- text :: комабуе (корейська флейта в гаґаку)
+** Learner notes
+*** note-s-2257020-001-001
+:PROPERTIES:
+:END:
+- UK :: Музичні інструменти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2257020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高麗笛は、雅楽の笛の中でいちばん高い音が出る。
+- READING :: こまぶえは、ががくのふえのなかでいちばんたかいおとがでる。
+- UK :: Комабуе має найвищий звук серед флейт гаґаку.
+- FOCUS :: 高麗笛
+
+* Pronunciation
+** Accent accent-rd-2257020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2257020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こまぶえ

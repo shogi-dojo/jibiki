@@ -1,0 +1,103 @@
+#+TITLE: 真名本
+#+JMDICT_ID: 2259050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まなぼん
+#+ROMAJI: manabon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2259050-001
+:PROPERTIES:
+:TEXT: 真名本
+:END:
+** Written form wf-2259050-002
+:PROPERTIES:
+:TEXT: 真字本
+:END:
+** Reading rd-2259050-001
+:PROPERTIES:
+:TEXT: まなぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2259050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8494f750e485a31aabd511bec2600a4a59ce667bab80da0cde551d90650fa297
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 仮名本
+** English glosses
+- book written entirely in kanji
+** Ukrainian glosses
+*** uk-s-2259050-001-001
+:PROPERTIES:
+:END:
+- text :: книга, написана лише ієрогліфами
+** Learner notes
+*** note-s-2259050-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія літератури.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2259050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この物語には、仮名の本と真名本の二種類が残っている。
+- READING :: このものがたりには、かなのほんとまなぼんのにしゅるいがのこっている。
+- UK :: Ця оповідь збереглася у двох варіантах: каною та самими ієрогліфами.
+- FOCUS :: 真名本
+
+* Sense s-2259050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 680e287ee1b6d59e949aa4e2a536299943c33d5c533a303fe8cd00926eedaa3d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in Kanji verfasstes Buch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2259050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2259050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まなぼん

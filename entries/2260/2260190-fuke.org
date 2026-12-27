@@ -1,0 +1,89 @@
+#+TITLE: 更け
+#+JMDICT_ID: 2260190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふけ
+#+ROMAJI: fuke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2260190-001
+:PROPERTIES:
+:TEXT: 更け
+:END:
+** Written form wf-2260190-002
+:PROPERTIES:
+:TEXT: 更
+:END:
+** Written form wf-2260190-003
+:PROPERTIES:
+:TEXT: 深
+:END:
+** Reading rd-2260190-001
+:PROPERTIES:
+:TEXT: ふけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2260190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0ea48d5ce6ecfcf038a2127cf4aaa08a5c0aa5667d04fa886bdd2f819373c388
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- n-suf
+** English glosses
+- growing late
+- latening
+** Ukrainian glosses
+*** uk-s-2260190-001-001
+:PROPERTIES:
+:END:
+- text :: пізня пора (ночі, осені)
+** Learner notes
+*** note-s-2260190-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2260190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の更けとともに、町の音が消えていった。
+- READING :: よるのふけとともに、まちのおとがきえていった。
+- UK :: З настанням пізньої ночі звуки міста стихали.
+- FOCUS :: 更け
+
+* Pronunciation
+** Accent accent-rd-2260190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2260190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふけ

@@ -1,0 +1,86 @@
+#+TITLE: オンドマルトノ
+#+JMDICT_ID: 2256910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オンドマルトノ
+#+ROMAJI: ondomarutono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2256910-001
+:PROPERTIES:
+:TEXT: オンドマルトノ
+:NO_KANJI: false
+:END:
+** Reading rd-2256910-002
+:PROPERTIES:
+:TEXT: オンド・マルトノ
+:NO_KANJI: false
+:END:
+
+* Sense s-2256910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 497017d6e6af22b764200d89d91eb43764c570b197222b951b896d7ae8dd54ac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2256910-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- ondes Martenot (electronic musical instrument)
+** Ukrainian glosses
+*** uk-s-2256910-001-001
+:PROPERTIES:
+:END:
+- text :: хвилі Мартено
+** Learner notes
+*** note-s-2256910-001-001
+:PROPERTIES:
+:END:
+- UK :: Електронний музичний інструмент.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2256910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この映画音楽には、オンドマルトノの不思議な音が使われている。
+- READING :: このえいがおんがくには、おんどまるとののふしぎなおとがつかわれている。
+- UK :: У музиці до цього фільму звучать дивовижні хвилі Мартено.
+- FOCUS :: オンドマルトノ
+
+* Pronunciation
+** Accent accent-rd-2256910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2256910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オンドマルトノ

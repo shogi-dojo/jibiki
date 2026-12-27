@@ -1,0 +1,113 @@
+#+TITLE: エッサッサ
+#+JMDICT_ID: 2254850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エッサッサ
+#+ROMAJI: essassa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2254850-001
+:PROPERTIES:
+:TEXT: エッサッサ
+:NO_KANJI: false
+:END:
+** Reading rd-2254850-002
+:PROPERTIES:
+:TEXT: えっさっさ
+:NO_KANJI: false
+:END:
+
+* Sense s-2254850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d9bbddb0f51d1621ad5e178bf9a61e264cccb75779fc78868a52339efc641d74
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+** English glosses
+- heave-ho (chant when doing heavy work)
+** Ukrainian glosses
+*** uk-s-2254850-001-001
+:PROPERTIES:
+:END:
+- text :: раз-два, взяли!
+** Learner notes
+*** note-s-2254850-001-001
+:PROPERTIES:
+:END:
+- UK :: Вигук під час важкої роботи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2254850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: みんなでエッサッサと声を合わせて、重い神輿を担いだ。
+- READING :: みんなでえっさっさとこえをあわせて、おもいみこしをかついだ。
+- UK :: Усі разом під «раз-два, взяли!» підняли важкий паланкін.
+- FOCUS :: エッサッサ
+
+* Sense s-2254850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 308f4b7c3bd9957e31e6c97f0e5cf24f4612d052486d171212ab451281939892
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2254850-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heave-ho (cántico cuando se hace un duro trabajo)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2254850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2254850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: エッサッサ
+** Accent accent-rd-2254850-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2254850-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: えっさっさ

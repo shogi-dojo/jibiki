@@ -1,0 +1,114 @@
+#+TITLE: 複勝式
+#+JMDICT_ID: 2254770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくしょうしき
+#+ROMAJI: fukushoushiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2254770-001
+:PROPERTIES:
+:TEXT: 複勝式
+:END:
+** Reading rd-2254770-001
+:PROPERTIES:
+:TEXT: ふくしょうしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2254770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 91b35b157bfeae9f3ab4142103a4ef0331089f9a11b1046bf324f6bc20d07fe1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- place bet (in horse racing, etc.)
+- show bet
+*** en-s-2254770-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bet that predicts a top 2 or top 3 finish (depending on number of horses, etc. in race)
+** Ukrainian glosses
+*** uk-s-2254770-001-001
+:PROPERTIES:
+:END:
+- text :: ставка «на місце» (кінь у першій трійці)
+** Learner notes
+*** note-s-2254770-001-001
+:PROPERTIES:
+:END:
+- UK :: Перегони.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2254770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 初めての競馬なので、当たりやすい複勝式で買ってみた。
+- READING :: はじめてのけいばなので、あたりやすいふくしょうしきでかってみた。
+- UK :: Я вперше був на перегонах, тож купив ставку «на місце», яку легше виграти.
+- FOCUS :: 複勝式
+
+* Sense s-2254770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ce537553305830a0d037bff5c74e809481b2d426678dee151971dd311c0bec81
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2254770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Platzwette
+*** en-s-2254770-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wette auf eine Platzierung unter den ersten drei
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2254770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2254770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふくしょうしき

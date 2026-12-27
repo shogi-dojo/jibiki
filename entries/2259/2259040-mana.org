@@ -1,0 +1,234 @@
+#+TITLE: 真名
+#+JMDICT_ID: 2259040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まな
+#+ROMAJI: mana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2259040-001
+:PROPERTIES:
+:TEXT: 真名
+:END:
+** Written form wf-2259040-002
+:PROPERTIES:
+:TEXT: 真字
+:END:
+** Reading rd-2259040-001
+:PROPERTIES:
+:TEXT: まな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2259040-002
+:PROPERTIES:
+:TEXT: まんな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2259040-003
+:PROPERTIES:
+:TEXT: しんじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 真字
+
+* Sense s-2259040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68a5a51bd4aacaddaabd37ece5027c0f6b0c35163b24df55bc58c8e5d1a82696
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 仮名・かな
+** English glosses
+- kanji (as opposed to kana)
+** Ukrainian glosses
+*** uk-s-2259040-001-001
+:PROPERTIES:
+:END:
+- text :: ієрогліфи (на противагу кані)
+** Learner notes
+*** note-s-2259040-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2259040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平安時代の男性は、主に真名で文章を書いた。
+- READING :: へいあんじだいのだんせいは、おもにまなでぶんしょうをかいた。
+- UK :: Чоловіки доби Хейан писали переважно ієрогліфами.
+- FOCUS :: 真名
+
+* Sense s-2259040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c7a25189ed87dd7f40b2d9e35fb4c0d046304de5f8970f6e8b4a9de20597fdc4
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 楷書
+** English glosses
+- printed style (of writing Chinese characters)
+- square style
+- block style
+- standard style
+** Ukrainian glosses
+*** uk-s-2259040-002-001
+:PROPERTIES:
+:END:
+- text :: уставне письмо (ієрогліфів)
+** Learner notes
+*** note-s-2259040-002-001
+:PROPERTIES:
+:END:
+- UK :: Каліграфія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2259040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6d552a3826effa85aa0d9253b77f53747d4578431ecae369cb043903780e0f44
+:END:
+** Applies to forms
+*** Written forms
+- 真名
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- real name
+** Ukrainian glosses
+*** uk-s-2259040-003-001
+:PROPERTIES:
+:END:
+- text :: справжнє ім'я
+** Learner notes
+*** note-s-2259040-003-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2259040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d03214a09acdb419e3069efbcb4c6fc9679823721da317163a99dda3c0461781
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259040-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kanji
+*** en-s-2259040-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: chinesisches Schriftzeichen (im Gegensatz zu Kana)
+** Ukrainian glosses
+
+* Sense s-2259040-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 156503d3a8bf3f38dc49fdae57a8f1856e38ce9566decf7277295c6ba2089ee0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259040-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blockschriftzeichen
+** Ukrainian glosses
+
+* Sense s-2259040-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 5dca4738dd251d6f6407eb33f5015a8415bd8121d0acce1ef79efc010204ac16
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2259040-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jmds. wahrer Name
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2259040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2259040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まな
+** Accent accent-rd-2259040-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2259040-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しんじ

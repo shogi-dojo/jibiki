@@ -1,0 +1,114 @@
+#+TITLE: 時の氏神
+#+JMDICT_ID: 2260110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ときのうじがみ
+#+ROMAJI: tokinoujigami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2260110-001
+:PROPERTIES:
+:TEXT: 時の氏神
+:END:
+** Reading rd-2260110-001
+:PROPERTIES:
+:TEXT: ときのうじがみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2260110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aacf8894848a22aa4493235690cdab9adc9b16b58b138c51d85e1b81d39e832d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- person who turns up at the right moment to help
+** Ukrainian glosses
+*** uk-s-2260110-001-001
+:PROPERTIES:
+:END:
+- text :: рятівник, що з'явився вчасно
+** Learner notes
+*** note-s-2260110-001-001
+:PROPERTIES:
+:END:
+- UK :: Вислів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2260110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: けんかの最中に先生が来て、まさに時の氏神だった。
+- READING :: けんかのさいちゅうにせんせいがきて、まさにときのうじがみだった。
+- UK :: Посеред бійки прийшов учитель — справжній рятівник у слушну мить.
+- FOCUS :: 時の氏神
+
+* Sense s-2260110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cee7f43c351e7a82fd3c150866da9aa7ea7b0e4b2c126a89c3b365c6c03871da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2260110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jmd., der genau im richtigen Augenblick kommt, um jmdm. anderen zu helfen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2260110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2260110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ときのうじがみ
+** Accent accent-rd-2260110-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2260110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ときのうじがみ

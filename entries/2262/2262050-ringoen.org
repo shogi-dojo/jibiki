@@ -1,0 +1,105 @@
+#+TITLE: りんご園
+#+JMDICT_ID: 2262050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんごえん
+#+ROMAJI: ringoen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2262050-001
+:PROPERTIES:
+:TEXT: りんご園
+:END:
+** Written form wf-2262050-002
+:PROPERTIES:
+:TEXT: リンゴ園
+:END:
+** Written form wf-2262050-003
+:PROPERTIES:
+:TEXT: 林檎園
+:END:
+** Reading rd-2262050-001
+:PROPERTIES:
+:TEXT: りんごえん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2262050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 012531c0d38dcc4667f54363cdd32b8d1d8e9fc74a5334c48f98ceff29c2e40a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- apple orchard
+** Ukrainian glosses
+*** uk-s-2262050-001-001
+:PROPERTIES:
+:END:
+- text :: яблуневий сад
+** Learner notes
+*** note-s-2262050-001-001
+:PROPERTIES:
+:END:
+- UK :: Сільське господарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2262050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 秋に、青森のりんご園でりんご狩りをした。
+- READING :: あきに、あおもりのりんごえんでりんごがりをした。
+- UK :: Восени ми збирали яблука в яблуневому саду в Аоморі.
+- FOCUS :: りんご園
+
+* Sense s-2262050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 41b7f8adb1de52d0b82427aaa78c4b3489b9b6469a1e4d0364b8f9891f7fe4b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2262050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Apfelgarten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2262050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2262050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: りんごえん

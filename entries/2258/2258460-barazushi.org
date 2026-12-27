@@ -1,0 +1,123 @@
+#+TITLE: ばら寿司
+#+JMDICT_ID: 2258460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばらずし
+#+ROMAJI: barazushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2258460-001
+:PROPERTIES:
+:TEXT: ばら寿司
+:END:
+** Written form wf-2258460-002
+:PROPERTIES:
+:TEXT: ばら鮨
+:END:
+** Reading rd-2258460-001
+:PROPERTIES:
+:TEXT: ばらずし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2258460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 05ecc5e335f157b0426e28ae58ebb2b4c5063881ecb5e43a5bbd90e7e73996e3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Dialects
+- ksb
+*** Cross-references
+- 五目寿司
+** English glosses
+- type of sushi with a variety of ingredients sprinkled on the rice
+** Ukrainian glosses
+*** uk-s-2258460-001-001
+:PROPERTIES:
+:END:
+- text :: бара-дзусі (суші з розкладеними зверху інгредієнтами)
+** Learner notes
+*** note-s-2258460-001-001
+:PROPERTIES:
+:END:
+- UK :: Кухня.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2258460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ひな祭りに、母がばら寿司を作ってくれた。
+- READING :: ひなまつりに、ははがばらずしをつくってくれた。
+- UK :: На свято ляльок мама приготувала бара-дзусі.
+- FOCUS :: ばら寿司
+
+* Sense s-2258460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ad852eac708d809db417b28e5a0f765c2657ec8c949b721ed56443d7548e059
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit Sashimi, Gemüse, Nori usw. belegter Sushi-Reis
+** Ukrainian glosses
+
+* Sense s-2258460-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dfb97472874cd560e1e45fd1e8a520fc9ac99fe8cec12cc5ccdb638c53e3c0b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2258460-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit kleingeschnittenen Beilagen belegter Sushi-Reis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2258460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2258460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ばらずし
