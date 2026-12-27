@@ -1,0 +1,157 @@
+#+TITLE: 磚子苗
+#+JMDICT_ID: 2248330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くぐ
+#+ROMAJI: kugu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2248330-001
+:PROPERTIES:
+:TEXT: 磚子苗
+:END:
+** Written form wf-2248330-002
+:PROPERTIES:
+:TEXT: 莎草
+:END:
+** Reading rd-2248330-001
+:PROPERTIES:
+:TEXT: くぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2248330-002
+:PROPERTIES:
+:TEXT: いぬくぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 磚子苗
+** Reading rd-2248330-003
+:PROPERTIES:
+:TEXT: イヌクグ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2248330-004
+:PROPERTIES:
+:TEXT: クグ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2248330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 04378a960549f3c50778dfe2aad15ece9bc4be17ff3c2c93d253db726cec81d9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Pacific island flatsedge (Cyperus cyperoides)
+** Ukrainian glosses
+*** uk-s-2248330-001-001
+:PROPERTIES:
+:END:
+- text :: смикавець Cyperus cyperoides
+** Learner notes
+*** note-s-2248330-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2248330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海岸の草地にクグが生えていた。
+- READING :: かいがんのくさちにくぐがはえていた。
+- UK :: На прибережному лузі ріс смикавець.
+- FOCUS :: クグ
+
+* Pronunciation
+** Accent accent-rd-2248330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2248330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くぐ
+** Accent accent-rd-2248330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2248330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いぬくぐ
+** Accent accent-rd-2248330-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2248330-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イヌクグ
+** Accent accent-rd-2248330-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2248330-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: クグ

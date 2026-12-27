@@ -1,0 +1,119 @@
+#+TITLE: 巻線
+#+JMDICT_ID: 2252030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まきせん
+#+ROMAJI: makisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2252030-001
+:PROPERTIES:
+:TEXT: 巻線
+:END:
+** Written form wf-2252030-002
+:PROPERTIES:
+:TEXT: 捲線
+:END:
+** Reading rd-2252030-001
+:PROPERTIES:
+:TEXT: まきせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2252030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9e36fce82650f7f4eb1139616ddae7338b2747ff5067c71daed24a7b1a84b5fd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- winding (coil, armature, etc.)
+** Ukrainian glosses
+*** uk-s-2252030-001-001
+:PROPERTIES:
+:END:
+- text :: обмотка (котушки, якоря тощо)
+** Learner notes
+*** note-s-2252030-001-001
+:PROPERTIES:
+:END:
+- UK :: Електротехніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2252030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: モーターの巻線が焼けた。
+- READING :: もーたーのまきせんがやけた。
+- UK :: Обмотка двигуна згоріла.
+- FOCUS :: 巻線
+
+* Sense s-2252030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 547b29f4cfbc5874996e6f1dede3b1481ef4d9753a911d1dcf1ed44f8a1edd52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2252030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spule
+** Ukrainian glosses
+
+* Sense s-2252030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 91f1a522d6759f11dcddc94536538fda0383c5305502f07098a27fabdd9416e3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2252030-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wicklung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2252030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2252030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まきせん

@@ -1,0 +1,107 @@
+#+TITLE: 丸
+#+JMDICT_ID: 2252570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がん
+#+ROMAJI: gan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2252570-001
+:PROPERTIES:
+:TEXT: 丸
+:END:
+** Reading rd-2252570-001
+:PROPERTIES:
+:TEXT: がん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2252570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0cde0478eca98f85c343ec4d7d9c77fad725aeb350c3077aaf925d63e3448d64
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- n-suf
+** English glosses
+- fishball
+- meatball
+** Ukrainian glosses
+*** uk-s-2252570-001-001
+:PROPERTIES:
+:END:
+- text :: рибна кулька; тефтелька
+** Learner notes
+*** note-s-2252570-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія. Також суфікс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2252570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ffc836e1f747ca7d8445787cc479db14d0a4358027c171c9e76848a343f5d03
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- n-suf
+*** Cross-references
+- 丸薬
+** English glosses
+- pill
+** Ukrainian glosses
+*** uk-s-2252570-002-001
+:PROPERTIES:
+:END:
+- text :: пігулка
+** Learner notes
+*** note-s-2252570-002-001
+:PROPERTIES:
+:END:
+- UK :: Медицина. Також суфікс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2252570-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この漢方の丸は一日三回飲む。
+- READING :: このかんぽうのがんはいちにちさんかいのむ。
+- UK :: Ці пігулки традиційної медицини п'ють тричі на день.
+- FOCUS :: 丸
+
+* Pronunciation
+** Accent accent-rd-2252570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2252570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: がん

@@ -1,0 +1,123 @@
+#+TITLE: 有史以前
+#+JMDICT_ID: 2251440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうしいぜん
+#+ROMAJI: yuushiizen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2251440-001
+:PROPERTIES:
+:TEXT: 有史以前
+:END:
+** Reading rd-2251440-001
+:PROPERTIES:
+:TEXT: ゆうしいぜん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2251440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 405d04aeca59f4d50c79278dc1ad0689d898486dd196c7042026aadce9fa40d5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- prehistory
+** Ukrainian glosses
+*** uk-s-2251440-001-001
+:PROPERTIES:
+:END:
+- text :: доісторичні часи
+** Learner notes
+*** note-s-2251440-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2251440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 有史以前の人々は洞窟に絵をかいた。
+- READING :: ゆうしいぜんのひとびとはどうくつにえをかいた。
+- UK :: Люди доісторичних часів малювали на стінах печер.
+- FOCUS :: 有史以前
+
+* Sense s-2251440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20d02c7b78bb46c4235d68da834a2f2f30116be0758d915c8a053da5f1d97f83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2251440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Prähistorie
+*** en-s-2251440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorgeschichte
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2251440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2251440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆうしいぜん
+** Accent accent-rd-2251440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2251440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆうしいぜん

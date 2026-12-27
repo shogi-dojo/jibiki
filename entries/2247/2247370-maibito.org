@@ -1,0 +1,93 @@
+#+TITLE: 舞人
+#+JMDICT_ID: 2247370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まいびと
+#+ROMAJI: maibito
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2247370-001
+:PROPERTIES:
+:TEXT: 舞人
+:END:
+** Reading rd-2247370-001
+:PROPERTIES:
+:TEXT: まいびと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2247370-002
+:PROPERTIES:
+:TEXT: まいうど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2247370-003
+:PROPERTIES:
+:TEXT: まいにん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2247370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2df73d556542e8749e144ac1d9a9d2ba83f0f5270fc2390973d114c3a925dc89
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dancer (esp. a bugaku dancer)
+** Ukrainian glosses
+*** uk-s-2247370-001-001
+:PROPERTIES:
+:END:
+- text :: танцюрист (особл. буґаку)
+** Learner notes
+*** note-s-2247370-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика, театр.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2247370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 舞人が雅楽に合わせて舞った。
+- READING :: まいびとがががくにあわせてまった。
+- UK :: Танцюристи танцювали під ґаґаку.
+- FOCUS :: 舞人
+
+* Pronunciation
+** Accent accent-rd-2247370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2247370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まいびと

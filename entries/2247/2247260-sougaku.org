@@ -1,0 +1,114 @@
+#+TITLE: 宋学
+#+JMDICT_ID: 2247260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうがく
+#+ROMAJI: sougaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2247260-001
+:PROPERTIES:
+:TEXT: 宋学
+:END:
+** Reading rd-2247260-001
+:PROPERTIES:
+:TEXT: そうがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2247260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b9cf1b209cf34a84ba14427bf3c3558f3827233e9a278565657d3ce216ef7cb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Song-dynasty neo-Confucianism (esp. the teachings of Zhu Xi)
+** Ukrainian glosses
+*** uk-s-2247260-001-001
+:PROPERTIES:
+:END:
+- text :: сунське неоконфуціанство (особл. вчення Чжу Сі)
+** Learner notes
+*** note-s-2247260-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2247260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宋学は朱子によってまとめられた。
+- READING :: そうがくはしゅしによってまとめられた。
+- UK :: Сунське неоконфуціанство впорядкував Чжу Сі.
+- FOCUS :: 宋学
+
+* Sense s-2247260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 68468c459d8d9bd2b5d68896258d15505ac4f2918c1ff3eb0c3eefa11de3d96b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2247260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Studium der Song-Philosophie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2247260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2247260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そうがく
+** Accent accent-rd-2247260-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2247260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そうがく

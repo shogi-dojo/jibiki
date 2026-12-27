@@ -1,0 +1,200 @@
+#+TITLE: 異字
+#+JMDICT_ID: 2249180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いじ
+#+ROMAJI: iji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2249180-001
+:PROPERTIES:
+:TEXT: 異字
+:END:
+** Reading rd-2249180-001
+:PROPERTIES:
+:TEXT: いじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2249180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2952a9317e1ba741f525b65e7489b0f06f14f1c549fd5289214253065e19f15b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- different character
+- other character
+** Ukrainian glosses
+*** uk-s-2249180-001-001
+:PROPERTIES:
+:END:
+- text :: інший знак; інший ієрогліф
+** Learner notes
+*** note-s-2249180-001-001
+:PROPERTIES:
+:END:
+- UK :: Ієрогліфіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2249180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 55b8f6b2ac249e4cd442dc9002748af25cd281db98dae5e6ee6bffaf86f362da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- variant character
+- different written form of a character
+** Ukrainian glosses
+*** uk-s-2249180-002-001
+:PROPERTIES:
+:END:
+- text :: варіант написання ієрогліфа
+** Learner notes
+*** note-s-2249180-002-001
+:PROPERTIES:
+:END:
+- UK :: Ієрогліфіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2249180-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「峰」と「峯」は異字の関係にある。
+- READING :: 「みね」と「みね」はいじのかんけいにある。
+- UK :: 峰 і 峯 — варіанти написання одного ієрогліфа.
+- FOCUS :: 異字
+
+* Sense s-2249180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b22970383571cb42f33ca6132485c35d9a0788478f2730c011b0eb359be8f5d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2249180-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anderes Schriftzeichen
+*** en-s-2249180-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich unterscheidendes Kanji
+** Ukrainian glosses
+
+* Sense s-2249180-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1f7cae91644c5cea8a2edec43e27c84aaa0d5cefae1aa22e9be4536479185a0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2249180-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: von der Standardform eines Zeichens (Kanji od. Kana) abweichende Form
+** Ukrainian glosses
+
+* Sense s-2249180-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: d9941b0cfdcc8e7a899887ad7f6419c85bdffbb3008e89e66f75663ad73a0ea0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2249180-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: carácter diferente
+*** en-s-2249180-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: otro carácter
+** Ukrainian glosses
+
+* Sense s-2249180-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: fabd9e2340ce8e41ce342023d220c6144018d2c35c12527f8e74ae9469630478
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2249180-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: variante de carácter
+*** en-s-2249180-006-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: forma escrita diferente de un carácter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2249180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2249180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いじ

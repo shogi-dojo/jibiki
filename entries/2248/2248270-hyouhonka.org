@@ -1,0 +1,106 @@
+#+TITLE: 標本化
+#+JMDICT_ID: 2248270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうほんか
+#+ROMAJI: hyouhonka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2248270-001
+:PROPERTIES:
+:TEXT: 標本化
+:END:
+** Reading rd-2248270-001
+:PROPERTIES:
+:TEXT: ひょうほんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2248270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eeaea01acc6d355d29752769e82af87396859e337d09a3d11394d15dbfac09d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- sampling (e.g. in signal processing)
+** Ukrainian glosses
+*** uk-s-2248270-001-001
+:PROPERTIES:
+:END:
+- text :: дискретизація (сигналу)
+** Learner notes
+*** note-s-2248270-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2248270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 音声をデジタルにするには標本化が必要だ。
+- READING :: おんせいをでじたるにするにはひょうほんかがひつようだ。
+- UK :: Щоб оцифрувати звук, потрібна дискретизація.
+- FOCUS :: 標本化
+
+* Sense s-2248270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: db81af56e23af40f7f830dafc8a88c7f62b5ea690849d2082f8d2f02a824c2f2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2248270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sampling
+*** en-s-2248270-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abtasten (eines kontinuierlichen Signals)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2248270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2248270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひょうほんか

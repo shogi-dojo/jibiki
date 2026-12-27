@@ -1,0 +1,103 @@
+#+TITLE: 片端から
+#+JMDICT_ID: 2250020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かたはしから
+#+ROMAJI: katahashikara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2250020-001
+:PROPERTIES:
+:TEXT: 片端から
+:END:
+** Reading rd-2250020-001
+:PROPERTIES:
+:TEXT: かたはしから
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2250020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9bcb097916b7e1c04f36d35a750e1360bdcbe2d891e62e5d6e985110b2eff81
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Cross-references
+- 片っ端から
+** English glosses
+- absolutely every little bit
+- everything from A to Z
+- systematically
+- thoroughly
+- one after another
+** Ukrainian glosses
+*** uk-s-2250020-001-001
+:PROPERTIES:
+:END:
+- text :: усе підряд; одне за одним; від початку до кінця
+** Learner notes
+*** note-s-2250020-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2250020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 本棚の本を片端から読んだ。
+- READING :: ほんだなのほんをかたはしからよんだ。
+- UK :: Я перечитав усі книжки на полиці підряд.
+- FOCUS :: 片端から
+
+* Sense s-2250020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b8ce8bdf1ad79ac68cf08621503a0d9587bf8283095b80c8ac3ec5a06abeb1e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2250020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einer nach dem anderen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2250020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2250020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かたはしから

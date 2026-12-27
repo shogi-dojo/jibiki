@@ -1,0 +1,128 @@
+#+TITLE: 真人
+#+JMDICT_ID: 2248710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まひと
+#+ROMAJI: mahito
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2248710-001
+:PROPERTIES:
+:TEXT: 真人
+:END:
+** Reading rd-2248710-001
+:PROPERTIES:
+:TEXT: まひと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2248710-002
+:PROPERTIES:
+:TEXT: まうと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2248710-003
+:PROPERTIES:
+:TEXT: もうと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2248710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ad2cc2a5597e532a15ab41c7db23d5b162a3ac8ab5b38403bdadf93c8fad8456
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+*** Cross-references
+- 八色の姓
+** English glosses
+- Mahito (highest of the eight hereditary titles)
+** Ukrainian glosses
+*** uk-s-2248710-001-001
+:PROPERTIES:
+:END:
+- text :: махіто (найвищий із восьми спадкових титулів)
+** Learner notes
+*** note-s-2248710-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія, архаїзм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2248710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 真人は八色の姓の一番上の位だった。
+- READING :: まひとはやくさのかばねのいちばんうえのくらいだった。
+- UK :: Махіто був найвищим із восьми спадкових титулів.
+- FOCUS :: 真人
+
+* Sense s-2248710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a0b1b8e2e8795e6b6bf695f5ea4a433a9cf500a431932d5c40eb77052df2e108
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- まうと
+- もうと
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Sense information
+- referring to someone of lower status
+** English glosses
+- you
+** Ukrainian glosses
+*** uk-s-2248710-002-001
+:PROPERTIES:
+:END:
+- text :: ви
+** Learner notes
+*** note-s-2248710-002-001
+:PROPERTIES:
+:END:
+- UK :: Займенник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2248710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2248710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: まひと
