@@ -1,0 +1,105 @@
+#+TITLE: 這柏槇
+#+JMDICT_ID: 2405730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はいびゃくしん
+#+ROMAJI: haibyakushin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2405730-001
+:PROPERTIES:
+:TEXT: 這柏槇
+:END:
+** Reading rd-2405730-001
+:PROPERTIES:
+:TEXT: はいびゃくしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2405730-002
+:PROPERTIES:
+:TEXT: ハイビャクシン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2405730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7dd503845f0319dbc26db08ab0ef10f1be7b457b05c135ba725b83dd6a59cac4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- dwarf Japanese garden juniper (Juniperus chinensis var. procumbens)
+** Ukrainian glosses
+*** uk-s-2405730-001-001
+:PROPERTIES:
+:END:
+- text :: ялівець китайський сланкий
+** Learner notes
+*** note-s-2405730-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2405730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ハイビャクシンが、地面をはうように広がっている。
+- READING :: はいびゃくしんが、じめんをはうようにひろがっている。
+- UK :: Сланкий ялівець стелеться по землі.
+- FOCUS :: ハイビャクシン
+
+* Pronunciation
+** Accent accent-rd-2405730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2405730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はいびゃくしん
+** Accent accent-rd-2405730-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2405730-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハイビャクシン

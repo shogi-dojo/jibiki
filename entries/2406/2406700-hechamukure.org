@@ -1,0 +1,146 @@
+#+TITLE: へちゃむくれ
+#+JMDICT_ID: 2406700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へちゃむくれ
+#+ROMAJI: hechamukure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2406700-001
+:PROPERTIES:
+:TEXT: へちゃむくれ
+:NO_KANJI: false
+:END:
+** Reading rd-2406700-002
+:PROPERTIES:
+:TEXT: へちむくれ
+:NO_KANJI: false
+:END:
+*** Information
+- ok
+** Reading rd-2406700-003
+:PROPERTIES:
+:TEXT: へしむくれ
+:NO_KANJI: false
+:END:
+*** Information
+- ok
+** Reading rd-2406700-004
+:PROPERTIES:
+:TEXT: へちゃもくれ
+:NO_KANJI: false
+:END:
+*** Information
+- ok
+** Reading rd-2406700-005
+:PROPERTIES:
+:TEXT: へちむくり
+:NO_KANJI: false
+:END:
+*** Information
+- ok
+
+* Sense s-2406700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1927ef29fd96affc8ebef10155aa3515925473fd1559cfc80fb233bf24376cd8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- derog
+** English glosses
+- unattractive person
+** Ukrainian glosses
+*** uk-s-2406700-001-001
+:PROPERTIES:
+:END:
+- text :: потвора (зневажливо)
+** Learner notes
+*** note-s-2406700-001-001
+:PROPERTIES:
+:END:
+- UK :: Зневажливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2406700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漫画の中で、意地悪な男が主人公をへちゃむくれと呼んだ。
+- READING :: まんがのなかで、いじわるなおとこがしゅじんこうをへちゃむくれとよんだ。
+- UK :: У манзі злостивий персонаж обізвав головного героя потворою.
+- FOCUS :: へちゃむくれ
+
+* Sense s-2406700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 10020333bff7dc8c73ef1c562b435f050be7aed42765e8c5196e5bf516bd803e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- derog
+** English glosses
+- coward
+- weakling
+** Ukrainian glosses
+*** uk-s-2406700-002-001
+:PROPERTIES:
+:END:
+- text :: боягуз; слабак
+** Learner notes
+*** note-s-2406700-002-001
+:PROPERTIES:
+:END:
+- UK :: Зневажливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2406700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2406700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: へちゃむくれ
+** Accent accent-rd-2406700-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2406700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: へちゃむくれ

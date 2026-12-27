@@ -1,0 +1,109 @@
+#+TITLE: 表外字
+#+JMDICT_ID: 2405630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうがいじ
+#+ROMAJI: hyougaiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2405630-001
+:PROPERTIES:
+:TEXT: 表外字
+:END:
+** Reading rd-2405630-001
+:PROPERTIES:
+:TEXT: ひょうがいじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2405630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41154fcc5ce1efc840b32362ee10e5dd18f19c4e4d92192638dbebb27e4dad4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 表外漢字
+- 常用漢字
+** English glosses
+- non-jōyō kanji
+- kanji not included in the common-use kanji list
+** Ukrainian glosses
+*** uk-s-2405630-001-001
+:PROPERTIES:
+:END:
+- text :: ієрогліф поза списком дзьойо
+** Learner notes
+*** note-s-2405630-001-001
+:PROPERTIES:
+:END:
+- UK :: Письмо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2405630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新聞では、表外字にふりがなを付けることが多い。
+- READING :: しんぶんでは、ひょうがいじにふりがなをつけることがおおい。
+- UK :: У газетах ієрогліфи поза списком дзьойо часто супроводжують фуріґаною.
+- FOCUS :: 表外字
+
+* Sense s-2405630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f58dec6c5a20e1bc11c82b9340203332b560aa2a36c790abd28ec38e2a4b86c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2405630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gaiji (insbes. Kanji, die sich nicht im Zeichensatz des JIS-Standards befinden)
+*** en-s-2405630-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: benutzerdefinierte Zeichen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2405630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2405630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひょうがいじ

@@ -1,0 +1,73 @@
+#+TITLE: メリスマ
+#+JMDICT_ID: 2406560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: メリスマ
+#+ROMAJI: merisuma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2406560-001
+:PROPERTIES:
+:TEXT: メリスマ
+:NO_KANJI: false
+:END:
+
+* Sense s-2406560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dc46c52f851bd2af39d5e9e31c2f65e47ffc7eca8e62a1e46e0ca5062f582196
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- melisma
+** Ukrainian glosses
+*** uk-s-2406560-001-001
+:PROPERTIES:
+:END:
+- text :: мелізм (спів кількох нот на один склад)
+** Learner notes
+*** note-s-2406560-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2406560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この歌手は、メリスマを使って美しく歌い上げる。
+- READING :: このかしゅは、めりすまをつかってうつくしくうたいあげる。
+- UK :: Ця співачка красиво виводить мелізми.
+- FOCUS :: メリスマ
+
+* Pronunciation
+** Accent accent-rd-2406560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2406560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: メリスマ

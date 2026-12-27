@@ -1,0 +1,105 @@
+#+TITLE: 唐糸草
+#+JMDICT_ID: 2400920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: からいとそう
+#+ROMAJI: karaitosou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2400920-001
+:PROPERTIES:
+:TEXT: 唐糸草
+:END:
+** Reading rd-2400920-001
+:PROPERTIES:
+:TEXT: からいとそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2400920-002
+:PROPERTIES:
+:TEXT: カライトソウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2400920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8bb36b95296f7577ec27046e2726b6b663dba738540a09436fa20876a26efc90
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Sanguisorba hakusanensis
+** Ukrainian glosses
+*** uk-s-2400920-001-001
+:PROPERTIES:
+:END:
+- text :: кровохльобка хакусанська (Sanguisorba hakusanensis)
+** Learner notes
+*** note-s-2400920-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2400920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高山の草原で、カライトソウのピンクの花が揺れていた。
+- READING :: こうざんのそうげんで、からいとそうのぴんくのはながゆれていた。
+- UK :: На високогірному лузі гойдалися рожеві квіти кровохльобки.
+- FOCUS :: カライトソウ
+
+* Pronunciation
+** Accent accent-rd-2400920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2400920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: からいとそう
+** Accent accent-rd-2400920-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2400920-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カライトソウ

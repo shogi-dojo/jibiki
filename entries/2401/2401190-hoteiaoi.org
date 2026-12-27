@@ -1,0 +1,131 @@
+#+TITLE: 布袋葵
+#+JMDICT_ID: 2401190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホテイアオイ
+#+ROMAJI: hoteiaoi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2401190-001
+:PROPERTIES:
+:TEXT: 布袋葵
+:END:
+** Reading rd-2401190-001
+:PROPERTIES:
+:TEXT: ホテイアオイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2401190-002
+:PROPERTIES:
+:TEXT: ほていあおい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2401190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae92cdc0fff94b59bdbb4c23f76d97de81b157a0458e325c17fa39500f73b2fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common water hyacinth (Pontederia crassipes)
+** Ukrainian glosses
+*** uk-s-2401190-001-001
+:PROPERTIES:
+:END:
+- text :: ейхорнія (водяний гіацинт)
+** Learner notes
+*** note-s-2401190-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослини; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2401190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 池がホテイアオイでいっぱいになった。
+- READING :: いけがほていあおいでいっぱいになった。
+- UK :: Ставок зарос водяним гіацинтом.
+- FOCUS :: ホテイアオイ
+
+* Sense s-2401190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 472a18ba546288185326670eb42b702ca35aa3688bfe14135a5a8dfb5f9a091a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2401190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wasserhyazinthe
+*** en-s-2401190-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eichhornia crassipes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2401190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2401190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ホテイアオイ
+** Accent accent-rd-2401190-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2401190-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほていあおい
