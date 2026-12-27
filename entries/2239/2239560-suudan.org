@@ -1,0 +1,120 @@
+#+TITLE: 数段
+#+JMDICT_ID: 2239560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すうだん
+#+ROMAJI: suudan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2239560-001
+:PROPERTIES:
+:TEXT: 数段
+:END:
+** Reading rd-2239560-001
+:PROPERTIES:
+:TEXT: すうだん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2239560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 776ab69f968b807d2347bfac31e456ed7ae99340fb12f1a966f4ef40638c3268
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- several steps
+** Ukrainian glosses
+*** uk-s-2239560-001-001
+:PROPERTIES:
+:END:
+- text :: кілька сходинок (ступенів)
+** Learner notes
+*** note-s-2239560-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2239560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9872eedddc2a6a1e12ab28ce8b4c3d5de284cfedca455a6983881aee6f5a0501
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+** English glosses
+- much (better, higher, etc.)
+- several cuts (above)
+** Ukrainian glosses
+*** uk-s-2239560-002-001
+:PROPERTIES:
+:END:
+- text :: значно (кращий, вищий тощо)
+** Learner notes
+*** note-s-2239560-002-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2239560-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 姉の料理は私より数段うまい。
+- READING :: あねのりょうりはわたしよりすうだんうまい。
+- UK :: Сестра готує значно краще за мене.
+- FOCUS :: 数段
+
+* Pronunciation
+** Accent accent-rd-2239560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2239560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すうだん
+** Accent accent-rd-2239560-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2239560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すうだん

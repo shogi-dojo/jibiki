@@ -1,0 +1,139 @@
+#+TITLE: 蟻蜘蛛
+#+JMDICT_ID: 2241970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ありぐも
+#+ROMAJI: arigumo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2241970-001
+:PROPERTIES:
+:TEXT: 蟻蜘蛛
+:END:
+** Reading rd-2241970-001
+:PROPERTIES:
+:TEXT: ありぐも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2241970-002
+:PROPERTIES:
+:TEXT: アリグモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2241970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7fb1da04a59a1bbe5e79e8d5e7c1034f2283c72c296ca1d3b4908dc90f64ee10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Myrmarachne japonica (species of ant-mimicking spider)
+** Ukrainian glosses
+*** uk-s-2241970-001-001
+:PROPERTIES:
+:END:
+- text :: Myrmarachne japonica (павук, схожий на мураху)
+** Learner notes
+*** note-s-2241970-001-001
+:PROPERTIES:
+:END:
+- UK :: Павук. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2241970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アリグモはアリにそっくりな姿をしている。
+- READING :: ありぐもはありにそっくりなすがたをしている。
+- UK :: Цей павук на вигляд дуже схожий на мураху.
+- FOCUS :: アリグモ
+
+* Pronunciation
+** Accent accent-rd-2241970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2241970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ありぐも
+** Accent accent-rd-2241970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2241970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ありぐも
+** Accent accent-rd-2241970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2241970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アリグモ
+** Accent accent-rd-2241970-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2241970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アリグモ

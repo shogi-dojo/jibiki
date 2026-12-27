@@ -1,0 +1,101 @@
+#+TITLE: パーリ語
+#+JMDICT_ID: 2243090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パーリご
+#+ROMAJI: paarigo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2243090-001
+:PROPERTIES:
+:TEXT: パーリ語
+:END:
+** Written form wf-2243090-002
+:PROPERTIES:
+:TEXT: 巴利語
+:END:
+** Reading rd-2243090-001
+:PROPERTIES:
+:TEXT: パーリご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2243090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 216a85d470eae65e8a1dd98dff2aa2339730fea48325d2607f3919c948f89a07
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Pali (language)
+** Ukrainian glosses
+*** uk-s-2243090-001-001
+:PROPERTIES:
+:END:
+- text :: мова палі
+** Learner notes
+*** note-s-2243090-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2243090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い仏典はパーリ語で書かれている。
+- READING :: ふるいぶってんはぱーりごでかかれている。
+- UK :: Давні буддійські тексти записано мовою палі.
+- FOCUS :: パーリ語
+
+* Sense s-2243090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1ee0cddb4c143776a9dac4de1479c16c5493c0c4b8cb50ff698e7092054dffc1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2243090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pāli (Schriftsprache der Buddhisten in Sri Lanka u. Hinterindien)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2243090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2243090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: パーリご

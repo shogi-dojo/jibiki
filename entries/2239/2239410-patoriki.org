@@ -1,0 +1,103 @@
+#+TITLE: パトリキ
+#+JMDICT_ID: 2239410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パトリキ
+#+ROMAJI: patoriki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2239410-001
+:PROPERTIES:
+:TEXT: パトリキ
+:NO_KANJI: false
+:END:
+
+* Sense s-2239410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 46af026ddc828436a121bebeef7eca4bf97a7cb9e2022e1cd2b5bccda572620e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- プレブス
+*** Language sources
+**** Language source ls-s-2239410-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text :: patricii
+** English glosses
+- patricians (ancient Roman nobility)
+** Ukrainian glosses
+*** uk-s-2239410-001-001
+:PROPERTIES:
+:END:
+- text :: патриції (знать Стародавнього Риму)
+** Learner notes
+*** note-s-2239410-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2239410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パトリキは古代ローマの貴族だった。
+- READING :: ぱとりきはこだいろーまのきぞくだった。
+- UK :: Патриції були знаттю Стародавнього Риму.
+- FOCUS :: パトリキ
+
+* Sense s-2239410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d643496536173ad21414eaa00271610c100a336e60cf301e6088c9941c08ad87
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2239410-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {in het oude Rome} patriciërs
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2239410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2239410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: パトリキ

@@ -1,0 +1,131 @@
+#+TITLE: 桜鱒
+#+JMDICT_ID: 2241260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さくらます
+#+ROMAJI: sakuramasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2241260-001
+:PROPERTIES:
+:TEXT: 桜鱒
+:END:
+** Reading rd-2241260-001
+:PROPERTIES:
+:TEXT: さくらます
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2241260-002
+:PROPERTIES:
+:TEXT: サクラマス
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2241260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 734987ed03a7839d4a06b1bfe298dfd559ec2d57a59cbdb27a59221a5495a48d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- masu salmon (Oncorhynchus masou)
+** Ukrainian glosses
+*** uk-s-2241260-001-001
+:PROPERTIES:
+:END:
+- text :: сима (Oncorhynchus masou)
+** Learner notes
+*** note-s-2241260-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2241260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サクラマスは春に川を上る。
+- READING :: さくらますははるにかわをのぼる。
+- UK :: Сима навесні заходить у річки.
+- FOCUS :: サクラマス
+
+* Sense s-2241260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a6f674a6bc64cfd94f9717b4d31474774c58e6a40b3f0a0475de135a25848342
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2241260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Masu-Lachs
+*** en-s-2241260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oncorhynchus masou
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2241260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2241260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さくらます
+** Accent accent-rd-2241260-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2241260-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サクラマス

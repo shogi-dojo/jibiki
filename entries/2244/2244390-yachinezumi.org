@@ -1,0 +1,132 @@
+#+TITLE: 谷地鼠
+#+JMDICT_ID: 2244390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やちねずみ
+#+ROMAJI: yachinezumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2244390-001
+:PROPERTIES:
+:TEXT: 谷地鼠
+:END:
+** Written form wf-2244390-002
+:PROPERTIES:
+:TEXT: 野地鼠
+:END:
+** Reading rd-2244390-001
+:PROPERTIES:
+:TEXT: やちねずみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2244390-002
+:PROPERTIES:
+:TEXT: ヤチネズミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2244390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85dc45d2a8905b26d2e02969eed607fe5730cde06c88c690f359b5bbbc113d3c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese red-backed vole (Myodes andersoni)
+** Ukrainian glosses
+*** uk-s-2244390-001-001
+:PROPERTIES:
+:END:
+- text :: японська руда полівка (Myodes andersoni)
+** Learner notes
+*** note-s-2244390-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2244390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヤチネズミは本州の山地にすむ。
+- READING :: やちねずみはほんしゅうのさんちにすむ。
+- UK :: Японська руда полівка живе в горах Хоншю.
+- FOCUS :: ヤチネズミ
+
+* Sense s-2244390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c3f4b048986aaf23ce22acf8332199150d66b93952dd381d00e4f69521097578
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- red-backed vole (any rodent of genus Myodes)
+** Ukrainian glosses
+*** uk-s-2244390-002-001
+:PROPERTIES:
+:END:
+- text :: руда полівка (гризун роду Myodes)
+** Learner notes
+*** note-s-2244390-002-001
+:PROPERTIES:
+:END:
+- UK :: Тварина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2244390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2244390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やちねずみ
+** Accent accent-rd-2244390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2244390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヤチネズミ

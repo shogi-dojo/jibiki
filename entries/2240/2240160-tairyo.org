@@ -1,0 +1,175 @@
+#+TITLE: 大呂
+#+JMDICT_ID: 2240160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいりょ
+#+ROMAJI: tairyo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2240160-001
+:PROPERTIES:
+:TEXT: 大呂
+:END:
+** Reading rd-2240160-001
+:PROPERTIES:
+:TEXT: たいりょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2240160-002
+:PROPERTIES:
+:TEXT: たいろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2240160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f8f6265213a92c923a071e2bc0579b9f8fedfe341e94033d889cb7bfb0bcee6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- music
+*** Cross-references
+- 十二律
+- 断吟
+** English glosses
+- second note of the ancient Chinese chromatic scale (approx. D sharp)
+** Ukrainian glosses
+*** uk-s-2240160-001-001
+:PROPERTIES:
+:END:
+- text :: далюй (2-й ступінь давньокитайського хроматичного звукоряду, приблизно ре-дієз)
+** Learner notes
+*** note-s-2240160-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2240160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大呂は十二律の二番目の音だ。
+- READING :: たいりょはじゅうにりつのにばんめのおとだ。
+- UK :: Далюй — другий ступінь давньокитайського звукоряду.
+- FOCUS :: 大呂
+
+* Sense s-2240160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ac089badb3a1659651677eb9ceb2948ea71166c6d28926ab6fbcebb3fc96f576
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- twelfth lunar month
+** Ukrainian glosses
+*** uk-s-2240160-002-001
+:PROPERTIES:
+:END:
+- text :: дванадцятий місячний місяць
+** Learner notes
+*** note-s-2240160-002-001
+:PROPERTIES:
+:END:
+- UK :: Календар.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2240160-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 78fc4e772ebe8206cdf4849268000dedaac19dc01e904814233526837b1de7b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2240160-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Name eines Tones
+** Ukrainian glosses
+
+* Sense s-2240160-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6078e6346913b4a30bcfa6641f441492c02d92dfcc4da419afde3201d464f8f8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2240160-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tairyo
+*** en-s-2240160-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (Name des) 12. Monat des Mondkalenders
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2240160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2240160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: たいりょ
+** Accent accent-rd-2240160-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2240160-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: たいろ

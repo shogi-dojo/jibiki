@@ -1,0 +1,109 @@
+#+TITLE: 刺蝿
+#+JMDICT_ID: 2240660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さしばえ
+#+ROMAJI: sashibae
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2240660-001
+:PROPERTIES:
+:TEXT: 刺蝿
+:END:
+** Written form wf-2240660-002
+:PROPERTIES:
+:TEXT: 刺蠅
+:END:
+** Reading rd-2240660-001
+:PROPERTIES:
+:TEXT: さしばえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2240660-002
+:PROPERTIES:
+:TEXT: サシバエ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2240660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9505b51119a57133bf85fed404d903c3b1622e6c2da269f80daa4f0c3452f2e2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- stable fly (Stomoxys calcitrans)
+** Ukrainian glosses
+*** uk-s-2240660-001-001
+:PROPERTIES:
+:END:
+- text :: жигалка осіння (Stomoxys calcitrans)
+** Learner notes
+*** note-s-2240660-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2240660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サシバエは牛や馬の血を吸う。
+- READING :: さしばえはうしやうまのちをすう。
+- UK :: Осінні жигалки смокчуть кров корів і коней.
+- FOCUS :: サシバエ
+
+* Pronunciation
+** Accent accent-rd-2240660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2240660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さしばえ
+** Accent accent-rd-2240660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2240660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サシバエ

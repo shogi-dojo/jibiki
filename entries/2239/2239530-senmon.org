@@ -1,0 +1,145 @@
+#+TITLE: 泉門
+#+JMDICT_ID: 2239530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんもん
+#+ROMAJI: senmon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2239530-001
+:PROPERTIES:
+:TEXT: 泉門
+:END:
+** Reading rd-2239530-001
+:PROPERTIES:
+:TEXT: せんもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2239530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2953b3d313c421f0613c8a5a53cd51a521660c076c79a1849aca64b0603df0dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- anat
+** English glosses
+- soft spot (in the skull of an infant)
+- fontanelle
+- fontanel
+** Ukrainian glosses
+*** uk-s-2239530-001-001
+:PROPERTIES:
+:END:
+- text :: тім'ячко (у немовляти)
+** Learner notes
+*** note-s-2239530-001-001
+:PROPERTIES:
+:END:
+- UK :: Анатомія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2239530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 赤ちゃんの頭には柔らかい泉門がある。
+- READING :: あかちゃんのあたまにはやわらかいせんもんがある。
+- UK :: На голівці немовляти є м'яке тім'ячко.
+- FOCUS :: 泉門
+
+* Sense s-2239530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: de0fe89e7c29fab5d33803459f2e23ba5f63a22a4fbee619a5a7d5e8b147d846
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 黄泉・1
+** English glosses
+- gates of Hades
+- entrance to the underworld
+** Ukrainian glosses
+*** uk-s-2239530-002-001
+:PROPERTIES:
+:END:
+- text :: ворота підземного царства
+** Learner notes
+*** note-s-2239530-002-001
+:PROPERTIES:
+:END:
+- UK :: Міфологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2239530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2fea3a8835f20cde3f5c3480387a77c182cebf9a2c99523fada95d2c3ee5df38
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2239530-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {anat.} fontanel
+** Ukrainian glosses
+
+* Sense s-2239530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f28890defd1c9ff7d01078ba2702bbd0771786d3e467a16bac3637766bbff5ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2239530-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fontanelle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2239530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2239530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せんもん

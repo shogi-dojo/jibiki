@@ -1,0 +1,133 @@
+#+TITLE: 仲呂
+#+JMDICT_ID: 2240080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうりょ
+#+ROMAJI: chuuryo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2240080-001
+:PROPERTIES:
+:TEXT: 仲呂
+:END:
+** Written form wf-2240080-002
+:PROPERTIES:
+:TEXT: 中呂
+:END:
+** Reading rd-2240080-001
+:PROPERTIES:
+:TEXT: ちゅうりょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2240080-002
+:PROPERTIES:
+:TEXT: ちゅうろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2240080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cffc884e5ea70e517572fc9951877b94d2985dcf065128e797ee9e5c53ba6eb0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 十二律
+- 双調
+** English glosses
+- (in China) 6th note of the ancient chromatic scale (approx. G)
+** Ukrainian glosses
+*** uk-s-2240080-001-001
+:PROPERTIES:
+:END:
+- text :: чжунлюй (6-й ступінь давньокитайського хроматичного звукоряду, приблизно соль)
+** Learner notes
+*** note-s-2240080-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2240080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 仲呂は十二律の六番目の音だ。
+- READING :: ちゅうりょはじゅうにりつのろくばんめのおとだ。
+- UK :: Чжунлюй — шостий ступінь давньокитайського звукоряду.
+- FOCUS :: 仲呂
+
+* Sense s-2240080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 87a4a4a9037fbd6e717129b6c2b6e8bbca82914734b094f96fc9ef81c37a3786
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fourth lunar month
+** Ukrainian glosses
+*** uk-s-2240080-002-001
+:PROPERTIES:
+:END:
+- text :: четвертий місячний місяць
+** Learner notes
+*** note-s-2240080-002-001
+:PROPERTIES:
+:END:
+- UK :: Календар.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2240080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2240080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ちゅうりょ
+** Accent accent-rd-2240080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2240080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ちゅうろ

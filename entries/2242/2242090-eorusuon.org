@@ -1,0 +1,133 @@
+#+TITLE: エオルス音
+#+JMDICT_ID: 2242090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エオルスおん
+#+ROMAJI: eorusuon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2242090-001
+:PROPERTIES:
+:TEXT: エオルス音
+:END:
+** Reading rd-2242090-001
+:PROPERTIES:
+:TEXT: エオルスおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2242090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6487ac6f22ccb3616326535e9bdf9cf0af583d20bf811e974a3c12eab6401b09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- aeolian sound
+- eolian sound
+- aeolian tone
+** Ukrainian glosses
+*** uk-s-2242090-001-001
+:PROPERTIES:
+:END:
+- text :: еолові тони (звук від обтікання вітром)
+** Learner notes
+*** note-s-2242090-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2242090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電線が風で鳴るのはエオルス音だ。
+- READING :: でんせんがかぜでなるのはえおるすおんだ。
+- UK :: Гудіння дротів на вітрі — це еолові тони.
+- FOCUS :: エオルス音
+
+* Sense s-2242090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1e7973856cc557ea83ce3a492bd41d530ed74feba7007609a689120e39a63699
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2242090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Windgeräusch an Kabeln und Zeigen
+** Ukrainian glosses
+
+* Sense s-2242090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f89457d6c5505ca3f60bfcc96f2b943a1d988fd4ed1c4becf07b7b3aa8c3e64f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2242090-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sonido aeoliano
+*** en-s-2242090-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sonido eoliano
+*** en-s-2242090-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tono aeoliano
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2242090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2242090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: エオルスおん

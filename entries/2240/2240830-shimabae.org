@@ -1,0 +1,142 @@
+#+TITLE: 縞蠅
+#+JMDICT_ID: 2240830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しまばえ
+#+ROMAJI: shimabae
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2240830-001
+:PROPERTIES:
+:TEXT: 縞蠅
+:END:
+** Written form wf-2240830-002
+:PROPERTIES:
+:TEXT: 縞蝿
+:END:
+** Written form wf-2240830-003
+:PROPERTIES:
+:TEXT: 大麻蠅
+:END:
+** Written form wf-2240830-004
+:PROPERTIES:
+:TEXT: 大麻蝿
+:END:
+** Reading rd-2240830-001
+:PROPERTIES:
+:TEXT: しまばえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2240830-002
+:PROPERTIES:
+:TEXT: シマバエ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2240830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ee63d964cbd8bab396cd6f8fc980d4755ee95f7a78b6b07b47d11e93a49f9f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- lauxaniid fly (any fly of family Lauxaniidae)
+** Ukrainian glosses
+*** uk-s-2240830-001-001
+:PROPERTIES:
+:END:
+- text :: муха родини Lauxaniidae
+** Learner notes
+*** note-s-2240830-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2240830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シマバエは林の下草に多い。
+- READING :: しまばえははやしのしたくさにおおい。
+- UK :: У лісовому підліску багато мух родини Lauxaniidae.
+- FOCUS :: シマバエ
+
+* Sense s-2240830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f6b4583a346ed2e2854ae263eed1670b8fdcee4795535175828d1662ea42c1cf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 肉蠅
+** English glosses
+- flesh fly (any fly of family Sarcophagidae)
+** Ukrainian glosses
+*** uk-s-2240830-002-001
+:PROPERTIES:
+:END:
+- text :: сіра м'ясна муха (родина Sarcophagidae)
+** Learner notes
+*** note-s-2240830-002-001
+:PROPERTIES:
+:END:
+- UK :: Комаха.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2240830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2240830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しまばえ
+** Accent accent-rd-2240830-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2240830-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シマバエ

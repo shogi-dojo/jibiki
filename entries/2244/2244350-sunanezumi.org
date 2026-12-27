@@ -1,0 +1,132 @@
+#+TITLE: 砂鼠
+#+JMDICT_ID: 2244350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すなねずみ
+#+ROMAJI: sunanezumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2244350-001
+:PROPERTIES:
+:TEXT: 砂鼠
+:END:
+** Reading rd-2244350-001
+:PROPERTIES:
+:TEXT: すなねずみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2244350-002
+:PROPERTIES:
+:TEXT: スナネズミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2244350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f946f1e924482002fc9e9b9dc370f5fbf14290d82c9b213fd214aba47b18ea6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Mongolian gerbil (Meriones unguiculatus)
+- Mongolian jird
+** Ukrainian glosses
+*** uk-s-2244350-001-001
+:PROPERTIES:
+:END:
+- text :: піщанка монгольська (Meriones unguiculatus)
+** Learner notes
+*** note-s-2244350-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2244350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スナネズミはペットとして人気がある。
+- READING :: すなねずみはぺっととしてにんきがある。
+- UK :: Монгольські піщанки популярні як домашні тварини.
+- FOCUS :: スナネズミ
+
+* Sense s-2244350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4c4ec295c5c9978f888595205f8b89182fc9370ad0ea8515f0b4bd6bb5f969fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2244350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mongolische Rennmaus
+*** en-s-2244350-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Meriones unguiculatus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2244350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2244350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すなねずみ
+** Accent accent-rd-2244350-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2244350-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: スナネズミ

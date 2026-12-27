@@ -1,0 +1,79 @@
+#+TITLE: 都節音階
+#+JMDICT_ID: 2240380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みやこぶしおんかい
+#+ROMAJI: miyakobushionkai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2240380-001
+:PROPERTIES:
+:TEXT: 都節音階
+:END:
+** Reading rd-2240380-001
+:PROPERTIES:
+:TEXT: みやこぶしおんかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2240380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 14827dd00e808b37c3cadd935d4e018adff0f89827c7d913001bbf9a8cf7b355
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- miyako-bushi scale (characteristic Japanese hemitonic pentatonic scale: mi, fa, la, ti, do)
+** Ukrainian glosses
+*** uk-s-2240380-001-001
+:PROPERTIES:
+:END:
+- text :: лад міякобуші (японська півтонова пентатоніка: мі, фа, ля, сі, до)
+** Learner notes
+*** note-s-2240380-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2240380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「さくらさくら」は都節音階でできている。
+- READING :: 「さくらさくら」はみやこぶしおんかいでできている。
+- UK :: Пісня «Сакура, сакура» побудована на ладі міякобуші.
+- FOCUS :: 都節音階
+
+* Pronunciation
+** Accent accent-rd-2240380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2240380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: みやこぶしおんかい

@@ -1,0 +1,121 @@
+#+TITLE: 病葉
+#+JMDICT_ID: 2242880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わくらば
+#+ROMAJI: wakuraba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2242880-001
+:PROPERTIES:
+:TEXT: 病葉
+:END:
+** Written form wf-2242880-002
+:PROPERTIES:
+:TEXT: わくら葉
+:END:
+*** Information
+- sK
+** Reading rd-2242880-001
+:PROPERTIES:
+:TEXT: わくらば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2242880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 515842b32f9977fbf3601cfce99d9e58466e4f18450fb79e433f9f67a140d31a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- blighted leaves
+- diseased leaves
+** Ukrainian glosses
+*** uk-s-2242880-001-001
+:PROPERTIES:
+:END:
+- text :: уражене хворобою листя
+** Learner notes
+*** note-s-2242880-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботаніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2242880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏の木に病葉が混じっていた。
+- READING :: なつのきにわくらばがまじっていた。
+- UK :: Серед літнього листя траплялися уражені хворобою листки.
+- FOCUS :: 病葉
+
+* Sense s-2242880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 908282f56ef72483e963194665b9eac532cbc335c74d14b9b9f87163a16cadd3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2242880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: krankes Blatt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2242880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2242880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: わくらば
+** Accent accent-rd-2242880-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2242880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: わくらば

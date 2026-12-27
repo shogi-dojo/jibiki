@@ -1,0 +1,157 @@
+#+TITLE: 足高蜘蛛
+#+JMDICT_ID: 2241990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あしだかぐも
+#+ROMAJI: ashidakagumo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2241990-001
+:PROPERTIES:
+:TEXT: 足高蜘蛛
+:END:
+** Reading rd-2241990-001
+:PROPERTIES:
+:TEXT: あしだかぐも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2241990-002
+:PROPERTIES:
+:TEXT: アシダカグモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2241990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee41c92a4452e9a40c0287ac8c96448ac2286c7df83675fcea728b3da5630b10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- huntsman spider (Heteropoda venatoria)
+** Ukrainian glosses
+*** uk-s-2241990-001-001
+:PROPERTIES:
+:END:
+- text :: гетеропода (павук Heteropoda venatoria)
+** Learner notes
+*** note-s-2241990-001-001
+:PROPERTIES:
+:END:
+- UK :: Павук. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2241990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アシダカグモは家の中でゴキブリを食べてくれる。
+- READING :: あしだかぐもはいえのなかでごきぶりをたべてくれる。
+- UK :: Гетеропода поїдає тарганів у будинку.
+- FOCUS :: アシダカグモ
+
+* Sense s-2241990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7297dcea0beb308f32f0001fa100d8f866237b67120a7dc3d331efe8aa40c1ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2241990-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} bananenspin
+*** en-s-2241990-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heteropoda venatoria
+** Ukrainian glosses
+
+* Sense s-2241990-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a10b1e0ac828e23f2808f116717c1983287f2c1355dc11b3beb3e341d1fd1160
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2241990-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Riesenkrabbenspinne
+*** en-s-2241990-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heteropoda venatoria
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2241990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2241990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あしだかぐも
+** Accent accent-rd-2241990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2241990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アシダカグモ
