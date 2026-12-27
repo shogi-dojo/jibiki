@@ -1,0 +1,132 @@
+#+TITLE: カタカナ語
+#+JMDICT_ID: 2237340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かたかなご
+#+ROMAJI: katakanago
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2237340-001
+:PROPERTIES:
+:TEXT: カタカナ語
+:END:
+** Written form wf-2237340-002
+:PROPERTIES:
+:TEXT: 片仮名語
+:END:
+*** Information
+- rK
+** Reading rd-2237340-001
+:PROPERTIES:
+:TEXT: かたかなご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2237340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c32cce63cdc227fb23b50e707a37fe45fe881469682b36297dcad254987a875
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- カタカナ
+** English glosses
+- katakana word
+- word written in katakana
+** Ukrainian glosses
+*** uk-s-2237340-001-001
+:PROPERTIES:
+:END:
+- text :: слово, записане катаканою; запозичення
+** Learner notes
+*** note-s-2237340-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2237340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本語にはカタカナ語が多い。
+- READING :: にほんごにはかたかなごがおおい。
+- UK :: У японській мові багато слів, записаних катаканою.
+- FOCUS :: カタカナ語
+
+* Sense s-2237340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2f01b1c3c251fe1de2cba44cae4ecb541ab95d621cafac365f11aeed33a74be7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2237340-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: katakanawoord
+** Ukrainian glosses
+
+* Sense s-2237340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e5aec877a6d0945cc033163040b0a4e428d39d394a24f7cde4697c101a914b74
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2237340-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in Katakana geschriebenes Wort
+*** en-s-2237340-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fremdwort
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2237340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2237340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かたかなご

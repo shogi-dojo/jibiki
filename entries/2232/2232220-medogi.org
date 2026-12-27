@@ -1,0 +1,108 @@
+#+TITLE: 筮
+#+JMDICT_ID: 2232220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めどぎ
+#+ROMAJI: medogi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2232220-001
+:PROPERTIES:
+:TEXT: 筮
+:END:
+** Written form wf-2232220-002
+:PROPERTIES:
+:TEXT: 蓍
+:END:
+** Reading rd-2232220-001
+:PROPERTIES:
+:TEXT: めどぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2232220-002
+:PROPERTIES:
+:TEXT: めどき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2232220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 30740299c1a8c0bc7f0cc597644f6f54f8c15a7eeff05ef648180136aecbad02
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- divination sticks
+** Ukrainian glosses
+*** uk-s-2232220-001-001
+:PROPERTIES:
+:END:
+- text :: віщі палички (для ворожіння)
+** Learner notes
+*** note-s-2232220-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиції.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2232220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 易者は筮を手に取って占い始めた。
+- READING :: えきしゃはめどぎをてにとってうらないはじめた。
+- UK :: Ворожбит узяв віщі палички й почав ворожити.
+- FOCUS :: 筮
+
+* Sense s-2232220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c8eb8f6021cabe30d2294b0825ae90baba2db8696b765d67f91b3afdb9051bcf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2232220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wahrsagestäbchen aus Bambus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2232220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2232220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: めどぎ

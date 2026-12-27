@@ -1,0 +1,139 @@
+#+TITLE: 飛七節
+#+JMDICT_ID: 2231520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とびななふし
+#+ROMAJI: tobinanafushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231520-001
+:PROPERTIES:
+:TEXT: 飛七節
+:END:
+** Reading rd-2231520-001
+:PROPERTIES:
+:TEXT: とびななふし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231520-002
+:PROPERTIES:
+:TEXT: トビナナフシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2358fd7fcde94d4b23ca74fcd8617e864f87276d520fd6c76b2d8d7be14be2db
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Micadina phluctaenoides (species of stick insect)
+** Ukrainian glosses
+*** uk-s-2231520-001-001
+:PROPERTIES:
+:END:
+- text :: Micadina phluctaenoides (вид крилатих паличників)
+** Learner notes
+*** note-s-2231520-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トビナナフシは小さな羽を持っている。
+- READING :: とびななふしはちいさなはねをもっている。
+- UK :: Цей паличник має маленькі крила.
+- FOCUS :: トビナナフシ
+
+* Pronunciation
+** Accent accent-rd-2231520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とびななふし
+** Accent accent-rd-2231520-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2231520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とびななふし
+** Accent accent-rd-2231520-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231520-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トビナナフシ
+** Accent accent-rd-2231520-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2231520-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トビナナフシ

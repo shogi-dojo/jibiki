@@ -1,0 +1,134 @@
+#+TITLE: サゴ椰子
+#+JMDICT_ID: 2235010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サゴやし
+#+ROMAJI: sagoyashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2235010-001
+:PROPERTIES:
+:TEXT: サゴ椰子
+:END:
+** Written form wf-2235010-002
+:PROPERTIES:
+:TEXT: 沙穀椰子
+:END:
+** Reading rd-2235010-001
+:PROPERTIES:
+:TEXT: サゴやし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- サゴ椰子
+** Reading rd-2235010-002
+:PROPERTIES:
+:TEXT: さごやし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 沙穀椰子
+** Reading rd-2235010-003
+:PROPERTIES:
+:TEXT: サゴヤシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2235010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 767a105cd63563ce6a788d849deeb9c23af6d44f72e638ccda97adf32008eb87
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- sago palm (Metroxylon sagu)
+** Ukrainian glosses
+*** uk-s-2235010-001-001
+:PROPERTIES:
+:END:
+- text :: сагова пальма (Metroxylon sagu)
+** Learner notes
+*** note-s-2235010-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2235010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サゴヤシの幹からでんぷんがとれる。
+- READING :: さごやしのみきからでんぷんがとれる。
+- UK :: Зі стовбура сагової пальми добувають крохмаль.
+- FOCUS :: サゴヤシ
+
+* Sense s-2235010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a56c2d4e5acc38e0e0654e1538a4db48f8f4a32b2b6284e05defb88664b251e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2235010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sagopalme
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2235010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2235010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サゴやし
+** Accent accent-rd-2235010-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2235010-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サゴヤシ

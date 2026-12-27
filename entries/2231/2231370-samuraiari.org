@@ -1,0 +1,105 @@
+#+TITLE: 侍蟻
+#+JMDICT_ID: 2231370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さむらいあり
+#+ROMAJI: samuraiari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231370-001
+:PROPERTIES:
+:TEXT: 侍蟻
+:END:
+** Reading rd-2231370-001
+:PROPERTIES:
+:TEXT: さむらいあり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231370-002
+:PROPERTIES:
+:TEXT: サムライアリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d8ed5ce2ab88135de8330378c83ad408636f484f724153c2447e6e8fddb32839
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Polyergus samurai (species of amazon ant)
+** Ukrainian glosses
+*** uk-s-2231370-001-001
+:PROPERTIES:
+:END:
+- text :: мураха-амазонка (Polyergus samurai)
+** Learner notes
+*** note-s-2231370-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: サムライアリは他のアリの巣から幼虫を奪う。
+- READING :: さむらいありはほかのありのすからようちゅうをうばう。
+- UK :: Мурахи-амазонки викрадають личинок із гнізд інших мурах.
+- FOCUS :: サムライアリ
+
+* Pronunciation
+** Accent accent-rd-2231370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さむらいあり
+** Accent accent-rd-2231370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サムライアリ

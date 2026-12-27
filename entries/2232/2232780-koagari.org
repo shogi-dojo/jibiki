@@ -1,0 +1,107 @@
+#+TITLE: 小上がり
+#+JMDICT_ID: 2232780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こあがり
+#+ROMAJI: koagari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2232780-001
+:PROPERTIES:
+:TEXT: 小上がり
+:END:
+** Written form wf-2232780-002
+:PROPERTIES:
+:TEXT: 小上り
+:END:
+** Written form wf-2232780-003
+:PROPERTIES:
+:TEXT: 小あがり
+:END:
+*** Information
+- sK
+** Reading rd-2232780-001
+:PROPERTIES:
+:TEXT: こあがり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2232780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 874d14da6f92eab3d65c18d5da03518b058189a2e01ab4c18ef183c80ac87109
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- raised tatami-floored seating area (common in traditional restaurants)
+** Ukrainian glosses
+*** uk-s-2232780-001-001
+:PROPERTIES:
+:END:
+- text :: невеликий підвищений майданчик з татамі (у традиційному ресторані)
+** Learner notes
+*** note-s-2232780-001-001
+:PROPERTIES:
+:END:
+- UK :: Побут.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2232780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 居酒屋の小上がりに座った。
+- READING :: いざかやのこあがりにすわった。
+- UK :: Ми сіли на підвищеному майданчику з татамі в ідзакаї.
+- FOCUS :: 小上がり
+
+* Sense s-2232780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 177a9fc797c4eb61fbdfa1457f17848713387f83a33f75419ede494d33881081
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2232780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leicht erhöhter, mit Tatami ausgelegter Sitzbereich (in japan. Restaurants)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2232780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2232780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こあがり

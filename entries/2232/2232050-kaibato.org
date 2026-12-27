@@ -1,0 +1,102 @@
+#+TITLE: 飼い鳩
+#+JMDICT_ID: 2232050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいばと
+#+ROMAJI: kaibato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2232050-001
+:PROPERTIES:
+:TEXT: 飼い鳩
+:END:
+** Written form wf-2232050-002
+:PROPERTIES:
+:TEXT: 飼いバト
+:END:
+** Reading rd-2232050-001
+:PROPERTIES:
+:TEXT: かいばと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2232050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e3d01bc2a0b71f14aaed7c215a4923239a44754e8007013bddab7425dfc142c1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ドバト
+** English glosses
+- domestic pigeon
+** Ukrainian glosses
+*** uk-s-2232050-001-001
+:PROPERTIES:
+:END:
+- text :: свійський голуб
+** Learner notes
+*** note-s-2232050-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2232050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は屋上で飼い鳩を育てていた。
+- READING :: そふはおくじょうでかいばとをそだてていた。
+- UK :: Дідусь тримав на даху свійських голубів.
+- FOCUS :: 飼い鳩
+
+* Pronunciation
+** Accent accent-rd-2232050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2232050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かいばと
+** Accent accent-rd-2232050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2232050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かいばと

@@ -1,0 +1,187 @@
+#+TITLE: ギクッと
+#+JMDICT_ID: 2237260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ギクッと
+#+ROMAJI: gikutto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2237260-001
+:PROPERTIES:
+:TEXT: ギクッと
+:NO_KANJI: false
+:END:
+** Reading rd-2237260-002
+:PROPERTIES:
+:TEXT: ぎくっと
+:NO_KANJI: false
+:END:
+** Reading rd-2237260-003
+:PROPERTIES:
+:TEXT: ギクっと
+:NO_KANJI: false
+:END:
+
+* Sense s-2237260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b5b843077581e94beb298ec08255ab084a0ab6dcffc76bf9416a9c52d75d42d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+*** Miscellaneous and register
+- on-mim
+*** Cross-references
+- ぎくり
+** English glosses
+- (with a) start
+- fright
+- alarm
+** Ukrainian glosses
+*** uk-s-2237260-001-001
+:PROPERTIES:
+:END:
+- text :: здригнувшись (від переляку)
+** Learner notes
+*** note-s-2237260-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2237260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 名前を呼ばれてギクッとした。
+- READING :: なまえをよばれてぎくっとした。
+- UK :: Мене гукнули на ім'я, і я здригнувся.
+- FOCUS :: ギクッと
+
+* Sense s-2237260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1b468a9a217a80d07734520d691515e97563b4be3e78dd6c3fe9b75ac27f19e8
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- creaking
+- cracking
+- snapping
+- popping
+** Ukrainian glosses
+*** uk-s-2237260-002-001
+:PROPERTIES:
+:END:
+- text :: хрусь (про суглоб, спину)
+** Learner notes
+*** note-s-2237260-002-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2237260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 99a5124bf77e8b7ced5c251c6db0924fd798c8234ef25d5dba6bc99336ca005b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2237260-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufschreckend
+*** en-s-2237260-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erschreckend
+*** en-s-2237260-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusammenfahrend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2237260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2237260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ギクッと
+** Accent accent-rd-2237260-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2237260-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぎくっと
+** Accent accent-rd-2237260-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2237260-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ギクっと

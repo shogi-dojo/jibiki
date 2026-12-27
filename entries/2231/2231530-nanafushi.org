@@ -1,0 +1,224 @@
+#+TITLE: 七節
+#+JMDICT_ID: 2231530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ななふし
+#+ROMAJI: nanafushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231530-001
+:PROPERTIES:
+:TEXT: 七節
+:END:
+** Written form wf-2231530-002
+:PROPERTIES:
+:TEXT: 竹節虫
+:END:
+** Reading rd-2231530-001
+:PROPERTIES:
+:TEXT: ななふし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231530-002
+:PROPERTIES:
+:TEXT: ナナフシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: be61f20cad37b44a36eeedaa9d1853c875e3bd21938e45b76dfcd23e977f9f51
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- walking stick (any insect of order Phasmatodea)
+- walkingstick
+- stick insect
+- leaf insect
+** Ukrainian glosses
+*** uk-s-2231530-001-001
+:PROPERTIES:
+:END:
+- text :: паличник; листовик (комаха ряду Phasmatodea)
+** Learner notes
+*** note-s-2231530-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ナナフシは木の枝にそっくりだ。
+- READING :: ななふしはきのえだにそっくりだ。
+- UK :: Паличник дуже схожий на гілочку.
+- FOCUS :: ナナフシ
+
+* Sense s-2231530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e6dd9285825a2e7291a696e670402496f59d59a9fa2a01e9d3ea6152fdbb3145
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231530-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} wandelende takken
+*** en-s-2231530-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phasmida
+** Ukrainian glosses
+
+* Sense s-2231530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 99ed1d35d442d6e2553c7141737bf820b1466c0e30559be0c708580384ae5433
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231530-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {muz.} shakuhachi {= bij het bespelen recht voor de mond gehouden Japanse bamboefluit}
+** Ukrainian glosses
+
+* Sense s-2231530-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 164aa311a2108041effda871e3ebf3bada025e4f077326d4e0d763cb7ba67a8b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231530-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phasmatodea
+*** en-s-2231530-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gespenstschrecken
+*** en-s-2231530-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phasmiden (eine Insektenordnung)
+** Ukrainian glosses
+
+* Sense s-2231530-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: fed81ec113845a27ce207a7c6610e81e9d04bc5f10e0dddac0923c5f6c80d990
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231530-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gespenstheuschrecke
+*** en-s-2231530-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stabheuschrecke
+*** en-s-2231530-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phraortes elongatus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2231530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ななふし
+** Accent accent-rd-2231530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ナナフシ

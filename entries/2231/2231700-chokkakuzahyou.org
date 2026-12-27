@@ -1,0 +1,107 @@
+#+TITLE: 直角座標
+#+JMDICT_ID: 2231700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょっかくざひょう
+#+ROMAJI: chokkakuzahyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231700-001
+:PROPERTIES:
+:TEXT: 直角座標
+:END:
+** Reading rd-2231700-001
+:PROPERTIES:
+:TEXT: ちょっかくざひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2350ee4ceae77b0e363a246784a671db19904e4d8936c1cf2e2f7cb14898c88
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 直交座標
+** English glosses
+- rectangular coordinates
+** Ukrainian glosses
+*** uk-s-2231700-001-001
+:PROPERTIES:
+:END:
+- text :: прямокутні координати
+** Learner notes
+*** note-s-2231700-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 直角座標でグラフを描いた。
+- READING :: ちょっかくざひょうでぐらふをかいた。
+- UK :: Я побудував графік у прямокутних координатах.
+- FOCUS :: 直角座標
+
+* Sense s-2231700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 08afe6bc1493624895857b7343c8aaac9d89504ddb1c4ffdb9d7cec221a0585a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: orthogonale Koordinaten
+*** en-s-2231700-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rechtwinklige Koordinaten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2231700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ちょっかくざひょう

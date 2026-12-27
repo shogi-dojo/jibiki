@@ -1,0 +1,105 @@
+#+TITLE: 徳利蜂
+#+JMDICT_ID: 2231540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とっくりばち
+#+ROMAJI: tokkuribachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231540-001
+:PROPERTIES:
+:TEXT: 徳利蜂
+:END:
+** Reading rd-2231540-001
+:PROPERTIES:
+:TEXT: とっくりばち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231540-002
+:PROPERTIES:
+:TEXT: トックリバチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80454de0c14b2be039867c9c3aab6b9d53700e98669bf19f966cbee6d087df67
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- potter wasp (esp. species Eumenes mikado)
+** Ukrainian glosses
+*** uk-s-2231540-001-001
+:PROPERTIES:
+:END:
+- text :: оса-гончар (особливо Eumenes mikado)
+** Learner notes
+*** note-s-2231540-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トックリバチは泥でとっくりの形の巣を作る。
+- READING :: とっくりばちはどろでとっくりのかたちのすをつくる。
+- UK :: Оси-гончарі ліплять із глини гнізда у формі глечика.
+- FOCUS :: トックリバチ
+
+* Pronunciation
+** Accent accent-rd-2231540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とっくりばち
+** Accent accent-rd-2231540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トックリバチ

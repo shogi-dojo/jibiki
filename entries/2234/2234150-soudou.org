@@ -1,0 +1,100 @@
+#+TITLE: 相同
+#+JMDICT_ID: 2234150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうどう
+#+ROMAJI: soudou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2234150-001
+:PROPERTIES:
+:TEXT: 相同
+:END:
+** Reading rd-2234150-001
+:PROPERTIES:
+:TEXT: そうどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2234150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 51c024297d20e08ca151c70fbad9517bd862dcc8cf8ad90e7693eba057e5f8ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+*** Cross-references
+- 相似・3
+** English glosses
+- homology
+** Ukrainian glosses
+*** uk-s-2234150-001-001
+:PROPERTIES:
+:END:
+- text :: гомологія
+** Learner notes
+*** note-s-2234150-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2234150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鳥の翼と人の腕は相同の関係にある。
+- READING :: とりのつばさとひとのうではそうどうのかんけいにある。
+- UK :: Між крилом птаха й рукою людини існує гомологія.
+- FOCUS :: 相同
+
+* Sense s-2234150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dd4bd41c440f982044edb0866e5084b75c401c85ee9d94128157850967b2ab90
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2234150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Homologie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2234150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2234150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そうどう

@@ -1,0 +1,116 @@
+#+TITLE: 兵隊アリ
+#+JMDICT_ID: 2231510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいたいアリ
+#+ROMAJI: heitaiari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231510-001
+:PROPERTIES:
+:TEXT: 兵隊アリ
+:END:
+** Written form wf-2231510-002
+:PROPERTIES:
+:TEXT: 兵隊蟻
+:END:
+** Reading rd-2231510-001
+:PROPERTIES:
+:TEXT: へいたいアリ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 兵隊アリ
+** Reading rd-2231510-002
+:PROPERTIES:
+:TEXT: へいたいあり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 兵隊蟻
+
+* Sense s-2231510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 536b1098283d5cef41518fd85aec294c64530753483305c86b43a57be55f6081
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soldier ant
+** Ukrainian glosses
+*** uk-s-2231510-001-001
+:PROPERTIES:
+:END:
+- text :: мураха-солдат
+** Learner notes
+*** note-s-2231510-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兵隊アリは普通のアリより体が大きい。
+- READING :: へいたいありはふつうのありよりからだがおおきい。
+- UK :: Мурахи-солдати більші за звичайних мурах.
+- FOCUS :: 兵隊アリ
+
+* Sense s-2231510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bda24ff5d0754aaeebe193c57cd347f8536c1863f6b12c453e306cb1331e083d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Soldat
+*** en-s-2231510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Soldatenameise
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2231510-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: へいたいあり

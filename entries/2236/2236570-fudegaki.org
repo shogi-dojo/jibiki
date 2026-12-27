@@ -1,0 +1,86 @@
+#+TITLE: 筆柿
+#+JMDICT_ID: 2236570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふでがき
+#+ROMAJI: fudegaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2236570-001
+:PROPERTIES:
+:TEXT: 筆柿
+:END:
+** Reading rd-2236570-001
+:PROPERTIES:
+:TEXT: ふでがき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2236570-002
+:PROPERTIES:
+:TEXT: ふでかき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2236570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7ea5e1a7e0eab39b4a4b47acf73db9323d8b85c412d963f071358e7984ba2c60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fudegaki (variety of sweet Japanese persimmon)
+** Ukrainian glosses
+*** uk-s-2236570-001-001
+:PROPERTIES:
+:END:
+- text :: фудеґакі (сорт солодкої японської хурми)
+** Learner notes
+*** note-s-2236570-001-001
+:PROPERTIES:
+:END:
+- UK :: Фрукти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2236570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 筆柿は筆の先のような形をしている。
+- READING :: ふでがきはふでのさきのようなかたちをしている。
+- UK :: Хурма фудеґакі має форму кінчика пензля.
+- FOCUS :: 筆柿
+
+* Pronunciation
+** Accent accent-rd-2236570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2236570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふでがき

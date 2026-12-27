@@ -1,0 +1,179 @@
+#+TITLE: 蜻蜒
+#+JMDICT_ID: 2231220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やんま
+#+ROMAJI: yanma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231220-001
+:PROPERTIES:
+:TEXT: 蜻蜒
+:END:
+** Written form wf-2231220-002
+:PROPERTIES:
+:TEXT: 蜻蜓
+:END:
+*** Information
+- oK
+** Reading rd-2231220-001
+:PROPERTIES:
+:TEXT: やんま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231220-002
+:PROPERTIES:
+:TEXT: ヤンマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b6b4228a32a56cc32374a109d8a945e8da3584735b1aae746af6d08e223c9d3f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- darner (any dragonfly of family Aeshnidae)
+- devil's darning needle
+** Ukrainian glosses
+*** uk-s-2231220-001-001
+:PROPERTIES:
+:END:
+- text :: коромисло (бабка родини Aeshnidae)
+** Learner notes
+*** note-s-2231220-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2231220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 595753479119da6c077ad99e8da7f02e5b18afed4b92bedf5763681f68a7c540
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- dragonfly (esp. a large one)
+** Ukrainian glosses
+*** uk-s-2231220-002-001
+:PROPERTIES:
+:END:
+- text :: бабка (особливо велика)
+** Learner notes
+*** note-s-2231220-002-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231220-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 池の上をヤンマが飛んでいた。
+- READING :: いけのうえをやんまがとんでいた。
+- UK :: Над ставком літала велика бабка.
+- FOCUS :: ヤンマ
+
+* Sense s-2231220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6b0eaaf92973a29b045ff0ad42b01c9e1101e7b0641c824638e64a8182903601
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231220-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teufelsnadel
+*** en-s-2231220-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Riesenlibelle
+*** en-s-2231220-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aeschnidae
+*** en-s-2231220-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jammer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2231220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やんま
+** Accent accent-rd-2231220-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231220-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヤンマ

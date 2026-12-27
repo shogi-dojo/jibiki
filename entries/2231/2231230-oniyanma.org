@@ -1,0 +1,136 @@
+#+TITLE: 鬼蜻蜓
+#+JMDICT_ID: 2231230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オニヤンマ
+#+ROMAJI: oniyanma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231230-001
+:PROPERTIES:
+:TEXT: 鬼蜻蜓
+:END:
+** Written form wf-2231230-002
+:PROPERTIES:
+:TEXT: 馬大頭
+:END:
+** Reading rd-2231230-001
+:PROPERTIES:
+:TEXT: オニヤンマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231230-002
+:PROPERTIES:
+:TEXT: おにやんま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 84f341862a130b3ec381cd4498852c9d2f2ab970992b1be532948f91d0d96cdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Siebold's dragonfly (Anotogaster sieboldii)
+- jumbo dragonfly
+** Ukrainian glosses
+*** uk-s-2231230-001-001
+:PROPERTIES:
+:END:
+- text :: анотогастер Зібольда (Anotogaster sieboldii)
+** Learner notes
+*** note-s-2231230-001-001
+:PROPERTIES:
+:END:
+- UK :: Найбільша бабка Японії. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オニヤンマは日本で一番大きいトンボだ。
+- READING :: おにやんまはにほんでいちばんおおきいとんぼだ。
+- UK :: Анотогастер Зібольда — найбільша бабка в Японії.
+- FOCUS :: オニヤンマ
+
+* Sense s-2231230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fe1abdccb2d9bb01874f71b199e6560c1b908666962086c4feb04f7cb2373ccb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oniyanma
+*** en-s-2231230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anotogaster sieboldii (größte Libellenart Japans)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2231230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オニヤンマ
+** Accent accent-rd-2231230-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231230-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おにやんま

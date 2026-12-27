@@ -1,0 +1,132 @@
+#+TITLE: 蓍萩
+#+JMDICT_ID: 2232200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めどはぎ
+#+ROMAJI: medohagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2232200-001
+:PROPERTIES:
+:TEXT: 蓍萩
+:END:
+** Reading rd-2232200-001
+:PROPERTIES:
+:TEXT: めどはぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2232200-002
+:PROPERTIES:
+:TEXT: メドハギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2232200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ad198e4dbcf09141896f0f42796df6bbe22bac92d7b50aaf7653a17c0fb39c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Chinese lespedeza (Lespedeza cuneata)
+- sericea lespedeza
+** Ukrainian glosses
+*** uk-s-2232200-001-001
+:PROPERTIES:
+:END:
+- text :: леспедеца клиноподібна (Lespedeza cuneata)
+** Learner notes
+*** note-s-2232200-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2232200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: メドハギの茎は昔、占いに使われた。
+- READING :: めどはぎのくきはむかし、うらないにつかわれた。
+- UK :: Колись стебла клиноподібної леспедеци використовували для ворожіння.
+- FOCUS :: メドハギ
+
+* Sense s-2232200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59772e01467bcbc46324bdece47d0d45a5edd3630737808d5127a5b70740c1d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2232200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Medohagi
+*** en-s-2232200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lespedeza cuneata
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2232200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2232200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: めどはぎ
+** Accent accent-rd-2232200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2232200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: メドハギ

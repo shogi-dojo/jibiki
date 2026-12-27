@@ -1,0 +1,79 @@
+#+TITLE: 爻辞
+#+JMDICT_ID: 2232270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうじ
+#+ROMAJI: kouji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2232270-001
+:PROPERTIES:
+:TEXT: 爻辞
+:END:
+** Reading rd-2232270-001
+:PROPERTIES:
+:TEXT: こうじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2232270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62d9f7b668a392523a6d952a635b71de4eeda92338f4e6913dc432c099c81757
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- commentary (on any of the 384 lines of the hexagrams in the Book of Changes)
+** Ukrainian glosses
+*** uk-s-2232270-001-001
+:PROPERTIES:
+:END:
+- text :: коментар до окремої риски (в «Книзі змін»)
+** Learner notes
+*** note-s-2232270-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2232270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 易経には爻辞が三百八十四ある。
+- READING :: えききょうにはこうじがさんびゃくはちじゅうよんある。
+- UK :: У «Книзі змін» є 384 коментарі до рисок.
+- FOCUS :: 爻辞
+
+* Pronunciation
+** Accent accent-rd-2232270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2232270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうじ

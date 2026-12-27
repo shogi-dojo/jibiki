@@ -1,0 +1,148 @@
+#+TITLE: 降水確率
+#+JMDICT_ID: 2235800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうすいかくりつ
+#+ROMAJI: kousuikakuritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2235800-001
+:PROPERTIES:
+:TEXT: 降水確率
+:END:
+** Reading rd-2235800-001
+:PROPERTIES:
+:TEXT: こうすいかくりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2235800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed87e613dc13b26a8b29082b594fb996da5b525ba73906cf64af8d4c843a52a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chance of precipitation
+- chance of rain
+** Ukrainian glosses
+*** uk-s-2235800-001-001
+:PROPERTIES:
+:END:
+- text :: імовірність опадів
+** Learner notes
+*** note-s-2235800-001-001
+:PROPERTIES:
+:END:
+- UK :: Погода.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2235800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 明日の降水確率は七十パーセントだ。
+- READING :: あしたのこうすいかくりつはななじゅっぱーせんとだ。
+- UK :: Імовірність опадів на завтра — сімдесят відсотків.
+- FOCUS :: 降水確率
+
+* Sense s-2235800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1103c05c0c973c35d0a06a0abf0d36817709a341060817cb312f055b4b1ad6f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2235800-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: neerslagwaarschijnlijkheid
+*** en-s-2235800-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regenwaarschijnlijkheid
+*** en-s-2235800-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: neerslagrisico
+** Ukrainian glosses
+
+* Sense s-2235800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 70e6f222434674c3cbc6b99eb4a04f3801220d193de16664a9e09546a9ba60bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2235800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Niederschlagswahrscheinlichkeit
+*** en-s-2235800-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regenwahrscheinlichkeit
+*** en-s-2235800-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regenrisiko
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2235800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2235800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうすいかくりつ

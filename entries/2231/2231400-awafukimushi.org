@@ -1,0 +1,124 @@
+#+TITLE: 泡吹虫
+#+JMDICT_ID: 2231400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あわふきむし
+#+ROMAJI: awafukimushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231400-001
+:PROPERTIES:
+:TEXT: 泡吹虫
+:END:
+** Reading rd-2231400-001
+:PROPERTIES:
+:TEXT: あわふきむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231400-002
+:PROPERTIES:
+:TEXT: アワフキムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e55b373f2574c0b425709dbd0122679ffcdf0883d1237dd91d1037962a92220a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- froghopper (any insect of family Cercopidae)
+- spittlebug
+** Ukrainian glosses
+*** uk-s-2231400-001-001
+:PROPERTIES:
+:END:
+- text :: пінниця (комаха родини Cercopidae)
+** Learner notes
+*** note-s-2231400-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 草の茎に白い泡がついていたら、アワフキムシの幼虫がいる。
+- READING :: くさのくきにしろいあわがついていたら、あわふきむしのようちゅうがいる。
+- UK :: Якщо на стеблі біла піна, там живе личинка пінниці.
+- FOCUS :: アワフキムシ
+
+* Sense s-2231400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d29a17ae38562854a1c11735eef5fa7dff13d31d5be730cca6783b3278e3b1c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2231400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Awafuki・mushi (eine Baumwanze)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2231400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あわふきむし
+** Accent accent-rd-2231400-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231400-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アワフキムシ

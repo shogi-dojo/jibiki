@@ -1,0 +1,91 @@
+#+TITLE: アデニン
+#+JMDICT_ID: 2234190
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アデニン
+#+ROMAJI: adenin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2234190-001
+:PROPERTIES:
+:TEXT: アデニン
+:NO_KANJI: false
+:END:
+
+* Sense s-2234190-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a4923ded311dd275a1fb562a56608c244519dcd321e0f294939984c78f75e12e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- adenine
+** Ukrainian glosses
+*** uk-s-2234190-001-001
+:PROPERTIES:
+:END:
+- text :: аденін
+** Learner notes
+*** note-s-2234190-001-001
+:PROPERTIES:
+:END:
+- UK :: Біохімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2234190-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アデニンはＤＮＡの塩基の一つだ。
+- READING :: あでにんはでぃーえぬえーのえんきのひとつだ。
+- UK :: Аденін — одна з азотистих основ ДНК.
+- FOCUS :: アデニン
+
+* Sense s-2234190-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1aeca462f0f53257f92750d5623b4f1d32b4c38f90039fd068f03069e5d42a68
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2234190-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Adenin (Bestandteil der Nukleinsäure)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2234190-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2234190-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アデニン
