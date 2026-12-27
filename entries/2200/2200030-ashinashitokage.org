@@ -1,0 +1,135 @@
+#+TITLE: 足無蜥蜴
+#+JMDICT_ID: 2200030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あしなしとかげ
+#+ROMAJI: ashinashitokage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2200030-001
+:PROPERTIES:
+:TEXT: 足無蜥蜴
+:END:
+** Written form wf-2200030-002
+:PROPERTIES:
+:TEXT: 足無し蜥蜴
+:END:
+** Reading rd-2200030-001
+:PROPERTIES:
+:TEXT: あしなしとかげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2200030-002
+:PROPERTIES:
+:TEXT: アシナシトカゲ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2200030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: baa6d32cbbf779e805a6ab0ae6418a73a13a0319591ad49ff71dd6188818f8e9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- legless lizard (esp. Anguidae spp., incl. glass lizards and slow worms)
+** Ukrainian glosses
+*** uk-s-2200030-001-001
+:PROPERTIES:
+:END:
+- text :: безнога ящірка (веретільниця, жовтопуз)
+** Learner notes
+*** note-s-2200030-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2200030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アシナシトカゲはヘビによく間違えられる。
+- READING :: あしなしとかげはへびによくまちがえられる。
+- UK :: Безногу ящірку часто плутають зі змією.
+- FOCUS :: アシナシトカゲ
+
+* Sense s-2200030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f96c3da6191420442046849c6a64f34f2f92110c7a882bacc4e2964c923ebd75
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2200030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schleichen (eine Familie der Reptilien)
+*** en-s-2200030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anguidae
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2200030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2200030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あしなしとかげ
+** Accent accent-rd-2200030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2200030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アシナシトカゲ

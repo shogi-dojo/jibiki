@@ -1,0 +1,107 @@
+#+TITLE: ジェラート
+#+JMDICT_ID: 2194580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ジェラート
+#+ROMAJI: jeraato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2194580-001
+:PROPERTIES:
+:TEXT: ジェラート
+:NO_KANJI: false
+:END:
+
+* Sense s-2194580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 58dfaa173857499aff524145ddb73c2eecf92526b9034c3d829fe3d00ceee82d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2194580-001-001
+:PROPERTIES:
+:LANG: ita
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- gelato
+*** en-s-2194580-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Italian-style ice cream
+** Ukrainian glosses
+*** uk-s-2194580-001-001
+:PROPERTIES:
+:END:
+- text :: джелато (італійське морозиво)
+** Learner notes
+*** note-s-2194580-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2194580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ローマでジェラートを食べた。
+- READING :: ろーまでじぇらーとをたべた。
+- UK :: У Римі я їв джелато.
+- FOCUS :: ジェラート
+
+* Sense s-2194580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a0a54cb45577f023be35dc5839d2d508aa21eaf2670c4c33f830e416945b97a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2194580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: italienisches Eis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2194580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2194580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ジェラート

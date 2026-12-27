@@ -1,0 +1,83 @@
+#+TITLE: 柚坊
+#+JMDICT_ID: 2199550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆずぼう
+#+ROMAJI: yuzubou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2199550-001
+:PROPERTIES:
+:TEXT: 柚坊
+:END:
+** Written form wf-2199550-002
+:PROPERTIES:
+:TEXT: 柚子坊
+:END:
+** Reading rd-2199550-001
+:PROPERTIES:
+:TEXT: ゆずぼう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2199550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d12057dee327dc7243515040a4e7d03dc7f20c59fcccd7c1456fd1a84dd8ec9c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- swallowtail butterfly larva (a pest of citrus plants)
+** Ukrainian glosses
+*** uk-s-2199550-001-001
+:PROPERTIES:
+:END:
+- text :: гусениця махаона (шкідник цитрусових)
+** Learner notes
+*** note-s-2199550-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2199550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: みかんの葉に柚坊がついていた。
+- READING :: みかんのはにゆずぼうがついていた。
+- UK :: На листі мандарина сиділа гусениця махаона.
+- FOCUS :: 柚坊
+
+* Pronunciation
+** Accent accent-rd-2199550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2199550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆずぼう

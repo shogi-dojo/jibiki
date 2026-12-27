@@ -1,0 +1,123 @@
+#+TITLE: 稲妻横這
+#+JMDICT_ID: 2195250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いなずまよこばい
+#+ROMAJI: inazumayokobai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2195250-001
+:PROPERTIES:
+:TEXT: 稲妻横這
+:END:
+** Reading rd-2195250-001
+:PROPERTIES:
+:TEXT: いなずまよこばい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2195250-002
+:PROPERTIES:
+:TEXT: イナズマヨコバイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2195250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d06245e0d4765dc0d1c81be083cbb325822ff9a963a1301fd25e3cb3fbbf57af
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- zig-zag rice leafhopper (Recilia dorsalis)
+** Ukrainian glosses
+*** uk-s-2195250-001-001
+:PROPERTIES:
+:END:
+- text :: рисова цикадка зигзагоподібна
+** Learner notes
+*** note-s-2195250-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2195250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イナズマヨコバイは稲の病気を広げる。
+- READING :: いなずまよこばいはいねのびょうきをひろげる。
+- UK :: Зигзагоподібна цикадка поширює хвороби рису.
+- FOCUS :: イナズマヨコバイ
+
+* Sense s-2195250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 455171c27644db4f4351a25dd6d245bab9336b754c3f6e42382ac7a400ceefec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2195250-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zig-zag rice leafhopper (Recilia dorsalis)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2195250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2195250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いなずまよこばい
+** Accent accent-rd-2195250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2195250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イナズマヨコバイ

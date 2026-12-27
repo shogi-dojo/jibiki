@@ -1,0 +1,141 @@
+#+TITLE: 指猿
+#+JMDICT_ID: 2194380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆびざる
+#+ROMAJI: yubizaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2194380-001
+:PROPERTIES:
+:TEXT: 指猿
+:END:
+** Reading rd-2194380-001
+:PROPERTIES:
+:TEXT: ゆびざる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2194380-002
+:PROPERTIES:
+:TEXT: ユビザル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2194380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29cc9306fefdab8c40c7771fc12e9cf87efaf060e5a436d30c719a1f4c6b8770
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- アイアイ
+** English glosses
+- aye-aye (Daubentonia madagascariensis)
+** Ukrainian glosses
+*** uk-s-2194380-001-001
+:PROPERTIES:
+:END:
+- text :: ай-ай
+** Learner notes
+*** note-s-2194380-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2194380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ユビザルは長い指で木の中の虫を取り出す。
+- READING :: ゆびざるはながいゆびできのなかのむしをとりだす。
+- UK :: Ай-ай довгим пальцем дістає комах зі стовбурів.
+- FOCUS :: ユビザル
+
+* Sense s-2194380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8b9e5a72b56740a3e93a1813f3c5fd6f57b952d74eb6a9ab1ffe332acfd7d98d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2194380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aye-Aye
+*** en-s-2194380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fingertier
+*** en-s-2194380-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Daubentoniidae (Halbaffe in Madakaskar)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2194380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2194380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆびざる
+** Accent accent-rd-2194380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2194380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ユビザル

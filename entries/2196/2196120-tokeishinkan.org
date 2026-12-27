@@ -1,0 +1,105 @@
+#+TITLE: 時計信管
+#+JMDICT_ID: 2196120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とけいしんかん
+#+ROMAJI: tokeishinkan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2196120-001
+:PROPERTIES:
+:TEXT: 時計信管
+:END:
+** Reading rd-2196120-001
+:PROPERTIES:
+:TEXT: とけいしんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2196120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db56f6daa900829528ca41ce8ab1601052f534c4766081215afed3194ce60605
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- time fuse (often used to detonate high explosives)
+** Ukrainian glosses
+*** uk-s-2196120-001-001
+:PROPERTIES:
+:END:
+- text :: годинниковий підривник
+** Learner notes
+*** note-s-2196120-001-001
+:PROPERTIES:
+:END:
+- UK :: Військове.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2196120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 爆弾には時計信管が付いていた。
+- READING :: ばくだんにはとけいしんかんがついていた。
+- UK :: Бомба мала годинниковий підривник.
+- FOCUS :: 時計信管
+
+* Sense s-2196120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a1b24adef0d084ad23f86f376d70712cd00693a57b4baed2193f5ee074514638
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2196120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeitzünder
+*** en-s-2196120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Uhrenzünder
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2196120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2196120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とけいしんかん

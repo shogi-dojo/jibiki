@@ -1,0 +1,105 @@
+#+TITLE: 角蝉
+#+JMDICT_ID: 2195230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つのぜみ
+#+ROMAJI: tsunozemi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2195230-001
+:PROPERTIES:
+:TEXT: 角蝉
+:END:
+** Reading rd-2195230-001
+:PROPERTIES:
+:TEXT: つのぜみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2195230-002
+:PROPERTIES:
+:TEXT: ツノゼミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2195230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 48cda1a580314ad5a2f30d685f081ac58d9679b7bc4c54902f7451d6c7d90ec6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- treehopper (any insect of family Membracidae, esp. the species Orthobelus flavipes)
+** Ukrainian glosses
+*** uk-s-2195230-001-001
+:PROPERTIES:
+:END:
+- text :: горбатка (комаха)
+** Learner notes
+*** note-s-2195230-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2195230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ツノゼミの体には変わった形の突起がある。
+- READING :: つのぜみのからだにはかわったかたちのとっきがある。
+- UK :: У горбатки на тілі є виріст дивної форми.
+- FOCUS :: ツノゼミ
+
+* Pronunciation
+** Accent accent-rd-2195230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2195230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つのぜみ
+** Accent accent-rd-2195230-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2195230-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ツノゼミ

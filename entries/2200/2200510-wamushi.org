@@ -1,0 +1,131 @@
+#+TITLE: 輪虫
+#+JMDICT_ID: 2200510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わむし
+#+ROMAJI: wamushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2200510-001
+:PROPERTIES:
+:TEXT: 輪虫
+:END:
+** Reading rd-2200510-001
+:PROPERTIES:
+:TEXT: わむし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2200510-002
+:PROPERTIES:
+:TEXT: ワムシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2200510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e3e4e7c8617382ff32b817b7dbd62605e027e53dac9d2763dd8298b39d82ee1c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- rotifer
+** Ukrainian glosses
+*** uk-s-2200510-001-001
+:PROPERTIES:
+:END:
+- text :: коловертка
+** Learner notes
+*** note-s-2200510-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2200510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 顕微鏡で池の水を見るとワムシがいた。
+- READING :: けんびきょうでいけのみずをみるとわむしがいた。
+- UK :: Розглядаючи воду зі ставка в мікроскоп, я побачив коловерток.
+- FOCUS :: ワムシ
+
+* Sense s-2200510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9071048e0bd2b48afb4072df7a1d07323ab4e0ed46f2da0a5e7fd5b2654f942e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2200510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rädertierchen (mikroskop. kleine Schlauchwürmer)
+*** en-s-2200510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rotatoria
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2200510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2200510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: わむし
+** Accent accent-rd-2200510-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2200510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ワムシ

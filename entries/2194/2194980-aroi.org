@@ -1,0 +1,178 @@
+#+TITLE: アロイ
+#+JMDICT_ID: 2194980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アロイ
+#+ROMAJI: aroi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2194980-001
+:PROPERTIES:
+:TEXT: アロイ
+:NO_KANJI: false
+:END:
+
+* Sense s-2194980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 17fbf22763b196ed35309c4c821ca7769fb4508bb85615340e85e9f463fc6000
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- alloy
+** Ukrainian glosses
+*** uk-s-2194980-001-001
+:PROPERTIES:
+:END:
+- text :: сплав
+** Learner notes
+*** note-s-2194980-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2194980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この自転車のホイールはアロイでできている。
+- READING :: このじてんしゃのほいーるはあろいでできている。
+- UK :: Колеса цього велосипеда зроблено зі сплаву.
+- FOCUS :: アロイ
+
+* Sense s-2194980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6d771e3554fdbae953fc1dada495d0e32399e06cc96974f34f68bb6332e75997
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2194980-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {metaalbew.} legering
+*** en-s-2194980-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: metaalmengsel
+*** en-s-2194980-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {veroud.} alliage
+** Ukrainian glosses
+
+* Sense s-2194980-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 76d2c705da7fccd1703e42ff181b8a7d32149c196cd39c722da56febd7204f00
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2194980-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {metaalbew.} legeringsmetaal
+** Ukrainian glosses
+
+* Sense s-2194980-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ae119e7dcb88217b78ee830aca7e1b443d6084429e92fbb72c0e5412dfb28f1d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2194980-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Legierung
+** Ukrainian glosses
+
+* Sense s-2194980-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 5f15f52c4f74266117a6030ed16d406fcc428bedfa9b2b14a8140da2cf4b1c58
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2194980-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aleación (eng: alloy)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2194980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2194980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アロイ
+** Accent accent-rd-2194980-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2194980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アロイ

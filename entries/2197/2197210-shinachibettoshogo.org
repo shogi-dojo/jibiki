@@ -1,0 +1,108 @@
+#+TITLE: シナチベット諸語
+#+JMDICT_ID: 2197210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シナチベットしょご
+#+ROMAJI: shinachibettoshogo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2197210-001
+:PROPERTIES:
+:TEXT: シナチベット諸語
+:END:
+** Written form wf-2197210-002
+:PROPERTIES:
+:TEXT: 支那チベット諸語
+:END:
+** Reading rd-2197210-001
+:PROPERTIES:
+:TEXT: シナチベットしょご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- シナチベット諸語
+** Reading rd-2197210-002
+:PROPERTIES:
+:TEXT: しなチベットしょご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 支那チベット諸語
+
+* Sense s-2197210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5bc7c141cdcdfd93a2099185ed70694b40b766166ad110a76a65a6c675f3c376
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Sino-Tibetan languages
+** Ukrainian glosses
+*** uk-s-2197210-001-001
+:PROPERTIES:
+:END:
+- text :: сино-тибетські мови
+** Learner notes
+*** note-s-2197210-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2197210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 中国語はシナチベット諸語に入る。
+- READING :: ちゅうごくごはしなちべっとしょごにはいる。
+- UK :: Китайська належить до сино-тибетських мов.
+- FOCUS :: シナチベット諸語
+
+* Sense s-2197210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e5261b0337b26467d4460afc06292e97df6710d96311ce5057c08cde822b00f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2197210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sinotibetische Sprachen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2197210-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2197210-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しなチベットしょご

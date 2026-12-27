@@ -1,0 +1,149 @@
+#+TITLE: 疣猪
+#+JMDICT_ID: 2198800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いぼいのしし
+#+ROMAJI: iboinoshishi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2198800-001
+:PROPERTIES:
+:TEXT: 疣猪
+:END:
+** Reading rd-2198800-001
+:PROPERTIES:
+:TEXT: いぼいのしし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2198800-002
+:PROPERTIES:
+:TEXT: イボイノシシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2198800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 342a3fe41ba54b5e4daef6165989a90f81dac344763810bc7c47aae39a326191
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- warthog (Phacochoerus aethiopicus)
+** Ukrainian glosses
+*** uk-s-2198800-001-001
+:PROPERTIES:
+:END:
+- text :: бородавочник
+** Learner notes
+*** note-s-2198800-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2198800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イボイノシシは顔に大きないぼがある。
+- READING :: いぼいのししはかおにおおきないぼがある。
+- UK :: Бородавочник має на морді великі бородавки.
+- FOCUS :: イボイノシシ
+
+* Sense s-2198800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b7c258d47957125224d082158b89df8aea7d3dfe4bb8ae5f652b9bc35f65462
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2198800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Warzenschwein
+*** en-s-2198800-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phacochoerus aethiopicus
+** Ukrainian glosses
+
+* Sense s-2198800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d68d80f5a6a6aec853bd37abf82e93a9bf8bd316a621d371d0e00995f3672e13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2198800-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jabalí verrugoso
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2198800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2198800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いぼいのしし
+** Accent accent-rd-2198800-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2198800-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イボイノシシ

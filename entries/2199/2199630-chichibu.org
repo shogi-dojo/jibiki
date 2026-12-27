@@ -1,0 +1,109 @@
+#+TITLE: 知知武
+#+JMDICT_ID: 2199630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちちぶ
+#+ROMAJI: chichibu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2199630-001
+:PROPERTIES:
+:TEXT: 知知武
+:END:
+** Written form wf-2199630-002
+:PROPERTIES:
+:TEXT: 知々武
+:END:
+** Reading rd-2199630-001
+:PROPERTIES:
+:TEXT: ちちぶ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2199630-002
+:PROPERTIES:
+:TEXT: チチブ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2199630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f3f7bb84b62cf25c266088af5f00fcf5071c936b202c645ff1d5ec1ad2d778a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- dusky tripletooth goby (Tridentiger obscurus)
+** Ukrainian glosses
+*** uk-s-2199630-001-001
+:PROPERTIES:
+:END:
+- text :: чічібу (бичок Tridentiger obscurus)
+** Learner notes
+*** note-s-2199630-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2199630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: チチブは河口の近くにすむハゼだ。
+- READING :: ちちぶはかこうのちかくにすむはぜだ。
+- UK :: Чічібу — бичок, що живе біля гирл річок.
+- FOCUS :: チチブ
+
+* Pronunciation
+** Accent accent-rd-2199630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2199630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ちちぶ
+** Accent accent-rd-2199630-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2199630-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: チチブ

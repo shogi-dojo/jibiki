@@ -1,0 +1,113 @@
+#+TITLE: 黒揚羽
+#+JMDICT_ID: 2199530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くろあげは
+#+ROMAJI: kuroageha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2199530-001
+:PROPERTIES:
+:TEXT: 黒揚羽
+:END:
+** Written form wf-2199530-002
+:PROPERTIES:
+:TEXT: 黒揚羽蝶
+:END:
+** Written form wf-2199530-003
+:PROPERTIES:
+:TEXT: 黒鳳蝶
+:END:
+** Reading rd-2199530-001
+:PROPERTIES:
+:TEXT: くろあげは
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2199530-002
+:PROPERTIES:
+:TEXT: クロアゲハ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2199530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c858ecab5a7eda54fae3422058b9df64fbd2badf9ec2f323b5b76de103c9288e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- spangle (species of black swallowtail butterfly, Papilio protenor)
+** Ukrainian glosses
+*** uk-s-2199530-001-001
+:PROPERTIES:
+:END:
+- text :: чорний вітрильник (Papilio protenor)
+** Learner notes
+*** note-s-2199530-001-001
+:PROPERTIES:
+:END:
+- UK :: Комаха. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2199530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クロアゲハは黒い羽の大きな蝶だ。
+- READING :: くろあげははくろいはねのおおきなちょうだ。
+- UK :: Чорний вітрильник — великий метелик із чорними крилами.
+- FOCUS :: クロアゲハ
+
+* Pronunciation
+** Accent accent-rd-2199530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2199530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くろあげは
+** Accent accent-rd-2199530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2199530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: クロアゲハ

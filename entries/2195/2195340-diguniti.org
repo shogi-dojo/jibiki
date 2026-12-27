@@ -1,0 +1,78 @@
+#+TITLE: ディグニティ
+#+JMDICT_ID: 2195340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ディグニティ
+#+ROMAJI: diguniti
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2195340-001
+:PROPERTIES:
+:TEXT: ディグニティ
+:NO_KANJI: false
+:END:
+** Reading rd-2195340-002
+:PROPERTIES:
+:TEXT: ディグニティー
+:NO_KANJI: false
+:END:
+
+* Sense s-2195340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e5f5a00a8fac1f1a10d5e21e86a4b00d907579c7321aececbc4227109ac0c781
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dignity
+** Ukrainian glosses
+*** uk-s-2195340-001-001
+:PROPERTIES:
+:END:
+- text :: гідність
+** Learner notes
+*** note-s-2195340-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2195340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はどんな時もディグニティを失わなかった。
+- READING :: かれはどんなときもでぃぐにてぃをうしなわなかった。
+- UK :: Він за будь-яких обставин не втрачав гідності.
+- FOCUS :: ディグニティ
+
+* Pronunciation
+** Accent accent-rd-2195340-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2195340-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ディグニティー

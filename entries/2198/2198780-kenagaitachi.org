@@ -1,0 +1,107 @@
+#+TITLE: 毛長鼬
+#+JMDICT_ID: 2198780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けながいたち
+#+ROMAJI: kenagaitachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2198780-001
+:PROPERTIES:
+:TEXT: 毛長鼬
+:END:
+** Reading rd-2198780-001
+:PROPERTIES:
+:TEXT: けながいたち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2198780-002
+:PROPERTIES:
+:TEXT: ケナガイタチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2198780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8632bd4df0a2403df7ae4d8e6e7b86d2e4bf9667c19db32d62e337dc61d78ec9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- polecat (Mustela putorius)
+- ferret
+- fitch
+** Ukrainian glosses
+*** uk-s-2198780-001-001
+:PROPERTIES:
+:END:
+- text :: тхір лісовий; фретка
+** Learner notes
+*** note-s-2198780-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2198780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ケナガイタチを飼いならしたものがフェレットだ。
+- READING :: けながいたちをかいならしたものがふぇれっとだ。
+- UK :: Фретка — це одомашнений лісовий тхір.
+- FOCUS :: ケナガイタチ
+
+* Pronunciation
+** Accent accent-rd-2198780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2198780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: けながいたち
+** Accent accent-rd-2198780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2198780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ケナガイタチ
