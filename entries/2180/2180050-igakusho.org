@@ -1,0 +1,124 @@
+#+TITLE: 医学書
+#+JMDICT_ID: 2180050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いがくしょ
+#+ROMAJI: igakusho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2180050-001
+:PROPERTIES:
+:TEXT: 医学書
+:END:
+** Reading rd-2180050-001
+:PROPERTIES:
+:TEXT: いがくしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2180050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c20ba9e1005fae7963ceb8f93ea500d865988ad7a4d9249685fcc838a2b5dd4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- medical book
+- medical text
+** Ukrainian glosses
+*** uk-s-2180050-001-001
+:PROPERTIES:
+:END:
+- text :: медична книжка; медичний підручник
+** Learner notes
+*** note-s-2180050-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2180050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 図書館で医学書を借りた。
+- READING :: としょかんでいがくしょをかりた。
+- UK :: Я позичив у бібліотеці медичну книжку.
+- FOCUS :: 医学書
+
+* Sense s-2180050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f7a844e0f05558bc6b5f9a5b00dc43cbc8c0d67b48f4a899722ddba71a292811
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2180050-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geneeskundeboek
+*** en-s-2180050-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medisch boek
+** Ukrainian glosses
+
+* Sense s-2180050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 025d06fb007045235f09c5f5086f47c0303d63a0cde56d3e55d27e5896e29d2b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2180050-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medizinisches Buch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2180050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2180050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いがくしょ

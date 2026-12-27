@@ -1,0 +1,143 @@
+#+TITLE: うんともすんとも
+#+JMDICT_ID: 2179690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うんともすんとも
+#+ROMAJI: untomosuntomo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2179690-001
+:PROPERTIES:
+:TEXT: うんともすんとも
+:NO_KANJI: false
+:END:
+** Reading rd-2179690-002
+:PROPERTIES:
+:TEXT: ウンともスンとも
+:NO_KANJI: false
+:END:
+
+* Sense s-2179690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8dbc565e2c4977fbde7f355f6aa51597ec2f5c5f76f8303558d5ef58fde1c91d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- adv
+*** Sense information
+- with neg. sentence
+** English glosses
+- without (uttering) a single word
+- without (giving) even the slightest response
+** Ukrainian glosses
+*** uk-s-2179690-001-001
+:PROPERTIES:
+:END:
+- text :: ні пари з вуст; ані слова у відповідь
+** Learner notes
+*** note-s-2179690-001-001
+:PROPERTIES:
+:END:
+- UK :: Вираз.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2179690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: メールを送ったのに、うんともすんとも言ってこない。
+- READING :: めーるをおくったのに、うんともすんともいってこない。
+- UK :: Я надіслав листа, а у відповідь — ані слова.
+- FOCUS :: うんともすんとも
+
+* Sense s-2179690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9f2bb727959ebf348c3c4152300690908e9b23af3d6d48626f86124016d8ddee
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2179690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gar nichts
+*** en-s-2179690-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: überhaupt nichts
+** Ukrainian glosses
+
+* Sense s-2179690-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 726d8add4d6606a92ca01c03fec6159a401fd43c37d837795089209981176de2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2179690-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ni una palabra
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2179690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2179690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: うんともすんとも
+** Accent accent-rd-2179690-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2179690-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ウンともスンとも

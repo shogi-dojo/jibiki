@@ -1,0 +1,143 @@
+#+TITLE: 一角サイ
+#+JMDICT_ID: 2183870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いっかくさい
+#+ROMAJI: ikkakusai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2183870-001
+:PROPERTIES:
+:TEXT: 一角サイ
+:END:
+** Written form wf-2183870-002
+:PROPERTIES:
+:TEXT: 一角犀
+:END:
+** Reading rd-2183870-001
+:PROPERTIES:
+:TEXT: いっかくさい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 一角犀
+** Reading rd-2183870-002
+:PROPERTIES:
+:TEXT: いっかくサイ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 一角サイ
+** Reading rd-2183870-003
+:PROPERTIES:
+:TEXT: イッカクサイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2183870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77f9fb260c7eb08d05c176658ad3018656b253091b03a1dd4aad03bbf31b039f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- インドサイ
+** English glosses
+- great one-horned rhinoceros (Rhinoceros unicornis)
+- Indian rhinoceros
+** Ukrainian glosses
+*** uk-s-2183870-001-001
+:PROPERTIES:
+:END:
+- text :: індійський (однорогий) носоріг
+** Learner notes
+*** note-s-2183870-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2183870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 一角サイの皮は鎧のように見える。
+- READING :: いっかくさいのかわはよろいのようにみえる。
+- UK :: Шкіра однорогого носорога схожа на обладунок.
+- FOCUS :: 一角サイ
+
+* Sense s-2183870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c188e85cd08dd0acc0893403e0b06395f6cddf3ffe5a92e3335c7be54b8e1fb8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183870-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rinoceronte de gran cuerno
+*** en-s-2183870-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rinoceronte indio (Rhinoceros unicornis)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2183870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2183870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いっかくさい
+** Accent accent-rd-2183870-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2183870-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イッカクサイ

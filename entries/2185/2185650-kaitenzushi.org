@@ -1,0 +1,141 @@
+#+TITLE: 回転寿司
+#+JMDICT_ID: 2185650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいてんずし
+#+ROMAJI: kaitenzushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2185650-001
+:PROPERTIES:
+:TEXT: 回転寿司
+:END:
+** Written form wf-2185650-002
+:PROPERTIES:
+:TEXT: 回転すし
+:END:
+** Written form wf-2185650-003
+:PROPERTIES:
+:TEXT: 回転ずし
+:END:
+** Written form wf-2185650-004
+:PROPERTIES:
+:TEXT: 回転鮨
+:END:
+** Reading rd-2185650-001
+:PROPERTIES:
+:TEXT: かいてんずし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 回転寿司
+- 回転ずし
+- 回転鮨
+** Reading rd-2185650-002
+:PROPERTIES:
+:TEXT: かいてんすし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 回転寿司
+- 回転すし
+- 回転鮨
+
+* Sense s-2185650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6deee744f03dc2a148518f1f5693744a38b4e504dcc23ab97f2df5ed0f0494cb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- conveyor belt sushi
+- sushi-go-round
+- sushi train
+- kaiten-zushi
+** Ukrainian glosses
+*** uk-s-2185650-001-001
+:PROPERTIES:
+:END:
+- text :: суші на конвеєрі (кайтен-дзуші)
+** Learner notes
+*** note-s-2185650-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2185650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 家族で回転寿司を食べに行った。
+- READING :: かぞくでかいてんずしをたべにいった。
+- UK :: Ми всією родиною пішли їсти суші на конвеєрі.
+- FOCUS :: 回転寿司
+
+* Sense s-2185650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 425e16b7208167db9cf27fbd584b1384706b4454de28fa75999f5dd97440194c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2185650-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sushi aan de lopende band
+** Ukrainian glosses
+
+* Sense s-2185650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e0e1b46b9647d519cf140da1be3c3fe2f95238fe155664aa1d88fb4685e85ecd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2185650-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sushi-Restaurant, in dem das Essen auf einem Förderband vorbeifährt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2185650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2185650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かいてんずし

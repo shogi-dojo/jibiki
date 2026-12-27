@@ -1,0 +1,101 @@
+#+TITLE: 発頭
+#+JMDICT_ID: 2180790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はつがしら
+#+ROMAJI: hatsugashira
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2180790-001
+:PROPERTIES:
+:TEXT: 発頭
+:END:
+** Written form wf-2180790-002
+:PROPERTIES:
+:TEXT: 癶
+:END:
+** Reading rd-2180790-001
+:PROPERTIES:
+:TEXT: はつがしら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2180790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8c5834890f05891b01bf6c5bbb016bb7236dfa2f172406877fef082a1bb885ff
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kanji "dotted tent" radical (radical 105)
+** Ukrainian glosses
+*** uk-s-2180790-001-001
+:PROPERTIES:
+:END:
+- text :: ключ «намет із крапками» (癶, ключ 105)
+** Learner notes
+*** note-s-2180790-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2180790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「発」や「登」の上の部分は発頭だ。
+- READING :: 「はつ」や「とう」のうえのぶぶんははつがしらだ。
+- UK :: Верхня частина ієрогліфів «відправлятися» й «підніматися» — ключ «намет».
+- FOCUS :: 発頭
+
+* Sense s-2180790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8d97e88cc8a2879c53229290e669c86d1e17902b0343be1a297364f3187a7cc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2180790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kanji-Radikal, dem oberen Teil von 発 entsprechend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2180790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2180790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はつがしら

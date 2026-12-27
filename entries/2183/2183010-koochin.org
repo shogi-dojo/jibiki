@@ -1,0 +1,99 @@
+#+TITLE: 交趾
+#+JMDICT_ID: 2183010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コーチン
+#+ROMAJI: koochin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2183010-001
+:PROPERTIES:
+:TEXT: 交趾
+:END:
+** Reading rd-2183010-001
+:PROPERTIES:
+:TEXT: コーチン
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2183010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1171831340b3ba2991edf6003f79ced6e192e8fd73475f4312169cd84940ba35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Cochin (breed of chicken)
+** Ukrainian glosses
+*** uk-s-2183010-001-001
+:PROPERTIES:
+:END:
+- text :: кохінхінка (порода курей)
+** Learner notes
+*** note-s-2183010-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2183010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コーチンは体が大きくて羽がふわふわした鶏だ。
+- READING :: こーちんはからだがおおきくてはねがふわふわしたにわとりだ。
+- UK :: Кохінхінка — велика курка з пухнастим пір'ям.
+- FOCUS :: コーチン
+
+* Sense s-2183010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 68589c0f4407e27450a7d9a0250f222b138629d7df3464fe2b9f54307062827e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kotschinchinahuhn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2183010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2183010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: コーチン

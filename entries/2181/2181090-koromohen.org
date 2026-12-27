@@ -1,0 +1,101 @@
+#+TITLE: 衣偏
+#+JMDICT_ID: 2181090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ころもへん
+#+ROMAJI: koromohen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2181090-001
+:PROPERTIES:
+:TEXT: 衣偏
+:END:
+** Written form wf-2181090-002
+:PROPERTIES:
+:TEXT: 衣へん
+:END:
+** Reading rd-2181090-001
+:PROPERTIES:
+:TEXT: ころもへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2181090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f4ad2d1210cbe8985fe00805fa3393b1d96ea282b0a59f5bf0cd181658023d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kanji "clothes" radical at left
+** Ukrainian glosses
+*** uk-s-2181090-001-001
+:PROPERTIES:
+:END:
+- text :: ключ «одяг» ліворуч (衤)
+** Learner notes
+*** note-s-2181090-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2181090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「補」や「複」は衣偏の漢字だ。
+- READING :: 「ほ」や「ふく」はころもへんのかんじだ。
+- UK :: «Доповнювати» й «подвійний» — ієрогліфи з ключем «одяг».
+- FOCUS :: 衣偏
+
+* Sense s-2181090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3098cae3852e0b375698ea03215b3fbc76319275eb61270662360d422446cc8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2181090-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kanji radical de "ropa" a la izquierda
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2181090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2181090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ころもへん

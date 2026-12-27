@@ -1,0 +1,201 @@
+#+TITLE: 早稲田
+#+JMDICT_ID: 2183280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わせだ
+#+ROMAJI: waseda
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2183280-001
+:PROPERTIES:
+:TEXT: 早稲田
+:END:
+** Reading rd-2183280-001
+:PROPERTIES:
+:TEXT: わせだ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2183280-002
+:PROPERTIES:
+:TEXT: わさだ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2183280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 11a1ea3a61710fce07855a1b80f5f06ff4e1f82fce239442a4df3beb30d1fd3d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- field of early-blooming (or ripening) rice
+** Ukrainian glosses
+*** uk-s-2183280-001-001
+:PROPERTIES:
+:END:
+- text :: поле раннього рису
+** Learner notes
+*** note-s-2183280-001-001
+:PROPERTIES:
+:END:
+- UK :: Сільське господарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2183280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 早稲田の稲は夏の終わりに実る。
+- READING :: わせだのいねはなつのおわりにみのる。
+- UK :: Ранній рис на полі достигає наприкінці літа.
+- FOCUS :: 早稲田
+
+* Sense s-2183280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2dbdaed7cfedf310d4e5f9f5a9cf372f8a1f3d3f76b2316d408d016a2da15372
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183280-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: veld waarop men vroegrijpende rijst verbouwt
+** Ukrainian glosses
+
+* Sense s-2183280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c4198e6dd73db9979fdf6bf7b7c805ce9fc70a90d42124f9548b76ba493eee53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183280-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Universiteit Waseda
+*** en-s-2183280-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {verk.} Waseda
+** Ukrainian glosses
+
+* Sense s-2183280-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b1ac9b5d04b2b79f971ba657e72a0f6ae637261dfe101f846e9174ff11687a72
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183280-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Waseda
+** Ukrainian glosses
+
+* Sense s-2183280-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 6c8dc4295fbbf6c041fde927b9111e4b046ed15065a860b2407294c87ba1193f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183280-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Waseda (Stadtteil in Tōkyō; Teil von Shinjuku)
+** Ukrainian glosses
+
+* Sense s-2183280-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 3164011ef50bb4751d7b1a4dbc2f8cfa627058f07d0d628518a2fbacea85ca0a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2183280-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Waseda Universität (Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2183280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2183280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: わせだ
+** Accent accent-rd-2183280-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2183280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: わせだ

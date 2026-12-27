@@ -1,0 +1,103 @@
+#+TITLE: 北狐
+#+JMDICT_ID: 2183630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きたきつね
+#+ROMAJI: kitakitsune
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2183630-001
+:PROPERTIES:
+:TEXT: 北狐
+:END:
+** Reading rd-2183630-001
+:PROPERTIES:
+:TEXT: きたきつね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2183630-002
+:PROPERTIES:
+:TEXT: キタキツネ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2183630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41b50127bb0e6da68d640518d8638326d425ef14fef588ad3adb828075506638
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Ezo red fox (Vulpes vulpes schrencki)
+** Ukrainian glosses
+*** uk-s-2183630-001-001
+:PROPERTIES:
+:END:
+- text :: хоккайдська руда лисиця
+** Learner notes
+*** note-s-2183630-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2183630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北海道の道で北狐を見かけた。
+- READING :: ほっかいどうのみちできたきつねをみかけた。
+- UK :: На дорозі на Хоккайдо я помітив руду лисицю.
+- FOCUS :: 北狐
+
+* Pronunciation
+** Accent accent-rd-2183630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2183630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きたきつね
+** Accent accent-rd-2183630-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2183630-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キタキツネ

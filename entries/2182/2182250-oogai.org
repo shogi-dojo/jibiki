@@ -1,0 +1,101 @@
+#+TITLE: 大貝
+#+JMDICT_ID: 2182250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおがい
+#+ROMAJI: oogai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2182250-001
+:PROPERTIES:
+:TEXT: 大貝
+:END:
+** Written form wf-2182250-002
+:PROPERTIES:
+:TEXT: 頁
+:END:
+** Reading rd-2182250-001
+:PROPERTIES:
+:TEXT: おおがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2182250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4005f2f2fd4c8f4ef98cab9337e30a32ba5b1ee3f2fd4dc767120f01b4a710ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kanji "big shell" radical
+** Ukrainian glosses
+*** uk-s-2182250-001-001
+:PROPERTIES:
+:END:
+- text :: ключ «велика мушля» праворуч (頁, також ключ «голова»)
+** Learner notes
+*** note-s-2182250-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2182250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「頭」や「顔」の右側は大貝だ。
+- READING :: 「あたま」や「かお」のみぎがわはおおがいだ。
+- UK :: Права частина ієрогліфів «голова» й «обличчя» — ключ «голова».
+- FOCUS :: 大貝
+
+* Sense s-2182250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 828c6c2949c9f97487cb944aac5eb0ac6fa4beb4ba40a9fdae29552c7f0c3490
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2182250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (rechts stehendes)Pēji-Radikal (der untere Teil wird vom Zeichen für Muschel gebildet)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2182250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2182250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おおがい

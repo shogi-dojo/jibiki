@@ -1,0 +1,99 @@
+#+TITLE: フランベ
+#+JMDICT_ID: 2181150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フランベ
+#+ROMAJI: furanbe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2181150-001
+:PROPERTIES:
+:TEXT: フランベ
+:NO_KANJI: false
+:END:
+
+* Sense s-2181150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: febb6bab72d9dbacddad0bc5bb8378314967b766cd8cecc87ca14b7bc7af9ed6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2181150-001-001
+:PROPERTIES:
+:LANG: fre
+:TYPE: full
+:WASEI: false
+:END:
+- text :: flambé
+** English glosses
+- flambe
+** Ukrainian glosses
+*** uk-s-2181150-001-001
+:PROPERTIES:
+:END:
+- text :: фламбе
+** Learner notes
+*** note-s-2181150-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2181150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シェフがデザートをフランベした。
+- READING :: しぇふがでざーとをふらんべした。
+- UK :: Шеф-кухар зробив фламбе з десерту.
+- FOCUS :: フランベ
+
+* Sense s-2181150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ad4c852cada681c2b481ed21ee69d2cd3e3815011ece9736c30f33cec208142b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2181150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flambé
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2181150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2181150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: フランベ

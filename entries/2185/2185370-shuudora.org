@@ -1,0 +1,166 @@
+#+TITLE: 首陀羅
+#+JMDICT_ID: 2185370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シュードラ
+#+ROMAJI: shuudora
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2185370-001
+:PROPERTIES:
+:TEXT: 首陀羅
+:END:
+*** Information
+- ateji
+** Reading rd-2185370-001
+:PROPERTIES:
+:TEXT: シュードラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2185370-002
+:PROPERTIES:
+:TEXT: シュダラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2185370-003
+:PROPERTIES:
+:TEXT: スダラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2185370-004
+:PROPERTIES:
+:TEXT: スードラ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2185370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f34ce7cbb3086f8e421c530f2881067244258087eb96de65868f506c7b70d730
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+- uk
+*** Language sources
+**** Language source ls-s-2185370-001-001
+:PROPERTIES:
+:LANG: san
+:TYPE: full
+:WASEI: false
+:END:
+- text :: śūdra
+** English glosses
+- Shudra (member of India's worker caste)
+- Shoodra
+** Ukrainian glosses
+*** uk-s-2185370-001-001
+:PROPERTIES:
+:END:
+- text :: шудра (нижча варна в Індії)
+** Learner notes
+*** note-s-2185370-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2185370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シュードラは四つのヴァルナの一番下に置かれた。
+- READING :: しゅーどらはよっつのゔぁるなのいちばんしたにおかれた。
+- UK :: Шудри посідали найнижче місце серед чотирьох варн.
+- FOCUS :: シュードラ
+
+* Sense s-2185370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 868a356dec3e0cd27d419fabb3cca541edafbe9d0412707dc9098ab35a0fdd86
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2185370-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((санскр.) sūdra) самая низшая каста [в Индии]
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2185370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2185370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シュードラ
+** Accent accent-rd-2185370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2185370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シュダラ
+** Accent accent-rd-2185370-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2185370-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: スードラ

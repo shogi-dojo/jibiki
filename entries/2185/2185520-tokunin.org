@@ -1,0 +1,132 @@
+#+TITLE: 特任
+#+JMDICT_ID: 2185520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とくにん
+#+ROMAJI: tokunin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2185520-001
+:PROPERTIES:
+:TEXT: 特任
+:END:
+** Reading rd-2185520-001
+:PROPERTIES:
+:TEXT: とくにん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2185520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c4c66c465ea5f66dad7b5a1b8fea9eeaa123c150b673bf2b67f34907d485d89f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-f
+** English glosses
+- specially appointed
+- appointed temporarily for a specific task
+** Ukrainian glosses
+*** uk-s-2185520-001-001
+:PROPERTIES:
+:END:
+- text :: спеціально призначений (тимчасово для певного завдання)
+** Learner notes
+*** note-s-2185520-001-001
+:PROPERTIES:
+:END:
+- UK :: Посади.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2185520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は特任教授として大学に招かれた。
+- READING :: かれはとくにんきょうじゅとしてだいがくにまねかれた。
+- UK :: Його запросили до університету як спеціально призначеного професора.
+- FOCUS :: 特任
+
+* Sense s-2185520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ffdc0fd37b82b85ee2cdc6a206b5875cfa9828d2bd87ead74bf57cc54f20adf4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2185520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Außerordentlichkeit
+*** en-s-2185520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sonder…
+** Ukrainian glosses
+
+* Sense s-2185520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 485b406aa9e4610f7e97854e327ce904c1ea0fdcd5fa0bdf43588e10a69cc288
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2185520-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: besondere Aufgabe
+*** en-s-2185520-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sonderauftrag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2185520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2185520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とくにん

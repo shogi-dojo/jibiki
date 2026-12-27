@@ -1,0 +1,123 @@
+#+TITLE: 刀子
+#+JMDICT_ID: 2182010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうす
+#+ROMAJI: tousu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2182010-001
+:PROPERTIES:
+:TEXT: 刀子
+:END:
+** Reading rd-2182010-001
+:PROPERTIES:
+:TEXT: とうす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2182010-002
+:PROPERTIES:
+:TEXT: とうし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2182010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bfb9a5b3951c30e1b30e8b8bdee69f7d58fee46b3274978827de76e002a508cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 小刀・1
+** English glosses
+- small knife that is largely ornamental or used to cut open letters and the like
+** Ukrainian glosses
+*** uk-s-2182010-001-001
+:PROPERTIES:
+:END:
+- text :: маленький декоративний ніж; ніж для розрізання листів
+** Learner notes
+*** note-s-2182010-001-001
+:PROPERTIES:
+:END:
+- UK :: Побут, історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2182010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 机の引き出しに銀の刀子がしまってある。
+- READING :: つくえのひきだしにぎんのとうすがしまってある。
+- UK :: У шухляді столу лежить срібний ножик.
+- FOCUS :: 刀子
+
+* Sense s-2182010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03bcfd8b4bc084ad45678c01801163df0b868b3170a6328b81379ecdfa36dda0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2182010-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pequeño cuchillo usado como ornamento o para abrir cartas
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2182010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2182010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とうす
+** Accent accent-rd-2182010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2182010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とうし

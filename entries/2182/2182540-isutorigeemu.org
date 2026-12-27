@@ -1,0 +1,191 @@
+#+TITLE: 椅子取りゲーム
+#+JMDICT_ID: 2182540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いすとりゲーム
+#+ROMAJI: isutorigeemu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2182540-001
+:PROPERTIES:
+:TEXT: 椅子取りゲーム
+:END:
+** Written form wf-2182540-002
+:PROPERTIES:
+:TEXT: イス取りゲーム
+:END:
+** Written form wf-2182540-003
+:PROPERTIES:
+:TEXT: 椅子とりゲーム
+:END:
+*** Information
+- sK
+** Written form wf-2182540-004
+:PROPERTIES:
+:TEXT: いす取りゲーム
+:END:
+*** Information
+- sK
+** Reading rd-2182540-001
+:PROPERTIES:
+:TEXT: いすとりゲーム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2182540-002
+:PROPERTIES:
+:TEXT: イスとりゲーム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-2182540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0e2acfeda63ee6b82b31620301b0b920390e08e481fa96dc8cc58ad86285435e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- musical chairs
+** Ukrainian glosses
+*** uk-s-2182540-001-001
+:PROPERTIES:
+:END:
+- text :: гра «музичні стільці»
+** Learner notes
+*** note-s-2182540-001-001
+:PROPERTIES:
+:END:
+- UK :: Ігри.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2182540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パーティーで椅子取りゲームをした。
+- READING :: ぱーてぃーでいすとりげーむをした。
+- UK :: На вечірці ми грали в «музичні стільці».
+- FOCUS :: 椅子取りゲーム
+
+* Sense s-2182540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8a919cbaaec6ba2f1d1a57b53cf030155c2af7e8a5a42ae0cdae41968f3b34ad
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2182540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stuhltanz
+*** en-s-2182540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reise nach Jerusalem
+*** en-s-2182540-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reise nach Rom (Gesellschaftsspiel)
+** Ukrainian glosses
+
+* Sense s-2182540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f35e135382909da98bac9f8d7739f7210735286055719128ea20adb71d4b1875
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2182540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Postenkampf
+** Ukrainian glosses
+
+* Sense s-2182540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 283f1cdf84d2a19606badeb04eb417dc75e6d9cd7900f3274e8b59405def5602
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2182540-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sillas musicales
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2182540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2182540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いすとりゲーム
+** Accent accent-rd-2182540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2182540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イスとりゲーム

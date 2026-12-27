@@ -1,0 +1,99 @@
+#+TITLE: 整合説
+#+JMDICT_ID: 2186080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいごうせつ
+#+ROMAJI: seigousetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2186080-001
+:PROPERTIES:
+:TEXT: 整合説
+:END:
+** Reading rd-2186080-001
+:PROPERTIES:
+:TEXT: せいごうせつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2186080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1cf3a79f80ea3b28f38ba746a54aac2e56de3ce6284e7f129a61cd18a9f68281
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 対応説
+** English glosses
+- coherence theory (theory that a proposition is true if it corresponds with a specified set of other propositions)
+** Ukrainian glosses
+*** uk-s-2186080-001-001
+:PROPERTIES:
+:END:
+- text :: когерентна теорія істини
+** Learner notes
+*** note-s-2186080-001-001
+:PROPERTIES:
+:END:
+- UK :: Філософія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2186080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 整合説では、真理は他の命題との整合性で決まる。
+- READING :: せいごうせつでは、しんりはたのめいだいとのせいごうせいできまる。
+- UK :: За когерентною теорією, істинність визначається узгодженістю з іншими твердженнями.
+- FOCUS :: 整合説
+
+* Sense s-2186080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ff1b46599c1ae9c9c17527f50de2c945d14032210ea0057e16c6772007215996
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2186080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kohärenztheorie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2186080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2186080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せいごうせつ
