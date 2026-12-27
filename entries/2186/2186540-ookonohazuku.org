@@ -1,0 +1,105 @@
+#+TITLE: 大木葉木菟
+#+JMDICT_ID: 2186540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オオコノハズク
+#+ROMAJI: ookonohazuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2186540-001
+:PROPERTIES:
+:TEXT: 大木葉木菟
+:END:
+** Reading rd-2186540-001
+:PROPERTIES:
+:TEXT: オオコノハズク
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2186540-002
+:PROPERTIES:
+:TEXT: おおこのはずく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2186540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f132fec159477ce8347144c4c466b5c987c394049a4bec01840f1abcd511747
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Japanese scops-owl (Otus semitorques)
+** Ukrainian glosses
+*** uk-s-2186540-001-001
+:PROPERTIES:
+:END:
+- text :: сплюшка японська
+** Learner notes
+*** note-s-2186540-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2186540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の森でオオコノハズクの声が聞こえた。
+- READING :: よるのもりでおおこのはずくのこえがきこえた。
+- UK :: Уночі в лісі було чути голос японської сплюшки.
+- FOCUS :: オオコノハズク
+
+* Pronunciation
+** Accent accent-rd-2186540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2186540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オオコノハズク
+** Accent accent-rd-2186540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2186540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おおこのはずく

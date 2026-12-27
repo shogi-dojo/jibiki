@@ -1,0 +1,110 @@
+#+TITLE: 夏茱萸
+#+JMDICT_ID: 2192790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: なつぐみ
+#+ROMAJI: natsugumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2192790-001
+:PROPERTIES:
+:TEXT: 夏茱萸
+:END:
+** Written form wf-2192790-002
+:PROPERTIES:
+:TEXT: 夏胡頽子
+:END:
+** Reading rd-2192790-001
+:PROPERTIES:
+:TEXT: なつぐみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2192790-002
+:PROPERTIES:
+:TEXT: ナツグミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2192790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 15feefb1b4a88c5500cb4f9d662f737afcd2adaa355a2f706a093dc36449bbf4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- goumi (species of oleaster, Elaeagnus multiflora)
+- cherry silverberry
+** Ukrainian glosses
+*** uk-s-2192790-001-001
+:PROPERTIES:
+:END:
+- text :: лох багатоквітковий (ґумі)
+** Learner notes
+*** note-s-2192790-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2192790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭のナツグミが赤い実をつけた。
+- READING :: にわのなつぐみがあかいみをつけた。
+- UK :: Лох у саду вкрився червоними ягодами.
+- FOCUS :: ナツグミ
+
+* Pronunciation
+** Accent accent-rd-2192790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2192790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: なつぐみ
+** Accent accent-rd-2192790-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2192790-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ナツグミ

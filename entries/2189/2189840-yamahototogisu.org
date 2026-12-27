@@ -1,0 +1,115 @@
+#+TITLE: 山杜鵑
+#+JMDICT_ID: 2189840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やまほととぎす
+#+ROMAJI: yamahototogisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2189840-001
+:PROPERTIES:
+:TEXT: 山杜鵑
+:END:
+** Written form wf-2189840-002
+:PROPERTIES:
+:TEXT: 山杜鵑草
+:END:
+** Reading rd-2189840-001
+:PROPERTIES:
+:TEXT: やまほととぎす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2189840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 48b04c8aabf51f9374ac48999409ee9a8fad217f4105cf27e725e50814c30826
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- 山杜鵑
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 時鳥
+** English glosses
+- lesser cuckoo (Cuculus poliocephalus; esp. one living in the mountains)
+** Ukrainian glosses
+*** uk-s-2189840-001-001
+:PROPERTIES:
+:END:
+- text :: мала зозуля (гірська)
+** Learner notes
+*** note-s-2189840-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2189840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山奥でヤマホトトギスの声が響いた。
+- READING :: やまおくでやまほととぎすのこえがひびいた。
+- UK :: У глибині гір лунав голос малої зозулі.
+- FOCUS :: ヤマホトトギス
+
+* Sense s-2189840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 81042e8ec918bfbbac90ebeb6e46c1958622d2bf527a6aeda5d73f18b11f61e0
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Tricyrtis macropoda (species of toad lily)
+** Ukrainian glosses
+*** uk-s-2189840-002-001
+:PROPERTIES:
+:END:
+- text :: трициртис (рослина)
+** Learner notes
+*** note-s-2189840-002-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2189840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2189840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やまほととぎす

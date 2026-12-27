@@ -1,0 +1,125 @@
+#+TITLE: アノア
+#+JMDICT_ID: 2187400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アノア
+#+ROMAJI: anoa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2187400-001
+:PROPERTIES:
+:TEXT: アノア
+:NO_KANJI: false
+:END:
+
+* Sense s-2187400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a78d8a4c4b62b2db7e5b69f610b3d00f972857eecb510ca4a253acd439f35e60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- anoa (either of two small African water buffalo of genus Bubalus)
+** Ukrainian glosses
+*** uk-s-2187400-001-001
+:PROPERTIES:
+:END:
+- text :: аноа (карликовий буйвіл)
+** Learner notes
+*** note-s-2187400-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварина. Насправді живе в Індонезії (Сулавесі), а не в Африці.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2187400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アノアは世界で一番小さい野生の牛だ。
+- READING :: あのあはせかいでいちばんちいさいやせいのうしだ。
+- UK :: Аноа — найменший дикий бик у світі.
+- FOCUS :: アノア
+
+* Sense s-2187400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9075cc74fb7f734f8c45a6374223b6d1f219e269423687b57d1a53d314e34819
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2187400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anoa
+*** en-s-2187400-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gämsbüffel (Wildrind auf Celebes)
+*** en-s-2187400-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bubalus depressicornis
+** Ukrainian glosses
+
+* Sense s-2187400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 649f79b419a01372cfca269cae382db3041f8aa9b2a748e5a01a9b119338a601
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2187400-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: anoa (una especie de búfalo que vive en la isla de Célebes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2187400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2187400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アノア

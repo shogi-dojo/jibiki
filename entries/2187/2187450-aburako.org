@@ -1,0 +1,132 @@
+#+TITLE: 油子
+#+JMDICT_ID: 2187450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あぶらこ
+#+ROMAJI: aburako
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2187450-001
+:PROPERTIES:
+:TEXT: 油子
+:END:
+** Reading rd-2187450-001
+:PROPERTIES:
+:TEXT: あぶらこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2187450-002
+:PROPERTIES:
+:TEXT: アブラコ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2187450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 81fe9a2f96b5462218c58fe52aa8099a476bd04d95f19740f3a6da8e5555ea52
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 鮎魚女
+** English glosses
+- (as used in Northern Japan) greenling
+** Ukrainian glosses
+*** uk-s-2187450-001-001
+:PROPERTIES:
+:END:
+- text :: терпуг (на півночі Японії)
+** Learner notes
+*** note-s-2187450-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2187450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北海道ではアイナメをアブラコと呼ぶ。
+- READING :: ほっかいどうではあいなめをあぶらことよぶ。
+- UK :: На Хоккайдо терпуга називають абурако.
+- FOCUS :: アブラコ
+
+* Sense s-2187450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e0363f6d604e24af1a4469c31063fea8c7ee4c10859312af779ddf290d04351b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 目高
+** English glosses
+- (as used in Kochi and surrounds) medaka ricefish
+** Ukrainian glosses
+*** uk-s-2187450-002-001
+:PROPERTIES:
+:END:
+- text :: медака (рибка, у Кочі)
+** Learner notes
+*** note-s-2187450-002-001
+:PROPERTIES:
+:END:
+- UK :: Діалект.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2187450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2187450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あぶらこ
+** Accent accent-rd-2187450-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2187450-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アブラコ

@@ -1,0 +1,157 @@
+#+TITLE: 盗賊鴎
+#+JMDICT_ID: 2190280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: トウゾクカモメ
+#+ROMAJI: touzokukamome
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2190280-001
+:PROPERTIES:
+:TEXT: 盗賊鴎
+:END:
+** Reading rd-2190280-001
+:PROPERTIES:
+:TEXT: トウゾクカモメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2190280-002
+:PROPERTIES:
+:TEXT: とうぞくかもめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2190280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68e72da8746dfdb429f69a5042aabcd8df7753b988baf07d2eeb627401285cb7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- skua (any bird of family Stercorariidae, incl. the jaegers)
+** Ukrainian glosses
+*** uk-s-2190280-001-001
+:PROPERTIES:
+:END:
+- text :: поморник
+** Learner notes
+*** note-s-2190280-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2190280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トウゾクカモメはほかの鳥の餌を奪う。
+- READING :: とうぞくかもめはほかのとりのえさをうばう。
+- UK :: Поморник відбирає здобич в інших птахів.
+- FOCUS :: トウゾクカモメ
+
+* Sense s-2190280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 129ddadc568ff16decea2486bfd1761d640f25adf689fcc5e4094a8b151497dc
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- pomarine jaeger (Stercorarius pomarinus)
+- pomarine skua
+** Ukrainian glosses
+*** uk-s-2190280-002-001
+:PROPERTIES:
+:END:
+- text :: поморник середній
+** Learner notes
+*** note-s-2190280-002-001
+:PROPERTIES:
+:END:
+- UK :: Птах. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2190280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f24ce0c32c01108c6bbb0c36a7fa13a4b897e7d83f643d1a0e101b9aabeec814
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2190280-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mittlere Raubmöwe
+*** en-s-2190280-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stercorarius pomarinus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2190280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2190280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: トウゾクカモメ
+** Accent accent-rd-2190280-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2190280-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とうぞくかもめ

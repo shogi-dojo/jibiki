@@ -1,0 +1,158 @@
+#+TITLE: 追河
+#+JMDICT_ID: 2192120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: オイカワ
+#+ROMAJI: oikawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2192120-001
+:PROPERTIES:
+:TEXT: 追河
+:END:
+*** Information
+- rK
+** Written form wf-2192120-002
+:PROPERTIES:
+:TEXT: 追川
+:END:
+*** Information
+- rK
+** Reading rd-2192120-001
+:PROPERTIES:
+:TEXT: オイカワ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2192120-002
+:PROPERTIES:
+:TEXT: おいかわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2192120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b9bc07dea31ffd2fc9d813c5d2818f50c679aa347461303c543cbd006c59da9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- pale chub (Zacco platypus)
+- freshwater minnow
+** Ukrainian glosses
+*** uk-s-2192120-001-001
+:PROPERTIES:
+:END:
+- text :: оікава (прісноводна риба)
+** Learner notes
+*** note-s-2192120-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2192120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 川でオイカワがきらきら光っていた。
+- READING :: かわでおいかわがきらきらひかっていた。
+- UK :: У річці виблискували рибки оікава.
+- FOCUS :: オイカワ
+
+* Sense s-2192120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ab5d5e0960e1a8af001818769859a9c3de7f7110dbf9e9631d0d5d928356a5ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2192120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blasser Döbel
+*** en-s-2192120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zacco platypus
+** Ukrainian glosses
+
+* Sense s-2192120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bd16e589be8100461d79898119e91ae42e71ccba19a3a557aa28ef71da40b477
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2192120-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: оикава (рыба из сем. карповых) Zacco platypus (Temm. et Schl. (русск. названия нет)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2192120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2192120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: オイカワ
+** Accent accent-rd-2192120-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2192120-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おいかわ

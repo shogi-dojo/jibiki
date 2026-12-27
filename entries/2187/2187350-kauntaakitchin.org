@@ -1,0 +1,122 @@
+#+TITLE: カウンターキッチン
+#+JMDICT_ID: 2187350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カウンターキッチン
+#+ROMAJI: kauntaakitchin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2187350-001
+:PROPERTIES:
+:TEXT: カウンターキッチン
+:NO_KANJI: false
+:END:
+** Reading rd-2187350-002
+:PROPERTIES:
+:TEXT: カウンター・キッチン
+:NO_KANJI: false
+:END:
+
+* Sense s-2187350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a8894b4e4e58a7b9451887fc3f9d3d9c5bac15424d359f31a62b5c4befb1e75c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2187350-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: counter kitchen
+** English glosses
+- kitchen with a small counter for eating, usu. allowing a view into the living and dining rooms
+** Ukrainian glosses
+*** uk-s-2187350-001-001
+:PROPERTIES:
+:END:
+- text :: кухня зі стійкою (відкрита на вітальню)
+** Learner notes
+*** note-s-2187350-001-001
+:PROPERTIES:
+:END:
+- UK :: Житло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2187350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カウンターキッチンなら料理しながら子どもを見られる。
+- READING :: かうんたーきっちんならりょうりしながらこどもをみられる。
+- UK :: З кухнею зі стійкою можна готувати й наглядати за дітьми.
+- FOCUS :: カウンターキッチン
+
+* Sense s-2187350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d97337f1a2a749a4e702bde809e547d3f5e3c3c1846fab33d00dfb100aa3082e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2187350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Theken-Küche
+** Ukrainian glosses
+
+* Sense s-2187350-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 74d0b53780d104aa17967c56f29dcc197438d9de74755827ece3eb4a537ad207
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2187350-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mostrador de cocina americana (encimera que separa la cocina del comedor)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2187350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2187350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カウンターキッチン

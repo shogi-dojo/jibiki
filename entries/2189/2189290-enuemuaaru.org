@@ -1,0 +1,91 @@
+#+TITLE: ＮＭＲ
+#+JMDICT_ID: 2189290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エヌエムアール
+#+ROMAJI: enuemuaaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2189290-001
+:PROPERTIES:
+:TEXT: ＮＭＲ
+:END:
+** Reading rd-2189290-001
+:PROPERTIES:
+:TEXT: エヌ・エム・アール
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2189290-002
+:PROPERTIES:
+:TEXT: エヌエムアール
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-2189290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41a1061daa294de93b0bace201e23eccd2cd7926be473eed7b69858457c504e0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 核磁気共鳴
+** English glosses
+- nuclear magnetic resonance
+- NMR
+** Ukrainian glosses
+*** uk-s-2189290-001-001
+:PROPERTIES:
+:END:
+- text :: ЯМР (ядерний магнітний резонанс)
+** Learner notes
+*** note-s-2189290-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика, хімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2189290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ＮＭＲで分子の構造を調べた。
+- READING :: えぬえむあーるでぶんしのこうぞうをしらべた。
+- UK :: Будову молекули дослідили методом ЯМР.
+- FOCUS :: ＮＭＲ
+
+* Pronunciation
+** Accent accent-rd-2189290-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2189290-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: エヌエムアール

@@ -1,0 +1,96 @@
+#+TITLE: ペプチドホルモン
+#+JMDICT_ID: 2191400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペプチドホルモン
+#+ROMAJI: pepuchidohorumon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2191400-001
+:PROPERTIES:
+:TEXT: ペプチドホルモン
+:NO_KANJI: false
+:END:
+** Reading rd-2191400-002
+:PROPERTIES:
+:TEXT: ペプチド・ホルモン
+:NO_KANJI: false
+:END:
+
+* Sense s-2191400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ee50a8680a378ae8570348037ae4d42dc8426c39366fa7542cb302dcc75d04d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- peptide hormone
+** Ukrainian glosses
+*** uk-s-2191400-001-001
+:PROPERTIES:
+:END:
+- text :: пептидний гормон
+** Learner notes
+*** note-s-2191400-001-001
+:PROPERTIES:
+:END:
+- UK :: Біохімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2191400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: インスリンはペプチドホルモンだ。
+- READING :: いんすりんはぺぷちどほるもんだ。
+- UK :: Інсулін — пептидний гормон.
+- FOCUS :: ペプチドホルモン
+
+* Sense s-2191400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4f10cb1529c4c285477e56ffca038479ab7d90f1119e3eaedaea1bf5d1defe7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2191400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Peptidhormon
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2191400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2191400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ペプチドホルモン

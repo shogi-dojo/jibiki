@@ -1,0 +1,178 @@
+#+TITLE: 油女
+#+JMDICT_ID: 2187430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あぶらめ
+#+ROMAJI: aburame
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2187430-001
+:PROPERTIES:
+:TEXT: 油女
+:END:
+** Written form wf-2187430-002
+:PROPERTIES:
+:TEXT: 油魚
+:END:
+** Written form wf-2187430-003
+:PROPERTIES:
+:TEXT: 油目
+:END:
+*** Information
+- iK
+** Reading rd-2187430-001
+:PROPERTIES:
+:TEXT: あぶらめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2187430-002
+:PROPERTIES:
+:TEXT: アブラメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2187430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a7d1a09079e03cf35f053a3a7ac714886b34ec33943a2f04b2b5147410dfff4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 鮎魚女
+** English glosses
+- fat greenling (Hexagrammos otakii)
+** Ukrainian glosses
+*** uk-s-2187430-001-001
+:PROPERTIES:
+:END:
+- text :: терпуг (риба)
+** Learner notes
+*** note-s-2187430-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2187430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 岩場でアブラメを釣った。
+- READING :: いわばであぶらめをつった。
+- UK :: Я спіймав терпуга біля скель.
+- FOCUS :: アブラメ
+
+* Sense s-2187430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d4f54635ad3d051467e5e593e46ad4ef936f93f9310793e7dd817de8e2a137ce
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- rare
+*** Cross-references
+- 山椒魚
+** English glosses
+- salamander
+** Ukrainian glosses
+*** uk-s-2187430-002-001
+:PROPERTIES:
+:END:
+- text :: саламандра
+** Learner notes
+*** note-s-2187430-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідковживане.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2187430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2187430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あぶらめ
+** Accent accent-rd-2187430-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2187430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あぶらめ
+** Accent accent-rd-2187430-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2187430-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アブラメ
+** Accent accent-rd-2187430-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2187430-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アブラメ

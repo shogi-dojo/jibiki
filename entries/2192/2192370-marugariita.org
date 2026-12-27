@@ -1,0 +1,91 @@
+#+TITLE: マルガリータ
+#+JMDICT_ID: 2192370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マルガリータ
+#+ROMAJI: marugariita
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2192370-001
+:PROPERTIES:
+:TEXT: マルガリータ
+:NO_KANJI: false
+:END:
+
+* Sense s-2192370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 144362631a4110067edbe4446fb53e656a3cb9bcc76333a4c2cfa3c681ed55fb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- margarita (cocktail)
+** Ukrainian glosses
+*** uk-s-2192370-001-001
+:PROPERTIES:
+:END:
+- text :: маргарита (коктейль)
+** Learner notes
+*** note-s-2192370-001-001
+:PROPERTIES:
+:END:
+- UK :: Напої.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2192370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: バーでマルガリータを注文した。
+- READING :: ばーでまるがりーたをちゅうもんした。
+- UK :: У барі я замовив маргариту.
+- FOCUS :: マルガリータ
+
+* Sense s-2192370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 419900629bf186db5cfa907d45726f0c8de2d459b1db79dd401ca3b4cdca45a5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2192370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Margarita (Cocktail aus Tekila mit Zitrone oder Limone und Orangenlikör)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2192370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2192370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: マルガリータ

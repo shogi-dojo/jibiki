@@ -1,0 +1,157 @@
+#+TITLE: 若
+#+JMDICT_ID: 2193250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わか
+#+ROMAJI: waka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2193250-001
+:PROPERTIES:
+:TEXT: 若
+:END:
+** Written form wf-2193250-002
+:PROPERTIES:
+:TEXT: 稚
+:END:
+** Reading rd-2193250-001
+:PROPERTIES:
+:TEXT: わか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2193250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 754119c65ccdaa38eb483d020dbd4bb893ee64ba41b2ce2993247beae7c57245
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- youth
+** Ukrainian glosses
+*** uk-s-2193250-001-001
+:PROPERTIES:
+:END:
+- text :: молодість
+** Learner notes
+*** note-s-2193250-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2193250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 784ba50a33ef5f680d68f17f84cf6dc1dcc97f17a74f8cdce259e57d403e721c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- child (esp. of the young son of someone of high social standing)
+** Ukrainian glosses
+*** uk-s-2193250-002-001
+:PROPERTIES:
+:END:
+- text :: молодий пан (син знатної людини)
+** Learner notes
+*** note-s-2193250-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2193250-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 家臣たちは若の帰りを待っていた。
+- READING :: かしんたちはわかのかえりをまっていた。
+- UK :: Слуги чекали на повернення молодого пана.
+- FOCUS :: 若
+
+* Sense s-2193250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 74278f60ab478b6da5f24efeebb7fa56e40b92bc4265ade9a7d96c888906edaf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n-pref
+- n-suf
+** English glosses
+- young
+- new
+** Ukrainian glosses
+*** uk-s-2193250-003-001
+:PROPERTIES:
+:END:
+- text :: молодий; новий (у складі слів)
+** Learner notes
+*** note-s-2193250-003-001
+:PROPERTIES:
+:END:
+- UK :: Префікс, суфікс.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2193250-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 13f715cbcb819861201554ac8eefb47ae9581f8b8124a623523e22923bb04ab6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2193250-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: junger Herr
+*** en-s-2193250-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: junger Meister (Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2193250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2193250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: わか

@@ -1,0 +1,116 @@
+#+TITLE: マンデー
+#+JMDICT_ID: 2187890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: マンデー
+#+ROMAJI: mandee
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2187890-001
+:PROPERTIES:
+:TEXT: マンデー
+:NO_KANJI: false
+:END:
+** Reading rd-2187890-002
+:PROPERTIES:
+:TEXT: マンデイ
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2187890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 04806d82bccc89d35efab22c46bdb2000df4f94912ec33ab66c655adc33d45c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Monday
+** Ukrainian glosses
+*** uk-s-2187890-001-001
+:PROPERTIES:
+:END:
+- text :: понеділок
+** Learner notes
+*** note-s-2187890-001-001
+:PROPERTIES:
+:END:
+- UK :: Запозичення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2187890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 英語で月曜日はマンデーと言う。
+- READING :: えいごでげつようびはまんでーという。
+- UK :: Англійською понеділок — «мандей».
+- FOCUS :: マンデー
+
+* Sense s-2187890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 352314fe3780236c80c337bbba25f2c9c23d9301b77c84c93878a1d20f33a07c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2187890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Montag (v.A. in Kombinationen wie Black Monday od. blue Monday)
+** Ukrainian glosses
+
+* Sense s-2187890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5de355ea3b72867f243dfcc7038e3d332abea4ec9c5cc9c91db06454ff2d199d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2187890-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lunes (eng: monday)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2187890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2187890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: マンデー

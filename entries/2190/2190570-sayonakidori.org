@@ -1,0 +1,163 @@
+#+TITLE: 小夜鳴き鳥
+#+JMDICT_ID: 2190570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さよなきどり
+#+ROMAJI: sayonakidori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2190570-001
+:PROPERTIES:
+:TEXT: 小夜鳴き鳥
+:END:
+** Written form wf-2190570-002
+:PROPERTIES:
+:TEXT: 小夜啼鳥
+:END:
+** Reading rd-2190570-001
+:PROPERTIES:
+:TEXT: さよなきどり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2190570-002
+:PROPERTIES:
+:TEXT: サヨナキドリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2190570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 454d3c947a07d722fab0061bc32a153d4fc3a225c9c372897d7555f95da30d0f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- ナイチンゲール・1
+** English glosses
+- nightingale (Luscinia megarhynchos)
+** Ukrainian glosses
+*** uk-s-2190570-001-001
+:PROPERTIES:
+:END:
+- text :: соловей (південний)
+** Learner notes
+*** note-s-2190570-001-001
+:PROPERTIES:
+:END:
+- UK :: Птах. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2190570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の森でサヨナキドリが美しく鳴いた。
+- READING :: よるのもりでさよなきどりがうつくしくないた。
+- UK :: Уночі в лісі чарівно заспівав соловей.
+- FOCUS :: サヨナキドリ
+
+* Sense s-2190570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 779f26529a4b0e5ac6387cd317ede3936642d4d3a46288e7666b44d9fdc3e81e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2190570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachtigall
+*** en-s-2190570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luscinia megarhynchos
+** Ukrainian glosses
+
+* Sense s-2190570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4d22448c516c2f01f6504479e2a5ba280f6531cd3f33911fd03463372b2b96b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2190570-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ruiseñor (eng: nightingale) (Luscinia megarhynchos)
+*** en-s-2190570-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ruiseñor (Luscinia megarhynchos)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2190570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2190570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さよなきどり
+** Accent accent-rd-2190570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2190570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: サヨナキドリ
