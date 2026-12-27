@@ -1,0 +1,174 @@
+#+TITLE: 此処に於て
+#+JMDICT_ID: 2176440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ここにおいて
+#+ROMAJI: kokonioite
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2176440-001
+:PROPERTIES:
+:TEXT: 此処に於て
+:END:
+*** Information
+- rK
+** Written form wf-2176440-002
+:PROPERTIES:
+:TEXT: ここに於いて
+:END:
+*** Information
+- sK
+** Written form wf-2176440-003
+:PROPERTIES:
+:TEXT: 此処において
+:END:
+*** Information
+- sK
+** Reading rd-2176440-001
+:PROPERTIES:
+:TEXT: ここにおいて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2176440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fe3f3a690b3a03c0596f10c2fcdc31946761496074722d257cb7d2e07b9402ec
+:END:
+** JMdict metadata
+*** Parts of speech
+- conj
+*** Miscellaneous and register
+- uk
+** English glosses
+- now
+- at this time
+** Ukrainian glosses
+*** uk-s-2176440-001-001
+:PROPERTIES:
+:END:
+- text :: тепер; саме в цей момент
+** Learner notes
+*** note-s-2176440-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2176440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ba1630bd6686adfdae46d96447276fdb68d19a9a3da0092df5332ed87fcd5a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- conj
+*** Miscellaneous and register
+- uk
+** English glosses
+- as such
+- for this reason
+- hence
+** Ukrainian glosses
+*** uk-s-2176440-002-001
+:PROPERTIES:
+:END:
+- text :: тож; з цієї причини
+** Learner notes
+*** note-s-2176440-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2176440-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 証拠がそろった。ここにおいて、彼の無実が明らかになった。
+- READING :: しょうこがそろった。ここにおいて、かれのむじつがあきらかになった。
+- UK :: Докази зібрано. Отже, його невинуватість стала очевидною.
+- FOCUS :: ここにおいて
+
+* Sense s-2176440-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e00dec24fbc264be573f360fa8fabd3b3d49d9b63a02df3a1f24f8f98d3ce047
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2176440-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hier
+*** en-s-2176440-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: darauf
+*** en-s-2176440-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nun
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2176440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2176440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ここにおいて
+** Accent accent-rd-2176440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2176440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ここにおいて

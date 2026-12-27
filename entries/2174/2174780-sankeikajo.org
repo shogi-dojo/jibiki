@@ -1,0 +1,102 @@
+#+TITLE: 散形花序
+#+JMDICT_ID: 2174780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんけいかじょ
+#+ROMAJI: sankeikajo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2174780-001
+:PROPERTIES:
+:TEXT: 散形花序
+:END:
+** Written form wf-2174780-002
+:PROPERTIES:
+:TEXT: 繖形花序
+:END:
+** Reading rd-2174780-001
+:PROPERTIES:
+:TEXT: さんけいかじょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2174780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 96aa083edf89b9834ac0bc3bee5fdedb25e10a9f91c695364362c70092377a3c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- umbellate inflorescence
+- umbel (i.e. flower with a large number of flowers growing radially from a common center)
+** Ukrainian glosses
+*** uk-s-2174780-001-001
+:PROPERTIES:
+:END:
+- text :: зонтичне суцвіття; зонтик
+** Learner notes
+*** note-s-2174780-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботаніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2174780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ネギの花は散形花序をしている。
+- READING :: ねぎのはなはさんけいかじょをしている。
+- UK :: Квітка цибулі має зонтичне суцвіття.
+- FOCUS :: 散形花序
+
+* Sense s-2174780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bad8e7f1457be22b0cbbdd07e0e6998af90d750953354220a9f98844b60be583
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2174780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dolde (eine Blütenstandsform)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2174780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2174780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さんけいかじょ

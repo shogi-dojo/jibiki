@@ -1,0 +1,102 @@
+#+TITLE: 繞
+#+JMDICT_ID: 2175530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にょう
+#+ROMAJI: nyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2175530-001
+:PROPERTIES:
+:TEXT: 繞
+:END:
+** Reading rd-2175530-001
+:PROPERTIES:
+:TEXT: にょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2175530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d669f1b39e5891b2f146c60d911d2469679f2233d40c43035fe9693dd981205
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Sense information
+- e.g. 道, 起
+** English glosses
+- kanji radical that runs from the left to the bottom part of the kanji
+- kanji enclosure-type radical
+** Ukrainian glosses
+*** uk-s-2175530-001-001
+:PROPERTIES:
+:END:
+- text :: ключ-обрамлення знизу ліворуч (ньо)
+** Learner notes
+*** note-s-2175530-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2175530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「道」のしんにょうもにょうの一種だ。
+- READING :: 「みち」のしんにょうもにょうのいっしゅだ。
+- UK :: Ключ «рух» в ієрогліфі «дорога» теж належить до обрамлень ньо.
+- FOCUS :: にょう
+
+* Sense s-2175530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df889d8c09e1466a476681fa2e883f9e299b8f0d817390908b2bafb26116ab2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2175530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nyō (Radikaltyp, der die linke und die untere Seite eines Kanji belegt; z.B.: 廴 oder 辶)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2175530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2175530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: にょう

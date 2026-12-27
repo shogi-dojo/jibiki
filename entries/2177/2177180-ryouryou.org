@@ -1,0 +1,105 @@
+#+TITLE: 喨々
+#+JMDICT_ID: 2177180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうりょう
+#+ROMAJI: ryouryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2177180-001
+:PROPERTIES:
+:TEXT: 喨々
+:END:
+** Written form wf-2177180-002
+:PROPERTIES:
+:TEXT: 喨喨
+:END:
+** Reading rd-2177180-001
+:PROPERTIES:
+:TEXT: りょうりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2177180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4e5cd1d36998334a40eafff202c4bab26ba4e6e68036b225f7eb3e628ee92262
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-t
+- adv-to
+*** Miscellaneous and register
+- form
+** English glosses
+- clear and bright (sound)
+- pellucid
+** Ukrainian glosses
+*** uk-s-2177180-001-001
+:PROPERTIES:
+:END:
+- text :: дзвінкий і чистий (про звук)
+** Learner notes
+*** note-s-2177180-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 喨々とラッパの音が響いた。
+- READING :: りょうりょうとらっぱのおとがひびいた。
+- UK :: Дзвінко й чисто пролунав звук сурми.
+- FOCUS :: 喨々
+
+* Sense s-2177180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d253ff4946735eca3dacc6d7b7976b88251e6d69cfcd35aa51d7a8286ece4b3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177180-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: que resuena con nitidez, que suena claro
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2177180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: りょうりょう

@@ -1,0 +1,204 @@
+#+TITLE: ペルソナ
+#+JMDICT_ID: 2177470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ペルソナ
+#+ROMAJI: perusona
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2177470-001
+:PROPERTIES:
+:TEXT: ペルソナ
+:NO_KANJI: false
+:END:
+
+* Sense s-2177470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 966e65644c3ce6f63dad292bce733faafe17bd5ef416067e1df1157dd4c99d94
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2177470-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- persona
+** Ukrainian glosses
+*** uk-s-2177470-001-001
+:PROPERTIES:
+:END:
+- text :: персона; маска
+** Learner notes
+*** note-s-2177470-001-001
+:PROPERTIES:
+:END:
+- UK :: Психологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 人は場面によって違うペルソナを使い分ける。
+- READING :: ひとはばめんによってちがうぺるそなをつかいわける。
+- UK :: Залежно від ситуації люди вдягають різні маски.
+- FOCUS :: ペルソナ
+
+* Sense s-2177470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: af8d5a130c3f76c7b5c3e69f71f804d020fb53f6b3bcf66185f08431994c2158
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Person
+** Ukrainian glosses
+
+* Sense s-2177470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 81b686bbaed0604341638317e59ed1e77548d7c153f3eaa94b5130707b1328b6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177470-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Persona
+*** en-s-2177470-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Person (die drei wesensgleichen Personen oder Seinsweisen des dreieinigen Gottes)
+** Ukrainian glosses
+
+* Sense s-2177470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 867187bea63071b1ad92e9dbf57d2d4291cea3846fabec557fea9317a45689a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177470-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Statue einer Person
+** Ukrainian glosses
+
+* Sense s-2177470-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: e983a1bcb5c7487272f6ed79c6f9b59577bdb5e4229182c5867e1b474a70c142
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177470-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Maske
+*** en-s-2177470-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Larve
+** Ukrainian glosses
+
+* Sense s-2177470-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: fdf14c367b5021a8f07355f66ca7bd756de90a28d7794e486cba133d554174d3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177470-006-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: persona (lat:)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2177470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ペルソナ
+** Accent accent-rd-2177470-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2177470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ペルソナ

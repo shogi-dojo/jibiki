@@ -1,0 +1,81 @@
+#+TITLE: 麦隴
+#+JMDICT_ID: 2177130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばくろう
+#+ROMAJI: bakurou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2177130-001
+:PROPERTIES:
+:TEXT: 麦隴
+:END:
+** Reading rd-2177130-001
+:PROPERTIES:
+:TEXT: ばくろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2177130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ea041cac81596343bfc34bc284765f52f442b1d043c3140a707f31849a0a691b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 麦畑
+** English glosses
+- field of grain (not rice)
+** Ukrainian glosses
+*** uk-s-2177130-001-001
+:PROPERTIES:
+:END:
+- text :: поле зернових (не рису)
+** Learner notes
+*** note-s-2177130-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 初夏の麦隴が風に揺れている。
+- READING :: しょかのばくろうがかぜにゆれている。
+- UK :: Ранньолітнє ячмінне поле хвилюється на вітрі.
+- FOCUS :: 麦隴
+
+* Pronunciation
+** Accent accent-rd-2177130-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177130-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ばくろう

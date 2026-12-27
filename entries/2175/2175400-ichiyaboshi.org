@@ -1,0 +1,101 @@
+#+TITLE: 一夜干し
+#+JMDICT_ID: 2175400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いちやぼし
+#+ROMAJI: ichiyaboshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2175400-001
+:PROPERTIES:
+:TEXT: 一夜干し
+:END:
+** Written form wf-2175400-002
+:PROPERTIES:
+:TEXT: 一夜干
+:END:
+** Reading rd-2175400-001
+:PROPERTIES:
+:TEXT: いちやぼし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2175400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: de33c7851299e5ab33cfdb8dfa38d1ab88a19a568ac1e600bf56f30965ee4c52
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fish salted and dried overnight
+** Ukrainian glosses
+*** uk-s-2175400-001-001
+:PROPERTIES:
+:END:
+- text :: риба, засолена й в'ялена за ніч
+** Learner notes
+*** note-s-2175400-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2175400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 朝ごはんにアジの一夜干しを焼いた。
+- READING :: あさごはんにあじのいちやぼしをやいた。
+- UK :: На сніданок я підсмажив в'ялену за ніч ставриду.
+- FOCUS :: 一夜干し
+
+* Sense s-2175400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 54b50c222a27171db897fc8c68688cd37effa8ab02dbb0c02ca1a1d7c6a11f53
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2175400-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pescado salado y secado por la noche
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2175400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2175400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いちやぼし

@@ -1,0 +1,122 @@
+#+TITLE: 三后
+#+JMDICT_ID: 2177080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さんこう
+#+ROMAJI: sankou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2177080-001
+:PROPERTIES:
+:TEXT: 三后
+:END:
+** Reading rd-2177080-001
+:PROPERTIES:
+:TEXT: さんこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2177080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 73ed9f9ac0140f12e905343e12971fa5c85d13db66a27eed4e43710304624baa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Grand Empress Dowager, the Empress Dowager and the Empress Consort
+** Ukrainian glosses
+*** uk-s-2177080-001-001
+:PROPERTIES:
+:END:
+- text :: три імператриці (велика вдова, вдова й дружина)
+** Learner notes
+*** note-s-2177080-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宮中の儀式に三后がそろった。
+- READING :: きゅうちゅうのぎしきにさんこうがそろった。
+- UK :: На палацову церемонію прибули всі три імператриці.
+- FOCUS :: 三后
+
+* Sense s-2177080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fc4163c133553a99bae918e06845470c7cae8e954069badc2386c3dc0ae456c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaiseringroßmutter, Kaiserinmutter und Kaiserin
+*** en-s-2177080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: drei auf einanderfolgende Kaiserinnen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2177080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さんこう
+** Accent accent-rd-2177080-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2177080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さんこう

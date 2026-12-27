@@ -1,0 +1,147 @@
+#+TITLE: 支繞
+#+JMDICT_ID: 2178200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しにょう
+#+ROMAJI: shinyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2178200-001
+:PROPERTIES:
+:TEXT: 支繞
+:END:
+** Reading rd-2178200-001
+:PROPERTIES:
+:TEXT: しにょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2178200-002
+:PROPERTIES:
+:TEXT: えだにょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2178200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 019e81a652a8e430a6360f6fb208d86a6c720dbfd553596e768cb673b1f92548
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- kanji "branch" radical as enclosure
+** Ukrainian glosses
+*** uk-s-2178200-001-001
+:PROPERTIES:
+:END:
+- text :: ключ «гілка» як обрамлення (支)
+** Learner notes
+*** note-s-2178200-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2178200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: しにょうは今ではあまり使われない部首名だ。
+- READING :: しにょうはいまではあまりつかわれないぶしゅめいだ。
+- UK :: «Шіньо» — назва ключа, яку тепер рідко вживають.
+- FOCUS :: しにょう
+
+* Sense s-2178200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5d16e1d0b09071cc4825548ad9ab6bf5e5dfa675fa9c2b396ffabb55a4a59371
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2178200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shinyō
+*** en-s-2178200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nyō (Radikaltyp, der die linke und die untere Seite eines Kanji belegt, bzw. auch die rechte Seite belegt)
+*** en-s-2178200-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Shinyō
+*** en-s-2178200-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nyō (Radikaltyp, der die linke und die untere Seite eines Kanji belegt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2178200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2178200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しにょう
+** Accent accent-rd-2178200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2178200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: えだにょう

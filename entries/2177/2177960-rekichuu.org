@@ -1,0 +1,97 @@
+#+TITLE: 暦注
+#+JMDICT_ID: 2177960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れきちゅう
+#+ROMAJI: rekichuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2177960-001
+:PROPERTIES:
+:TEXT: 暦注
+:END:
+** Reading rd-2177960-001
+:PROPERTIES:
+:TEXT: れきちゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2177960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 776d61c41ace0f38f6eb1ebba5c3818b6f785520b69b91fc3a1bae7035130eaa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- various information recorded in the almanac (as regards astronomy, astrology, etc.)
+** Ukrainian glosses
+*** uk-s-2177960-001-001
+:PROPERTIES:
+:END:
+- text :: календарні примітки (астрологічні й астрономічні відомості)
+** Learner notes
+*** note-s-2177960-001-001
+:PROPERTIES:
+:END:
+- UK :: Календар.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は暦注を見て旅行の日を決める。
+- READING :: そぼはれきちゅうをみてりょこうのひをきめる。
+- UK :: Бабуся обирає дату подорожі за календарними примітками.
+- FOCUS :: 暦注
+
+* Sense s-2177960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f043cd54b28c897766bcf33982f783f77e66c0449b124b9b994978c9ecca62ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Eintragungen in Kalender und Alamanche wie Stand von Sonne Mond und Sternen, Wochentage, Ebbe und Flut, die vierundzwanzig Einteilungen des Jahres etc
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2177960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: れきちゅう

@@ -1,0 +1,127 @@
+#+TITLE: 然
+#+JMDICT_ID: 2174510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しか
+#+ROMAJI: shika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2174510-001
+:PROPERTIES:
+:TEXT: 然
+:END:
+** Written form wf-2174510-002
+:PROPERTIES:
+:TEXT: 爾
+:END:
+** Reading rd-2174510-001
+:PROPERTIES:
+:TEXT: しか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2174510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db530ec0c4c3ef0b866179898f37d87de1fea0f8c2fedaef32a20c5d525a2e8e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+*** Miscellaneous and register
+- arch
+** English glosses
+- like that
+- as such
+** Ukrainian glosses
+*** uk-s-2174510-001-001
+:PROPERTIES:
+:END:
+- text :: так; саме так
+** Learner notes
+*** note-s-2174510-001-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2174510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古文の「然」は「そのように」という意味だ。
+- READING :: こぶんの「しか」は「そのように」といういみだ。
+- UK :: У класичній мові «шіка» означає «так, саме так».
+- FOCUS :: 然
+
+* Sense s-2174510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b93bda03e6d2e071426d367333a8b3ae5189fcf79c39f2549aedbebd8201f51
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+** English glosses
+- yeah
+- uh-huh
+** Ukrainian glosses
+*** uk-s-2174510-002-001
+:PROPERTIES:
+:END:
+- text :: так; ага
+** Learner notes
+*** note-s-2174510-002-001
+:PROPERTIES:
+:END:
+- UK :: Вигук.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2174510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2174510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しか
+** Accent accent-rd-2174510-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2174510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しか

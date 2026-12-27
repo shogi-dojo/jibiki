@@ -1,0 +1,131 @@
+#+TITLE: 宿曜
+#+JMDICT_ID: 2177870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すくよう
+#+ROMAJI: sukuyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2177870-001
+:PROPERTIES:
+:TEXT: 宿曜
+:END:
+** Reading rd-2177870-001
+:PROPERTIES:
+:TEXT: すくよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2177870-002
+:PROPERTIES:
+:TEXT: しゅくよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2177870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a0be1d324b40a8c68e7d0256d5385df8dd808cd3df1405e637ef3444a39eb483
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 宿曜経
+** English glosses
+- form of astrology based on the Xiuyaojing
+** Ukrainian glosses
+*** uk-s-2177870-001-001
+:PROPERTIES:
+:END:
+- text :: сукуйо (астрологія за «Сюйяоцзін»)
+** Learner notes
+*** note-s-2177870-001-001
+:PROPERTIES:
+:END:
+- UK :: Астрологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宿曜で今年の運勢を占ってもらった。
+- READING :: すくようでことしのうんせいをうらなってもらった。
+- UK :: Мені розрахували долю на цей рік за астрологією сукуйо.
+- FOCUS :: 宿曜
+
+* Sense s-2177870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3f033cccd589b1b24878d68963b7c7e47add1d162504c13fa59fe75efd125be3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2177870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jyotisha
+*** en-s-2177870-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Jyotiṣa (die alt-indische, vedische Astrologie)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2177870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すくよう
+** Accent accent-rd-2177870-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2177870-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しゅくよう

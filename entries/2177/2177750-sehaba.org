@@ -1,0 +1,96 @@
+#+TITLE: 背幅
+#+JMDICT_ID: 2177750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せはば
+#+ROMAJI: sehaba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2177750-001
+:PROPERTIES:
+:TEXT: 背幅
+:END:
+** Reading rd-2177750-001
+:PROPERTIES:
+:TEXT: せはば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2177750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9568c23f9b33526052709c7d8d1dba0077e70655789c91449984b69869634a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- breadth of the back
+** Ukrainian glosses
+*** uk-s-2177750-001-001
+:PROPERTIES:
+:END:
+- text :: ширина спини
+** Learner notes
+*** note-s-2177750-001-001
+:PROPERTIES:
+:END:
+- UK :: Одяг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2177750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 背幅を測ってシャツを注文した。
+- READING :: せはばをはかってしゃつをちゅうもんした。
+- UK :: Я виміряв ширину спини й замовив сорочку.
+- FOCUS :: 背幅
+
+* Pronunciation
+** Accent accent-rd-2177750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2177750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せはば
+** Accent accent-rd-2177750-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2177750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せはば

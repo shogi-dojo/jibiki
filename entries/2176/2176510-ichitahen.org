@@ -1,0 +1,110 @@
+#+TITLE: 一タ偏
+#+JMDICT_ID: 2176510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いちたへん
+#+ROMAJI: ichitahen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2176510-001
+:PROPERTIES:
+:TEXT: 一タ偏
+:END:
+** Written form wf-2176510-002
+:PROPERTIES:
+:TEXT: 一夕偏
+:END:
+** Reading rd-2176510-001
+:PROPERTIES:
+:TEXT: いちたへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2176510-002
+:PROPERTIES:
+:TEXT: いっせきへん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 一夕偏
+
+* Sense s-2176510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a42107494ffbfdeb7fe3c47c4f51f3c0aa2acb2d8e32c5650856979922e2b125
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 歹偏
+** English glosses
+- kanji "bare bone" radical at left
+** Ukrainian glosses
+*** uk-s-2176510-001-001
+:PROPERTIES:
+:END:
+- text :: ключ «гола кістка» ліворуч (歹)
+** Learner notes
+*** note-s-2176510-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2176510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「死」の左側は一タ偏とも呼ばれる。
+- READING :: 「し」のひだりがわはいちたへんともよばれる。
+- UK :: Ліву частину ієрогліфа «смерть» називають ще ключем «гола кістка».
+- FOCUS :: 一タ偏
+
+* Sense s-2176510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f453bbcc7f9d174a328fe9c1cb19dba0a63e4fdb149f998cdb9661585055a01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2176510-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kanji radical izquierdo "hueso desnudo"
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2176510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2176510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いちたへん
