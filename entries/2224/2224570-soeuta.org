@@ -1,0 +1,98 @@
+#+TITLE: 諷歌
+#+JMDICT_ID: 2224570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そえうた
+#+ROMAJI: soeuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2224570-001
+:PROPERTIES:
+:TEXT: 諷歌
+:END:
+** Reading rd-2224570-001
+:PROPERTIES:
+:TEXT: そえうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2224570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6ada02de417f2361f0e2a5797dbcf97ed31e161f630a8ad76ed0f66557518ff3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 六義・2
+** English glosses
+- allegorical form (of waka)
+** Ukrainian glosses
+*** uk-s-2224570-001-001
+:PROPERTIES:
+:END:
+- text :: алегорична форма вака
+** Learner notes
+*** note-s-2224570-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2224570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 諷歌では、言いたいことを別の物事に託して詠む。
+- READING :: そえうたでは、いいたいことをべつのものごとにたくしてよむ。
+- UK :: В алегоричних віршах вака задумане висловлюють через інші речі.
+- FOCUS :: 諷歌
+
+* Pronunciation
+** Accent accent-rd-2224570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2224570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そえうた
+** Accent accent-rd-2224570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2224570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そえうた

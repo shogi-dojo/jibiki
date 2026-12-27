@@ -1,0 +1,114 @@
+#+TITLE: ミンネゼンガー
+#+JMDICT_ID: 2228180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミンネゼンガー
+#+ROMAJI: minnezengaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2228180-001
+:PROPERTIES:
+:TEXT: ミンネゼンガー
+:NO_KANJI: false
+:END:
+** Reading rd-2228180-002
+:PROPERTIES:
+:TEXT: ミンネジンガー
+:NO_KANJI: false
+:END:
+
+* Sense s-2228180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33b4518069e7d378634e70e258da6fe445251bcb4075b9d6f420a9dcc7b532b8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ミンネザング
+*** Language sources
+**** Language source ls-s-2228180-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Minnesänger
+** English glosses
+- minnesinger
+** Ukrainian glosses
+*** uk-s-2228180-001-001
+:PROPERTIES:
+:END:
+- text :: мінезингер
+** Learner notes
+*** note-s-2228180-001-001
+:PROPERTIES:
+:END:
+- UK :: Література.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2228180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ミンネゼンガーは、宮廷を回って恋の歌を聞かせた。
+- READING :: みんねぜんがーは、きゅうていをまわってこいのうたをきかせた。
+- UK :: Мінезингери мандрували дворами й співали пісні про кохання.
+- FOCUS :: ミンネゼンガー
+
+* Sense s-2228180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 13ec6e5e2d6c508c7f9c2355c34cf25404c973a82b1560c0a95b6e2e3dee2f89
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2228180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Minnesänger
+*** en-s-2228180-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Troubadour
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2228180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2228180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ミンネゼンガー

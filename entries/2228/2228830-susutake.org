@@ -1,0 +1,189 @@
+#+TITLE: 煤竹
+#+JMDICT_ID: 2228830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すすたけ
+#+ROMAJI: susutake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2228830-001
+:PROPERTIES:
+:TEXT: 煤竹
+:END:
+** Reading rd-2228830-001
+:PROPERTIES:
+:TEXT: すすたけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2228830-002
+:PROPERTIES:
+:TEXT: すすだけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2228830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1004fa7d4f1bfc82ada50174cc7ef5a297bdd3f8ce4860bcb9cf9ccaa63f419
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soot-colored bamboo (coloured)
+** Ukrainian glosses
+*** uk-s-2228830-001-001
+:PROPERTIES:
+:END:
+- text :: закопчений бамбук
+** Learner notes
+*** note-s-2228830-001-001
+:PROPERTIES:
+:END:
+- UK :: Ремесла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2228830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い民家の天井から取った煤竹で、茶杓を作った。
+- READING :: ふるいみんかのてんじょうからとったすすたけで、ちゃしゃくをつくった。
+- UK :: З закопченого бамбука, знятого зі стелі старого будинку, зробили ложечку для чаю.
+- FOCUS :: 煤竹
+
+* Sense s-2228830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e0ba4d06d654b68a8737e633c92df6ddf15f521dcae5f171fe05cc8737cdeaf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- すす払い・1
+** English glosses
+- bamboo duster (with the leaves still attached at one end)
+** Ukrainian glosses
+*** uk-s-2228830-002-001
+:PROPERTIES:
+:END:
+- text :: бамбуковий віник із листям
+** Learner notes
+*** note-s-2228830-002-001
+:PROPERTIES:
+:END:
+- UK :: Побут.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2228830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 465a434e81185cbf6283972e8e49cb417838757b859a3fc5ef727c134f575bda
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2228830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rußiger Bambus
+** Ukrainian glosses
+
+* Sense s-2228830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8d9bfb0721e63598324c79f9b922abd24c7ebd229dfadaf97c58f15cfccccf08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2228830-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) закопчённый бамбук; (обр.) цвет закопчённого бамбука
+*** en-s-2228830-004-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) бамбуковый шест с листьями для снимания копоти с потолка и стен
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2228830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2228830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すすたけ
+** Accent accent-rd-2228830-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2228830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すすたけ
+** Accent accent-rd-2228830-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2228830-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すすだけ

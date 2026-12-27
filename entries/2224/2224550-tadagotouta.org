@@ -1,0 +1,114 @@
+#+TITLE: ただごと歌
+#+JMDICT_ID: 2224550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ただごとうた
+#+ROMAJI: tadagotouta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2224550-001
+:PROPERTIES:
+:TEXT: ただごと歌
+:END:
+** Written form wf-2224550-002
+:PROPERTIES:
+:TEXT: 徒言歌
+:END:
+** Written form wf-2224550-003
+:PROPERTIES:
+:TEXT: 直言歌
+:END:
+** Reading rd-2224550-001
+:PROPERTIES:
+:TEXT: ただごとうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2224550-002
+:PROPERTIES:
+:TEXT: ただことうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 徒言歌
+
+* Sense s-2224550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c98f670041e90cef71207583fe93ae1a71e4630ad2d0d196d2967f120af1659
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 六義・2
+** English glosses
+- plain form (of waka)
+** Ukrainian glosses
+*** uk-s-2224550-001-001
+:PROPERTIES:
+:END:
+- text :: «проста» форма вака (без порівнянь)
+** Learner notes
+*** note-s-2224550-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2224550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ただごと歌は、物事をそのまま素直に詠む。
+- READING :: ただごとうたは、ものごとをそのまますなおによむ。
+- UK :: «Прості» вірші вака описують речі такими, як вони є, без прикрас.
+- FOCUS :: ただごと歌
+
+* Sense s-2224550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b6c37e6bbd731149e608843cbce1d486689e6d58f4a9dc1ceed27ed40f58196b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2224550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schlichtes Gedicht (eine der sechs Formen eines Gedichtes; in der Poetik von Ozawa Roan)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2224550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2224550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ただごとうた

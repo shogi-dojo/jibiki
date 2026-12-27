@@ -1,0 +1,115 @@
+#+TITLE: アースダム
+#+JMDICT_ID: 2229830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アースダム
+#+ROMAJI: aasudamu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2229830-001
+:PROPERTIES:
+:TEXT: アースダム
+:NO_KANJI: false
+:END:
+** Reading rd-2229830-002
+:PROPERTIES:
+:TEXT: アース・ダム
+:NO_KANJI: false
+:END:
+
+* Sense s-2229830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9d268ac0d3abefb246b9e3fc394f103924da44490f39d7dfa8857723308b005c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- earth dam
+- earthfill dam
+** Ukrainian glosses
+*** uk-s-2229830-001-001
+:PROPERTIES:
+:END:
+- text :: земляна гребля
+** Learner notes
+*** note-s-2229830-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2229830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このアースダムは、土を盛り固めて造られている。
+- READING :: このあーすだむは、つちをもりかためてつくられている。
+- UK :: Цю земляну греблю звели, насипаючи й утрамбовуючи ґрунт.
+- FOCUS :: アースダム
+
+* Sense s-2229830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 40483da94f50848c8a755bbf1b3cb6934127822a09f97684b475e4ef2e37d9ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229830-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aarden dam
+** Ukrainian glosses
+
+* Sense s-2229830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b72c2cee889ee5c1db19d6f4926513815a2ca7df1cdad6ff33a164271e70d184
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erddamm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2229830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2229830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アースダム

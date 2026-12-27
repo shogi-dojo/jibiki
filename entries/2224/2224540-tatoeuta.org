@@ -1,0 +1,158 @@
+#+TITLE: たとえ歌
+#+JMDICT_ID: 2224540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たとえうた
+#+ROMAJI: tatoeuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2224540-001
+:PROPERTIES:
+:TEXT: たとえ歌
+:END:
+** Written form wf-2224540-002
+:PROPERTIES:
+:TEXT: 譬え歌
+:END:
+** Written form wf-2224540-003
+:PROPERTIES:
+:TEXT: 喩え歌
+:END:
+** Reading rd-2224540-001
+:PROPERTIES:
+:TEXT: たとえうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2224540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3b6b14cc9243ee0419f713109acab626eef0d8cf528c3de7f3ea5a8f0ae78a71
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 譬喩歌
+** English glosses
+- metaphorical poem (of the Man'yōshū)
+** Ukrainian glosses
+*** uk-s-2224540-001-001
+:PROPERTIES:
+:END:
+- text :: алегоричний вірш «Манйосю»
+** Learner notes
+*** note-s-2224540-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2224540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この歌は、恋人を月にたとえたたとえ歌だ。
+- READING :: このうたは、こいびとをつきにたとえたたとえうただ。
+- UK :: Ця пісня — алегоричний вірш, у якому кохану порівнюють із місяцем.
+- FOCUS :: たとえ歌
+
+* Sense s-2224540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 060d728371efdf2e5bc889f57cd516e6ea5d25d6accca7c536351796546bc673
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 六義・2
+** English glosses
+- metaphorical form (of waka)
+** Ukrainian glosses
+*** uk-s-2224540-002-001
+:PROPERTIES:
+:END:
+- text :: метафорична форма вака
+** Learner notes
+*** note-s-2224540-002-001
+:PROPERTIES:
+:END:
+- UK :: Поетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2224540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: feba07097904f53e484e29f7e97dd1e4dabf9b8dfba019adfe1d574cd3cc2723
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2224540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: metaphorisches Gedicht (Gedichtgattung des Manyōshū, in der Gefühle durch Metaphern ausgedrückt werden; meist Liebesgedichte)
+** Ukrainian glosses
+
+* Sense s-2224540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 794a3ac2d7fc72ab56f3f5ee08ab778ff730d65a5566476735dc87eb693d642a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2224540-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: metaphorisches Waka
+*** en-s-2224540-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Waka, das seine Gefühle mit Naturmetaphern ausdrückt (eine der sechs Waka-Formen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2224540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2224540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: たとえうた

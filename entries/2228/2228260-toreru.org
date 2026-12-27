@@ -1,0 +1,111 @@
+#+TITLE: 穫れる
+#+JMDICT_ID: 2228260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とれる
+#+ROMAJI: toreru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2228260-001
+:PROPERTIES:
+:TEXT: 穫れる
+:END:
+** Reading rd-2228260-001
+:PROPERTIES:
+:TEXT: とれる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2228260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 60c5a2f05506efe924f447cdc82e78a88e271c2eac62263fd82b588ee34afa1d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vi
+** English glosses
+- to be harvested
+- to be picked
+** Ukrainian glosses
+*** uk-s-2228260-001-001
+:PROPERTIES:
+:END:
+- text :: уродити; бути зібраним (врожай)
+** Learner notes
+*** note-s-2228260-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2228260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今年は天気がよくて、お米がたくさん穫れた。
+- READING :: ことしはてんきがよくて、おこめがたくさんとれた。
+- UK :: Цього року погода була добра, і рису вродило багато.
+- FOCUS :: 穫れた
+
+* Sense s-2228260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77df9f55b4d8dbadb6bd39fbf0e74189c11ba5aa036f521d593793f06afd64cd
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+- vi
+*** Sense information
+- potential form of 穫る
+*** Cross-references
+- 穫る
+** English glosses
+- to be able to harvest
+- to be able to pick
+** Ukrainian glosses
+*** uk-s-2228260-002-001
+:PROPERTIES:
+:END:
+- text :: могти зібрати (врожай)
+** Learner notes
+*** note-s-2228260-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2228260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2228260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とれる

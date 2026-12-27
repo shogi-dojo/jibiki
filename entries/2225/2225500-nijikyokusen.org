@@ -1,0 +1,97 @@
+#+TITLE: 二次曲線
+#+JMDICT_ID: 2225500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にじきょくせん
+#+ROMAJI: nijikyokusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2225500-001
+:PROPERTIES:
+:TEXT: 二次曲線
+:END:
+** Reading rd-2225500-001
+:PROPERTIES:
+:TEXT: にじきょくせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2225500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 368faa1e362c8713874fa131b3b435dc7641fda7e678ec8dc8dd7ced67e8541f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- quadratic curve
+** Ukrainian glosses
+*** uk-s-2225500-001-001
+:PROPERTIES:
+:END:
+- text :: крива другого порядку
+** Learner notes
+*** note-s-2225500-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2225500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 放物線や楕円は、二次曲線の仲間だ。
+- READING :: ほうぶつせんやだえんは、にじきょくせんのなかまだ。
+- UK :: Парабола й еліпс — криві другого порядку.
+- FOCUS :: 二次曲線
+
+* Sense s-2225500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e8b656434800f0100ef71e5eaa7642fde828d3d78d46dd1c11f7a0f8c9b2785
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2225500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: quadratische Kurve (Ellipse, Hyperbel, Parabel)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2225500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2225500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: にじきょくせん

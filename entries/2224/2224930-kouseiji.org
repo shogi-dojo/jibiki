@@ -1,0 +1,97 @@
+#+TITLE: 恒星時
+#+JMDICT_ID: 2224930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうせいじ
+#+ROMAJI: kouseiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2224930-001
+:PROPERTIES:
+:TEXT: 恒星時
+:END:
+** Reading rd-2224930-001
+:PROPERTIES:
+:TEXT: こうせいじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2224930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 515bf855ea0ef4baefb0ac56c55c05a503deed9c3ee01ba16f690c675be9c9af
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sidereal time
+** Ukrainian glosses
+*** uk-s-2224930-001-001
+:PROPERTIES:
+:END:
+- text :: зоряний час
+** Learner notes
+*** note-s-2224930-001-001
+:PROPERTIES:
+:END:
+- UK :: Астрономія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2224930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 天文台では、恒星時の時計を使って星を観測する。
+- READING :: てんもんだいでは、こうせいじのとけいをつかってほしをかんそくする。
+- UK :: В обсерваторії зірки спостерігають за годинником зоряного часу.
+- FOCUS :: 恒星時
+
+* Sense s-2224930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5680c2e50f94582f58b9269fc451a37a700bd1ba0e74413473dafd4d436c7cd6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2224930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sternzeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2224930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2224930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうせいじ

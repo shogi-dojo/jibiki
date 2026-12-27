@@ -1,0 +1,105 @@
+#+TITLE: 黒丸花蜂
+#+JMDICT_ID: 2231010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くろまるはなばち
+#+ROMAJI: kuromaruhanabachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2231010-001
+:PROPERTIES:
+:TEXT: 黒丸花蜂
+:END:
+** Reading rd-2231010-001
+:PROPERTIES:
+:TEXT: くろまるはなばち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2231010-002
+:PROPERTIES:
+:TEXT: クロマルハナバチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2231010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e12c30381d4d8dbc507ab6712a2235ab3a557cc9bb35452887917100daeab083
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Bombus ignitus (species of bumblebee)
+** Ukrainian glosses
+*** uk-s-2231010-001-001
+:PROPERTIES:
+:END:
+- text :: джміль Bombus ignitus
+** Learner notes
+*** note-s-2231010-001-001
+:PROPERTIES:
+:END:
+- UK :: Комахи; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2231010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の花に、クロマルハナバチが蜜を吸いに来た。
+- READING :: にわのはなに、くろまるはなばちがみつをすいにきた。
+- UK :: До квітів у саду прилетів по нектар джміль.
+- FOCUS :: クロマルハナバチ
+
+* Pronunciation
+** Accent accent-rd-2231010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2231010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くろまるはなばち
+** Accent accent-rd-2231010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2231010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: クロマルハナバチ

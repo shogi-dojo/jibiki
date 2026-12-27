@@ -1,0 +1,121 @@
+#+TITLE: 臥す
+#+JMDICT_ID: 2224700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふす
+#+ROMAJI: fusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2224700-001
+:PROPERTIES:
+:TEXT: 臥す
+:END:
+** Reading rd-2224700-001
+:PROPERTIES:
+:TEXT: ふす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2224700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49337102cf0f64fb21c4fdc94b67483d20ffe69c8b6c28debf844642a9ad349d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5s
+- vi
+*** Sense information
+- more formal than 臥せる
+*** Cross-references
+- 臥せる
+** English glosses
+- to lie down (in bed)
+- to retire (to bed)
+- to become bedridden (with an illness)
+** Ukrainian glosses
+*** uk-s-2224700-001-001
+:PROPERTIES:
+:END:
+- text :: лягти; злягти (від хвороби)
+** Learner notes
+*** note-s-2224700-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2224700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は風邪をこじらせて、病床に臥している。
+- READING :: そふはかぜをこじらせて、びょうしょうにふしている。
+- UK :: Дідусь ускладнив застуду й зліг.
+- FOCUS :: 臥して
+
+* Sense s-2224700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ce3e3ebb31947774e0bd60f43d1c17bf981b99bc0114295d76fef77e7bd835f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2224700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich hinlegen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2224700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2224700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふす
+** Accent accent-rd-2224700-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2224700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふす

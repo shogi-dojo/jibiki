@@ -1,0 +1,97 @@
+#+TITLE: 正則曲線
+#+JMDICT_ID: 2227180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいそくきょくせん
+#+ROMAJI: seisokukyokusen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2227180-001
+:PROPERTIES:
+:TEXT: 正則曲線
+:END:
+** Reading rd-2227180-001
+:PROPERTIES:
+:TEXT: せいそくきょくせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2227180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 67bace1fb1532a696e1ca5b88a97b071f42ed6e9cd148aaea7b92321740e5895
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- regular curve
+** Ukrainian glosses
+*** uk-s-2227180-001-001
+:PROPERTIES:
+:END:
+- text :: регулярна крива
+** Learner notes
+*** note-s-2227180-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2227180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 微分幾何学では、なめらかな正則曲線を扱う。
+- READING :: びぶんきかがくでは、なめらかなせいそくきょくせんをあつかう。
+- UK :: Диференціальна геометрія вивчає гладкі регулярні криві.
+- FOCUS :: 正則曲線
+
+* Sense s-2227180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 429e6532bf3f4b3f44ea8ac172c6a6748b43136f62cfcbea46a8cbc7e9edac52
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2227180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: reguläre Kurve
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2227180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2227180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せいそくきょくせん

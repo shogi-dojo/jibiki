@@ -1,0 +1,97 @@
+#+TITLE: 銅剣
+#+JMDICT_ID: 2229900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どうけん
+#+ROMAJI: douken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2229900-001
+:PROPERTIES:
+:TEXT: 銅剣
+:END:
+** Reading rd-2229900-001
+:PROPERTIES:
+:TEXT: どうけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2229900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5d74a19766e0b783606b3c90dc84f493ececaa0b84329eacbbd51d63b4fd032a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bronze sword
+** Ukrainian glosses
+*** uk-s-2229900-001-001
+:PROPERTIES:
+:END:
+- text :: бронзовий меч
+** Learner notes
+*** note-s-2229900-001-001
+:PROPERTIES:
+:END:
+- UK :: Археологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2229900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 島根県の遺跡で、三百本以上の銅剣が発見された。
+- READING :: しまねけんのいせきで、さんびゃっぽんいじょうのどうけんがはっけんされた。
+- UK :: На пам'ятці в префектурі Сімане виявили понад триста бронзових мечів.
+- FOCUS :: 銅剣
+
+* Sense s-2229900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6f0daa8ac0c5c4ba72fece9e8cef6814dfec2a9150db21e4e1f9ccddf5b9a36a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bronzeschwert
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2229900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2229900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: どうけん

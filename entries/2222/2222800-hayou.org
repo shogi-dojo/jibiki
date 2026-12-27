@@ -1,0 +1,133 @@
+#+TITLE: 早う
+#+JMDICT_ID: 2222800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はよう
+#+ROMAJI: hayou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2222800-001
+:PROPERTIES:
+:TEXT: 早う
+:END:
+** Reading rd-2222800-001
+:PROPERTIES:
+:TEXT: はよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2222800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 688d2840c5ee917c477006fac4dc533cb049d5390028ac9332cfa41bee2647a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Cross-references
+- 早く・1
+** English glosses
+- early
+- right away
+- at once
+** Ukrainian glosses
+*** uk-s-2222800-001-001
+:PROPERTIES:
+:END:
+- text :: рано; одразу; негайно
+** Learner notes
+*** note-s-2222800-001-001
+:PROPERTIES:
+:END:
+- UK :: Діалектне, застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2222800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 早う帰ってきなさいよ、と祖母が言った。
+- READING :: はようかえってきなさいよ、とそぼがいった。
+- UK :: — Повертайся скоріше, — сказала бабуся.
+- FOCUS :: 早う
+
+* Sense s-2222800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 83192ef4dc449a0a6769bc8cbc17c50afa42313d6042ac64c2b16d51d6632d0d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- early time
+- early stage (in one's life, etc.)
+** Ukrainian glosses
+*** uk-s-2222800-002-001
+:PROPERTIES:
+:END:
+- text :: рання пора (життя)
+** Learner notes
+*** note-s-2222800-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2222800-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 480bacef89fa599e1380de12e6cda864925bf3fe9bea8cb76f376ec6d8ab21ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2222800-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: früh
+*** en-s-2222800-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beizeiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2222800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2222800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はよう

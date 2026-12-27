@@ -1,0 +1,206 @@
+#+TITLE: 編み上げる
+#+JMDICT_ID: 2222920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あみあげる
+#+ROMAJI: amiageru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2222920-001
+:PROPERTIES:
+:TEXT: 編み上げる
+:END:
+** Written form wf-2222920-002
+:PROPERTIES:
+:TEXT: 編みあげる
+:END:
+** Written form wf-2222920-003
+:PROPERTIES:
+:TEXT: 編上げる
+:END:
+** Reading rd-2222920-001
+:PROPERTIES:
+:TEXT: あみあげる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2222920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cb3c2aa7f998f86aef717afef91778ba4456b360d82c382acfcdac1c0df4f984
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to finish knitting
+** Ukrainian glosses
+*** uk-s-2222920-001-001
+:PROPERTIES:
+:END:
+- text :: довв'язати; закінчити в'язати
+** Learner notes
+*** note-s-2222920-001-001
+:PROPERTIES:
+:END:
+- UK :: Рукоділля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2222920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母は一か月かけて、私のセーターを編み上げた。
+- READING :: はははいっかげつかけて、わたしのせーたーをあみあげた。
+- UK :: Мама цілий місяць в'язала мені светр і нарешті його довв'язала.
+- FOCUS :: 編み上げた
+
+* Sense s-2222920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 214ffcf601acc1e4c4f3ec12b3d6d8bcb2a64460997df88a26ce38480db68557
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to lace from bottom to top
+** Ukrainian glosses
+*** uk-s-2222920-002-001
+:PROPERTIES:
+:END:
+- text :: зашнурувати знизу догори
+** Learner notes
+*** note-s-2222920-002-001
+:PROPERTIES:
+:END:
+- UK :: Взуття.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2222920-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f5fcff306e1bc2ee0f38009a24910caf9bd62a260be07d0407f6cfc76fb9635d
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to finish compiling (e.g. a dictionary)
+- to finish editing
+** Ukrainian glosses
+*** uk-s-2222920-003-001
+:PROPERTIES:
+:END:
+- text :: завершити укладання (словника)
+** Learner notes
+*** note-s-2222920-003-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2222920-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: af6f0e5044d20033c5acfd4367835917096df050cd6af93089b8f17e87fa91dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2222920-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fertig stricken
+** Ukrainian glosses
+
+* Sense s-2222920-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: b92b74fc63e0b6d8251de5a04383f10dd2b76aa8a36d73aa4d972ebd8a180b8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2222920-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einknüpfen
+*** en-s-2222920-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hochschnüren
+*** en-s-2222920-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aufflechten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2222920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2222920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あみあげる
+** Accent accent-rd-2222920-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2222920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あみあげる

@@ -1,0 +1,115 @@
+#+TITLE: フグ毒
+#+JMDICT_ID: 2229030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふぐどく
+#+ROMAJI: fugudoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2229030-001
+:PROPERTIES:
+:TEXT: フグ毒
+:END:
+** Written form wf-2229030-002
+:PROPERTIES:
+:TEXT: ふぐ毒
+:END:
+** Written form wf-2229030-003
+:PROPERTIES:
+:TEXT: 河豚毒
+:END:
+** Reading rd-2229030-001
+:PROPERTIES:
+:TEXT: ふぐどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2229030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec7c1db61b3164eb86bc6553c2ffa7c1c6a47315695a281f28430b412220b11c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- テトロドトキシン
+** English glosses
+- fugu poison
+** Ukrainian glosses
+*** uk-s-2229030-001-001
+:PROPERTIES:
+:END:
+- text :: отрута фугу (тетродотоксин)
+** Learner notes
+*** note-s-2229030-001-001
+:PROPERTIES:
+:END:
+- UK :: Їжа, токсикологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2229030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フグ毒は熱に強く、加熱しても消えない。
+- READING :: ふぐどくはねつにつよく、かねつしてもきえない。
+- UK :: Отрута фугу стійка до тепла й не руйнується під час варіння.
+- FOCUS :: フグ毒
+
+* Sense s-2229030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e1131fc1bf31b4672fb70b4b625b1da08bb3bc3d63c9f0efda2445d1f809164
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tetrodotoxin
+*** en-s-2229030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gift des Kugelfisches
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2229030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2229030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ふぐどく

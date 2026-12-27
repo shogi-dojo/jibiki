@@ -1,0 +1,108 @@
+#+TITLE: 砂八目
+#+JMDICT_ID: 2228090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スナヤツメ
+#+ROMAJI: sunayatsume
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2228090-001
+:PROPERTIES:
+:TEXT: 砂八目
+:END:
+*** Information
+- rK
+** Reading rd-2228090-001
+:PROPERTIES:
+:TEXT: スナヤツメ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2228090-002
+:PROPERTIES:
+:TEXT: すなやつめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2228090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9a33600d724fe694f94e413c13a8ead4e2a3aa79e2af3927dc5e1c40558e6cf9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Far Eastern brook lamprey (Lethenteron reissneri)
+- sand lamprey
+** Ukrainian glosses
+*** uk-s-2228090-001-001
+:PROPERTIES:
+:END:
+- text :: мінога далекосхідна струмкова
+** Learner notes
+*** note-s-2228090-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2228090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: きれいな小川の砂の中に、スナヤツメがすんでいる。
+- READING :: きれいなおがわのすなのなかに、すなやつめがすんでいる。
+- UK :: У піску чистих струмків живе далекосхідна струмкова мінога.
+- FOCUS :: スナヤツメ
+
+* Pronunciation
+** Accent accent-rd-2228090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2228090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: スナヤツメ
+** Accent accent-rd-2228090-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2228090-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すなやつめ

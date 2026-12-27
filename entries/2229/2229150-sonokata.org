@@ -1,0 +1,140 @@
+#+TITLE: その方
+#+JMDICT_ID: 2229150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そのかた
+#+ROMAJI: sonokata
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2229150-001
+:PROPERTIES:
+:TEXT: その方
+:END:
+** Written form wf-2229150-002
+:PROPERTIES:
+:TEXT: 其の方
+:END:
+*** Information
+- rK
+** Reading rd-2229150-001
+:PROPERTIES:
+:TEXT: そのかた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2229150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 238aee51784834d2c2a0c288ba733ed8bf6a151542f9588e95954704992951e2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Miscellaneous and register
+- pol
+** English glosses
+- that person
+- that gentleman
+- that lady
+** Ukrainian glosses
+*** uk-s-2229150-001-001
+:PROPERTIES:
+:END:
+- text :: та людина; той пан; та пані
+** Learner notes
+*** note-s-2229150-001-001
+:PROPERTIES:
+:END:
+- UK :: Ввічливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2229150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その方は、どちらからいらっしゃいましたか。
+- READING :: そのかたは、どちらからいらっしゃいましたか。
+- UK :: Звідки прибула та пані?
+- FOCUS :: その方
+
+* Sense s-2229150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0cb83c1d72c8e72e6fcf7effff5b8252263f50016a660d18fe2fc2ec7c939fb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2229150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: diese Person
+*** en-s-2229150-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: er
+*** en-s-2229150-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2229150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2229150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そのかた
+** Accent accent-rd-2229150-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2229150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そのかた

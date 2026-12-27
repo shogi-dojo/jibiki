@@ -1,0 +1,150 @@
+#+TITLE: 衣虱
+#+JMDICT_ID: 2230850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ころもじらみ
+#+ROMAJI: koromojirami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2230850-001
+:PROPERTIES:
+:TEXT: 衣虱
+:END:
+** Reading rd-2230850-001
+:PROPERTIES:
+:TEXT: ころもじらみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2230850-002
+:PROPERTIES:
+:TEXT: コロモジラミ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2230850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fbd52ecf17d2a07da0598d3bc5d2c37071861c4f3cc69e3ce85ade2f68cd937e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- body louse (Pediculus humanus humanus)
+- body lice
+** Ukrainian glosses
+*** uk-s-2230850-001-001
+:PROPERTIES:
+:END:
+- text :: воша платтяна
+** Learner notes
+*** note-s-2230850-001-001
+:PROPERTIES:
+:END:
+- UK :: Комахи; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2230850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔は、コロモジラミが病気を広めることがあった。
+- READING :: むかしは、ころもじらみがびょうきをひろめることがあった。
+- UK :: Колись платтяні воші поширювали хвороби.
+- FOCUS :: コロモジラミ
+
+* Sense s-2230850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a8ae302fb74ee1891c5342ea2a5e4503c680f010950f5f44616dea8eee8b97eb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2230850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Körperlaus
+*** en-s-2230850-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pediculus humanus corporis
+** Ukrainian glosses
+
+* Sense s-2230850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3109ab1effc6f85533205519525c950071639b1be880df9a4f85aaea483a6ae0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2230850-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: piojo(s) del cuerpo (Pediculus humanus humanus)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2230850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2230850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ころもじらみ
+** Accent accent-rd-2230850-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2230850-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: コロモジラミ

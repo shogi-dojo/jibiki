@@ -1,0 +1,97 @@
+#+TITLE: 面積速度
+#+JMDICT_ID: 2225690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めんせきそくど
+#+ROMAJI: mensekisokudo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2225690-001
+:PROPERTIES:
+:TEXT: 面積速度
+:END:
+** Reading rd-2225690-001
+:PROPERTIES:
+:TEXT: めんせきそくど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2225690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0df8b5c82db13c71b53bbd6c990a9e0086f70a5130c41bdf95dfa3498eef76f0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- areal velocity
+** Ukrainian glosses
+*** uk-s-2225690-001-001
+:PROPERTIES:
+:END:
+- text :: секторна швидкість
+** Learner notes
+*** note-s-2225690-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика, астрономія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2225690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 惑星の面積速度は、軌道のどこでも同じだ。
+- READING :: わくせいのめんせきそくどは、きどうのどこでもおなじだ。
+- UK :: Секторна швидкість планети однакова в будь-якій точці орбіти.
+- FOCUS :: 面積速度
+
+* Sense s-2225690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 04e5470e220d209e665f6de7d8637670c7d20ab257548b0b1e192866c2b89fd9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2225690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flächengeschwindigkeit (Fläche, die der Fahrstrahl eines bewegten Punktes in einer Zeiteinheit überstreicht)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2225690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2225690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: めんせきそくど

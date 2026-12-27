@@ -1,0 +1,105 @@
+#+TITLE: 条黒白蝶
+#+JMDICT_ID: 2230800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すじぐろしろちょう
+#+ROMAJI: sujiguroshirochou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2230800-001
+:PROPERTIES:
+:TEXT: 条黒白蝶
+:END:
+** Reading rd-2230800-001
+:PROPERTIES:
+:TEXT: すじぐろしろちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2230800-002
+:PROPERTIES:
+:TEXT: スジグロシロチョウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2230800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 651ebb25c413d8daa0fd84070692f3bf6983e06a254f9635aef124ae843014f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Pieris melete (species of cabbage white butterfly)
+** Ukrainian glosses
+*** uk-s-2230800-001-001
+:PROPERTIES:
+:END:
+- text :: біланка Pieris melete
+** Learner notes
+*** note-s-2230800-001-001
+:PROPERTIES:
+:END:
+- UK :: Метелик; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2230800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山の道で、スジグロシロチョウがひらひらと飛んでいた。
+- READING :: やまのみちで、すじぐろしろちょうがひらひらととんでいた。
+- UK :: На гірській стежці пурхала біланка з темними жилками.
+- FOCUS :: スジグロシロチョウ
+
+* Pronunciation
+** Accent accent-rd-2230800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2230800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: すじぐろしろちょう
+** Accent accent-rd-2230800-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2230800-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: スジグロシロチョウ

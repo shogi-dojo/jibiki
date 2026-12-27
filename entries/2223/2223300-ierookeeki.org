@@ -1,0 +1,109 @@
+#+TITLE: イエローケーキ
+#+JMDICT_ID: 2223300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イエローケーキ
+#+ROMAJI: ierookeeki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2223300-001
+:PROPERTIES:
+:TEXT: イエローケーキ
+:NO_KANJI: false
+:END:
+
+* Sense s-2223300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 21511b17caba1fedb03a621876c14db9eb3994a9d666a72dd0b469dcd630fcb7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- yellowcake
+** Ukrainian glosses
+*** uk-s-2223300-001-001
+:PROPERTIES:
+:END:
+- text :: жовтий кек (урановий концентрат)
+** Learner notes
+*** note-s-2223300-001-001
+:PROPERTIES:
+:END:
+- UK :: Ядерна енергетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2223300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウラン鉱石は精錬されて、イエローケーキになる。
+- READING :: うらんこうせきはせいれんされて、いえろーけーきになる。
+- UK :: Уранову руду збагачують і отримують жовтий кек.
+- FOCUS :: イエローケーキ
+
+* Sense s-2223300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ddf42bca36ad4c22379a8a55550d645b91cc03ab5351114aa1d66b9ad09cd8b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2223300-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {nat.} uraniumconcentraat
+** Ukrainian glosses
+
+* Sense s-2223300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d3a3db14b439b3bb9aac66cd4e6cf17d44487726399ccf16acfa0a9fbd269133
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2223300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Yellowcake (Zwischenprodukt bei der Urangewinnung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2223300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2223300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イエローケーキ

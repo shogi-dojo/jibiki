@@ -1,0 +1,192 @@
+#+TITLE: 疣々
+#+JMDICT_ID: 2222820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イボイボ
+#+ROMAJI: iboibo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2222820-001
+:PROPERTIES:
+:TEXT: 疣々
+:END:
+*** Information
+- rK
+** Written form wf-2222820-002
+:PROPERTIES:
+:TEXT: 疣疣
+:END:
+*** Information
+- sK
+** Reading rd-2222820-001
+:PROPERTIES:
+:TEXT: イボイボ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2222820-002
+:PROPERTIES:
+:TEXT: いぼいぼ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2222820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 25ad5865908f47ef9d0afb5c4c5152ffba4778d21375e75af7110843fd04c827
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- warts
+- wart-like bumps
+** Ukrainian glosses
+*** uk-s-2222820-001-001
+:PROPERTIES:
+:END:
+- text :: бородавки; пухирці; пупирчаста поверхня
+** Learner notes
+*** note-s-2222820-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне; зазвичай катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2222820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このマッサージボールは表面がイボイボになっている。
+- READING :: このまっさーじぼーるはひょうめんがいぼいぼになっている。
+- UK :: Поверхня цього масажного м'ячика вся в пупирцях.
+- FOCUS :: イボイボ
+
+* Sense s-2222820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 05b88cd2439bac9d1a7844b18731b8712a68dcbb58109a5e72b9b206c4e0a4e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2222820-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: noppen
+*** en-s-2222820-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {タコの～} zuignappen
+*** en-s-2222820-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {キュウリの～} uitsteeksels
+** Ukrainian glosses
+
+* Sense s-2222820-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8569d6fa89ce1213be72275465af757d4e98392b732e5cae473243f26c089d78
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2222820-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Warzen
+** Ukrainian glosses
+
+* Sense s-2222820-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: a64dc4b48935fbf20dc9c5bdff15ab1ce505347a58cd3ebe388080f59c0434ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2222820-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erhabene Punkte
+*** en-s-2222820-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etw. Warzenartigens
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2222820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2222820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イボイボ
+** Accent accent-rd-2222820-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2222820-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いぼいぼ

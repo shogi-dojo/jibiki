@@ -1,0 +1,152 @@
+#+TITLE: 遠点
+#+JMDICT_ID: 2225010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんてん
+#+ROMAJI: enten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2225010-001
+:PROPERTIES:
+:TEXT: 遠点
+:END:
+** Reading rd-2225010-001
+:PROPERTIES:
+:TEXT: えんてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2225010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f5b7d27e773d4177914d917bd2a14aa8b83d49015140a8e5f0f1af050601939
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 近点・きんてん・1
+** English glosses
+- far point (farthest point at which an object can be brought into focus by the eye)
+** Ukrainian glosses
+*** uk-s-2225010-001-001
+:PROPERTIES:
+:END:
+- text :: далека точка ясного бачення
+** Learner notes
+*** note-s-2225010-001-001
+:PROPERTIES:
+:END:
+- UK :: Офтальмологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2225010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 近視の人は、遠点が目に近いので遠くがぼやけて見える。
+- READING :: きんしのひとは、えんてんがめにちかいのでとおくがぼやけてみえる。
+- UK :: У короткозорих далека точка ясного бачення близько до ока, тож далекі предмети розмиті.
+- FOCUS :: 遠点
+
+* Sense s-2225010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b0a8ba05fca80b21aa3810bab3ebdb7d6224a5d390fc74e0697eb5e4cd767fac
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- astron
+*** Cross-references
+- 近点・きんてん・2
+** English glosses
+- apoapsis
+** Ukrainian glosses
+*** uk-s-2225010-002-001
+:PROPERTIES:
+:END:
+- text :: апоцентр (найвіддаленіша точка орбіти)
+** Learner notes
+*** note-s-2225010-002-001
+:PROPERTIES:
+:END:
+- UK :: Астрономія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2225010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 48789504f4ede29a1132902b5472395d7c380befeeca6cb4364281560a772ac7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2225010-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fernpunkt
+*** en-s-2225010-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Punctum remotum
+** Ukrainian glosses
+
+* Sense s-2225010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: d17bc1f66081d9482c1b2b926d6ef47cc0dbdb500b2fcfdf18b3760a8364a6c4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2225010-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Apoapsis (größte der beiden Apsiden)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2225010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2225010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: えんてん

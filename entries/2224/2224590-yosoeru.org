@@ -1,0 +1,126 @@
+#+TITLE: 寄える
+#+JMDICT_ID: 2224590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よそえる
+#+ROMAJI: yosoeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2224590-001
+:PROPERTIES:
+:TEXT: 寄える
+:END:
+** Written form wf-2224590-002
+:PROPERTIES:
+:TEXT: 比える
+:END:
+** Reading rd-2224590-001
+:PROPERTIES:
+:TEXT: よそえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2224590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: df1b771e9464fa63c14ec0e3b5fc7c938a3e46a4481e2e4ab25bde67c4abb33b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+*** Miscellaneous and register
+- uk
+** English glosses
+- to compare
+- to liken
+** Ukrainian glosses
+*** uk-s-2224590-001-001
+:PROPERTIES:
+:END:
+- text :: порівнювати; уподібнювати
+** Learner notes
+*** note-s-2224590-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; зазвичай каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2224590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の歌人は、恋の悩みを秋の露によそえて詠んだ。
+- READING :: むかしのかじんは、こいのなやみをあきのつゆによそえてよんだ。
+- UK :: Давні поети уподібнювали любовні муки осінній росі.
+- FOCUS :: よそえて
+
+* Sense s-2224590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2d9ad2803d0396c422c936703f89dcbaa94405be6a36dd59b1a000347a6e3b3c
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+** English glosses
+- to use as a pretext
+** Ukrainian glosses
+*** uk-s-2224590-002-001
+:PROPERTIES:
+:END:
+- text :: використати як привід
+** Learner notes
+*** note-s-2224590-002-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2224590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2224590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: よそえる
+** Accent accent-rd-2224590-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2224590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: よそえる

@@ -1,0 +1,105 @@
+#+TITLE: 円錐面
+#+JMDICT_ID: 2225170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんすいめん
+#+ROMAJI: ensuimen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2225170-001
+:PROPERTIES:
+:TEXT: 円錐面
+:END:
+** Reading rd-2225170-001
+:PROPERTIES:
+:TEXT: えんすいめん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2225170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e94932f2a3adfbcdf1da5bb594286500e2da1589773ad65070feb37941f4c69e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (circular) conical surface
+** Ukrainian glosses
+*** uk-s-2225170-001-001
+:PROPERTIES:
+:END:
+- text :: конічна поверхня
+** Learner notes
+*** note-s-2225170-001-001
+:PROPERTIES:
+:END:
+- UK :: Математика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2225170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アイスのコーンの外側は、円錐面になっている。
+- READING :: あいすのこーんのそとがわは、えんすいめんになっている。
+- UK :: Зовнішній бік ріжка для морозива — конічна поверхня.
+- FOCUS :: 円錐面
+
+* Sense s-2225170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 00671e27ee45fce0ce0322f4c17daf1aa7cb5330551e6ae779a4c27e33a775d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2225170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kegelfläche
+*** en-s-2225170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kegeloberfläche
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2225170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2225170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: えんすいめん
