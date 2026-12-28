@@ -1,0 +1,62 @@
+#+TITLE: 位置認識
+#+JMDICT_ID: 2512120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いちにんしき
+#+ROMAJI: ichininshiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2512120-001
+:PROPERTIES:
+:TEXT: 位置認識
+:END:
+** Reading rd-2512120-001
+:PROPERTIES:
+:TEXT: いちにんしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2512120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9d2965feb1707ea382a7cab4da2dc6dd767437a9c36d8f81adac57aded762287
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- position recognition (in a device or system)
+- location awareness
+** Ukrainian glosses
+*** uk-s-2512120-001-001
+:PROPERTIES:
+:END:
+- text :: визначення положення; розпізнавання місцезнаходження
+** Learner notes
+*** note-s-2512120-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін робототехніки й навігації: пристрій сам з'ясовує, де він перебуває.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2512120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ロボット掃除機は位置認識の技術で部屋の中を移動する。
+- READING :: ろぼっとそうじきはいちにんしきのぎじゅつでへやのなかをいどうする。
+- UK :: Робот-пилосос пересувається кімнатою завдяки технології визначення положення.
+- FOCUS :: 位置認識
+
