@@ -1,0 +1,62 @@
+#+TITLE: 制約充足問題
+#+JMDICT_ID: 2544960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいやくじゅうそくもんだい
+#+ROMAJI: seiyakujuusokumondai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2544960-001
+:PROPERTIES:
+:TEXT: 制約充足問題
+:END:
+** Reading rd-2544960-001
+:PROPERTIES:
+:TEXT: せいやくじゅうそくもんだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2544960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d4ded7212c1366d5692ffec58f80ae166ffe7c6e5bb8959a1c35e8b4750835b6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- constraint satisfaction problem (esp. in AI)
+- CSP
+** Ukrainian glosses
+*** uk-s-2544960-001-001
+:PROPERTIES:
+:END:
+- text :: задача задоволення обмежень
+** Learner notes
+*** note-s-2544960-001-001
+:PROPERTIES:
+:END:
+- UK :: Класичні приклади — судоку, розфарбовування графа й укладання розкладів; англійська абревіатура CSP.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2544960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 時間割の作成は制約充足問題の一種だ。
+- READING :: じかんわりのさくせいはせいやくじゅうそくもんだいのいっしゅだ。
+- UK :: Укладання розкладу занять — різновид задачі задоволення обмежень.
+- FOCUS :: 制約充足問題
+
