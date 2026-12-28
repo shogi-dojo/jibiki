@@ -1,0 +1,107 @@
+#+TITLE: 付子
+#+JMDICT_ID: 2426060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶし
+#+ROMAJI: bushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2426060-001
+:PROPERTIES:
+:TEXT: 付子
+:END:
+** Written form wf-2426060-002
+:PROPERTIES:
+:TEXT: 附子
+:END:
+** Reading rd-2426060-001
+:PROPERTIES:
+:TEXT: ぶし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2426060-002
+:PROPERTIES:
+:TEXT: ぶす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2426060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 39c1eec253d9165920934a02cae26a2a17a616fded1dc12e792935403ba78828
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dried aconite root
+** Ukrainian glosses
+*** uk-s-2426060-001-001
+:PROPERTIES:
+:END:
+- text :: висушений корінь аконіту
+** Learner notes
+*** note-s-2426060-001-001
+:PROPERTIES:
+:END:
+- UK :: Отруйний і водночас лікарський засіб кампо; пишуть також 附子. Читання ぶす означає саму отруту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2426060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 付子は漢方薬として使われるが、毒性が強い。
+- READING :: ぶしはかんぽうやくとしてつかわれるが、どくせいがつよい。
+- UK :: Корінь аконіту використовують у кампо, але він дуже отруйний.
+- FOCUS :: 付子
+
+* Pronunciation
+** Accent accent-rd-2426060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2426060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぶし
+** Accent accent-rd-2426060-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2426060-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぶす

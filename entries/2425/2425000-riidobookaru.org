@@ -1,0 +1,105 @@
+#+TITLE: リードボーカル
+#+JMDICT_ID: 2425000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リードボーカル
+#+ROMAJI: riidobookaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2425000-001
+:PROPERTIES:
+:TEXT: リードボーカル
+:NO_KANJI: false
+:END:
+** Reading rd-2425000-002
+:PROPERTIES:
+:TEXT: リード・ボーカル
+:NO_KANJI: false
+:END:
+
+* Sense s-2425000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6edb011082e91d2d5296d20fee4baf9cf3e4f83f0281553f7adb765a5023b930
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2425000-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: lead vocal
+** English glosses
+- lead vocalist
+- main vocalist
+** Ukrainian glosses
+*** uk-s-2425000-001-001
+:PROPERTIES:
+:END:
+- text :: соліст; головний вокаліст
+** Learner notes
+*** note-s-2425000-001-001
+:PROPERTIES:
+:END:
+- UK :: Також сама головна вокальна партія; у розмові часто просто ボーカル, а бек-вокал — コーラス.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2425000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女はバンドでリードボーカルを担当している。
+- READING :: かのじょはばんどでりーどぼーかるをたんとうしている。
+- UK :: У гурті вона співає головну партію.
+- FOCUS :: リードボーカル
+
+* Sense s-2425000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 400fe29ccb6b8e21e3cfe60e028cc0082795e3a08034822cc6b6566dbb2a6f86
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2425000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lead-Gesang
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2425000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2425000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: リードボーカル

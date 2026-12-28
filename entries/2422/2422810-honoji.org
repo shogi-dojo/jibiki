@@ -1,0 +1,141 @@
+#+TITLE: ほの字
+#+JMDICT_ID: 2422810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほのじ
+#+ROMAJI: honoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2422810-001
+:PROPERTIES:
+:TEXT: ほの字
+:END:
+** Written form wf-2422810-002
+:PROPERTIES:
+:TEXT: ホの字
+:END:
+** Reading rd-2422810-001
+:PROPERTIES:
+:TEXT: ほのじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2422810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7a259dc465782246f3a728d390efa54479f181845c4c0a085b9d8773959e7570
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+*** Sense information
+- from the first character of ほれる
+*** Cross-references
+- 惚れる・1
+** English glosses
+- the L-word (i.e. love)
+- being in love
+** Ukrainian glosses
+*** uk-s-2422810-001-001
+:PROPERTIES:
+:END:
+- text :: закоханість; «та сама буква» (про кохання)
+** Learner notes
+*** note-s-2422810-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне жартівливе слово від першого складу 惚れる; типово 〜にほの字だ «закохатися в когось».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2422810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの二人、お互いにほの字みたいだね。
+- READING :: あのふたり、おたがいにほのじみたいだね。
+- UK :: Схоже, ці двоє закохані одне в одного.
+- FOCUS :: ほの字
+
+* Sense s-2422810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a9db120672967b6171bf4d2c34b95e5bb6cabb4c66a5c4b2a5e303fbd432a61e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2422810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verliebtsein
+*** en-s-2422810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verknalltsein
+** Ukrainian glosses
+
+* Sense s-2422810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 8fb356234b29cd0fec7886e3af6e5e80d288da4f3b2b70959e664f9373e4c337
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2422810-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verliebtheit
+*** en-s-2422810-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verknalltheit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2422810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2422810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほのじ

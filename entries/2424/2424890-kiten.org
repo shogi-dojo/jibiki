@@ -1,0 +1,104 @@
+#+TITLE: 輝点
+#+JMDICT_ID: 2424890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きてん
+#+ROMAJI: kiten
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2424890-001
+:PROPERTIES:
+:TEXT: 輝点
+:END:
+** Reading rd-2424890-001
+:PROPERTIES:
+:TEXT: きてん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2424890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3af7fa83cfc1a8d92022524afe305044f4fa1209baf1f0dae62a28873124f91d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- light spot (e.g. a blip on radar)
+- luminous dot
+** Ukrainian glosses
+*** uk-s-2424890-001-001
+:PROPERTIES:
+:END:
+- text :: світла точка; яскрава цятка (на екрані радара тощо)
+** Learner notes
+*** note-s-2424890-001-001
+:PROPERTIES:
+:END:
+- UK :: Уживається також у медичній візуалізації — про яскраві ділянки на знімках УЗД чи МРТ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2424890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e3a0aa12ed3f44a783bccf28377c593088efefa44596bdfe0a9bf17cb23504a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- always-on pixel (as a defect in LCD displays)
+- stuck pixel
+** Ukrainian glosses
+*** uk-s-2424890-002-001
+:PROPERTIES:
+:END:
+- text :: битий піксель, що постійно світиться
+** Learner notes
+*** note-s-2424890-002-001
+:PROPERTIES:
+:END:
+- UK :: Протилежне — 黒点 «темний, мертвий піксель»; виробники часто не вважають один-два такі пікселі браком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2424890-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しいモニターに輝点が一つあった。
+- READING :: あたらしいもにたーにきてんがひとつあった。
+- UK :: На новому моніторі виявився один битий піксель, що весь час світиться.
+- FOCUS :: 輝点
+
+* Pronunciation
+** Accent accent-rd-2424890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2424890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: きてん

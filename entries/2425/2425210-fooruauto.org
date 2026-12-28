@@ -1,0 +1,108 @@
+#+TITLE: フォールアウト
+#+JMDICT_ID: 2425210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: フォールアウト
+#+ROMAJI: fooruauto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2425210-001
+:PROPERTIES:
+:TEXT: フォールアウト
+:NO_KANJI: false
+:END:
+** Reading rd-2425210-002
+:PROPERTIES:
+:TEXT: フォルアウト
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2425210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5fb11d58cc58e4c9e23f40fb523a4df774de01d489a99eca99ac0ea68418a209
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fallout (atomic, radioactive, etc.)
+- fall-out
+- fall out
+** Ukrainian glosses
+*** uk-s-2425210-001-001
+:PROPERTIES:
+:END:
+- text :: радіоактивні опади; випадання (радіоактивних) опадів
+** Learner notes
+*** note-s-2425210-001-001
+:PROPERTIES:
+:END:
+- UK :: Слово з фахових текстів і назв; у пресі частіше кажуть 放射性降下物 або образно 死の灰.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2425210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 核実験によるフォールアウトが世界中に広がった。
+- READING :: かくじっけんによるふぉーるあうとがせかいじゅうにひろがった。
+- UK :: Радіоактивні опади від ядерних випробувань поширилися по всьому світу.
+- FOCUS :: フォールアウト
+
+* Sense s-2425210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4b0d33fcb13be3773c6b7c858615868382e3d9def550c397bced6e8c5aaa358b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2425210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fallout
+*** en-s-2425210-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: radioaktiver Niederschlag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2425210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2425210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: フォールアウト

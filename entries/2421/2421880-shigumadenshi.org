@@ -1,0 +1,79 @@
+#+TITLE: σ電子
+#+JMDICT_ID: 2421880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シグマでんし
+#+ROMAJI: shigumadenshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2421880-001
+:PROPERTIES:
+:TEXT: σ電子
+:END:
+** Reading rd-2421880-001
+:PROPERTIES:
+:TEXT: シグマでんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2421880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb8b2f4bc4bc93db21cd65efb5d670442c2db5c0ae38335b2ac08d56d0d6b266
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sigma electron
+** Ukrainian glosses
+*** uk-s-2421880-001-001
+:PROPERTIES:
+:END:
+- text :: сигма-електрон; σ-електрон
+** Learner notes
+*** note-s-2421880-001-001
+:PROPERTIES:
+:END:
+- UK :: Електрон, що бере участь в утворенні σ-зв'язку, розташованого вздовж осі між ядрами; на відміну від π-електрона.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2421880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: σ電子は原子間の単結合を作る。
+- READING :: しぐまでんしはげんしかんのたんけつごうをつくる。
+- UK :: Сигма-електрони утворюють одинарні зв'язки між атомами.
+- FOCUS :: σ電子
+
+* Pronunciation
+** Accent accent-rd-2421880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2421880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シグマでんし

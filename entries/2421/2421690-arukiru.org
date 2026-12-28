@@ -1,0 +1,91 @@
+#+TITLE: アルキル
+#+JMDICT_ID: 2421690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アルキル
+#+ROMAJI: arukiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2421690-001
+:PROPERTIES:
+:TEXT: アルキル
+:NO_KANJI: false
+:END:
+
+* Sense s-2421690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f77ba3f04096d546ffda7cf828d4e22e51d3235b3177463ff0f2760240ed6e60
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- alkyl
+** Ukrainian glosses
+*** uk-s-2421690-001-001
+:PROPERTIES:
+:END:
+- text :: алкіл
+** Learner notes
+*** note-s-2421690-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальна назва залишків алканів (метил, етил, пропіл тощо); у формулах позначають літерою R.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2421690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アルキルは鎖状の炭化水素から水素を一つ取った部分だ。
+- READING :: あるきるはさじょうのたんかすいそからすいそをひとつとったぶぶんだ。
+- UK :: Алкіл — це залишок ланцюгового вуглеводню без одного атома Гідрогену.
+- FOCUS :: アルキル
+
+* Sense s-2421690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9d33aef04761e94715527c00642b757a715f69301297f4eab61ba2a62924fa8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2421690-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Alkyl (Bez. f. Radikale z. B. der Methyl- od. Athyl-Gruppe)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2421690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2421690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アルキル

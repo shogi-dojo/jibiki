@@ -1,0 +1,114 @@
+#+TITLE: 染色質
+#+JMDICT_ID: 2422580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんしょくしつ
+#+ROMAJI: senshokushitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2422580-001
+:PROPERTIES:
+:TEXT: 染色質
+:END:
+** Reading rd-2422580-001
+:PROPERTIES:
+:TEXT: せんしょくしつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2422580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 343a8d2fc1c71e36f727cf33484a739d24bd02446e88b0bdb12e82c4b9eaf869
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chromatin
+** Ukrainian glosses
+*** uk-s-2422580-001-001
+:PROPERTIES:
+:END:
+- text :: хроматин
+** Learner notes
+*** note-s-2422580-001-001
+:PROPERTIES:
+:END:
+- UK :: Старіший японський термін; назва походить від того, що ця речовина добре забарвлюється барвниками.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2422580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 核の中の染色質は分裂期に凝縮して染色体になる。
+- READING :: かくのなかのせんしょくしつはぶんれつきにぎょうしゅくしてせんしょくたいになる。
+- UK :: Хроматин у ядрі під час поділу ущільнюється й утворює хромосоми.
+- FOCUS :: 染色質
+
+* Sense s-2422580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 391b7627ef8cdecefc16a751c99cb44c2508baf50c678faca3d2f3918ef0a28c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2422580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chromatin (färbbarer Bestandteil des Zellkerns, enthält das Erbgut)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2422580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2422580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せんしょくしつ
+** Accent accent-rd-2422580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2422580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せんしょくしつ

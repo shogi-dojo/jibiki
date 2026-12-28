@@ -1,0 +1,128 @@
+#+TITLE: クロマチン
+#+JMDICT_ID: 2422570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クロマチン
+#+ROMAJI: kuromachin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2422570-001
+:PROPERTIES:
+:TEXT: クロマチン
+:NO_KANJI: false
+:END:
+
+* Sense s-2422570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49ada3154ce91f506d4ca362d5f0e28dd877084486101e16b5914c16d4667939
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 染色質
+** English glosses
+- chromatin
+** Ukrainian glosses
+*** uk-s-2422570-001-001
+:PROPERTIES:
+:END:
+- text :: хроматин
+** Learner notes
+*** note-s-2422570-001-001
+:PROPERTIES:
+:END:
+- UK :: Комплекс ДНК і білків у ядрі; синонім 染色質, але в сучасних текстах частіше трапляється саме クロマチン.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2422570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クロマチンの構造は遺伝子の働きに影響する。
+- READING :: くろまちんのこうぞうはいでんしのはたらきにえいきょうする。
+- UK :: Структура хроматину впливає на роботу генів.
+- FOCUS :: クロマチン
+
+* Sense s-2422570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f2b5668bc43718dfaf5980397571575ca449876adf01b75ea084441c37c7d095
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2422570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chromatin (färbbarer Bestandteil des Zellkerns; enthält das Erbgut)
+** Ukrainian glosses
+
+* Sense s-2422570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1acff3372b6625a79492d96e65e428dec076d5311c787b935f780bfc3d4010c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2422570-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cromatina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2422570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2422570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: クロマチン
+** Accent accent-rd-2422570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2422570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: クロマチン

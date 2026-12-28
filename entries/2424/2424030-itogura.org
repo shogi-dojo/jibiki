@@ -1,0 +1,83 @@
+#+TITLE: 糸倉
+#+JMDICT_ID: 2424030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いとぐら
+#+ROMAJI: itogura
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2424030-001
+:PROPERTIES:
+:TEXT: 糸倉
+:END:
+** Written form wf-2424030-002
+:PROPERTIES:
+:TEXT: 糸蔵
+:END:
+** Reading rd-2424030-001
+:PROPERTIES:
+:TEXT: いとぐら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2424030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bc7ed02d0c6c9a1c60341534793e7b279efa301ef49a7b1bb72bc103a463a89f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pegbox (of a shamisen, etc.)
+** Ukrainian glosses
+*** uk-s-2424030-001-001
+:PROPERTIES:
+:END:
+- text :: кілкова коробка (шамісена тощо)
+** Learner notes
+*** note-s-2424030-001-001
+:PROPERTIES:
+:END:
+- UK :: Частина голівки з отворами, у які вставляють кілки 糸巻き для натягування струн.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2424030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 糸倉に糸巻きが三本差してある。
+- READING :: いとぐらにいとまきがさんぼんさしてある。
+- UK :: У кілкову коробку вставлено три кілки.
+- FOCUS :: 糸倉
+
+* Pronunciation
+** Accent accent-rd-2424030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2424030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いとぐら

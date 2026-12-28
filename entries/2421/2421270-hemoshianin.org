@@ -1,0 +1,91 @@
+#+TITLE: ヘモシアニン
+#+JMDICT_ID: 2421270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヘモシアニン
+#+ROMAJI: hemoshianin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2421270-001
+:PROPERTIES:
+:TEXT: ヘモシアニン
+:NO_KANJI: false
+:END:
+
+* Sense s-2421270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ac9c2f2466f24a95640ccfbda03e6bfbb22df44b0a3b7119b3d8d9b33cbe90e2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hemocyanin
+** Ukrainian glosses
+*** uk-s-2421270-001-001
+:PROPERTIES:
+:END:
+- text :: гемоціанін
+** Learner notes
+*** note-s-2421270-001-001
+:PROPERTIES:
+:END:
+- UK :: Мідьвмісний дихальний пігмент молюсків і членистоногих; через нього їхня кров має блакитний відтінок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2421270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イカの血が青いのはヘモシアニンのせいだ。
+- READING :: いかのちがあおいのはへもしあにんのせいだ。
+- UK :: Кров кальмара синя через гемоціанін.
+- FOCUS :: ヘモシアニン
+
+* Sense s-2421270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: be3ebcc8acae7f1f032dbe5bdb32e90db71ffb57fc1b3cd6ff6704622dc40bf3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2421270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hämocyanin
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2421270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2421270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヘモシアニン

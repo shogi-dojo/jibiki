@@ -1,0 +1,120 @@
+#+TITLE: 電子対
+#+JMDICT_ID: 2421910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんしつい
+#+ROMAJI: denshitsui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2421910-001
+:PROPERTIES:
+:TEXT: 電子対
+:END:
+** Reading rd-2421910-001
+:PROPERTIES:
+:TEXT: でんしつい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2421910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1cc32127405f3e85305f807e0255ca8d4fbf4b690a33d69f2b5bae6da1f05797
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- electron pair
+** Ukrainian glosses
+*** uk-s-2421910-001-001
+:PROPERTIES:
+:END:
+- text :: електронна пара
+** Learner notes
+*** note-s-2421910-001-001
+:PROPERTIES:
+:END:
+- UK :: Два електрони з протилежними спінами на одній орбіталі; буває спільна (у зв'язку) і неподілена.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2421910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 共有結合は二つの原子が電子対を共有してできる。
+- READING :: きょうゆうけつごうはふたつのげんしがでんしついをきょうゆうしてできる。
+- UK :: Ковалентний зв'язок утворюється, коли два атоми мають спільну електронну пару.
+- FOCUS :: 電子対
+
+* Sense s-2421910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3cadb8d62487911a0d657d0a2c2184bfb3e2afbf3c61534448edb8bda32dfa22
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Cooper pair
+** Ukrainian glosses
+*** uk-s-2421910-002-001
+:PROPERTIES:
+:END:
+- text :: куперівська пара
+** Learner notes
+*** note-s-2421910-002-001
+:PROPERTIES:
+:END:
+- UK :: Термін фізики надпровідності: пара електронів, зв'язаних через коливання кристалічної ґратки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2421910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 30d1bf56421cfe1c7a5cefb35942b0d3d07f0c730cbd8c7c8a0154a693ab36cb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2421910-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Elektronenpaar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2421910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2421910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: でんしつい
