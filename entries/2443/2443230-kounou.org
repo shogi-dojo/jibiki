@@ -1,0 +1,98 @@
+#+TITLE: 貢納
+#+JMDICT_ID: 2443230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうのう
+#+ROMAJI: kounou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2443230-001
+:PROPERTIES:
+:TEXT: 貢納
+:END:
+** Reading rd-2443230-001
+:PROPERTIES:
+:TEXT: こうのう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2443230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c600ca9830e001b13f4aaf61b1c94c19862dfe394deb0262e530041faeaa30a9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- paying a tribute
+** Ukrainian glosses
+*** uk-s-2443230-001-001
+:PROPERTIES:
+:END:
+- text :: сплата данини; данина; сплачувати данину
+** Learner notes
+*** note-s-2443230-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін про підвладні народи чи держави; близьке 朝貢 стосується саме данини китайському імператору.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2443230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 周辺の国々は皇帝に貢納していた。
+- READING :: しゅうへんのくにぐにはこうていにこうのうしていた。
+- UK :: Сусідні країни сплачували данину імператорові.
+- FOCUS :: 貢納して
+
+* Sense s-2443230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7bac30c43e1688d4dbafde543c166323643f2754fb0f58bd37c58f795f4b6369
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2443230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tribut
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2443230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2443230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうのう

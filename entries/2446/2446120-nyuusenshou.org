@@ -1,0 +1,96 @@
+#+TITLE: 乳腺症
+#+JMDICT_ID: 2446120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にゅうせんしょう
+#+ROMAJI: nyuusenshou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2446120-001
+:PROPERTIES:
+:TEXT: 乳腺症
+:END:
+** Reading rd-2446120-001
+:PROPERTIES:
+:TEXT: にゅうせんしょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2446120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e7581ec9b8f13967069293e8bee6fd59b9a518f68d99c74c32b596a6bb1aacf9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mastopathy
+** Ukrainian glosses
+*** uk-s-2446120-001-001
+:PROPERTIES:
+:END:
+- text :: мастопатія
+** Learner notes
+*** note-s-2446120-001-001
+:PROPERTIES:
+:END:
+- UK :: Доброякісні зміни тканини молочної залози з ущільненнями й болем, часто пов'язані з гормональним циклом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2446120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検診で乳腺症と言われたが、心配はいらないそうだ。
+- READING :: けんしんでにゅうせんしょうといわれたが、しんぱいはいらないそうだ。
+- UK :: На огляді в мене виявили мастопатію, але кажуть, що хвилюватися не варто.
+- FOCUS :: 乳腺症
+
+* Pronunciation
+** Accent accent-rd-2446120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2446120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: にゅうせんしょう
+** Accent accent-rd-2446120-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2446120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: にゅうせんしょう

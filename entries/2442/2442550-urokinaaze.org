@@ -1,0 +1,91 @@
+#+TITLE: ウロキナーゼ
+#+JMDICT_ID: 2442550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウロキナーゼ
+#+ROMAJI: urokinaaze
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2442550-001
+:PROPERTIES:
+:TEXT: ウロキナーゼ
+:NO_KANJI: false
+:END:
+
+* Sense s-2442550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a4d2044192c58b34da9d3a1b751d12692d8e734b96ac7767e415c4790cf1ccf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- urokinase
+** Ukrainian glosses
+*** uk-s-2442550-001-001
+:PROPERTIES:
+:END:
+- text :: урокіназа
+** Learner notes
+*** note-s-2442550-001-001
+:PROPERTIES:
+:END:
+- UK :: Уперше виділена із сечі (звідси ウロ-); застосовують як тромболітик при тромбозах та інфарктах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2442550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 血栓を溶かすためにウロキナーゼが投与された。
+- READING :: けっせんをとかすためにうろきなーぜがとうよされた。
+- UK :: Щоб розчинити тромб, пацієнтові ввели урокіназу.
+- FOCUS :: ウロキナーゼ
+
+* Sense s-2442550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 586ded8b4e87ee1d097bb5a9f2d6310eb6e4ee8d9710ece7ec99624cbcf12703
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2442550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Urokinase
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2442550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2442550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ウロキナーゼ

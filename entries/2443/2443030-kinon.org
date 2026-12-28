@@ -1,0 +1,109 @@
+#+TITLE: キノン
+#+JMDICT_ID: 2443030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キノン
+#+ROMAJI: kinon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2443030-001
+:PROPERTIES:
+:TEXT: キノン
+:NO_KANJI: false
+:END:
+
+* Sense s-2443030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8cca1786bdb84191d4c8ee8761eca453f8526cafde8edbde63b618c3018d7993
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- quinone
+** Ukrainian glosses
+*** uk-s-2443030-001-001
+:PROPERTIES:
+:END:
+- text :: хінон
+** Learner notes
+*** note-s-2443030-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальна назва класу органічних сполук; хінони беруть участь в окисно-відновних реакціях у клітинах і служать сировиною для барвників.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2443030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キノンは酸化還元反応で重要な役割を果たす。
+- READING :: きのんはさんかかんげんはんのうでじゅうようなやくわりをはたす。
+- UK :: Хінони відіграють важливу роль в окисно-відновних реакціях.
+- FOCUS :: キノン
+
+* Sense s-2443030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aaa217a7dd983613e2d00c980662d5739b58fb2392444fba9f219ed41c9fe4c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2443030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chinon (gelb bis rot gefärbte Verbindung mit hoher Reaktionsbereitschaft)
+** Ukrainian glosses
+
+* Sense s-2443030-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d629a1eea0c9bea235b2aac539dda59741382c8469fbf331fd1e154b9bb646da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2443030-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: quinona
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2443030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2443030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キノン

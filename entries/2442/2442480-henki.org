@@ -1,0 +1,117 @@
+#+TITLE: 偏諱
+#+JMDICT_ID: 2442480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんき
+#+ROMAJI: henki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2442480-001
+:PROPERTIES:
+:TEXT: 偏諱
+:END:
+** Reading rd-2442480-001
+:PROPERTIES:
+:TEXT: へんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2442480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b7748491d96cef893026626c845861cc421e411615595be5a3ee5e98d8d47e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 偏諱を賜う
+** English glosses
+- one kanji in the name of a nobleperson (with a multiple-kanji name)
+** Ukrainian glosses
+*** uk-s-2442480-001-001
+:PROPERTIES:
+:END:
+- text :: ієрогліф з імені знатної особи
+** Learner notes
+*** note-s-2442480-001-001
+:PROPERTIES:
+:END:
+- UK :: Самураї отримували такий ієрогліф від сюзерена для власного імені як особливу ласку: 偏諱を賜る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2442480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 元服の際、主君から偏諱を賜った。
+- READING :: げんぷくのさい、しゅくんからへんきをたまわった。
+- UK :: На церемонії повноліття юнак отримав від сюзерена ієрогліф з його імені.
+- FOCUS :: 偏諱
+
+* Sense s-2442480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fb19fe1c9da3a0a41bfe402be2fb5de21d55cf9c43853abb1046e6a54d840f73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2442480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ein Zeichen eines Namens, der eigentlich aus mehreren Zeichen besteht
+** Ukrainian glosses
+
+* Sense s-2442480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c8d7bbeb70f9374475a47ae6ccb5e73141d087decb7f8880e1e74ad75b875563
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2442480-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vermeidung der Aussprache eines Zeichens im Namen einer hochrangigen Person (nach dem entsprechenden Brauch im alten China)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2442480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2442480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: へんき

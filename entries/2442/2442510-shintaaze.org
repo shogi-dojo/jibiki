@@ -1,0 +1,91 @@
+#+TITLE: シンターゼ
+#+JMDICT_ID: 2442510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シンターゼ
+#+ROMAJI: shintaaze
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2442510-001
+:PROPERTIES:
+:TEXT: シンターゼ
+:NO_KANJI: false
+:END:
+
+* Sense s-2442510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d975ad1bfe4a78fe1c4552910d976307a7b50cea9c90d2fbed8f0aa09e95a920
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- synthase
+** Ukrainian glosses
+*** uk-s-2442510-001-001
+:PROPERTIES:
+:END:
+- text :: синтаза
+** Learner notes
+*** note-s-2442510-001-001
+:PROPERTIES:
+:END:
+- UK :: На відміну від синтетази, каталізує синтез без енергії АТФ; відомий виняток у назві — АТФ-синтаза.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2442510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 細胞内ではさまざまなシンターゼが働いている。
+- READING :: さいぼうないではさまざまなしんたーぜがはたらいている。
+- UK :: У клітині працюють найрізноманітніші синтази.
+- FOCUS :: シンターゼ
+
+* Sense s-2442510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8a3f71c3a7b675f46d4324f2386f4749d9bd2e9932f5613086f4c41204952067
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2442510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Synthase (Enzym)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2442510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2442510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: シンターゼ

@@ -1,0 +1,131 @@
+#+TITLE: 白鶺鴒
+#+JMDICT_ID: 2444660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はくせきれい
+#+ROMAJI: hakusekirei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2444660-001
+:PROPERTIES:
+:TEXT: 白鶺鴒
+:END:
+** Reading rd-2444660-001
+:PROPERTIES:
+:TEXT: はくせきれい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2444660-002
+:PROPERTIES:
+:TEXT: ハクセキレイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2444660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 221b1881ca4a4c1f88283d4a80551f624fb080344efe15c380d5e17693b97303
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- black-backed wagtail (Motacilla alba lugens)
+** Ukrainian glosses
+*** uk-s-2444660-001-001
+:PROPERTIES:
+:END:
+- text :: біла плиска (далекосхідний підвид)
+** Learner notes
+*** note-s-2444660-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою; звичайний птах японських міст, часто бігає по паркінгах і дахах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2444660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ハクセキレイが尾を上下に振りながら歩いている。
+- READING :: はくせきれいがおをじょうげにふりながらあるいている。
+- UK :: Біла плиска ходить, похитуючи хвостом угору-вниз.
+- FOCUS :: ハクセキレイ
+
+* Sense s-2444660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d97cbfbea1ff1ec81de9eee477c7fb58b3d13aec04259d443bf83b991dd23714
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2444660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weiße Bachstelze
+*** en-s-2444660-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Motacilla alba
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2444660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2444660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はくせきれい
+** Accent accent-rd-2444660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2444660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハクセキレイ

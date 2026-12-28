@@ -1,0 +1,105 @@
+#+TITLE: 笹牛の舌
+#+JMDICT_ID: 2446390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ささうしのした
+#+ROMAJI: sasaushinoshita
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2446390-001
+:PROPERTIES:
+:TEXT: 笹牛の舌
+:END:
+** Reading rd-2446390-001
+:PROPERTIES:
+:TEXT: ささうしのした
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2446390-002
+:PROPERTIES:
+:TEXT: ササウシノシタ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2446390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 41a763ea6cf46b93a390343bc4e8d65646f18ae2f54257ed55c4d6a0973580de
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- bamboo sole (Heteromycteris japonica)
+** Ukrainian glosses
+*** uk-s-2446390-001-001
+:PROPERTIES:
+:END:
+- text :: бамбукова солея (Heteromycteris japonica)
+** Learner notes
+*** note-s-2446390-001-001
+:PROPERTIES:
+:END:
+- UK :: Невелика плоска риба з родини морських язиків; назва 牛の舌 «бичачий язик» — через форму тіла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2446390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 干潟でササウシノシタを見つけた。
+- READING :: ひがたでささうしのしたをみつけた。
+- UK :: На мілині я знайшов маленьку бамбукову солею.
+- FOCUS :: ササウシノシタ
+
+* Pronunciation
+** Accent accent-rd-2446390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2446390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 7
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ささうしのした
+** Accent accent-rd-2446390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2446390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 7
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ササウシノシタ

@@ -1,0 +1,173 @@
+#+TITLE: 蛭木
+#+JMDICT_ID: 2447990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひるぎ
+#+ROMAJI: hirugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2447990-001
+:PROPERTIES:
+:TEXT: 蛭木
+:END:
+** Written form wf-2447990-002
+:PROPERTIES:
+:TEXT: 漂木
+:END:
+** Written form wf-2447990-003
+:PROPERTIES:
+:TEXT: 紅樹
+:END:
+** Reading rd-2447990-001
+:PROPERTIES:
+:TEXT: ひるぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2447990-002
+:PROPERTIES:
+:TEXT: ヒルギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2447990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4280eafb2ae3ac23cb09a3834038092ddc1f2c0fc8b5ba9a728c324e8ca8e519
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- mangrove (of family Rhizophoraceae)
+** Ukrainian glosses
+*** uk-s-2447990-001-001
+:PROPERTIES:
+:END:
+- text :: мангрове дерево (ризофорові)
+** Learner notes
+*** note-s-2447990-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть каною: ヒルギ. Спільна частина назв オヒルギ, メヒルギ тощо; насіння проростає просто на дереві (живородіння).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2447990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 川の河口にヒルギの林が広がっている。
+- READING :: かわのかこうにひるぎのはやしがひろがっている。
+- UK :: У гирлі річки розкинувся мангровий ліс.
+- FOCUS :: ヒルギ
+
+* Sense s-2447990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 44b18b5eb047f734613629f3dc317e39785f04618df5faf62044f3826924e6b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2447990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Orientalische Mangrove
+*** en-s-2447990-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bruguiera gymnorrhiza
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2447990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2447990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひるぎ
+** Accent accent-rd-2447990-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2447990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ひるぎ
+** Accent accent-rd-2447990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2447990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヒルギ
+** Accent accent-rd-2447990-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2447990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヒルギ

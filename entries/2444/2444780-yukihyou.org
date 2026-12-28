@@ -1,0 +1,132 @@
+#+TITLE: 雪豹
+#+JMDICT_ID: 2444780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆきひょう
+#+ROMAJI: yukihyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2444780-001
+:PROPERTIES:
+:TEXT: 雪豹
+:END:
+** Reading rd-2444780-001
+:PROPERTIES:
+:TEXT: ゆきひょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2444780-002
+:PROPERTIES:
+:TEXT: ユキヒョウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2444780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d2dff9d7fac6bc01d896fed2699ef71ebbabd030c5e6b4a6dce70afbb6644486
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- snow leopard (Panthera uncia)
+- ounce
+** Ukrainian glosses
+*** uk-s-2444780-001-001
+:PROPERTIES:
+:END:
+- text :: сніговий барс; ірбіс
+** Learner notes
+*** note-s-2444780-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою; рідкісний мешканець високогір'я Центральної Азії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2444780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ユキヒョウは高い山の岩場に住んでいる。
+- READING :: ゆきひょうはたかいやまのいわばにすんでいる。
+- UK :: Сніговий барс живе серед скель високих гір.
+- FOCUS :: ユキヒョウ
+
+* Sense s-2444780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 382415ade6b4f8d83e6741d7c87d4e25c474bfb6cc458974eabdc69b43e214ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2444780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneeleopard
+*** en-s-2444780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Panthera uncia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2444780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2444780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ゆきひょう
+** Accent accent-rd-2444780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2444780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ユキヒョウ

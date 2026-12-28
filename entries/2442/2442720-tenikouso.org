@@ -1,0 +1,97 @@
+#+TITLE: 転移酵素
+#+JMDICT_ID: 2442720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんいこうそ
+#+ROMAJI: tenikouso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2442720-001
+:PROPERTIES:
+:TEXT: 転移酵素
+:END:
+** Reading rd-2442720-001
+:PROPERTIES:
+:TEXT: てんいこうそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2442720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5700161bc1aef735045d50f01aa014b10ef9e2794d5335f24cca771d2ef77a80
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- transferase
+** Ukrainian glosses
+*** uk-s-2442720-001-001
+:PROPERTIES:
+:END:
+- text :: трансфераза
+** Learner notes
+*** note-s-2442720-001-001
+:PROPERTIES:
+:END:
+- UK :: Один з основних класів ферментів; синонім — トランスフェラーゼ, приклади — кінази й амінотрансферази.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2442720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 転移酵素は分子の一部を別の分子に移す。
+- READING :: てんいこうそはぶんしのいちぶをべつのぶんしにうつす。
+- UK :: Трансфераза переносить частину однієї молекули на іншу.
+- FOCUS :: 転移酵素
+
+* Sense s-2442720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 561faa4b6fe6f5a50cbe655d35b48773fe44978a565b6953a66a2052baeadf4b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2442720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Transferase (gruppenübertragendes Enzym)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2442720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2442720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: てんいこうそ

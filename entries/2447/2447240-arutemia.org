@@ -1,0 +1,83 @@
+#+TITLE: アルテミア
+#+JMDICT_ID: 2447240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アルテミア
+#+ROMAJI: arutemia
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2447240-001
+:PROPERTIES:
+:TEXT: アルテミア
+:NO_KANJI: false
+:END:
+
+* Sense s-2447240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1431eecad9a5b81862282b931ceef5e3bb5a3cfa3802d2d560ca461a2e2d0fd3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ブラインシュリンプ
+*** Language sources
+**** Language source ls-s-2447240-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text :: artemia
+** English glosses
+- brine shrimp (Artemia salina)
+** Ukrainian glosses
+*** uk-s-2447240-001-001
+:PROPERTIES:
+:END:
+- text :: артемія
+** Learner notes
+*** note-s-2447240-001-001
+:PROPERTIES:
+:END:
+- UK :: Науковіша назва того самого рачка, що й ブラインシュリンプ; так кажуть у біології та на упаковках корму для риб.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2447240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アルテミアの卵は乾燥しても長く生きられる。
+- READING :: あるてみあのたまごはかんそうしてもながくいきられる。
+- UK :: Яйця артемії залишаються життєздатними довго навіть у висушеному стані.
+- FOCUS :: アルテミア
+
+* Pronunciation
+** Accent accent-rd-2447240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2447240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アルテミア

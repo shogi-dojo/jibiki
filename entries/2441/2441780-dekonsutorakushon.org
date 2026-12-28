@@ -1,0 +1,115 @@
+#+TITLE: デコンストラクション
+#+JMDICT_ID: 2441780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デコンストラクション
+#+ROMAJI: dekonsutorakushon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2441780-001
+:PROPERTIES:
+:TEXT: デコンストラクション
+:NO_KANJI: false
+:END:
+** Reading rd-2441780-002
+:PROPERTIES:
+:TEXT: ディコンストラクション
+:NO_KANJI: false
+:END:
+
+* Sense s-2441780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ecc845744cf05136df33ca918a54a78fe8bd5280410353948439c58b37ba47a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 脱構築
+** English glosses
+- deconstruction
+** Ukrainian glosses
+*** uk-s-2441780-001-001
+:PROPERTIES:
+:END:
+- text :: деконструкція
+** Learner notes
+*** note-s-2441780-001-001
+:PROPERTIES:
+:END:
+- UK :: Поняття філософії Ж. Дерріди та постмодерністської критики; японський відповідник — 脱構築.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2441780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: デコンストラクションの考え方で古典小説を読み直す。
+- READING :: でこんすとらくしょんのかんがえかたでこてんしょうせつをよみなおす。
+- UK :: Я перечитую класичні романи крізь призму деконструкції.
+- FOCUS :: デコンストラクション
+
+* Sense s-2441780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e7a0ec8b81f05ee12a05459379cb888ee8902db6531918b43ef092f1a1e5d8b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2441780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dekonstruktion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2441780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2441780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: デコンストラクション
+** Accent accent-rd-2441780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2441780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ディコンストラクション

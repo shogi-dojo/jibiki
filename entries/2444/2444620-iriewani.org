@@ -1,0 +1,146 @@
+#+TITLE: 入り江わに
+#+JMDICT_ID: 2444620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イリエワニ
+#+ROMAJI: iriewani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2444620-001
+:PROPERTIES:
+:TEXT: 入り江わに
+:END:
+** Written form wf-2444620-002
+:PROPERTIES:
+:TEXT: 入江鰐
+:END:
+*** Information
+- rK
+** Reading rd-2444620-001
+:PROPERTIES:
+:TEXT: イリエワニ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2444620-002
+:PROPERTIES:
+:TEXT: いりえわに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2444620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 40a7a2dfbfec1532831cc4e7b276524ff2383b2f980bf1c53d4d22e8294027ed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- saltwater crocodile (Crocodylus porosus)
+- estuarine crocodile
+** Ukrainian glosses
+*** uk-s-2444620-001-001
+:PROPERTIES:
+:END:
+- text :: гребенястий крокодил; морський крокодил
+** Learner notes
+*** note-s-2444620-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою; буквально «крокодил заток», трапляється в естуаріях і на морському узбережжі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2444620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イリエワニは現存する最大の爬虫類だ。
+- READING :: いりえわにはげんそんするさいだいのはちゅうるいだ。
+- UK :: Гребенястий крокодил — найбільший із сучасних плазунів.
+- FOCUS :: イリエワニ
+
+* Sense s-2444620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 95ddb72b06b193c70859c6bbf7ee471e71e49e6dc5329a8fb7f179540b1a7265
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2444620-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leistenkrokodil
+*** en-s-2444620-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Salzwasserkrokodil
+*** en-s-2444620-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Crocodylus porosus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2444620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2444620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イリエワニ
+** Accent accent-rd-2444620-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2444620-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いりえわに

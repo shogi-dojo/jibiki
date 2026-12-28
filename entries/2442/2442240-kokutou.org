@@ -1,0 +1,140 @@
+#+TITLE: 黒糖
+#+JMDICT_ID: 2442240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こくとう
+#+ROMAJI: kokutou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2442240-001
+:PROPERTIES:
+:TEXT: 黒糖
+:END:
+** Reading rd-2442240-001
+:PROPERTIES:
+:TEXT: こくとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2442240-002
+:PROPERTIES:
+:TEXT: くろとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2442240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4389c7b9f033ee9489e3aba3c405b0c9ebc5faac38d358249f0f461d49d7c840
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 黒砂糖
+** English glosses
+- (unrefined) brown sugar
+- muscovado
+** Ukrainian glosses
+*** uk-s-2442240-001-001
+:PROPERTIES:
+:END:
+- text :: нерафінований тростинний цукор; темний цукор; мусковадо
+** Learner notes
+*** note-s-2442240-001-001
+:PROPERTIES:
+:END:
+- UK :: Типовий продукт Окінави та островів Амамі; часто в назвах солодощів: 黒糖まんじゅう, 黒糖かりんとう.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2442240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 黒糖を入れるとコーヒーにこくが出る。
+- READING :: こくとうをいれるとこーひーにこくがでる。
+- UK :: З темним цукром кава стає насиченішою на смак.
+- FOCUS :: 黒糖
+
+* Sense s-2442240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 77d9f9f7d37fe8e58124851afd546d586c293fa58d9fd2b2637f20d8acdbaf7e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2442240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rohzucker
+*** en-s-2442240-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unraffinierter Zucker
+*** en-s-2442240-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: brauner Zucker
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2442240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2442240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こくとう
+** Accent accent-rd-2442240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2442240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くろとう
