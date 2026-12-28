@@ -1,0 +1,78 @@
+#+TITLE: 分解電圧
+#+JMDICT_ID: 2510430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんかいでんあつ
+#+ROMAJI: bunkaidenatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2510430-001
+:PROPERTIES:
+:TEXT: 分解電圧
+:END:
+** Reading rd-2510430-001
+:PROPERTIES:
+:TEXT: ぶんかいでんあつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2510430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 55e0cf69b9f57b6d4b437372fc88aa6e1e55eeac544571b28b895e8cc19bf9b3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- decomposition voltage
+** Ukrainian glosses
+*** uk-s-2510430-001-001
+:PROPERTIES:
+:END:
+- text :: напруга розкладання
+** Learner notes
+*** note-s-2510430-001-001
+:PROPERTIES:
+:END:
+- UK :: Електрохімічний термін: найменша напруга, за якої починається помітний електроліз розчину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2510430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電圧が分解電圧を超えると電気分解が始まる。
+- READING :: でんあつがぶんかいでんあつをこえるとでんきぶんかいがはじまる。
+- UK :: Коли напруга перевищує напругу розкладання, починається електроліз.
+- FOCUS :: 分解電圧
+
+* Sense s-2510430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2b6a307aa840a6e23505bc814f28279ac186d7f528676b615bf8dfe1ec50ba76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2510430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zersetzungsspannung
+** Ukrainian glosses
