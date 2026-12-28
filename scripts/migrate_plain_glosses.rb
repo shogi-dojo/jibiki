@@ -25,10 +25,10 @@
 #
 #   ruby scripts/migrate_plain_glosses.rb [--check] [PATH ...]
 
-require_relative '../lib/org_entry'
+require_relative "../lib/org_entry"
 
 module PlainGlossMigration
-  SECTION = '** Ukrainian glosses'
+  SECTION = "** Ukrainian glosses"
   HEADING = /\A\*+ /
 
   module_function
@@ -43,7 +43,7 @@ module PlainGlossMigration
 
     while index < lines.length
       line = lines[index]
-      sense_id = line[/\A\* Sense (\S+)/, 1] if line.start_with?('* ')
+      sense_id = line[/\A\* Sense (\S+)/, 1] if line.start_with?("* ")
       output << line
       index += 1
       next unless line == SECTION && sense_id
@@ -54,13 +54,13 @@ module PlainGlossMigration
       reserved = reserved_ids(lines, index)
       ids = plain_ids(sense_id, items.length, reserved)
       items.zip(ids).each do |item_lines, id|
-        output << "*** #{id}" << ':PROPERTIES:' << ':END:'
-        output << item_lines.first.sub(/\A- /, '- text :: ')
+        output << "*** #{id}" << ":PROPERTIES:" << ":END:"
+        output << item_lines.first.sub(/\A- /, "- text :: ")
         output.concat(item_lines.drop(1))
       end
     end
 
-    trailing_newline = text.end_with?("\n") ? "\n" : ''
+    trailing_newline = text.end_with?("\n") ? "\n" : ""
     output.join("\n") + trailing_newline
   end
 
@@ -70,9 +70,9 @@ module PlainGlossMigration
     items = []
     while index < lines.length && !lines[index].match?(HEADING)
       line = lines[index]
-      if line.start_with?('- ')
+      if line.start_with?("- ")
         items << [line]
-      elsif items.any? && line.start_with?(' ')
+      elsif items.any? && line.start_with?(" ")
         items.last << line
       else
         break
@@ -86,7 +86,7 @@ module PlainGlossMigration
   # way the parser skips them.
   def reserved_ids(lines, index)
     ids = []
-    while index < lines.length && !lines[index].start_with?('* ', '** ')
+    while index < lines.length && !lines[index].start_with?("* ", "** ")
       id = lines[index][/\A\*\*\* (uk-s-\S+)\z/, 1]
       ids << id if id
       index += 1
@@ -98,7 +98,7 @@ module PlainGlossMigration
     ids = []
     number = 1
     while ids.length < count
-      candidate = "uk-#{sense_id}-#{format('%03d', number)}"
+      candidate = "uk-#{sense_id}-#{format("%03d", number)}"
       ids << candidate unless reserved.include?(candidate)
       number += 1
     end
@@ -106,9 +106,7 @@ module PlainGlossMigration
   end
 
   # The parsed model as plain data, for before/after comparison.
-  def snapshot(text)
-    dump(OrgEntry.parse(text), {})
-  end
+  def snapshot(text) = dump(OrgEntry.parse(text), {})
 
   def dump(value, seen)
     case value
@@ -126,13 +124,13 @@ module PlainGlossMigration
 end
 
 if $PROGRAM_NAME == __FILE__
-  check = ARGV.delete('--check')
-  paths = ARGV.empty? ? Dir[File.expand_path('../entries/*/*.org', __dir__)].sort : ARGV
+  check = ARGV.delete("--check")
+  paths = ARGV.empty? ? Dir[File.expand_path("../entries/*/*.org", __dir__)].sort : ARGV
   changed = 0
   failures = []
 
   paths.each do |path|
-    original = File.read(path, encoding: 'UTF-8')
+    original = File.read(path, encoding: "UTF-8")
     migrated = PlainGlossMigration.migrate(original)
     next if migrated == original
 
@@ -145,7 +143,7 @@ if $PROGRAM_NAME == __FILE__
     File.write(path, migrated) unless check
   end
 
-  puts "#{check ? 'Would migrate' : 'Migrated'} #{changed} file(s)."
+  puts "#{check ? "Would migrate" : "Migrated"} #{changed} file(s)."
   unless failures.empty?
     warn "Parsed model changed, left untouched:\n  #{failures.join("\n  ")}"
     exit 1

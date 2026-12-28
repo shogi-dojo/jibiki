@@ -48,6 +48,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
+# shellcheck disable=SC2089,SC2090 # Lisp, always passed quoted
 LINT_EXPR="(progn (require 'org) (let ((failed nil)) (dolist (path command-line-args-left) (with-current-buffer (find-file-noselect path) (let ((issues (org-lint))) (when issues (princ (format \"%s\\n\" path)) (prin1 issues) (setq failed t))))) (kill-emacs (if failed 1 0))))"
 
 # A worktree at the commit before the sample batch, with the batch's files
@@ -131,6 +132,7 @@ measure() {
   local cmd=$1 log=$WORK/time.log status=0
   WT=
   case "$cmd" in *'$WT'*) WT=$(prepare_commit_worktree) ;; esac
+  # shellcheck disable=SC2090
   (cd "$ROOT" && /usr/bin/time -l bash -c "$(declare -f legacy_commit legacy_checkpoint prepare_commit_worktree jb_cmd); $(declare -p SAMPLE SAMPLE1 WORK ROOT CHECKPOINT_BASE LINT_EXPR JB_RUBY JB_NATIVE WT); $cmd" >"$WORK/out.log" 2>"$log") || status=$?
   awk -v status="$status" '
     /real/ && /user/ { wall=$1; user=$3; sys=$5 }

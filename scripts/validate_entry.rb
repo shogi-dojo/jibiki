@@ -5,7 +5,7 @@
 # The checks live in lib/entry_validator.rb; including the module keeps the
 # functions callable without a receiver for scripts and tests. The archive
 # fallback answers JMdict lookups when `rake jmdict:index` has not been run.
-require_relative '../lib/entry_validator/archive_fallback'
+require_relative "../lib/entry_validator/archive_fallback"
 
 include EntryValidator
 

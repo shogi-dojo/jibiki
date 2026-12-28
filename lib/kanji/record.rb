@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
-require 'digest'
-require 'json'
-require_relative '../org_entry/document'
+require "digest"
+require "json"
+require_relative "../org_entry/document"
 
 module Kanji
   # The source data for one character: KANJIDIC2 metadata (readings, English meanings, stroke
@@ -13,8 +13,8 @@ module Kanji
     # translation does not mark the source as changed.
     def fingerprint
       canonical = {
-        stroke_count: stroke_count, grade: grade, frequency: frequency,
-        on: on_readings, kun: kun_readings, meanings: meanings
+        stroke_count:, grade:, frequency:,
+        on: on_readings, kun: kun_readings, meanings:
       }
       Digest::SHA256.hexdigest(JSON.generate(canonical))
     end
@@ -29,8 +29,8 @@ module Kanji
     SCHEMA_VERSION = 1
     CODEPOINT_FORMAT = /\AU\+[0-9A-F]{4,6}\z/
     STATUSES = %w[draft reviewed].freeze
-    SOURCE_HEADING = 'Source'
-    TRANSLATIONS_HEADING = 'Ukrainian meanings'
+    SOURCE_HEADING = "Source"
+    TRANSLATIONS_HEADING = "Ukrainian meanings"
 
     attr_reader :keywords, :source, :translations, :stored_fingerprint, :parse_problems
 
@@ -41,11 +41,9 @@ module Kanji
       @stored_fingerprint = stored_fingerprint
     end
 
-    def self.codepoint_for(character) = format('U+%04X', character.ord)
+    def self.codepoint_for(character) = format("U+%04X", character.ord)
 
-    def self.load(path)
-      parse(File.read(path, encoding: 'UTF-8'))
-    end
+    def self.load(path) = parse(File.read(path, encoding: "UTF-8"))
 
     def self.parse(content)
       doc = OrgEntry::Document.parse(content)
@@ -56,24 +54,24 @@ module Kanji
         keywords: doc.keywords,
         source: parse_source(source_node),
         translations: parse_translations(doc.nodes.find { |node| node.title == TRANSLATIONS_HEADING }),
-        stored_fingerprint: source_node.properties['SOURCE_FINGERPRINT']
+        stored_fingerprint: source_node.properties["SOURCE_FINGERPRINT"]
       )
     end
 
-    def character = keywords['TITLE']
-    def codepoint = keywords['CODEPOINT']
+    def character = keywords["TITLE"]
+    def codepoint = keywords["CODEPOINT"]
 
     # The fingerprint the source data actually has now, to compare with the stored one.
     def computed_fingerprint = source.fingerprint
 
     def self.parse_source(node)
       Source.new(
-        stroke_count: integer_property(node, 'STROKE_COUNT'),
-        grade: integer_property(node, 'GRADE'),
-        frequency: integer_property(node, 'FREQUENCY'),
-        on_readings: list_under(node, 'On readings'),
-        kun_readings: list_under(node, 'Kun readings'),
-        meanings: list_under(node, 'English meanings')
+        stroke_count: integer_property(node, "STROKE_COUNT"),
+        grade: integer_property(node, "GRADE"),
+        frequency: integer_property(node, "FREQUENCY"),
+        on_readings: list_under(node, "On readings"),
+        kun_readings: list_under(node, "Kun readings"),
+        meanings: list_under(node, "English meanings")
       )
     end
 
@@ -83,9 +81,9 @@ module Kanji
       node.children.map do |child|
         Translation.new(
           id: child.title,
-          text: child.content.find { |item| item.label == 'text' }&.value,
-          status: child.properties['STATUS'],
-          reviewed_by: child.properties['REVIEWED_BY']
+          text: child.content.find { |item| item.label == "text" }&.value,
+          status: child.properties["STATUS"],
+          reviewed_by: child.properties["REVIEWED_BY"]
         )
       end
     end

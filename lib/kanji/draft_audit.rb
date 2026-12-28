@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'yanagi'
-require_relative 'record'
+require "yanagi"
+require_relative "record"
 
 module Kanji
   # Advisory findings, never automatic edits or human-review status changes. Native Ukrainian
@@ -10,9 +10,9 @@ module Kanji
     module_function
 
     def call(records, policy)
-      anchors = Yanagi::Checker::MemoryAnchors.new(policy.fetch('anchors'))
-      words = Yanagi::Checker::WordSet.new(policy.fetch('ukrainian_words').keys)
-      checker = Yanagi::Checker.new(anchors: anchors, ukrainian: words)
+      anchors = Yanagi::Checker::MemoryAnchors.new(policy.fetch("anchors"))
+      words = Yanagi::Checker::WordSet.new(policy.fetch("ukrainian_words").keys)
+      checker = Yanagi::Checker.new(anchors:, ukrainian: words)
       findings = records.flat_map do |record|
         record.translations.flat_map do |translation|
           checker.check(translation.text).map do |finding|
@@ -23,7 +23,7 @@ module Kanji
       end
       empty = records.select { |record| record.source.meanings.any? && record.translations.empty? }.map(&:codepoint)
       metadata_only = records.select do |record|
-        record.translations.any? { |translation| translation.text.gsub(/\([^)]*\)/, '').strip.empty? }
+        record.translations.any? { |translation| translation.text.gsub(/\([^)]*\)/, "").strip.empty? }
       end.map(&:codepoint)
       { yanagi_version: Yanagi::VERSION, records: records.size,
         translated_records: records.count { |record| record.translations.any? },
@@ -31,10 +31,10 @@ module Kanji
         untranslated_source_gaps: records.count do |record|
           record.source.meanings.empty? && record.translations.empty?
         end,
-        reviewed_records: records.count { |record| record.translations.any? { |t| t.status == 'reviewed' } },
+        reviewed_records: records.count { |record| record.translations.any? { |t| t.status == "reviewed" } },
         missing_drafts: empty, metadata_only_drafts: metadata_only,
         foreign_script_drafts: records.select { |record| record.translations.any? { |t| t.text.match?(/[ыэъё]/i) } }.map(&:codepoint),
-        findings: findings }
+        findings: }
     end
   end
 end

@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'open3'
+require "open3"
 
 module JB
   # Runs git in the current directory and answers its stdout; a failing git
@@ -9,10 +9,10 @@ module JB
     module_function
 
     def run(*args)
-      stdout, stderr, status = Open3.capture3('git', *args)
+      stdout, stderr, status = Open3.capture3("git", *args)
       unless status.success?
         raise Failed,
-              "git #{args.first} failed: #{stderr.strip.empty? ? stdout.strip : stderr.strip}"
+          "git #{args.first} failed: #{stderr.strip.empty? ? stdout.strip : stderr.strip}"
       end
 
       stdout

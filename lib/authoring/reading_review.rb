@@ -25,15 +25,15 @@ module Authoring
              %w[へい ひら], %w[て しゅ], %w[ざかな ぎょ], %w[との しんがり], %w[かつぜつ なめらした],
              %w[あたい ね]].freeze
     # Voiced and half-voiced kana to their plain form (rendaku: ば, ぱ → は).
-    PLAIN = 'がぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ'.chars
-                .zip('かきくけこさしすせそたちつてとはひふへほはひふへほ'.chars).to_h.freeze
+    PLAIN = "がぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽ".chars
+      .zip("かきくけこさしすせそたちつてとはひふへほはひふへほ".chars).to_h.freeze
 
     module_function
 
     # The flags worth reviewing, as [flag, model_span, analyzer_span].
     def review(flags)
       flags.filter_map do |flag|
-        model, analyzer = span(flag['model'].to_s, flag['analyzer'].to_s)
+        model, analyzer = span(flag["model"].to_s, flag["analyzer"].to_s)
         [flag, model, analyzer] unless noise?(model, analyzer)
       end
     end
@@ -52,17 +52,15 @@ module Authoring
       pair = [model, analyzer].sort
       return true if CONTAINED.any? { |x, y| pair == [x, y].sort || swaps?(model, analyzer, x, y) }
       return true if EXACT.any? { |x, y| pair == [x, y].sort }
-      return true if model.delete('ー') == analyzer.delete('ー') || model.delete('ーあいうえお') == analyzer.delete('ーあいうえお')
+      return true if model.delete("ー") == analyzer.delete("ー") || model.delete("ーあいうえお") == analyzer.delete("ーあいうえお")
       return true if model.size <= 1 && analyzer.size <= 1
 
       # A long span that differs only near its start is one misread word
       # that MeCab carried into its neighbours.
-      model.size > 6 && analyzer.size > 6 && plain(model.sub(/\A.{0,4}/, '')) == plain(analyzer.sub(/\A.{0,4}/, ''))
+      model.size > 6 && analyzer.size > 6 && plain(model.sub(/\A.{0,4}/, "")) == plain(analyzer.sub(/\A.{0,4}/, ""))
     end
 
-    def swaps?(model, analyzer, x, y)
-      model.include?(x) && analyzer.include?(y) && model.sub(x, '') == analyzer.sub(y, '')
-    end
+    def swaps?(model, analyzer, x, y) = model.include?(x) && analyzer.include?(y) && model.sub(x, "") == analyzer.sub(y, "")
 
     def plain(text) = text.chars.map { |c| PLAIN[c] || c }.join
   end

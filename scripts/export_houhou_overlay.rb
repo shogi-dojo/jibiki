@@ -48,18 +48,16 @@ end.parse!
 
 abort "ERROR: --base PATH is required" unless options[:base_db]
 abort "ERROR: #{options[:base_db]} not found" unless File.exist?(options[:base_db])
-if options[:base_overlay]
-  abort "ERROR: #{options[:base_overlay]} not found" unless File.exist?(options[:base_overlay])
-end
+abort "ERROR: #{options[:base_overlay]} not found" if options[:base_overlay] && !File.exist?(options[:base_overlay])
 
-$stderr.puts "Loading entries from #{options[:entries_dir]}…"
+warn "Loading entries from #{options[:entries_dir]}…"
 org_files = Dir.glob(File.join(options[:entries_dir], "**", "*.org")).sort
 abort "No .org files found under #{options[:entries_dir]}" if org_files.empty?
 
 entries = org_files.map { |f| OrgEntry.load(f) }
-$stderr.puts "Loaded #{entries.size} entries."
+warn "Loaded #{entries.size} entries."
 
-$stderr.puts "Exporting overlay to #{options[:output]}…"
+warn "Exporting overlay to #{options[:output]}…"
 stats = Exporters::HouhouOverlay.export(
   entries,
   options[:output],
@@ -67,7 +65,7 @@ stats = Exporters::HouhouOverlay.export(
   base_overlay_path: options[:base_overlay]
 )
 
-$stderr.puts <<~DONE
+warn <<~DONE
   Done.
     Matched entries : #{stats[:matched]}
     Unmatched       : #{stats[:unmatched]}

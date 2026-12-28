@@ -15,10 +15,8 @@ module Authoring
     def count(entries) = entries >= CORE_FROM ? 1 : 3
 
     # The count for each batch of a cycle that starts with `entries` entries.
-    def per_batch(entries, words:, batch_size:)
-      (0...words).step(batch_size).map { |offset| count(entries + offset) }
-    end
+    def per_batch(entries, words:, batch_size:) = (0...words).step(batch_size).map { |offset| count(entries + offset) }
 
-    def entry_count(dir = 'entries') = Dir.glob(File.join(dir, '*', '*.org')).size
+    def entry_count(dir = "entries") = Dir.glob(File.join(dir, "*", "*.org")).size
   end
 end

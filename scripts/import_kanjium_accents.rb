@@ -15,29 +15,29 @@
 # blocks are removed, and hand-authored accents are never touched. A word that
 # is normally written in kana keeps its accent when a homophone entry arrives.
 
-require 'date'
-require 'digest'
-require 'optparse'
-require_relative '../lib/kanjium_accents'
+require "date"
+require "digest"
+require "optparse"
+require_relative "../lib/kanjium_accents"
 
-ROOT = File.expand_path('..', __dir__)
+ROOT = File.expand_path("..", __dir__)
 
 options = {
-  accents: ENV.fetch('KANJIUM_ACCENTS_PATH', File.join(ROOT, 'sources', 'kanjium', 'accents.txt')),
+  accents: ENV.fetch("KANJIUM_ACCENTS_PATH", File.join(ROOT, "sources", "kanjium", "accents.txt")),
   root: ROOT,
   date: Date.today.iso8601,
   check: false,
   allow_unpinned: false
 }
 OptionParser.new do |parser|
-  parser.banner = 'Usage: import_kanjium_accents.rb [--accents PATH] [--date YYYY-MM-DD] [--check] [--root DIR]'
-  parser.on('--accents PATH', 'Kanjium accents.txt (default sources/kanjium/accents.txt)') { |v| options[:accents] = v }
-  parser.on('--date DATE', 'VERIFIED_AT for new or changed blocks (default today)') { |v| options[:date] = v }
-  parser.on('--check', 'Report what would change without writing; exit 1 if anything would') { options[:check] = true }
-  parser.on('--allow-unpinned', 'Accept an accents file whose SHA-256 differs from the pin (test fixtures)') do
+  parser.banner = "Usage: import_kanjium_accents.rb [--accents PATH] [--date YYYY-MM-DD] [--check] [--root DIR]"
+  parser.on("--accents PATH", "Kanjium accents.txt (default sources/kanjium/accents.txt)") { |v| options[:accents] = v }
+  parser.on("--date DATE", "VERIFIED_AT for new or changed blocks (default today)") { |v| options[:date] = v }
+  parser.on("--check", "Report what would change without writing; exit 1 if anything would") { options[:check] = true }
+  parser.on("--allow-unpinned", "Accept an accents file whose SHA-256 differs from the pin (test fixtures)") do
     options[:allow_unpinned] = true
   end
-  parser.on('--root DIR', 'Repository root holding entries/ (default this repo)') { |v| options[:root] = v }
+  parser.on("--root DIR", "Repository root holding entries/ (default this repo)") { |v| options[:root] = v }
 end.parse!
 
 accents = options[:accents]
@@ -50,8 +50,8 @@ if digest != KanjiumAccents::SHA256 && !options[:allow_unpinned]
   abort "#{accents} has SHA-256 #{digest}, expected #{KanjiumAccents::SHA256} (Kanjium #{KanjiumAccents::COMMIT})"
 end
 
-paths = Dir[File.join(options[:root], 'entries', '*', '*.org')].sort
-texts = paths.to_h { |path| [path, File.read(path, encoding: 'UTF-8')] }
+paths = Dir[File.join(options[:root], "entries", "*", "*.org")].sort
+texts = paths.to_h { |path| [path, File.read(path, encoding: "UTF-8")] }
 forms = texts.transform_values { |text| KanjiumAccents.read_forms(text) }
 index = KanjiumAccents::Index.new
 forms.each { |path, entry_forms| index.add(path, entry_forms) }
@@ -62,7 +62,7 @@ drops, pair_drops, retained = Array.new(3) do
   Hash.new { |hash, path| hash[path] = Hash.new { |inner, reading| inner[reading] = [] } }
 end
 
-File.foreach(accents, encoding: 'UTF-8') do |raw|
+File.foreach(accents, encoding: "UTF-8") do |raw|
   counts[:rows] += 1
   line = KanjiumAccents.parse_line(raw)
   unless line
@@ -99,16 +99,16 @@ paths.each do |path|
   next if result.text == text
 
   changed << path
-  File.write(path, result.text, encoding: 'UTF-8') unless options[:check]
+  File.write(path, result.text, encoding: "UTF-8") unless options[:check]
 end
 
-puts format(<<~REPORT, **counts.merge(totals), changed: changed.length, entries_total: paths.length)
+puts format(<<~REPORT, **counts, **totals, changed: changed.length, entries_total: paths.length)
   Kanjium #{KanjiumAccents::COMMIT[0, 12]}: %<rows>d rows (%<malformed>d malformed, %<pos_tagged>d with part-of-speech prefixes)
     matched    %<matched>d (%<multi_entry>d onto more than one entry)
     unmatched  %<unmatched>d
     ambiguous  %<ambiguous>d kana rows shared by several kanji entries (skipped)
   Accent blocks: %<blocks>d imported across %<entries>d of %<entries_total>d entries; %<kept>d hand-authored kept; %<invalid>d drops past the last mora skipped
-  Entries #{options[:check] ? 'that would change' : 'changed'}: %<changed>d
+  Entries #{options[:check] ? "that would change" : "changed"}: %<changed>d
 REPORT
 
 exit(options[:check] && !changed.empty? ? 1 : 0)

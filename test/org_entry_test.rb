@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require_relative '../lib/org_entry'
+require "minitest/autorun"
+require_relative "../lib/org_entry"
 
 class OrgEntryTest < Minitest::Test
   def test_rejects_an_unknown_top_level_heading
@@ -108,70 +108,70 @@ class OrgEntryTest < Minitest::Test
     doc = OrgEntry::Document.parse(content)
     entry = OrgEntry::Entry.new(doc)
 
-    assert_equal 1000320, entry.jmdict_id
-    assert_equal '彼処', entry.title
-    assert_equal 'asoko', entry.romaji
-    assert_equal 'reviewed', entry.entry_status
+    assert_equal 1_000_320, entry.jmdict_id
+    assert_equal "彼処", entry.title
+    assert_equal "asoko", entry.romaji
+    assert_equal "reviewed", entry.entry_status
 
     # Forms
     assert_equal 1, entry.written_forms.length
-    assert_equal 'wf-1000320-001', entry.written_forms[0].id
-    assert_equal '彼処', entry.written_forms[0].text
-    assert_equal ['rK'], entry.written_forms[0].information
+    assert_equal "wf-1000320-001", entry.written_forms[0].id
+    assert_equal "彼処", entry.written_forms[0].text
+    assert_equal ["rK"], entry.written_forms[0].information
 
     assert_equal 1, entry.readings.length
-    assert_equal 'rd-1000320-001', entry.readings[0].id
-    assert_equal 'あそこ', entry.readings[0].text
-    assert_equal ['*'], entry.readings[0].applies_to_written_forms
-    assert_equal ['ichi1'], entry.readings[0].priorities
+    assert_equal "rd-1000320-001", entry.readings[0].id
+    assert_equal "あそこ", entry.readings[0].text
+    assert_equal ["*"], entry.readings[0].applies_to_written_forms
+    assert_equal ["ichi1"], entry.readings[0].priorities
 
     # Senses
     assert_equal 1, entry.senses.length
     sense = entry.senses[0]
-    assert_equal 's-1000320-001', sense.id
+    assert_equal "s-1000320-001", sense.id
     assert_equal 1, sense.source_sense_index
-    assert_equal 'primary', sense.learner_priority
-    assert_equal ['*'], sense.applies_to_written
-    assert_equal ['あそこ'], sense.applies_to_readings
-    assert_equal ['pn'], sense.parts_of_speech
+    assert_equal "primary", sense.learner_priority
+    assert_equal ["*"], sense.applies_to_written
+    assert_equal ["あそこ"], sense.applies_to_readings
+    assert_equal ["pn"], sense.parts_of_speech
 
     # English glosses
     assert_equal 2, sense.english_glosses.length
-    assert_equal 'there', sense.english_glosses[0].text
-    assert_equal 'over there', sense.english_glosses[1].text
+    assert_equal "there", sense.english_glosses[0].text
+    assert_equal "over there", sense.english_glosses[1].text
 
     # Ukrainian glosses & Defaults resolution
     assert_equal 1, sense.ukrainian_glosses.length
     uk = sense.ukrainian_glosses[0]
-    assert_equal 'uk-s-1000320-001-001', uk.id
-    assert_equal 'там', uk.text
-    assert_equal 'neutral', uk.qualifier
-    assert_equal 'reviewed', uk.status # Inherited from file default
-    assert_equal 'antigravity', uk.translator_id # Inherited
-    assert_equal '2026-07-17', uk.translated_at # Inherited
-    assert_equal 'original', uk.source_type # Inherited
-    assert_equal 'CC-BY-SA-4.0', uk.license # Inherited
+    assert_equal "uk-s-1000320-001-001", uk.id
+    assert_equal "там", uk.text
+    assert_equal "neutral", uk.qualifier
+    assert_equal "reviewed", uk.status # Inherited from file default
+    assert_equal "antigravity", uk.translator_id # Inherited
+    assert_equal "2026-07-17", uk.translated_at # Inherited
+    assert_equal "original", uk.source_type # Inherited
+    assert_equal "CC-BY-SA-4.0", uk.license # Inherited
 
     # Russian references
     assert_equal 1, sense.russian_references.length
     assert_equal 12, sense.russian_references[0].source_sense_index
-    assert_equal ': {～に} (уст.) там', sense.russian_references[0].text
+    assert_equal ": {～に} (уст.) там", sense.russian_references[0].text
 
     # Learner notes
     assert_equal 1, sense.learner_notes.length
     note = sense.learner_notes[0]
-    assert_equal 'Вказівний займенник.', note.uk
-    assert_equal 'reviewed', note.status # Inherited
-    assert_equal 'antigravity', note.author_id # Inherited
+    assert_equal "Вказівний займенник.", note.uk
+    assert_equal "reviewed", note.status # Inherited
+    assert_equal "antigravity", note.author_id # Inherited
 
     # Examples
     assert_equal 1, sense.examples.length
     ex = sense.examples[0]
-    assert_equal 'あそこは病院です。', ex.ja
-    assert_equal 'あそこはびょういんです。', ex.reading
-    assert_equal 'Там знаходиться лікарня.', ex.uk
-    assert_equal 'beginner', ex.level
-    assert_equal 'neutral', ex.register
+    assert_equal "あそこは病院です。", ex.ja
+    assert_equal "あそこはびょういんです。", ex.reading
+    assert_equal "Там знаходиться лікарня.", ex.uk
+    assert_equal "beginner", ex.level
+    assert_equal "neutral", ex.register
   end
 
   def test_recovers_all_supported_ukrainian_content_shapes
@@ -272,20 +272,20 @@ class OrgEntryTest < Minitest::Test
 
     assert_equal %w[випробування перевірка], sense.ukrainian_glosses.map(&:text)
     assert_equal %w[uk-s-9999990-001-002 uk-s-9999990-001-001], sense.ukrainian_glosses.map(&:id)
-    assert sense.ukrainian_glosses.all? { |gloss| gloss.translator_id == 'tester' }
-    assert_equal ['Вкладена примітка.', 'Застаріла вкладена примітка.'], sense.learner_notes.map(&:uk)
+    assert sense.ukrainian_glosses.all? { |gloss| gloss.translator_id == "tester" }
+    assert_equal ["Вкладена примітка.", "Застаріла вкладена примітка."], sense.learner_notes.map(&:uk)
 
     construction = sense.constructions.first
-    assert_equal 'しけんじょう', construction.reading
-    assert_equal 'екзаменаційний майданчик', construction.uk
+    assert_equal "しけんじょう", construction.reading
+    assert_equal "екзаменаційний майданчик", construction.uk
 
     related = sense.related_words.first
-    assert_equal 'じっけん', related.reading
-    assert_equal 'експеримент', related.uk
-    assert_equal 'у науковому контексті', related.uk_context
-    assert_equal 'Не плутати зі 試験.', related.note
+    assert_equal "じっけん", related.reading
+    assert_equal "експеримент", related.uk
+    assert_equal "у науковому контексті", related.uk_context
+    assert_equal "Не плутати зі 試験.", related.note
 
-    assert_equal 'Акцентна примітка.', entry.pronunciations.first.explanation_uk
-    assert_equal 'Медіапримітка.', entry.media.first.learner_note_uk
+    assert_equal "Акцентна примітка.", entry.pronunciations.first.explanation_uk
+    assert_equal "Медіапримітка.", entry.media.first.learner_note_uk
   end
 end

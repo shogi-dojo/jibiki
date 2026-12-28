@@ -8,10 +8,10 @@ module JB
     module Lint
       module_function
 
-      USAGE = 'jb lint [--json] <path>...'
+      USAGE = "jb lint [--json] <path>..."
 
       def run(args, out)
-        json = !args.delete('--json').nil?
+        json = !args.delete("--json").nil?
         raise UsageError, "usage: #{USAGE}" if args.empty?
 
         results = args.map { |path| [path, File.exist?(path) ? OrgLint.lint_file(path) : nil] }
@@ -31,8 +31,8 @@ module JB
 
       def print_json(results, out)
         entries = results.map do |path, findings|
-          rows = (findings || []).map { |f| { 'line' => f.line, 'checker' => f.checker, 'message' => f.message } }
-          { 'path' => path, 'exists' => !findings.nil?, 'findings' => rows }
+          rows = (findings || []).map { |f| { "line" => f.line, "checker" => f.checker, "message" => f.message } }
+          { "path" => path, "exists" => !findings.nil?, "findings" => rows }
         end
         out.puts JSON.pretty_generate(entries)
       end

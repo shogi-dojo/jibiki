@@ -16,14 +16,14 @@
 # alone: this reports that they may be stale, it does not pretend to reconcile
 # them.
 
-require 'optparse'
-require_relative '../lib/dictionary_sources/jmdict'
-require_relative 'source_cli'
+require "optparse"
+require_relative "../lib/dictionary_sources/jmdict"
+require_relative "source_cli"
 
-SENSE_HEADING = /^\* Sense (s-\d+-\d{3})$/.freeze
-SOURCE_SENSE_INDEX = /^:SOURCE_SENSE_INDEX: (\d+)$/.freeze
-SOURCE_FINGERPRINT = /^:SOURCE_FINGERPRINT:(?: (\h{64}))?$/.freeze
-ARCHIVE_SHA256 = /^#\+JMDICT_SOURCE_SHA256: (\h{64})$/.freeze
+SENSE_HEADING = /^\* Sense (s-\d+-\d{3})$/
+SOURCE_SENSE_INDEX = /^:SOURCE_SENSE_INDEX: (\d+)$/
+SOURCE_FINGERPRINT = /^:SOURCE_FINGERPRINT:(?: (\h{64}))?$/
+ARCHIVE_SHA256 = /^#\+JMDICT_SOURCE_SHA256: (\h{64})$/
 
 Change = Struct.new(:path, :sense_id, :from, :to, keyword_init: true) do
   def added? = from.nil?
@@ -32,7 +32,7 @@ end
 # Rewrites one entry's fingerprints in place. Returns the changes it made, or
 # nil when the entry could not be resolved in the archive at all.
 def refresh_entry(path, source_entry, archive_sha256:)
-  lines = File.binread(path).force_encoding('UTF-8').split("\n", -1)
+  lines = File.binread(path).force_encoding("UTF-8").split("\n", -1)
   changes = []
   sense_id = nil
   sense_index = nil
@@ -82,14 +82,14 @@ end
 def entry_paths(args)
   return args unless args.empty?
 
-  Dir[File.join(SourceCLI::REPO_ROOT, 'entries', '*', '*.org')].sort
+  Dir[File.join(SourceCLI::REPO_ROOT, "entries", "*", "*.org")].sort
 end
 
 if __FILE__ == $PROGRAM_NAME
   options = {}
   OptionParser.new do |parser|
-    parser.banner = 'Usage: refresh_fingerprints.rb [options] [<entry.org> ...]'
-    parser.on('--check', 'Report drift and exit non-zero without writing') { options[:check] = true }
+    parser.banner = "Usage: refresh_fingerprints.rb [options] [<entry.org> ...]"
+    parser.on("--check", "Report drift and exit non-zero without writing") { options[:check] = true }
   end.parse!
 
   SourceCLI.ensure_exists!(SourceCLI::JMDICT_PATH)
@@ -97,10 +97,10 @@ if __FILE__ == $PROGRAM_NAME
   archive_sha256 = jmdict.archive_sha256
 
   paths = entry_paths(ARGV)
-  abort 'No entries found.' if paths.empty?
+  abort "No entries found." if paths.empty?
 
   ent_seqs = paths.to_h do |path|
-    [path, File.binread(path).force_encoding('UTF-8')[/^#\+JMDICT_ID: (\d+)$/, 1]]
+    [path, File.binread(path).force_encoding("UTF-8")[/^#\+JMDICT_ID: (\d+)$/, 1]]
   end
 
   puts "Reading #{paths.length} entries against #{SourceCLI.relative_path(SourceCLI::JMDICT_PATH)} (#{archive_sha256[0, 12]}…)"
@@ -129,19 +129,19 @@ if __FILE__ == $PROGRAM_NAME
   unresolved.each { |path| warn "Not found in archive, left untouched: #{SourceCLI.relative_path(path)}" }
 
   if changes.empty?
-    puts 'All fingerprints already agree with the archive.'
+    puts "All fingerprints already agree with the archive."
     exit unresolved.empty? ? 0 : 1
   end
 
   touched = changes.map(&:path).uniq
-  puts "#{changes.length} fingerprint(s) drifted across #{touched.length} entr#{touched.length == 1 ? 'y' : 'ies'}:"
+  puts "#{changes.length} fingerprint(s) drifted across #{touched.length} entr#{touched.length == 1 ? "y" : "ies"}:"
   changes.each do |change|
-    origin = change.added? ? '(none)' : "#{change.from[0, 12]}…"
+    origin = change.added? ? "(none)" : "#{change.from[0, 12]}…"
     puts "  #{SourceCLI.relative_path(change.path)} #{change.sense_id}: #{origin} -> #{change.to[0, 12]}…"
   end
   puts
-  puts 'Derived sections (parts of speech, glosses, language sources) are NOT updated;'
-  puts 'review the entries above against JMdict before committing.'
+  puts "Derived sections (parts of speech, glosses, language sources) are NOT updated;"
+  puts "review the entries above against JMdict before committing."
 
   exit(options[:check] || !unresolved.empty? ? 1 : 0)
 end

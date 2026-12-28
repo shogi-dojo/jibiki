@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require_relative 'kana'
-require_relative 'pitch_accent'
+require_relative "kana"
+require_relative "pitch_accent"
 
 # Imports Kanjium's Tokyo pitch accents (data/source_files/raw/accents.txt)
 # into entry `* Pronunciation` sections (docs/org-format.md §11).
@@ -23,12 +23,12 @@ require_relative 'pitch_accent'
 module KanjiumAccents
   module_function
 
-  SOURCE_ID = 'kanjium'
-  COMMIT = '8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6'
+  SOURCE_ID = "kanjium"
+  COMMIT = "8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6"
   SOURCE_URL = "https://github.com/mifunetoshiro/kanjium/blob/#{COMMIT}/data/source_files/raw/accents.txt".freeze
   RAW_URL = "https://raw.githubusercontent.com/mifunetoshiro/kanjium/#{COMMIT}/data/source_files/raw/accents.txt".freeze
-  SHA256 = '8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20'
-  LICENSE = 'CC-BY-SA-4.0'
+  SHA256 = "8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20"
+  LICENSE = "CC-BY-SA-4.0"
 
   # One accents.txt row. `drops` are distinct drop positions in source order;
   # `pos_tagged` is true when any carried a part-of-speech prefix like `(名)`.
@@ -49,12 +49,12 @@ module KanjiumAccents
     word, reading, drops_field = fields.map(&:strip)
     return nil if word.empty? || drops_field.empty?
 
-    tokens = drops_field.split(',').map(&:strip)
+    tokens = drops_field.split(",").map(&:strip)
     drops = tokens.map { |token| DROP_TOKEN.match(token)&.[](1)&.to_i }
     return nil if drops.any?(&:nil?)
 
-    Line.new(word: word, reading: reading.empty? ? nil : reading,
-             drops: drops.uniq, pos_tagged: tokens.any? { |token| token.start_with?('(') })
+    Line.new(word:, reading: reading.empty? ? nil : reading,
+      drops: drops.uniq, pos_tagged: tokens.any? { |token| token.start_with?("(") })
   end
 
   def normalize_reading(text) = Kana.to_hiragana(Kana.nfkc(text))
@@ -82,8 +82,8 @@ module KanjiumAccents
     in_applies = false
 
     text.each_line(chomp: true) do |line|
-      if line.start_with?('* ')
-        in_forms = line == '* Forms'
+      if line.start_with?("* ")
+        in_forms = line == "* Forms"
         next
       end
       next unless in_forms
@@ -106,20 +106,20 @@ module KanjiumAccents
         value = Regexp.last_match(1)
         current[:kind] == :written ? written << value : current[:text] = value
       when /\A:NO_KANJI:\s*(.*)\z/
-        current[:no_kanji] = Regexp.last_match(1) == 'true' if current
+        current[:no_kanji] = Regexp.last_match(1) == "true" if current
       when /\A- (.*)\z/
         current[:applies_to] << Regexp.last_match(1) if in_applies
       end
     end
 
     Forms.new(
-      ent_seq: ent_seq,
-      written: written,
+      ent_seq:,
+      written:,
       usually_kana: text.match?(/^- uk$/),
       readings: readings.map do |r|
         applies = r[:applies_to]
         Reading.new(id: r[:id], text: r[:text], no_kanji: r[:no_kanji] || false,
-                    applies_to: applies.empty? || applies == ['*'] ? nil : applies)
+          applies_to: applies.empty? || applies == ["*"] ? nil : applies)
       end
     )
   end
@@ -141,7 +141,7 @@ module KanjiumAccents
       forms.readings.each do |reading|
         next unless reading.text
 
-        target = Target.new(key: key, forms: forms, reading: reading)
+        target = Target.new(key:, forms:, reading:)
         kana = KanjiumAccents.normalize_reading(reading.text)
         @by_reading[kana] << target
         forms.written.each do |written|
@@ -160,9 +160,9 @@ module KanjiumAccents
     def match(line)
       targets = line.kana_only? ? kana_targets(line.word) : pair_targets(line)
       return Match.new(status: :unmatched, targets: []) if targets.empty?
-      return Match.new(status: :ambiguous, targets: targets) if targets == :ambiguous
+      return Match.new(status: :ambiguous, targets:) if targets == :ambiguous
 
-      Match.new(status: :matched, targets: targets)
+      Match.new(status: :matched, targets:)
     end
 
     # Readings that keep an accent an earlier import gave them although a kana
@@ -186,9 +186,7 @@ module KanjiumAccents
 
     private
 
-    def pair_targets(line)
-      @by_pair.fetch([KanjiumAccents.normalize_written(line.word), KanjiumAccents.normalize_reading(line.reading)], []).uniq
-    end
+    def pair_targets(line) = @by_pair.fetch([KanjiumAccents.normalize_written(line.word), KanjiumAccents.normalize_reading(line.reading)], []).uniq
 
     def kana_targets(word)
       candidates = @by_reading.fetch(KanjiumAccents.normalize_reading(word), []).uniq
@@ -217,7 +215,7 @@ module KanjiumAccents
     end
   end
 
-  def accent_id(reading_id, number) = format('accent-%<rd>s-%<n>03d', rd: reading_id, n: number)
+  def accent_id(reading_id, number) = format("accent-%<rd>s-%<n>03d", rd: reading_id, n: number)
 
   # The Org block for one drop of one reading, or nil when the drop does not
   # fit the reading's morae.
@@ -260,17 +258,17 @@ module KanjiumAccents
   # drops of its own.
   def merge(text, drops_by_reading, verified_at:, retained: {})
     lines = text.split("\n", -1)
-    trailing_newline = lines.last == ''
+    trailing_newline = lines.last == ""
     lines.pop if trailing_newline
 
-    start = lines.index('* Pronunciation')
+    start = lines.index("* Pronunciation")
     finish = start ? next_top_level(lines, start + 1) : nil
     existing = start ? split_blocks(lines[(start + 1)...finish]) : { preamble: [], blocks: [] }
 
     kept = existing[:blocks].reject { |block| owned?(block) }
     owned = existing[:blocks].select { |block| owned?(block) }
-    kept_keys = kept.to_set { |block| [block[:props]['TARGET_ID'], block[:props]['DROP_AFTER']] }
-    owned_by_key = owned.to_h { |block| [[block[:props]['TARGET_ID'], block[:props]['DROP_AFTER']], block] }
+    kept_keys = kept.to_set { |block| [block[:props]["TARGET_ID"], block[:props]["DROP_AFTER"]] }
+    owned_by_key = owned.to_h { |block| [[block[:props]["TARGET_ID"], block[:props]["DROP_AFTER"]], block] }
     highest = Hash.new(0)
     existing[:blocks].each do |block|
       next unless (m = /\Aaccent-(rd-\d+-\d{3})-(\d{3})\z/.match(block[:id].to_s))
@@ -289,20 +287,20 @@ module KanjiumAccents
 
         previous = owned_by_key[key]
         id = previous ? previous[:id] : accent_id(reading.id, highest[reading.id] += 1)
-        block = render_block(id: id, reading: reading, drop: drop, verified_at: verified_at)
+        block = render_block(id:, reading:, drop:, verified_at:)
         unless block
           invalid += 1
           next
         end
         block = previous[:lines] if previous && same_except_verified?(strip_blank(previous[:lines]), block)
-        generated << { id: id, lines: strip_blank(block) }
+        generated << { id:, lines: strip_blank(block) }
       end
     end
 
     blocks = (kept.map { |block| block.merge(lines: strip_blank(block[:lines])) } + generated)
-             .sort_by.with_index { |block, index| [block[:id].to_s, index] }
+      .sort_by.with_index { |block, index| [block[:id].to_s, index] }
     preamble = strip_blank(existing[:preamble])
-    section = blocks.empty? && preamble.empty? ? [] : ['* Pronunciation', *preamble, *blocks.flat_map { |b| b[:lines] }]
+    section = blocks.empty? && preamble.empty? ? [] : ["* Pronunciation", *preamble, *blocks.flat_map { |b| b[:lines] }]
 
     out = if start
             tail_blanks = lines[start...finish].reverse.take_while(&:empty?)
@@ -312,12 +310,10 @@ module KanjiumAccents
           end
     out_text = out.join("\n")
     out_text += "\n" if trailing_newline
-    Result.new(text: out_text, written: generated.length, kept: kept.length, invalid: invalid)
+    Result.new(text: out_text, written: generated.length, kept: kept.length, invalid:)
   end
 
-  def next_top_level(lines, from)
-    (from...lines.length).find { |index| lines[index].start_with?('* ') } || lines.length
-  end
+  def next_top_level(lines, from) = (from...lines.length).find { |index| lines[index].start_with?("* ") } || lines.length
 
   def split_blocks(body)
     preamble = []
@@ -334,24 +330,24 @@ module KanjiumAccents
           block[:props][prop[1]] = prop[2]
         elsif (item = /\A- (\S+) ::/.match(line))
           block[:items] << item[1]
-        elsif line.start_with?('-')
+        elsif line.start_with?("-")
           block[:items] << nil
         end
       end
     end
-    { preamble: preamble, blocks: blocks }
+    { preamble:, blocks: }
   end
 
   def owned?(block)
-    block[:id]&.start_with?('accent-') &&
-      block[:props]['SOURCE_ID'] == SOURCE_ID &&
-      block[:props]['STATUS'] == 'imported' &&
-      block[:items] == ['reading'] &&
-      block[:lines].none? { |line| line.start_with?('***') }
+    block[:id]&.start_with?("accent-") &&
+      block[:props]["SOURCE_ID"] == SOURCE_ID &&
+      block[:props]["STATUS"] == "imported" &&
+      block[:items] == ["reading"] &&
+      block[:lines].none? { |line| line.start_with?("***") }
   end
 
   def same_except_verified?(old_lines, new_lines)
-    drop_verified = ->(ls) { ls.reject { |line| line.start_with?(':VERIFIED_AT:') } }
+    drop_verified = ->(ls) { ls.reject { |line| line.start_with?(":VERIFIED_AT:") } }
     drop_verified.call(old_lines) == drop_verified.call(new_lines)
   end
 
@@ -373,10 +369,10 @@ module KanjiumAccents
   def insert_section(lines, section)
     return lines if section.empty?
 
-    at = lines.index { |line| ['* Media', '* Entry notes'].include?(line) } || lines.length
+    at = lines.index { |line| ["* Media", "* Entry notes"].include?(line) } || lines.length
     before = lines[0...at]
     after = lines[at..]
     before.pop while before.last&.empty?
-    before + [''] + section + (after.empty? ? [] : ['']) + after
+    before + [""] + section + (after.empty? ? [] : [""]) + after
   end
 end

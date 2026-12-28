@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
-require 'fileutils'
-require 'sqlite3'
-require_relative 'dictionary_sources/warodai'
+require "fileutils"
+require "sqlite3"
+require_relative "dictionary_sources/warodai"
 
 # The SQLite copy of the Warodai cards the selectors look words up in
 # (tmp/warodai_cache.sqlite). It holds Warodai text (CC BY-NC-ND): never commit
@@ -35,8 +35,8 @@ module WarodaiCache
     db = SQLite3::Database.new(partial)
     db.execute_batch(TABLES)
     db.transaction do
-      insert = { 'cards' => 5, 'forms' => 3, 'kana_index' => 2, 'written_index' => 2 }.to_h do |table, columns|
-        [table, db.prepare("INSERT INTO #{table} VALUES (#{(['?'] * columns).join(', ')})")]
+      insert = { "cards" => 5, "forms" => 3, "kana_index" => 2, "written_index" => 2 }.to_h do |table, columns|
+        [table, db.prepare("INSERT INTO #{table} VALUES (#{(["?"] * columns).join(", ")})")]
       end
       warodai.each_card { |card| insert_card(insert, card) }
       insert.each_value(&:close)
@@ -49,14 +49,14 @@ module WarodaiCache
 
   def insert_card(insert, card)
     id = card[:card_id]
-    insert['cards'].execute(id, card[:polivanov], card[:kana_raw], card[:written_raw], card[:body_lines].join("\n"))
+    insert["cards"].execute(id, card[:polivanov], card[:kana_raw], card[:written_raw], card[:body_lines].join("\n"))
     readings = card[:kana_forms].map { |form| DictionarySources::Warodai.searchable_form(form) }
     written = card[:written_forms].map { |form| DictionarySources::Warodai.searchable_form(form) }
-    readings.each { |reading| insert['kana_index'].execute(reading, id) }
-    written.each { |form| insert['written_index'].execute(form, id) }
+    readings.each { |reading| insert["kana_index"].execute(reading, id) }
+    written.each { |form| insert["written_index"].execute(form, id) }
     # A kana-only card is found under each reading, paired with itself.
     pairs = written.empty? ? readings.zip(readings) : written.product(readings)
-    pairs.each { |form, reading| insert['forms'].execute(form, reading, id) }
+    pairs.each { |form, reading| insert["forms"].execute(form, reading, id) }
   end
 
   # Warodai#cards_sha256 of the cards the cache was built from, or nil.

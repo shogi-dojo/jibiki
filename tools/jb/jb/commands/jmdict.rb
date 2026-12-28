@@ -7,7 +7,7 @@ module JB
     module Jmdict
       module_function
 
-      USAGE = 'jb jmdict <ent_seq>...'
+      USAGE = "jb jmdict <ent_seq>..."
 
       def run(args, out)
         raise UsageError, "usage: #{USAGE}" if args.empty?

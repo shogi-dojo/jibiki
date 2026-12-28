@@ -17,27 +17,27 @@
 # Run it again at any time: it does only what is missing or out of date. All of it is
 # git-ignored. Warodai is CC BY-NC-ND: never commit or publish its text.
 
-require 'digest'
-require 'etc'
-require 'fileutils'
-require 'sqlite3'
-require 'tmpdir'
-require_relative '../lib/bccwj_batch'
-require_relative '../lib/dictionary_sources/jmdict'
-require_relative '../lib/jmdict_cache'
-require_relative '../lib/warodai_cache'
+require "digest"
+require "etc"
+require "fileutils"
+require "sqlite3"
+require "tmpdir"
+require_relative "../lib/bccwj_batch"
+require_relative "../lib/dictionary_sources/jmdict"
+require_relative "../lib/jmdict_cache"
+require_relative "../lib/warodai_cache"
 
-ROOT = File.expand_path('..', __dir__)
-REPOSITORY = 'https://github.com/shogi-dojo/jibiki'
-WARODAI_COMMIT = '96f796e6a5f7d37f84bca65e0760258fede036b1'
-WARODAI_CARDS_SHA256 = 'b5a0aa85a8c51f72d7bab1e2ffc404d1b89271beeb185edc3c3cb6c2e8eab89b'
-KANJIUM_COMMIT = '8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6'
-KANJIUM_SHA256 = '8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20'
+ROOT = File.expand_path("..", __dir__)
+REPOSITORY = "https://github.com/shogi-dojo/jibiki"
+WARODAI_COMMIT = "96f796e6a5f7d37f84bca65e0760258fede036b1"
+WARODAI_CARDS_SHA256 = "b5a0aa85a8c51f72d7bab1e2ffc404d1b89271beeb185edc3c3cb6c2e8eab89b"
+KANJIUM_COMMIT = "8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6"
+KANJIUM_SHA256 = "8bd0dd127dab32ceec94cb03ab1ba6b68858ea73421dfa1731af2f373deb4f20"
 
 def download(url, path)
   FileUtils.mkdir_p(File.dirname(path))
   puts "download #{url}"
-  system('curl', '-fsSL', '--retry', '3', '-o', path, url) || abort("Download failed: #{url}")
+  system("curl", "-fsSL", "--retry", "3", "-o", path, url) || abort("Download failed: #{url}")
 end
 
 # Leaves a file that does not match alone: it may be there on purpose.
@@ -56,10 +56,10 @@ end
 def fetch_warodai(root)
   unless Dir.exist?(root)
     FileUtils.mkdir_p(File.dirname(root))
-    Dir.mktmpdir('.warodai', File.dirname(root)) do |dir|
-      archive = File.join(dir, 'warodai.tar.gz')
+    Dir.mktmpdir(".warodai", File.dirname(root)) do |dir|
+      archive = File.join(dir, "warodai.tar.gz")
       download("https://codeload.github.com/WarodaiProject/warodai-source/tar.gz/#{WARODAI_COMMIT}", archive)
-      system('tar', '-xzf', archive, '-C', dir) || abort('Could not unpack Warodai.')
+      system("tar", "-xzf", archive, "-C", dir) || abort("Could not unpack Warodai.")
       File.rename(File.join(dir, "warodai-source-#{WARODAI_COMMIT}"), root)
     end
   end
@@ -80,20 +80,20 @@ end
 def step(label)
   started = Process.clock_gettime(Process::CLOCK_MONOTONIC)
   yield
-  puts format('%<label>s (%<seconds>.0f s)', label:, seconds: Process.clock_gettime(Process::CLOCK_MONOTONIC) - started)
+  puts format("%<label>s (%<seconds>.0f s)", label:, seconds: Process.clock_gettime(Process::CLOCK_MONOTONIC) - started)
 end
 
 Dir.chdir(ROOT)
-pin = File.read('.github/jmdict-pin.env').scan(/^(JMDICT_\w+)=(\S+)$/).to_h
-jmdict_sha = pin.fetch('JMDICT_SHA256')
+pin = File.read(".github/jmdict-pin.env").scan(/^(JMDICT_\w+)=(\S+)$/).to_h
+jmdict_sha = pin.fetch("JMDICT_SHA256")
 jmdict_path = BccwjBatch::DEFAULT_JMDICT_PATH
-fetch_file("#{REPOSITORY}/releases/download/#{pin.fetch('JMDICT_RELEASE_TAG')}/JMdict.xml.gz", jmdict_path, jmdict_sha)
+fetch_file("#{REPOSITORY}/releases/download/#{pin.fetch("JMDICT_RELEASE_TAG")}/JMdict.xml.gz", jmdict_path, jmdict_sha)
 fetch_file("https://raw.githubusercontent.com/mifunetoshiro/kanjium/#{KANJIUM_COMMIT}/data/source_files/raw/accents.txt",
-           'sources/kanjium/accents.txt', KANJIUM_SHA256)
-fetch_warodai('sources/warodai')
+  "sources/kanjium/accents.txt", KANJIUM_SHA256)
+fetch_warodai("sources/warodai")
 
 unless WarodaiCache.source_sha256(BccwjBatch::DEFAULT_WARODAI_CACHE) == WARODAI_CARDS_SHA256
-  step(BccwjBatch::DEFAULT_WARODAI_CACHE) { WarodaiCache.build(path: BccwjBatch::DEFAULT_WARODAI_CACHE, root: 'sources/warodai') }
+  step(BccwjBatch::DEFAULT_WARODAI_CACHE) { WarodaiCache.build(path: BccwjBatch::DEFAULT_WARODAI_CACHE, root: "sources/warodai") }
 end
 unless jmdict_cache_current?(BccwjBatch::DEFAULT_JMDICT_CACHE, jmdict_sha)
   # As scripts/build_jmdict_cache.rb does, but on every core: a cloud machine has few.
@@ -101,11 +101,9 @@ unless jmdict_cache_current?(BccwjBatch::DEFAULT_JMDICT_CACHE, jmdict_sha)
     JmdictCache.build(path: BccwjBatch::DEFAULT_JMDICT_CACHE, archive: jmdict_path, workers: Etc.nprocessors)
   end
 end
-unless DictionarySources::JmdictIndex.open(jmdict_path)
-  step('JMdict lookup index') { DictionarySources::Jmdict.new(jmdict_path).write_index }
-end
+step("JMdict lookup index") { DictionarySources::Jmdict.new(jmdict_path).write_index } unless DictionarySources::JmdictIndex.open(jmdict_path)
 
-missing = { 'mecab' => 'checks example readings', 'emacs' => 'org-lint in jb check' }
-          .reject { |name, _| system("command -v #{name} > /dev/null 2>&1") }
+missing = { "mecab" => "checks example readings", "emacs" => "org-lint in jb check" }
+  .reject { |name, _| system("command -v #{name} > /dev/null 2>&1") }
 missing.each { |name, use| warn "Not installed: #{name} (#{use})." }
-puts 'Ready.'
+puts "Ready."

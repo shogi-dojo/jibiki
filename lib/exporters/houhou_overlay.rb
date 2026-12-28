@@ -58,7 +58,7 @@ module Exporters
         pairs = build_candidate_pairs(entry)
 
         pairs.each do |writing, reading, uk_meanings|
-          matcher.lookup(writing: writing, reading: reading).each do |m|
+          matcher.lookup(writing:, reading:).each do |m|
             entry_matched = true
             uk_rows[m[:vocab_id]].concat(uk_meanings)
           end
@@ -69,7 +69,7 @@ module Exporters
         # kept that jibiki omits (matched by reading when unambiguous).
         unless entry_matched
           pairs.each do |_writing, reading, uk_meanings|
-            matches = matcher.lookup(writing: nil, reading: reading)
+            matches = matcher.lookup(writing: nil, reading:)
             matches = matcher.lookup_by_reading(reading) if matches.empty?
             matches.each do |m|
               entry_matched = true
@@ -136,13 +136,13 @@ module Exporters
           # Metadata
           git_commit = begin
             `git rev-parse --short HEAD 2>/dev/null`.strip
-          rescue
+          rescue StandardError
             "unknown"
           end
           notice_path = File.expand_path("../../NOTICE", __dir__)
           attribution = File.exist?(notice_path) ? File.read(notice_path, encoding: "UTF-8") : ""
 
-          db[:Metadata].insert(Key: "SchemaVersion",  Value: "1")
+          db[:Metadata].insert(Key: "SchemaVersion", Value: "1")
           db[:Metadata].insert(Key: "UkrainianSource", Value: "jibiki")
           db[:Metadata].insert(Key: "MatchedEntries",  Value: matched_jmdict_ids.size.to_s)
           db[:Metadata].insert(Key: "UnmatchedEntries", Value: unmatched_jmdict_ids.size.to_s)
@@ -151,9 +151,7 @@ module Exporters
           db[:Metadata].insert(Key: "GeneratorCommit", Value: git_commit)
           db[:Metadata].insert(Key: "License",         Value: "CC-BY-SA-4.0")
           db[:Metadata].insert(Key: "Attribution",     Value: attribution)
-          if base_overlay_path
-            db[:Metadata].insert(Key: "MergedFrom", Value: File.basename(base_overlay_path))
-          end
+          db[:Metadata].insert(Key: "MergedFrom", Value: File.basename(base_overlay_path)) if base_overlay_path
         end
 
         check = db.single_value("PRAGMA integrity_check", [])
@@ -211,9 +209,7 @@ module Exporters
     end
 
     # A restriction list of nil/[]/["*"] means "applies to everything".
-    def self.unrestricted?(list)
-      list.nil? || list.empty? || list.include?('*')
-    end
+    def self.unrestricted?(list) = list.nil? || list.empty? || list.include?("*")
 
     # Build (writing, reading, [uk_meaning, ...]) triples for all senses of an entry
     # that carry Ukrainian glosses, respecting sense-level applies_to_written /
@@ -240,10 +236,10 @@ module Exporters
             pairs << [nil, rd.text, uk_meanings]
           else
             writings = if unrestricted?(rd.applies_to_written_forms)
-              sense_writings
-            else
-              sense_writings & rd.applies_to_written_forms
-            end
+                         sense_writings
+                       else
+                         sense_writings & rd.applies_to_written_forms
+                       end
             writings.each { |w| pairs << [w, rd.text, uk_meanings] }
           end
         end
@@ -297,6 +293,6 @@ module Exporters
     end
 
     private_class_method :create_schema, :unrestricted?, :build_candidate_pairs,
-                         :build_uk_meanings, :merge_donor
+      :build_uk_meanings, :merge_donor
   end
 end

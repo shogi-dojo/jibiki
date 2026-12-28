@@ -1,15 +1,15 @@
 # frozen_string_literal: true
 
-require 'digest'
-require 'json'
-require 'fileutils'
-require 'tmpdir'
-require_relative 'dictionary_sources/jmdict_index'
-require_relative 'narrow_term'
-require_relative 'org_entry'
-require_relative 'reading_alignment'
-require_relative 'romaji'
-require_relative 'generated/unicode_scripts'
+require "digest"
+require "json"
+require "fileutils"
+require "tmpdir"
+require_relative "dictionary_sources/jmdict_index"
+require_relative "narrow_term"
+require_relative "org_entry"
+require_relative "reading_alignment"
+require_relative "romaji"
+require_relative "generated/unicode_scripts"
 
 # The entry validator behind `rake entries:validate` (docs/org-format.md §18).
 # Its functions are module functions, so library users call
@@ -17,10 +17,10 @@ require_relative 'generated/unicode_scripts'
 module EntryValidator
   module_function
 
-  REPO_ROOT = File.expand_path('..', __dir__)
+  REPO_ROOT = File.expand_path("..", __dir__)
   JMDICT_PATH = ENV.fetch(
-    'JMDICT_PATH',
-    File.join(REPO_ROOT, 'sources', 'jmdict', 'JMdict.xml.gz')
+    "JMDICT_PATH",
+    File.join(REPO_ROOT, "sources", "jmdict", "JMdict.xml.gz")
   )
 
   # EDRDG regenerates JMdict daily, so `entries:scaffold` stamps whichever archive
@@ -30,10 +30,10 @@ module EntryValidator
   # archives the corpus has been reconciled against, newest first, plus the
   # archive currently on disk. Append the new hash here whenever authoring pulls a
   # fresher JMdict; never replace an existing one while entries still carry it.
-  KNOWN_JMDICT_SHA256S = [
-    'a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41',
-    '62f5fd402cfbff619e592e11b16276fa8cdb7c7524126194e9000af6019dfcf5',
-    '08cfdf99863a0859570db7f7e0c8ab49dce8dea1fd090c3b99464fc12d20c81e'
+  KNOWN_JMDICT_SHA256S = %w[
+    a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+    62f5fd402cfbff619e592e11b16276fa8cdb7c7524126194e9000af6019dfcf5
+    08cfdf99863a0859570db7f7e0c8ab49dce8dea1fd090c3b99464fc12d20c81e
   ].freeze
 
   def valid_jmdict_shas
@@ -49,28 +49,28 @@ module EntryValidator
   # NarrowTerm's rule over an entry's lines. German, Spanish... senses keep their
   # glosses under the same heading, with a LANG each, and are not counted.
   def narrow_term?(lines)
-    return false if lines.include?('*** Priorities')
+    return false if lines.include?("*** Priorities")
 
     narrow = []
     tags = {}
-    heading = ''
+    heading = ""
     english = false
-    (lines + ['* End']).each do |line|
-      if line.start_with?('* ')
+    (lines + ["* End"]).each do |line|
+      if line.start_with?("* ")
         if english
-          narrow << NarrowTerm.sense?(tags['*** Parts of speech'] || [], tags['*** Miscellaneous and register'] || [],
-                                      tags['*** Fields'] || [])
+          narrow << NarrowTerm.sense?(tags["*** Parts of speech"] || [], tags["*** Miscellaneous and register"] || [],
+            tags["*** Fields"] || [])
         end
         tags = {}
         english = false
       end
-      if line.start_with?('*')
+      if line.start_with?("*")
         heading = line
-      elsif line == ':LANG: eng'
+      elsif line == ":LANG: eng"
         english = true
-      elsif line.start_with?('- ')
-        english = true if heading == '** English glosses'
-        tags[heading] = (tags[heading] || []) + [line.delete_prefix('- ').strip]
+      elsif line.start_with?("- ")
+        english = true if heading == "** English glosses"
+        tags[heading] = (tags[heading] || []) + [line.delete_prefix("- ").strip]
       end
     end
     !narrow.empty? && narrow.all?
@@ -80,7 +80,7 @@ module EntryValidator
   # rules shared with the meijin repo; lib/romaji.rb restates it without the
   # gem so the validator compiles under Spinel. A proverb's 、 has no romaji.
   def to_romaji(str)
-    Romaji.call(str).gsub('、', '').gsub('jiぇ', 'je').gsub('cheぇ', 'che').gsub('sheぇ', 'she').gsub('tiぃ', 'ti').gsub('diぃ', 'di').gsub('iぇ', 'ye')
+    Romaji.call(str).delete("、").gsub("jiぇ", "je").gsub("cheぇ", "che").gsub("sheぇ", "she").gsub("tiぃ", "ti").gsub("diぃ", "di").gsub("iぇ", "ye")
   end
 
   KANA = /[\u{3041}-\u{3096}\u{30A1}-\u{30FC}]/
@@ -92,8 +92,8 @@ module EntryValidator
     expected = to_romaji(reading)
     return true if romaji == expected
 
-    norm_actual = romaji.gsub(/\d+$/, '').gsub(/([aeiou])-/, '\1\1').gsub('oo', 'ou').gsub('dewa', 'deha').gsub('aruiwa', 'aruiha')
-    norm_exp = expected.gsub('oo', 'ou')
+    norm_actual = romaji.gsub(/\d+$/, "").gsub(/([aeiou])-/, '\1\1').gsub("oo", "ou").gsub("dewa", "deha").gsub("aruiwa", "aruiha")
+    norm_exp = expected.gsub("oo", "ou")
     norm_actual == norm_exp
   end
 
@@ -101,12 +101,12 @@ module EntryValidator
   # never as substrings. 'Basic word.' is the learner-note stub; 'text' is the
   # scaffolder's Ukrainian-gloss stub; the rest are the example stub.
   PLACEHOLDER_FIELDS = {
-    'JA' => ['例'],
-    'READING' => ['れい'],
-    'UK' => ['Приклад.', 'Basic word.'],
-    'EN' => ['Example.'],
-    'FOCUS' => ['例'],
-    'text' => ['Приклад.']
+    "JA" => ["例"],
+    "READING" => ["れい"],
+    "UK" => ["Приклад.", "Basic word."],
+    "EN" => ["Example."],
+    "FOCUS" => ["例"],
+    "text" => ["Приклад."]
   }.freeze
 
   # Raised when an entry needs JMdict but there is neither an index nor an
@@ -121,21 +121,15 @@ module EntryValidator
 
   # Where JMdict entries come from: the index when it is built for the archive
   # on disk, otherwise an archive reader. Either answers #entry(ent_seq).
-  def jmdict_source
-    @jmdict_source ||= DictionarySources::JmdictIndex.open(JMDICT_PATH) || archive_reader
-  end
+  def jmdict_source = @jmdict_source ||= DictionarySources::JmdictIndex.open(JMDICT_PATH) || archive_reader
 
   def archive_reader
-    if ARCHIVE_READERS.empty?
-      raise MissingJmdictIndex, "no JMdict index for #{JMDICT_PATH}: run `rake jmdict:index`"
-    end
+    raise MissingJmdictIndex, "no JMdict index for #{JMDICT_PATH}: run `rake jmdict:index`" if ARCHIVE_READERS.empty?
 
     ARCHIVE_READERS.first.call(JMDICT_PATH)
   end
 
-  def jmdict_entry(ent_seq)
-    jmdict_source.entry(ent_seq)
-  end
+  def jmdict_entry(ent_seq) = jmdict_source.entry(ent_seq)
 
   # Lets an archive reader answer many entries in one pass. The index needs
   # no warming: each lookup is a few seeks.
@@ -149,7 +143,7 @@ module EntryValidator
     paths.each do |path|
       next unless File.exist?(path)
 
-      ent_seq = File.binread(path).force_encoding('UTF-8')[/^#\+JMDICT_ID: (.*)$/, 1]
+      ent_seq = File.binread(path).force_encoding("UTF-8")[/^#\+JMDICT_ID: (.*)$/, 1]
       occurrences[ent_seq] << path if ent_seq
     end
 
@@ -157,7 +151,7 @@ module EntryValidator
     occurrences.each do |ent_seq, matching_paths|
       next unless matching_paths.length > 1
 
-      message = "Duplicate JMDICT_ID #{ent_seq} across files: #{matching_paths.join(', ')}"
+      message = "Duplicate JMDICT_ID #{ent_seq} across files: #{matching_paths.join(", ")}"
       matching_paths.each { |path| errors[path] << message }
     end
     errors
@@ -180,11 +174,9 @@ module EntryValidator
 
     # Check UTF-8 validity
     begin
-      content = content_bytes.force_encoding('UTF-8')
-      unless content.valid_encoding?
-        errors << "File content is not valid UTF-8"
-      end
-    rescue => e
+      content = content_bytes.force_encoding("UTF-8")
+      errors << "File content is not valid UTF-8" unless content.valid_encoding?
+    rescue StandardError => e
       errors << "Failed to decode UTF-8: #{e.message}"
       return errors
     end
@@ -196,38 +188,26 @@ module EntryValidator
     end
 
     # Check NFC normalization
-    unless content.unicode_normalized?(:nfc)
-      errors << "File content is not normalized to Unicode NFC"
-    end
+    errors << "File content is not normalized to Unicode NFC" unless content.unicode_normalized?(:nfc)
 
     # Check CRLF (carriage return)
-    if content_bytes.include?("\r")
-      errors << "File contains CRLF line endings or carriage returns"
-    end
+    errors << "File contains CRLF line endings or carriage returns" if content_bytes.include?("\r")
 
     # Check Tabs
-    if content_bytes.include?("\t")
-      errors << "File contains tabs"
-    end
+    errors << "File contains tabs" if content_bytes.include?("\t")
 
     # Check trailing whitespace
     lines = content.split("\n", -1)
     current_heading = nil
     lines.each_with_index do |line, idx|
       line_num = idx + 1
-      if line =~ /^\*+\s+(.*)$/
-        current_heading = $1
-      end
+      current_heading = ::Regexp.last_match(1) if line =~ /^\*+\s+(.*)$/
 
-      if line.end_with?(' ') || line.end_with?("\t")
-        errors << "Line #{line_num} has trailing whitespace"
-      end
+      errors << "Line #{line_num} has trailing whitespace" if line.end_with?(" ", "\t")
 
       # U+FFFD stands in for bytes a decoder could not read: the text it sits
       # in is corrupted (a model reply once carried two into a READING).
-      if line.include?("\u{FFFD}")
-        errors << "Line #{line_num} contains U+FFFD replacement characters (corrupted text)"
-      end
+      errors << "Line #{line_num} contains U+FFFD replacement characters (corrupted text)" if line.include?("\u{FFFD}")
 
       if line.match?(/^- (?:JA|READING|FOCUS) :: /) && UnicodeScripts::CYRILLIC.match?(line)
         errors << "Line #{line_num} contains Cyrillic text in a Japanese field"
@@ -246,24 +226,22 @@ module EntryValidator
       end
 
       if line =~ /^- READING :: (.*)$/
-        reading_val = $1
-        reading_without_ruby = reading_val.gsub(/\[.*?\]/, '')
-        if UnicodeScripts::HAN.match?(reading_without_ruby)
-          errors << "Line #{line_num} READING contains kanji: #{reading_val}"
-        end
+        reading_val = ::Regexp.last_match(1)
+        reading_without_ruby = reading_val.gsub(/\[.*?\]/, "")
+        errors << "Line #{line_num} READING contains kanji: #{reading_val}" if UnicodeScripts::HAN.match?(reading_without_ruby)
 
         # An example's READING sits on the line after its JA sentence.
-        previous = idx.positive? ? lines[idx - 1] : ''
-        if previous.start_with?('- JA :: ') && !ReadingAlignment.matches?(previous[8..], reading_val)
+        previous = idx.positive? ? lines[idx - 1] : ""
+        if previous.start_with?("- JA :: ") && !ReadingAlignment.matches?(previous[8..], reading_val)
           errors << "Line #{line_num} READING does not spell out the JA sentence above it " \
                     "(missing, extra or changed kana): #{reading_val}"
         end
-        if previous.start_with?('- JA :: ') && reading_val.match?(/[ \u3000]/) && !previous[8..].match?(/[ \u3000]/)
+        if previous.start_with?("- JA :: ") && reading_val.match?(/[ \u3000]/) && !previous[8..].match?(/[ \u3000]/)
           errors << "Line #{line_num} READING has a space the JA sentence does not: #{reading_val}"
         end
       end
 
-      if line =~ /^- text ::\s*$/ && current_heading&.start_with?('uk-s-')
+      if line =~ /^- text ::\s*$/ && current_heading&.start_with?("uk-s-")
         errors << "Line #{line_num} has an empty 'text' field in Ukrainian gloss #{current_heading}"
       end
 
@@ -296,26 +274,24 @@ module EntryValidator
     file_defaults = {}
     lines.take(16).each_with_index do |line, idx|
       line_num = idx + 1
-      if line.start_with?('#+')
+      if line.start_with?("#+")
         if kw_index < required_keywords.length
           pattern = required_keywords[kw_index]
           if line =~ pattern
-            headers[pattern] = $1 || true
+            headers[pattern] = ::Regexp.last_match(1) || true
           else
             errors << "Header line #{line_num} does not match expected pattern #{pattern.inspect}: #{line.inspect}"
           end
           kw_index += 1
         elsif line =~ /^#\+CREATED_AT:\s*(.*)$/
-          headers[:created_at] = $1
+          headers[:created_at] = ::Regexp.last_match(1)
         elsif line =~ /^#\+DEFAULT_(AUTHOR_ID|LICENSE|SOURCE_TYPE|STATUS):\s?(.*)$/
-          file_defaults[$1] = $2
+          file_defaults[::Regexp.last_match(1)] = ::Regexp.last_match(2)
         end
       end
     end
 
-    if kw_index < required_keywords.length
-      errors << "Missing required file-level headers at the beginning of the file"
-    end
+    errors << "Missing required file-level headers at the beginning of the file" if kw_index < required_keywords.length
 
     ent_seq = headers[required_keywords[1]]
     primary_reading = headers[required_keywords[3]]
@@ -328,27 +304,23 @@ module EntryValidator
       errors << "ROMAJI '#{romaji}' does not match PRIMARY_READING '#{primary_reading}' (recomputed: #{to_romaji(primary_reading)})"
     end
 
-    if sha256 && !valid_jmdict_shas.include?(sha256)
-      errors << "JMDICT_SOURCE_SHA256 '#{sha256}' is not a recognised JMdict archive hash"
-    end
+    errors << "JMDICT_SOURCE_SHA256 '#{sha256}' is not a recognised JMdict archive hash" if sha256 && !valid_jmdict_shas.include?(sha256)
 
-    if quality_profile == 'gold' && entry_status != 'reviewed'
-      errors << 'QUALITY_PROFILE gold requires ENTRY_STATUS reviewed'
-    end
+    errors << "QUALITY_PROFILE gold requires ENTRY_STATUS reviewed" if quality_profile == "gold" && entry_status != "reviewed"
 
-    if quality_profile == 'gold'
+    if quality_profile == "gold"
       lines.each_with_index do |line, idx|
         next unless line.match?(/^\*{3}\s+uk-s-/)
 
-        drawer_end = lines[(idx + 1)..].index { |candidate| candidate == ':END:' }
+        drawer_end = lines[(idx + 1)..].index { |candidate| candidate == ":END:" }
         unless drawer_end
           errors << "Ukrainian gloss at line #{idx + 1} has no complete property drawer"
           next
         end
 
         drawer = lines[(idx + 1)..(idx + 1 + drawer_end)]
-        status = drawer.filter_map { |candidate| candidate[/^:STATUS:\s*(\S+)$/, 1] }.first || file_defaults['STATUS']
-        errors << "Gold entry has unreviewed Ukrainian gloss at line #{idx + 1}" unless status == 'reviewed'
+        status = drawer.filter_map { |candidate| candidate[/^:STATUS:\s*(\S+)$/, 1] }.first || file_defaults["STATUS"]
+        errors << "Gold entry has unreviewed Ukrainian gloss at line #{idx + 1}" unless status == "reviewed"
       end
     end
 
@@ -356,28 +328,29 @@ module EntryValidator
     # heading is only ever allowed to appear when it has content: leaving it
     # empty is a v1 pattern the migration removed everywhere.
     omit_when_empty_headings = [
-      'Information', 'Priorities', 'Fields', 'Miscellaneous and register',
-      'Dialects', 'Sense information', 'Cross-references', 'Antonyms',
-      'Language sources', 'Russian reference', 'Learner notes', 'Collocations',
-      'Constructions and derivatives', 'Related words', 'Idioms and proverbs',
-      'Examples'
+      "Information", "Priorities", "Fields", "Miscellaneous and register",
+      "Dialects", "Sense information", "Cross-references", "Antonyms",
+      "Language sources", "Russian reference", "Learner notes", "Collocations",
+      "Constructions and derivatives", "Related words", "Idioms and proverbs",
+      "Examples"
     ].freeze
 
     lines.each_with_index do |line, idx|
       next unless line =~ /^(\*+)\s+(.*)$/
 
-      stars, heading_title = $1, $2
+      stars = ::Regexp.last_match(1)
+      heading_title = ::Regexp.last_match(2)
       next unless omit_when_empty_headings.include?(heading_title)
 
       level = stars.length
       body = []
       offset = idx + 1
-      while lines[offset] && !(lines[offset] =~ /^(\*+)\s+/ && $1.length <= level)
+      while lines[offset] && !(lines[offset] =~ /^(\*+)\s+/ && ::Regexp.last_match(1).length <= level)
         body << lines[offset]
         offset += 1
       end
 
-      has_content = body.any? { |l| l.start_with?('- ') } || body.any? { |l| l =~ /^\*{#{level + 1},}\s+/ }
+      has_content = body.any? { |l| l.start_with?("- ") } || body.any? { |l| l =~ /^\*{#{level + 1},}\s+/ }
       errors << "Line #{idx + 1} '#{heading_title}' is empty and must be omitted (schema v2 §15)" unless has_content
     end
 
@@ -385,17 +358,17 @@ module EntryValidator
     # property whose value equals the file's matching #+DEFAULT_* keyword.
     defaultable_provenance_keys = %w[SOURCE_TYPE AUTHOR_ID LICENSE STATUS].freeze
     lines.each_with_index do |line, idx|
-      next unless line =~ /^\*+\s+(?:uk-s-|note-s-|col-s-|con-s-|rel-s-|idiom-s-|ex-)/
+      next unless /^\*+\s+(?:uk-s-|note-s-|col-s-|con-s-|rel-s-|idiom-s-|ex-)/.match?(line)
 
-      drawer_end = lines[(idx + 1)..]&.index { |candidate| candidate.strip == ':END:' }
-      next unless drawer_end && lines[idx + 1]&.strip == ':PROPERTIES:'
+      drawer_end = lines[(idx + 1)..]&.index { |candidate| candidate.strip == ":END:" }
+      next unless drawer_end && lines[idx + 1]&.strip == ":PROPERTIES:"
 
       drawer = lines[(idx + 2)..(idx + drawer_end)]
       drawer.each_with_index do |prop_line, offset|
         next unless prop_line =~ /^:([^:]+):\s?(.*)$/
 
-        key = $1
-        value = $2
+        key = ::Regexp.last_match(1)
+        value = ::Regexp.last_match(2)
         next unless defaultable_provenance_keys.include?(key) && file_defaults[key] && value == file_defaults[key]
 
         errors << "Line #{idx + 2 + offset} property #{key} redundantly repeats the file default and must be omitted (schema v2 §9)"
@@ -409,28 +382,25 @@ module EntryValidator
       actual_dir = File.basename(File.dirname(filepath))
       actual_filename = File.basename(filepath)
 
-      if actual_dir != expected_dir
-        errors << "Directory name mismatch: expected #{expected_dir}, got #{actual_dir}"
-      end
-      if actual_filename != expected_filename
-        errors << "Filename mismatch: expected #{expected_filename}, got #{actual_filename}"
-      end
+      errors << "Directory name mismatch: expected #{expected_dir}, got #{actual_dir}" if actual_dir != expected_dir
+      errors << "Filename mismatch: expected #{expected_filename}, got #{actual_filename}" if actual_filename != expected_filename
     end
 
     # Check stable IDs uniqueness and format
     ids = {}
     lines.each_with_index do |line, idx|
       line_num = idx + 1
-      if line =~ /^(\*+)\s+(.*)$/
-        _stars, heading_title = $1, $2
-        if (match = heading_title.match(STABLE_ID_PATTERN))
-          node_id = match[:id]
-          if ids.key?(node_id)
-            errors << "Duplicate stable ID '#{node_id}' at lines #{ids[node_id]} and #{line_num}"
-          else
-            ids[node_id] = line_num
-          end
-        end
+      next unless line =~ /^(\*+)\s+(.*)$/
+
+      _stars = ::Regexp.last_match(1)
+      heading_title = ::Regexp.last_match(2)
+      next unless (match = heading_title.match(STABLE_ID_PATTERN))
+
+      node_id = match[:id]
+      if ids.key?(node_id)
+        errors << "Duplicate stable ID '#{node_id}' at lines #{ids[node_id]} and #{line_num}"
+      else
+        ids[node_id] = line_num
       end
     end
 
@@ -438,29 +408,27 @@ module EntryValidator
     senses = {}
     sense_starts = []
     lines.each_with_index do |line, idx|
-      if line =~ /^\*\s+Sense\s+(s-\d+-\d+)/
-        current_sense = $1
-        senses[current_sense] = {}
-        sense_starts << [current_sense, idx]
-        if lines[idx + 1]&.strip == ':PROPERTIES:'
-          offset = 2
-          while lines[idx + offset] && lines[idx + offset].strip != ':END:'
-            prop_line = lines[idx + offset].strip
-            if prop_line =~ /^:([^:]+):\s*(.*)$/
-              senses[current_sense][$1] = $2
-            end
-            offset += 1
-          end
-        end
+      next unless line =~ /^\*\s+Sense\s+(s-\d+-\d+)/
+
+      current_sense = ::Regexp.last_match(1)
+      senses[current_sense] = {}
+      sense_starts << [current_sense, idx]
+      next unless lines[idx + 1]&.strip == ":PROPERTIES:"
+
+      offset = 2
+      while lines[idx + offset] && lines[idx + offset].strip != ":END:"
+        prop_line = lines[idx + offset].strip
+        senses[current_sense][::Regexp.last_match(1)] = ::Regexp.last_match(2) if prop_line =~ /^:([^:]+):\s*(.*)$/
+        offset += 1
       end
     end
 
     # An outdated name points at the current one (§8).
     own_forms = lines.filter_map { |line| line[/^:TEXT:\s*(\S.*)$/, 1] }
     sense_starts.each do |(s_id, _)|
-      next unless senses[s_id].key?('SUPERSEDED_BY')
+      next unless senses[s_id].key?("SUPERSEDED_BY")
 
-      name = senses[s_id]['SUPERSEDED_BY'].to_s
+      name = senses[s_id]["SUPERSEDED_BY"].to_s
       if !name.match?(/\A[ぁ-ゖァ-ヺー・々一-鿿㐀-䶿]+\z/)
         errors << "Sense #{s_id} SUPERSEDED_BY must be one Japanese name, got '#{name}'"
       elsif own_forms.include?(name)
@@ -472,65 +440,63 @@ module EntryValidator
     # complete.
     section = nil
     lines.each_with_index do |line, idx|
-      section = line[/^\*\* (.*)$/, 1] if line.start_with?('* ', '** ')
-      next unless line.start_with?('*** ex-', '*** note-', '*** uk-s-')
+      section = line[/^\*\* (.*)$/, 1] if line.start_with?("* ", "** ")
+      next unless line.start_with?("*** ex-", "*** note-", "*** uk-s-")
 
-      home = 'Examples'
-      home = 'Learner notes' if line.start_with?('*** note-')
-      home = 'Ukrainian glosses' if line.start_with?('*** uk-s-')
-      id = line.delete_prefix('*** ')
+      home = "Examples"
+      home = "Learner notes" if line.start_with?("*** note-")
+      home = "Ukrainian glosses" if line.start_with?("*** uk-s-")
+      id = line.delete_prefix("*** ")
       errors << "Line #{idx + 1} #{id} is outside '#{home}'" unless section == home
-      next unless home == 'Examples'
+      next unless home == "Examples"
 
       offset = idx + 1
       labels = []
-      while lines[offset] && !lines[offset].start_with?('*')
+      while lines[offset] && !lines[offset].start_with?("*")
         label = lines[offset][/^- ([A-Z]+) :: \S/, 1]
         labels << label if label
         offset += 1
       end
       missing = %w[JA READING UK] - labels
-      errors << "Line #{idx + 1} #{id} has no #{missing.join(', ')}" unless missing.empty?
+      errors << "Line #{idx + 1} #{id} has no #{missing.join(", ")}" unless missing.empty?
     end
 
     # Schema v2 LEARNER_PRIORITY example requirement (§10/§18): a sense marked
     # primary needs at least 3 examples with a graded LEVEL mix, replacing the
     # old informal "3 examples per common word" guidance with a structural gate.
     # A core entry (§19.1) only promises one example on that sense.
-    core = quality_profile == 'core'
+    core = quality_profile == "core"
     sense_starts.each_with_index do |(s_id, start_idx), sense_index|
-      next unless senses[s_id]['LEARNER_PRIORITY'] == 'primary'
+      next unless senses[s_id]["LEARNER_PRIORITY"] == "primary"
 
       end_idx = sense_starts[sense_index + 1]&.last || lines.length
       sense_lines = lines[start_idx...end_idx]
 
       levels = []
       sense_lines.each_with_index do |line, offset|
-        next unless line =~ /^\*+\s+ex-/
+        next unless /^\*+\s+ex-/.match?(line)
 
-        drawer_end = sense_lines[(offset + 1)..]&.index { |candidate| candidate.strip == ':END:' }
+        drawer_end = sense_lines[(offset + 1)..]&.index { |candidate| candidate.strip == ":END:" }
         level =
-          if drawer_end && sense_lines[offset + 1]&.strip == ':PROPERTIES:'
+          if drawer_end && sense_lines[offset + 1]&.strip == ":PROPERTIES:"
             sense_lines[(offset + 2)..(offset + 1 + drawer_end)].filter_map { |l| l[/^:LEVEL:\s*(\S+)$/, 1] }.first
           end
-        levels << (level || 'beginner')
+        levels << (level || "beginner")
       end
 
       if core
-        if levels.empty?
-          errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has no example; a core entry needs at least 1"
-        end
+        errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has no example; a core entry needs at least 1" if levels.empty?
       elsif levels.length < 3
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but has only #{levels.length} example(s); at least 3 are required"
-      elsif !levels.include?('beginner') || !(levels.include?('intermediate') || levels.include?('neutral'))
+      elsif !levels.include?("beginner") || !(levels.include?("intermediate") || levels.include?("neutral"))
         errors << "Sense #{s_id} is LEARNER_PRIORITY primary but its examples are not graded (need at least one beginner and one neutral/intermediate LEVEL); got #{levels.inspect}"
       end
     end
 
     # A core entry without a primary sense is a short entry: no example at all,
     # which only a narrow term may have (§19.1).
-    if core && senses.values.none? { |properties| properties['LEARNER_PRIORITY'] == 'primary' } && !narrow_term?(lines)
-      errors << 'A core entry needs a LEARNER_PRIORITY primary sense with an example; only narrow terms (NarrowTerm) may have none'
+    if core && senses.values.none? { |properties| properties["LEARNER_PRIORITY"] == "primary" } && !narrow_term?(lines)
+      errors << "A core entry needs a LEARNER_PRIORITY primary sense with an example; only narrow terms (NarrowTerm) may have none"
     end
 
     if senses.empty?
@@ -543,7 +509,7 @@ module EntryValidator
         errors << "JMdict entry #{ent_seq} not found in #{JMDICT_PATH}"
       else
         senses.each do |s_id, props|
-          source_sense_index = props['SOURCE_SENSE_INDEX']&.to_i
+          source_sense_index = props["SOURCE_SENSE_INDEX"]&.to_i
 
           if source_sense_index.nil?
             errors << "Missing SOURCE_SENSE_INDEX property under sense #{s_id}"
@@ -557,11 +523,9 @@ module EntryValidator
           end
 
           expected_fp = source_sense[:source_fingerprint]
-          actual_fp = props['SOURCE_FINGERPRINT']
+          actual_fp = props["SOURCE_FINGERPRINT"]
 
-          if actual_fp != expected_fp
-            errors << "Fingerprint mismatch for #{s_id}: expected #{expected_fp}, got #{actual_fp}"
-          end
+          errors << "Fingerprint mismatch for #{s_id}: expected #{expected_fp}, got #{actual_fp}" if actual_fp != expected_fp
         end
       end
     end
@@ -578,7 +542,7 @@ module EntryValidator
     preload_jmdict_entries(paths.filter_map do |path|
       next unless File.exist?(path)
 
-      File.binread(path).force_encoding('UTF-8')[/^#\+JMDICT_ID: (.*)$/, 1]
+      File.binread(path).force_encoding("UTF-8")[/^#\+JMDICT_ID: (.*)$/, 1]
     end)
     duplicate_errors = duplicate_jmdict_id_errors(paths)
 
@@ -588,10 +552,10 @@ module EntryValidator
       errors = validate_entry(path, log: json ? nil : io) + duplicate_errors.fetch(path, [])
       failed += 1 unless errors.empty?
       if json
-        io.print ',' if index.positive?
-        io.print JSON.generate({ 'path' => path, 'errors' => errors })
+        io.print "," if index.positive?
+        io.print JSON.generate({ "path" => path, "errors" => errors })
       elsif errors.empty?
-        io.puts 'Validation PASSED successfully!'
+        io.puts "Validation PASSED successfully!"
       else
         io.puts "Validation FAILED with #{errors.length} errors:"
         errors.each { |err| io.puts "- #{err}" }
@@ -607,13 +571,13 @@ module EntryValidator
   def validate_text(text, sources: false)
     ent_seq = text[/^#\+JMDICT_ID: (\d+)$/, 1]
     romaji = text[%r{^#\+ROMAJI: ([^\s/\\.][^\s/\\]*)$}, 1]
-    return ['Missing JMDICT_ID or ROMAJI header'] unless ent_seq && romaji
+    return ["Missing JMDICT_ID or ROMAJI header"] unless ent_seq && romaji
 
-    Dir.mktmpdir('jibiki-validate') do |directory|
+    Dir.mktmpdir("jibiki-validate") do |directory|
       path = File.join(directory, (ent_seq.to_i / 1000).to_s, "#{ent_seq}-#{romaji}.org")
       FileUtils.mkdir_p(File.dirname(path))
       File.write(path, text)
-      validate_entry(path, sources: sources, log: nil)
+      validate_entry(path, sources:, log: nil)
     end
   end
 end

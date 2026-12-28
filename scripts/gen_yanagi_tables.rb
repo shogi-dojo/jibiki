@@ -7,12 +7,12 @@
 #
 #   bundle exec ruby scripts/gen_yanagi_tables.rb          # rewrite the file
 #   bundle exec ruby scripts/gen_yanagi_tables.rb --check  # exit 1 on drift
-require 'yanagi'
+require "yanagi"
 
 module YanagiTables
   module_function
 
-  TARGET = File.expand_path('../lib/generated/romaji_table.rb', __dir__)
+  TARGET = File.expand_path("../lib/generated/romaji_table.rb", __dir__)
 
   def source
     rows = Yanagi::Rules.mora_map.sort_by { |kana, _| kana.to_s }.map do |kana, info|
@@ -35,12 +35,10 @@ module YanagiTables
 end
 
 if __FILE__ == $PROGRAM_NAME
-  if ARGV.include?('--check')
-    current = File.exist?(YanagiTables::TARGET) ? File.read(YanagiTables::TARGET, encoding: 'UTF-8') : ''
-    unless current == YanagiTables.source
-      abort "#{YanagiTables::TARGET} is out of date: rerun scripts/gen_yanagi_tables.rb"
-    end
-    puts 'romaji table is current'
+  if ARGV.include?("--check")
+    current = File.exist?(YanagiTables::TARGET) ? File.read(YanagiTables::TARGET, encoding: "UTF-8") : ""
+    abort "#{YanagiTables::TARGET} is out of date: rerun scripts/gen_yanagi_tables.rb" unless current == YanagiTables.source
+    puts "romaji table is current"
   else
     File.write(YanagiTables::TARGET, YanagiTables.source)
     puts "wrote #{YanagiTables::TARGET}"

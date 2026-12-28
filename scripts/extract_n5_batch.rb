@@ -1,24 +1,24 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-require 'optparse'
+require "optparse"
 
-require_relative '../lib/dictionary_sources/jmdict'
-require_relative '../lib/dictionary_sources/n5_queue'
-require_relative '../lib/dictionary_sources/warodai'
-require_relative 'source_cli'
+require_relative "../lib/dictionary_sources/jmdict"
+require_relative "../lib/dictionary_sources/n5_queue"
+require_relative "../lib/dictionary_sources/warodai"
+require_relative "source_cli"
 
 options = {}
 parser = OptionParser.new do |cli|
-  cli.banner = 'Usage: extract_n5_batch.rb --from N --to M'
-  cli.on('--from NUMBER', Integer, 'First N5 source_order (inclusive)') { |value| options[:from] = value }
-  cli.on('--to NUMBER', Integer, 'Last N5 source_order (inclusive)') { |value| options[:to] = value }
+  cli.banner = "Usage: extract_n5_batch.rb --from N --to M"
+  cli.on("--from NUMBER", Integer, "First N5 source_order (inclusive)") { |value| options[:from] = value }
+  cli.on("--to NUMBER", Integer, "Last N5 source_order (inclusive)") { |value| options[:to] = value }
 end
 parser.parse!
 
 unless options[:from] && options[:to] && options[:from] <= options[:to]
   warn parser
-  abort 'Provide --from and --to with from <= to.'
+  abort "Provide --from and --to with from <= to."
 end
 
 SourceCLI.ensure_exists!(SourceCLI::JMDICT_PATH, SourceCLI::WARODAI_PATH, SourceCLI::N5_PATH)
@@ -52,13 +52,13 @@ orders.each_with_index do |order, i|
     },
     warodai: {
       source_path: SourceCLI.relative_path(warodai.root),
-      usage: 'Private read-only comparison; do not copy, translate, or publish Warodai text.',
+      usage: "Private read-only comparison; do not copy, translate, or publish Warodai text.",
       match_count: warodai_matches.length,
       matches: warodai_matches
     }
   }
 
-  SourceCLI.write_json(result, format('tmp/source-extracts/n5-%06d.json', order))
+  SourceCLI.write_json(result, format("tmp/source-extracts/n5-%06d.json", order))
   unresolved << [order, jmdict_matches.length] unless jmdict_matches.length == 1
 end
 

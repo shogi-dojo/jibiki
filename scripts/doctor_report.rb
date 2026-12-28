@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
-require 'json'
-require 'fileutils'
-require_relative '../lib/entry_doctor'
+require "json"
+require "fileutils"
+require_relative "../lib/entry_doctor"
 
 module DoctorReport
   class << self
@@ -22,12 +22,12 @@ module DoctorReport
       total_eng_senses = reports.sum { |r| r.stats[:eng_senses_count] }
       total_covered_eng = reports.sum { |r| r.stats[:covered_eng_senses] }
       total_examples = reports.sum { |r| r.stats[:total_examples] }
-      
+
       coverage_pct = total_eng_senses.zero? ? 0 : ((total_covered_eng.to_f / total_eng_senses) * 100).round(1)
       examples_per_entry = total_entries.zero? ? 0 : (total_examples.to_f / total_entries).round(2)
 
-      pre_existing = reports.select { |r| r.entry.created_at.to_s < '2026-08-01' }
-      n4_batch = reports.select { |r| r.entry.created_at.to_s >= '2026-08-01' }
+      pre_existing = reports.select { |r| r.entry.created_at.to_s < "2026-08-01" }
+      n4_batch = reports.select { |r| r.entry.created_at.to_s >= "2026-08-01" }
 
       all_findings = reports.flat_map(&:findings)
       findings_by_check = all_findings.group_by { |f| [f.check, f.severity] }
@@ -58,7 +58,7 @@ module DoctorReport
             header { margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
             h1 { font-size: 2rem; font-weight: 700; color: var(--text); }
             .subtitle { color: var(--text-muted); font-size: 0.95rem; margin-top: 0.25rem; }
-            
+        #{"    "}
             .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
             .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; }
             .card-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
@@ -95,7 +95,7 @@ module DoctorReport
           <div class="container">
             <header>
               <h1>Jibiki Corpus Health & Quality Report</h1>
-              <div class="subtitle">Generated on #{Time.now.strftime('%Y-%m-%d %H:%M:%S')} • Jisho Japanese-Ukrainian Dictionary</div>
+              <div class="subtitle">Generated on #{Time.now.strftime("%Y-%m-%d %H:%M:%S")} • Jisho Japanese-Ukrainian Dictionary</div>
             </header>
 
             <div class="grid">
@@ -106,12 +106,12 @@ module DoctorReport
               </div>
               <div class="card">
                 <div class="card-title">Average Health Score</div>
-                <div class="card-value #{avg_score >= 80 ? 'good' : 'warn'}">#{avg_score}/100</div>
+                <div class="card-value #{avg_score >= 80 ? "good" : "warn"}">#{avg_score}/100</div>
                 <div class="card-desc">Passed: #{passed_count} | Failed: #{failed_count}</div>
               </div>
               <div class="card">
                 <div class="card-title">Ukrainian Sense Coverage</div>
-                <div class="card-value #{coverage_pct >= 90 ? 'good' : 'warn'}">#{coverage_pct}%</div>
+                <div class="card-value #{coverage_pct >= 90 ? "good" : "warn"}">#{coverage_pct}%</div>
                 <div class="card-desc">#{total_covered_eng} of #{total_eng_senses} English senses</div>
               </div>
               <div class="card">
@@ -194,17 +194,23 @@ module DoctorReport
                   </tr>
                 </thead>
                 <tbody>
-                  #{findings_by_check.sort_by { |(c, s), items| [s == :error ? 0 : (s == :warn ? 1 : 2), -items.length] }.map do |(check, sev), items|
+                  #{findings_by_check.sort_by do |(_c, s), items| # {' '}
+                    [if s == :error
+                       0
+                  else
+                    (s == :warn ? 1 : 2)
+                     end, -items.length]
+                  end.map do |(check, sev), items|
                     badge_class = case sev
-                                  when :error then 'badge-error'
-                                  when :warn then 'badge-warn'
-                                  when :info then 'badge-info'
+                                  when :error then "badge-error"
+                                  when :warn then "badge-warn"
+                                  when :info then "badge-info"
                                   end
                     "<tr>
                       <td><span class='badge #{badge_class}'>#{sev.upcase}</span></td>
                       <td><code>#{check}</code></td>
                       <td><strong>#{items.length}</strong></td>
-                      <td>#{sev == :error ? 'Tracked authoring backlog' : 'Informational / Non-blocking'}</td>
+                      <td>#{sev == :error ? "Tracked authoring backlog" : "Informational / Non-blocking"}</td>
                     </tr>"
                   end.join("\n")}
                 </tbody>

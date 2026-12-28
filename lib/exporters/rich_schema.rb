@@ -62,7 +62,7 @@ module Exporters
         t.string :gloss_type
         t.string :lang
         t.string :gender
-        t.primary_key [:sense_id, :position]
+        t.primary_key %i[sense_id position]
       end
 
       db.create_table(:ukrainian_glosses) do |t|
@@ -85,7 +85,7 @@ module Exporters
         t.integer :position, null: false
         t.integer :source_sense_index, null: false
         t.string :text, null: false
-        t.primary_key [:sense_id, :position]
+        t.primary_key %i[sense_id position]
       end
 
       db.create_table(:learner_notes) do |t|
@@ -208,7 +208,7 @@ module Exporters
         t.string :writing
         t.string :reading
         t.integer :is_main # SQLite INTEGER boolean
-        t.primary_key [:jmdict_id, :vocab_id]
+        t.primary_key %i[jmdict_id vocab_id]
       end
 
       if search_index

@@ -7,16 +7,16 @@
 #
 #   LANG=en_US.UTF-8 bundle exec ruby scripts/build_jmdict_cache.rb [--output tmp/jmdict_cache.sqlite]
 
-require 'etc'
-require 'optparse'
-require_relative '../lib/bccwj_batch'
-require_relative '../lib/jmdict_cache'
-require_relative 'source_cli'
+require "etc"
+require "optparse"
+require_relative "../lib/bccwj_batch"
+require_relative "../lib/jmdict_cache"
+require_relative "source_cli"
 
 output = BccwjBatch::DEFAULT_JMDICT_CACHE
 OptionParser.new do |cli|
-  cli.banner = 'Usage: build_jmdict_cache.rb [--output PATH]'
-  cli.on('--output PATH', "Cache to write (default: #{output})") { |v| output = v }
+  cli.banner = "Usage: build_jmdict_cache.rb [--output PATH]"
+  cli.on("--output PATH", "Cache to write (default: #{output})") { |v| output = v }
 end.parse!
 
 SourceCLI.ensure_exists!(SourceCLI::JMDICT_PATH)

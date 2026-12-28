@@ -15,7 +15,7 @@ class HouhouVocabMatcherTest < Minitest::Test
       t.integer :ID, primary_key: true
       t.string  :KanjiWriting
       t.string  :KanaWriting, null: false
-      t.integer :IsMain, null: false  # stored as 0/1 in SQLite
+      t.integer :IsMain, null: false # stored as 0/1 in SQLite
       t.integer :GroupId, null: false
     end
     rows.each { |r| db[:VocabSet].insert({ GroupId: r[:ID] }.merge(r)) }
@@ -33,17 +33,11 @@ class HouhouVocabMatcherTest < Minitest::Test
 
   # ---------- class-method unit tests ---------------------------------------
 
-  def test_to_hiragana_converts_katakana
-    assert_equal "わかる", Exporters::HouhouVocabMatcher.to_hiragana("ワカル")
-  end
+  def test_to_hiragana_converts_katakana = assert_equal "わかる", Exporters::HouhouVocabMatcher.to_hiragana("ワカル")
 
-  def test_to_hiragana_leaves_hiragana_unchanged
-    assert_equal "わかる", Exporters::HouhouVocabMatcher.to_hiragana("わかる")
-  end
+  def test_to_hiragana_leaves_hiragana_unchanged = assert_equal "わかる", Exporters::HouhouVocabMatcher.to_hiragana("わかる")
 
-  def test_to_hiragana_mixed
-    assert_equal "わかる", Exporters::HouhouVocabMatcher.to_hiragana("ワかる")
-  end
+  def test_to_hiragana_mixed = assert_equal "わかる", Exporters::HouhouVocabMatcher.to_hiragana("ワかる")
 
   def test_to_hiragana_boundary_kata_start
     # ァ (U+30A1) → ぁ (U+3041)
@@ -62,22 +56,22 @@ class HouhouVocabMatcherTest < Minitest::Test
 
   def test_key_uses_writing_when_present
     k = Exporters::HouhouVocabMatcher.key("分かる", "わかる")
-    assert_equal ["分かる", "わかる"], k
+    assert_equal %w[分かる わかる], k
   end
 
   def test_key_uses_reading_as_writing_when_writing_nil
     k = Exporters::HouhouVocabMatcher.key(nil, "わかる")
-    assert_equal ["わかる", "わかる"], k
+    assert_equal %w[わかる わかる], k
   end
 
   def test_key_uses_reading_as_writing_when_writing_empty
     k = Exporters::HouhouVocabMatcher.key("", "わかる")
-    assert_equal ["わかる", "わかる"], k
+    assert_equal %w[わかる わかる], k
   end
 
   def test_key_converts_katakana_in_reading
     k = Exporters::HouhouVocabMatcher.key(nil, "ワカル")
-    assert_equal ["ワカル", "わかる"], k
+    assert_equal %w[ワカル わかる], k
   end
 
   # ---------- matcher lookup tests ------------------------------------------
@@ -87,19 +81,17 @@ class HouhouVocabMatcherTest < Minitest::Test
     { ID: 1001, KanjiWriting: "分かる", KanaWriting: "わかる", IsMain: 1, GroupId: 10 },
     { ID: 1002, KanjiWriting: "分かる", KanaWriting: "わかる", IsMain: 0, GroupId: 10 },
     # kana-only row
-    { ID: 2001, KanjiWriting: nil,    KanaWriting: "ほん",   IsMain: 1, GroupId: 20 },
+    { ID: 2001, KanjiWriting: nil,    KanaWriting: "ほん", IsMain: 1, GroupId: 20 },
     # katakana reading stored in DB (maps to same key after conversion)
     { ID: 3001, KanjiWriting: nil,    KanaWriting: "テスト", IsMain: 1, GroupId: 30 },
     # fullwidth kanji writing (NFKC should normalise)
     { ID: 4001, KanjiWriting: "日本語", KanaWriting: "にほんご", IsMain: 1, GroupId: 40 },
     # homophones in different groups (橋 vs 箸)
     { ID: 5001, KanjiWriting: "橋", KanaWriting: "はし", IsMain: 1, GroupId: 50 },
-    { ID: 5002, KanjiWriting: "箸", KanaWriting: "はし", IsMain: 1, GroupId: 51 },
+    { ID: 5002, KanjiWriting: "箸", KanaWriting: "はし", IsMain: 1, GroupId: 51 }
   ].freeze
 
-  def setup
-    @matcher = matcher_from_rows(ROWS)
-  end
+  def setup = @matcher = matcher_from_rows(ROWS)
 
   def test_lookup_kanji_kana_pair_returns_both_rows
     results = @matcher.lookup(writing: "分かる", reading: "わかる")
@@ -172,11 +164,7 @@ class HouhouVocabMatcherTest < Minitest::Test
     assert_equal [3001], results.map { |r| r[:vocab_id] }
   end
 
-  def test_lookup_by_reading_refuses_ambiguous_homophones
-    assert_empty @matcher.lookup_by_reading("はし")
-  end
+  def test_lookup_by_reading_refuses_ambiguous_homophones = assert_empty @matcher.lookup_by_reading("はし")
 
-  def test_lookup_by_reading_miss_returns_empty
-    assert_empty @matcher.lookup_by_reading("そんざいしない")
-  end
+  def test_lookup_by_reading_miss_returns_empty = assert_empty @matcher.lookup_by_reading("そんざいしない")
 end

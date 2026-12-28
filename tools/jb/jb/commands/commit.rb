@@ -10,34 +10,34 @@ module JB
       module_function
 
       USAGE = 'jb commit [--dry-run] [--template "feat: add %s vocabulary entry"] <path>...'
-      DEFAULT_TEMPLATE = 'feat: add %s vocabulary entry'
+      DEFAULT_TEMPLATE = "feat: add %s vocabulary entry"
 
       def run(args, out)
-        dry_run = !args.delete('--dry-run').nil?
-        template = option(args, '--template') || DEFAULT_TEMPLATE
+        dry_run = !args.delete("--dry-run").nil?
+        template = option(args, "--template") || DEFAULT_TEMPLATE
         raise UsageError, "usage: #{USAGE}" if args.empty?
 
-        plan = args.map { |path| [path, template.sub('%s', title(path))] }
+        plan = args.map { |path| [path, template.sub("%s", title(path))] }
         if dry_run
           plan.each { |path, message| out.puts "#{path}\t#{message}" }
           return EXIT_OK
         end
 
-        staged = Git.run('diff', '--cached', '--name-only').strip
-        raise Failed, "refusing to commit: already staged: #{staged.split("\n").join(', ')}" unless staged.empty?
+        staged = Git.run("diff", "--cached", "--name-only").strip
+        raise Failed, "refusing to commit: already staged: #{staged.split("\n").join(", ")}" unless staged.empty?
 
         plan.each do |path, message|
-          Git.run('add', '--', path)
-          Git.run('commit', '--quiet', '-m', message)
+          Git.run("add", "--", path)
+          Git.run("commit", "--quiet", "-m", message)
         end
-        out.puts Git.run('log', "-#{plan.length}", '--reverse', '--format=%h %s')
+        out.puts Git.run("log", "-#{plan.length}", "--reverse", "--format=%h %s")
         EXIT_OK
       end
 
       def title(path)
         raise Failed, "#{path}: file does not exist" unless File.exist?(path)
 
-        text = File.binread(path).force_encoding('UTF-8')
+        text = File.binread(path).force_encoding("UTF-8")
         text[/^#\+TITLE: (.+)$/, 1] || raise(Failed, "#{path}: no #+TITLE header")
       end
 

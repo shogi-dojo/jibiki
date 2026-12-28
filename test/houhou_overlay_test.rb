@@ -21,9 +21,7 @@ class HouhouOverlayTest < Minitest::Test
     @file_seq = 0
   end
 
-  def teardown
-    FileUtils.remove_entry(@tmpdir)
-  end
+  def teardown = FileUtils.remove_entry(@tmpdir)
 
   # Unique path inside the per-test tmpdir (Tempfile#path alone is unsafe: the
   # unreferenced Tempfile can be finalized and unlink the file mid-test).
@@ -50,7 +48,7 @@ class HouhouOverlayTest < Minitest::Test
     org << "#+ROMAJI: test\n"
     org << "#+ENTRY_STATUS: draft\n"
     org << "#+QUALITY_PROFILE: learner\n"
-    org << "#+JMDICT_SOURCE_SHA256: #{'0' * 64}\n"
+    org << "#+JMDICT_SOURCE_SHA256: #{"0" * 64}\n"
     org << "\n* Forms\n"
     writings.each_with_index do |w, i|
       org << "** Written form wf-#{jmdict_id}-#{num.call(i)}\n"
@@ -58,14 +56,14 @@ class HouhouOverlayTest < Minitest::Test
     end
     readings.each_with_index do |r, i|
       org << "** Reading rd-#{jmdict_id}-#{num.call(i)}\n"
-      org << ":PROPERTIES:\n:TEXT: #{r[:text]}\n:NO_KANJI: #{r[:no_kanji] ? 'true' : 'false'}\n:END:\n"
+      org << ":PROPERTIES:\n:TEXT: #{r[:text]}\n:NO_KANJI: #{r[:no_kanji] ? "true" : "false"}\n:END:\n"
       org << "*** Applies to written forms\n"
       (r[:applies_to] || ["*"]).each { |a| org << "- #{a}\n" }
     end
     senses.each_with_index do |s, i|
       sid = "s-#{jmdict_id}-#{num.call(i)}"
       org << "* Sense #{sid}\n"
-      org << ":PROPERTIES:\n:SOURCE_SENSE_INDEX: #{i + 1}\n:SOURCE_FINGERPRINT: #{'ab' * 8}\n:END:\n"
+      org << ":PROPERTIES:\n:SOURCE_SENSE_INDEX: #{i + 1}\n:SOURCE_FINGERPRINT: #{"ab" * 8}\n:END:\n"
       if s[:applies_to_written] || s[:applies_to_readings]
         org << "** Applies to forms\n*** Written forms\n"
         (s[:applies_to_written] || ["*"]).each { |a| org << "- #{a}\n" }
@@ -89,7 +87,7 @@ class HouhouOverlayTest < Minitest::Test
     path = tmp_path("base_db.sqlite")
     db   = Spinoff.sqlite(path)
     db.create_table(:VocabSet) do |t|
-      t.integer :ID,          primary_key: true
+      t.integer :ID, primary_key: true
       t.string  :KanjiWriting
       t.string  :KanaWriting, null: false
       t.integer :IsMain,      null: false
@@ -110,7 +108,7 @@ class HouhouOverlayTest < Minitest::Test
       entries,
       output,
       base_db_path:      base_path,
-      base_overlay_path: base_overlay_path,
+      base_overlay_path:,
       unmatched_io:      unmatched_log
     )
     db = Spinoff.sqlite(output, readonly: true)
@@ -215,7 +213,7 @@ class HouhouOverlayTest < Minitest::Test
       ]
     )
     base = [
-      { ID: 2001, KanjiWriting: "話",   KanaWriting: "はなし", IsMain: 1 },
+      { ID: 2001, KanjiWriting: "話", KanaWriting: "はなし", IsMain: 1 },
       { ID: 2002, KanjiWriting: "話し", KanaWriting: "はなし", IsMain: 0 }
     ]
     _stats, _out, db = run_export([entry], base)
@@ -238,7 +236,7 @@ class HouhouOverlayTest < Minitest::Test
     )
     base = [
       { ID: 3001, KanjiWriting: "二十", KanaWriting: "はたち", IsMain: 1 },
-      { ID: 3002, KanjiWriting: "廿",   KanaWriting: "はたち", IsMain: 0 }
+      { ID: 3002, KanjiWriting: "廿", KanaWriting: "はたち", IsMain: 0 }
     ]
     _stats, _out, db = run_export([entry], base)
     ids = db[:LocalizedVocabMeaning].where(Language: "uk").select_map(:VocabId).uniq

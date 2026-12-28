@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require_relative '../lib/authoring/ordered_pool'
+require "minitest/autorun"
+require_relative "../lib/authoring/ordered_pool"
 
 class AuthoringOrderedPoolTest < Minitest::Test
   def test_results_come_back_in_item_order_even_when_later_items_finish_first
@@ -44,7 +44,7 @@ class AuthoringOrderedPoolTest < Minitest::Test
       }) { |item, _| yielded << item }
     end
 
-    assert_equal 'bad 2', error.message
+    assert_equal "bad 2", error.message
     assert_equal [1], yielded
   end
 
@@ -59,7 +59,5 @@ class AuthoringOrderedPoolTest < Minitest::Test
     assert_operator started.size, :<=, 4
   end
 
-  def test_no_items
-    assert_empty Authoring::OrderedPool.each([], size: 4, work: ->(_) { raise 'unused' }).to_a
-  end
+  def test_no_items = assert_empty Authoring::OrderedPool.each([], size: 4, work: ->(_) { raise "unused" }).to_a
 end

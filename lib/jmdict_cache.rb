@@ -1,12 +1,12 @@
 # frozen_string_literal: true
 
-require 'digest'
-require 'fileutils'
-require 'json'
-require 'sqlite3'
-require 'tmpdir'
-require_relative 'dictionary_sources/jmdict'
-require_relative 'entry_validator'
+require "digest"
+require "fileutils"
+require "json"
+require "sqlite3"
+require "tmpdir"
+require_relative "dictionary_sources/jmdict"
+require_relative "entry_validator"
 
 # The SQLite copy of the JMdict archive the selectors read
 # (tmp/jmdict_cache.sqlite). It holds every entry a file name can be made for:
@@ -15,10 +15,10 @@ require_relative 'entry_validator'
 module JmdictCache
   # Bump when the contents change for any reason but romaji, so an older cache is refused. 2: Latin-letter
   # words, readings with ・ or 、 and JMdict's proper names (ids from 5,000,000).
-  FORMAT = '2'
+  FORMAT = "2"
   PLAIN_ROMAJI = /\A[a-z0-9_-]+\z/
-  MORAE = ('ぁ'..'ゖ').to_a + ('ァ'..'ヺ').to_a
-  MODIFIERS = %w[ぁ ぃ ぅ ぇ ぉ っ ゃ ゅ ょ ァ ィ ゥ ェ ォ ッ ャ ュ ョ ー ・ 、].push('').freeze
+  MORAE = ("ぁ".."ゖ").to_a + ("ァ".."ヺ").to_a
+  MODIFIERS = %w[ぁ ぃ ぅ ぇ ぉ っ ゃ ゅ ょ ァ ィ ゥ ェ ォ ッ ャ ュ ョ ー ・ 、].push("").freeze
 
   module_function
 
@@ -27,7 +27,7 @@ module JmdictCache
   def format_key
     @format_key ||= begin
       romaji = MORAE.product(MODIFIERS).map { |pair| EntryValidator.to_romaji(pair.join) }
-      "#{FORMAT}-#{Digest::SHA256.hexdigest(romaji.join(' '))[0, 12]}"
+      "#{FORMAT}-#{Digest::SHA256.hexdigest(romaji.join(" "))[0, 12]}"
     end
   end
 
@@ -39,7 +39,7 @@ module JmdictCache
     FileUtils.mkdir_p(File.dirname(path))
     partial = "#{path}.partial"
     FileUtils.rm_f(partial)
-    count = Dir.mktmpdir('jmdict-cache') do |dir|
+    count = Dir.mktmpdir("jmdict-cache") do |dir|
       # Parsed before the database opens: a SQLite handle must not cross a fork.
       parts = parse(jmdict, dir, workers)
       write(partial, parts, jmdict.archive_sha256)
@@ -54,17 +54,17 @@ module JmdictCache
     count = 0
     db.transaction do
       insert = %w[entries:5 keb_reb:3 reb:2 keb:2].to_h do |spec|
-        table, columns = spec.split(':')
-        [table, db.prepare("INSERT INTO #{table} VALUES (#{(['?'] * columns.to_i).join(', ')})")]
+        table, columns = spec.split(":")
+        [table, db.prepare("INSERT INTO #{table} VALUES (#{(["?"] * columns.to_i).join(", ")})")]
       end
       parts.each do |part|
-        File.foreach(part, encoding: 'UTF-8') do |line|
+        File.foreach(part, encoding: "UTF-8") do |line|
           insert_row(insert, JSON.parse(line))
           count += 1
         end
       end
       insert.each_value(&:close)
-      db.execute('INSERT INTO meta VALUES (?, ?), (?, ?)', ['sha256', sha256, 'format', format_key])
+      db.execute("INSERT INTO meta VALUES (?, ?), (?, ?)", ["sha256", sha256, "format", format_key])
     end
     db.execute_batch(<<~SQL)
       CREATE INDEX idx_keb_reb ON keb_reb (written, reading);
@@ -81,7 +81,7 @@ module JmdictCache
     parts = Array.new(workers) { |n| File.join(dir, n.to_s) }
     pids = parts.each_with_index.map do |part, n|
       fork do
-        File.open(part, 'w:UTF-8') do |out|
+        File.open(part, "w:UTF-8") do |out|
           jmdict.each_entry(offset: n, step: workers) do |entry|
             row = row_for(entry)
             out.puts(JSON.generate(row)) if row
@@ -122,9 +122,9 @@ module JmdictCache
 
   def insert_row(insert, row)
     id, word, reading, romaji, written, readings, json = row
-    insert['entries'].execute(id, word, reading, romaji, json)
-    readings.each { |r| insert['reb'].execute(r, id) }
-    written.each { |w| insert['keb'].execute(w, id) }
-    (written.empty? ? readings : written).each { |w| readings.each { |r| insert['keb_reb'].execute(w, r, id) } }
+    insert["entries"].execute(id, word, reading, romaji, json)
+    readings.each { |r| insert["reb"].execute(r, id) }
+    written.each { |w| insert["keb"].execute(w, id) }
+    (written.empty? ? readings : written).each { |w| readings.each { |r| insert["keb_reb"].execute(w, r, id) } }
   end
 end

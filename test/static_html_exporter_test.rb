@@ -1,21 +1,21 @@
 # frozen_string_literal: true
 
-require 'json'
-require 'minitest/autorun'
-require 'open3'
-require 'rbconfig'
-require 'tmpdir'
-require_relative '../lib/exporters/static_html'
-require_relative '../lib/org_entry'
+require "json"
+require "minitest/autorun"
+require "open3"
+require "rbconfig"
+require "tmpdir"
+require_relative "../lib/exporters/static_html"
+require_relative "../lib/org_entry"
 
 class StaticHtmlExporterTest < Minitest::Test
   CARD = {
-    card_id: '009-61-79',
-    header: 'ぼうえき【貿易】(бо:эки)〔009-61-79〕',
-    kana_forms: ['ぼうえき'],
-    written_forms: ['貿易'],
-    polivanov: 'бо:эки',
-    corpus_codes: ['экон.'],
+    card_id: "009-61-79",
+    header: "ぼうえき【貿易】(бо:эки)〔009-61-79〕",
+    kana_forms: ["ぼうえき"],
+    written_forms: ["貿易"],
+    polivanov: "бо:эки",
+    corpus_codes: ["экон."],
     body_lines: ['<i>внешняя</i> торговля; <a href="#001-00-01">ссылка</a>.']
   }.freeze
 
@@ -24,7 +24,7 @@ class StaticHtmlExporterTest < Minitest::Test
 
     def lookup_many(queries)
       @queries = queries
-      queries.map { |query| query[:reading] == 'ぼうえき' ? [CARD] : [] }
+      queries.map { |query| query[:reading] == "ぼうえき" ? [CARD] : [] }
     end
   end
 
@@ -90,13 +90,13 @@ class StaticHtmlExporterTest < Minitest::Test
   end
 
   def embedded_data(html)
-    json = html[/<script id="dictionary-data" type="application\/json">(.*?)<\/script>/m, 1]
+    json = html[%r{<script id="dictionary-data" type="application/json">(.*?)</script>}m, 1]
     JSON.parse(json, symbolize_names: true)
   end
 
   def test_exports_safe_self_contained_search_page_with_deduplicated_cards
     Dir.mktmpdir do |directory|
-      output = File.join(directory, 'dictionary.html')
+      output = File.join(directory, "dictionary.html")
       warodai = FakeWarodai.new
 
       Exporters::StaticHtml.export([sample_entry], output, warodai:)
@@ -105,61 +105,61 @@ class StaticHtmlExporterTest < Minitest::Test
       data = embedded_data(html)
       entry = data.first
 
-      assert_includes html, 'Private local QA only.'
+      assert_includes html, "Private local QA only."
       assert_includes html, "languageSection('uk', 'Ukrainian authored content', true"
       assert_includes html, "languageSection('ru', 'Warodai · Russian reference', false"
       assert_includes html, "languageSection('en', 'JMdict · English', false"
-      assert_includes html, 'Search all languages'
+      assert_includes html, "Search all languages"
       assert_includes html, '\\u003c/script\\u003e'
-      refute_includes html, '</script><script>alert(1)</script>'
+      refute_includes html, "</script><script>alert(1)</script>"
       refute_match(/<(?:script|link)[^>]+(?:src|href)=["']https?:/i, html)
 
-      assert_equal 1520120, entry[:id]
+      assert_equal 1_520_120, entry[:id]
       assert_equal 1, entry[:warodai].length
-      assert_equal '009-61-79', entry[:warodai].first[:card_id]
-      assert_includes entry[:search_text], 'зовнішня торгівля'
-      assert_includes entry[:search_text], 'foreign trade'
-      assert_equal '</script><script>alert(1)</script>', entry[:senses].first[:ukrainian_glosses].first[:text].delete_prefix('зовнішня торгівля ')
+      assert_equal "009-61-79", entry[:warodai].first[:card_id]
+      assert_includes entry[:search_text], "зовнішня торгівля"
+      assert_includes entry[:search_text], "foreign trade"
+      assert_equal "</script><script>alert(1)</script>", entry[:senses].first[:ukrainian_glosses].first[:text].delete_prefix("зовнішня торгівля ")
       assert_equal [
-        { written: '貿易', reading: 'ぼうえき' },
-        { written: '交易', reading: 'ぼうえき' }
+        { written: "貿易", reading: "ぼうえき" },
+        { written: "交易", reading: "ぼうえき" }
       ], warodai.queries
     end
   end
 
   def test_failure_does_not_replace_existing_output
     Dir.mktmpdir do |directory|
-      output = File.join(directory, 'dictionary.html')
-      File.write(output, 'previous', encoding: Encoding::UTF_8)
+      output = File.join(directory, "dictionary.html")
+      File.write(output, "previous", encoding: Encoding::UTF_8)
 
       error = assert_raises(ArgumentError) do
         Exporters::StaticHtml.export([sample_entry, sample_entry], output, warodai: FakeWarodai.new)
       end
 
-      assert_includes error.message, 'duplicate JMdict IDs'
-      assert_equal 'previous', File.read(output, encoding: Encoding::UTF_8)
+      assert_includes error.message, "duplicate JMdict IDs"
+      assert_equal "previous", File.read(output, encoding: Encoding::UTF_8)
     end
   end
 
   def test_rejects_an_empty_entry_set
     error = assert_raises(ArgumentError) do
-      Exporters::StaticHtml.export([], '/unused/dictionary.html', warodai: FakeWarodai.new)
+      Exporters::StaticHtml.export([], "/unused/dictionary.html", warodai: FakeWarodai.new)
     end
 
-    assert_equal 'no dictionary entries provided', error.message
+    assert_equal "no dictionary entries provided", error.message
   end
 
   def test_cli_fails_clearly_when_warodai_source_is_missing
     Dir.mktmpdir do |directory|
-      missing = File.join(directory, 'missing-warodai')
-      script = File.expand_path('../scripts/export_static_html.rb', __dir__)
+      missing = File.join(directory, "missing-warodai")
+      script = File.expand_path("../scripts/export_static_html.rb", __dir__)
       _stdout, stderr, status = Open3.capture3(
-        RbConfig.ruby, script, '--warodai', missing, '--output', File.join(directory, 'dictionary.html')
+        RbConfig.ruby, script, "--warodai", missing, "--output", File.join(directory, "dictionary.html")
       )
 
       refute status.success?
       assert_includes stderr, "Missing local Warodai source: #{missing}"
-      refute File.exist?(File.join(directory, 'dictionary.html'))
+      refute File.exist?(File.join(directory, "dictionary.html"))
     end
   end
 end

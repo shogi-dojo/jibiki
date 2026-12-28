@@ -11,6 +11,9 @@ env:
   BUNDLE_BUILD__SQLITE3: "--enable-system-libraries"
 
 jobs:
+  ruby-lint:
+    uses: rubyspins/.github/.github/workflows/lint.yml@main
+
   test:
     runs-on: ubuntu-latest
     steps:

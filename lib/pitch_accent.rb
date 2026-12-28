@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require_relative 'kana'
+require_relative "kana"
 
 # Tokyo pitch-accent arithmetic for one kana reading (docs/org-format.md §11).
 #
@@ -34,10 +34,10 @@ module PitchAccent
   def pattern(drop, count)
     raise ArgumentError, "drop #{drop} does not fit #{count} morae" unless valid_drop?(drop, count)
 
-    if drop.zero? then 'heiban'
-    elsif drop == 1 then 'atamadaka'
-    elsif drop == count then 'odaka'
-    else 'nakadaka'
+    if drop.zero? then "heiban"
+    elsif drop == 1 then "atamadaka"
+    elsif drop == count then "odaka"
+    else "nakadaka"
     end
   end
 
@@ -53,7 +53,7 @@ module PitchAccent
              else
                position > 1 && (drop.zero? || position <= drop)
              end
-      high ? 'H' : 'L'
+      high ? "H" : "L"
     end.join
   end
 end

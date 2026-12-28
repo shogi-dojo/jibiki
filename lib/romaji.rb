@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require_relative 'kana'
-require_relative 'generated/romaji_table'
+require_relative "kana"
+require_relative "generated/romaji_table"
 
 # Kana => Hepburn romaji, as the yanagi gem's Yanagi.romaji renders it.
 #
@@ -14,10 +14,10 @@ require_relative 'generated/romaji_table'
 # (デュエット, フュージョン, カンツォーネ); a rule in TABLE wins over it.
 module Romaji
   LOANWORD = {
-    'でゅ' => 'dyu', 'てゅ' => 'tyu', 'ふゅ' => 'fyu', 'ゔゅ' => 'vyu',
-    'くぁ' => 'kwa', 'くぃ' => 'kwi', 'くぇ' => 'kwe', 'くぉ' => 'kwo', 'ぐぁ' => 'gwa',
-    'つぁ' => 'tsa', 'つぃ' => 'tsi', 'つぇ' => 'tse', 'つぉ' => 'tso',
-    'すぃ' => 'si', 'ずぃ' => 'zi'
+    "でゅ" => "dyu", "てゅ" => "tyu", "ふゅ" => "fyu", "ゔゅ" => "vyu",
+    "くぁ" => "kwa", "くぃ" => "kwi", "くぇ" => "kwe", "くぉ" => "kwo", "ぐぁ" => "gwa",
+    "つぁ" => "tsa", "つぃ" => "tsi", "つぇ" => "tse", "つぉ" => "tso",
+    "すぃ" => "si", "ずぃ" => "zi"
   }.freeze
 
   # One mora: its kana and what kind of mora it is (:sokuon, :chouonpu,
@@ -35,11 +35,11 @@ module Romaji
     while i < hira.length
       c1 = hira[i]
       c2 = hira[i, 2]
-      if c1 == 'っ'
+      if c1 == "っ"
         moras << Mora.new(kana: c1, kind: :sokuon)
-      elsif c1 == 'ー'
+      elsif c1 == "ー"
         moras << Mora.new(kana: c1, kind: :chouonpu)
-      elsif c1 == 'ん'
+      elsif c1 == "ん"
         moras << Mora.new(kana: c1, kind: :moraic_n)
       elsif c2.length == 2 && syllable(c2)
         moras << Mora.new(kana: c2, kind: :syllable)
@@ -63,14 +63,14 @@ module Romaji
         following = moras[(idx + 1)..].find { |m| %i[syllable moraic_n].include?(m.kind) }
         if following
           next_rom = syllable(following.kana) || following.kana
-          consonant = next_rom.start_with?('ch') ? 't' : next_rom[0]
+          consonant = next_rom.start_with?("ch") ? "t" : next_rom[0]
           out << consonant if consonant
         end
       when :chouonpu
         prev_char = out.empty? ? nil : out.last[-1]
         out << prev_char if prev_char
       when :moraic_n
-        out << 'n'
+        out << "n"
       when :syllable
         out << syllable(mora.kana) || mora.kana
       else

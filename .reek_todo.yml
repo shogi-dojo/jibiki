@@ -1,0 +1,84 @@
+# What reek found when spin-lint was added. Written by spin-lint --todo: fix and remove, don't add.
+detectors:
+  BooleanParameter:
+    exclude:
+    - Authoring::Prompt#build
+    - Authoring::ReplyParser#build_item
+    - Authoring::ReplyParser#parse
+    - EntryDoctor::Runner#emit
+    - EntryValidator#run
+    - EntryValidator#validate_entry
+    - EntryValidator#validate_text
+    - Exporters::RichSchema#self.create_tables
+    - Exporters::RichSqlite#self.export
+  LongParameterList:
+    exclude:
+    - AcpClient#initialize
+    - Authoring::BatchAuthor#initialize
+    - BccwjBatch::JmdictSelector#initialize
+    - BccwjBatch::Renderer#build_sense_body
+    - BccwjBatch::Renderer#initialize
+    - BccwjBatch::Selector#build_candidate
+    - BccwjBatch::Selector#initialize
+    - BccwjBatch::Selector#process_row
+    - format_entry
+  ManualDispatch:
+    exclude:
+    - EntryValidator#preload_jmdict_entries
+  MissingSafeMethod:
+    exclude:
+    - Exporters::StaticHtml
+  NestedIterators:
+    exclude:
+    - DictionarySources::Jmdict#write_index
+    - EntryValidator#validate_entry
+    - Exporters::HouhouOverlay#self.build_candidate_pairs
+    - Exporters::HouhouOverlay#self.export
+    - Exporters::RichSqlite#self.export
+    - Exporters::StaticHtml#warodai_matches
+    - Glossary#spelling_problems
+    - JmdictCache#parse
+    - Kanji::DraftAudit#call
+    - file_provenance_defaults
+    - gloss_and_ref_content
+  TooManyInstanceVariables:
+    exclude:
+    - AcpClient
+    - BccwjBatch::JmdictSelector
+    - OrgEntry::Collocation
+    - OrgEntry::Construction
+    - OrgEntry::Entry
+    - OrgEntry::Example
+    - OrgEntry::Idiom
+    - OrgEntry::LearnerNote
+    - OrgEntry::MediaItem
+    - OrgEntry::Patch::Editor
+    - OrgEntry::Pronunciation
+    - OrgEntry::RelatedWord
+    - OrgEntry::Sense
+    - OrgEntry::UkrainianGloss
+  UncommunicativeMethodName:
+    exclude:
+    - BccwjBatch::Renderer#resolved_sha256
+    - DictionarySources::Jmdict#archive_sha256
+    - DictionarySources::JmdictIndex#self.archive_sha256
+    - DictionarySources::Warodai#cards_sha256
+    - WarodaiCache#source_sha256
+  UncommunicativeModuleName:
+    exclude:
+    - Kanji::Import::Kanjidic2
+  UncommunicativeParameterName:
+    exclude:
+    - BccwjBatch::JmdictSelector#build_candidate
+    - BccwjBatch::JmdictSelector#select
+    - BccwjBatch::Renderer#initialize
+    - BccwjBatch::Selector#build_candidate
+    - BccwjBatch::Selector#process_row
+    - BccwjBatch::Selector#select
+    - DictionarySources::JmdictIndex#initialize
+    - DictionarySources::JmdictIndex#self.index_path
+    - JmdictCache#write
+    - fetch_file
+    - format_entry
+    - jmdict_cache_current?
+    - refresh_entry
