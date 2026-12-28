@@ -1,0 +1,145 @@
+#+TITLE: 薮茗荷
+#+JMDICT_ID: 2451200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やぶみょうが
+#+ROMAJI: yabumyouga
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2451200-001
+:PROPERTIES:
+:TEXT: 薮茗荷
+:END:
+** Written form wf-2451200-002
+:PROPERTIES:
+:TEXT: 藪茗荷
+:END:
+** Reading rd-2451200-001
+:PROPERTIES:
+:TEXT: やぶみょうが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2451200-002
+:PROPERTIES:
+:TEXT: ヤブミョウガ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2451200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3390223a50bc92df8a1a82c3fabab74ffe93e6e186f8532d97f91f58ea77bcdd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- East Asian pollia (Pollia japonica)
+** Ukrainian glosses
+*** uk-s-2451200-001-001
+:PROPERTIES:
+:END:
+- text :: полія японська (Pollia japonica)
+** Learner notes
+*** note-s-2451200-001-001
+:PROPERTIES:
+:END:
+- UK :: Багаторічна трава родини комелінових із тінистих лісів; листям схожа на 茗荷, але не споріднена з ним; зазвичай пишеться катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2451200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 林の中でヤブミョウガが白い花を咲かせていた。
+- READING :: はやしのなかでやぶみょうががしろいはなをさかせていた。
+- UK :: У гаю цвіла білими квітами полія японська.
+- FOCUS :: ヤブミョウガ
+
+* Sense s-2451200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5032a5ca4eb0b4e1747372289e5a5ba5d2fb23e449184e30e01f9f7462a1d8fb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2451200-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} Pollia japonica
+** Ukrainian glosses
+
+* Sense s-2451200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ae6049749de0e9efc06be8d4966e0dd9ea2150b93f91b8430fd4dd9acddb67e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2451200-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} alternatieve benaming voor Alpinia japonica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2451200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2451200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やぶみょうが
+** Accent accent-rd-2451200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2451200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヤブミョウガ

@@ -1,0 +1,79 @@
+#+TITLE: 大寒小寒
+#+JMDICT_ID: 2453750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおさむこさむ
+#+ROMAJI: oosamukosamu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2453750-001
+:PROPERTIES:
+:TEXT: 大寒小寒
+:END:
+** Reading rd-2453750-001
+:PROPERTIES:
+:TEXT: おおさむこさむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2453750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 25efe9b5fb71faee14bfcbaa1f8297a73fb74373fb3353a6d96c180ce3c56ad1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+** English glosses
+- first verse of a nursery rhyme sung by children on cold days (similar to "It's Raining, It's Pouring")
+** Ukrainian glosses
+*** uk-s-2453750-001-001
+:PROPERTIES:
+:END:
+- text :: «Холодно-холодно» (початок дитячої пісеньки)
+** Learner notes
+*** note-s-2453750-001-001
+:PROPERTIES:
+:END:
+- UK :: Пісеньку 大寒小寒 山から小僧が泣いてきた діти співають, коли мерзнуть узимку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2453750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもたちが「大寒小寒」と歌いながら帰ってきた。
+- READING :: こどもたちが「おおさむこさむ」とうたいながらかえってきた。
+- UK :: Діти поверталися додому, наспівуючи «Холодно-холодно».
+- FOCUS :: 大寒小寒
+
+* Pronunciation
+** Accent accent-rd-2453750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2453750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おおさむこさむ

@@ -1,0 +1,102 @@
+#+TITLE: 予参
+#+JMDICT_ID: 2448980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よさん
+#+ROMAJI: yosan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2448980-001
+:PROPERTIES:
+:TEXT: 予参
+:END:
+** Written form wf-2448980-002
+:PROPERTIES:
+:TEXT: 預参
+:END:
+** Reading rd-2448980-001
+:PROPERTIES:
+:TEXT: よさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2448980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8211b43e34c1eebe0476cb0b7dccc868a0fb30a3c5ae1212da15590c322b1a0f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- act of joining a crowd or assembly of people
+- attendance
+** Ukrainian glosses
+*** uk-s-2448980-001-001
+:PROPERTIES:
+:END:
+- text :: участь у зібранні; присутність
+** Learner notes
+*** note-s-2448980-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле книжне слово; про приєднання до процесії, церемонії чи зібрання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2448980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 多くの公家が儀式に予参した。
+- READING :: おおくのくげがぎしきによさんした。
+- UK :: Багато придворних аристократів узяли участь у церемонії.
+- FOCUS :: 予参した
+
+* Pronunciation
+** Accent accent-rd-2448980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2448980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: よさん
+** Accent accent-rd-2448980-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2448980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: よさん

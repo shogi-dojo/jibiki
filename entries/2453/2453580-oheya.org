@@ -1,0 +1,113 @@
+#+TITLE: お部屋
+#+JMDICT_ID: 2453580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おへや
+#+ROMAJI: oheya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2453580-001
+:PROPERTIES:
+:TEXT: お部屋
+:END:
+** Written form wf-2453580-002
+:PROPERTIES:
+:TEXT: 御部屋
+:END:
+** Reading rd-2453580-001
+:PROPERTIES:
+:TEXT: おへや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2453580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 69619c19cf476b7224a15aba56bbaf42462c80c9e04eba6f211e6f318cecaaa7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+*** Cross-references
+- 部屋・1
+** English glosses
+- room
+** Ukrainian glosses
+*** uk-s-2453580-001-001
+:PROPERTIES:
+:END:
+- text :: кімната; номер (у готелі)
+** Learner notes
+*** note-s-2453580-001-001
+:PROPERTIES:
+:END:
+- UK :: Ввічливо про чужу кімнату або в мові обслуги; у розмові з дітьми звучить пестливо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2453580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お部屋は三階になります。
+- READING :: おへやはさんがいになります。
+- UK :: Ваш номер на третьому поверсі.
+- FOCUS :: お部屋
+
+* Sense s-2453580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b1bc812b71f112d3b363372d5f2e53b4c0877195b3d493d43c443e7f1b59f95
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+** English glosses
+- apartment
+- flat
+** Ukrainian glosses
+*** uk-s-2453580-002-001
+:PROPERTIES:
+:END:
+- text :: квартира; житло
+** Learner notes
+*** note-s-2453580-002-001
+:PROPERTIES:
+:END:
+- UK :: Типове для оголошень агентств нерухомості: お部屋探し — пошук житла для оренди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2453580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2453580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: おへや

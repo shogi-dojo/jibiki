@@ -1,0 +1,127 @@
+#+TITLE: 野いちご
+#+JMDICT_ID: 2452470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: のいちご
+#+ROMAJI: noichigo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2452470-001
+:PROPERTIES:
+:TEXT: 野いちご
+:END:
+** Written form wf-2452470-002
+:PROPERTIES:
+:TEXT: 野苺
+:END:
+** Reading rd-2452470-001
+:PROPERTIES:
+:TEXT: のいちご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2452470-002
+:PROPERTIES:
+:TEXT: ノイチゴ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2452470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4bd3b6770bb5379d640bb190ff0bcec766a5148c66a85d564123f1f5b711b3a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- wild strawberry (Fragaria vesca)
+** Ukrainian glosses
+*** uk-s-2452470-001-001
+:PROPERTIES:
+:END:
+- text :: суниця лісова; дикі ягоди
+** Learner notes
+*** note-s-2452470-001-001
+:PROPERTIES:
+:END:
+- UK :: У мовленні так називають і інші дикі ягоди — передусім дику малину, що росте в японських горах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2452470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どものころ、山で野いちごを摘んで食べた。
+- READING :: こどものころ、やまでのいちごをつんでたべた。
+- UK :: У дитинстві я збирав у горах лісові ягоди й ласував ними.
+- FOCUS :: 野いちご
+
+* Sense s-2452470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c41606735899054436795070f77882e8bab0720474819123cc10eaf57d3944f9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2452470-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wilde Erdbeere
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2452470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2452470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: のいちご
+** Accent accent-rd-2452470-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2452470-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ノイチゴ

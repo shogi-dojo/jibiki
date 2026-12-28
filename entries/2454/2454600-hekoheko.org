@@ -1,0 +1,179 @@
+#+TITLE: ヘコヘコ
+#+JMDICT_ID: 2454600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヘコヘコ
+#+ROMAJI: hekoheko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2454600-001
+:PROPERTIES:
+:TEXT: ヘコヘコ
+:NO_KANJI: false
+:END:
+** Reading rd-2454600-002
+:PROPERTIES:
+:TEXT: へこへこ
+:NO_KANJI: false
+:END:
+
+* Sense s-2454600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8edda4fca69aa022335a270c73f6992b09b531142656276595d56700402b976e
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- pliantly
+- pliably
+** Ukrainian glosses
+*** uk-s-2454600-001-001
+:PROPERTIES:
+:END:
+- text :: податливо; прогинаючись
+** Learner notes
+*** note-s-2454600-001-001
+:PROPERTIES:
+:END:
+- UK :: Про тонкий матеріал, що легко вгинається: пластикова пляшка, бляха.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2454600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3008a6fa5a819af6db9ec045aa9ebf1dc99907bcd169311c25f807769197f5b9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- subserviently
+- ingratiatingly
+- servilely
+** Ukrainian glosses
+*** uk-s-2454600-002-001
+:PROPERTIES:
+:END:
+- text :: догідливо; запобігливо; плазуючи
+** Learner notes
+*** note-s-2454600-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, зневажливе: 上司にヘコヘコする — плазувати перед начальством.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2454600-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は上司にいつもヘコヘコしている。
+- READING :: かれはじょうしにいつもへこへこしている。
+- UK :: Він завжди плазує перед начальником.
+- FOCUS :: ヘコヘコ
+
+* Sense s-2454600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 56fb0ecf718c000e95f84560861a056d6e46ae5e7fdd9843aab2b0cc8bd2babe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2454600-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: deformable
+*** en-s-2454600-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: que se abolla
+*** en-s-2454600-003-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adular
+*** en-s-2454600-003-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: lisonjear
+*** en-s-2454600-003-005
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: halagar
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2454600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2454600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヘコヘコ
+** Accent accent-rd-2454600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2454600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: へこへこ

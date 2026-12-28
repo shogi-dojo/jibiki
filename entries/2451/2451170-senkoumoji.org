@@ -1,0 +1,61 @@
+#+TITLE: 先行文字
+#+JMDICT_ID: 2451170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんこうもじ
+#+ROMAJI: senkoumoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2451170-001
+:PROPERTIES:
+:TEXT: 先行文字
+:END:
+** Reading rd-2451170-001
+:PROPERTIES:
+:TEXT: せんこうもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2451170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b374c2e1c9eaf15ba0e9e2c1225527c98020473f768a441197bc8344792c64e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- leading character
+** Ukrainian glosses
+*** uk-s-2451170-001-001
+:PROPERTIES:
+:END:
+- text :: початковий символ; провідний символ
+** Learner notes
+*** note-s-2451170-001-001
+:PROPERTIES:
+:END:
+- UK :: Інформатика: символ на початку рядка чи поля, напр. нулі або пробіли перед числом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2451170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 入力データから先行文字を取り除いた。
+- READING :: にゅうりょくでーたからせんこうもじをとりのぞいた。
+- UK :: Я видалив початкові символи з вхідних даних.
+- FOCUS :: 先行文字
+

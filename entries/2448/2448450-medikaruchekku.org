@@ -1,0 +1,106 @@
+#+TITLE: メディカルチェック
+#+JMDICT_ID: 2448450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: メディカルチェック
+#+ROMAJI: medikaruchekku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2448450-001
+:PROPERTIES:
+:TEXT: メディカルチェック
+:NO_KANJI: false
+:END:
+** Reading rd-2448450-002
+:PROPERTIES:
+:TEXT: メディカル・チェック
+:NO_KANJI: false
+:END:
+
+* Sense s-2448450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a90c55ebbc4b338eda5f03b65c236daf9fc2b7ffa7d8b4887092ba220c6032d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 健康診断
+*** Language sources
+**** Language source ls-s-2448450-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: medical check
+** English glosses
+- medical checkup
+** Ukrainian glosses
+*** uk-s-2448450-001-001
+:PROPERTIES:
+:END:
+- text :: медичний огляд; медогляд
+** Learner notes
+*** note-s-2448450-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто перед спортивними змаганнями чи під час прийому на роботу; ширше поняття — 健康診断.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2448450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大会の前にメディカルチェックを受けた。
+- READING :: たいかいのまえにめでぃかるちぇっくをうけた。
+- UK :: Перед змаганнями я пройшов медичний огляд.
+- FOCUS :: メディカルチェック
+
+* Sense s-2448450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e0dbd883a2c2c4d4f97d715f3f143e3297ba91c2e25213f3149843dce47b11a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2448450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medizinische Untersuchung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2448450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2448450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: メディカルチェック

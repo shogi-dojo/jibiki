@@ -1,0 +1,113 @@
+#+TITLE: 航空医学
+#+JMDICT_ID: 2450520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうくういがく
+#+ROMAJI: koukuuigaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2450520-001
+:PROPERTIES:
+:TEXT: 航空医学
+:END:
+** Reading rd-2450520-001
+:PROPERTIES:
+:TEXT: こうくういがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2450520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2fe7fb96205659459d5ff2d1611e23856c0bfde94eb33520933d612bb6188444
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- aviation medicine
+** Ukrainian glosses
+*** uk-s-2450520-001-001
+:PROPERTIES:
+:END:
+- text :: авіаційна медицина
+** Learner notes
+*** note-s-2450520-001-001
+:PROPERTIES:
+:END:
+- UK :: Вивчає вплив польоту на організм (перевантаження, гіпоксія, зміна часових поясів) і здоров'я пілотів та пасажирів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2450520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パイロットの健康管理には航空医学の知識が欠かせない。
+- READING :: ぱいろっとのけんこうかんりにはこうくういがくのちしきがかかせない。
+- UK :: Для нагляду за здоров'ям пілотів не обійтися без знань з авіаційної медицини.
+- FOCUS :: 航空医学
+
+* Sense s-2450520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 92c14b1a5f346960dc6eb65055bfc46e775f04e2e9bed0d065077edf997ba3dc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2450520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Luftfahrtmedizin
+*** en-s-2450520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flugmedizin
+*** en-s-2450520-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aeromedizin
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2450520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2450520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうくういがく

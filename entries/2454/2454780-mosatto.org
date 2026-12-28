@@ -1,0 +1,131 @@
+#+TITLE: もさっと
+#+JMDICT_ID: 2454780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もさっと
+#+ROMAJI: mosatto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2454780-001
+:PROPERTIES:
+:TEXT: もさっと
+:NO_KANJI: false
+:END:
+** Reading rd-2454780-002
+:PROPERTIES:
+:TEXT: モサッと
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2454780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed8c149ad4cbb524e020f0a0e26b665c2baf92b7d5fcb442efe0c1a59b80ccf3
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- absentmindedly
+- vacantly
+- dully
+** Ukrainian glosses
+*** uk-s-2454780-001-001
+:PROPERTIES:
+:END:
+- text :: мляво; бездумно; апатично
+** Learner notes
+*** note-s-2454780-001-001
+:PROPERTIES:
+:END:
+- UK :: Про людину, що стоїть без діла й ні на що не реагує: もさっと突っ立つ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2454780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9b59f0ca9dbb915921855ce0fdafdab38ebfec76858c1cacfeb57d83d4fb952e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs
+- adv
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- to be unattractive
+- to be unsophisticated
+- to be unrefined
+- to be uncouth
+** Ukrainian glosses
+*** uk-s-2454780-002-001
+:PROPERTIES:
+:END:
+- text :: непоказний; неотесаний; немодний
+** Learner notes
+*** note-s-2454780-002-001
+:PROPERTIES:
+:END:
+- UK :: Про зовнішність і вбрання: もさっとした髪型 — неохайна, непоказна зачіска; близьке до もっさり.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2454780-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はいつももさっとした服を着ている。
+- READING :: かれはいつももさっとしたふくをきている。
+- UK :: Він завжди вдягнений якось непоказно.
+- FOCUS :: もさっと
+
+* Pronunciation
+** Accent accent-rd-2454780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2454780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: もさっと
+** Accent accent-rd-2454780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2454780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: モサッと

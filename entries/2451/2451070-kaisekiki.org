@@ -1,0 +1,61 @@
+#+TITLE: 解析器
+#+JMDICT_ID: 2451070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいせきき
+#+ROMAJI: kaisekiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2451070-001
+:PROPERTIES:
+:TEXT: 解析器
+:END:
+** Reading rd-2451070-001
+:PROPERTIES:
+:TEXT: かいせきき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2451070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8e0a54ab2b06ca9d36d3fa57b70b1e24e410add43a60396172b9f4d25a9bdef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- analyzer
+** Ukrainian glosses
+*** uk-s-2451070-001-001
+:PROPERTIES:
+:END:
+- text :: аналізатор
+** Learner notes
+*** note-s-2451070-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно в інформатиці: програма, що розбирає текст чи дані, напр. 構文解析器 — синтаксичний аналізатор, парсер.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2451070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 形態素解析器で日本語の文を単語に分けた。
+- READING :: けいたいそかいせききでにほんごのぶんをたんごにわけた。
+- UK :: Я розбив японське речення на слова за допомогою морфологічного аналізатора.
+- FOCUS :: 解析器
+

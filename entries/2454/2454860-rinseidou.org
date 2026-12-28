@@ -1,0 +1,108 @@
+#+TITLE: リン青銅
+#+JMDICT_ID: 2454860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リンせいどう
+#+ROMAJI: rinseidou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2454860-001
+:PROPERTIES:
+:TEXT: リン青銅
+:END:
+** Written form wf-2454860-002
+:PROPERTIES:
+:TEXT: 燐青銅
+:END:
+** Reading rd-2454860-001
+:PROPERTIES:
+:TEXT: リンせいどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- リン青銅
+** Reading rd-2454860-002
+:PROPERTIES:
+:TEXT: りんせいどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 燐青銅
+
+* Sense s-2454860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: da1af0b585de8aae80496f50a79f7d5f920efd540f9ee9cf8196861d2ea0ea9a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- phosphor bronze
+** Ukrainian glosses
+*** uk-s-2454860-001-001
+:PROPERTIES:
+:END:
+- text :: фосфориста бронза
+** Learner notes
+*** note-s-2454860-001-001
+:PROPERTIES:
+:END:
+- UK :: Сплав міді з оловом і невеликою домішкою фосфору; пружний і стійкий до корозії, з нього виготовляють пружини й струни.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2454860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このギターの弦はリン青銅でできている。
+- READING :: このぎたーのげんはりんせいどうでできている。
+- UK :: Струни цієї гітари зроблено з фосфористої бронзи.
+- FOCUS :: リン青銅
+
+* Sense s-2454860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a35fb4a74be2c3d1e6044c3821f06342a2ff1273087e0e840880837462132431
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2454860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phosphorbronze
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2454860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2454860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: りんせいどう

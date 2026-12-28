@@ -1,0 +1,221 @@
+#+TITLE: 白炭
+#+JMDICT_ID: 2449330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろずみ
+#+ROMAJI: shirozumi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2449330-001
+:PROPERTIES:
+:TEXT: 白炭
+:END:
+** Reading rd-2449330-001
+:PROPERTIES:
+:TEXT: しろずみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2449330-002
+:PROPERTIES:
+:TEXT: しらずみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2449330-003
+:PROPERTIES:
+:TEXT: はくたん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2449330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ddeeb647d7adc5ea5dba03a707f29308b59298ac7c603173d6251e6832c7bcf7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 黒炭・くろずみ
+** English glosses
+- white charcoal
+** Ukrainian glosses
+*** uk-s-2449330-001-001
+:PROPERTIES:
+:END:
+- text :: біле вугілля (тверде деревне)
+** Learner notes
+*** note-s-2449330-001-001
+:PROPERTIES:
+:END:
+- UK :: Тверде вугілля, яке гасять сумішшю землі й попелу, звідси білуватий наліт; довго й рівно горить.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2449330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 白炭は火持ちがよく、焼き鳥によく使われる。
+- READING :: しろずみはひもちがよく、やきとりによくつかわれる。
+- UK :: Біле вугілля довго горить, тому його часто використовують для смаження курячих шашликів.
+- FOCUS :: 白炭
+
+* Sense s-2449330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b057591e10b03f904b0cbf4492f8de4e98f669f22305bace0ced280f5e636c7f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- charcoal used for tea ceremony
+** Ukrainian glosses
+*** uk-s-2449330-002-001
+:PROPERTIES:
+:END:
+- text :: біле вугілля для чайної церемонії
+** Learner notes
+*** note-s-2449330-002-001
+:PROPERTIES:
+:END:
+- UK :: Гілочки вугілля, покриті білою фарбою для краси; їх кладуть у жаровню під час чайної церемонії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2449330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 734999b14cb75038ecb6990671551733b97e6e007b66841b0940f6c676892205
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2449330-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (mit weißer Asche überzogene)Hartholzkohle
+** Ukrainian glosses
+
+* Sense s-2449330-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8a0f9591f30046db4d9106b9366c54621e641f7da4b95edf02cd2c70fc5a672f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2449330-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: für die Teezeremonie verwendete mit Muschelweiß gefärbte Holzkohle
+*** en-s-2449330-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: harte Holzkohle
+*** en-s-2449330-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aus Hartholz gewonnene Holzkohle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2449330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2449330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しろずみ
+** Accent accent-rd-2449330-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2449330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しろずみ
+** Accent accent-rd-2449330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2449330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しらずみ
+** Accent accent-rd-2449330-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2449330-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はくたん

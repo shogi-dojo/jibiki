@@ -1,0 +1,131 @@
+#+TITLE: 銀竜草
+#+JMDICT_ID: 2452880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎんりょうそう
+#+ROMAJI: ginryousou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2452880-001
+:PROPERTIES:
+:TEXT: 銀竜草
+:END:
+** Reading rd-2452880-001
+:PROPERTIES:
+:TEXT: ぎんりょうそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2452880-002
+:PROPERTIES:
+:TEXT: ギンリョウソウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2452880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0bb2568028c024b44aed1b5c8f8ea16db82ad980594e8bc28f892fa9f3f666eb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Monotropastrum humile (species of saprophytic plant)
+** Ukrainian glosses
+*** uk-s-2452880-001-001
+:PROPERTIES:
+:END:
+- text :: монотропаструм (Monotropastrum humile)
+** Learner notes
+*** note-s-2452880-001-001
+:PROPERTIES:
+:END:
+- UK :: Біла безхлорофільна рослина тінистих лісів; за примарний вигляд її звуть ще ユウレイタケ — «гриб-привид».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2452880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 梅雨の時期、林の中でギンリョウソウが白く光っていた。
+- READING :: つゆのじき、はやしのなかでぎんりょうそうがしろくひかっていた。
+- UK :: У сезон дощів у гаю біліли примарні квітки монотропаструму.
+- FOCUS :: ギンリョウソウ
+
+* Sense s-2452880-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc76e7f61632367e7671c4ff1d35ee6086ebad6c05ad2ff43a2df5c92867bd97
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2452880-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ginryō・sō (ein Saprophyt)
+*** en-s-2452880-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Monotropastrum globosum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2452880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2452880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ぎんりょうそう
+** Accent accent-rd-2452880-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2452880-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ギンリョウソウ

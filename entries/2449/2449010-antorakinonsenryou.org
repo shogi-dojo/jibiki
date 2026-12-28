@@ -1,0 +1,97 @@
+#+TITLE: アントラキノン染料
+#+JMDICT_ID: 2449010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アントラキノンせんりょう
+#+ROMAJI: antorakinonsenryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2449010-001
+:PROPERTIES:
+:TEXT: アントラキノン染料
+:END:
+** Reading rd-2449010-001
+:PROPERTIES:
+:TEXT: アントラキノンせんりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2449010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d6abfcf957068d6142fbadc7b431d8026e378ee163f7a25ab9faeb8d88d1459b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- anthraquinone dye
+** Ukrainian glosses
+*** uk-s-2449010-001-001
+:PROPERTIES:
+:END:
+- text :: антрахіноновий барвник
+** Learner notes
+*** note-s-2449010-001-001
+:PROPERTIES:
+:END:
+- UK :: Клас стійких барвників, до якого належить алізарин; дають яскраві червоні й сині кольори.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2449010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この布はアントラキノン染料で染められている。
+- READING :: このぬのはあんとらきのんせんりょうでそめられている。
+- UK :: Ця тканина пофарбована антрахіноновим барвником.
+- FOCUS :: アントラキノン染料
+
+* Sense s-2449010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 083aaf28cc7c5e482466574039dc78426c5b1816f77a52ee26a0cc744317a5a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2449010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anthrachinonfarbstoff
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2449010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2449010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アントラキノンせんりょう

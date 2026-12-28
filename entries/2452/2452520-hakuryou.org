@@ -1,0 +1,107 @@
+#+TITLE: 白龍
+#+JMDICT_ID: 2452520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はくりょう
+#+ROMAJI: hakuryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2452520-001
+:PROPERTIES:
+:TEXT: 白龍
+:END:
+** Written form wf-2452520-002
+:PROPERTIES:
+:TEXT: 白竜
+:END:
+** Reading rd-2452520-001
+:PROPERTIES:
+:TEXT: はくりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2452520-002
+:PROPERTIES:
+:TEXT: はくりゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2452520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 697b68b3af3f4a6314ca1c77b3906e6f06433cb6770ea293956c2364492c4d4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- white dragon
+** Ukrainian glosses
+*** uk-s-2452520-001-001
+:PROPERTIES:
+:END:
+- text :: білий дракон
+** Learner notes
+*** note-s-2452520-001-001
+:PROPERTIES:
+:END:
+- UK :: Читання はくりょう книжне й рідкісне, звичніше はくりゅう; трапляється в легендах і назвах храмів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2452520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い言い伝えでは、この池に白龍が住んでいたという。
+- READING :: ふるいいいつたえでは、このいけにはくりょうがすんでいたという。
+- UK :: За старим переказом, у цьому ставку жив білий дракон.
+- FOCUS :: 白龍
+
+* Pronunciation
+** Accent accent-rd-2452520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2452520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はくりょう
+** Accent accent-rd-2452520-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2452520-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はくりゅう
