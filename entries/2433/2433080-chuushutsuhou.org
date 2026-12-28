@@ -1,0 +1,106 @@
+#+TITLE: 抽出法
+#+JMDICT_ID: 2433080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうしゅつほう
+#+ROMAJI: chuushutsuhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2433080-001
+:PROPERTIES:
+:TEXT: 抽出法
+:END:
+** Reading rd-2433080-001
+:PROPERTIES:
+:TEXT: ちゅうしゅつほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2433080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 768e8fc92d03e531acdf3181419ea476979f9e643555cfddbd92fb46a7631695
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- サンプリング・1
+** English glosses
+- sampling (e.g. for a survey)
+** Ukrainian glosses
+*** uk-s-2433080-001-001
+:PROPERTIES:
+:END:
+- text :: метод вибірки; спосіб відбору (для опитування)
+** Learner notes
+*** note-s-2433080-001-001
+:PROPERTIES:
+:END:
+- UK :: Статистичний термін, зазвичай з уточненням: 無作為抽出法 «випадкова вибірка», 層化抽出法 «стратифікована вибірка».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2433080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この調査では無作為抽出法で回答者を選んだ。
+- READING :: このちょうさではむさくいちゅうしゅつほうでかいとうしゃをえらんだ。
+- UK :: У цьому опитуванні респондентів відібрали методом випадкової вибірки.
+- FOCUS :: 抽出法
+
+* Sense s-2433080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6395177c773d51cda18df5390daa4ee88870bd4d66994ca4411306ac9451ffe9
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- chem
+** English glosses
+- extraction method
+** Ukrainian glosses
+*** uk-s-2433080-002-001
+:PROPERTIES:
+:END:
+- text :: метод екстракції; спосіб вилучення (речовини)
+** Learner notes
+*** note-s-2433080-002-001
+:PROPERTIES:
+:END:
+- UK :: Хімічний і технологічний термін, напр. 溶媒抽出法 «екстракція розчинником»; у фармації — добування активних речовин із рослин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2433080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2433080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ちゅうしゅつほう

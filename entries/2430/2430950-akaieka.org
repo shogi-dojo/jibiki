@@ -1,0 +1,132 @@
+#+TITLE: 赤家蚊
+#+JMDICT_ID: 2430950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかいえか
+#+ROMAJI: akaieka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2430950-001
+:PROPERTIES:
+:TEXT: 赤家蚊
+:END:
+** Reading rd-2430950-001
+:PROPERTIES:
+:TEXT: あかいえか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2430950-002
+:PROPERTIES:
+:TEXT: アカイエカ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2430950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa8812aab7338a2f2f52b75324c44bd6a25f6365640a466ba3668ea28fc5bb41
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common house mosquito (Culex pipiens)
+- northern house mosquito
+** Ukrainian glosses
+*** uk-s-2430950-001-001
+:PROPERTIES:
+:END:
+- text :: комар звичайний; дзвінець
+** Learner notes
+*** note-s-2430950-001-001
+:PROPERTIES:
+:END:
+- UK :: Найпоширеніший нічний комар у житлі; переносить японський енцефаліт. Як назву виду пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2430950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜に刺してくるのはたいていアカイエカだ。
+- READING :: よるにさしてくるのはたいていあかいえかだ。
+- UK :: Уночі кусають здебільшого звичайні комарі.
+- FOCUS :: アカイエカ
+
+* Sense s-2430950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a73ba6ce3938d51a5c4d83ba1ac1d53832a78ffc41938c3d8a39358083020ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2430950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: rote Stechmücke
+*** en-s-2430950-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Culex pipiens pallens
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2430950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2430950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あかいえか
+** Accent accent-rd-2430950-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2430950-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アカイエカ

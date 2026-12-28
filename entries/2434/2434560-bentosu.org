@@ -1,0 +1,91 @@
+#+TITLE: ベントス
+#+JMDICT_ID: 2434560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベントス
+#+ROMAJI: bentosu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2434560-001
+:PROPERTIES:
+:TEXT: ベントス
+:NO_KANJI: false
+:END:
+
+* Sense s-2434560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9b1eb2e39516f9287291d1bee07c5f5b05f7218f7cd7e80dfa976be70f3f048
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- benthos
+** Ukrainian glosses
+*** uk-s-2434560-001-001
+:PROPERTIES:
+:END:
+- text :: бентос
+** Learner notes
+*** note-s-2434560-001-001
+:PROPERTIES:
+:END:
+- UK :: Організми, що живуть на дні водойм або в донному ґрунті (молюски, черви, краби); японською також 底生生物.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2434560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 川のベントスを調べて水質を判断する。
+- READING :: かわのべんとすをしらべてすいしつをはんだんする。
+- UK :: За бентосом річки оцінюють якість води.
+- FOCUS :: ベントス
+
+* Sense s-2434560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e191d4e03a3fcab3f85a052932fbe6a754a897f5e4f2119423f731f37b69758
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2434560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Benthos (pflanzliche und tierische Lebensgemeinschaft des Gewässergrundes)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2434560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2434560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ベントス

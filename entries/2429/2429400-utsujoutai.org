@@ -1,0 +1,181 @@
+#+TITLE: うつ状態
+#+JMDICT_ID: 2429400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うつじょうたい
+#+ROMAJI: utsujoutai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2429400-001
+:PROPERTIES:
+:TEXT: うつ状態
+:END:
+** Written form wf-2429400-002
+:PROPERTIES:
+:TEXT: 鬱状態
+:END:
+** Written form wf-2429400-003
+:PROPERTIES:
+:TEXT: 欝状態
+:END:
+** Reading rd-2429400-001
+:PROPERTIES:
+:TEXT: うつじょうたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2429400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 55b0f748a7490995feea4db304db1f017f32e70c6a2a70d1424b91325a828c55
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- depressive state (e.g. of manic depression)
+- depressive condition
+** Ukrainian glosses
+*** uk-s-2429400-001-001
+:PROPERTIES:
+:END:
+- text :: депресивний стан
+** Learner notes
+*** note-s-2429400-001-001
+:PROPERTIES:
+:END:
+- UK :: Медичний термін; ширший за діагноз うつ病 — так описують і тимчасові епізоди, напр. при біполярному розладі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2429400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 長い間うつ状態が続いていたが、治療で少しずつ回復した。
+- READING :: ながいあいだうつじょうたいがつづいていたが、ちりょうですこしずつかいふくした。
+- UK :: Депресивний стан тривав довго, але завдяки лікуванню поступово минув.
+- FOCUS :: うつ状態
+
+* Sense s-2429400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b4c5498729d2a9891079442a90de4b2e7149243ade9717073bd204dbc6bd1f85
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2429400-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {psych.} depressie
+*** en-s-2429400-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: depressiviteit
+*** en-s-2429400-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: depressieve gesteldheid
+*** en-s-2429400-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: depressieve toestand
+*** en-s-2429400-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: depressieve stemming
+*** en-s-2429400-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: melancholie
+*** en-s-2429400-002-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hypothymie
+** Ukrainian glosses
+
+* Sense s-2429400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2bc51bd8c3b10d0bc9ce85b988c9647fea780f162450e3675fdf86209b29518b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2429400-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Depressionszustand
+*** en-s-2429400-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: depressiver Zustand
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2429400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2429400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: うつじょうたい

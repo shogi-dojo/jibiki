@@ -1,0 +1,154 @@
+#+TITLE: ボタン穴
+#+JMDICT_ID: 2429110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ボタンあな
+#+ROMAJI: botanana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2429110-001
+:PROPERTIES:
+:TEXT: ボタン穴
+:END:
+** Written form wf-2429110-002
+:PROPERTIES:
+:TEXT: ボタン孔
+:END:
+** Reading rd-2429110-001
+:PROPERTIES:
+:TEXT: ボタンあな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2429110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 81da209d05a80c6818553bc8ce7484544f98e08848bfff7bd34523068bb9addd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- buttonhole
+** Ukrainian glosses
+*** uk-s-2429110-001-001
+:PROPERTIES:
+:END:
+- text :: петля для ґудзика; петелька
+** Learner notes
+*** note-s-2429110-001-001
+:PROPERTIES:
+:END:
+- UK :: Синонім — ボタンホール; у шитті кажуть ボタン穴をかがる «обметати петлю».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2429110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ボタン穴が小さくて、ボタンがなかなか通らない。
+- READING :: ぼたんあながちいさくて、ぼたんがなかなかとおらない。
+- UK :: Петелька замала, і ґудзик ледве пролазить.
+- FOCUS :: ボタン穴
+
+* Sense s-2429110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b5b4f7892d0ac796d307dfb475c7074a72de29721a90ca89bff4c319e8ad5b83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2429110-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: knoopsgat
+** Ukrainian glosses
+
+* Sense s-2429110-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c51db628d4f09a2c1e45935d148c7de6f5b4d9ab5b18771da223041aaf3b354c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2429110-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Knopfloch
+** Ukrainian glosses
+
+* Sense s-2429110-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ee43f01c04f2e4377e05b86e37f0142b505687227bd074a07552d49334067e12
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2429110-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ojal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2429110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2429110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ボタンあな
+** Accent accent-rd-2429110-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2429110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ボタンあな

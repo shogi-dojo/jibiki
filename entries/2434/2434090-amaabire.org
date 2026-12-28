@@ -1,0 +1,108 @@
+#+TITLE: アマービレ
+#+JMDICT_ID: 2434090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アマービレ
+#+ROMAJI: amaabire
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2434090-001
+:PROPERTIES:
+:TEXT: アマービレ
+:NO_KANJI: false
+:END:
+
+* Sense s-2434090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6a29c1dbf0d66bd9f7e92fd47b283f7653c01212e53582f36d2f1a5a6c651a90
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- music
+*** Language sources
+**** Language source ls-s-2434090-001-001
+:PROPERTIES:
+:LANG: ita
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- amabile
+- tender
+- gentle
+** Ukrainian glosses
+*** uk-s-2434090-001-001
+:PROPERTIES:
+:END:
+- text :: амабіле; ніжно; лагідно
+** Learner notes
+*** note-s-2434090-001-001
+:PROPERTIES:
+:END:
+- UK :: Італійська ремарка в нотах, що задає характер виконання: приязно, з теплотою; часто поруч із темповим позначенням.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2434090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 楽譜にはアマービレと書いてある。
+- READING :: がくふにはあまーびれとかいてある。
+- UK :: У нотах написано «амабіле».
+- FOCUS :: アマービレ
+
+* Sense s-2434090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8484f4b29cbcee6c63036e2095fecdd6e0c070590f8c33e62992224532ddb6d4
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+** English glosses
+- semi-sweet (wine)
+** Ukrainian glosses
+*** uk-s-2434090-002-001
+:PROPERTIES:
+:END:
+- text :: напівсолодкий (про вино)
+** Learner notes
+*** note-s-2434090-002-001
+:PROPERTIES:
+:END:
+- UK :: Італійське позначення вина з помітною солодкістю, середнього між сухим і солодким.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2434090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2434090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アマービレ

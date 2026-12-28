@@ -1,0 +1,129 @@
+#+TITLE: 鞍橋
+#+JMDICT_ID: 2432960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くらぼね
+#+ROMAJI: kurabone
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2432960-001
+:PROPERTIES:
+:TEXT: 鞍橋
+:END:
+** Written form wf-2432960-002
+:PROPERTIES:
+:TEXT: 鞍骨
+:END:
+** Written form wf-2432960-003
+:PROPERTIES:
+:TEXT: 鞍瓦
+:END:
+** Reading rd-2432960-001
+:PROPERTIES:
+:TEXT: くらぼね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2432960-002
+:PROPERTIES:
+:TEXT: あんが
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2432960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9d2f55fd5c2552c8c562fb0159cf0589d42d231b11c5cd0ee55baac62f17445
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- saddle tree
+** Ukrainian glosses
+*** uk-s-2432960-001-001
+:PROPERTIES:
+:END:
+- text :: ленчик (сідла); каркас сідла
+** Learner notes
+*** note-s-2432960-001-001
+:PROPERTIES:
+:END:
+- UK :: Дерев'яна чи металева основа сідла, на яку кріплять подушки й шкіру; у старих японських сідлах складалася з передньої та задньої дуг і бокових брусків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2432960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この古い鞍橋は木でできている。
+- READING :: このふるいくらぼねはきでできている。
+- UK :: Цей старий ленчик сідла зроблено з дерева.
+- FOCUS :: 鞍橋
+
+* Sense s-2432960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d339772d85c0eaa42821726088cfea97e437504d5820705868f4b731db0bb205
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sattelgestell (Holzgestell des japan. Sattels)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2432960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2432960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くらぼね
+** Accent accent-rd-2432960-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2432960-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あんが

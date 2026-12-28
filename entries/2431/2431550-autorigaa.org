@@ -1,0 +1,138 @@
+#+TITLE: アウトリガー
+#+JMDICT_ID: 2431550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アウトリガー
+#+ROMAJI: autorigaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2431550-001
+:PROPERTIES:
+:TEXT: アウトリガー
+:NO_KANJI: false
+:END:
+** Reading rd-2431550-002
+:PROPERTIES:
+:TEXT: アウトリガ
+:NO_KANJI: false
+:END:
+
+* Sense s-2431550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 21d097576399c2e26442f57275f99f24231dee129a1d70df606e8df1dd53e4a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- outrigger
+** Ukrainian glosses
+*** uk-s-2431550-001-001
+:PROPERTIES:
+:END:
+- text :: аутригер; виносна опора; бічний поплавок
+** Learner notes
+*** note-s-2431550-001-001
+:PROPERTIES:
+:END:
+- UK :: Це і поплавок збоку човна чи каное, і висувна опора автокрана або автовишки, що надає стійкості.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2431550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クレーン車はアウトリガーを張り出してから作業を始める。
+- READING :: くれーんしゃはあうとりがーをはりだしてからさぎょうをはじめる。
+- UK :: Автокран починає роботу, лише висунувши виносні опори.
+- FOCUS :: アウトリガー
+
+* Sense s-2431550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4dfd392107b6bf39f0597f0bedf06502f9b4a03fc371e31f18afb6ef7f5384a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2431550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausleger
+*** en-s-2431550-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auslegerkran
+** Ukrainian glosses
+
+* Sense s-2431550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6a30775a03d0c5fb96f2f4a4cd570f027e8ea7bf4282274309cb1b880ab8fe9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2431550-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausleger
+*** en-s-2431550-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auslegerboot
+*** en-s-2431550-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausleger
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2431550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2431550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アウトリガー

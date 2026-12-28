@@ -1,0 +1,114 @@
+#+TITLE: 犯人蔵匿罪
+#+JMDICT_ID: 2430150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はんにんぞうとくざい
+#+ROMAJI: hanninzoutokuzai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2430150-001
+:PROPERTIES:
+:TEXT: 犯人蔵匿罪
+:END:
+** Reading rd-2430150-001
+:PROPERTIES:
+:TEXT: はんにんぞうとくざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2430150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 70267d8d182ee1b4eec6b6b1361958a4194fad53c26bbe054f63ff8a6c02b075
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (crime of) harboring a fugitive (harbouring)
+** Ukrainian glosses
+*** uk-s-2430150-001-001
+:PROPERTIES:
+:END:
+- text :: переховування злочинця (склад злочину)
+** Learner notes
+*** note-s-2430150-001-001
+:PROPERTIES:
+:END:
+- UK :: Стаття кримінального кодексу Японії про надання сховку особі в розшуку; разом із 隠避 утворює статтю 犯人蔵匿等罪.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2430150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 指名手配犯を自宅にかくまうと犯人蔵匿罪になる。
+- READING :: しめいてはいはんをじたくにかくまうとはんにんぞうとくざいになる。
+- UK :: Якщо переховувати вдома людину в розшуку, це кваліфікують як переховування злочинця.
+- FOCUS :: 犯人蔵匿罪
+
+* Sense s-2430150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f844f5efdde9b53bf99e947f17d1555d0b4fe8989ac5f5601ffc9717696ff8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2430150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbergen des Täters
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2430150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2430150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はんにんぞうとくざい
+** Accent accent-rd-2430150-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2430150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: はんにんぞうとくざい

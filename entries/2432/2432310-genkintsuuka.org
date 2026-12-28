@@ -1,0 +1,98 @@
+#+TITLE: 現金通貨
+#+JMDICT_ID: 2432310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: げんきんつうか
+#+ROMAJI: genkintsuuka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2432310-001
+:PROPERTIES:
+:TEXT: 現金通貨
+:END:
+** Reading rd-2432310-001
+:PROPERTIES:
+:TEXT: げんきんつうか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2432310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d4e1f66a06d71e0972ade0717c1ff29d74ceb4988e00cd7d402e833b98201e4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cash currency in circulation
+- physical currency
+** Ukrainian glosses
+*** uk-s-2432310-001-001
+:PROPERTIES:
+:END:
+- text :: готівка в обігу; готівкові гроші
+** Learner notes
+*** note-s-2432310-001-001
+:PROPERTIES:
+:END:
+- UK :: Економічний термін: банкноти й монети в обігу як частина грошової маси, на відміну від депозитних грошей (預金通貨).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2432310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 現金通貨の流通量は年々減っている。
+- READING :: げんきんつうかのりゅうつうりょうはねんねんへっている。
+- UK :: Обсяг готівки в обігу щороку зменшується.
+- FOCUS :: 現金通貨
+
+* Sense s-2432310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6bd823989c31521b2133e19d0f20386c9b8a08385b9d08b7a2a4e2671d29cf57
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bargeldumlauf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2432310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2432310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: げんきんつうか

@@ -1,0 +1,106 @@
+#+TITLE: メープルシロップ
+#+JMDICT_ID: 2432810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: メープルシロップ
+#+ROMAJI: meepurushiroppu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2432810-001
+:PROPERTIES:
+:TEXT: メープルシロップ
+:NO_KANJI: false
+:END:
+** Reading rd-2432810-002
+:PROPERTIES:
+:TEXT: メイプルシロップ
+:NO_KANJI: false
+:END:
+** Reading rd-2432810-003
+:PROPERTIES:
+:TEXT: メープル・シロップ
+:NO_KANJI: false
+:END:
+** Reading rd-2432810-004
+:PROPERTIES:
+:TEXT: メイプル・シロップ
+:NO_KANJI: false
+:END:
+
+* Sense s-2432810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5863ccf55a1adcb959842e3e4b564b13712f49afa87a326abcfd06ac6b2c152e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- maple syrup
+** Ukrainian glosses
+*** uk-s-2432810-001-001
+:PROPERTIES:
+:END:
+- text :: кленовий сироп
+** Learner notes
+*** note-s-2432810-001-001
+:PROPERTIES:
+:END:
+- UK :: Сироп з уварюваного соку цукрового клена; у Японії — звичний додаток до панкейків і вафель.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2432810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パンケーキにメープルシロップをたっぷりかけた。
+- READING :: ぱんけーきにめーぷるしろっぷをたっぷりかけた。
+- UK :: Панкейки щедро полили кленовим сиропом.
+- FOCUS :: メープルシロップ
+
+* Sense s-2432810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 83a27bcda4deb36ea62b27561ad4d2a9f656cdb6be9947105c7c30b71a773132
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ahornsirup
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2432810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2432810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: メープルシロップ

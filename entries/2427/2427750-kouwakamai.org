@@ -1,0 +1,96 @@
+#+TITLE: 幸若舞
+#+JMDICT_ID: 2427750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうわかまい
+#+ROMAJI: kouwakamai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2427750-001
+:PROPERTIES:
+:TEXT: 幸若舞
+:END:
+** Reading rd-2427750-001
+:PROPERTIES:
+:TEXT: こうわかまい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2427750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6093470c8fd23200d4a06095019160a77575ba632ebbeffb6a92f0ae47df6fb0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- style of recitative dance popular during the Muromachi period (often with a military theme)
+** Ukrainian glosses
+*** uk-s-2427750-001-001
+:PROPERTIES:
+:END:
+- text :: ковакамай (танець під речитатив)
+** Learner notes
+*** note-s-2427750-001-001
+:PROPERTIES:
+:END:
+- UK :: Жанр доби Муромачі: танець під оповіді про воїнів; його дуже любили самураї, зокрема Ода Нобунаґа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2427750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 幸若舞は武士の物語を語りながら舞う芸能だ。
+- READING :: こうわかまいはぶしのものがたりをかたりながらまうげいのうだ。
+- UK :: Ковакамай — це мистецтво танцю під речитатив оповідей про воїнів.
+- FOCUS :: 幸若舞
+
+* Pronunciation
+** Accent accent-rd-2427750-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2427750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうわかまい
+** Accent accent-rd-2427750-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2427750-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうわかまい

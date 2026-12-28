@@ -1,0 +1,151 @@
+#+TITLE: イネ科
+#+JMDICT_ID: 2433640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イネか
+#+ROMAJI: ineka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2433640-001
+:PROPERTIES:
+:TEXT: イネ科
+:END:
+** Written form wf-2433640-002
+:PROPERTIES:
+:TEXT: 稲科
+:END:
+** Reading rd-2433640-001
+:PROPERTIES:
+:TEXT: イネか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- イネ科
+** Reading rd-2433640-002
+:PROPERTIES:
+:TEXT: いねか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 稲科
+
+* Sense s-2433640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c716f2d6da86a9810b66abfb55a7c10887a8ea8009bd473265cd0f120bb976e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Poaceae (family comprising the true grasses)
+- Gramineae
+** Ukrainian glosses
+*** uk-s-2433640-001-001
+:PROPERTIES:
+:END:
+- text :: злакові; родина тонконогових (Poaceae)
+** Learner notes
+*** note-s-2433640-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботанічна родина, до якої належать рис, пшениця, кукурудза й бамбук; пилок злаків — поширений алерген.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2433640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小麦もトウモロコシもイネ科の植物だ。
+- READING :: こむぎもとうもろこしもいねかのしょくぶつだ。
+- UK :: І пшениця, і кукурудза — рослини родини злакових.
+- FOCUS :: イネ科
+
+* Sense s-2433640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa858c2a9de8a44a09bc611d7c9b6bed6930fa539f631869ac4df16cf9bd0ce2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2433640-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {biol.} grassenfamilie
+*** en-s-2433640-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gramineae
+*** en-s-2433640-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Poaceae
+** Ukrainian glosses
+
+* Sense s-2433640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b1810271e6beadeb290a162d2a1d83c9d75b825b91e89961166b7bef81cc75e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2433640-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Süßgräser
+*** en-s-2433640-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Poaceae
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2433640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2433640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いねか

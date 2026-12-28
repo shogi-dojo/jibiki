@@ -1,0 +1,123 @@
+#+TITLE: 本間
+#+JMDICT_ID: 2432250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほんけん
+#+ROMAJI: honken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2432250-001
+:PROPERTIES:
+:TEXT: 本間
+:END:
+** Reading rd-2432250-001
+:PROPERTIES:
+:TEXT: ほんけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2432250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d10de4d5b0a242daa54691a4e19ccf890bcf6bcfba04a6e0252dda9508e8e51
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- measure of length corresponding to 6 shaku (approx. 1.82 meters)
+** Ukrainian glosses
+*** uk-s-2432250-001-001
+:PROPERTIES:
+:END:
+- text :: стандартний кен (міра довжини в 6 шаку, бл. 1,82 м)
+** Learner notes
+*** note-s-2432250-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівельна міра відстані між колонами; відрізняється від регіональних варіантів кена, як-от довшого кіотського 京間.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2432250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 柱の間隔は本間の一間、約一・八二メートルだ。
+- READING :: はしらのかんかくはほんけんのいっけん、やくいってんはちにめーとるだ。
+- UK :: Відстань між колонами — один стандартний кен, тобто близько 1,82 метра.
+- FOCUS :: 本間
+
+* Sense s-2432250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9c873099262d1c37595832943e8837bb104024311d60f8c4f76ada40ae7a956f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432250-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: maatstok van ong. 1,82 m
+** Ukrainian glosses
+
+* Sense s-2432250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e4c6a4686ab468a123535ec01c269d8cacc06d34163756119290e8f3944cc77b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2432250-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: standaardformaat van een kamerscherm
+*** en-s-2432250-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: koto of citer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2432250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2432250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほんけん

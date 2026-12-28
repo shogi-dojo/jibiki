@@ -1,0 +1,85 @@
+#+TITLE: 東司
+#+JMDICT_ID: 2434460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうす
+#+ROMAJI: tousu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2434460-001
+:PROPERTIES:
+:TEXT: 東司
+:END:
+** Written form wf-2434460-002
+:PROPERTIES:
+:TEXT: 登司
+:END:
+** Reading rd-2434460-001
+:PROPERTIES:
+:TEXT: とうす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2434460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba64ea3924c6508c4eb1e1b2577d53c506d2a89ae6b2f8c62df397c3c3a1ae5b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 東浄
+** English glosses
+- toilet in a Zen monastery
+** Ukrainian glosses
+*** uk-s-2434460-001-001
+:PROPERTIES:
+:END:
+- text :: туалет у дзен-монастирі
+** Learner notes
+*** note-s-2434460-001-001
+:PROPERTIES:
+:END:
+- UK :: Буддійське слово; користування туалетом і його прибирання в дзен вважають частиною практики, що має суворі правила.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2434460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 禅寺では東司の掃除も大切な修行だ。
+- READING :: ぜんでらではとうすのそうじもたいせつなしゅぎょうだ。
+- UK :: У дзен-монастирі прибирання туалету — теж важлива частина практики.
+- FOCUS :: 東司
+
+* Pronunciation
+** Accent accent-rd-2434460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2434460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: とうす

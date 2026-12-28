@@ -1,0 +1,105 @@
+#+TITLE: 自動織機
+#+JMDICT_ID: 2428580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じどうしょっき
+#+ROMAJI: jidoushokki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2428580-001
+:PROPERTIES:
+:TEXT: 自動織機
+:END:
+** Reading rd-2428580-001
+:PROPERTIES:
+:TEXT: じどうしょっき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2428580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 495964c36b3d00b6c0f257e1203da70c00dc0238666fcccbfe9e8f4c25573b75
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- automatic loom
+** Ukrainian glosses
+*** uk-s-2428580-001-001
+:PROPERTIES:
+:END:
+- text :: автоматичний ткацький верстат
+** Learner notes
+*** note-s-2428580-001-001
+:PROPERTIES:
+:END:
+- UK :: Із виробництва таких верстатів, винайдених Тойодою Сакічі, виросла група Toyota.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2428580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父の工場には古い自動織機が並んでいた。
+- READING :: そふのこうじょうにはふるいじどうしょっきがならんでいた。
+- UK :: На дідовій фабриці рядами стояли старі автоматичні ткацькі верстати.
+- FOCUS :: 自動織機
+
+* Sense s-2428580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa00a04227ccda26bb6710481fa1c0ccd342bc95e3cfb067faa51ce9f95446d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2428580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Webmaschine
+*** en-s-2428580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Webautomat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2428580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2428580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: じどうしょっき

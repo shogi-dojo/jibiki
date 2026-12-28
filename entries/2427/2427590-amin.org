@@ -1,0 +1,128 @@
+#+TITLE: アミン
+#+JMDICT_ID: 2427590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アミン
+#+ROMAJI: amin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2427590-001
+:PROPERTIES:
+:TEXT: アミン
+:NO_KANJI: false
+:END:
+
+* Sense s-2427590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7b0055fff68c56e4c2a2b4fac7200298c68caab8343ec2816c2c9571a1f046db
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- amine
+** Ukrainian glosses
+*** uk-s-2427590-001-001
+:PROPERTIES:
+:END:
+- text :: амін
+** Learner notes
+*** note-s-2427590-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімічний термін: похідна аміаку, у якій атоми водню заміщено вуглеводневими групами; у множині — アミン類.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2427590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アミンは魚のにおいの原因の一つだ。
+- READING :: あみんはさかなのにおいのげんいんのひとつだ。
+- UK :: Аміни — одна з причин рибного запаху.
+- FOCUS :: アミン
+
+* Sense s-2427590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: acad0d211aeb6ab115126242745737fec7d4fd6ddc334d2c29d0dd3e0adbd575
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2427590-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} amine
+** Ukrainian glosses
+
+* Sense s-2427590-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f6ed33992c9065f309419e4dbf79564176eb3d7a5781d82c0649919b8204920c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2427590-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amin
+** Ukrainian glosses
+
+* Sense s-2427590-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 998418a2ad7b1e11cd01cfb102aa69304d7a739cf56a724866cabcd90e6145fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2427590-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amin (organische Stickstoffverbindung)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2427590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2427590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アミン

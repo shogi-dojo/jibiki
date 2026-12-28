@@ -1,0 +1,99 @@
+#+TITLE: テタニー
+#+JMDICT_ID: 2429600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: テタニー
+#+ROMAJI: tetanii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2429600-001
+:PROPERTIES:
+:TEXT: テタニー
+:NO_KANJI: false
+:END:
+
+* Sense s-2429600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 12c5b6c4f3331f3cb3f1778d283df1702ea197a5f57c56e4693781b623707a6c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tetany
+** Ukrainian glosses
+*** uk-s-2429600-001-001
+:PROPERTIES:
+:END:
+- text :: тетанія
+** Learner notes
+*** note-s-2429600-001-001
+:PROPERTIES:
+:END:
+- UK :: Напади судом і посіпувань м'язів, найчастіше через нестачу кальцію в крові; не плутати з правцем (破傷風).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2429600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 血液中のカルシウムが不足するとテタニーが起こることがある。
+- READING :: けつえきちゅうのかるしうむがふそくするとてたにーがおこることがある。
+- UK :: Через нестачу кальцію в крові може виникнути тетанія.
+- FOCUS :: テタニー
+
+* Sense s-2429600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b489430404ddbc51ee8d2f2e4fc560ec42938f937de9b497373b0df047e631f4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2429600-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tetanie
+*** en-s-2429600-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tetania
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2429600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2429600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: テタニー
