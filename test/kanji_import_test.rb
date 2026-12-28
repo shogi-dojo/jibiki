@@ -1,9 +1,9 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require 'spinoff'
-require 'tmpdir'
-require_relative '../lib/kanji'
+require "minitest/autorun"
+require "spinoff"
+require "tmpdir"
+require_relative "../lib/kanji"
 
 class KanjiImportTest < Minitest::Test
   KANJIDIC = <<~XML
@@ -44,18 +44,18 @@ class KanjiImportTest < Minitest::Test
 
   def test_reads_kanjidic_characters_with_their_source_fields
     entries = Kanji::Import::Kanjidic2.parse(KANJIDIC)
-    one = entries.find { |entry| entry.codepoint == 'U+4E00' }
-    assert_equal '一', one.character
+    one = entries.find { |entry| entry.codepoint == "U+4E00" }
+    assert_equal "一", one.character
     assert_equal 1, one.source.stroke_count
     assert_equal 1, one.source.grade
     assert_equal 1, one.source.frequency
     assert_equal %w[イチ イツ], one.source.on_readings
     assert_equal %w[ひと], one.source.kun_readings
-    assert_equal ['one'], one.source.meanings, 'meanings in other languages are left out'
+    assert_equal ["one"], one.source.meanings, "meanings in other languages are left out"
   end
 
   def test_a_character_with_few_fields_still_imports
-    entry = Kanji::Import::Kanjidic2.parse(KANJIDIC).find { |item| item.codepoint == 'U+20000' }
+    entry = Kanji::Import::Kanjidic2.parse(KANJIDIC).find { |item| item.codepoint == "U+20000" }
     assert_equal 2, entry.source.stroke_count
     assert_nil entry.source.grade
     assert_empty entry.source.on_readings
@@ -63,79 +63,79 @@ class KanjiImportTest < Minitest::Test
 
   def test_reads_kanjivg_strokes_in_drawing_order
     strokes = Kanji::Import::KanjiVG.parse(KANJIVG)
-    assert_equal ['U+4E00', 'U+20000'], strokes.keys
-    assert_equal [1], strokes['U+4E00'].map(&:position)
-    assert_equal %w[㇑], strokes['U+20000'].select { |stroke| stroke.position == 2 }.map(&:kind)
-    assert_equal 'M11,54c3,0 5,0 8,1', strokes['U+4E00'].first.path
+    assert_equal ["U+4E00", "U+20000"], strokes.keys
+    assert_equal [1], strokes["U+4E00"].map(&:position)
+    assert_equal %w[㇑], strokes["U+20000"].select { |stroke| stroke.position == 2 }.map(&:kind)
+    assert_equal "M11,54c3,0 5,0 8,1", strokes["U+4E00"].first.path
   end
 
   def test_import_writes_records_then_keeps_translations_when_the_source_changes
     Dir.mktmpdir do |root|
-      kanjidic = File.join(root, 'kanjidic2.xml')
-      kanjivg = File.join(root, 'kanjivg.xml')
-      records = File.join(root, 'kanji')
+      kanjidic = File.join(root, "kanjidic2.xml")
+      kanjivg = File.join(root, "kanjivg.xml")
+      records = File.join(root, "kanji")
       File.write(kanjidic, KANJIDIC)
       File.write(kanjivg, KANJIVG)
 
-      first = Kanji::Importer.run(kanjidic: kanjidic, kanjivg: kanjivg, records_dir: records)
+      first = Kanji::Importer.run(kanjidic:, kanjivg:, records_dir: records)
       assert_equal 2, first.new_records
       assert_equal 2, first.written
       assert_empty first.stroke_mismatches
 
       # A reviewed translation, then an upstream change to the stroke count.
-      path = File.join(records, 'U+4E00.org')
+      path = File.join(records, "U+4E00.org")
       record = Kanji::Record.load(path)
-      translated = record.translations + [Kanji::Translation.new(id: 'uk-U+4E00-001', text: 'один', status: 'reviewed', reviewed_by: 'reviewer-fixture')]
+      translated = record.translations + [Kanji::Translation.new(id: "uk-U+4E00-001", text: "один", status: "reviewed", reviewed_by: "reviewer-fixture")]
       File.write(path, Kanji::Writer.render(keywords: record.keywords, source: record.source, translations: translated))
-      changed = KANJIDIC.sub('<stroke_count>1</stroke_count>', '<stroke_count>1</stroke_count><freq>9</freq>')
+      changed = KANJIDIC.sub("<stroke_count>1</stroke_count>", "<stroke_count>1</stroke_count><freq>9</freq>")
       File.write(kanjidic, changed)
 
-      second = Kanji::Importer.run(kanjidic: kanjidic, kanjivg: kanjivg, records_dir: records)
+      second = Kanji::Importer.run(kanjidic:, kanjivg:, records_dir: records)
       assert_equal 0, second.new_records
       assert_equal 2, second.unchanged + second.written
       rewritten = Kanji::Record.load(path)
       assert_equal 9, rewritten.source.frequency
-      assert_equal 'один', rewritten.translations.first.text
-      assert_equal 'reviewed', rewritten.translations.first.status
+      assert_equal "один", rewritten.translations.first.text
+      assert_equal "reviewed", rewritten.translations.first.status
       assert_empty Kanji::Validator.call(rewritten, filename: path)
     end
   end
 
   def test_canonical_equivalent_meanings_keep_local_metadata_and_reviewed_translations
     source = Kanji::Import::Kanjidic2.parse(KANJIDIC).first.source
-    canonical = Kanji::Import::Kanjidic2::Entry.new(codepoint: 'U+96E3', character: '難', source: source.with(meanings: ['difficult']))
-    raw = source.with(stroke_count: 19, on_readings: ['ナン'], meanings: [])
-    equivalent = Kanji::Import::Kanjidic2::Entry.new(codepoint: 'U+FA68', character: '難', source: raw)
-    lookup = { '難' => canonical }
+    canonical = Kanji::Import::Kanjidic2::Entry.new(codepoint: "U+96E3", character: "難", source: source.with(meanings: ["difficult"]))
+    raw = source.with(stroke_count: 19, on_readings: ["ナン"], meanings: [])
+    equivalent = Kanji::Import::Kanjidic2::Entry.new(codepoint: "U+FA68", character: "難", source: raw)
+    lookup = { "難" => canonical }
     text = Kanji::Importer.render_entry(equivalent, nil, lookup)
     record = Kanji::Record.parse(text)
-    assert_equal ['difficult'], record.source.meanings
+    assert_equal ["difficult"], record.source.meanings
     assert_equal 19, record.source.stroke_count
-    assert_equal ['ナン'], record.source.on_readings
-    assert_equal 'U+96E3', record.keywords['SOURCE_MEANINGS_REFERENCE']
-    assert_equal raw.fingerprint, record.keywords['KANJIDIC2_SOURCE_FINGERPRINT']
-    keywords = record.keywords.merge('DRAFT_ORIGIN' => 'codex')
-    after_draft = Kanji::Writer.render(keywords: keywords, source: record.source)
+    assert_equal ["ナン"], record.source.on_readings
+    assert_equal "U+96E3", record.keywords["SOURCE_MEANINGS_REFERENCE"]
+    assert_equal raw.fingerprint, record.keywords["KANJIDIC2_SOURCE_FINGERPRINT"]
+    keywords = record.keywords.merge("DRAFT_ORIGIN" => "codex")
+    after_draft = Kanji::Writer.render(keywords:, source: record.source)
     assert_equal after_draft, Kanji::Importer.render_entry(equivalent, Kanji::Record.parse(after_draft), lookup)
     assert_empty Kanji::Validator.call(record)
-    reviewed = Kanji::Translation.new(id: 'uk-U+FA68-001', text: 'складний', status: 'reviewed', reviewed_by: 'human')
+    reviewed = Kanji::Translation.new(id: "uk-U+FA68-001", text: "складний", status: "reviewed", reviewed_by: "human")
     record = Kanji::Record.parse(Kanji::Writer.render(keywords: record.keywords, source: record.source, translations: [reviewed]))
     assert_equal [reviewed], Kanji::Record.parse(Kanji::Importer.render_entry(equivalent, record, lookup)).translations
-    supplied = equivalent.with(source: raw.with(meanings: ['own upstream meaning']))
+    supplied = equivalent.with(source: raw.with(meanings: ["own upstream meaning"]))
     own = Kanji::Record.parse(Kanji::Importer.render_entry(supplied, record, lookup))
-    assert_equal ['own upstream meaning'], own.source.meanings
-    assert_nil own.keywords['SOURCE_MEANINGS_REFERENCE']
-    unrelated = equivalent.with(character: '南', codepoint: 'U+5357')
+    assert_equal ["own upstream meaning"], own.source.meanings
+    assert_nil own.keywords["SOURCE_MEANINGS_REFERENCE"]
+    unrelated = equivalent.with(character: "南", codepoint: "U+5357")
     assert_empty Kanji::Record.parse(Kanji::Importer.render_entry(unrelated, nil, lookup)).source.meanings
   end
 
   def test_missing_strokes_are_reported_not_fatal
     Dir.mktmpdir do |root|
-      kanjidic = File.join(root, 'kanjidic2.xml')
-      kanjivg = File.join(root, 'kanjivg.xml')
+      kanjidic = File.join(root, "kanjidic2.xml")
+      kanjivg = File.join(root, "kanjivg.xml")
       File.write(kanjidic, KANJIDIC)
-      File.write(kanjivg, '<kanjivg></kanjivg>')
-      report = Kanji::Importer.run(kanjidic: kanjidic, kanjivg: kanjivg, records_dir: File.join(root, 'kanji'))
+      File.write(kanjivg, "<kanjivg></kanjivg>")
+      report = Kanji::Importer.run(kanjidic:, kanjivg:, records_dir: File.join(root, "kanji"))
       assert_equal %w[U+4E00 U+20000], report.missing_strokes
       assert_equal 2, report.written
     end
@@ -143,18 +143,18 @@ class KanjiImportTest < Minitest::Test
 
   def test_writes_the_kanji_tables_with_strokes_by_codepoint
     records = [
-      Kanji::Record.parse(Kanji::Writer.render(keywords: { 'TITLE' => '一', 'CODEPOINT' => 'U+4E00' },
-                                               source: Kanji::Source.new(stroke_count: 1, grade: 1, frequency: nil,
-                                                                         on_readings: ['イチ'], kun_readings: ['ひと'],
-                                                                         meanings: ['one']))),
+      Kanji::Record.parse(Kanji::Writer.render(keywords: { "TITLE" => "一", "CODEPOINT" => "U+4E00" },
+        source: Kanji::Source.new(stroke_count: 1, grade: 1, frequency: nil,
+          on_readings: ["イチ"], kun_readings: ["ひと"],
+          meanings: ["one"])))
     ]
     strokes = Kanji::Import::KanjiVG.parse(KANJIVG)
-    db = Spinoff.sqlite(':memory:')
+    db = Spinoff.sqlite(":memory:")
     Kanji::Exporter.write_tables(db, records, strokes)
 
-    assert_equal ['U+4E00'], db[:kanji].select_map(:codepoint)
+    assert_equal ["U+4E00"], db[:kanji].select_map(:codepoint)
     assert_equal %w[kun on], db[:kanji_readings].select_map(:kind).uniq.sort
-    assert_equal ['one'], db[:kanji_meanings].select_map(:text)
-    assert_equal 1, db[:kanji_strokes].where(codepoint: 'U+4E00').count
+    assert_equal ["one"], db[:kanji_meanings].select_map(:text)
+    assert_equal 1, db[:kanji_strokes].where(codepoint: "U+4E00").count
   end
 end

@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require 'rexml/document'
-require 'tmpdir'
-require 'zlib'
-require_relative '../lib/dictionary_sources/jmdict'
+require "minitest/autorun"
+require "rexml/document"
+require "tmpdir"
+require "zlib"
+require_relative "../lib/dictionary_sources/jmdict"
 
 # lookup_many resolves queries through a key index rather than testing every
 # query against every entry; it must answer exactly what one lookup per query
@@ -47,29 +47,27 @@ class JmdictLookupTest < Minitest::Test
   XML
 
   QUERIES = [
-    { ent_seq: '1000030' },
-    { written: '泡' },
-    { reading: 'あわ' },
-    { written: '泡', reading: 'あぶく' },
-    { written: '粟', reading: 'あぶく' },
-    { written: 'R&D' },
-    { reading: 'アールアンドディー', ent_seq: 1_000_040 },
-    { ent_seq: '1000010' },
-    { ent_seq: '9999999' },
-    { written: '泡' }
+    { ent_seq: "1000030" },
+    { written: "泡" },
+    { reading: "あわ" },
+    { written: "泡", reading: "あぶく" },
+    { written: "粟", reading: "あぶく" },
+    { written: "R&D" },
+    { reading: "アールアンドディー", ent_seq: 1_000_040 },
+    { ent_seq: "1000010" },
+    { ent_seq: "9999999" },
+    { written: "泡" }
   ].freeze
 
   def with_archive
     Dir.mktmpdir do |directory|
-      path = File.join(directory, 'JMdict.xml.gz')
+      path = File.join(directory, "JMdict.xml.gz")
       Zlib::GzipWriter.open(path) { |gz| gz.write(ARCHIVE) }
       yield DictionarySources::Jmdict.new(path)
     end
   end
 
-  def seqs(matches)
-    matches.map { |entry| entry[:ent_seq] }
-  end
+  def seqs(matches) = matches.map { |entry| entry[:ent_seq] }
 
   def test_lookup_many_answers_what_single_lookups_answer
     with_archive do |jmdict|
@@ -83,7 +81,7 @@ class JmdictLookupTest < Minitest::Test
     with_archive do |jmdict|
       assert_equal([%w[1000030], %w[1000020 1000030], %w[1000020 1000030], %w[1000030], [], %w[1000040],
                     %w[1000040], %w[1000010], [], %w[1000020 1000030]],
-                   jmdict.lookup_many(QUERIES).map { |matches| seqs(matches) })
+        jmdict.lookup_many(QUERIES).map { |matches| seqs(matches) })
     end
   end
 

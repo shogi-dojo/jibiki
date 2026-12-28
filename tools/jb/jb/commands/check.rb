@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'open3'
+require "open3"
 
 module JB
   module Commands
@@ -14,24 +14,24 @@ module JB
     module Check
       module_function
 
-      USAGE = 'jb check [--yanagi] [--emacs] <path>...'
+      USAGE = "jb check [--yanagi] [--emacs] <path>..."
 
       Step = Data.define(:name, :ok, :summary, :output)
 
       def run(args, out)
-        yanagi = !args.delete('--yanagi').nil?
-        emacs = !args.delete('--emacs').nil?
+        yanagi = !args.delete("--yanagi").nil?
+        emacs = !args.delete("--emacs").nil?
         raise UsageError, "usage: #{USAGE}" if args.empty?
 
         steps = [validate(args), doctor(args), lint(args)]
-        steps << external('yanagi', yanagi_command(args)) if yanagi
-        steps << external('emacs', emacs_command(args)) if emacs
+        steps << external("yanagi", yanagi_command(args)) if yanagi
+        steps << external("emacs", emacs_command(args)) if emacs
         report(steps, out)
         steps.all?(&:ok) ? EXIT_OK : EXIT_FAILED
       end
 
       def report(steps, out)
-        steps.each { |step| out.puts format('%-9s %-4s %s', step.name, step.ok ? 'ok' : 'FAIL', step.summary) }
+        steps.each { |step| out.puts format("%-9s %-4s %s", step.name, step.ok ? "ok" : "FAIL", step.summary) }
         steps.reject(&:ok).each do |step|
           out.puts
           out.puts "--- #{step.name}"
@@ -41,10 +41,10 @@ module JB
 
       def validate(paths)
         io = StringIO.new
-        code = EntryValidator.run(paths, io: io)
-        failed = io.string.lines.count { |line| line.start_with?('Validation FAILED') }
-        Step.new(name: 'validate', ok: code.zero?, summary: "#{paths.length} entries, #{failed} failed",
-                 output: io.string)
+        code = EntryValidator.run(paths, io:)
+        failed = io.string.lines.count { |line| line.start_with?("Validation FAILED") }
+        Step.new(name: "validate", ok: code.zero?, summary: "#{paths.length} entries, #{failed} failed",
+          output: io.string)
       end
 
       # An entry that does not parse fails this step (validate reports why)
@@ -62,41 +62,39 @@ module JB
           end
         end
         io = StringIO.new
-        code = EntryDoctor::Runner.emit(reports, io: io)
+        code = EntryDoctor::Runner.emit(reports, io:)
         unreadable.each { |line| io.puts "unreadable: #{line}" }
         errors = reports.sum { |r| r.errors.length } + unreadable.length
         warnings = reports.sum { |r| r.warnings.length }
-        Step.new(name: 'doctor', ok: code.zero? && unreadable.empty?,
-                 summary: "#{reports.length} entries, #{errors} errors, #{warnings} warnings", output: io.string)
+        Step.new(name: "doctor", ok: code.zero? && unreadable.empty?,
+          summary: "#{reports.length} entries, #{errors} errors, #{warnings} warnings", output: io.string)
       end
 
       def lint(paths)
         io = StringIO.new
         code = Lint.run(paths.dup, io)
-        Step.new(name: 'lint', ok: code.zero?, summary: "#{io.string.lines.length} findings", output: io.string)
+        Step.new(name: "lint", ok: code.zero?, summary: "#{io.string.lines.length} findings", output: io.string)
       end
 
       def external(name, command)
         output, status = Open3.capture2e(*command, chdir: EntryValidator::REPO_ROOT)
-        Step.new(name: name, ok: status.success?, summary: status.success? ? 'clean' : "exit #{status.exitstatus}",
-                 output: output)
+        Step.new(name:, ok: status.success?, summary: status.success? ? "clean" : "exit #{status.exitstatus}",
+          output:)
       rescue SystemCallError => e
-        Step.new(name: name, ok: false, summary: "could not run #{command.first}", output: e.message)
+        Step.new(name:, ok: false, summary: "could not run #{command.first}", output: e.message)
       end
 
       def yanagi_command(paths)
-        script = 'f = Yanagi.audit(ARGV, tier2: false); f.each { |x| puts x.inspect }; exit(f.empty? ? 0 : 1)'
-        ['bundle', 'exec', 'ruby', '-r', 'yanagi', '-e', script, *paths.map { |path| File.expand_path(path) }]
+        script = "f = Yanagi.audit(ARGV, tier2: false); f.each { |x| puts x.inspect }; exit(f.empty? ? 0 : 1)"
+        ["bundle", "exec", "ruby", "-r", "yanagi", "-e", script, *paths.map { |path| File.expand_path(path) }]
       end
 
       ORG_LINT_ELISP = "(progn (require 'org) (let ((failed nil)) (dolist (path command-line-args-left) " \
-                       '(with-current-buffer (find-file-noselect path) (let ((issues (org-lint))) (when issues ' \
+                       "(with-current-buffer (find-file-noselect path) (let ((issues (org-lint))) (when issues " \
                        '(princ (format "%s\n" path)) (prin1 issues) (princ "\n") (setq failed t))))) ' \
-                       '(kill-emacs (if failed 1 0))))'
+                       "(kill-emacs (if failed 1 0))))"
 
-      def emacs_command(paths)
-        ['emacs', '--batch', '--eval', ORG_LINT_ELISP, *paths.map { |path| File.expand_path(path) }]
-      end
+      def emacs_command(paths) = ["emacs", "--batch", "--eval", ORG_LINT_ELISP, *paths.map { |path| File.expand_path(path) }]
     end
   end
 end

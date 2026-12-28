@@ -1,14 +1,14 @@
 # frozen_string_literal: true
 
-require 'fileutils'
-require 'minitest/autorun'
-require 'open3'
-require 'rbconfig'
-require 'tmpdir'
-require 'json'
+require "fileutils"
+require "minitest/autorun"
+require "open3"
+require "rbconfig"
+require "tmpdir"
+require "json"
 
 class DoctorCliTest < Minitest::Test
-  SCRIPT = File.expand_path('../scripts/doctor.rb', __dir__)
+  SCRIPT = File.expand_path("../scripts/doctor.rb", __dir__)
   RUBY = RbConfig.ruby
 
   def sample_valid_org
@@ -81,67 +81,67 @@ class DoctorCliTest < Minitest::Test
 
   def test_passes_valid_entry
     Dir.mktmpdir do |dir|
-      path = File.join(dir, '9999990-tesuto.org')
+      path = File.join(dir, "9999990-tesuto.org")
       File.write(path, sample_valid_org)
 
       stdout, stderr, status = Open3.capture3(RUBY, SCRIPT, path)
 
       assert status.success?, stderr
       assert_equal 0, status.exitstatus
-      assert_includes stdout, 'Result: PASSED'
-      assert_includes stdout, 'Health Score: 100/100'
+      assert_includes stdout, "Result: PASSED"
+      assert_includes stdout, "Health Score: 100/100"
     end
   end
 
   def test_fails_entry_with_errors
     Dir.mktmpdir do |dir|
       bad_org = sample_valid_org.gsub(
-        '- READING :: これはてすとです。',
-        '- READING :: あれはてすとです。'
+        "- READING :: これはてすとです。",
+        "- READING :: あれはてすとです。"
       )
-      path = File.join(dir, '9999990-tesuto.org')
+      path = File.join(dir, "9999990-tesuto.org")
       File.write(path, bad_org)
 
       stdout, _stderr, status = Open3.capture3(RUBY, SCRIPT, path)
 
       refute status.success?
       assert_equal 2, status.exitstatus
-      assert_includes stdout, 'Result: FAILED'
-      assert_includes stdout, 'reading_matches_ja'
+      assert_includes stdout, "Result: FAILED"
+      assert_includes stdout, "reading_matches_ja"
     end
   end
 
   def test_json_output_mode
     Dir.mktmpdir do |dir|
-      path = File.join(dir, '9999990-tesuto.org')
+      path = File.join(dir, "9999990-tesuto.org")
       File.write(path, sample_valid_org)
 
-      stdout, _stderr, status = Open3.capture3(RUBY, SCRIPT, '--json', path)
+      stdout, _stderr, status = Open3.capture3(RUBY, SCRIPT, "--json", path)
 
       assert status.success?
       data = JSON.parse(stdout)
-      assert_equal 1, data['total_entries']
-      assert_equal 1, data['passed_entries']
-      assert_equal 0, data['total_errors']
-      assert_equal 100, data['average_health_score']
+      assert_equal 1, data["total_entries"]
+      assert_equal 1, data["passed_entries"]
+      assert_equal 0, data["total_errors"]
+      assert_equal 100, data["average_health_score"]
     end
   end
 
   def test_json_output_failure_mode
     Dir.mktmpdir do |dir|
       bad_org = sample_valid_org.sub(
-        '- FOCUS :: テスト',
-        '- FOCUS :: テスト (тест)'
+        "- FOCUS :: テスト",
+        "- FOCUS :: テスト (тест)"
       )
-      path = File.join(dir, '9999990-tesuto.org')
+      path = File.join(dir, "9999990-tesuto.org")
       File.write(path, bad_org)
 
-      stdout, _stderr, status = Open3.capture3(RUBY, SCRIPT, '--json', path)
+      stdout, _stderr, status = Open3.capture3(RUBY, SCRIPT, "--json", path)
 
       assert_equal 2, status.exitstatus
       data = JSON.parse(stdout)
-      assert_equal 1, data['failed_entries']
-      assert_equal 1, data['total_errors']
+      assert_equal 1, data["failed_entries"]
+      assert_equal 1, data["total_errors"]
     end
   end
 end

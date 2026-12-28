@@ -20,18 +20,14 @@ module Exporters
     # Kana normalisation lives in lib/kana.rb (a gem-free restatement of
     # Yanagi::Normalize). Kept as delegating wrappers so existing callers and
     # tests keep their current entry point.
-    def self.to_hiragana(str)
-      Kana.to_hiragana(str)
-    end
+    def self.to_hiragana(str) = Kana.to_hiragana(str)
 
-    def self.nfkc(str)
-      Kana.nfkc(str)
-    end
+    def self.nfkc(str) = Kana.nfkc(str)
 
     # Compute the lookup key used for matching.
     # writing may be nil/empty; reading must be present.
     def self.key(writing, reading)
-      effective_writing = (writing.nil? || writing.empty?) ? reading : writing
+      effective_writing = writing.nil? || writing.empty? ? reading : writing
       [nfkc(effective_writing), to_hiragana(nfkc(reading))]
     end
 
@@ -67,9 +63,7 @@ module Exporters
       rows.map { |r| { vocab_id: r[:vocab_id], is_main: r[:is_main] } }
     end
 
-    def close
-      @db.close
-    end
+    def close = @db.close
 
     # Build (or rebuild) the in-memory indexes from VocabSet. Called by initialize;
     # also usable by tests that inject a custom @db before calling this.
@@ -78,10 +72,10 @@ module Exporters
       @reading_index = Hash.new { |h, k| h[k] = [] }
 
       @db[:VocabSet].select(:ID, :KanjiWriting, :KanaWriting, :IsMain, :GroupId).each do |row|
-        entry = { vocab_id: row['ID'], is_main: row['IsMain'] == 1 }
-        @index[self.class.key(row['KanjiWriting'], row['KanaWriting'])] << entry
-        reading_key = self.class.to_hiragana(self.class.nfkc(row['KanaWriting']))
-        @reading_index[reading_key] << entry.merge(group_id: row['GroupId'])
+        entry = { vocab_id: row["ID"], is_main: row["IsMain"] == 1 }
+        @index[self.class.key(row["KanjiWriting"], row["KanaWriting"])] << entry
+        reading_key = self.class.to_hiragana(self.class.nfkc(row["KanaWriting"]))
+        @reading_index[reading_key] << entry.merge(group_id: row["GroupId"])
       end
     end
   end

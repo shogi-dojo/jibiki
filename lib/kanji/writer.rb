@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require_relative 'record'
+require_relative "record"
 
 module Kanji
   # Renders a character record as Org text in one canonical layout, and patches the source data of
@@ -10,34 +10,32 @@ module Kanji
 
     def render(keywords:, source:, translations: [])
       lines = []
-      header = { 'TITLE' => keywords.fetch('TITLE'), 'CODEPOINT' => keywords.fetch('CODEPOINT'),
-                 'SCHEMA_VERSION' => Record::SCHEMA_VERSION, 'DEFAULT_LICENSE' => 'CC-BY-SA-4.0' }
+      header = { "TITLE" => keywords.fetch("TITLE"), "CODEPOINT" => keywords.fetch("CODEPOINT"),
+                 "SCHEMA_VERSION" => Record::SCHEMA_VERSION, "DEFAULT_LICENSE" => "CC-BY-SA-4.0" }
       header.merge!(keywords.reject { |key, _| header.key?(key) })
       header.each { |key, value| lines << "#+#{key}: #{value}" }
-      lines << ''
+      lines << ""
       lines.concat(source_lines(source))
-      lines << ''
+      lines << ""
       lines.concat(translation_lines(translations))
       "#{lines.join("\n")}\n"
     end
 
     # The same record with new source data: keywords and translations are kept as parsed, and the
     # fingerprint is recomputed from the new source.
-    def patch_source(record, source)
-      render(keywords: record.keywords, source: source, translations: record.translations)
-    end
+    def patch_source(record, source) = render(keywords: record.keywords, source:, translations: record.translations)
 
     def source_lines(source)
       lines = [
-        "* #{Record::SOURCE_HEADING}", ':PROPERTIES:',
+        "* #{Record::SOURCE_HEADING}", ":PROPERTIES:",
         ":SOURCE_FINGERPRINT: #{source.fingerprint}", ":STROKE_COUNT: #{source.stroke_count}"
       ]
       lines << ":GRADE: #{source.grade}" unless source.grade.nil?
       lines << ":FREQUENCY: #{source.frequency}" unless source.frequency.nil?
-      lines << ':END:'
-      lines.concat(list_section('On readings', source.on_readings))
-      lines.concat(list_section('Kun readings', source.kun_readings))
-      lines.concat(list_section('English meanings', source.meanings))
+      lines << ":END:"
+      lines.concat(list_section("On readings", source.on_readings))
+      lines.concat(list_section("Kun readings", source.kun_readings))
+      lines.concat(list_section("English meanings", source.meanings))
       lines
     end
 
@@ -50,9 +48,9 @@ module Kanji
     def translation_lines(translations)
       lines = ["* #{Record::TRANSLATIONS_HEADING}"]
       translations.each do |translation|
-        lines << "** #{translation.id}" << ':PROPERTIES:' << ":STATUS: #{translation.status}"
+        lines << "** #{translation.id}" << ":PROPERTIES:" << ":STATUS: #{translation.status}"
         lines << ":REVIEWED_BY: #{translation.reviewed_by}" if translation.reviewed_by
-        lines << ':END:' << "- text :: #{translation.text}"
+        lines << ":END:" << "- text :: #{translation.text}"
       end
       lines
     end

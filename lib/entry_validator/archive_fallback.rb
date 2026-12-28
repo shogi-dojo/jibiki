@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require_relative '../entry_validator'
-require_relative '../dictionary_sources/jmdict'
+require_relative "../entry_validator"
+require_relative "../dictionary_sources/jmdict"
 
 module EntryValidator
   # Answers JMdict entries straight from the gzipped archive: one

@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require_relative 'kana'
+require_relative "kana"
 
 # Checks that an example's READING spells out its JA sentence and nothing more.
 #
@@ -20,7 +20,7 @@ module ReadingAlignment
   IGNORED = /[\p{P}\p{S}\s]/
   RUBY = /\[[^\]]*\]/
   LATIN = /[A-Za-zＡ-Ｚａ-ｚ]/
-  LONG_MARK = 'ー'
+  LONG_MARK = "ー"
   # Kana that must appear verbatim: ぁ (U+3041) .. ゔ (U+3094). ゕ and ゖ come
   # from the counters ヵ and ヶ (三ヶ月 さんかげつ), so they are read like kanji.
   KANA_FIRST = 0x3041
@@ -34,7 +34,7 @@ module ReadingAlignment
   KIND_SLOT = 2
 
   def matches?(sentence, reading)
-    target = normalize(reading.to_s.gsub(RUBY, '')).chars
+    target = normalize(reading.to_s.gsub(RUBY, "")).chars
     kinds, values = tokens(normalize(sentence.to_s))
     return true if kinds.empty? || target.empty?
     # A kanji slot has room for a stray English word (はっぴょう with
@@ -91,9 +91,7 @@ module ReadingAlignment
     [kinds, values]
   end
 
-  def normalize(text)
-    Kana.to_hiragana(text.gsub(IGNORED, ''))
-  end
+  def normalize(text) = Kana.to_hiragana(text.gsub(IGNORED, ""))
 
   def kana?(ch)
     cp = ch.ord

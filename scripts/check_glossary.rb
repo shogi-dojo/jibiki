@@ -8,12 +8,12 @@
 #
 #   ruby scripts/check_glossary.rb [glossaries/shogi.json ...]
 
-require 'yanagi'
-require_relative '../lib/dictionary_sources/jmdict'
-require_relative '../lib/glossary'
-require_relative 'source_cli'
+require "yanagi"
+require_relative "../lib/dictionary_sources/jmdict"
+require_relative "../lib/glossary"
+require_relative "source_cli"
 
-paths = ARGV.empty? ? Dir[File.join(SourceCLI::REPO_ROOT, 'glossaries', '*.json')].sort : ARGV
+paths = ARGV.empty? ? Dir[File.join(SourceCLI::REPO_ROOT, "glossaries", "*.json")].sort : ARGV
 jmdict_path = SourceCLI::JMDICT_PATH
 failed = false
 
@@ -22,7 +22,7 @@ paths.each do |path|
   problems = Glossary.structure_problems(glossary)
   problems.concat(Glossary.spelling_problems(glossary, Yanagi::Audit)) if problems.empty?
   if problems.empty? && File.exist?(jmdict_path)
-    ids = glossary['terms'].filter_map { |term| term['jmdict_id'] }.uniq
+    ids = glossary["terms"].filter_map { |term| term["jmdict_id"] }.uniq
     found = DictionarySources::Jmdict.new(jmdict_path).lookup_many(ids.map { |id| { ent_seq: id } })
     entries = ids.zip(found).to_h { |id, (entry)| [id.to_s, entry] }.compact
     problems.concat(Glossary.link_problems_against(glossary, entries))
@@ -31,7 +31,7 @@ paths.each do |path|
   end
 
   if problems.empty?
-    puts "#{path}: #{glossary['terms'].length} terms ok"
+    puts "#{path}: #{glossary["terms"].length} terms ok"
   else
     failed = true
     puts "#{path}:", problems.map { |problem| "  #{problem}" }

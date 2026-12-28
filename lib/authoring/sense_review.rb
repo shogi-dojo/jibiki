@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require_relative 'prompt'
+require_relative "prompt"
 
 module Authoring
   # A blind second reading of example sentences: the model gets each word's
@@ -31,24 +31,24 @@ module Authoring
 
     # A cycle's word: its selection row and the parsed reply (batch-NN.json).
     def from_cycle(row, data)
-      Item.new(row.except('warodai_cards'),
-               data['examples'].map { |ja, _reading, uk, *| { ja:, uk:, sense: data['primary_sense'] } })
+      Item.new(row.except("warodai_cards"),
+        data["examples"].map { |ja, _reading, uk, *| { ja:, uk:, sense: data["primary_sense"] } })
     end
 
     # A word in entries/. Senses are numbered among the English ones only.
     def from_entry(entry)
       senses = entry.senses.select { |s| english(s).any? }
-      row = { 'written' => entry.written_forms.first&.text || entry.primary_reading, 'reading' => entry.primary_reading,
-              'jmdict_id' => entry.jmdict_id.to_s, 'entry' => { 'senses' => senses.map { |s| sense_row(s) } } }
+      row = { "written" => entry.written_forms.first&.text || entry.primary_reading, "reading" => entry.primary_reading,
+              "jmdict_id" => entry.jmdict_id.to_s, "entry" => { "senses" => senses.map { |s| sense_row(s) } } }
       examples = senses.each_with_index.flat_map { |s, i| s.examples.map { |e| { ja: e.ja, uk: e.uk, sense: i + 1 } } }
       Item.new(row, examples)
     end
 
-    def english(sense) = sense.english_glosses.select { |g| g.lang == 'eng' }
+    def english(sense) = sense.english_glosses.select { |g| g.lang == "eng" }
 
     def sense_row(sense)
-      { 'parts_of_speech' => sense.parts_of_speech, 'miscellaneous' => sense.miscellaneous, 'fields' => sense.fields,
-        'glosses' => english(sense).map { |g| { 'lang' => 'eng', 'text' => g.text } } }
+      { "parts_of_speech" => sense.parts_of_speech, "miscellaneous" => sense.miscellaneous, "fields" => sense.fields,
+        "glosses" => english(sense).map { |g| { "lang" => "eng", "text" => g.text } } }
     end
 
     # items: { number => Item }.
@@ -82,8 +82,8 @@ module Authoring
           senses = answers[[number, i]]
           next if senses&.include?(e[:sense])
 
-          { 'number' => number, 'written' => item.row['written'], 'jmdict_id' => item.row['jmdict_id'],
-            'sense' => e[:sense], 'senses' => senses, 'ja' => e[:ja], 'uk' => e[:uk] }
+          { "number" => number, "written" => item.row["written"], "jmdict_id" => item.row["jmdict_id"],
+            "sense" => e[:sense], "senses" => senses, "ja" => e[:ja], "uk" => e[:uk] }
         end
       end
     end

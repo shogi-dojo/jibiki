@@ -1,21 +1,21 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require 'tmpdir'
-require 'zlib'
-require_relative '../lib/dictionary_sources/jmdict'
-require_relative 'jmdict_lookup_test'
+require "minitest/autorun"
+require "tmpdir"
+require "zlib"
+require_relative "../lib/dictionary_sources/jmdict"
+require_relative "jmdict_lookup_test"
 
 # The index stands in for a full archive parse in the validator and doctor,
 # so every entry it answers must carry exactly what parse_entry computes.
 class JmdictIndexTest < Minitest::Test
   def with_index(workers: 3)
     Dir.mktmpdir do |directory|
-      archive = File.join(directory, 'JMdict.xml.gz')
+      archive = File.join(directory, "JMdict.xml.gz")
       Zlib::GzipWriter.open(archive) { |gz| gz.write(JmdictLookupTest::ARCHIVE) }
-      cache = File.join(directory, 'cache')
+      cache = File.join(directory, "cache")
       jmdict = DictionarySources::Jmdict.new(archive)
-      jmdict.write_index(cache_root: cache, workers: workers)
+      jmdict.write_index(cache_root: cache, workers:)
       yield jmdict, DictionarySources::JmdictIndex.open(archive, cache), archive, cache
     end
   end
@@ -32,7 +32,7 @@ class JmdictIndexTest < Minitest::Test
         end)
         assert_equal(parsed[:senses].map { |s| s[:index] }, indexed[:senses].map { |s| s[:index] })
         assert_equal(parsed[:senses].map { |s| s[:glosses].map { |g| g[:lang] }.uniq },
-                     indexed[:senses].map { |s| s[:glosses].map { |g| g[:lang] } })
+          indexed[:senses].map { |s| s[:glosses].map { |g| g[:lang] } })
       end
     end
   end
@@ -48,15 +48,15 @@ class JmdictIndexTest < Minitest::Test
 
   def test_unknown_ids_answer_nil
     with_index do |_jmdict, index|
-      assert_nil index.entry('999')
-      assert_nil index.entry('1000015')
-      assert_nil index.entry('9999999')
+      assert_nil index.entry("999")
+      assert_nil index.entry("1000015")
+      assert_nil index.entry("9999999")
     end
   end
 
   def test_open_is_nil_without_an_index_or_an_archive
     Dir.mktmpdir do |directory|
-      archive = File.join(directory, 'JMdict.xml.gz')
+      archive = File.join(directory, "JMdict.xml.gz")
 
       assert_nil DictionarySources::JmdictIndex.open(archive, directory)
       Zlib::GzipWriter.open(archive) { |gz| gz.write(JmdictLookupTest::ARCHIVE) }
@@ -69,9 +69,9 @@ class JmdictIndexTest < Minitest::Test
     with_index do |jmdict, _index, archive, cache|
       stamp = DictionarySources::JmdictIndex.stamp_path(archive, cache)
       fields = File.read(stamp).chomp.split("\t")
-      File.write(stamp, "#{[*fields[0, 3], 'f' * 64].join("\t")}\n")
+      File.write(stamp, "#{[*fields[0, 3], "f" * 64].join("\t")}\n")
 
-      assert_equal 'f' * 64, DictionarySources::JmdictIndex.archive_sha256(archive, cache)
+      assert_equal "f" * 64, DictionarySources::JmdictIndex.archive_sha256(archive, cache)
 
       File.utime(Time.now, Time.now + 60, archive)
 

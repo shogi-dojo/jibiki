@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'stringio'
+require "stringio"
 
 module JB
   # A minimal assertion helper for the print-and-diff tests in test/. Every
@@ -12,12 +12,10 @@ module JB
     @failures = 0
 
     # The jibiki checkout the tests read corpus entries from.
-    ROOT = File.expand_path('../../..', __dir__)
-    AO = File.join(ROOT, 'entries', '1381', '1381380-ao.org')
+    ROOT = File.expand_path("../../..", __dir__)
+    AO = File.join(ROOT, "entries", "1381", "1381380-ao.org")
 
-    def self.failures
-      @failures
-    end
+    def self.failures = @failures
 
     def self.equal(label, expected, actual)
       if expected == actual
@@ -28,9 +26,7 @@ module JB
       end
     end
 
-    def self.includes(label, haystack, needle)
-      equal(label, true, haystack.include?(needle))
-    end
+    def self.includes(label, haystack, needle) = equal(label, true, haystack.include?(needle))
 
     # Runs the CLI in-process and answers [exit code, stdout, stderr].
     def self.run(*argv)

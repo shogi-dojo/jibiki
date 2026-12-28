@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
-require 'fileutils'
-require 'json'
-require 'time'
+require "fileutils"
+require "json"
+require "time"
 
 module Exporters
   class StaticHtml
@@ -19,14 +19,14 @@ module Exporters
       private
 
       def ensure_unique_entries!(entries)
-        raise ArgumentError, 'no dictionary entries provided' if entries.empty?
+        raise ArgumentError, "no dictionary entries provided" if entries.empty?
 
         duplicates = entries.group_by(&:jmdict_id).select { |_id, matches| matches.length > 1 }
         return if duplicates.empty?
 
         detail = duplicates.map do |id, matches|
-          "#{id} (#{matches.map(&:romaji).join(', ')})"
-        end.join('; ')
+          "#{id} (#{matches.map(&:romaji).join(", ")})"
+        end.join("; ")
         raise ArgumentError, "duplicate JMdict IDs: #{detail}"
       end
 
@@ -35,7 +35,7 @@ module Exporters
         entries.sort_by { |entry| [entry.title.to_s, entry.primary_reading.to_s, entry.jmdict_id] }.map do |entry|
           record = entry_record(entry, matches_by_id.fetch(entry.jmdict_id, []))
           record[:primary_search] = primary_search_values(record)
-          record[:search_text] = search_values(record).join(' ')
+          record[:search_text] = search_values(record).join(" ")
           record
         end
       end
@@ -67,7 +67,7 @@ module Exporters
         entry.readings.flat_map do |reading|
           written = if all_written.empty? || reading.no_kanji
                       [nil]
-                    elsif reading.applies_to_written_forms.empty? || reading.applies_to_written_forms.include?('*')
+                    elsif reading.applies_to_written_forms.empty? || reading.applies_to_written_forms.include?("*")
                       all_written
                     else
                       reading.applies_to_written_forms.filter_map do |reference|
@@ -139,7 +139,7 @@ module Exporters
           dialects: sense.dialects,
           sense_information: sense.sense_information,
           english_glosses: sense.english_glosses.filter_map do |gloss|
-            next unless gloss.lang == 'eng' && !blank?(gloss.text)
+            next unless gloss.lang == "eng" && !blank?(gloss.text)
 
             { text: gloss.text, type: gloss.type, gender: gloss.gender, primary: gloss.primary }
           end,
@@ -246,17 +246,15 @@ module Exporters
         values.flatten.compact.reject { |value| blank?(value) }
       end
 
-      def blank?(value)
-        value.nil? || value.to_s.strip.empty?
-      end
+      def blank?(value) = value.nil? || value.to_s.strip.empty?
 
       def json_for_script(value)
         JSON.generate(value)
-            .gsub('&', '\\u0026')
-            .gsub('<', '\\u003c')
-            .gsub('>', '\\u003e')
-            .gsub("\u2028", '\\u2028')
-            .gsub("\u2029", '\\u2029')
+          .gsub("&", '\\u0026')
+          .gsub("<", '\\u003c')
+          .gsub(">", '\\u003e')
+          .gsub("\u2028", '\\u2028')
+          .gsub("\u2029", '\\u2029')
       end
 
       def write_atomically(output_path, content)
@@ -376,7 +374,7 @@ module Exporters
                   if (text !== undefined) node.textContent = text;
                   return node;
                 };
-                const escapeRegex = value => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                const escapeRegex = value => value.replace(/[.*+?^${}()|[]\\]/g, '\\$&');
 
                 function appendHighlighted(parent, value, tokens, language) {
                   const wrapper = element('span');

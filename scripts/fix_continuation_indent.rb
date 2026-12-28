@@ -20,15 +20,15 @@
 #   ruby scripts/fix_continuation_indent.rb --check   # report, change nothing
 #   ruby scripts/fix_continuation_indent.rb           # apply
 
-require 'optparse'
+require "optparse"
 
 check_only = false
 OptionParser.new do |opts|
-  opts.banner = 'Usage: fix_continuation_indent.rb [--check]'
-  opts.on('--check', 'Report offending lines without writing') { check_only = true }
+  opts.banner = "Usage: fix_continuation_indent.rb [--check]"
+  opts.on("--check", "Report offending lines without writing") { check_only = true }
 end.parse!
 
-REPO_ROOT = File.expand_path('..', __dir__)
+REPO_ROOT = File.expand_path("..", __dir__)
 
 # Returns [rewritten_lines, offending_line_numbers].
 def repair(lines)
@@ -40,19 +40,19 @@ def repair(lines)
   lines.each_with_index do |line, index|
     line_number = index + 1
 
-    if line.start_with?('#+') || line.strip.empty? || line.start_with?('*')
+    if line.start_with?("#+") || line.strip.empty? || line.start_with?("*")
       out << line
       after_list_item = false
       next
     end
 
-    if line == ':PROPERTIES:'
+    if line == ":PROPERTIES:"
       inside_drawer = true
       out << line
       next
     end
 
-    if line == ':END:'
+    if line == ":END:"
       inside_drawer = false
       after_list_item = false
       out << line
@@ -64,14 +64,14 @@ def repair(lines)
       next
     end
 
-    if line.start_with?('- ')
+    if line.start_with?("- ")
       out << line
       after_list_item = true
       next
     end
 
     # Already a well-formed continuation.
-    if line.start_with?('  ')
+    if line.start_with?("  ")
       out << line
       next
     end
@@ -90,21 +90,21 @@ def repair(lines)
   [out, offenders]
 end
 
-paths = Dir.glob(File.join(REPO_ROOT, 'entries', '*', '*.org')).sort
+paths = Dir.glob(File.join(REPO_ROOT, "entries", "*", "*.org")).sort
 changed = []
 
 paths.each do |path|
-  lines = File.readlines(path, chomp: true, encoding: 'UTF-8')
+  lines = File.readlines(path, chomp: true, encoding: "UTF-8")
   repaired, offenders = repair(lines)
   next if offenders.empty?
 
   changed << [path, offenders]
-  File.write(path, "#{repaired.join("\n")}\n", encoding: 'UTF-8') unless check_only
+  File.write(path, "#{repaired.join("\n")}\n", encoding: "UTF-8") unless check_only
 end
 
 changed.each do |path, offenders|
-  puts "#{path.sub("#{REPO_ROOT}/", '')}: lines #{offenders.join(', ')}"
+  puts "#{path.sub("#{REPO_ROOT}/", "")}: lines #{offenders.join(", ")}"
 end
 
-verb = check_only ? 'would indent' : 'indented'
+verb = check_only ? "would indent" : "indented"
 puts "#{changed.size} files, #{verb} #{changed.sum { |_, o| o.size }} lines"

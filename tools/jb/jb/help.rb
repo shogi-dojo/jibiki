@@ -48,7 +48,7 @@ module JB
     TEXT
 
     COMMANDS = {
-      'check' => <<~TEXT,
+      "check" => <<~TEXT,
         usage: jb check [--yanagi] [--emacs] <path>...
 
         The per-batch gate. Runs, in one process: validate (structure, schema, romaji,
@@ -72,7 +72,7 @@ module JB
         example:
           jb check --yanagi entries/1956/1956790-nada.org entries/1229/1229760-nakitsuku.org
       TEXT
-      'validate' => <<~TEXT,
+      "validate" => <<~TEXT,
         usage: jb validate [--json] <path>...
 
         Validates entry files exactly as scripts/validate_entry.rb does (same lines, same
@@ -95,7 +95,7 @@ module JB
         example:
           jb validate entries/1381/1381380-ao.org
       TEXT
-      'doctor' => <<~TEXT,
+      "doctor" => <<~TEXT,
         usage: jb doctor [--json] [--with-jmdict] <path>...
 
         Scores entry health (0-100) and reports editorial findings by severity: error,
@@ -113,7 +113,7 @@ module JB
         example:
           jb doctor entries/1464/1464530-nihongo.org
       TEXT
-      'lint' => <<~TEXT,
+      "lint" => <<~TEXT,
         usage: jb lint [--json] <path>...
 
         org-lint's checkers for the Org constructs entries use, with Emacs's checker names,
@@ -134,7 +134,7 @@ module JB
 
         exit: 0 clean; 2 any finding or a missing file.
       TEXT
-      'commit' => <<~TEXT,
+      "commit" => <<~TEXT,
         usage: jb commit [--dry-run] [--template TEXT] <path>...
 
         Makes one commit per entry, in the order given: `git add <path>` then
@@ -153,7 +153,7 @@ module JB
 
         Run `jb check` on the same paths first: commit does not validate.
       TEXT
-      'checkpoint' => <<~TEXT,
+      "checkpoint" => <<~TEXT,
         usage: jb checkpoint --sources FILE --baseline SHA|FILE --ledger PATH [--ledger PATH...] [options]
 
         Records progress of a selection of words added one commit each since a baseline:
@@ -194,7 +194,7 @@ module JB
             --ledger docs/n10k-next100-2026-11-09g.tsv --ledger docs/n10k-next100-2026-11-09h.tsv \\
             --set-names Ninety-third,Ninety-fourth --date 2026-11-09
       TEXT
-      'jmdict' => <<~TEXT,
+      "jmdict" => <<~TEXT,
         usage: jb jmdict <ent_seq>...
 
         Prints, as a JSON array, what the index holds for each JMdict entry: its senses
@@ -206,20 +206,18 @@ module JB
         example:
           jb jmdict 1381380
       TEXT
-      'version' => <<~TEXT,
+      "version" => <<~TEXT,
         usage: jb version   (or: jb --version)
 
         Prints "jb <version>".
       TEXT
-      'help' => <<~TEXT
+      "help" => <<~TEXT
         usage: jb help [command]
 
         Prints the overview, or one command's help. `jb <command> --help` does the same.
       TEXT
     }.freeze
 
-    def self.for(command)
-      COMMANDS[command]
-    end
+    def self.for(command) = COMMANDS[command]
   end
 end

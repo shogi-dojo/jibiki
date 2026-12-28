@@ -18,9 +18,7 @@ module NarrowTerm
   module_function
 
   # The tags of one sense: parts of speech, miscellaneous, fields.
-  def sense?(pos, misc, fields)
-    (fields - EVERYDAY_FIELDS).any? || name?(pos, misc) || archaic?(misc) || rare?(misc)
-  end
+  def sense?(pos, misc, fields) = (fields - EVERYDAY_FIELDS).any? || name?(pos, misc) || archaic?(misc) || rare?(misc)
 
   def name?(pos, misc) = pos.any? { |tag| NAME_POS.include?(tag) } || misc.any? { |tag| NAME_MISC.include?(tag) }
 

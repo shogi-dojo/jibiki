@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require_relative '../lib/entry_doctor'
+require "minitest/autorun"
+require_relative "../lib/entry_doctor"
 
 class EntryDoctorTest < Minitest::Test
   def sample_valid_org
@@ -86,8 +86,8 @@ class EntryDoctorTest < Minitest::Test
 
   def test_flags_kanji_in_reading
     bad_org = sample_valid_org.gsub(
-      '- READING :: これはてすとです。',
-      '- READING :: これは本[ほん]です。'
+      "- READING :: これはてすとです。",
+      "- READING :: これは本[ほん]です。"
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -95,13 +95,13 @@ class EntryDoctorTest < Minitest::Test
     refute report.passed?
     finding = report.errors.find { |f| f.check == :reading_kana_only }
     refute_nil finding
-    assert_includes finding.detail, 'contains kanji'
+    assert_includes finding.detail, "contains kanji"
   end
 
   def test_flags_reading_mismatch_with_ja
     bad_org = sample_valid_org.gsub(
-      '- READING :: これはてすとです。',
-      '- READING :: あれはてすとです。'
+      "- READING :: これはてすとです。",
+      "- READING :: あれはてすとです。"
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -109,13 +109,13 @@ class EntryDoctorTest < Minitest::Test
     refute report.passed?
     finding = report.errors.find { |f| f.check == :reading_matches_ja }
     refute_nil finding
-    assert_includes finding.detail, 'not a subsequence'
+    assert_includes finding.detail, "not a subsequence"
   end
 
   def test_flags_cyrillic_in_focus
     bad_org = sample_valid_org.gsub(
-      '- FOCUS :: テスト',
-      '- FOCUS :: テスト (тест)'
+      "- FOCUS :: テスト",
+      "- FOCUS :: テスト (тест)"
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -123,13 +123,13 @@ class EntryDoctorTest < Minitest::Test
     refute report.passed?
     finding = report.errors.find { |f| f.check == :focus_no_cyrillic }
     refute_nil finding
-    assert_includes finding.detail, 'contains Cyrillic text'
+    assert_includes finding.detail, "contains Cyrillic text"
   end
 
   def test_flags_uncovered_english_sense
     bad_org = sample_valid_org.sub(
       "*** uk-s-9999990-001-001\n:PROPERTIES:\n:END:\n- text :: тест\n",
-      ''
+      ""
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -137,7 +137,7 @@ class EntryDoctorTest < Minitest::Test
     refute report.passed?
     finding = report.errors.find { |f| f.check == :uk_gloss_present }
     refute_nil finding
-    assert_includes finding.detail, 'no non-blank Ukrainian gloss'
+    assert_includes finding.detail, "no non-blank Ukrainian gloss"
   end
 
   # An entry that openly declares itself untranslated is tracked authoring
@@ -145,11 +145,11 @@ class EntryDoctorTest < Minitest::Test
   # so the corpus gate stays usable as a regression signal.
   def test_untranslated_entry_downgrades_missing_gloss_to_warning
     org = sample_valid_org
-          .sub('#+ENTRY_STATUS: draft', '#+ENTRY_STATUS: untranslated')
-          .sub("*** uk-s-9999990-001-001\n:PROPERTIES:\n:END:\n- text :: тест\n", '')
+      .sub("#+ENTRY_STATUS: draft", "#+ENTRY_STATUS: untranslated")
+      .sub("*** uk-s-9999990-001-001\n:PROPERTIES:\n:END:\n- text :: тест\n", "")
     report = EntryDoctor.analyze(OrgEntry.parse(org))
 
-    assert report.passed?, 'untranslated entry must not fail the gate on a known gap'
+    assert report.passed?, "untranslated entry must not fail the gate on a known gap"
     assert_empty report.errors.select { |f| f.check == :uk_gloss_present }
     refute_nil report.warnings.find { |f| f.check == :uk_gloss_present }
     assert_empty report.errors.select { |f| f.check == :profile_matches_content }
@@ -159,7 +159,7 @@ class EntryDoctorTest < Minitest::Test
   # real defect and must keep failing.
   def test_draft_entry_still_errors_on_missing_gloss
     org = sample_valid_org
-          .sub("*** uk-s-9999990-001-001\n:PROPERTIES:\n:END:\n- text :: тест\n", '')
+      .sub("*** uk-s-9999990-001-001\n:PROPERTIES:\n:END:\n- text :: тест\n", "")
     report = EntryDoctor.analyze(OrgEntry.parse(org))
 
     refute report.passed?
@@ -169,8 +169,8 @@ class EntryDoctorTest < Minitest::Test
   # Content defects are never excused by workflow status.
   def test_untranslated_entry_still_errors_on_reading_defect
     org = sample_valid_org
-          .sub('#+ENTRY_STATUS: draft', '#+ENTRY_STATUS: untranslated')
-          .sub('- READING :: これはてすとです。', '- READING :: これてすとです。')
+      .sub("#+ENTRY_STATUS: draft", "#+ENTRY_STATUS: untranslated")
+      .sub("- READING :: これはてすとです。", "- READING :: これてすとです。")
     report = EntryDoctor.analyze(OrgEntry.parse(org))
 
     refute report.passed?
@@ -179,8 +179,8 @@ class EntryDoctorTest < Minitest::Test
 
   def test_flags_blank_ukrainian_gloss
     bad_org = sample_valid_org.gsub(
-      '- text :: тест',
-      '- text ::'
+      "- text :: тест",
+      "- text ::"
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -188,14 +188,14 @@ class EntryDoctorTest < Minitest::Test
     refute report.passed?
     finding = report.errors.find { |f| f.check == :uk_gloss_not_blank }
     refute_nil finding
-    assert_includes finding.detail, 'empty text'
+    assert_includes finding.detail, "empty text"
   end
 
   def test_flags_profile_mismatch
     # Declares learner but has only 1 example
     bad_org = sample_valid_org.sub(
       /\*\*\* ex-9999990-001-002[\s\S]*?\*\*\* ex-9999990-001-003[\s\S]*?- FOCUS :: テスト\n/,
-      ''
+      ""
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -208,8 +208,8 @@ class EntryDoctorTest < Minitest::Test
 
   def test_warns_when_note_echoes_gloss
     bad_org = sample_valid_org.gsub(
-      '- UK :: Вживається для позначення випробування або тестування.',
-      '- UK :: тест'
+      "- UK :: Вживається для позначення випробування або тестування.",
+      "- UK :: тест"
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
@@ -217,30 +217,30 @@ class EntryDoctorTest < Minitest::Test
     assert report.passed?
     finding = report.warnings.find { |f| f.check == :note_not_gloss_echo }
     refute_nil finding
-    assert_includes finding.detail, 'echoes the sense gloss text'
+    assert_includes finding.detail, "echoes the sense gloss text"
   end
 
   def test_warns_when_primary_sense_lacks_learner_note
     bad_org = sample_valid_org.sub(
       /\*\* Learner notes\n\*\*\* note-s-9999990-001-001\n:PROPERTIES:\n:END:\n- UK :: .*\n/,
-      ''
+      ""
     )
     entry = OrgEntry.parse(bad_org)
     report = EntryDoctor.analyze(entry)
 
     finding = report.warnings.find { |f| f.check == :learner_note_present }
     refute_nil finding
-    assert_includes finding.detail, 'Primary sense has no learner note'
+    assert_includes finding.detail, "Primary sense has no learner note"
   end
 
   def test_reports_russian_reference_info_when_present_in_jmdict
     entry = OrgEntry.parse(sample_valid_org)
     fake_jmdict_entry = {
-      ent_seq: '9999990',
+      ent_seq: "9999990",
       senses: [
         {
           index: 1,
-          glosses: [{ lang: 'rus', text: 'тест' }]
+          glosses: [{ lang: "rus", text: "тест" }]
         }
       ]
     }
@@ -248,7 +248,7 @@ class EntryDoctorTest < Minitest::Test
 
     finding = report.infos.find { |f| f.check == :russian_reference_present }
     refute_nil finding
-    assert_includes finding.detail, 'JMdict sense 1 has Russian glosses'
+    assert_includes finding.detail, "JMdict sense 1 has Russian glosses"
   end
 
   def test_serializes_to_hash
@@ -256,8 +256,8 @@ class EntryDoctorTest < Minitest::Test
     report = EntryDoctor.analyze(entry)
     hash = report.to_h
 
-    assert_equal 9999990, hash[:jmdict_id]
-    assert_equal 'テスト', hash[:title]
+    assert_equal 9_999_990, hash[:jmdict_id]
+    assert_equal "テスト", hash[:title]
     assert_equal 100, hash[:health_score]
     assert_equal true, hash[:passed]
     assert_kind_of Hash, hash[:stats]

@@ -1,9 +1,9 @@
 # frozen_string_literal: true
 
-require 'rexml/parsers/streamparser'
-require 'rexml/streamlistener'
-require 'stringio'
-require 'zlib'
+require "rexml/parsers/streamparser"
+require "rexml/streamlistener"
+require "stringio"
+require "zlib"
 
 module Kanji
   module Import
@@ -14,6 +14,7 @@ module Kanji
 
       class Collector
         include REXML::StreamListener
+
         attr_reader :strokes
 
         def initialize
@@ -24,20 +25,20 @@ module Kanji
 
         def tag_start(name, attributes)
           case name
-          when 'kanji'
-            hex = attributes['id'].to_s[/kanji_([0-9a-f]{4,6})\z/, 1]
-            @codepoint = hex && format('U+%04X', hex.to_i(16))
+          when "kanji"
+            hex = attributes["id"].to_s[/kanji_([0-9a-f]{4,6})\z/, 1]
+            @codepoint = hex && format("U+%04X", hex.to_i(16))
             @drawing = []
-          when 'path'
+          when "path"
             return unless @codepoint
 
-            @drawing << Stroke.new(position: @drawing.size + 1, kind: attributes['kvg:type'].to_s,
-                                    path: attributes['d'].to_s)
+            @drawing << Stroke.new(position: @drawing.size + 1, kind: attributes["kvg:type"].to_s,
+              path: attributes["d"].to_s)
           end
         end
 
         def tag_end(name)
-          return unless name == 'kanji'
+          return unless name == "kanji"
 
           @strokes[@codepoint] = @drawing if @codepoint && @drawing.any?
           @codepoint = nil
@@ -48,8 +49,8 @@ module Kanji
       module_function
 
       def parse_file(path)
-        File.open(path, 'rb') do |file|
-          input = path.end_with?('.gz') ? Zlib::GzipReader.new(file) : file
+        File.open(path, "rb") do |file|
+          input = path.end_with?(".gz") ? Zlib::GzipReader.new(file) : file
           parse_io(input)
         end
       end

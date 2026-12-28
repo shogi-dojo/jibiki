@@ -22,7 +22,7 @@ module Authoring
           while (job = jobs.pop)
             item, index = job
             results[index] << begin
-              [:ok, work.(item)]
+              [:ok, work.call(item)]
             rescue Exception => e # rubocop:disable Lint/RescueException -- re-raised in the caller
               [:error, e]
             end

@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
-require_relative 'org_entry'
-require_relative 'kana'
-require_relative 'generated/unicode_scripts'
+require_relative "org_entry"
+require_relative "kana"
+require_relative "generated/unicode_scripts"
 
 module EntryDoctor
   Finding = Struct.new(:check, :severity, :sense_id, :item_id, :line, :detail, keyword_init: true)
@@ -11,11 +11,11 @@ module EntryDoctor
   # this rather than the parsed entry, so a corpus-wide run holds a few
   # strings per entry instead of every parsed document.
   EntryHeader = Data.define(:jmdict_id, :title, :primary_reading, :romaji, :quality_profile, :entry_status,
-                            :created_at) do
+    :created_at) do
     def self.of(entry)
       new(jmdict_id: entry.jmdict_id, title: entry.title, primary_reading: entry.primary_reading,
-          romaji: entry.romaji, quality_profile: entry.quality_profile, entry_status: entry.entry_status,
-          created_at: entry.created_at)
+        romaji: entry.romaji, quality_profile: entry.quality_profile, entry_status: entry.entry_status,
+        created_at: entry.created_at)
     end
   end
 
@@ -30,21 +30,13 @@ module EntryDoctor
       @stats = stats
     end
 
-    def errors
-      @findings.select { |f| f.severity == :error }
-    end
+    def errors = @findings.select { |f| f.severity == :error }
 
-    def warnings
-      @findings.select { |f| f.severity == :warn }
-    end
+    def warnings = @findings.select { |f| f.severity == :warn }
 
-    def infos
-      @findings.select { |f| f.severity == :info }
-    end
+    def infos = @findings.select { |f| f.severity == :info }
 
-    def passed?
-      errors.empty?
-    end
+    def passed? = errors.empty?
 
     def to_h
       {
@@ -76,11 +68,11 @@ module EntryDoctor
     def kana_skeleton(str)
       return [] if str.nil?
 
-      normalized = Kana.nfkc(str.to_s).gsub(/[ヶヵゖゕ]/, 'か')
+      normalized = Kana.nfkc(str.to_s).gsub(/[ヶヵゖゕ]/, "か")
       hira = Kana.to_hiragana(normalized)
       hira.chars.select do |ch|
         cp = ch.ord
-        cp >= 0x3041 && cp <= 0x3096 && ch != 'ー' && ch != 'っ'
+        cp >= 0x3041 && cp <= 0x3096 && ch != "ー" && ch != "っ"
       end
     end
 
@@ -144,15 +136,15 @@ module EntryDoctor
 
     def compute_stats(entry)
       total_senses = entry.senses.length
-      eng_senses = entry.senses.select { |s| s.english_glosses.any? { |eg| eg.lang == 'eng' } }
+      eng_senses = entry.senses.select { |s| s.english_glosses.any? { |eg| eg.lang == "eng" } }
       uk_glosses = entry.senses.flat_map(&:ukrainian_glosses).select { |ug| ug.text && !ug.text.strip.empty? }
-      
+
       covered_eng_senses = eng_senses.count do |s|
         s.ukrainian_glosses.any? { |ug| ug.text && !ug.text.strip.empty? }
       end
 
       total_examples = entry.senses.sum { |s| s.examples.length }
-      primary_senses = entry.senses.select { |s| s.learner_priority == 'primary' }
+      primary_senses = entry.senses.select { |s| s.learner_priority == "primary" }
       primary_with_examples = primary_senses.count { |s| s.examples.length >= 3 }
       primary_with_notes = primary_senses.count { |s| s.learner_notes.any? { |n| n.uk && !n.uk.strip.empty? } }
 
@@ -212,16 +204,16 @@ module EntryDoctor
           next if rd.empty?
 
           # Strip ruby brackets first: [furigana]
-          without_ruby = rd.gsub(/\[.*?\]/, '')
-          if UnicodeScripts::HAN.match?(without_ruby)
-            findings << Finding.new(
-              check: :reading_kana_only,
-              severity: :error,
-              sense_id: sense.id,
-              item_id: item.id,
-              detail: "READING '#{rd}' contains kanji (must be kana-only furigana)"
-            )
-          end
+          without_ruby = rd.gsub(/\[.*?\]/, "")
+          next unless UnicodeScripts::HAN.match?(without_ruby)
+
+          findings << Finding.new(
+            check: :reading_kana_only,
+            severity: :error,
+            sense_id: sense.id,
+            item_id: item.id,
+            detail: "READING '#{rd}' contains kanji (must be kana-only furigana)"
+          )
         end
       end
     end
@@ -234,18 +226,18 @@ module EntryDoctor
 
           ja_skel = kana_skeleton(item.ja)
           # In reading, strip bracketed ruby notation if any
-          rd_without_ruby = rd.gsub(/\[.*?\]/, '')
+          rd_without_ruby = rd.gsub(/\[.*?\]/, "")
           rd_skel = kana_skeleton(rd_without_ruby)
 
-          unless subsequence?(ja_skel, rd_skel)
-            findings << Finding.new(
-              check: :reading_matches_ja,
-              severity: :error,
-              sense_id: sense.id,
-              item_id: item.id,
-              detail: "Kana skeleton of JA '#{item.ja}' is not a subsequence of READING '#{rd}'"
-            )
-          end
+          next if subsequence?(ja_skel, rd_skel)
+
+          findings << Finding.new(
+            check: :reading_matches_ja,
+            severity: :error,
+            sense_id: sense.id,
+            item_id: item.id,
+            detail: "Kana skeleton of JA '#{item.ja}' is not a subsequence of READING '#{rd}'"
+          )
         end
       end
     end
@@ -253,15 +245,15 @@ module EntryDoctor
     def check_focus_no_cyrillic(entry, findings)
       entry.senses.each do |sense|
         sense.examples.each do |ex|
-          if ex.focus && UnicodeScripts::CYRILLIC.match?(ex.focus)
-            findings << Finding.new(
-              check: :focus_no_cyrillic,
-              severity: :error,
-              sense_id: sense.id,
-              item_id: ex.id,
-              detail: "FOCUS '#{ex.focus}' contains Cyrillic text (must be Japanese surface form)"
-            )
-          end
+          next unless ex.focus && UnicodeScripts::CYRILLIC.match?(ex.focus)
+
+          findings << Finding.new(
+            check: :focus_no_cyrillic,
+            severity: :error,
+            sense_id: sense.id,
+            item_id: ex.id,
+            detail: "FOCUS '#{ex.focus}' contains Cyrillic text (must be Japanese surface form)"
+          )
         end
       end
     end
@@ -271,10 +263,10 @@ module EntryDoctor
       # unfinished authoring work (tracked in notes/profile-downgrades.md), so a
       # missing gloss there is backlog, not a regression. Entries that claim to
       # be translated are held to §19.1 and fail the gate.
-      backlog = entry.entry_status == 'untranslated'
+      backlog = entry.entry_status == "untranslated"
 
       entry.senses.each do |sense|
-        has_eng = sense.english_glosses.any? { |eg| eg.lang == 'eng' }
+        has_eng = sense.english_glosses.any? { |eg| eg.lang == "eng" }
         valid_uk = sense.ukrainian_glosses.select { |ug| ug.text && !ug.text.strip.empty? }
 
         if has_eng && valid_uk.empty?
@@ -287,15 +279,15 @@ module EntryDoctor
         end
 
         sense.ukrainian_glosses.each do |ug|
-          if ug.text.nil? || ug.text.strip.empty?
-            findings << Finding.new(
-              check: :uk_gloss_not_blank,
-              severity: :error,
-              sense_id: sense.id,
-              item_id: ug.id,
-              detail: "Ukrainian gloss '#{ug.id}' has empty text"
-            )
-          end
+          next unless ug.text.nil? || ug.text.strip.empty?
+
+          findings << Finding.new(
+            check: :uk_gloss_not_blank,
+            severity: :error,
+            sense_id: sense.id,
+            item_id: ug.id,
+            detail: "Ukrainian gloss '#{ug.id}' has empty text"
+          )
         end
       end
     end
@@ -310,21 +302,19 @@ module EntryDoctor
       # can honestly declare. `ENTRY_STATUS: untranslated` is the workflow state
       # for exactly that (§5), so treat it as the declaration: the gap is
       # acknowledged, tracked in notes/profile-downgrades.md, and not a defect.
-      if entry.entry_status == 'untranslated'
-        return unless prof == 'gold'
-      end
+      return if (entry.entry_status == "untranslated") && !(prof == "gold")
 
-      primary_senses = entry.senses.select { |s| s.learner_priority == 'primary' }
+      primary_senses = entry.senses.select { |s| s.learner_priority == "primary" }
       primary_fails_learner = primary_senses.any? do |s|
         has_note = s.learner_notes.any? { |n| n.uk && !n.uk.strip.empty? }
-        levels = s.examples.map { |ex| ex.level || 'beginner' }
-        has_graded_ex = levels.length >= 3 && levels.include?('beginner') &&
-                        (levels.include?('intermediate') || levels.include?('neutral'))
+        levels = s.examples.map { |ex| ex.level || "beginner" }
+        has_graded_ex = levels.length >= 3 && levels.include?("beginner") &&
+                        (levels.include?("intermediate") || levels.include?("neutral"))
         !has_note || !has_graded_ex
       end
 
       case prof
-      when 'core'
+      when "core"
         if has_uncovered_eng
           findings << Finding.new(
             check: :profile_matches_content,
@@ -332,18 +322,18 @@ module EntryDoctor
             detail: "Declared profile 'core' requires all English senses to have Ukrainian glosses"
           )
         end
-      when 'learner'
+      when "learner"
         if has_uncovered_eng || primary_fails_learner
           reasons = []
-          reasons << 'uncovered English senses' if has_uncovered_eng
-          reasons << 'primary senses missing notes or graded examples' if primary_fails_learner
+          reasons << "uncovered English senses" if has_uncovered_eng
+          reasons << "primary senses missing notes or graded examples" if primary_fails_learner
           findings << Finding.new(
             check: :profile_matches_content,
             severity: :error,
-            detail: "Declared profile 'learner' not met: #{reasons.join(', ')}"
+            detail: "Declared profile 'learner' not met: #{reasons.join(", ")}"
           )
         end
-      when 'enriched'
+      when "enriched"
         if has_uncovered_eng || primary_fails_learner
           findings << Finding.new(
             check: :profile_matches_content,
@@ -351,17 +341,17 @@ module EntryDoctor
             detail: "Declared profile 'enriched' requires learner requirements to be met"
           )
         end
-      when 'gold'
+      when "gold"
         reasons = []
-        reasons << 'uncovered English senses' if has_uncovered_eng
-        reasons << 'primary senses missing notes or graded examples' if primary_fails_learner
-        reasons << "ENTRY_STATUS is '#{entry.entry_status}' (must be 'reviewed')" unless entry.entry_status == 'reviewed'
-        
+        reasons << "uncovered English senses" if has_uncovered_eng
+        reasons << "primary senses missing notes or graded examples" if primary_fails_learner
+        reasons << "ENTRY_STATUS is '#{entry.entry_status}' (must be 'reviewed')" unless entry.entry_status == "reviewed"
+
         unless reasons.empty?
           findings << Finding.new(
             check: :profile_matches_content,
             severity: :error,
-            detail: "Declared profile 'gold' not met: #{reasons.join(', ')}"
+            detail: "Declared profile 'gold' not met: #{reasons.join(", ")}"
           )
         end
       end
@@ -374,15 +364,15 @@ module EntryDoctor
           note_text = note.uk.to_s.strip.downcase
           next if note_text.empty?
 
-          if gloss_texts.include?(note_text)
-            findings << Finding.new(
-              check: :note_not_gloss_echo,
-              severity: :warn,
-              sense_id: sense.id,
-              item_id: note.id,
-              detail: "Learner note '#{note.uk}' echoes the sense gloss text"
-            )
-          end
+          next unless gloss_texts.include?(note_text)
+
+          findings << Finding.new(
+            check: :note_not_gloss_echo,
+            severity: :warn,
+            sense_id: sense.id,
+            item_id: note.id,
+            detail: "Learner note '#{note.uk}' echoes the sense gloss text"
+          )
         end
       end
     end
@@ -391,17 +381,17 @@ module EntryDoctor
       return unless %w[learner enriched gold].include?(entry.quality_profile)
 
       entry.senses.each do |sense|
-        next unless sense.learner_priority == 'primary'
+        next unless sense.learner_priority == "primary"
 
         has_note = sense.learner_notes.any? { |n| n.uk && !n.uk.strip.empty? }
-        unless has_note
-          findings << Finding.new(
-            check: :learner_note_present,
-            severity: :warn,
-            sense_id: sense.id,
-            detail: "Primary sense has no learner note (recommended for #{entry.quality_profile} profile)"
-          )
-        end
+        next if has_note
+
+        findings << Finding.new(
+          check: :learner_note_present,
+          severity: :warn,
+          sense_id: sense.id,
+          detail: "Primary sense has no learner note (recommended for #{entry.quality_profile} profile)"
+        )
       end
     end
 
@@ -409,23 +399,23 @@ module EntryDoctor
       return unless jmdict_entry
 
       jmdict_entry[:senses].each do |src_sense|
-        has_rus = src_sense[:glosses].any? { |g| g[:lang] == 'rus' }
+        has_rus = src_sense[:glosses].any? { |g| g[:lang] == "rus" }
         next unless has_rus
 
         # Check if corresponding OrgEntry sense has russian references
         org_sense = entry.senses.find { |s| s.source_sense_index == src_sense[:index] }
-        if org_sense && org_sense.russian_references.empty?
-          findings << Finding.new(
-            check: :russian_reference_present,
-            severity: :info,
-            sense_id: org_sense.id,
-            detail: "JMdict sense #{src_sense[:index]} has Russian glosses but entry omits Russian reference"
-          )
-        end
+        next unless org_sense && org_sense.russian_references.empty?
+
+        findings << Finding.new(
+          check: :russian_reference_present,
+          severity: :info,
+          sense_id: org_sense.id,
+          detail: "JMdict sense #{src_sense[:index]} has Russian glosses but entry omits Russian reference"
+        )
       end
     end
 
-    def check_example_count(entry, findings, stats)
+    def check_example_count(_entry, findings, stats)
       findings << Finding.new(
         check: :example_count,
         severity: :info,

@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'spinoff'
-require_relative 'record'
+require "spinoff"
+require_relative "record"
 
 module Kanji
   # Flat rows for the content database, one array per table, written by write_tables. The
@@ -26,16 +26,16 @@ module Kanji
 
     # Positions count within each kind, so the first kun reading is position 0 whatever the on readings.
     def reading_rows(record)
-      { 'on' => record.source.on_readings, 'kun' => record.source.kun_readings }.flat_map do |kind, readings|
+      { "on" => record.source.on_readings, "kun" => record.source.kun_readings }.flat_map do |kind, readings|
         readings.each_with_index.map do |reading, position|
-          { codepoint: record.codepoint, kind: kind, reading: reading, position: position }
+          { codepoint: record.codepoint, kind:, reading:, position: }
         end
       end
     end
 
     def meaning_rows(record)
       record.source.meanings.each_with_index.map do |meaning, position|
-        { codepoint: record.codepoint, text: meaning, position: position }
+        { codepoint: record.codepoint, text: meaning, position: }
       end
     end
 
@@ -53,9 +53,7 @@ module Kanji
     module_function
 
     # Every record in the directory, parsed and sorted by codepoint.
-    def load_records(dir)
-      Dir[File.join(dir, 'U+*.org')].sort.map { |path| Record.load(path) }
-    end
+    def load_records(dir) = Dir[File.join(dir, "U+*.org")].sort.map { |path| Record.load(path) }
 
     # Writes the kanji tables into an open Spinoff database. Strokes are keyed by codepoint and kept
     # in drawing order; they are read only for the characters a page asks for.

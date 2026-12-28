@@ -1,10 +1,9 @@
 # frozen_string_literal: true
 
-require 'json'
-require 'set'
-require_relative 'bccwj_batch'
-require_relative 'entry_validator'
-require_relative 'narrow_term'
+require "json"
+require_relative "bccwj_batch"
+require_relative "entry_validator"
+require_relative "narrow_term"
 
 module BccwjBatch
   # The second selection source, for when the BCCWJ pool runs dry: every JMdict
@@ -44,7 +43,7 @@ module BccwjBatch
   #   :narrow   NarrowTerm words, for short entries: the rest of tier 5, then the
   #             names (6) and archaic-only words (7) the priority pool skips.
   class JmdictSelector
-    SOURCE_NAMES = { priority: 'JMdict Priority', common: 'JMdict Common', narrow: 'JMdict Narrow' }.freeze
+    SOURCE_NAMES = { priority: "JMdict Priority", common: "JMdict Common", narrow: "JMdict Narrow" }.freeze
     HIGH_PRIORITY = %w[news1 ichi1 spec1 spec2 gai1].freeze
     LOW_PRIORITY = %w[news2 ichi2 gai2].freeze
     # Numerals and marks ("forty", "kanji repetition mark") are compositional
@@ -52,8 +51,8 @@ module BccwjBatch
     SKIP_HEAD_POS = %w[num unc].freeze
     DIGITS = /[0-9０-９]/
     LATIN = /[A-Za-zＡ-Ｚａ-ｚ]/ # Ｅ２Ｅ is a word, ４０ is not
-    TIERS = { 1 => 'priority', 2 => 'priority2', 3 => 'warodai', 4 => 'other', 5 => 'marginal',
-              6 => 'name', 7 => 'archaic' }.freeze
+    TIERS = { 1 => "priority", 2 => "priority2", 3 => "warodai", 4 => "other", 5 => "marginal",
+              6 => "name", 7 => "archaic" }.freeze
     NO_BAND = 99
 
     Ranked = Struct.new(:rank, :id, :tier, :written, :reading, keyword_init: true)
@@ -62,13 +61,13 @@ module BccwjBatch
     def self.tier(entry, has_warodai:)
       senses = english_senses(entry)
       return nil if senses.empty?
-      return nil if Array(senses.first['parts_of_speech']).intersect?(SKIP_HEAD_POS)
+      return nil if Array(senses.first["parts_of_speech"]).intersect?(SKIP_HEAD_POS)
       return nil if senses.all? { |s| name_sense?(s) }
       return nil if senses.all? { |s| NarrowTerm.archaic?(misc(s)) }
 
       common = common_tier(entry)
       return common if common
-      return 5 if senses.all? { |s| Array(s['fields']).any? || NarrowTerm.rare?(misc(s)) }
+      return 5 if senses.all? { |s| Array(s["fields"]).any? || NarrowTerm.rare?(misc(s)) }
 
       has_warodai ? 3 : 4
     end
@@ -83,7 +82,7 @@ module BccwjBatch
 
     # The ids of every cached entry with a priority tag, commonest first.
     def self.common_ids(db)
-      keyed = db.execute('SELECT id, entry_json FROM entries').filter_map do |id, json|
+      keyed = db.execute("SELECT id, entry_json FROM entries").filter_map do |id, json|
         entry = JSON.parse(json)
         tier = common_tier(entry)
         [sort_key(tier, entry, id), id] if tier
@@ -95,7 +94,7 @@ module BccwjBatch
     def self.narrow_tier(entry)
       senses = english_senses(entry)
       return nil if senses.empty? || common_tier(entry)
-      return nil unless senses.all? { |s| NarrowTerm.sense?(pos(s), misc(s), Array(s['fields'])) }
+      return nil unless senses.all? { |s| NarrowTerm.sense?(pos(s), misc(s), Array(s["fields"])) }
       return 6 if senses.all? { |s| name_sense?(s) }
 
       senses.all? { |s| NarrowTerm.archaic?(misc(s)) } ? 7 : 5
@@ -110,22 +109,20 @@ module BccwjBatch
       [tier, band, -(tags & HIGH_PRIORITY).size, id.to_i]
     end
 
-    def self.english_senses(entry)
-      Array(entry['senses']).select { |s| Array(s['glosses']).any? { |g| g['lang'] == 'eng' } }
-    end
+    def self.english_senses(entry) = Array(entry["senses"]).select { |s| Array(s["glosses"]).any? { |g| g["lang"] == "eng" } }
 
-    def self.misc(sense) = Array(sense['miscellaneous'])
+    def self.misc(sense) = Array(sense["miscellaneous"])
 
-    def self.pos(sense) = Array(sense['parts_of_speech'])
+    def self.pos(sense) = Array(sense["parts_of_speech"])
 
     def self.name_sense?(sense) = NarrowTerm.name?(pos(sense), misc(sense))
 
     def self.priority_tags(entry)
-      forms = Array(entry['written_forms'] || entry['kanji']) + Array(entry['readings'])
-      forms.flat_map { |f| Array(f['priorities']) }.uniq
+      forms = Array(entry["written_forms"] || entry["kanji"]) + Array(entry["readings"])
+      forms.flat_map { |f| Array(f["priorities"]) }.uniq
     end
 
-    def initialize(jmdict_db:, warodai_db:, entries_dir: 'entries', min_rank: 1, max_rank: nil, limit: 500,
+    def initialize(jmdict_db:, warodai_db:, entries_dir: "entries", min_rank: 1, max_rank: nil, limit: 500,
                    excluded_words: [], pool: :priority, jmdict: nil)
       @source_name = SOURCE_NAMES.fetch(pool)
       @jmdict_db = jmdict_db
@@ -162,7 +159,7 @@ module BccwjBatch
 
     def rank_all
       keyed = []
-      @jmdict_db.execute('SELECT id, written, reading, entry_json FROM entries') do |id, written, reading, json|
+      @jmdict_db.execute("SELECT id, written, reading, entry_json FROM entries") do |id, written, reading, json|
         next unless BccwjBatch.clean_lemma?(written, reading) && (!written.match?(DIGITS) || written.match?(LATIN))
 
         entry = JSON.parse(json)
@@ -181,19 +178,19 @@ module BccwjBatch
         next if self.class.english_senses(entry).empty?
 
         # シー・エム and シーエム are one reading; file names need the plain one.
-        readings = entry['readings'].map { |r| r['text'] }
+        readings = entry["readings"].map { |r| r["text"] }
         reading = readings.find { |r| EntryValidator.to_romaji(r).match?(/\A[a-z0-9_-]+\z/) } or next
-        id = entry['ent_seq'].to_i
+        id = entry["ent_seq"].to_i
         @common[id] = entry
         tier = self.class.common_tier(entry)
-        [self.class.sort_key(tier, entry, id), id, tier, entry['written_forms'].first&.fetch('text') || reading, reading]
+        [self.class.sort_key(tier, entry, id), id, tier, entry["written_forms"].first&.fetch("text") || reading, reading]
       end
       number(keyed)
     end
 
     def rank_narrow
       keyed = []
-      @jmdict_db.execute('SELECT id, written, reading, entry_json FROM entries') do |id, written, reading, json|
+      @jmdict_db.execute("SELECT id, written, reading, entry_json FROM entries") do |id, written, reading, json|
         next if existing_ids.include?(id) || !BccwjBatch.clean_lemma?(written, reading)
 
         entry = JSON.parse(json)
@@ -211,9 +208,7 @@ module BccwjBatch
       end
     end
 
-    def existing_ids
-      @existing_ids ||= Dir.glob(File.join(@entries_dir, '*', '*.org')).to_set { |p| File.basename(p).to_i }
-    end
+    def existing_ids = @existing_ids ||= Dir.glob(File.join(@entries_dir, "*", "*.org")).to_set { |p| File.basename(p).to_i }
 
     def build_candidate(row, source_url:, source_sha256:)
       romaji = EntryValidator.to_romaji(row.reading)
@@ -221,41 +216,41 @@ module BccwjBatch
       return nil if File.exist?(path)
 
       entry = @common&.fetch(row.id) ||
-              JSON.parse(@jmdict_db.get_first_value('SELECT entry_json FROM entries WHERE id = ?', [row.id]))
+              JSON.parse(@jmdict_db.get_first_value("SELECT entry_json FROM entries WHERE id = ?", [row.id]))
       {
-        'level' => @source_name,
-        'source_name' => @source_name,
-        'source_order' => row.rank,
-        'written' => row.written,
-        'raw_written' => row.written,
-        'reading' => row.reading,
-        'romaji' => romaji,
-        'jmdict_id' => row.id.to_s,
-        'path' => path,
-        'source_guid' => "jmdict-#{row.id}",
-        'source_tags' => "JMdict #{TIERS.fetch(row.tier)}",
-        'source_url' => source_url,
-        'source_page_sha256' => source_sha256,
-        'entry' => entry,
-        'warodai_cards' => BccwjBatch.warodai_cards(@warodai_db, row.written, row.reading, entry)
+        "level" => @source_name,
+        "source_name" => @source_name,
+        "source_order" => row.rank,
+        "written" => row.written,
+        "raw_written" => row.written,
+        "reading" => row.reading,
+        "romaji" => romaji,
+        "jmdict_id" => row.id.to_s,
+        "path" => path,
+        "source_guid" => "jmdict-#{row.id}",
+        "source_tags" => "JMdict #{TIERS.fetch(row.tier)}",
+        "source_url" => source_url,
+        "source_page_sha256" => source_sha256,
+        "entry" => entry,
+        "warodai_cards" => BccwjBatch.warodai_cards(@warodai_db, row.written, row.reading, entry)
       }
     end
 
     def everyday?(row)
-      json = @jmdict_db.get_first_value('SELECT entry_json FROM entries WHERE id = ?', [row.id])
+      json = @jmdict_db.get_first_value("SELECT entry_json FROM entries WHERE id = ?", [row.id])
       entry = JSON.parse(json)
       self.class.narrow_tier(entry).nil? || warodai?(row.written, row.reading, entry)
     end
 
     def warodai?(written, reading, entry)
-      forms = ([written] + Array(entry['written_forms']).map { |k| k['text'] }).compact.uniq
+      forms = ([written] + Array(entry["written_forms"]).map { |k| k["text"] }).compact.uniq
       return true if forms.any? do |form|
-        @warodai_db.get_first_value('SELECT 1 FROM forms WHERE written = ? AND reading = ? LIMIT 1', [form, reading])
+        @warodai_db.get_first_value("SELECT 1 FROM forms WHERE written = ? AND reading = ? LIMIT 1", [form, reading])
       end
       return false if written.match?(/\p{Han}/)
 
       !@warodai_db.get_first_value(
-        'SELECT 1 FROM kana_index ki JOIN cards c ON ki.card_id = c.card_id ' \
+        "SELECT 1 FROM kana_index ki JOIN cards c ON ki.card_id = c.card_id " \
         "WHERE ki.reading = ? AND (c.written_raw IS NULL OR c.written_raw = '') LIMIT 1", [reading]
       ).nil?
     end

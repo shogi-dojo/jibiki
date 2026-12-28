@@ -29,9 +29,9 @@ module Authoring
 
     EXAMPLE_RULES = {
       3 => ["E|...\nE|...\n",
-            'Examples: exactly 3, all for sense p, graded: 1) short and simple, 2) everyday sentence, 3) longer, more complex.'],
-      1 => ['', 'Examples: exactly 1, for sense p: an everyday sentence.'],
-      0 => ['', '']
+            "Examples: exactly 3, all for sense p, graded: 1) short and simple, 2) everyday sentence, 3) longer, more complex."],
+      1 => ["", "Examples: exactly 1, for sense p: an everyday sentence."],
+      0 => ["", ""]
     }.freeze
     EXAMPLE_COUNTS = EXAMPLE_RULES.keys.freeze
 
@@ -49,7 +49,7 @@ module Authoring
     SYSTEM = EXAMPLE_RULES.to_h do |count, (more, rule)|
       plain = format(RULES_TEMPLATE, more_examples: more, examples_rule: rule)
       if count.zero?
-        short = plain.lines.reject { |line| line == EXAMPLE_LINE || line.include?('<focus> is the word') }.join + NOTE_OPTIONAL_RULE
+        short = plain.lines.reject { |line| line == EXAMPLE_LINE || line.include?("<focus> is the word") }.join + NOTE_OPTIONAL_RULE
         next [count, { false => short.freeze, true => short }.freeze]
       end
 
@@ -67,11 +67,11 @@ module Authoring
     # examples: how many example sentences each word gets (see EXAMPLE_COUNTS).
     def build(rows, numbers: nil, errors: {}, readings: false, examples: 3)
       numbers ||= (1..rows.size).to_a
-      user = +''
+      user = +""
       unless errors.empty?
         user << "Your previous reply had problems. Rewrite only these words, fixing:\n"
         errors.sort_by { |n, _| n.to_i }.each do |n, messages|
-          user << "@#{n}: #{messages.join('; ')}\n"
+          user << "@#{n}: #{messages.join("; ")}\n"
         end
         user << "\n"
       end
@@ -80,27 +80,25 @@ module Authoring
     end
 
     def word_block(number, row)
-      head = row['written'] == row['reading'] ? row['written'] : "#{row['written']}【#{row['reading']}】"
+      head = row["written"] == row["reading"] ? row["written"] : "#{row["written"]}【#{row["reading"]}】"
       lines = ["@#{number} #{head}"]
       english_senses(row).each_with_index do |sense, idx|
-        tags = Array(sense['parts_of_speech']) + Array(sense['miscellaneous']) + Array(sense['fields'])
-        glosses = sense['glosses'].select { |g| g['lang'] == 'eng' }.map { |g| g['text'] }.join('; ')
-        lines << "S#{idx + 1}#{tags.empty? ? '' : " (#{tags.join(', ')})"} #{glosses}"
+        tags = Array(sense["parts_of_speech"]) + Array(sense["miscellaneous"]) + Array(sense["fields"])
+        glosses = sense["glosses"].select { |g| g["lang"] == "eng" }.map { |g| g["text"] }.join("; ")
+        lines << "S#{idx + 1}#{" (#{tags.join(", ")})" unless tags.empty?} #{glosses}"
       end
       warodai = warodai_excerpt(row)
       lines << "W: #{warodai}" if warodai
       lines.join("\n")
     end
 
-    def english_senses(row)
-      row.fetch('entry').fetch('senses').select { |s| s['glosses'].any? { |g| g['lang'] == 'eng' } }
-    end
+    def english_senses(row) = row.fetch("entry").fetch("senses").select { |s| s["glosses"].any? { |g| g["lang"] == "eng" } }
 
     def warodai_excerpt(row)
-      card = Array(row['warodai_cards']).first
+      card = Array(row["warodai_cards"]).first
       return nil unless card
 
-      text = card['body'].to_s.gsub(/<[^>]+>/, '').gsub(/\s+/, ' ').strip
+      text = card["body"].to_s.gsub(/<[^>]+>/, "").gsub(/\s+/, " ").strip
       return nil if text.empty?
 
       text.length > WARODAI_MAX_CHARS ? "#{text[0, WARODAI_MAX_CHARS]}…" : text

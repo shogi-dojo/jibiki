@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'digest'
-require 'fileutils'
+require "digest"
+require "fileutils"
 
 module DictionarySources
   # A precomputed digest of one JMdict archive: for every entry, each sense's
@@ -19,17 +19,13 @@ module DictionarySources
   # by `rake jmdict:index` (Jmdict#write_index, CRuby); this reader needs only
   # stdlib so that it compiles under Spinel.
   class JmdictIndex
-    HEADER = 'jibiki-jmdict-index 1'
+    HEADER = "jibiki-jmdict-index 1"
 
     attr_reader :path, :sha256
 
-    def self.cache_root
-      ENV.fetch('JIBIKI_CACHE_DIR', File.expand_path('../../tmp/cache', __dir__))
-    end
+    def self.cache_root = ENV.fetch("JIBIKI_CACHE_DIR", File.expand_path("../../tmp/cache", __dir__))
 
-    def self.index_path(sha256, cache_root = self.cache_root)
-      File.join(cache_root, "jmdict-#{sha256}.tsv")
-    end
+    def self.index_path(sha256, cache_root = self.cache_root) = File.join(cache_root, "jmdict-#{sha256}.tsv")
 
     def self.stamp_path(archive_path, cache_root = self.cache_root)
       key = Digest::SHA256.hexdigest(File.expand_path(archive_path))[0, 16]
@@ -75,7 +71,7 @@ module DictionarySources
     def self.line_for(entry)
       senses = entry[:senses].map do |sense|
         langs = sense[:glosses].map { |gloss| gloss[:lang] }.uniq
-        langs.empty? ? sense[:source_fingerprint] : "#{sense[:source_fingerprint]} #{langs.join(',')}"
+        langs.empty? ? sense[:source_fingerprint] : "#{sense[:source_fingerprint]} #{langs.join(",")}"
       end
       [entry[:ent_seq], *senses].join("\t")
     end
@@ -83,7 +79,7 @@ module DictionarySources
     def initialize(path, sha256)
       @path = path
       @sha256 = sha256
-      File.open(path, 'rb') do |io|
+      File.open(path, "rb") do |io|
         header = io.gets.to_s
         raise ArgumentError, "#{path} is not a #{HEADER} file" unless header.start_with?("# #{HEADER} ")
 
@@ -107,17 +103,17 @@ module DictionarySources
       fields = line.chomp.split("\t")
       senses = []
       fields.drop(1).each_with_index do |field, index|
-        fingerprint, langs = field.split(' ', 2)
-        glosses = langs.to_s.split(',').map { |lang| { lang: lang } }
-        senses << { index: index + 1, source_fingerprint: fingerprint, glosses: glosses }
+        fingerprint, langs = field.split(" ", 2)
+        glosses = langs.to_s.split(",").map { |lang| { lang: } }
+        senses << { index: index + 1, source_fingerprint: fingerprint, glosses: }
       end
-      { ent_seq: fields[0], senses: senses }
+      { ent_seq: fields[0], senses: }
     end
 
     # Binary search over byte offsets: the line for offset p is the first line
     # starting at or after p, so the ent_seq it holds grows with p.
     def find_line(target)
-      File.open(@path, 'rb') do |io|
+      File.open(@path, "rb") do |io|
         lo = @data_start
         hi = @size
         while lo < hi

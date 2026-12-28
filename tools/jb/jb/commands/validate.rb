@@ -7,13 +7,13 @@ module JB
     module Validate
       module_function
 
-      USAGE = 'jb validate [--json] <path>...'
+      USAGE = "jb validate [--json] <path>..."
 
       def run(args, out)
-        json = !args.delete('--json').nil?
+        json = !args.delete("--json").nil?
         raise UsageError, "usage: #{USAGE}" if args.empty?
 
-        EntryValidator.run(args, io: out, json: json)
+        EntryValidator.run(args, io: out, json:)
       end
     end
   end

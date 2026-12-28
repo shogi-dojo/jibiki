@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require_relative '../scripts/migrate_plain_glosses'
+require "minitest/autorun"
+require_relative "../scripts/migrate_plain_glosses"
 
 class MigratePlainGlossesTest < Minitest::Test
   HEADER = <<~ORG
@@ -90,7 +90,7 @@ class MigratePlainGlossesTest < Minitest::Test
   end
 
   def test_snapshot_sees_a_changed_gloss
-    refute_equal PlainGlossMigration.snapshot(sense('- розгублено')),
-                 PlainGlossMigration.snapshot(sense('- збентежено'))
+    refute_equal PlainGlossMigration.snapshot(sense("- розгублено")),
+      PlainGlossMigration.snapshot(sense("- збентежено"))
   end
 end

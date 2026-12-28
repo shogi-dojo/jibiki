@@ -18,9 +18,7 @@ module OrgEntry
       @nodes = nodes
     end
 
-    def self.load(filepath)
-      parse(File.read(filepath, encoding: 'UTF-8'))
-    end
+    def self.load(filepath) = parse(File.read(filepath, encoding: "UTF-8"))
 
     def self.parse(content)
       keywords = {}
@@ -36,22 +34,14 @@ module OrgEntry
       # but keep it if it is a blank line that we need to parse.
       # Actually, split("\n", -1) returns a trailing empty string if content ends with a newline.
       # If the file has a trailing newline, it's standard, so we can ignore the last empty line if it follows a newline.
-      if content.end_with?("\n")
-        lines.pop
-      end
+      lines.pop if content.end_with?("\n")
 
       lines.each_with_index do |original_line, index|
         line_number = index + 1
 
-        if original_line.include?("\r")
-          raise ParseError.new("Carriage return character detected", line_number)
-        end
-        if original_line.include?("\t")
-          raise ParseError.new("Tab character detected", line_number)
-        end
-        if original_line.end_with?(" ")
-          raise ParseError.new("Trailing whitespace detected", line_number)
-        end
+        raise ParseError.new("Carriage return character detected", line_number) if original_line.include?("\r")
+        raise ParseError.new("Tab character detected", line_number) if original_line.include?("\t")
+        raise ParseError.new("Trailing whitespace detected", line_number) if original_line.end_with?(" ")
 
         # Check blank line
         if original_line.empty? || original_line.match?(/\A\s*\z/)
@@ -61,18 +51,16 @@ module OrgEntry
 
         # Check comment outside drawers
         if original_line.start_with?("# ") || original_line == "#"
-          if inside_drawer
-            raise ParseError.new("Comments are not allowed inside property drawers", line_number)
-          end
+          raise ParseError.new("Comments are not allowed inside property drawers", line_number) if inside_drawer
+
           last_list_item = nil
           next
         end
 
         # Check keyword
         if original_line.start_with?("#+")
-          if !nodes.empty?
-            raise ParseError.new("Keywords must appear at the beginning of the file", line_number)
-          end
+          raise ParseError.new("Keywords must appear at the beginning of the file", line_number) unless nodes.empty?
+
           if (match = original_line.match(/\A#\+(?<key>[A-Z0-9_]+):\s*(?<value>.*)\z/))
             # Schema v2 treats an empty value as unset; store nil so model
             # defaults apply instead of empty strings leaking into exports.
@@ -86,23 +74,17 @@ module OrgEntry
 
         # Check heading
         if original_line.start_with?("*")
-          if inside_drawer
-            raise ParseError.new("Headings are not allowed inside property drawers (drawer not closed with :END:)", line_number)
-          end
+          raise ParseError.new("Headings are not allowed inside property drawers (drawer not closed with :END:)", line_number) if inside_drawer
 
           if (match = original_line.match(/\A(\*+)\s+(.*)\z/))
             level = match[1].length
             title = match[2]
 
             if node_stack.empty?
-              if level != 1
-                raise ParseError.new("First heading must be level 1", line_number)
-              end
+              raise ParseError.new("First heading must be level 1", line_number) if level != 1
             else
               parent_level = node_stack.last.level
-              if level > parent_level + 1
-                raise ParseError.new("Heading level skips from #{parent_level} to #{level}", line_number)
-              end
+              raise ParseError.new("Heading level skips from #{parent_level} to #{level}", line_number) if level > parent_level + 1
             end
 
             # Pop elements off stack until the top is a strict ancestor level
@@ -128,12 +110,8 @@ module OrgEntry
 
         # Check property drawer tags
         if original_line == ":PROPERTIES:"
-          if current_node.nil?
-            raise ParseError.new("Property drawer found outside of heading", line_number)
-          end
-          if inside_drawer
-            raise ParseError.new("Property drawer is already open", line_number)
-          end
+          raise ParseError.new("Property drawer found outside of heading", line_number) if current_node.nil?
+          raise ParseError.new("Property drawer is already open", line_number) if inside_drawer
           if !current_node.content.empty? || !current_node.properties.empty?
             raise ParseError.new("Property drawer must be immediately below its owning heading", line_number)
           end
@@ -144,9 +122,7 @@ module OrgEntry
         end
 
         if original_line == ":END:"
-          if !inside_drawer
-            raise ParseError.new("Unexpected :END: without matching :PROPERTIES:", line_number)
-          end
+          raise ParseError.new("Unexpected :END: without matching :PROPERTIES:", line_number) unless inside_drawer
 
           inside_drawer = false
           last_list_item = nil
@@ -158,9 +134,8 @@ module OrgEntry
           if (match = original_line.match(/\A:([^:]+):\s*(.*)\z/))
             key = match[1]
             val = match[2]
-            if current_node.properties.key?(key)
-              raise ParseError.new("Duplicate property :#{key}: inside drawer", line_number)
-            end
+            raise ParseError.new("Duplicate property :#{key}: inside drawer", line_number) if current_node.properties.key?(key)
+
             # Empty drawer values (e.g. ":REVIEWER_ID:") mean unset in schema v2.
             current_node.properties[key] = val.empty? ? nil : val
           else
@@ -171,20 +146,14 @@ module OrgEntry
 
         # Check list item
         if original_line.start_with?("- ")
-          if current_node.nil?
-            raise ParseError.new("List item found outside of heading", line_number)
-          end
+          raise ParseError.new("List item found outside of heading", line_number) if current_node.nil?
 
           content_str = original_line[2..]
-          if content_str.strip.empty?
-            raise ParseError.new("Empty list items are forbidden", line_number)
-          end
+          raise ParseError.new("Empty list items are forbidden", line_number) if content_str.strip.empty?
 
           label = nil
           value = content_str
-          if content_str.include?(" :: ")
-            label, value = content_str.split(" :: ", 2)
-          end
+          label, value = content_str.split(" :: ", 2) if content_str.include?(" :: ")
 
           item = ListItem.new(label, value, line_number)
           current_node.content << item
@@ -192,15 +161,12 @@ module OrgEntry
           next
         end
 
-        if original_line == "-"
-          raise ParseError.new("Empty list items are forbidden", line_number)
-        end
+        raise ParseError.new("Empty list items are forbidden", line_number) if original_line == "-"
 
         # Check continuation line
         if original_line.start_with?("  ")
-          if last_list_item.nil?
-            raise ParseError.new("Continuation line must follow a list item", line_number)
-          end
+          raise ParseError.new("Continuation line must follow a list item", line_number) if last_list_item.nil?
+
           last_list_item.append_continuation(original_line.strip)
           next
         end
@@ -209,9 +175,7 @@ module OrgEntry
         raise ParseError.new("Invalid line format or indentation", line_number)
       end
 
-      if inside_drawer
-        raise ParseError.new("File ended without closing property drawer with :END:", lines.length)
-      end
+      raise ParseError.new("File ended without closing property drawer with :END:", lines.length) if inside_drawer
 
       new(keywords, nodes)
     end
@@ -231,9 +195,7 @@ module OrgEntry
       @parent = nil
     end
 
-    def find_child(title)
-      @children.find { |c| c.title == title }
-    end
+    def find_child(title) = @children.find { |c| c.title == title }
   end
 
   class ListItem
@@ -245,8 +207,6 @@ module OrgEntry
       @line_number = line_number
     end
 
-    def append_continuation(text)
-      @value = "#{@value} #{text}"
-    end
+    def append_continuation(text) = @value = "#{@value} #{text}"
   end
 end

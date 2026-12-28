@@ -1,14 +1,14 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-require 'json'
-require 'fileutils'
-require 'optparse'
-require_relative '../lib/org_entry'
+require "json"
+require "fileutils"
+require "optparse"
+require_relative "../lib/org_entry"
 
-REPO_ROOT = File.expand_path('..', __dir__)
-NOTES_DIR = File.join(REPO_ROOT, 'notes')
-LOG_PATH = File.join(NOTES_DIR, 'stripped-foreign-senses.json')
+REPO_ROOT = File.expand_path("..", __dir__)
+NOTES_DIR = File.join(REPO_ROOT, "notes")
+LOG_PATH = File.join(NOTES_DIR, "stripped-foreign-senses.json")
 
 options = {
   dry_run: false,
@@ -16,17 +16,17 @@ options = {
 }
 
 parser = OptionParser.new do |opts|
-  opts.banner = 'Usage: scripts/strip_foreign_senses.rb [options] [path ...]'
+  opts.banner = "Usage: scripts/strip_foreign_senses.rb [options] [path ...]"
 
-  opts.on('-d', '--dry-run', 'Perform dry-run without modifying files') do
+  opts.on("-d", "--dry-run", "Perform dry-run without modifying files") do
     options[:dry_run] = true
   end
 
-  opts.on('-l', '--log PATH', 'Path to output JSON audit log') do |p|
+  opts.on("-l", "--log PATH", "Path to output JSON audit log") do |p|
     options[:log_path] = p
   end
 
-  opts.on('-h', '--help', 'Show this help message') do
+  opts.on("-h", "--help", "Show this help message") do
     puts opts
     exit 0
   end
@@ -34,7 +34,7 @@ end
 
 parser.parse!(ARGV)
 
-paths = ARGV.empty? ? Dir[File.join(REPO_ROOT, 'entries', '*', '*.org')].sort : ARGV.map { |p| File.expand_path(p) }
+paths = ARGV.empty? ? Dir[File.join(REPO_ROOT, "entries", "*", "*.org")].sort : ARGV.map { |p| File.expand_path(p) }
 paths = paths.select { |p| File.exist?(p) }
 
 def parse_sections(content)
@@ -46,7 +46,7 @@ def parse_sections(content)
   lines.each do |line|
     if line =~ /^\*\s+(.*)$/
       sections << { title: current_header, lines: current_lines } if current_header || !current_lines.empty?
-      current_header = $1
+      current_header = Regexp.last_match(1)
       current_lines = [line]
     else
       current_lines << line
@@ -65,17 +65,15 @@ paths.each do |path|
   dropped_senses = []
 
   entry.senses.each do |sense|
-    has_eng = sense.english_glosses.any? { |eg| eg.lang == 'eng' }
+    has_eng = sense.english_glosses.any? { |eg| eg.lang == "eng" }
     has_uk = sense.ukrainian_glosses.any? { |ug| ug.text && !ug.text.strip.empty? }
 
-    if !has_eng && !has_uk
-      dropped_senses << sense
-    end
+    dropped_senses << sense if !has_eng && !has_uk
   end
 
   next if dropped_senses.empty?
 
-  rel_path = path.sub("#{REPO_ROOT}/", '')
+  rel_path = path.sub("#{REPO_ROOT}/", "")
   dropped_ids = dropped_senses.map(&:id)
 
   stripped_log << {
@@ -98,24 +96,24 @@ paths.each do |path|
   total_dropped_senses += dropped_senses.length
   modified_files_count += 1
 
-  unless options[:dry_run]
-    content = File.read(path, encoding: Encoding::UTF_8)
-    sections = parse_sections(content)
+  next if options[:dry_run]
 
-    new_sections = sections.reject do |sec|
-      sec[:title] =~ /^Sense\s+(s-\d+-\d+)/ && dropped_ids.include?($1)
-    end
+  content = File.read(path, encoding: Encoding::UTF_8)
+  sections = parse_sections(content)
 
-    new_content = new_sections.map { |s| s[:lines].join("\n") }.join("\n")
-    new_content = "#{new_content.strip}\n"
-
-    File.write(path, new_content, encoding: Encoding::UTF_8)
+  new_sections = sections.reject do |sec|
+    sec[:title] =~ /^Sense\s+(s-\d+-\d+)/ && dropped_ids.include?(Regexp.last_match(1))
   end
+
+  new_content = new_sections.map { |s| s[:lines].join("\n") }.join("\n")
+  new_content = "#{new_content.strip}\n"
+
+  File.write(path, new_content, encoding: Encoding::UTF_8)
 end
 
 FileUtils.mkdir_p(File.dirname(options[:log_path]))
 File.write(options[:log_path], JSON.pretty_generate(stripped_log), encoding: Encoding::UTF_8)
 
-mode_str = options[:dry_run] ? '[DRY RUN] ' : ''
+mode_str = options[:dry_run] ? "[DRY RUN] " : ""
 puts "#{mode_str}Stripped #{total_dropped_senses} foreign-only senses across #{modified_files_count} files."
 puts "Saved recovery log to #{options[:log_path]}"

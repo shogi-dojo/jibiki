@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-require 'spinoff'
-require 'json'
-require 'fileutils'
-require 'time'
-require_relative 'rich_schema'
-require_relative 'houhou_vocab_matcher'
+require "spinoff"
+require "json"
+require "fileutils"
+require "time"
+require_relative "rich_schema"
+require_relative "houhou_vocab_matcher"
 
 module Exporters
   class RichSqlite
@@ -36,11 +36,11 @@ module Exporters
 
       db = Spinoff.sqlite(building_path)
       begin
-        RichSchema.create_tables(db, search_index: search_index)
+        RichSchema.create_tables(db, search_index:)
 
         git_commit = get_git_commit
-        notice_path = File.expand_path('../../NOTICE', __dir__)
-        attribution = File.exist?(notice_path) ? File.read(notice_path, encoding: 'UTF-8') : ''
+        notice_path = File.expand_path("../../NOTICE", __dir__)
+        attribution = File.exist?(notice_path) ? File.read(notice_path, encoding: "UTF-8") : ""
 
         exported = 0
         db.transaction do
@@ -269,66 +269,64 @@ module Exporters
               )
             end
 
-            writings = entry.written_forms.map(&:text).join(' ')
-            readings = entry.readings.map(&:text).join(' ')
+            writings = entry.written_forms.map(&:text).join(" ")
+            readings = entry.readings.map(&:text).join(" ")
             romaji = entry.romaji
-            uk_glosses = entry.senses.flat_map { |s| s.ukrainian_glosses.map(&:text) }.join(' ')
-            en_glosses = entry.senses.flat_map { |s| s.english_glosses.map(&:text) }.join(' ')
+            uk_glosses = entry.senses.flat_map { |s| s.ukrainian_glosses.map(&:text) }.join(" ")
+            en_glosses = entry.senses.flat_map { |s| s.english_glosses.map(&:text) }.join(" ")
 
             search_index && db[:entry_search].insert(
               jmdict_id: entry.jmdict_id,
-              writings: writings,
-              readings: readings,
-              romaji: romaji,
-              uk_glosses: uk_glosses,
-              en_glosses: en_glosses
+              writings:,
+              readings:,
+              romaji:,
+              uk_glosses:,
+              en_glosses:
             )
 
             # Populate vocab_mapping when a base VocabSet DB is provided.
-            if matcher
-              rows = build_vocab_mapping_rows(entry)
-              matched_pairs = rows.flat_map do |writing, reading|
-                matcher.lookup(writing: writing, reading: reading).map { |m| [writing, reading, m] }
-              end
-              # Same fallbacks as the overlay exporter: kana-only base row,
-              # then unambiguous reading match.
-              if matched_pairs.empty?
-                matched_pairs = rows.flat_map do |_writing, reading|
-                  matches = matcher.lookup(writing: nil, reading: reading)
-                  matches = matcher.lookup_by_reading(reading) if matches.empty?
-                  matches.map { |m| [nil, reading, m] }
-                end
-              end
+            next unless matcher
 
-              matched_pairs.each do |writing, reading, m|
-                db[:vocab_mapping].insert(
-                  jmdict_id: entry.jmdict_id,
-                  vocab_id:  m[:vocab_id],
-                  writing:   writing,
-                  reading:   reading,
-                  is_main:   m[:is_main] ? 1 : 0
-                )
-              rescue Spinoff::UniqueConstraintViolation
-                # duplicate (jmdict_id, vocab_id) — skip
+            rows = build_vocab_mapping_rows(entry)
+            matched_pairs = rows.flat_map do |writing, reading|
+              matcher.lookup(writing:, reading:).map { |m| [writing, reading, m] }
+            end
+            # Same fallbacks as the overlay exporter: kana-only base row,
+            # then unambiguous reading match.
+            if matched_pairs.empty?
+              matched_pairs = rows.flat_map do |_writing, reading|
+                matches = matcher.lookup(writing: nil, reading:)
+                matches = matcher.lookup_by_reading(reading) if matches.empty?
+                matches.map { |m| [nil, reading, m] }
               end
+            end
+
+            matched_pairs.each do |writing, reading, m|
+              db[:vocab_mapping].insert(
+                jmdict_id: entry.jmdict_id,
+                vocab_id:  m[:vocab_id],
+                writing:,
+                reading:,
+                is_main:   m[:is_main] ? 1 : 0
+              )
+            rescue Spinoff::UniqueConstraintViolation
+              # duplicate (jmdict_id, vocab_id) — skip
             end
           end
 
-          db[:metadata].insert(key: 'SchemaVersion', value: '1')
-          db[:metadata].insert(key: 'GeneratorCommit', value: git_commit)
-          db[:metadata].insert(key: 'GeneratedAt', value: Time.now.utc.iso8601)
-          db[:metadata].insert(key: 'EntryCount', value: exported.to_s)
-          db[:metadata].insert(key: 'License', value: 'CC-BY-SA-4.0')
-          db[:metadata].insert(key: 'Attribution', value: attribution)
-          db[:metadata].insert(key: 'VocabMappingBase', value: vocab_mapping_base) if vocab_mapping_base
+          db[:metadata].insert(key: "SchemaVersion", value: "1")
+          db[:metadata].insert(key: "GeneratorCommit", value: git_commit)
+          db[:metadata].insert(key: "GeneratedAt", value: Time.now.utc.iso8601)
+          db[:metadata].insert(key: "EntryCount", value: exported.to_s)
+          db[:metadata].insert(key: "License", value: "CC-BY-SA-4.0")
+          db[:metadata].insert(key: "Attribution", value: attribution)
+          db[:metadata].insert(key: "VocabMappingBase", value: vocab_mapping_base) if vocab_mapping_base
         end
 
-        check = db.single_value('PRAGMA integrity_check', [])
-        unless check == 'ok'
-          raise "SQLite integrity check failed: #{check}"
-        end
+        check = db.single_value("PRAGMA integrity_check", [])
+        raise "SQLite integrity check failed: #{check}" unless check == "ok"
 
-        db.run 'VACUUM;'
+        db.run "VACUUM;"
         db.close
         db = nil
 
@@ -353,8 +351,9 @@ module Exporters
         writings.each do |writing|
           applicable = entry.readings.select do |rd|
             next false if rd.no_kanji
+
             applies = rd.applies_to_written_forms
-            applies.empty? || applies.include?('*') || applies.include?(writing)
+            applies.empty? || applies.include?("*") || applies.include?(writing)
           end
           applicable.each { |rd| pairs << [writing, rd.text] }
         end
@@ -368,8 +367,8 @@ module Exporters
 
     def self.get_git_commit
       `git rev-parse HEAD`.strip
-    rescue
-      ''
+    rescue StandardError
+      ""
     end
 
     private_class_method :build_vocab_mapping_rows, :get_git_commit

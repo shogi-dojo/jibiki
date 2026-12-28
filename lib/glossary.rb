@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'json'
+require "json"
 
 # A subject glossary: terms of one domain (shogi, go, mahjong) kept beside the entries
 # rather than as entries. Many terms have no JMdict entry, and many more are
@@ -9,21 +9,21 @@ require 'json'
 # senses, it belongs to when JMdict has them. See docs/glossaries.md.
 module Glossary
   CATEGORIES = {
-    'shogi' => %w[
+    "shogi" => %w[
       pieces rules moves openings castles tactics endgame problems judgement
       game world variants slang
     ],
-    'go' => %w[
+    "go" => %w[
       board rules moves shapes opening joseki tactics lifedeath endgame
       judgement game world slang
     ],
-    'mahjong' => %w[
+    "mahjong" => %w[
       tiles yaku scoring calls rules strategy table tournaments variants slang
     ]
   }.freeze
-  SHOGI_CATEGORIES = CATEGORIES.fetch('shogi')
+  SHOGI_CATEGORIES = CATEGORIES.fetch("shogi")
   # The JMdict field that marks a sense as the domain's.
-  FIELDS = { 'shogi' => 'shogi', 'go' => 'go', 'mahjong' => 'mahj' }.freeze
+  FIELDS = { "shogi" => "shogi", "go" => "go", "mahjong" => "mahj" }.freeze
 
   REQUIRED = %w[ja kana romaji category uk en].freeze
   OPTIONAL = %w[note jmdict_id senses].freeze
@@ -38,15 +38,13 @@ module Glossary
 
   module_function
 
-  def load(path)
-    JSON.parse(File.read(path, encoding: 'UTF-8'))
-  end
+  def load(path) = JSON.parse(File.read(path, encoding: "UTF-8"))
 
   # Writes the glossary in a fixed shape: one term per line, so a diff shows
   # exactly which terms changed.
   def dump(glossary)
-    head = glossary.except('terms')
-    lines = glossary.fetch('terms').map { |term| "    #{JSON.generate(term)}" }
+    head = glossary.except("terms")
+    lines = glossary.fetch("terms").map { |term| "    #{JSON.generate(term)}" }
     body = JSON.pretty_generate(head).delete_suffix("\n}")
     "#{body},\n  \"terms\": [\n#{lines.join(",\n")}\n  ]\n}\n"
   end
@@ -55,31 +53,31 @@ module Glossary
   # unique headwords, known categories, well-formed links.
   def structure_problems(glossary)
     problems = []
-    domain = glossary['domain']
+    domain = glossary["domain"]
     problems << "unknown domain #{domain.inspect}" unless CATEGORIES.key?(domain)
-    problems << 'license must be CC-BY-SA-4.0' unless glossary['license'] == 'CC-BY-SA-4.0'
-    terms = glossary['terms']
-    return problems << 'terms must be an array' unless terms.is_a?(Array)
+    problems << "license must be CC-BY-SA-4.0" unless glossary["license"] == "CC-BY-SA-4.0"
+    terms = glossary["terms"]
+    return problems << "terms must be an array" unless terms.is_a?(Array)
 
     seen = {}
     terms.each_with_index do |term, index|
-      label = "term #{index + 1} (#{term.is_a?(Hash) ? term['ja'] : '?'})"
+      label = "term #{index + 1} (#{term.is_a?(Hash) ? term["ja"] : "?"})"
       next problems << "#{label}: not an object" unless term.is_a?(Hash)
 
       problems.concat(term_problems(term, domain).map { |problem| "#{label}: #{problem}" })
-      ja = term['ja']
+      ja = term["ja"]
       problems << "#{label}: duplicate of term #{seen[ja] + 1}" if seen.key?(ja)
       seen[ja] ||= index
     end
     problems
   end
 
-  def term_problems(term, domain = 'shogi')
+  def term_problems(term, domain = "shogi")
     problems = []
     unknown = term.keys - REQUIRED - OPTIONAL
-    problems << "unknown fields #{unknown.join(', ')}" unless unknown.empty?
+    problems << "unknown fields #{unknown.join(", ")}" unless unknown.empty?
     (REQUIRED + %w[note]).each do |key|
-      next if key == 'note' && !term.key?(key)
+      next if key == "note" && !term.key?(key)
 
       value = term[key]
       next problems << "#{key} is missing" unless value.is_a?(String) && !value.empty?
@@ -87,19 +85,19 @@ module Glossary
       problems << "#{key} is not NFC" unless value.unicode_normalized?(:nfc)
       problems << "#{key} has surrounding whitespace" unless value == value.strip
     end
-    problems << 'kana is not kana' if term['kana'].is_a?(String) && !term['kana'].match?(KANA)
+    problems << "kana is not kana" if term["kana"].is_a?(String) && !term["kana"].match?(KANA)
     categories = CATEGORIES.fetch(domain, [])
-    problems << "unknown category #{term['category'].inspect}" unless categories.include?(term['category'])
+    problems << "unknown category #{term["category"].inspect}" unless categories.include?(term["category"])
     problems.concat(link_problems(term))
   end
 
   def link_problems(term)
-    id = term['jmdict_id']
-    senses = term['senses']
-    return senses.nil? ? [] : ['senses without jmdict_id'] if id.nil?
-    return ['jmdict_id must be a positive integer'] unless id.is_a?(Integer) && id.positive?
+    id = term["jmdict_id"]
+    senses = term["senses"]
+    return senses.nil? ? [] : ["senses without jmdict_id"] if id.nil?
+    return ["jmdict_id must be a positive integer"] unless id.is_a?(Integer) && id.positive?
     return [] if senses.nil?
-    return ['senses must be a non-empty array'] unless senses.is_a?(Array) && !senses.empty?
+    return ["senses must be a non-empty array"] unless senses.is_a?(Array) && !senses.empty?
 
     senses.filter_map do |sense|
       match = sense.to_s.match(SENSE_ID)
@@ -110,13 +108,13 @@ module Glossary
   # Ukrainian written against the house transliteration (Polivanov's
   # «сьогі», «джосекі»), from scanner.scan_text as Yanagi::Audit answers it.
   def spelling_problems(glossary, scanner)
-    glossary.fetch('terms').flat_map do |term|
+    glossary.fetch("terms").flat_map do |term|
       %w[uk note].flat_map do |key|
         scanner.scan_text(term[key].to_s, tier2: false).filter_map do |finding|
           next if NATIVE_UKRAINIAN.include?(finding.token.downcase)
 
-          fix = finding.canonical ? " (use '#{finding.canonical}')" : ''
-          "#{term['ja']}: #{key} has '#{finding.token}'#{fix}"
+          fix = finding.canonical ? " (use '#{finding.canonical}')" : ""
+          "#{term["ja"]}: #{key} has '#{finding.token}'#{fix}"
         end
       end
     end
@@ -127,20 +125,20 @@ module Glossary
   # entries: { ent_seq (String) => parsed JMdict entry } as
   # DictionarySources::Jmdict returns them.
   def link_problems_against(glossary, entries)
-    field = FIELDS.fetch(glossary.fetch('domain'))
-    glossary.fetch('terms').flat_map do |term|
-      id = term['jmdict_id']
+    field = FIELDS.fetch(glossary.fetch("domain"))
+    glossary.fetch("terms").flat_map do |term|
+      id = term["jmdict_id"]
       next [] unless id
 
       entry = entries[id.to_s]
-      next ["#{term['ja']}: JMdict has no entry #{id}"] unless entry
-      next ["#{term['ja']}: entry #{id} has no form #{term['ja']}【#{term['kana']}】"] unless matches?(entry, term)
+      next ["#{term["ja"]}: JMdict has no entry #{id}"] unless entry
+      next ["#{term["ja"]}: entry #{id} has no form #{term["ja"]}【#{term["kana"]}】"] unless matches?(entry, term)
 
-      wanted = Array(term['senses'])
+      wanted = Array(term["senses"])
       actual = domain_senses(entry, term, field)
       next [] if wanted.sort == actual.sort
 
-      ["#{term['ja']}: senses #{wanted.inspect} should be #{actual.inspect}"]
+      ["#{term["ja"]}: senses #{wanted.inspect} should be #{actual.inspect}"]
     end
   end
 
@@ -149,32 +147,30 @@ module Glossary
   # of several, the one with a sense in the domain (field: its JMdict field)
   # wins when it is the only one; else the term stays unlinked rather than
   # guessed.
-  def resolve(term, candidates, field = 'shogi')
-    term = term.except('jmdict_id', 'senses')
+  def resolve(term, candidates, field = "shogi")
+    term = term.except("jmdict_id", "senses")
     matching = candidates.select { |entry| matches?(entry, term) }
     matching = matching.select { |entry| domain_senses(entry, term, field).any? } if matching.length > 1
     return term unless matching.length == 1
 
     entry = matching.first
     senses = domain_senses(entry, term, field)
-    term['jmdict_id'] = entry[:ent_seq].to_i
-    term['senses'] = senses unless senses.empty?
+    term["jmdict_id"] = entry[:ent_seq].to_i
+    term["senses"] = senses unless senses.empty?
     term
   end
 
   # The spelling to look a term up by: kana-only words have no written form.
-  def lookup_query(term)
-    { written: kana_only?(term) ? nil : term['ja'], reading: term['kana'] }
-  end
+  def lookup_query(term) = { written: kana_only?(term) ? nil : term["ja"], reading: term["kana"] }
 
-  def kana_only?(term) = term['ja'] == term['kana']
+  def kana_only?(term) = term["ja"] == term["kana"]
 
   def matches?(entry, term)
     readings = entry[:readings].map { |reading| reading[:text] }
-    return false unless readings.include?(term['kana'])
+    return false unless readings.include?(term["kana"])
     return true if kana_only?(term)
 
-    entry[:written_forms].any? { |form| form[:text] == term['ja'] }
+    entry[:written_forms].any? { |form| form[:text] == term["ja"] }
   end
 
   # The entry's senses with the domain's field that apply to the term's
@@ -182,14 +178,14 @@ module Glossary
   def domain_senses(entry, term, field)
     entry[:senses].filter_map do |sense|
       next unless sense[:fields].include?(field)
-      next unless applies?(sense[:applies_to_readings], term['kana'])
-      next unless kana_only?(term) || applies?(sense[:applies_to_written_forms], term['ja'])
+      next unless applies?(sense[:applies_to_readings], term["kana"])
+      next unless kana_only?(term) || applies?(sense[:applies_to_written_forms], term["ja"])
 
-      format('s-%<id>d-%<index>03d', id: entry[:ent_seq].to_i, index: sense[:index])
+      format("s-%<id>d-%<index>03d", id: entry[:ent_seq].to_i, index: sense[:index])
     end
   end
 
-  def shogi_senses(entry, term) = domain_senses(entry, term, 'shogi')
+  def shogi_senses(entry, term) = domain_senses(entry, term, "shogi")
 
   def applies?(restrictions, text) = restrictions.empty? || restrictions.include?(text)
 end

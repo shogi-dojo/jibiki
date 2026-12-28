@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'digest'
+require "digest"
 
 module DictionarySources
   class Warodai
@@ -9,15 +9,13 @@ module DictionarySources
 
     attr_reader :root
 
-    def initialize(root)
-      @root = File.expand_path(root)
-    end
+    def initialize(root) = @root = File.expand_path(root)
 
     def lookup(written: nil, reading: nil, card_id: nil)
       written = normalize_query(written)
       reading = normalize_query(reading)
       card_id = card_id.to_s unless card_id.nil?
-      raise ArgumentError, 'provide written, reading, or card_id' if [written, reading, card_id].all?(&:nil?)
+      raise ArgumentError, "provide written, reading, or card_id" if [written, reading, card_id].all?(&:nil?)
 
       candidate_paths(card_id).filter_map do |path|
         entry = parse_file(path)
@@ -39,7 +37,7 @@ module DictionarySources
         }
       end
       queries.each do |query|
-        raise ArgumentError, 'provide written, reading, or card_id' if query.values.all?(&:nil?)
+        raise ArgumentError, "provide written, reading, or card_id" if query.values.all?(&:nil?)
       end
 
       by_card_id = Hash.new { |hash, key| hash[key] = [] }
@@ -90,7 +88,7 @@ module DictionarySources
     end
 
     # A form as it is looked up: ミルII is searched as ミル.
-    def self.searchable_form(value) = value.sub(/[IV]+\z/, '')
+    def self.searchable_form(value) = value.sub(/[IV]+\z/, "")
 
     def parse_file(path)
       content = File.binread(path).force_encoding(Encoding::UTF_8)
@@ -107,15 +105,15 @@ module DictionarySources
       )
     end
 
-    def parse_header(line, path = '(header)')
+    def parse_header(line, path = "(header)")
       id_match = line.match(CARD_ID_PATTERN)
       raise ArgumentError, "missing Warodai card ID in #{path}" unless id_match
 
-      before_id = line.sub(CARD_ID_PATTERN, '').rstrip
+      before_id = line.sub(CARD_ID_PATTERN, "").rstrip
       transcription_match = before_id.match(TRANSCRIPTION_PATTERN)
       raise ArgumentError, "unrecognized Warodai header in #{path}" unless transcription_match
 
-      headword = before_id.sub(TRANSCRIPTION_PATTERN, '').rstrip
+      headword = before_id.sub(TRANSCRIPTION_PATTERN, "").rstrip
       kana_raw, written_raw = split_headword(headword)
 
       {
@@ -140,10 +138,10 @@ module DictionarySources
 
     def candidate_paths(card_id)
       if card_id&.match?(/\A\d{3}-\d{2}-\d{2}\z/)
-        group, subgroup, = card_id.split('-')
+        group, subgroup, = card_id.split("-")
         [File.join(root, group, subgroup, "#{card_id}.txt")].select { |path| File.file?(path) }
       else
-        Dir.glob(File.join(root, '[0-9][0-9][0-9]', '[0-9][0-9]', '*.txt')).sort
+        Dir.glob(File.join(root, "[0-9][0-9][0-9]", "[0-9][0-9]", "*.txt")).sort
       end
     end
 
@@ -162,9 +160,7 @@ module DictionarySources
       [match[:kana], match[:written]]
     end
 
-    def split_forms(value, separator = /,/)
-      value.split(separator).map(&:strip).reject(&:empty?)
-    end
+    def split_forms(value, separator = /,/) = value.split(separator).map(&:strip).reject(&:empty?)
 
     def searchable_form(value) = self.class.searchable_form(value)
   end

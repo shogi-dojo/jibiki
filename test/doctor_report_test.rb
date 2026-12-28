@@ -1,9 +1,9 @@
 # frozen_string_literal: true
 
-require 'minitest/autorun'
-require 'tmpdir'
-require_relative '../lib/entry_doctor'
-require_relative '../scripts/doctor_report'
+require "minitest/autorun"
+require "tmpdir"
+require_relative "../lib/entry_doctor"
+require_relative "../scripts/doctor_report"
 
 class DoctorReportTest < Minitest::Test
   def sample_org
@@ -78,16 +78,16 @@ class DoctorReportTest < Minitest::Test
     Dir.mktmpdir do |dir|
       entry = OrgEntry.parse(sample_org)
       report = EntryDoctor.analyze(entry)
-      out_path = File.join(dir, 'report.html')
+      out_path = File.join(dir, "report.html")
 
       DoctorReport.generate([report], out_path)
 
       assert File.exist?(out_path)
       content = File.read(out_path)
-      assert_includes content, 'Jibiki Corpus Health & Quality Report'
-      assert_includes content, '9999990'
-      assert_includes content, 'テスト'
-      assert_includes content, 'Average Health Score'
+      assert_includes content, "Jibiki Corpus Health & Quality Report"
+      assert_includes content, "9999990"
+      assert_includes content, "テスト"
+      assert_includes content, "Average Health Score"
     end
   end
 end

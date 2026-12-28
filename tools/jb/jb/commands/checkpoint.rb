@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require 'json'
+require "json"
 
 module JB
   module Commands
@@ -24,7 +24,7 @@ module JB
     module Checkpoint
       module_function
 
-      USAGE = 'jb checkpoint --sources FILE --baseline SHA|FILE --ledger PATH... [options]'
+      USAGE = "jb checkpoint --sources FILE --baseline SHA|FILE --ledger PATH... [options]"
 
       COLUMNS = %w[batch source source_order written reading jmdict_id entry_path add_commit source_url
                    source_page_sha256 source_guid source_tags].freeze
@@ -64,13 +64,11 @@ module JB
 
       def run(args, out)
         opts = parse(args)
-        rows = JSON.parse(File.read(opts[:sources], encoding: 'UTF-8'))
+        rows = JSON.parse(File.read(opts[:sources], encoding: "UTF-8"))
         commits = added_entries(opts[:baseline])
         done = commits.length
-        expected = rows.first(done).map { |row| row['path'] }
-        unless commits.keys.sort == expected.sort
-          raise Failed, "commits since the baseline do not add the first #{done} selected entries in order"
-        end
+        expected = rows.first(done).map { |row| row["path"] }
+        raise Failed, "commits since the baseline do not add the first #{done} selected entries in order" unless commits.keys.sort == expected.sort
 
         set_count = [1, (done + opts[:set_size] - 1) / opts[:set_size]].max
         if opts[:ledgers].length < set_count
@@ -78,7 +76,7 @@ module JB
         end
 
         unless opts[:dry_run]
-          progress = File.exist?(opts[:progress]) ? File.read(opts[:progress], encoding: 'UTF-8') : ''
+          progress = File.exist?(opts[:progress]) ? File.read(opts[:progress], encoding: "UTF-8") : ""
           set_count.times do |set|
             set_rows = rows[set * opts[:set_size], opts[:set_size]] || []
             File.write(opts[:ledgers][set], ledger(set_rows, commits, opts[:batch_size]))
@@ -94,11 +92,11 @@ module JB
       end
 
       def parse(args)
-        opts = { ledgers: [], set_size: 100, batch_size: 10, examples: [3], progress: 'PROGRESS.md',
-                 date: Time.now.strftime('%Y-%m-%d'), dry_run: false, set_names: nil, template: TEMPLATE }
+        opts = { ledgers: [], set_size: 100, batch_size: 10, examples: [3], progress: "PROGRESS.md",
+                 date: Time.now.strftime("%Y-%m-%d"), dry_run: false, set_names: nil, template: TEMPLATE }
         until args.empty?
           flag = args.shift
-          if flag == '--dry-run'
+          if flag == "--dry-run"
             opts[:dry_run] = true
             next
           end
@@ -106,25 +104,25 @@ module JB
           raise UsageError, "#{flag} needs a value (usage: #{USAGE})" if value.nil?
 
           case flag
-          when '--sources' then opts[:sources] = value
-          when '--baseline' then opts[:baseline] = File.exist?(value) ? File.read(value).strip : value
-          when '--ledger' then opts[:ledgers] << value
-          when '--set-names' then opts[:set_names] = value.split(',')
-          when '--date' then opts[:date] = value
-          when '--set-size' then opts[:set_size] = positive(flag, value)
-          when '--batch-size' then opts[:batch_size] = positive(flag, value)
-          when '--examples-per-word' then opts[:examples] = value.split(',').map { |n| n == '0' ? 0 : positive(flag, n) }
-          when '--progress' then opts[:progress] = value
-          when '--progress-template' then opts[:template] = File.read(value, encoding: 'UTF-8')
-          when '--state' then opts[:state] = value
+          when "--sources" then opts[:sources] = value
+          when "--baseline" then opts[:baseline] = File.exist?(value) ? File.read(value).strip : value
+          when "--ledger" then opts[:ledgers] << value
+          when "--set-names" then opts[:set_names] = value.split(",")
+          when "--date" then opts[:date] = value
+          when "--set-size" then opts[:set_size] = positive(flag, value)
+          when "--batch-size" then opts[:batch_size] = positive(flag, value)
+          when "--examples-per-word" then opts[:examples] = value.split(",").map { |n| n == "0" ? 0 : positive(flag, n) }
+          when "--progress" then opts[:progress] = value
+          when "--progress-template" then opts[:template] = File.read(value, encoding: "UTF-8")
+          when "--state" then opts[:state] = value
           else raise UsageError, "unknown option #{flag} (usage: #{USAGE})"
           end
         end
         raise UsageError, "usage: #{USAGE}" if opts[:sources].nil? || opts[:baseline].nil? || opts[:ledgers].empty?
 
         # Never the sources file itself, whatever it is called.
-        opts[:state] ||= "#{opts[:sources].sub(/(-sources)?(\.json)?\z/, '')}-state.json"
-        opts[:helpers] = opts[:sources].sub(/-sources\.json\z/, '-*')
+        opts[:state] ||= "#{opts[:sources].sub(/(-sources)?(\.json)?\z/, "")}-state.json"
+        opts[:helpers] = opts[:sources].sub(/-sources\.json\z/, "-*")
         opts
       end
 
@@ -138,8 +136,8 @@ module JB
       # entry path => the commit that added it, from one git log.
       def added_entries(baseline)
         commits = {}
-        log = Git.run('log', '--reverse', '--no-merges', '--diff-filter=A', '--name-only', '--format=%x01%H',
-                      "#{baseline}..HEAD", '--', 'entries')
+        log = Git.run("log", "--reverse", "--no-merges", "--diff-filter=A", "--name-only", "--format=%x01%H",
+          "#{baseline}..HEAD", "--", "entries")
         log.split("\x01").each do |chunk|
           sha, *paths = chunk.split("\n").reject(&:empty?)
           next if sha.nil? || paths.empty?
@@ -153,24 +151,24 @@ module JB
       def ledger(rows, commits, batch_size)
         lines = [COLUMNS.join("\t")]
         rows.each_with_index do |row, index|
-          lines << [(index / batch_size) + 1, row['source_name'], row['source_order'], row['written'], row['reading'],
-                    row['jmdict_id'], row['path'], commits.fetch(row['path'], ''), row['source_url'],
-                    row['source_page_sha256'], row['source_guid'], row['source_tags']].map { |v| tsv_field(v) }
-                                                                                      .join("\t")
+          lines << [(index / batch_size) + 1, row["source_name"], row["source_order"], row["written"], row["reading"],
+                    row["jmdict_id"], row["path"], commits.fetch(row["path"], ""), row["source_url"],
+                    row["source_page_sha256"], row["source_guid"], row["source_tags"]].map { |v| tsv_field(v) }
+            .join("\t")
         end
         "#{lines.join("\n")}\n"
       end
 
       # Python's csv module, excel-tab dialect: quote only when needed.
       def tsv_field(value)
-        text = value.nil? ? '' : value.to_s
+        text = value.nil? ? "" : value.to_s
         return text unless text.include?("\t") || text.include?('"') || text.include?("\n") || text.include?("\r")
 
         "\"#{text.gsub('"', '""')}\""
       end
 
       def selection(rows)
-        jmdict = rows.any? { |row| row['source_name'].to_s.include?('JMdict') }
+        jmdict = rows.any? { |row| row["source_name"].to_s.include?("JMdict") }
         jmdict ? SELECTION_JMDICT : SELECTION_BCCWJ
       end
 
@@ -185,12 +183,12 @@ module JB
                  end
         counts = examples_per_word(opts, set * size, set_done)
         values = {
-          'name' => (opts[:set_names] || [])[set] || "Set #{set + 1}", 'date' => opts[:date],
-          'set_size' => size.to_s, 'batch_size' => opts[:batch_size].to_s, 'batches' => batches.to_s,
-          'baseline' => opts[:baseline], 'done' => set_done.to_s, 'remaining' => (size - set_done).to_s,
-          'ledger' => opts[:ledgers][set], 'batches_done' => (set_done / opts[:batch_size]).to_s,
-          'examples' => counts.sum.to_s, 'profiles' => profiles(counts), 'status' => status, 'helpers' => opts[:helpers],
-          'selection' => selection(rows)
+          "name" => (opts[:set_names] || [])[set] || "Set #{set + 1}", "date" => opts[:date],
+          "set_size" => size.to_s, "batch_size" => opts[:batch_size].to_s, "batches" => batches.to_s,
+          "baseline" => opts[:baseline], "done" => set_done.to_s, "remaining" => (size - set_done).to_s,
+          "ledger" => opts[:ledgers][set], "batches_done" => (set_done / opts[:batch_size]).to_s,
+          "examples" => counts.sum.to_s, "profiles" => profiles(counts), "status" => status, "helpers" => opts[:helpers],
+          "selection" => selection(rows)
         }
         opts[:template].gsub(/\{([a-z_]+)\}/) { values.fetch(Regexp.last_match(1), Regexp.last_match(0)) }
       end
@@ -202,9 +200,9 @@ module JB
 
       # One example makes a core entry, three a learner entry.
       def profiles(counts)
-        return 'learner-profile' if counts.all?(3)
+        return "learner-profile" if counts.all?(3)
 
-        counts.none?(3) ? 'core-profile' : 'learner- and core-profile'
+        counts.none?(3) ? "core-profile" : "learner- and core-profile"
       end
 
       # Replaces the section with this heading (and everything after it, since
@@ -217,8 +215,8 @@ module JB
       end
 
       def state(total, done, batch_size)
-        { 'total_target' => total, 'total_completed' => done, 'total_remaining' => total - done,
-          'current_batch' => (done / batch_size) + 1 }
+        { "total_target" => total, "total_completed" => done, "total_remaining" => total - done,
+          "current_batch" => (done / batch_size) + 1 }
       end
     end
   end
