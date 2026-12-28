@@ -1,0 +1,122 @@
+#+TITLE: アミルアルコール
+#+JMDICT_ID: 2461400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アミルアルコール
+#+ROMAJI: amiruarukooru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2461400-001
+:PROPERTIES:
+:TEXT: アミルアルコール
+:NO_KANJI: false
+:END:
+** Reading rd-2461400-002
+:PROPERTIES:
+:TEXT: アミル・アルコール
+:NO_KANJI: false
+:END:
+
+* Sense s-2461400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eaac6345caa588be730d67b64aa41bc5a986376ad6f5c7521da279760da4116b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- amyl alcohol
+** Ukrainian glosses
+*** uk-s-2461400-001-001
+:PROPERTIES:
+:END:
+- text :: аміловий спирт; пентанол
+** Learner notes
+*** note-s-2461400-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідина з різким запахом, складник сивушних олив; використовують як розчинник.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2461400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アミルアルコールは独特のにおいがある溶剤だ。
+- READING :: あみるあるこーるはどくとくのにおいがあるようざいだ。
+- UK :: Аміловий спирт — це розчинник зі своєрідним запахом.
+- FOCUS :: アミルアルコール
+
+* Sense s-2461400-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 95288306e5ecfcf3c633ed1b4137152e8e9fbb72d96cddd77f203872bd6e16af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2461400-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amylalkohol
+*** en-s-2461400-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pentanol (alophatischer Alkohol)
+** Ukrainian glosses
+
+* Sense s-2461400-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3a945a07b57003015dddda08cef2f2b1c35c59df95f6699ab5f3e8d7d6baf211
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2461400-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alcohol amílico
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2461400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2461400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アミルアルコール

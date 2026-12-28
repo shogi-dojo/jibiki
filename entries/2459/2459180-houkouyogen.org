@@ -1,0 +1,97 @@
+#+TITLE: 方向余弦
+#+JMDICT_ID: 2459180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうこうよげん
+#+ROMAJI: houkouyogen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2459180-001
+:PROPERTIES:
+:TEXT: 方向余弦
+:END:
+** Reading rd-2459180-001
+:PROPERTIES:
+:TEXT: ほうこうよげん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2459180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4ca953a90dad27255151ecb09daadcaf3a7c7222aaf3a0745095f5e7f9bf216a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- direction cosine
+** Ukrainian glosses
+*** uk-s-2459180-001-001
+:PROPERTIES:
+:END:
+- text :: напрямний косинус
+** Learner notes
+*** note-s-2459180-001-001
+:PROPERTIES:
+:END:
+- UK :: Косинус напрямного кута 方向角; три напрямні косинуси задають напрям вектора в просторі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2459180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 方向余弦の二乗の和は一になる。
+- READING :: ほうこうよげんのにじょうのわはいちになる。
+- UK :: Сума квадратів напрямних косинусів дорівнює одиниці.
+- FOCUS :: 方向余弦
+
+* Sense s-2459180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 54df80126d75c97d36368f96ab10149dcee968d66b37985d2e9b8dac03e94e6f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2459180-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Richtungskosinus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2459180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2459180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほうこうよげん

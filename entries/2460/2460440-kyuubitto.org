@@ -1,0 +1,102 @@
+#+TITLE: キュービット
+#+JMDICT_ID: 2460440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キュービット
+#+ROMAJI: kyuubitto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2460440-001
+:PROPERTIES:
+:TEXT: キュービット
+:NO_KANJI: false
+:END:
+** Reading rd-2460440-002
+:PROPERTIES:
+:TEXT: キュビット
+:NO_KANJI: false
+:END:
+** Reading rd-2460440-003
+:PROPERTIES:
+:TEXT: キュビト
+:NO_KANJI: false
+:END:
+
+* Sense s-2460440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9eec4247089633d2da51c4d0dd0899db1f4e2b19653723a9b2dd43ac06417520
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- cubit (ancient unit of length)
+** Ukrainian glosses
+*** uk-s-2460440-001-001
+:PROPERTIES:
+:END:
+- text :: лікоть (давня міра довжини)
+** Learner notes
+*** note-s-2460440-001-001
+:PROPERTIES:
+:END:
+- UK :: Близько 45–52 см; трапляється в перекладах Біблії та в історії стародавнього Близького Сходу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2460440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 聖書には箱舟の長さが三百キュービットと書かれている。
+- READING :: せいしょにははこぶねのながさがさんびゃくきゅーびっととかかれている。
+- UK :: У Біблії сказано, що ковчег мав триста ліктів завдовжки.
+- FOCUS :: キュービット
+
+* Pronunciation
+** Accent accent-rd-2460440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2460440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キュービット
+** Accent accent-rd-2460440-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2460440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キュービット

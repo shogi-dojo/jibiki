@@ -1,0 +1,96 @@
+#+TITLE: イオンポンプ
+#+JMDICT_ID: 2457060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イオンポンプ
+#+ROMAJI: ionponpu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2457060-001
+:PROPERTIES:
+:TEXT: イオンポンプ
+:NO_KANJI: false
+:END:
+** Reading rd-2457060-002
+:PROPERTIES:
+:TEXT: イオン・ポンプ
+:NO_KANJI: false
+:END:
+
+* Sense s-2457060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fca3cfb335210d055076b15eced4111637dbf76840778f45c2bacca4bbfef8e8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ion pump
+** Ukrainian glosses
+*** uk-s-2457060-001-001
+:PROPERTIES:
+:END:
+- text :: іонний насос
+** Learner notes
+*** note-s-2457060-001-001
+:PROPERTIES:
+:END:
+- UK :: У фізиці — вакуумний насос, у біології — мембранний білок, що переносить іони (напр., натрій-калієвий насос).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2457060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 細胞膜のイオンポンプはエネルギーを使ってイオンを運ぶ。
+- READING :: さいぼうまくのいおんぽんぷはえねるぎーをつかっていおんをはこぶ。
+- UK :: Іонні насоси клітинної мембрани переносять іони, витрачаючи енергію.
+- FOCUS :: イオンポンプ
+
+* Sense s-2457060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2a7ab56eefe5ac7757deca92f8683a9871949544f50bb473f39cbeceae12510b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2457060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ionenpumpe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2457060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2457060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イオンポンプ

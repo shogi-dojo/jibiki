@@ -1,0 +1,113 @@
+#+TITLE: ハルシャ菊
+#+JMDICT_ID: 2460620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハルシャぎく
+#+ROMAJI: harushagiku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2460620-001
+:PROPERTIES:
+:TEXT: ハルシャ菊
+:END:
+** Written form wf-2460620-002
+:PROPERTIES:
+:TEXT: 波斯菊
+:END:
+** Written form wf-2460620-003
+:PROPERTIES:
+:TEXT: 春車菊
+:END:
+** Reading rd-2460620-001
+:PROPERTIES:
+:TEXT: ハルシャぎく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2460620-002
+:PROPERTIES:
+:TEXT: ハルシャギク
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2460620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 65725ea4d2e1d397c7d23edff4906ae48675c2aed85f98091992876debb664cd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- plains coreopsis (Coreopsis tinctoria)
+** Ukrainian glosses
+*** uk-s-2460620-001-001
+:PROPERTIES:
+:END:
+- text :: кореопсис фарбувальний (Coreopsis tinctoria)
+** Learner notes
+*** note-s-2460620-001-001
+:PROPERTIES:
+:END:
+- UK :: ハルシャ — давня назва Персії, хоча квітка родом з Північної Америки; в Японії здичавіла. Пишеться катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2460620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏になると川沿いにハルシャギクが咲き乱れる。
+- READING :: なつになるとかわぞいにはるしゃぎくがさきみだれる。
+- UK :: Улітку вздовж річки буйно цвіте кореопсис.
+- FOCUS :: ハルシャギク
+
+* Pronunciation
+** Accent accent-rd-2460620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2460620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハルシャぎく
+** Accent accent-rd-2460620-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2460620-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハルシャギク

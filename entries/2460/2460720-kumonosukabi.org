@@ -1,0 +1,105 @@
+#+TITLE: 蜘蛛の巣黴
+#+JMDICT_ID: 2460720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クモノスカビ
+#+ROMAJI: kumonosukabi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2460720-001
+:PROPERTIES:
+:TEXT: 蜘蛛の巣黴
+:END:
+** Reading rd-2460720-001
+:PROPERTIES:
+:TEXT: クモノスカビ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2460720-002
+:PROPERTIES:
+:TEXT: くものすかび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2460720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8283d98c4f3a8f97a7d3b9db59dc69ff0070919136a1a46e0b70eeec77eaaa2d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Rhizopus (saprobic fungus)
+** Ukrainian glosses
+*** uk-s-2460720-001-001
+:PROPERTIES:
+:END:
+- text :: ризопус; хлібна пліснява
+** Learner notes
+*** note-s-2460720-001-001
+:PROPERTIES:
+:END:
+- UK :: Сіра пухнаста пліснява на хлібі й фруктах; деякі види використовують для бродіння. Пишеться катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2460720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古くなったパンにクモノスカビが生えていた。
+- READING :: ふるくなったぱんにくものすかびがはえていた。
+- UK :: На черствому хлібі завелася пліснява-ризопус.
+- FOCUS :: クモノスカビ
+
+* Pronunciation
+** Accent accent-rd-2460720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2460720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: クモノスカビ
+** Accent accent-rd-2460720-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2460720-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くものすかび

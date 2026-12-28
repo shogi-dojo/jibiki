@@ -1,0 +1,140 @@
+#+TITLE: 海鰓
+#+JMDICT_ID: 2457590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うみえら
+#+ROMAJI: umiera
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2457590-001
+:PROPERTIES:
+:TEXT: 海鰓
+:END:
+** Reading rd-2457590-001
+:PROPERTIES:
+:TEXT: うみえら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2457590-002
+:PROPERTIES:
+:TEXT: ウミエラ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2457590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7b783d4015c2a3d7fcb9c6b14ea79ccc81af83b765c73c90326da16cd4208450
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- sea pen (any coelenterate of the family Pennatulidae or related families)
+- sea feather
+** Ukrainian glosses
+*** uk-s-2457590-001-001
+:PROPERTIES:
+:END:
+- text :: морське перо
+** Learner notes
+*** note-s-2457590-001-001
+:PROPERTIES:
+:END:
+- UK :: Колоніальний корал, схожий на пташине перо; живе на м'якому дні й може світитися. Зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2457590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ダイビング中にウミエラを見つけた。
+- READING :: だいびんぐちゅうにうみえらをみつけた。
+- UK :: Під час дайвінгу ми натрапили на морське перо.
+- FOCUS :: ウミエラ
+
+* Sense s-2457590-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8b76808d6064ae8c92f5f71290ca87b1beca1da15609a973577aa678468c9c24
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2457590-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seefeder
+*** en-s-2457590-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Federkoralle
+*** en-s-2457590-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pennatula
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2457590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2457590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: うみえら
+** Accent accent-rd-2457590-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2457590-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ウミエラ

@@ -1,0 +1,138 @@
+#+TITLE: 方向係数
+#+JMDICT_ID: 2459210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうこうけいすう
+#+ROMAJI: houkoukeisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2459210-001
+:PROPERTIES:
+:TEXT: 方向係数
+:END:
+** Reading rd-2459210-001
+:PROPERTIES:
+:TEXT: ほうこうけいすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2459210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b6df625fb0ea517ff725fb8629b2ca5c23b98379bb992062812fb549f5dfea4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- direction coefficient
+** Ukrainian glosses
+*** uk-s-2459210-001-001
+:PROPERTIES:
+:END:
+- text :: кутовий коефіцієнт; коефіцієнт напряму
+** Learner notes
+*** note-s-2459210-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісний термін аналітичної геометрії; у шкільних підручниках про нахил прямої зазвичай кажуть 傾き.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2459210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この直線の方向係数は二である。
+- READING :: このちょくせんのほうこうけいすうはにである。
+- UK :: Кутовий коефіцієнт цієї прямої дорівнює двом.
+- FOCUS :: 方向係数
+
+* Sense s-2459210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d4489fb8f6c5440528906ddc066da2536a0e3dc69e6184c9dbbad875a11e1bc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2459210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steigung
+*** en-s-2459210-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Neigung
+*** en-s-2459210-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anstieg
+*** en-s-2459210-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Neigungskoeffizient (z. B. einer Geraden)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2459210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2459210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほうこうけいすう
+** Accent accent-rd-2459210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2459210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ほうこうけいすう

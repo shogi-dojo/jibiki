@@ -1,0 +1,115 @@
+#+TITLE: 空気ハンマー
+#+JMDICT_ID: 2458340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くうきハンマー
+#+ROMAJI: kuukihanmaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2458340-001
+:PROPERTIES:
+:TEXT: 空気ハンマー
+:END:
+** Reading rd-2458340-001
+:PROPERTIES:
+:TEXT: くうきハンマー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2458340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b4838957ee77061f8d16259b6590091c6da30472fb8602ac4baf9fda6f3ab068
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- pneumatic hammer
+** Ukrainian glosses
+*** uk-s-2458340-001-001
+:PROPERTIES:
+:END:
+- text :: пневматичний молот
+** Learner notes
+*** note-s-2458340-001-001
+:PROPERTIES:
+:END:
+- UK :: Напівяпонський відповідник エアハンマー; переважно про ковальський молот із власним компресором.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2458340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 工場には大きな空気ハンマーがある。
+- READING :: こうじょうにはおおきなくうきはんまーがある。
+- UK :: На заводі є великий пневматичний молот.
+- FOCUS :: 空気ハンマー
+
+* Sense s-2458340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b1e3daf1b49258331fce29a7be39509ab149dad3ff7f2188d99b172e317ab66
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2458340-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Presslufthammer
+** Ukrainian glosses
+
+* Sense s-2458340-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 76edc749428a96628e717a7c259a4f4a748c9fc924d178494fcac6d578d78932
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2458340-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: martillo neumático
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2458340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2458340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: くうきハンマー

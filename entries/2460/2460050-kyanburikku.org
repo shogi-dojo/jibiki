@@ -1,0 +1,121 @@
+#+TITLE: キャンブリック
+#+JMDICT_ID: 2460050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: キャンブリック
+#+ROMAJI: kyanburikku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2460050-001
+:PROPERTIES:
+:TEXT: キャンブリック
+:NO_KANJI: false
+:END:
+** Reading rd-2460050-002
+:PROPERTIES:
+:TEXT: カンブリック
+:NO_KANJI: false
+:END:
+
+* Sense s-2460050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 479cfef49fcff521fe32a3a2965a89b0e0d28f906a1f5680993b1ecdcbd140fb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cambric
+** Ukrainian glosses
+*** uk-s-2460050-001-001
+:PROPERTIES:
+:END:
+- text :: батист; камбрик
+** Learner notes
+*** note-s-2460050-001-001
+:PROPERTIES:
+:END:
+- UK :: Тонка щільна бавовняна чи лляна тканина; з неї шиють хусточки, сорочки, білизну.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2460050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キャンブリックのハンカチは肌触りがいい。
+- READING :: きゃんぶりっくのはんかちははだざわりがいい。
+- UK :: Батистова хусточка приємна на дотик.
+- FOCUS :: キャンブリック
+
+* Sense s-2460050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5f4f12ca8786034dfb15f978f5d8df7723a1ede8d95527908caa1f90c3bb9bc1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2460050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kambrik
+*** en-s-2460050-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kambrikbatist (ein Gewebe)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2460050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2460050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: キャンブリック
+** Accent accent-rd-2460050-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2460050-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カンブリック

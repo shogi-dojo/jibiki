@@ -1,0 +1,105 @@
+#+TITLE: カルノーサイクル
+#+JMDICT_ID: 2459970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カルノーサイクル
+#+ROMAJI: karunoosaikuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2459970-001
+:PROPERTIES:
+:TEXT: カルノーサイクル
+:NO_KANJI: false
+:END:
+** Reading rd-2459970-002
+:PROPERTIES:
+:TEXT: カルノー・サイクル
+:NO_KANJI: false
+:END:
+
+* Sense s-2459970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a225ce700207727a0a5a75c4f2aff875952d9183821528b2f6ff3d1be9aff955
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Carnot cycle
+- Carnot's cycle
+** Ukrainian glosses
+*** uk-s-2459970-001-001
+:PROPERTIES:
+:END:
+- text :: цикл Карно
+** Learner notes
+*** note-s-2459970-001-001
+:PROPERTIES:
+:END:
+- UK :: Ідеальний оборотний термодинамічний цикл з двох ізотерм і двох адіабат; визначає граничний ККД теплової машини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2459970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カルノーサイクルは理想的な熱機関のモデルだ。
+- READING :: かるのーさいくるはりそうてきなねつきかんのもでるだ。
+- UK :: Цикл Карно — модель ідеальної теплової машини.
+- FOCUS :: カルノーサイクル
+
+* Sense s-2459970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1c6576e808607562003ee0ab8d5a8452c7c3f6b1d4b4af333be7d99e40e9365d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2459970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: carnotscher Kreisprozess
+*** en-s-2459970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Carnot-Prozess (Umwandlung von Wärmeenergie in mechanische Arbeits und zurück)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2459970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2459970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カルノーサイクル

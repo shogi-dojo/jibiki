@@ -1,0 +1,139 @@
+#+TITLE: 秋唐松
+#+JMDICT_ID: 2455640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あきからまつ
+#+ROMAJI: akikaramatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2455640-001
+:PROPERTIES:
+:TEXT: 秋唐松
+:END:
+** Reading rd-2455640-001
+:PROPERTIES:
+:TEXT: あきからまつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2455640-002
+:PROPERTIES:
+:TEXT: アキカラマツ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2455640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1ea28801821e3cd7e87c04acd0f9cd266076c5bdc142962a6f4f8286e230cddd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Thalictrum minus var. hypoleucum (variety of lesser meadow rue)
+** Ukrainian glosses
+*** uk-s-2455640-001-001
+:PROPERTIES:
+:END:
+- text :: рутвиця мала (різновид hypoleucum)
+** Learner notes
+*** note-s-2455640-001-001
+:PROPERTIES:
+:END:
+- UK :: Багаторічна трава з дрібними жовтувато-білими квітками; назва означає «осіння модрина»: цвіте наприкінці літа й восени.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2455640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 山道の脇にアキカラマツが小さな花をつけていた。
+- READING :: やまみちのわきにあきからまつがちいさなはなをつけていた。
+- UK :: Обабіч гірської стежки рутвиця вкрилася дрібними квітками.
+- FOCUS :: アキカラマツ
+
+* Sense s-2455640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b56fda9937f789ffa07e794d1f1cab945123179f5d2523ec54fc8d1fa89a2f55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2455640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aki・karamatsu
+*** en-s-2455640-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kleine Wiesenraute (ein Hahnenfußgewächs)
+*** en-s-2455640-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Thalictrum minus var. hypoluecum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2455640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2455640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あきからまつ
+** Accent accent-rd-2455640-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2455640-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アキカラマツ

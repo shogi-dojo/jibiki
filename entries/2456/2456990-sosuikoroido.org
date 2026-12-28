@@ -1,0 +1,97 @@
+#+TITLE: 疎水コロイド
+#+JMDICT_ID: 2456990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そすいコロイド
+#+ROMAJI: sosuikoroido
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2456990-001
+:PROPERTIES:
+:TEXT: 疎水コロイド
+:END:
+** Reading rd-2456990-001
+:PROPERTIES:
+:TEXT: そすいコロイド
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2456990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f85abfe262ab4e3659430ba7c9fdf66c936add4e0dbe264dd9faba3266fa16e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hydrophobic colloid
+** Ukrainian glosses
+*** uk-s-2456990-001-001
+:PROPERTIES:
+:END:
+- text :: гідрофобний колоїд; ліофобний колоїд
+** Learner notes
+*** note-s-2456990-001-001
+:PROPERTIES:
+:END:
+- UK :: Колоїд, частинки якого слабко взаємодіють з водою; легко коагулює від невеликої кількості солі, як-от золі металів чи глини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2456990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 疎水コロイドは少量の電解質で凝析する。
+- READING :: そすいころいどはしょうりょうのでんかいしつでぎょうせきする。
+- UK :: Гідрофобний колоїд коагулює від невеликої кількості електроліту.
+- FOCUS :: 疎水コロイド
+
+* Sense s-2456990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47b13dbe562afb43b5af82273f83142f71f51b1c29da8f135f98430b1a0f4bbc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2456990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hydrophobes Kolloid
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2456990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2456990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: そすいコロイド

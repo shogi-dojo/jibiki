@@ -1,0 +1,135 @@
+#+TITLE: 碇草
+#+JMDICT_ID: 2457070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: イカリソウ
+#+ROMAJI: ikarisou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2457070-001
+:PROPERTIES:
+:TEXT: 碇草
+:END:
+** Written form wf-2457070-002
+:PROPERTIES:
+:TEXT: 錨草
+:END:
+** Reading rd-2457070-001
+:PROPERTIES:
+:TEXT: イカリソウ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2457070-002
+:PROPERTIES:
+:TEXT: いかりそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2457070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 700d01f3c7006dbf12ca492cdcf0cbcb5ada13cefcf52fb9a45b092f3f2e018b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- horny goat weed (Epimedium grandiflorum var. thunbergianum)
+** Ukrainian glosses
+*** uk-s-2457070-001-001
+:PROPERTIES:
+:END:
+- text :: горянка великоквіткова; епімедіум
+** Learner notes
+*** note-s-2457070-001-001
+:PROPERTIES:
+:END:
+- UK :: Багаторічна трава з квітками, схожими на якір (звідси назва); у народній медицині — тонізувальний засіб. Зазвичай пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2457070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春の山道でイカリソウの花を見つけた。
+- READING :: はるのやまみちでいかりそうのはなをみつけた。
+- UK :: Навесні на гірській стежці ми побачили квіти горянки.
+- FOCUS :: イカリソウ
+
+* Sense s-2457070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 991f92dd462ed3f79b2dcb34cc4aa4a8b5260bd5969b40c24e1da4c837b8cb3a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2457070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Elfenblume
+*** en-s-2457070-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Epimedium grandiflorum var. thunbergianum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2457070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2457070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: イカリソウ
+** Accent accent-rd-2457070-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2457070-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: いかりそう

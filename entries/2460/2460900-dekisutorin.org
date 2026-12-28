@@ -1,0 +1,116 @@
+#+TITLE: デキストリン
+#+JMDICT_ID: 2460900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デキストリン
+#+ROMAJI: dekisutorin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2460900-001
+:PROPERTIES:
+:TEXT: デキストリン
+:NO_KANJI: false
+:END:
+
+* Sense s-2460900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1d67b7ba0a0c15de6c0a931bb3e824b6b12e6ea796a4500a992507b4850e945f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dextrin
+** Ukrainian glosses
+*** uk-s-2460900-001-001
+:PROPERTIES:
+:END:
+- text :: декстрин
+** Learner notes
+*** note-s-2460900-001-001
+:PROPERTIES:
+:END:
+- UK :: Продукт часткового розщеплення крохмалю; використовують у харчовій промисловості та як клей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2460900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: デキストリンは食品の増粘剤として使われる。
+- READING :: できすとりんはしょくひんのぞうねんざいとしてつかわれる。
+- UK :: Декстрин використовують як загусник для харчових продуктів.
+- FOCUS :: デキストリン
+
+* Sense s-2460900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 25d447411fabfaa90b58f53d94a9ce2401c3ca5647654277ee753bc89eedb941
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2460900-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dextrin
+*** en-s-2460900-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stärkegummi (Stärkeabbauprodukt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2460900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2460900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: デキストリン
+** Accent accent-rd-2460900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2460900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: デキストリン

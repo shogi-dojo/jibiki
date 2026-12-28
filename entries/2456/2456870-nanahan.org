@@ -1,0 +1,132 @@
+#+TITLE: 七半
+#+JMDICT_ID: 2456870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ななはん
+#+ROMAJI: nanahan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2456870-001
+:PROPERTIES:
+:TEXT: 七半
+:END:
+** Reading rd-2456870-001
+:PROPERTIES:
+:TEXT: ななはん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2456870-002
+:PROPERTIES:
+:TEXT: ナナハン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2456870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fbc50923efd57c2df43ee860cbae5145955ed705a446ba403dfc0cc5dca81b71
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- sl
+- uk
+** English glosses
+- 750cc motorcycle
+** Ukrainian glosses
+*** uk-s-2456870-001-001
+:PROPERTIES:
+:END:
+- text :: мотоцикл об'ємом 750 кубів; «сімсотп'ятдесятка»
+** Learner notes
+*** note-s-2456870-001-001
+:PROPERTIES:
+:END:
+- UK :: Сленг 1970–80-х, дослівно «сім з половиною (сотень)»; нині звучить ностальгійно, пишеться переважно катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2456870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 若い頃はナナハンに乗っていた。
+- READING :: わかいころはななはんにのっていた。
+- UK :: Замолоду я їздив на «сімсотп'ятдесятці».
+- FOCUS :: ナナハン
+
+* Sense s-2456870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 57380e3295b286ce2de8aa8e737669ddb1207e99f0ebe340dad432adfd4e2c1f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2456870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 750er
+*** en-s-2456870-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Motorrad mit einem Hubraum von 750 cm³
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2456870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2456870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ななはん
+** Accent accent-rd-2456870-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2456870-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ナナハン

@@ -1,0 +1,91 @@
+#+TITLE: ガストリン
+#+JMDICT_ID: 2460080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ガストリン
+#+ROMAJI: gasutorin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2460080-001
+:PROPERTIES:
+:TEXT: ガストリン
+:NO_KANJI: false
+:END:
+
+* Sense s-2460080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8f9d0506c5cfcf9218a9861ebb8bb5c5bd3b338d85a2de33707758ac4ca02fe1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- gastrin
+** Ukrainian glosses
+*** uk-s-2460080-001-001
+:PROPERTIES:
+:END:
+- text :: гастрин
+** Learner notes
+*** note-s-2460080-001-001
+:PROPERTIES:
+:END:
+- UK :: Гормон шлунка; термін фізіології та медицини, у побуті майже не вживається.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2460080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ガストリンは胃酸の分泌を促すホルモンだ。
+- READING :: がすとりんはいさんのぶんぴつをうながすほるもんだ。
+- UK :: Гастрин — це гормон, що стимулює виділення шлункової кислоти.
+- FOCUS :: ガストリン
+
+* Sense s-2460080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: de90c0a160aa5d7b88afb6399af70778e21041b7f56e04b18f25d12042fc8659
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2460080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gastrin (im Magen gebildetes Peptidhormon)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2460080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2460080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ガストリン
