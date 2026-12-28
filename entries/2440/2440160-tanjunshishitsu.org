@@ -1,0 +1,99 @@
+#+TITLE: 単純脂質
+#+JMDICT_ID: 2440160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんじゅんししつ
+#+ROMAJI: tanjunshishitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2440160-001
+:PROPERTIES:
+:TEXT: 単純脂質
+:END:
+** Reading rd-2440160-001
+:PROPERTIES:
+:TEXT: たんじゅんししつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2440160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f1de120a610b88a37ff9b39cbdf86fadb76a911bf34f3a6239769c5fd28b644a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 複合脂質
+** English glosses
+- simple lipid
+** Ukrainian glosses
+*** uk-s-2440160-001-001
+:PROPERTIES:
+:END:
+- text :: простий ліпід
+** Learner notes
+*** note-s-2440160-001-001
+:PROPERTIES:
+:END:
+- UK :: Складається лише з жирних кислот і спирту: жири, олії, воски; протиставляється 複合脂質.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2440160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 中性脂肪は単純脂質に分類される。
+- READING :: ちゅうせいしぼうはたんじゅんししつにぶんるいされる。
+- UK :: Нейтральні жири належать до простих ліпідів.
+- FOCUS :: 単純脂質
+
+* Sense s-2440160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 782b7b400ff1bd6e5807cfb290f6c5a8d9b19c2e6d0e223a346111fa450a47c9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2440160-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einfaches Lipid
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2440160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2440160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: たんじゅんししつ

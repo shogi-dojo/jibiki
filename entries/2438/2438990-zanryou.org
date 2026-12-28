@@ -1,0 +1,114 @@
+#+TITLE: 残量
+#+JMDICT_ID: 2438990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ざんりょう
+#+ROMAJI: zanryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2438990-001
+:PROPERTIES:
+:TEXT: 残量
+:END:
+** Reading rd-2438990-001
+:PROPERTIES:
+:TEXT: ざんりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2438990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1575ab52a739d73b263fe17046f3e79a2f545d06cd6337d133ac383a0935480b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- remaining quantity
+- residual quantity
+** Ukrainian glosses
+*** uk-s-2438990-001-001
+:PROPERTIES:
+:END:
+- text :: залишок; решта
+** Learner notes
+*** note-s-2438990-001-001
+:PROPERTIES:
+:END:
+- UK :: Про те, що лишилося в ємності чи акумуляторі: バッテリー残量 — залишок заряду, 残量が少ない — лишилося мало.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2438990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スマホの電池残量が少なくなってきた。
+- READING :: すまほのでんちざんりょうがすくなくなってきた。
+- UK :: У смартфоні залишається мало заряду.
+- FOCUS :: 残量
+
+* Sense s-2438990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4e88c30456874ea41dcbc9b5a1a3d5053bfd807662ecd160aef4826c4d92464d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2438990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rest
+*** en-s-2438990-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Restmenge
+*** en-s-2438990-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verbleibende Menge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2438990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2438990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ざんりょう

@@ -1,0 +1,118 @@
+#+TITLE: 相和する
+#+JMDICT_ID: 2436570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいわする
+#+ROMAJI: aiwasuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2436570-001
+:PROPERTIES:
+:TEXT: 相和する
+:END:
+** Reading rd-2436570-001
+:PROPERTIES:
+:TEXT: あいわする
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2436570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b43879783112bc2f5b980a7bf7f542d270389bd4dd13ea32a96d6cd3f1463009
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- vs-s
+- vi
+** English glosses
+- to get along well together
+- to be in tune with one another
+- to harmonize with each other
+- to go well together
+** Ukrainian glosses
+*** uk-s-2436570-001-001
+:PROPERTIES:
+:END:
+- text :: жити в злагоді; гармоніювати; зливатися в гармонії
+** Learner notes
+*** note-s-2436570-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне; про людей, звуки чи кольори, наприклад про злагоджене звучання інструментів чи голосів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2436570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二人の歌声が美しく相和していた。
+- READING :: ふたりのうたごえがうつくしくあいわしていた。
+- UK :: Два голоси чудово зливалися в гармонії.
+- FOCUS :: 相和していた
+
+* Sense s-2436570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2fc98b9ea6ce129f6b02882acbcf6b1a6dec8040c61f8a923233d61025937390
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2436570-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: быть в полном согласии (гармонировать) друг с другом
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2436570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2436570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あいわする
+** Accent accent-rd-2436570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2436570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: あいわする

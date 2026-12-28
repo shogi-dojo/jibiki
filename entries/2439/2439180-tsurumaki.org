@@ -1,0 +1,96 @@
+#+TITLE: 弦巻
+#+JMDICT_ID: 2439180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つるまき
+#+ROMAJI: tsurumaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2439180-001
+:PROPERTIES:
+:TEXT: 弦巻
+:END:
+** Reading rd-2439180-001
+:PROPERTIES:
+:TEXT: つるまき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2439180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8fba5cd21d3b7db1559cb365296262bf6226b62b0d998fbd355d46f6d9e45845
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reel for a spare bowstring
+** Ukrainian glosses
+*** uk-s-2439180-001-001
+:PROPERTIES:
+:END:
+- text :: котушка для запасної тятиви
+** Learner notes
+*** note-s-2439180-001-001
+:PROPERTIES:
+:END:
+- UK :: Кільцеподібний плетений чи дерев'яний футляр із запасною тятивою, який лучник носить при собі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2439180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 切れた弦の代わりに、弦巻から新しい弦を取り出した。
+- READING :: きれたつるのかわりに、つるまきからあたらしいつるをとりだした。
+- UK :: Замість порваної тятиви з котушки дістали нову.
+- FOCUS :: 弦巻
+
+* Pronunciation
+** Accent accent-rd-2439180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2439180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つるまき
+** Accent accent-rd-2439180-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2439180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: つるまき

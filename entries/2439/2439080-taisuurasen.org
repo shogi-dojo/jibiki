@@ -1,0 +1,98 @@
+#+TITLE: 対数螺線
+#+JMDICT_ID: 2439080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいすうらせん
+#+ROMAJI: taisuurasen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2439080-001
+:PROPERTIES:
+:TEXT: 対数螺線
+:END:
+** Reading rd-2439080-001
+:PROPERTIES:
+:TEXT: たいすうらせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2439080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 108cbd80cd652cd17f1c7a0238ec5d107892a03f10f25de0204feaedda27e208
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- logarithmic spiral
+- equiangular spiral
+** Ukrainian glosses
+*** uk-s-2439080-001-001
+:PROPERTIES:
+:END:
+- text :: логарифмічна спіраль; рівнокутна спіраль
+** Learner notes
+*** note-s-2439080-001-001
+:PROPERTIES:
+:END:
+- UK :: Крива, що перетинає всі промені з центру під однаковим кутом; таку форму мають черепашки наутилуса й рукави галактик.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2439080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オウムガイの殻は対数螺線に近い形をしている。
+- READING :: おうむがいのからはたいすうらせんにちかいかたちをしている。
+- UK :: Черепашка наутилуса має форму, близьку до логарифмічної спіралі.
+- FOCUS :: 対数螺線
+
+* Sense s-2439080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 69cdfcf47a03a9faa76e3c84000c781c2b1be1e9bc91855193455065478efcdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: logarithmische Spirale
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2439080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2439080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: たいすうらせん

@@ -1,0 +1,97 @@
+#+TITLE: 細胞運動
+#+JMDICT_ID: 2439720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいぼううんどう
+#+ROMAJI: saibouundou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2439720-001
+:PROPERTIES:
+:TEXT: 細胞運動
+:END:
+** Reading rd-2439720-001
+:PROPERTIES:
+:TEXT: さいぼううんどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2439720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1fb73c8516f152dba3c7975048d92b10099b7374de1d36d38df67c1e5d1bcc3c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cell motility
+** Ukrainian glosses
+*** uk-s-2439720-001-001
+:PROPERTIES:
+:END:
+- text :: рухливість клітин; рух клітин
+** Learner notes
+*** note-s-2439720-001-001
+:PROPERTIES:
+:END:
+- UK :: Охоплює повзання клітин, биття війок і джгутиків; важлива для загоєння ран, але й для поширення пухлин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2439720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 傷が治るときには細胞運動が活発になる。
+- READING :: きずがなおるときにはさいぼううんどうがかっぱつになる。
+- UK :: Коли рана загоюється, рухливість клітин зростає.
+- FOCUS :: 細胞運動
+
+* Sense s-2439720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df0762c8ba363c2aa09a42580691f1f6b1bf0df28f0657064f64a9ebbb22d204
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zellbewegung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2439720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2439720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: さいぼううんどう

@@ -1,0 +1,180 @@
+#+TITLE: ハシーシ
+#+JMDICT_ID: 2439610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハシーシ
+#+ROMAJI: hashiishi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2439610-001
+:PROPERTIES:
+:TEXT: ハシーシ
+:NO_KANJI: false
+:END:
+** Reading rd-2439610-002
+:PROPERTIES:
+:TEXT: ハシシ
+:NO_KANJI: false
+:END:
+** Reading rd-2439610-003
+:PROPERTIES:
+:TEXT: ハシシュ
+:NO_KANJI: false
+:END:
+** Reading rd-2439610-004
+:PROPERTIES:
+:TEXT: ハシッシュ
+:NO_KANJI: false
+:END:
+** Reading rd-2439610-005
+:PROPERTIES:
+:TEXT: ハッシッシ
+:NO_KANJI: false
+:END:
+
+* Sense s-2439610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d160f349f57c594a685c9277840088377f34bc16fd04475b57a8b036408acc12
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hashish
+** Ukrainian glosses
+*** uk-s-2439610-001-001
+:PROPERTIES:
+:END:
+- text :: гашиш
+** Learner notes
+*** note-s-2439610-001-001
+:PROPERTIES:
+:END:
+- UK :: Наркотик зі смоли конопель; рідший варіант написання, частіше пишуть ハシシ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2439610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 空港の検査でハシーシが見つかった。
+- READING :: くうこうのけんさではしーしがみつかった。
+- UK :: Під час огляду в аеропорту знайшли гашиш.
+- FOCUS :: ハシーシ
+
+* Sense s-2439610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fb14a6182b37f7ba26d52e812d907ccc0702089fe8f88822d3cbb6b8c26381de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haschisch
+** Ukrainian glosses
+
+* Sense s-2439610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 747cfad8296451dac4d8b76ca995b236b5644681518279fae065d18cd083662f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439610-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hasis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2439610-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2439610-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハシシュ
+** Accent accent-rd-2439610-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2439610-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハシッシュ
+** Accent accent-rd-2439610-004-002
+:PROPERTIES:
+:TARGET_ID: rd-2439610-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハシッシュ
+** Accent accent-rd-2439610-005-001
+:PROPERTIES:
+:TARGET_ID: rd-2439610-005
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ハッシッシ

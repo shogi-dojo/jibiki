@@ -1,0 +1,96 @@
+#+TITLE: アンダーバスト
+#+JMDICT_ID: 2435770
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アンダーバスト
+#+ROMAJI: andaabasuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2435770-001
+:PROPERTIES:
+:TEXT: アンダーバスト
+:NO_KANJI: false
+:END:
+** Reading rd-2435770-002
+:PROPERTIES:
+:TEXT: アンダー・バスト
+:NO_KANJI: false
+:END:
+
+* Sense s-2435770-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 076b4456d72767bda7648cb74f74affa37d824acc20d165057c82f3d400a0231
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- under bust (measurement, corset, etc.)
+** Ukrainian glosses
+*** uk-s-2435770-001-001
+:PROPERTIES:
+:END:
+- text :: обхват під грудьми
+** Learner notes
+*** note-s-2435770-001-001
+:PROPERTIES:
+:END:
+- UK :: Основна мірка для підбору бюстгальтера: у розмірі на кшталт C70 число означає саме її.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2435770-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 下着を買う前に、アンダーバストを測っておこう。
+- READING :: したぎをかうまえに、あんだーばすとをはかっておこう。
+- UK :: Перед купівлею білизни виміряймо обхват під грудьми.
+- FOCUS :: アンダーバスト
+
+* Sense s-2435770-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 26acf2b2e25d98dd7df3a66089304eaa3da271138d4edf01eb8ad4ab29349854
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2435770-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Maß unterhalb der Brust
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2435770-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2435770-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: アンダーバスト

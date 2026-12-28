@@ -1,0 +1,106 @@
+#+TITLE: セイロン肉桂
+#+JMDICT_ID: 2435180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: セイロンにっけい
+#+ROMAJI: seironnikkei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2435180-001
+:PROPERTIES:
+:TEXT: セイロン肉桂
+:END:
+** Reading rd-2435180-001
+:PROPERTIES:
+:TEXT: セイロンにっけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2435180-002
+:PROPERTIES:
+:TEXT: セイロンニッケイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2435180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: deaabe38528243a8a36f8ae08e341d1e07354526fb56f05e7a8a17858b019d7e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- true cinnamon tree (Cinnamomum verum)
+- Ceylon cinnamon tree
+** Ukrainian glosses
+*** uk-s-2435180-001-001
+:PROPERTIES:
+:END:
+- text :: коричник цейлонський; дерево справжньої кориці (Cinnamomum verum)
+** Learner notes
+*** note-s-2435180-001-001
+:PROPERTIES:
+:END:
+- UK :: З кори цього дерева роблять «справжню» корицю — ніжнішу й тоншу за касію; у ботаніці пишуть セイロンニッケイ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2435180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: セイロンニッケイの樹皮は、香りの良いシナモンになる。
+- READING :: せいろんにっけいのじゅひは、かおりのよいしなもんになる。
+- UK :: З кори цейлонського коричника виходить ароматна кориця.
+- FOCUS :: セイロンニッケイ
+
+* Pronunciation
+** Accent accent-rd-2435180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2435180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: セイロンにっけい
+** Accent accent-rd-2435180-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2435180-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: セイロンニッケイ

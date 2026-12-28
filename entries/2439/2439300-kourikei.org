@@ -1,0 +1,97 @@
+#+TITLE: 公理系
+#+JMDICT_ID: 2439300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうりけい
+#+ROMAJI: kourikei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2439300-001
+:PROPERTIES:
+:TEXT: 公理系
+:END:
+** Reading rd-2439300-001
+:PROPERTIES:
+:TEXT: こうりけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2439300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8ab66ec3758e8007fddf3d0c4d980b6500ef320a7e264c11e5e273ebcbac1487
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- axiomatic system
+** Ukrainian glosses
+*** uk-s-2439300-001-001
+:PROPERTIES:
+:END:
+- text :: система аксіом; аксіоматична система
+** Learner notes
+*** note-s-2439300-001-001
+:PROPERTIES:
+:END:
+- UK :: Сукупність аксіом, з яких виводять теорію; від неї вимагають несуперечності (無矛盾性) і незалежності аксіом.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2439300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この公理系から多くの定理が導かれる。
+- READING :: このこうりけいからおおくのていりがみちびかれる。
+- UK :: З цієї системи аксіом виводять чимало теорем.
+- FOCUS :: 公理系
+
+* Sense s-2439300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: efc9340cb30829b649555aeda42178507000b9f8ace59e320b5cb8109dbd93df
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Axiomensystem
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2439300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2439300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: こうりけい

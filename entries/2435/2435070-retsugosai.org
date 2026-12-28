@@ -1,0 +1,105 @@
+#+TITLE: 劣後債
+#+JMDICT_ID: 2435070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れつごさい
+#+ROMAJI: retsugosai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2435070-001
+:PROPERTIES:
+:TEXT: 劣後債
+:END:
+** Reading rd-2435070-001
+:PROPERTIES:
+:TEXT: れつごさい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2435070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f005171bb5011d7ae0e023ad9b723613d0e46c7ab9163dbb95b50dda248697c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- subordinated debt
+** Ukrainian glosses
+*** uk-s-2435070-001-001
+:PROPERTIES:
+:END:
+- text :: субординовані облігації; субординований борг
+** Learner notes
+*** note-s-2435070-001-001
+:PROPERTIES:
+:END:
+- UK :: У разі банкрутства погашаються після інших боргів, тому мають вищу дохідність; банки випускають їх для поповнення капіталу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2435070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 銀行が劣後債を発行して資本を増やした。
+- READING :: ぎんこうがれつごさいをはっこうしてしほんをふやした。
+- UK :: Банк збільшив капітал, випустивши субординовані облігації.
+- FOCUS :: 劣後債
+
+* Sense s-2435070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a1be096ff448a21e036110d1f3d60f5f922da29b507707de76e991e0fb8b57d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2435070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nachrangiges Darlehen
+*** en-s-2435070-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nachgeordnete Schulden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2435070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2435070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: れつごさい

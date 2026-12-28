@@ -1,0 +1,123 @@
+#+TITLE: 山車
+#+JMDICT_ID: 2440510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やまぐるま
+#+ROMAJI: yamaguruma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2440510-001
+:PROPERTIES:
+:TEXT: 山車
+:END:
+** Reading rd-2440510-001
+:PROPERTIES:
+:TEXT: やまぐるま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2440510-002
+:PROPERTIES:
+:TEXT: ヤマグルマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2440510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c79d8d6aad9dee99420d57c3b462633ac7d55d1c7399fd66b4aae06653d0afec
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- wheel tree (Trochodendron aralioides)
+** Ukrainian glosses
+*** uk-s-2440510-001-001
+:PROPERTIES:
+:END:
+- text :: троходендрон аралієподібний
+** Learner notes
+*** note-s-2440510-001-001
+:PROPERTIES:
+:END:
+- UK :: Те саме написання зазвичай читають だし («святкова колісниця»), тому рослину пишуть катаканою ヤマグルマ. З кори колись робили клей для ловлі птахів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2440510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヤマグルマの樹皮から鳥もちが作られた。
+- READING :: やまぐるまのじゅひからとりもちがつくられた。
+- UK :: З кори троходендрона виготовляли клей для ловлі птахів.
+- FOCUS :: ヤマグルマ
+
+* Sense s-2440510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 869c7157146b1b7a1f4d1c997a7e90ff4d5efb6c536a72bfceffda5d1070c4cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2440510-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} Trochodendron aralioides
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2440510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2440510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: やまぐるま
+** Accent accent-rd-2440510-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2440510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: ヤマグルマ

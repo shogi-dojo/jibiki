@@ -1,0 +1,149 @@
+#+TITLE: 金蛇
+#+JMDICT_ID: 2439530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カナヘビ
+#+ROMAJI: kanahebi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2439530-001
+:PROPERTIES:
+:TEXT: 金蛇
+:END:
+*** Information
+- rK
+** Written form wf-2439530-002
+:PROPERTIES:
+:TEXT: 蛇舅母
+:END:
+*** Information
+- rK
+** Reading rd-2439530-001
+:PROPERTIES:
+:TEXT: カナヘビ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2439530-002
+:PROPERTIES:
+:TEXT: かなへび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2439530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 83cbb88cbdc4913c6eb8d392b56533224e3dc1f632da5adef9d3f90668d3d490
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- lacertid (any lizard of family Lacertidae, esp. the Japanese grass lizard, Takydromus tachydromoides)
+** Ukrainian glosses
+*** uk-s-2439530-001-001
+:PROPERTIES:
+:END:
+- text :: справжня ящірка; японська довгохвоста ящірка
+** Learner notes
+*** note-s-2439530-001-001
+:PROPERTIES:
+:END:
+- UK :: Попри ієрогліф 蛇 «змія», це ящірка; японська カナヘビ має дуже довгий хвіст і часто трапляється в садах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2439530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 庭の草むらでカナヘビを見つけた。
+- READING :: にわのくさむらでかなへびをみつけた。
+- UK :: У траві в саду ми знайшли ящірку.
+- FOCUS :: カナヘビ
+
+* Sense s-2439530-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 30b30a404f251cce466078a8fc6e903c305eb47eca58fe7f10080188f0003242
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439530-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanische Eidechse
+** Ukrainian glosses
+
+* Sense s-2439530-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 362c61286a866ce02d997e2e54310387971b0dcbd6c43a15cb5437eed9d5b4d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2439530-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: долгохвостка долгохвостая, Tachydromus tachydromoides (Schlegel (ящерица)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2439530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2439530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: カナヘビ
+** Accent accent-rd-2439530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2439530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: かなへび

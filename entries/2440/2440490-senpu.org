@@ -1,0 +1,120 @@
+#+TITLE: 戦斧
+#+JMDICT_ID: 2440490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんぷ
+#+ROMAJI: senpu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2440490-001
+:PROPERTIES:
+:TEXT: 戦斧
+:END:
+** Reading rd-2440490-001
+:PROPERTIES:
+:TEXT: せんぷ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2440490-002
+:PROPERTIES:
+:TEXT: いくさおの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2440490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2d7075780f8db7e193ef3b840f79d61e51b04e35e9cc707c74a6b9a8304918e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- battleaxe
+** Ukrainian glosses
+*** uk-s-2440490-001-001
+:PROPERTIES:
+:END:
+- text :: бойова сокира; секира
+** Learner notes
+*** note-s-2440490-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, трапляється в історичних текстах, фентезі та іграх; розмовне — バトルアックス.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2440490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 騎士は戦斧を振り上げた。
+- READING :: きしはせんぷをふりあげた。
+- UK :: Лицар заніс бойову сокиру.
+- FOCUS :: 戦斧
+
+* Sense s-2440490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9232f03599194d1b037f125deeb7c82c4b395ea84391f5ce9e4b49f2737d19ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2440490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriegsbeil
+*** en-s-2440490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriegsaxt
+*** en-s-2440490-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Streitaxt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2440490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2440490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: せんぷ

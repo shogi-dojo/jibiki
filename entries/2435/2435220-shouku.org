@@ -1,0 +1,122 @@
+#+TITLE: 承句
+#+JMDICT_ID: 2435220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうく
+#+ROMAJI: shouku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-27
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2435220-001
+:PROPERTIES:
+:TEXT: 承句
+:END:
+** Reading rd-2435220-001
+:PROPERTIES:
+:TEXT: しょうく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2435220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c161e16dcc1d79b125295bb822f1d03b58fbfa438463fe36ba049832a3aa28ae
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 起承転結
+** English glosses
+- development of a text
+** Ukrainian glosses
+*** uk-s-2435220-001-001
+:PROPERTIES:
+:END:
+- text :: розвиток (друга частина тексту)
+** Learner notes
+*** note-s-2435220-001-001
+:PROPERTIES:
+:END:
+- UK :: Другий етап композиційної схеми 起承転結: підхоплює й розгортає те, що задано у вступі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2435220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1467d895175013c5519867b580bcf1981065d667948d319b0046428e77e352ed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- the second line in a four-line Chinese poem
+** Ukrainian glosses
+*** uk-s-2435220-002-001
+:PROPERTIES:
+:END:
+- text :: другий рядок китайського чотиривірша
+** Learner notes
+*** note-s-2435220-002-001
+:PROPERTIES:
+:END:
+- UK :: У чотиривірші цзюецзюй (絶句) продовжує картину першого рядка (起句) перед поворотом у третьому.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2435220-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢詩の承句では、起句の情景をさらに広げる。
+- READING :: かんしのしょうくでは、きくのじょうけいをさらにひろげる。
+- UK :: У другому рядку китайського вірша розгортається картина, намальована в першому.
+- FOCUS :: 承句
+
+* Sense s-2435220-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: fb2e84892d902ff849da2e97aec46dc11b3b3fd4e5a69163ad601ea4abbc79d9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2435220-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zweite Zeile eines vierzeiligen chinesischen Gedichtes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2435220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2435220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-27
+:END:
+- reading :: しょうく
