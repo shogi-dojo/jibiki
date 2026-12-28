@@ -1,0 +1,63 @@
+#+TITLE: 順方向電圧
+#+JMDICT_ID: 2540890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅんほうこうでんあつ
+#+ROMAJI: junhoukoudenatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2540890-001
+:PROPERTIES:
+:TEXT: 順方向電圧
+:END:
+** Reading rd-2540890-001
+:PROPERTIES:
+:TEXT: じゅんほうこうでんあつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2540890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b91814e4795eac1179c17f74efcc3a8d5d7c6b9120725265daa2a6c997abe20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 順方向電圧降下
+** English glosses
+- forward voltage (e.g. of a semiconductor)
+** Ukrainian glosses
+*** uk-s-2540890-001-001
+:PROPERTIES:
+:END:
+- text :: пряма напруга
+** Learner notes
+*** note-s-2540890-001-001
+:PROPERTIES:
+:END:
+- UK :: Напруга на діоді чи p-n-переході при прямому ввімкненні; у кремнієвих діодів вона становить близько 0,6–0,7 В.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2540890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この発光ダイオードの順方向電圧は約二ボルトです。
+- READING :: このはっこうだいおーどのじゅんほうこうでんあつはやくにぼるとです。
+- UK :: Пряма напруга цього світлодіода — близько двох вольтів.
+- FOCUS :: 順方向電圧
+
