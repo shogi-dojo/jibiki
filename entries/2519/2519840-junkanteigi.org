@@ -1,0 +1,61 @@
+#+TITLE: 循環定義
+#+JMDICT_ID: 2519840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅんかんていぎ
+#+ROMAJI: junkanteigi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2519840-001
+:PROPERTIES:
+:TEXT: 循環定義
+:END:
+** Reading rd-2519840-001
+:PROPERTIES:
+:TEXT: じゅんかんていぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2519840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd281867bc9edaf9cf895c8cbe8e2acd9ffbb0f972b1269ff8024cb706f32c0f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- circular definition
+** Ukrainian glosses
+*** uk-s-2519840-001-001
+:PROPERTIES:
+:END:
+- text :: циркулярне визначення; визначення по колу
+** Learner notes
+*** note-s-2519840-001-001
+:PROPERTIES:
+:END:
+- UK :: Логічна помилка, коли поняття визначають через самого себе, як у словниках: «A — це B», «B — це A».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2519840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その説明は循環定義になっている。
+- READING :: そのせつめいはじゅんかんていぎになっている。
+- UK :: Це пояснення — визначення по колу.
+- FOCUS :: 循環定義
+
