@@ -1,0 +1,107 @@
+#+TITLE: 岩狸
+#+JMDICT_ID: 2502430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いわだぬき
+#+ROMAJI: iwadanuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2502430-001
+:PROPERTIES:
+:TEXT: 岩狸
+:END:
+** Reading rd-2502430-001
+:PROPERTIES:
+:TEXT: いわだぬき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2502430-002
+:PROPERTIES:
+:TEXT: イワダヌキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2502430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 69fd42de044278070c86dd458a3725bf98a4ec3cd51e57f70f744eaa68edde79
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- ハイラックス
+** English glosses
+- hyrax
+** Ukrainian glosses
+*** uk-s-2502430-001-001
+:PROPERTIES:
+:END:
+- text :: даман (тварина)
+** Learner notes
+*** note-s-2502430-001-001
+:PROPERTIES:
+:END:
+- UK :: Тварини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2502430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: イワダヌキは、ウサギぐらいの大きさの動物だ。
+- READING :: いわだぬきは、うさぎぐらいのおおきさのどうぶつだ。
+- UK :: Даман — тварина розміром із кролика.
+- FOCUS :: イワダヌキ
+
+* Pronunciation
+** Accent accent-rd-2502430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2502430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: いわだぬき
+** Accent accent-rd-2502430-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2502430-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: イワダヌキ

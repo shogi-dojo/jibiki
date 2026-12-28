@@ -1,0 +1,97 @@
+#+TITLE: 生物検定
+#+JMDICT_ID: 2504650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいぶつけんてい
+#+ROMAJI: seibutsukentei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2504650-001
+:PROPERTIES:
+:TEXT: 生物検定
+:END:
+** Reading rd-2504650-001
+:PROPERTIES:
+:TEXT: せいぶつけんてい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2504650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e67866d1a3a96861a369cddffdac3f3dce4c87e9b32feb4bd845c9ef00b11bb2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bioassay
+** Ukrainian glosses
+*** uk-s-2504650-001-001
+:PROPERTIES:
+:END:
+- text :: біотест (біологічне випробування)
+** Learner notes
+*** note-s-2504650-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2504650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水の安全は、生物検定でも確かめられている。
+- READING :: みずのあんぜんは、せいぶつけんていでもたしかめられている。
+- UK :: Безпечність води перевіряють і біотестами.
+- FOCUS :: 生物検定
+
+* Sense s-2504650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47d12e43aa6d5db8fb88532e0c38b1d628aa3f9d2876944e812e6889952f332c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2504650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: biologische Messung (Feststellung der biologischen Aktivität einer Substanz durch Vergleich mit dem Effekt eines Standardpräparats auf einen Testorganismus)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2504650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2504650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: せいぶつけんてい

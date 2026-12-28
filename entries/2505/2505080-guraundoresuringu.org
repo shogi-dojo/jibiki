@@ -1,0 +1,96 @@
+#+TITLE: グラウンドレスリング
+#+JMDICT_ID: 2505080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: グラウンドレスリング
+#+ROMAJI: guraundoresuringu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2505080-001
+:PROPERTIES:
+:TEXT: グラウンドレスリング
+:NO_KANJI: false
+:END:
+** Reading rd-2505080-002
+:PROPERTIES:
+:TEXT: グラウンド・レスリング
+:NO_KANJI: false
+:END:
+
+* Sense s-2505080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 411caf565a51a6c66207f746ec4fe6f51da1e0fc8d031649a395088df8799657
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ground wrestling
+** Ukrainian glosses
+*** uk-s-2505080-001-001
+:PROPERTIES:
+:END:
+- text :: боротьба в партері
+** Learner notes
+*** note-s-2505080-001-001
+:PROPERTIES:
+:END:
+- UK :: Спорт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2505080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 柔道の練習で、グラウンドレスリングの技を習った。
+- READING :: じゅうどうのれんしゅうで、ぐらうんどれすりんぐのわざをならった。
+- UK :: На тренуванні з дзюдо ми вчили прийоми боротьби в партері.
+- FOCUS :: グラウンドレスリング
+
+* Sense s-2505080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7c190eb474db158c9ba30becec485a7b5a89456663a94fb4cdd78ff6e3bcba2d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2505080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bodentechnik
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2505080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2505080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: グラウンドレスリング

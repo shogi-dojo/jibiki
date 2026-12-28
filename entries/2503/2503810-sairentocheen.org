@@ -1,0 +1,96 @@
+#+TITLE: サイレントチェーン
+#+JMDICT_ID: 2503810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サイレントチェーン
+#+ROMAJI: sairentocheen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2503810-001
+:PROPERTIES:
+:TEXT: サイレントチェーン
+:NO_KANJI: false
+:END:
+** Reading rd-2503810-002
+:PROPERTIES:
+:TEXT: サイレント・チェーン
+:NO_KANJI: false
+:END:
+
+* Sense s-2503810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a6cb9ff72117bab01d2ee3ebda1672b2c28f030311c4bf460f6ce812245ec268
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- silent chain
+** Ukrainian glosses
+*** uk-s-2503810-001-001
+:PROPERTIES:
+:END:
+- text :: безшумний (зубчастий) ланцюг
+** Learner notes
+*** note-s-2503810-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2503810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このエンジンは、音の小さいサイレントチェーンを使っている。
+- READING :: このえんじんは、おとのちいさいさいれんとちぇーんをつかっている。
+- UK :: Цей двигун має тихий зубчастий ланцюг.
+- FOCUS :: サイレントチェーン
+
+* Sense s-2503810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e3977196859ab00f26504371a0aafc922837ba359bbd7f035bdaaec203f0621
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2503810-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zajtalan lánc
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2503810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2503810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: サイレントチェーン

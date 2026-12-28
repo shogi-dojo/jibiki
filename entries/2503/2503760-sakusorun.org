@@ -1,0 +1,104 @@
+#+TITLE: サクソルン
+#+JMDICT_ID: 2503760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: サクソルン
+#+ROMAJI: sakusorun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2503760-001
+:PROPERTIES:
+:TEXT: サクソルン
+:NO_KANJI: false
+:END:
+** Reading rd-2503760-002
+:PROPERTIES:
+:TEXT: サクスホルン
+:NO_KANJI: false
+:END:
+
+* Sense s-2503760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5e8984d4e538e0a92be800f34be951d46b29b4fd511c4ec070c3cbe89907e0fc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- saxhorn
+** Ukrainian glosses
+*** uk-s-2503760-001-001
+:PROPERTIES:
+:END:
+- text :: саксгорн (мідний духовий інструмент)
+** Learner notes
+*** note-s-2503760-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2503760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ブラスバンドで、サクソルンのパートを吹いている。
+- READING :: ぶらすばんどで、さくそるんのぱーとをふいている。
+- UK :: У духовому оркестрі я граю партію саксгорна.
+- FOCUS :: サクソルン
+
+* Sense s-2503760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9f6c6709097c48ad362ad10e332b191572fb72cede011eaa5b19c5aca32187b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2503760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Saxhorn
+*** en-s-2503760-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bügelhorn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2503760-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2503760-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: サクスホルン

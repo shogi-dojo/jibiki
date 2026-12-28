@@ -1,0 +1,109 @@
+#+TITLE: アンチピリン
+#+JMDICT_ID: 2502720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アンチピリン
+#+ROMAJI: anchipirin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2502720-001
+:PROPERTIES:
+:TEXT: アンチピリン
+:NO_KANJI: false
+:END:
+
+* Sense s-2502720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 16315b76a6cb16a98ccf9e646dc594ae41c911b3b09f771481f3af686a9e9292
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- antipyrine
+** Ukrainian glosses
+*** uk-s-2502720-001-001
+:PROPERTIES:
+:END:
+- text :: антипірин (жарознижувальний засіб)
+** Learner notes
+*** note-s-2502720-001-001
+:PROPERTIES:
+:END:
+- UK :: Фармакологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2502720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アンチピリンは、痛みや熱を抑える薬として使われてきた。
+- READING :: あんちぴりんは、いたみやねつをおさえるくすりとしてつかわれてきた。
+- UK :: Антипірин використовували як ліки від болю й гарячки.
+- FOCUS :: アンチピリン
+
+* Sense s-2502720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0b39cafc81a10607df3cbc33cf3de04138e69eed9a661425ddd8f59a251203a6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2502720-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {geneesk.} antipyrine
+** Ukrainian glosses
+
+* Sense s-2502720-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5cb56de512adcbcf47e856245104dc043e6083af0332ddc1609efc88342681ff
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2502720-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antipyrin (fiebersenkendes Mittel; Wz.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2502720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2502720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: アンチピリン

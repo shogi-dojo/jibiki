@@ -1,0 +1,91 @@
+#+TITLE: セキュリタイゼーション
+#+JMDICT_ID: 2503780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: セキュリタイゼーション
+#+ROMAJI: sekyuritaizeeshon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2503780-001
+:PROPERTIES:
+:TEXT: セキュリタイゼーション
+:NO_KANJI: false
+:END:
+
+* Sense s-2503780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c0a7914b37e3ebdd448867e955dc1d74cdbf2a185057370551e2c4d918fb88ba
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- securitization
+** Ukrainian glosses
+*** uk-s-2503780-001-001
+:PROPERTIES:
+:END:
+- text :: сек'юритизація (перетворення активів на цінні папери)
+** Learner notes
+*** note-s-2503780-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2503780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 銀行は、住宅ローンのセキュリタイゼーションを進めた。
+- READING :: ぎんこうは、じゅうたくろーんのせきゅりたいぜーしょんをすすめた。
+- UK :: Банк провів сек'юритизацію іпотечних кредитів.
+- FOCUS :: セキュリタイゼーション
+
+* Sense s-2503780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9384f0841d244f6d0e0c890aad0729c1bc0961e535515394c5574610df4a43ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2503780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verbriefung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2503780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2503780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: セキュリタイゼーション

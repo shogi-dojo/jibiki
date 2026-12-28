@@ -1,0 +1,96 @@
+#+TITLE: クリーンローン
+#+JMDICT_ID: 2502910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クリーンローン
+#+ROMAJI: kuriinroon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2502910-001
+:PROPERTIES:
+:TEXT: クリーンローン
+:NO_KANJI: false
+:END:
+** Reading rd-2502910-002
+:PROPERTIES:
+:TEXT: クリーン・ローン
+:NO_KANJI: false
+:END:
+
+* Sense s-2502910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f568b65c896842b550e70653d7b0616e22ffd6891555896cafd4e1dc1d090ae7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- clean loan
+** Ukrainian glosses
+*** uk-s-2502910-001-001
+:PROPERTIES:
+:END:
+- text :: бланковий кредит (без забезпечення); чистий кредит
+** Learner notes
+*** note-s-2502910-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2502910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この銀行は、信用のある会社にクリーンローンを貸している。
+- READING :: このぎんこうは、しんようのあるかいしゃにくりーんろーんをかしている。
+- UK :: Цей банк надає надійним компаніям кредити без забезпечення.
+- FOCUS :: クリーンローン
+
+* Sense s-2502910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dacb60286bbb2578cda1a333ae837070fad36ce9af9a4a978109f516aad69afc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2502910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kurzfristiges, nicht gesichertes Darlehen von einer Devisenbank bei einer ausländischen Bank
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2502910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2502910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: クリーンローン

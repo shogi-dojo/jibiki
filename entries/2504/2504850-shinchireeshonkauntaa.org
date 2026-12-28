@@ -1,0 +1,96 @@
+#+TITLE: シンチレーションカウンター
+#+JMDICT_ID: 2504850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シンチレーションカウンター
+#+ROMAJI: shinchireeshonkauntaa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2504850-001
+:PROPERTIES:
+:TEXT: シンチレーションカウンター
+:NO_KANJI: false
+:END:
+** Reading rd-2504850-002
+:PROPERTIES:
+:TEXT: シンチレーション・カウンター
+:NO_KANJI: false
+:END:
+
+* Sense s-2504850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6e085d98e9f3e0c24f9587bcf89b72b2b351ba2f2846116ddd6677b10c60b69d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- scintillation counter
+** Ukrainian glosses
+*** uk-s-2504850-001-001
+:PROPERTIES:
+:END:
+- text :: сцинтиляційний лічильник
+** Learner notes
+*** note-s-2504850-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2504850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シンチレーションカウンターで、放射線を数えた。
+- READING :: しんちれーしょんかうんたーで、ほうしゃせんをかぞえた。
+- UK :: Випромінювання підрахували сцинтиляційним лічильником.
+- FOCUS :: シンチレーションカウンター
+
+* Sense s-2504850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7b58af59fcc90bab8ccc8ba58448a2e2ca1f5a1e33fcaf91bc16d521de5430d1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2504850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Szintillationszähler
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2504850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2504850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 12
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: シンチレーションカウンター

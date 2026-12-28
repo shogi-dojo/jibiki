@@ -1,0 +1,96 @@
+#+TITLE: ワイヤレスマイクロホン
+#+JMDICT_ID: 2504070
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワイヤレスマイクロホン
+#+ROMAJI: waiyaresumaikurohon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2504070-001
+:PROPERTIES:
+:TEXT: ワイヤレスマイクロホン
+:NO_KANJI: false
+:END:
+** Reading rd-2504070-002
+:PROPERTIES:
+:TEXT: ワイヤレス・マイクロホン
+:NO_KANJI: false
+:END:
+
+* Sense s-2504070-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 554f701b0e56bfa9500e8f78ed141f2ff79a9e34b44ee64601821043d62f1a59
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- wireless microphone
+** Ukrainian glosses
+*** uk-s-2504070-001-001
+:PROPERTIES:
+:END:
+- text :: бездротовий мікрофон
+** Learner notes
+*** note-s-2504070-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2504070-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 発表のとき、ワイヤレスマイクロホンを使って話した。
+- READING :: はっぴょうのとき、わいやれすまいくろほんをつかってはなした。
+- UK :: Під час доповіді я говорив у бездротовий мікрофон.
+- FOCUS :: ワイヤレスマイクロホン
+
+* Sense s-2504070-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fb5fecca8ae9c3be323de6bfdf9dc1095c96ea0f6e6f2753507e01b47be71ce
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2504070-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: drahtloses Mikrophon
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2504070-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2504070-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 11
+:DROP_AFTER: 9
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ワイヤレスマイクロホン

@@ -1,0 +1,96 @@
+#+TITLE: チェックアンドバランス
+#+JMDICT_ID: 2505730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: チェックアンドバランス
+#+ROMAJI: chekkuandobaransu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2505730-001
+:PROPERTIES:
+:TEXT: チェックアンドバランス
+:NO_KANJI: false
+:END:
+** Reading rd-2505730-002
+:PROPERTIES:
+:TEXT: チェック・アンド・バランス
+:NO_KANJI: false
+:END:
+
+* Sense s-2505730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7c94f7b682936ccf35a2c4886ea70005a6b2dbb834dfb8563eaf9daf8822371
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- checks and balances
+** Ukrainian glosses
+*** uk-s-2505730-001-001
+:PROPERTIES:
+:END:
+- text :: стримування й противаги
+** Learner notes
+*** note-s-2505730-001-001
+:PROPERTIES:
+:END:
+- UK :: Політика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2505730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三権分立は、チェックアンドバランスの仕組みだ。
+- READING :: さんけんぶんりつは、ちぇっくあんどばらんすのしくみだ。
+- UK :: Розподіл трьох гілок влади — це система стримувань і противаг.
+- FOCUS :: チェックアンドバランス
+
+* Sense s-2505730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cfa53b8394d5e4ff08aa5c957acbd0d3cddce22213a25ebeea582843fafe0774
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2505730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kontroll- und Ausgleichsystem
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2505730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2505730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: チェックアンドバランス

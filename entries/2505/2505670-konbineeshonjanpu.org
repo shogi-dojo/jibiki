@@ -1,0 +1,96 @@
+#+TITLE: コンビネーションジャンプ
+#+JMDICT_ID: 2505670
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コンビネーションジャンプ
+#+ROMAJI: konbineeshonjanpu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2505670-001
+:PROPERTIES:
+:TEXT: コンビネーションジャンプ
+:NO_KANJI: false
+:END:
+** Reading rd-2505670-002
+:PROPERTIES:
+:TEXT: コンビネーション・ジャンプ
+:NO_KANJI: false
+:END:
+
+* Sense s-2505670-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 596603d7031b7a91434e17bed71497e2867dc73ca5712cf3872022583017eacd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- combination jump
+** Ukrainian glosses
+*** uk-s-2505670-001-001
+:PROPERTIES:
+:END:
+- text :: каскад стрибків (у фігурному катанні)
+** Learner notes
+*** note-s-2505670-001-001
+:PROPERTIES:
+:END:
+- UK :: Спорт.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2505670-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女は、三回転のコンビネーションジャンプを決めた。
+- READING :: かのじょは、さんかいてんのこんびねーしょんじゃんぷをきめた。
+- UK :: Вона чисто виконала каскад потрійних стрибків.
+- FOCUS :: コンビネーションジャンプ
+
+* Sense s-2505670-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: af2f992ebc997465622a4a0901e9008a64325bf631a84218dcda30805ddff4ca
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2505670-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sprungkombination
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2505670-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2505670-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 8
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: コンビネーションジャンプ
