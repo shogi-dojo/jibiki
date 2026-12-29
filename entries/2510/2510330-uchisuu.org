@@ -1,0 +1,98 @@
+#+TITLE: 内数
+#+JMDICT_ID: 2510330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うちすう
+#+ROMAJI: uchisuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2510330-001
+:PROPERTIES:
+:TEXT: 内数
+:END:
+** Reading rd-2510330-001
+:PROPERTIES:
+:TEXT: うちすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2510330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 869cc77d3327767caf7dc616819b0dfb20f3cb524b8a455934d0c73c368ed470
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- included number
+- number of items, etc. in a total
+** Ukrainian glosses
+*** uk-s-2510330-001-001
+:PROPERTIES:
+:END:
+- text :: число «у тому числі»; частина, що входить до загальної кількості
+** Learner notes
+*** note-s-2510330-001-001
+:PROPERTIES:
+:END:
+- UK :: Статистичний термін: число, уже враховане в підсумку, напр. «з них жінок»; у таблицях його часто подають у дужках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2510330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 括弧内の数字は内数を示す。
+- READING :: かっこないのすうじはうちすうをしめす。
+- UK :: Числа в дужках означають «у тому числі».
+- FOCUS :: 内数
+
+* Sense s-2510330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 25ce28b7b6a6fdbb0be0a865de816a4a12201fe4445337e3f52c90f9c84118b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2510330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zahl innerhalb einer Gesamtzahl
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2510330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2510330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: うちすう

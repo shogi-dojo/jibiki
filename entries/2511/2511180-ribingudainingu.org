@@ -1,0 +1,87 @@
+#+TITLE: リビングダイニング
+#+JMDICT_ID: 2511180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リビングダイニング
+#+ROMAJI: ribingudainingu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2511180-001
+:PROPERTIES:
+:TEXT: リビングダイニング
+:NO_KANJI: false
+:END:
+** Reading rd-2511180-002
+:PROPERTIES:
+:TEXT: リビング・ダイニング
+:NO_KANJI: false
+:END:
+
+* Sense s-2511180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cf4ab4863760e33a4576eece1821f7e9f9edb7aa2abebd9aa22f9a1961768244
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2511180-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: living dining
+** English glosses
+- living-cum-dining room
+- combined living room and dining room
+** Ukrainian glosses
+*** uk-s-2511180-001-001
+:PROPERTIES:
+:END:
+- text :: вітальня-їдальня
+** Learner notes
+*** note-s-2511180-001-001
+:PROPERTIES:
+:END:
+- UK :: Скорочено LD; відрізняється від リビングダイニングキッチン тим, що кухня окрема.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511180-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: リビングダイニングに大きなテーブルを置いた。
+- READING :: りびんぐだいにんぐにおおきなてーぶるをおいた。
+- UK :: У вітальні-їдальні поставили великий стіл.
+- FOCUS :: リビングダイニング
+
+* Pronunciation
+** Accent accent-rd-2511180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: リビングダイニング

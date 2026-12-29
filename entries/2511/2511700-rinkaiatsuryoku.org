@@ -1,0 +1,97 @@
+#+TITLE: 臨界圧力
+#+JMDICT_ID: 2511700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんかいあつりょく
+#+ROMAJI: rinkaiatsuryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2511700-001
+:PROPERTIES:
+:TEXT: 臨界圧力
+:END:
+** Reading rd-2511700-001
+:PROPERTIES:
+:TEXT: りんかいあつりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2511700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4486929813a82e099835a16a32f6c05ce95608b72427b78f7b026d36fb77d419
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- critical pressure
+** Ukrainian glosses
+*** uk-s-2511700-001-001
+:PROPERTIES:
+:END:
+- text :: критичний тиск
+** Learner notes
+*** note-s-2511700-001-001
+:PROPERTIES:
+:END:
+- UK :: Тиск у критичній точці речовини, за якого рідину й газ уже неможливо розрізнити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水の臨界圧力は約二十二メガパスカルだ。
+- READING :: みずのりんかいあつりょくはやくにじゅうにめがぱすかるだ。
+- UK :: Критичний тиск води становить близько двадцяти двох мегапаскалів.
+- FOCUS :: 臨界圧力
+
+* Sense s-2511700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 44e29fa5e7ce7bab7bd47b26e1d4ba61d784a2890e2209a1b371eba860f83fe3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kritischer Druck
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2511700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: りんかいあつりょく

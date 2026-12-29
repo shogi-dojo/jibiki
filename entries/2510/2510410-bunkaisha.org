@@ -1,0 +1,113 @@
+#+TITLE: 分解者
+#+JMDICT_ID: 2510410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶんかいしゃ
+#+ROMAJI: bunkaisha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2510410-001
+:PROPERTIES:
+:TEXT: 分解者
+:END:
+** Reading rd-2510410-001
+:PROPERTIES:
+:TEXT: ぶんかいしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2510410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a68ef41b0abd501dc07fc3a47bc3fd5bfd06e625093057dde330a0e0cb21161c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- decomposer
+** Ukrainian glosses
+*** uk-s-2510410-001-001
+:PROPERTIES:
+:END:
+- text :: редуцент; організм-розкладач
+** Learner notes
+*** note-s-2510410-001-001
+:PROPERTIES:
+:END:
+- UK :: Екологічний термін для грибів і бактерій, що розкладають мертву органіку; стоїть поряд із 生産者 і 消費者.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2510410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キノコは森の分解者として重要な役割を果たす。
+- READING :: きのこはもりのぶんかいしゃとしてじゅうようなやくわりをはたす。
+- UK :: Гриби відіграють у лісі важливу роль редуцентів.
+- FOCUS :: 分解者
+
+* Sense s-2510410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c9dc03d194960ad6b9f4009b465b6c4766f677f95f4f4be75a3380222d319c4a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2510410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Destruent
+*** en-s-2510410-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Reduzent
+*** en-s-2510410-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zersetzer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2510410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2510410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ぶんかいしゃ

@@ -1,0 +1,99 @@
+#+TITLE: ホルンフェルス
+#+JMDICT_ID: 2507760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ホルンフェルス
+#+ROMAJI: horunferusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2507760-001
+:PROPERTIES:
+:TEXT: ホルンフェルス
+:NO_KANJI: false
+:END:
+
+* Sense s-2507760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9afb9743c6b710a536b945917436e9682269de6ed8f236bd19715fbe38f21106
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2507760-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Hornfels
+** English glosses
+- hornfels
+** Ukrainian glosses
+*** uk-s-2507760-001-001
+:PROPERTIES:
+:END:
+- text :: роговик (гірська порода)
+** Learner notes
+*** note-s-2507760-001-001
+:PROPERTIES:
+:END:
+- UK :: Геологічний термін: щільна дрібнозерниста порода, що утворюється при контактному метаморфізмі біля магматичних тіл.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2507760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ホルンフェルスはマグマの熱で変成してできた岩石だ。
+- READING :: ほるんふぇるすはまぐまのねつでへんせいしてできたがんせきだ。
+- UK :: Роговик — це порода, що утворилася внаслідок перетворення під дією тепла магми.
+- FOCUS :: ホルンフェルス
+
+* Sense s-2507760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e69bcd286e6262dd7708b321c94f005c986f0508b740599fd241cae5a59f1ce0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2507760-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hornfels (durch Kontaktmetamorphose entstandenes Gestein)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2507760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2507760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ホルンフェルス

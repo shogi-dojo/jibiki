@@ -1,0 +1,134 @@
+#+TITLE: 書き綴る
+#+JMDICT_ID: 2508730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かきつづる
+#+ROMAJI: kakitsuzuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2508730-001
+:PROPERTIES:
+:TEXT: 書き綴る
+:END:
+** Written form wf-2508730-002
+:PROPERTIES:
+:TEXT: 書きつづる
+:END:
+*** Information
+- sK
+** Written form wf-2508730-003
+:PROPERTIES:
+:TEXT: かき綴る
+:END:
+*** Information
+- sK
+** Written form wf-2508730-004
+:PROPERTIES:
+:TEXT: 書綴る
+:END:
+*** Information
+- sK
+** Reading rd-2508730-001
+:PROPERTIES:
+:TEXT: かきつづる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2508730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f11e434bc9af99a605f580fc3fe8c212b15067e9c28e4adae886c461ce7ef555
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+** English glosses
+- to put into writing
+- to write
+** Ukrainian glosses
+*** uk-s-2508730-001-001
+:PROPERTIES:
+:END:
+- text :: описувати; викладати на письмі
+** Learner notes
+*** note-s-2508730-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово з відтінком розлогого, послідовного письма — про почуття, спогади, щоденник чи листи.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2508730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼女は旅の思い出を日記に書き綴った。
+- READING :: かのじょはたびのおもいでをにっきにかきつづった。
+- UK :: Вона описала в щоденнику спогади про подорож.
+- FOCUS :: 書き綴った
+
+* Sense s-2508730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1b2527535feee3b04b2c26fe5beea351783ae56d7ce6eada6f0c8aa9f00207cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2508730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niederschreiben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2508730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2508730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かきつづる
+** Accent accent-rd-2508730-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2508730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かきつづる

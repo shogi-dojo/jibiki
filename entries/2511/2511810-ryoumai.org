@@ -1,0 +1,97 @@
+#+TITLE: 糧米
+#+JMDICT_ID: 2511810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りょうまい
+#+ROMAJI: ryoumai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2511810-001
+:PROPERTIES:
+:TEXT: 糧米
+:END:
+** Reading rd-2511810-001
+:PROPERTIES:
+:TEXT: りょうまい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2511810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec6b73c952d66889f10804fc5dbb5974f87e84a7e3c5e220221ae0ee9b12cabe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rice (as provisions)
+** Ukrainian glosses
+*** uk-s-2511810-001-001
+:PROPERTIES:
+:END:
+- text :: рис для провіанту; рисовий запас
+** Learner notes
+*** note-s-2511810-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно в історичних текстах про армію чи облогу; ширше слово — 兵糧.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 城には一年分の糧米が蓄えられていた。
+- READING :: しろにはいちねんぶんのりょうまいがたくわえられていた。
+- UK :: У замку зберігався запас рису на рік.
+- FOCUS :: 糧米
+
+* Sense s-2511810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bb2ef524e27333b9d77269a3a33a2ffae70adc822a34c1b3380187ac3d9a4b02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Proviantreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2511810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: りょうまい

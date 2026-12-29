@@ -1,0 +1,108 @@
+#+TITLE: リンデンバウム
+#+JMDICT_ID: 2509050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リンデンバウム
+#+ROMAJI: rindenbaumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2509050-001
+:PROPERTIES:
+:TEXT: リンデンバウム
+:NO_KANJI: false
+:END:
+
+* Sense s-2509050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c23dcdba1e16e8e7948bff3ac07adfd8185d7bade383251fc53fa0f24ce4e7a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2509050-001-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Lindenbaum
+** English glosses
+- European linden (Tilia x europaea)
+- common lime
+** Ukrainian glosses
+*** uk-s-2509050-001-001
+:PROPERTIES:
+:END:
+- text :: липа європейська; липа
+** Learner notes
+*** note-s-2509050-001-001
+:PROPERTIES:
+:END:
+- UK :: Від нім. Lindenbaum; японцям відоме здебільшого з пісні Шуберта «Липа», у ботаніці кажуть セイヨウシナノキ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2509050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公園の大きなリンデンバウムの下で休んだ。
+- READING :: こうえんのおおきなりんでんばうむのしたでやすんだ。
+- UK :: Ми відпочили під великою липою в парку.
+- FOCUS :: リンデンバウム
+
+* Sense s-2509050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03a9ce22834b3687a0262fa65564e84b9dd1b8954b5bbdd027fce185aac679ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2509050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lindenbaum
+*** en-s-2509050-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Linde
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2509050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2509050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: リンデンバウム

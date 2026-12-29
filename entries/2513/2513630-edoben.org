@@ -1,0 +1,127 @@
+#+TITLE: 江戸弁
+#+JMDICT_ID: 2513630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えどべん
+#+ROMAJI: edoben
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2513630-001
+:PROPERTIES:
+:TEXT: 江戸弁
+:END:
+** Reading rd-2513630-001
+:PROPERTIES:
+:TEXT: えどべん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2513630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f1a38ea2fe4aef609d3e5a81643fa33fa8a30af52eff5337464e6e999adda215
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Cross-references
+- 江戸言葉
+** English glosses
+- Edo dialect
+** Ukrainian glosses
+*** uk-s-2513630-001-001
+:PROPERTIES:
+:END:
+- text :: едоський говір; діалект Едо
+** Learner notes
+*** note-s-2513630-001-001
+:PROPERTIES:
+:END:
+- UK :: Говір ремісників і торговців старого Едо (Токіо); характерні вигуки на кшталт てやんでえ і злиття голосних: ない → ねえ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2513630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 落語には江戸弁がよく出てくる。
+- READING :: らくごにはえどべんがよくでてくる。
+- UK :: У ракуґо часто звучить едоський говір.
+- FOCUS :: 江戸弁
+
+* Sense s-2513630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8e336ea76611a35269124b0fcecd3bcc6578ed28e39b1ea6a5622e218212d72
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2513630-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {taalk.} Edo-dialect
+** Ukrainian glosses
+
+* Sense s-2513630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f413b09ed5678d180d717bb25c78a0c6443addeffd9a3cc13a937ba49a193aab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2513630-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Edo-Dialekt
+*** en-s-2513630-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: während der Edo-Zeit in Edo gesprochenes Japanisch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2513630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2513630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: えどべん

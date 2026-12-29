@@ -1,0 +1,105 @@
+#+TITLE: 牛膝
+#+JMDICT_ID: 2511000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いのこずち
+#+ROMAJI: inokozuchi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2511000-001
+:PROPERTIES:
+:TEXT: 牛膝
+:END:
+** Reading rd-2511000-001
+:PROPERTIES:
+:TEXT: いのこずち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2511000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8ea399adefb8cc13831f6bd01f4fc70228adbd6fd9c0922e8b814e702b9652a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Japanese chaff flower (Achyranthes japonica)
+** Ukrainian glosses
+*** uk-s-2511000-001-001
+:PROPERTIES:
+:END:
+- text :: соломоцвіт японський (Achyranthes japonica)
+** Learner notes
+*** note-s-2511000-001-001
+:PROPERTIES:
+:END:
+- UK :: Бур'ян, чиї колючі плоди чіпляються до одягу; зазвичай пишеться каною, бо 牛膝 читають ごしつ як назву ліків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 散歩のあと、ズボンにいのこずちの実がたくさん付いていた。
+- READING :: さんぽのあと、ずぼんにいのこずちのみがたくさんついていた。
+- UK :: Після прогулянки на штанях було повно плодів соломоцвіту.
+- FOCUS :: いのこずち
+
+* Sense s-2511000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 086cd0bde8bf6e8652b127aeee85a6334631df06aff8fe63628777a179c0f1da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inokozuchi
+*** en-s-2511000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Achyranthes bidentata var. japonica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2511000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: いのこずち

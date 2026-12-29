@@ -1,0 +1,97 @@
+#+TITLE: 窯場
+#+JMDICT_ID: 2512020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かまば
+#+ROMAJI: kamaba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2512020-001
+:PROPERTIES:
+:TEXT: 窯場
+:END:
+** Reading rd-2512020-001
+:PROPERTIES:
+:TEXT: かまば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2512020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 08f92c66d790d59f5d0e1c24a3b067e12423a0dd291e98be88f619939cbcbf4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- kiln-equipped pottery workshop
+** Ukrainian glosses
+*** uk-s-2512020-001-001
+:PROPERTIES:
+:END:
+- text :: гончарня з випалювальною піччю
+** Learner notes
+*** note-s-2512020-001-001
+:PROPERTIES:
+:END:
+- UK :: Місце, де ліплять і випалюють кераміку; не плутати з омофоном 釜場 «котельня».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2512020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窯場では職人たちが器を焼いている。
+- READING :: かまばではしょくにんたちがうつわをやいている。
+- UK :: У гончарні майстри випалюють посуд.
+- FOCUS :: 窯場
+
+* Sense s-2512020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f6f399ecbab4e26a16dd812f61c61ce52c8801ad6e08833fcb6d292dd3155dea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2512020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Töpferei (mit Brennofen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2512020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2512020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かまば

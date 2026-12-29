@@ -1,0 +1,131 @@
+#+TITLE: 揺るぎ
+#+JMDICT_ID: 2513050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆるぎ
+#+ROMAJI: yurugi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2513050-001
+:PROPERTIES:
+:TEXT: 揺るぎ
+:END:
+** Reading rd-2513050-001
+:PROPERTIES:
+:TEXT: ゆるぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2513050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1a11a57cbe04c10c9749a0012b5acc3d7a6ece662c3034a86f89a3d60d62f47
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- shaking
+- swaying
+** Ukrainian glosses
+*** uk-s-2513050-001-001
+:PROPERTIES:
+:END:
+- text :: хитання; коливання
+** Learner notes
+*** note-s-2513050-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше в запереченні: 揺るぎない «непохитний», 揺るぎない自信 «непохитна впевненість».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2513050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の決意には少しの揺るぎもなかった。
+- READING :: かれのけついにはすこしのゆるぎもなかった。
+- UK :: У його рішучості не було ані найменшого вагання.
+- FOCUS :: 揺るぎ
+
+* Sense s-2513050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8350f55d410da782462ee6bbe823512928b321b9701267139e0445481a9dbcae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2513050-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schwanken
+*** en-s-2513050-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wanken
+*** en-s-2513050-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flackern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2513050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2513050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ゆるぎ
+** Accent accent-rd-2513050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2513050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ゆるぎ

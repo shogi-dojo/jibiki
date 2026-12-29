@@ -1,0 +1,91 @@
+#+TITLE: デリス
+#+JMDICT_ID: 2509380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デリス
+#+ROMAJI: derisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2509380-001
+:PROPERTIES:
+:TEXT: デリス
+:NO_KANJI: false
+:END:
+
+* Sense s-2509380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 18fb421587c75efc5cf8b41dd63275bd00e1fffdce24acb0b4f9472cd03a568a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- derris (Derris elliptica)
+** Ukrainian glosses
+*** uk-s-2509380-001-001
+:PROPERTIES:
+:END:
+- text :: деріс; деріс еліптичний
+** Learner notes
+*** note-s-2509380-001-001
+:PROPERTIES:
+:END:
+- UK :: Тропічна ліана, з коренів якої добувають ротенон — природний інсектицид і рибну отруту.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2509380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: デリスの根から殺虫剤が作られる。
+- READING :: でりすのねからさっちゅうざいがつくられる。
+- UK :: З коренів дерісу виготовляють інсектицид.
+- FOCUS :: デリス
+
+* Sense s-2509380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 66e666400b9b4f0344641957ba7d3990880b8c946ae4f9da408f733e49f15798
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2509380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Derris (ein Schmetterlingblütler)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2509380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2509380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: デリス

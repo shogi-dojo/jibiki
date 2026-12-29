@@ -1,0 +1,112 @@
+#+TITLE: 立て直し
+#+JMDICT_ID: 2512260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たてなおし
+#+ROMAJI: tatenaoshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2512260-001
+:PROPERTIES:
+:TEXT: 立て直し
+:END:
+** Written form wf-2512260-002
+:PROPERTIES:
+:TEXT: 立直し
+:END:
+** Reading rd-2512260-001
+:PROPERTIES:
+:TEXT: たてなおし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2512260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a32dcb2457b9b2a37139f12489769493d61b07b01329955658e0aa24422c536d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- revamping
+- reshaping
+- rearranging
+- reorganizing
+** Ukrainian glosses
+*** uk-s-2512260-001-001
+:PROPERTIES:
+:END:
+- text :: реорганізація; відновлення; оздоровлення (справ)
+** Learner notes
+*** note-s-2512260-001-001
+:PROPERTIES:
+:END:
+- UK :: Часто про фінанси компанії чи держави, команду, план; не плутати з 建て直し «перебудова будинку».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2512260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新社長は会社の立て直しに取り組んでいる。
+- READING :: しんしゃちょうはかいしゃのたてなおしにとりくんでいる。
+- UK :: Новий президент компанії взявся за її оздоровлення.
+- FOCUS :: 立て直し
+
+* Sense s-2512260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 54319f57e7765cf204b4b50b4ee029b2b54821021a24fd4463174901670550fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2512260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umorganisation
+*** en-s-2512260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Umstrukturierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2512260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2512260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: たてなおし

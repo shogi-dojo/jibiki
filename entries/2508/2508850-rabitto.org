@@ -1,0 +1,90 @@
+#+TITLE: ラビット
+#+JMDICT_ID: 2508850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ラビット
+#+ROMAJI: rabitto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2508850-001
+:PROPERTIES:
+:TEXT: ラビット
+:NO_KANJI: false
+:END:
+
+* Sense s-2508850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a1c523b1aec79ab3ef0f1a8921b65ff97299aab1b6a53ab17a4971787eda7971
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rabbit
+** Ukrainian glosses
+*** uk-s-2508850-001-001
+:PROPERTIES:
+:END:
+- text :: кролик
+** Learner notes
+*** note-s-2508850-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичайне слово — うさぎ; ラビット трапляється переважно в назвах товарів, хутра й страв.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2508850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このマフラーはラビットの毛で作られている。
+- READING :: このまふらーはらびっとのけでつくられている。
+- UK :: Цей шарф зроблено з кролячого пуху.
+- FOCUS :: ラビット
+
+* Pronunciation
+** Accent accent-rd-2508850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2508850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ラビット
+** Accent accent-rd-2508850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2508850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ラビット

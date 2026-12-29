@@ -1,0 +1,114 @@
+#+TITLE: 肋材
+#+JMDICT_ID: 2510100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろくざい
+#+ROMAJI: rokuzai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2510100-001
+:PROPERTIES:
+:TEXT: 肋材
+:END:
+** Reading rd-2510100-001
+:PROPERTIES:
+:TEXT: ろくざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2510100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a46df0a136ead6a3eaa94528af2d9e740e3bfa1c22b9f19771c9754bdc55f11d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lumber (for the ribs of a ship)
+** Ukrainian glosses
+*** uk-s-2510100-001-001
+:PROPERTIES:
+:END:
+- text :: деревина для шпангоутів; шпангоутний лісоматеріал
+** Learner notes
+*** note-s-2510100-001-001
+:PROPERTIES:
+:END:
+- UK :: Суднобудівний термін; самі ребра корпусу називають 肋骨 або フレーム.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2510100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 船大工が肋材を削っている。
+- READING :: ふなだいくがろくざいをけずっている。
+- UK :: Корабельний тесля обтесує деревину для шпангоутів.
+- FOCUS :: 肋材
+
+* Sense s-2510100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 82c37dc23cb423cce63a6bfc07c6493ec6dbb590fb0b5cd69ccc49321c46159f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2510100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spant
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2510100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2510100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ろくざい
+** Accent accent-rd-2510100-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2510100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ろくざい

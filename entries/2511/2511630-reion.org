@@ -1,0 +1,140 @@
+#+TITLE: 冷温
+#+JMDICT_ID: 2511630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れいおん
+#+ROMAJI: reion
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2511630-001
+:PROPERTIES:
+:TEXT: 冷温
+:END:
+** Reading rd-2511630-001
+:PROPERTIES:
+:TEXT: れいおん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2511630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c6559017809132a7a19b0ff150b62caa9d5185591972b630599f46308a405b2d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- cold and warm
+** Ukrainian glosses
+*** uk-s-2511630-001-001
+:PROPERTIES:
+:END:
+- text :: холод і тепло
+** Learner notes
+*** note-s-2511630-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно в технічних описах обладнання, що і охолоджує, і гріє, як-от 冷温庫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2511630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 09b4b20e2d77c622344f442eea8739a7e732d8afadeff1add6275215e81ab4aa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- low temperature
+** Ukrainian glosses
+*** uk-s-2511630-002-001
+:PROPERTIES:
+:END:
+- text :: низька температура
+** Learner notes
+*** note-s-2511630-002-001
+:PROPERTIES:
+:END:
+- UK :: Часто в 冷温保存 «зберігання в прохолоді» та 冷温停止 «холодна зупинка» реактора.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511630-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 野菜は冷温で保存すると長持ちする。
+- READING :: やさいはれいおんでほぞんするとながもちする。
+- UK :: Овочі довше зберігаються за низької температури.
+- FOCUS :: 冷温
+
+* Sense s-2511630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6d785de30c6c046d71f568ebb8688e4831aaa1c1b920aee561f3f6c3f792e3e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511630-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: niedrige Temperatur
+** Ukrainian glosses
+
+* Sense s-2511630-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: ff1676748329f375d3d0e0c2002a99e587a66512a8ebbb6f29eb3310e5b6d2de
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511630-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kälte und Wärme
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2511630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: れいおん

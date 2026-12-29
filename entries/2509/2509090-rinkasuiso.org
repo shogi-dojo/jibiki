@@ -1,0 +1,146 @@
+#+TITLE: リン化水素
+#+JMDICT_ID: 2509090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リンかすいそ
+#+ROMAJI: rinkasuiso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2509090-001
+:PROPERTIES:
+:TEXT: リン化水素
+:END:
+** Written form wf-2509090-002
+:PROPERTIES:
+:TEXT: 燐化水素
+:END:
+** Reading rd-2509090-001
+:PROPERTIES:
+:TEXT: リンかすいそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- リン化水素
+** Reading rd-2509090-002
+:PROPERTIES:
+:TEXT: りんかすいそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 燐化水素
+
+* Sense s-2509090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 64f6d1608e2810a837b8170ca4213480909433f5a65511adc5e1029af411ebc8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- chem
+*** Cross-references
+- ホスフィン
+** English glosses
+- phosphine
+- phosphane
+- PH3
+- hydrogen phosphide
+- phosphorus trihydride
+** Ukrainian glosses
+*** uk-s-2509090-001-001
+:PROPERTIES:
+:END:
+- text :: фосфін; фосфористий водень
+** Learner notes
+*** note-s-2509090-001-001
+:PROPERTIES:
+:END:
+- UK :: Отруйний безбарвний газ із запахом часнику чи гнилої риби; застосовують для фумігації зерна від шкідників.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2509090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: リン化水素は毒性の強い気体だ。
+- READING :: りんかすいそはどくせいのつよいきたいだ。
+- UK :: Фосфін — дуже отруйний газ.
+- FOCUS :: リン化水素
+
+* Sense s-2509090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f56d86a7b1922d486f2393c9b84535fbf586a1ee127e06ee097b5eeac9af2cdc
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- diphosphine
+- diphosphane
+- P2H4
+** Ukrainian glosses
+*** uk-s-2509090-002-001
+:PROPERTIES:
+:END:
+- text :: дифосфін
+** Learner notes
+*** note-s-2509090-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідина, що самозаймається на повітрі; через її домішку фосфін спалахує сам — звідси «блукаючі вогні» над болотами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2509090-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f12f91b3e1d59cee421dabd3baba46d883336a3b6469e7a2432c7d9b7dd8f988
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- solid hydrogen phosphides (a yellow powder)
+** Ukrainian glosses
+*** uk-s-2509090-003-001
+:PROPERTIES:
+:END:
+- text :: тверді фосфіди водню
+** Learner notes
+*** note-s-2509090-003-001
+:PROPERTIES:
+:END:
+- UK :: Жовтий порошок, що утворюється, коли дифосфін розкладається на світлі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2509090-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2509090-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: りんかすいそ

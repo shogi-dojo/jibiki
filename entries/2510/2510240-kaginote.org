@@ -1,0 +1,96 @@
+#+TITLE: 鍵の手
+#+JMDICT_ID: 2510240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かぎのて
+#+ROMAJI: kaginote
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2510240-001
+:PROPERTIES:
+:TEXT: 鍵の手
+:END:
+** Reading rd-2510240-001
+:PROPERTIES:
+:TEXT: かぎのて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2510240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ff984ff2d900942a0375539db1786c48385c2076c800a22b09da1c69926398d7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- section of road that is curved on purpose as a defensive measure
+** Ukrainian glosses
+*** uk-s-2510240-001-001
+:PROPERTIES:
+:END:
+- text :: навмисний злам дороги; Г-подібний поворот (вулиці)
+** Learner notes
+*** note-s-2510240-001-001
+:PROPERTIES:
+:END:
+- UK :: У замкових містах дороги навмисно ламали під прямим кутом, щоб уповільнити ворога й закрити йому огляд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2510240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この城下町には今も鍵の手の道が残っている。
+- READING :: このじょうかまちにはいまもかぎのてのみちがのこっている。
+- UK :: У цьому містечку біля замку досі збереглася вулиця з навмисними зламами.
+- FOCUS :: 鍵の手
+
+* Pronunciation
+** Accent accent-rd-2510240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2510240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かぎのて
+** Accent accent-rd-2510240-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2510240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かぎのて

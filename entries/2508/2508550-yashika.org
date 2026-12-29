@@ -1,0 +1,91 @@
+#+TITLE: ヤシ科
+#+JMDICT_ID: 2508550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヤシか
+#+ROMAJI: yashika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2508550-001
+:PROPERTIES:
+:TEXT: ヤシ科
+:END:
+** Written form wf-2508550-002
+:PROPERTIES:
+:TEXT: 椰子科
+:END:
+** Reading rd-2508550-001
+:PROPERTIES:
+:TEXT: ヤシか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ヤシ科
+** Reading rd-2508550-002
+:PROPERTIES:
+:TEXT: やしか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 椰子科
+
+* Sense s-2508550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5307b1e5c2d9c54cfd47d57d7df3e5be9a41df681de7ee54353ae7a1f0dea38f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Arecaceae (palm family of plants)
+- Palmae
+** Ukrainian glosses
+*** uk-s-2508550-001-001
+:PROPERTIES:
+:END:
+- text :: пальмові (родина)
+** Learner notes
+*** note-s-2508550-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботанічна назва родини; 科 позначає таксон «родина», як у バラ科 «розові».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2508550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ココヤシもナツメヤシもヤシ科の植物だ。
+- READING :: ここやしもなつめやしもやしかのしょくぶつだ。
+- UK :: І кокосова, і фінікова пальми належать до родини пальмових.
+- FOCUS :: ヤシ科
+
+* Pronunciation
+** Accent accent-rd-2508550-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2508550-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: やしか

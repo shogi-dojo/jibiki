@@ -1,0 +1,97 @@
+#+TITLE: 茶銘
+#+JMDICT_ID: 2511950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゃめい
+#+ROMAJI: chamei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2511950-001
+:PROPERTIES:
+:TEXT: 茶銘
+:END:
+** Reading rd-2511950-001
+:PROPERTIES:
+:TEXT: ちゃめい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2511950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f1f5be6f804543351c3846b57909b1ae417a4a08eee9af82da0425712f87a0e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- name of a tea blend
+** Ukrainian glosses
+*** uk-s-2511950-001-001
+:PROPERTIES:
+:END:
+- text :: назва чаю (купажу)
+** Learner notes
+*** note-s-2511950-001-001
+:PROPERTIES:
+:END:
+- UK :: У чайній церемонії назва, яку виробник дає певному маття; не плутати з омофоном 茶名.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お茶をいただいた後、客は茶銘を尋ねるのが習わしだ。
+- READING :: おちゃをいただいたあと、きゃくはちゃめいをたずねるのがならわしだ。
+- UK :: Випивши чай, гість за звичаєм питає його назву.
+- FOCUS :: 茶銘
+
+* Sense s-2511950-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e4f7d77ce9bc0674552c2da85bba34d4c58bad6aa82831128700da1fb2197b43
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511950-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teesortenname
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2511950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ちゃめい

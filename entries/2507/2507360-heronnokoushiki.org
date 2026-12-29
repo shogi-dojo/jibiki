@@ -1,0 +1,87 @@
+#+TITLE: ヘロンの公式
+#+JMDICT_ID: 2507360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヘロンのこうしき
+#+ROMAJI: heronnokoushiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2507360-001
+:PROPERTIES:
+:TEXT: ヘロンの公式
+:END:
+** Reading rd-2507360-001
+:PROPERTIES:
+:TEXT: ヘロンのこうしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2507360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b8ac1491d7e44b6ab9adf98e53f4608b5646f90dd1d266f9f526cc68a8f6395d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Heron's formula
+- Hero's formula
+** Ukrainian glosses
+*** uk-s-2507360-001-001
+:PROPERTIES:
+:END:
+- text :: формула Герона
+** Learner notes
+*** note-s-2507360-001-001
+:PROPERTIES:
+:END:
+- UK :: Дає змогу знайти площу трикутника лише за довжинами трьох сторін; вивчають у шкільному курсі геометрії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2507360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三辺の長さが分かれば、ヘロンの公式で三角形の面積を求められる。
+- READING :: さんぺんのながさがわかれば、へろんのこうしきでさんかくけいのめんせきをもとめられる。
+- UK :: Якщо відомі довжини трьох сторін, площу трикутника можна знайти за формулою Герона.
+- FOCUS :: ヘロンの公式
+
+* Sense s-2507360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2a6b83fa16d3eca048d02fdc1437dc5861d22d191e4ec0e87f315b11beeb2e76
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2507360-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Satz des Heron
+*** en-s-2507360-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heronsche Formel
+** Ukrainian glosses

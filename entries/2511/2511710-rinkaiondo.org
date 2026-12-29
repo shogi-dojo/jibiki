@@ -1,0 +1,97 @@
+#+TITLE: 臨界温度
+#+JMDICT_ID: 2511710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りんかいおんど
+#+ROMAJI: rinkaiondo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2511710-001
+:PROPERTIES:
+:TEXT: 臨界温度
+:END:
+** Reading rd-2511710-001
+:PROPERTIES:
+:TEXT: りんかいおんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2511710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fff90cdcdc1ec7a42b664ca660b1f7417ef9c069724852045d8b3b8f856c99c5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- critical temperature
+** Ukrainian glosses
+*** uk-s-2511710-001-001
+:PROPERTIES:
+:END:
+- text :: критична температура
+** Learner notes
+*** note-s-2511710-001-001
+:PROPERTIES:
+:END:
+- UK :: У термодинаміці вище неї газ не зріджується; у фізиці надпровідників нижче неї зникає опір.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2511710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 超伝導体は臨界温度以下で電気抵抗がゼロになる。
+- READING :: ちょうでんどうたいはりんかいおんどいかででんきていこうがぜろになる。
+- UK :: Нижче критичної температури електричний опір надпровідника падає до нуля.
+- FOCUS :: 臨界温度
+
+* Sense s-2511710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 90605267762d8948be9e0a271e42abd10c4f17af417ce7f27905f7877a7629f7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2511710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kritische Temperatur
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2511710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2511710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: りんかいおんど

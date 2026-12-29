@@ -1,0 +1,100 @@
+#+TITLE: 洋白
+#+JMDICT_ID: 2513030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようはく
+#+ROMAJI: youhaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2513030-001
+:PROPERTIES:
+:TEXT: 洋白
+:END:
+** Reading rd-2513030-001
+:PROPERTIES:
+:TEXT: ようはく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2513030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 159f4a001686ed6466ac1f7f7a3284ffef11d35e3bba0d8c020f8659fa18c85b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 洋銀・1
+** English glosses
+- German silver
+- nickel silver
+** Ukrainian glosses
+*** uk-s-2513030-001-001
+:PROPERTIES:
+:END:
+- text :: нейзильбер; нікелеве срібло
+** Learner notes
+*** note-s-2513030-001-001
+:PROPERTIES:
+:END:
+- UK :: Сріблястий сплав міді, нікелю й цинку для столових приладів і духових інструментів; не плутати з мельхіором 白銅.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2513030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このフルートは洋白でできている。
+- READING :: このふるーとはようはくでできている。
+- UK :: Ця флейта виготовлена з нейзильберу.
+- FOCUS :: 洋白
+
+* Sense s-2513030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9de2412f7e9408b771ad6a87bb14f23174bcb8778d46dec6bfb8826e1e142a73
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2513030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Neusilber
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2513030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2513030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ようはく
