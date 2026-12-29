@@ -1,0 +1,81 @@
+#+TITLE: 常光線
+#+JMDICT_ID: 2517810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じょうこうせん
+#+ROMAJI: joukousen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2517810-001
+:PROPERTIES:
+:TEXT: 常光線
+:END:
+** Reading rd-2517810-001
+:PROPERTIES:
+:TEXT: じょうこうせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2517810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2559de24b20a55f50d477418efecfd5a875f2d664796df60c9d70bd33733d058
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 異常光線
+** English glosses
+- ordinary ray
+** Ukrainian glosses
+*** uk-s-2517810-001-001
+:PROPERTIES:
+:END:
+- text :: звичайний промінь
+** Learner notes
+*** note-s-2517810-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін оптики: промінь у подвійнозаломлювальному кристалі, що підкоряється звичайному закону заломлення; пара до 異常光線.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2517810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 方解石に光を通すと、常光線と異常光線に分かれる。
+- READING :: ほうかいせきにひかりをとおすと、じょうこうせんといじょうこうせんにわかれる。
+- UK :: Коли світло проходить крізь кальцит, воно розділяється на звичайний і незвичайний промені.
+- FOCUS :: 常光線
+
+* Pronunciation
+** Accent accent-rd-2517810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2517810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: じょうこうせん

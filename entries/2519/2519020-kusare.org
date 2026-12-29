@@ -1,0 +1,134 @@
+#+TITLE: 腐れ
+#+JMDICT_ID: 2519020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くされ
+#+ROMAJI: kusare
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2519020-001
+:PROPERTIES:
+:TEXT: 腐れ
+:END:
+** Reading rd-2519020-001
+:PROPERTIES:
+:TEXT: くされ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2519020-002
+:PROPERTIES:
+:TEXT: クサレ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2519020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45ac15b254a9a24ebe35fc814f223c0fd57c4d70bf307c49223bf290057a4467
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- derog
+** English glosses
+- rotting
+- spoiling
+- decaying
+- corroding
+** Ukrainian glosses
+*** uk-s-2519020-001-001
+:PROPERTIES:
+:END:
+- text :: гниття; псування; корозія
+** Learner notes
+*** note-s-2519020-001-001
+:PROPERTIES:
+:END:
+- UK :: Як окремий іменник трапляється рідко, переважно в розмові про деревину й метал.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2519020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨漏りで柱に腐れが出ている。
+- READING :: あまもりではしらにくされがでている。
+- UK :: Через протікання даху стовп почав гнити.
+- FOCUS :: 腐れ
+
+* Sense s-2519020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4d635a860bada7f0aa3784b76257ae9ed32e6e554c75006857559a4a34fa5e4c
+:END:
+** JMdict metadata
+*** Parts of speech
+- pref
+** English glosses
+- rotten
+- worthless
+- paltry
+- contemptible
+** Ukrainian glosses
+*** uk-s-2519020-002-001
+:PROPERTIES:
+:END:
+- text :: паскудний; нікчемний; жалюгідний
+** Learner notes
+*** note-s-2519020-002-001
+:PROPERTIES:
+:END:
+- UK :: Лайливий префікс; найвідоміше в 腐れ縁 — небажаний, але нерозривний зв'язок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2519020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2519020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: くされ
+** Accent accent-rd-2519020-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2519020-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: クサレ

@@ -1,0 +1,79 @@
+#+TITLE: 標準電波
+#+JMDICT_ID: 2515780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうじゅんでんぱ
+#+ROMAJI: hyoujundenpa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2515780-001
+:PROPERTIES:
+:TEXT: 標準電波
+:END:
+** Reading rd-2515780-001
+:PROPERTIES:
+:TEXT: ひょうじゅんでんぱ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2515780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 516612da6d4e308f4221fa9631304e2ef24d910a8a03762dbc8713dccb12f91b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- standard time and frequency signal
+** Ukrainian glosses
+*** uk-s-2515780-001-001
+:PROPERTIES:
+:END:
+- text :: еталонний радіосигнал часу і частоти
+** Learner notes
+*** note-s-2515780-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін; у Японії такі сигнали передають дві станції — у префектурах Фукушіма і Саґа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2515780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電波時計は標準電波を受信して時刻を合わせる。
+- READING :: でんぱどけいはひょうじゅんでんぱをじゅしんしてじこくをあわせる。
+- UK :: Годинник із радіосинхронізацією приймає еталонний сигнал і сам налаштовує час.
+- FOCUS :: 標準電波
+
+* Pronunciation
+** Accent accent-rd-2515780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2515780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ひょうじゅんでんぱ

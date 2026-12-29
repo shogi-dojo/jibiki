@@ -1,0 +1,203 @@
+#+TITLE: どさり
+#+JMDICT_ID: 2520810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どさり
+#+ROMAJI: dosari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2520810-001
+:PROPERTIES:
+:TEXT: どさり
+:NO_KANJI: false
+:END:
+** Reading rd-2520810-002
+:PROPERTIES:
+:TEXT: ドサリ
+:NO_KANJI: false
+:END:
+
+* Sense s-2520810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 64a53e422aa2608962d100c6403c848d684109ad635f11ba07d1e5ad8e3fd5fc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- with a thud
+** Ukrainian glosses
+*** uk-s-2520810-001-001
+:PROPERTIES:
+:END:
+- text :: гуп; із глухим стуком
+** Learner notes
+*** note-s-2520810-001-001
+:PROPERTIES:
+:END:
+- UK :: Про падіння важкого м'якого предмета: мішка, тіла, снігу; пор. どさっ, どすん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2520810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 屋根から雪がどさりと落ちた。
+- READING :: やねからゆきがどさりとおちた。
+- UK :: З даху гупнув сніг.
+- FOCUS :: どさり
+
+* Sense s-2520810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: be6b5cb6bf04b33ecfb3bdb717ea19fab820227c47a5b24c8c7595afc4b63f83
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit einem Plumps
+** Ukrainian glosses
+
+* Sense s-2520810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b5add662ae6de1a3837cecbf5c28b6c1672606071cae4fea341400760c3b9f8d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520810-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in einem Haufen
+** Ukrainian glosses
+
+* Sense s-2520810-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 0eca77070127ed1596fd6cf2be8c26246139610a7033e82e11c144d151ec22e4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520810-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: plumps
+** Ukrainian glosses
+
+* Sense s-2520810-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 682ece0ab39e9221edaa6a4c1066b3956fe8ec40db4453cd15530863d70da594
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520810-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: haufenweise
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2520810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2520810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: どさり
+** Accent accent-rd-2520810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2520810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: どさり
+** Accent accent-rd-2520810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2520810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ドサリ
+** Accent accent-rd-2520810-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2520810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ドサリ

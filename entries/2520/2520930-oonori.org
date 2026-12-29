@@ -1,0 +1,115 @@
+#+TITLE: 大乗り
+#+JMDICT_ID: 2520930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおのり
+#+ROMAJI: oonori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2520930-001
+:PROPERTIES:
+:TEXT: 大乗り
+:END:
+** Written form wf-2520930-002
+:PROPERTIES:
+:TEXT: 大ノリ
+:END:
+** Reading rd-2520930-001
+:PROPERTIES:
+:TEXT: おおのり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 大乗り
+** Reading rd-2520930-002
+:PROPERTIES:
+:TEXT: おおノリ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 大ノリ
+
+* Sense s-2520930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0c0326bdb5859466495b43d0f6b4a5a317eee737b477519faa2e4216fb11232d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adv
+** English glosses
+- excitedly
+** Ukrainian glosses
+*** uk-s-2520930-001-001
+:PROPERTIES:
+:END:
+- text :: із захватом; дуже охоче
+** Learner notes
+*** note-s-2520930-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, близьке до 大乗り気; про активну, радісну участь у чомусь.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2520930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はその計画に大乗りで賛成した。
+- READING :: かれはそのけいかくにおおのりでさんせいした。
+- UK :: Він із захватом підтримав цей план.
+- FOCUS :: 大乗り
+
+* Sense s-2520930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dac6cb72bbc2b2c84ab4e69e2c599a36e69644167f8bfb8cb938a7c9e4d9b9f4
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adv
+** English glosses
+- type of rhythm for noh songs
+** Ukrainian glosses
+*** uk-s-2520930-002-001
+:PROPERTIES:
+:END:
+- text :: ритм онорі (у співах но)
+** Learner notes
+*** note-s-2520930-002-001
+:PROPERTIES:
+:END:
+- UK :: Один склад тексту на кожен такт; уживають у швидких, енергійних частинах вистави.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2520930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2520930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: おおのり

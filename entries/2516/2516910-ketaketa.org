@@ -1,0 +1,152 @@
+#+TITLE: ケタケタ
+#+JMDICT_ID: 2516910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ケタケタ
+#+ROMAJI: ketaketa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2516910-001
+:PROPERTIES:
+:TEXT: ケタケタ
+:NO_KANJI: false
+:END:
+** Reading rd-2516910-002
+:PROPERTIES:
+:TEXT: けたけた
+:NO_KANJI: false
+:END:
+
+* Sense s-2516910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ae9f8834df481f4230a6b657a84c32a7f62f21b08d9774a8694f4eadf28a766
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- with a loud, shrill laugh
+- with a cackle
+- (laughing) wildly
+** Ukrainian glosses
+*** uk-s-2516910-001-001
+:PROPERTIES:
+:END:
+- text :: хихотіти; заливатися пронизливим сміхом; реготати
+** Learner notes
+*** note-s-2516910-001-001
+:PROPERTIES:
+:END:
+- UK :: Описує високий, нестримний, часто легковажний сміх; може звучати трохи моторошно, як сміх ляльки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2516910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもたちがケタケタ笑っている。
+- READING :: こどもたちがけたけたわらっている。
+- UK :: Діти заливаються сміхом.
+- FOCUS :: ケタケタ
+
+* Sense s-2516910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1337309dfea6b1b933b7a7446591239065d5b8e91f5445df0e129660ac08e216
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2516910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gackern
+*** en-s-2516910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gackerndes Lachen
+** Ukrainian glosses
+
+* Sense s-2516910-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f7749678a379ad9b6e6d5c12297e8cd6db5881b60ac730fc29c96c61edcdd373
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2516910-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: risa superficial
+*** en-s-2516910-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: risilla frívola
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2516910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2516910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ケタケタ
+** Accent accent-rd-2516910-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2516910-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: けたけた

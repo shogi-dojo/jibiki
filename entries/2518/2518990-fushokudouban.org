@@ -1,0 +1,117 @@
+#+TITLE: 腐食銅版
+#+JMDICT_ID: 2518990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふしょくどうばん
+#+ROMAJI: fushokudouban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2518990-001
+:PROPERTIES:
+:TEXT: 腐食銅版
+:END:
+** Written form wf-2518990-002
+:PROPERTIES:
+:TEXT: 腐食銅板
+:END:
+** Reading rd-2518990-001
+:PROPERTIES:
+:TEXT: ふしょくどうばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2518990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7973371ad618237a6d3530defa5ff577a2002c7b92a5d194644e4f1da4b84d4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- copperplate etching
+** Ukrainian glosses
+*** uk-s-2518990-001-001
+:PROPERTIES:
+:END:
+- text :: офорт (на міді)
+** Learner notes
+*** note-s-2518990-001-001
+:PROPERTIES:
+:END:
+- UK :: Зображення витравлюють кислотою на мідній пластині; сучасніша назва — エッチング.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2518990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この画家は腐食銅版で有名だ。
+- READING :: このがかはふしょくどうばんでゆうめいだ。
+- UK :: Цей художник відомий своїми офортами.
+- FOCUS :: 腐食銅版
+
+* Sense s-2518990-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3e9d74cdf719a19855929bb975855c03f0be94e583eaf6e2b48837d7703952a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2518990-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Radierung
+*** en-s-2518990-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ätzung
+*** en-s-2518990-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ätzradierung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2518990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2518990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ふしょくどうばん

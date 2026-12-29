@@ -1,0 +1,140 @@
+#+TITLE: 素声
+#+JMDICT_ID: 2521520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しらごえ
+#+ROMAJI: shiragoe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2521520-001
+:PROPERTIES:
+:TEXT: 素声
+:END:
+** Written form wf-2521520-002
+:PROPERTIES:
+:TEXT: 白声
+:END:
+** Reading rd-2521520-001
+:PROPERTIES:
+:TEXT: しらごえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2521520-002
+:PROPERTIES:
+:TEXT: しらこえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2521520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02834cb15c4a3beb19ae81b85a3e1f856b6d2a0b501df09163f9057b21ec30ff
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- shrill voice
+** Ukrainian glosses
+*** uk-s-2521520-001-001
+:PROPERTIES:
+:END:
+- text :: пронизливий голос; різкий голос
+** Learner notes
+*** note-s-2521520-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідковживане значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2521520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 507f84ff0f1cdd0dc55383a0584cf5c65e7fa68dbd6d937af6f412f5b529eb01
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- usu. 素声
+*** Cross-references
+- 平曲
+** English glosses
+- unaccompanied part of the Heike Monogatari chanting
+** Ukrainian glosses
+*** uk-s-2521520-002-001
+:PROPERTIES:
+:END:
+- text :: речитативна частина хейкьоку без біви
+** Learner notes
+*** note-s-2521520-002-001
+:PROPERTIES:
+:END:
+- UK :: Фрагменти «Хейке моноґатарі», які промовляють без музичного супроводу; пор. 語り句.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2521520-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平曲の素声は琵琶を伴わずに語られる。
+- READING :: へいきょくのしらごえはびわをともなわずにかたられる。
+- UK :: Речитативні частини хейкьоку виконують без супроводу біви.
+- FOCUS :: 素声
+
+* Sense s-2521520-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d11a216a20d37cdf7cd385fa5e5e2f56e1fe645e12b22c5ad6b886bdd4307368
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- part of an unaccompanied poem (in noh)
+** Ukrainian glosses
+*** uk-s-2521520-003-001
+:PROPERTIES:
+:END:
+- text :: частина вірша без супроводу (у но)
+** Learner notes
+*** note-s-2521520-003-001
+:PROPERTIES:
+:END:
+- UK :: Рядки, які в театрі но декламують говірком, без мелодії й ритму оркестру.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2521520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2521520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: しらごえ

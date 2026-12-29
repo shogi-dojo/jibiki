@@ -1,0 +1,105 @@
+#+TITLE: 平曲
+#+JMDICT_ID: 2521260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいきょく
+#+ROMAJI: heikyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2521260-001
+:PROPERTIES:
+:TEXT: 平曲
+:END:
+** Reading rd-2521260-001
+:PROPERTIES:
+:TEXT: へいきょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2521260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 136b390fcb16d6ee07a2efd4ac7747aa96dc8b21c63f73736e276585ab3f8a4f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chanting of the Heike Monogatari to biwa accompaniment
+** Ukrainian glosses
+*** uk-s-2521260-001-001
+:PROPERTIES:
+:END:
+- text :: хейкьоку; спів «Хейке моноґатарі» під біву
+** Learner notes
+*** note-s-2521260-001-001
+:PROPERTIES:
+:END:
+- UK :: Виконували сліпі мандрівні співці; розквіт припав на XIII–XV століття, жанр вплинув на пізніший оповідний спів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2521260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平曲は盲目の琵琶法師によって語り継がれた。
+- READING :: へいきょくはもうもくのびわほうしによってかたりつがれた。
+- UK :: Хейкьоку передавали з покоління в покоління сліпі співці з бівою.
+- FOCUS :: 平曲
+
+* Sense s-2521260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6ab6d5637ec51de27135a7d009c9dc4c938b4bd9615a224638912a3d9af0ca5a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2521260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Heikyoku
+*** en-s-2521260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vertonte Version des Heike-Monogatari (als Gesang zur Biwa)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2521260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2521260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: へいきょく

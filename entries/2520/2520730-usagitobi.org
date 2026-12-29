@@ -1,0 +1,177 @@
+#+TITLE: うさぎ跳び
+#+JMDICT_ID: 2520730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うさぎとび
+#+ROMAJI: usagitobi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2520730-001
+:PROPERTIES:
+:TEXT: うさぎ跳び
+:END:
+** Written form wf-2520730-002
+:PROPERTIES:
+:TEXT: ウサギ跳び
+:END:
+** Written form wf-2520730-003
+:PROPERTIES:
+:TEXT: 兎跳び
+:END:
+** Reading rd-2520730-001
+:PROPERTIES:
+:TEXT: うさぎとび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2520730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5540c38771c3c561eb592cf0785f2a856291a51db2e86b50716aa024f5900fee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- jumping along in a squatting position
+- bunny-hopping
+** Ukrainian glosses
+*** uk-s-2520730-001-001
+:PROPERTIES:
+:END:
+- text :: стрибки навпочіпки; «заячі стрибки»
+** Learner notes
+*** note-s-2520730-001-001
+:PROPERTIES:
+:END:
+- UK :: Колись звична вправа в шкільних спортивних секціях; тепер її вважають шкідливою для колін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2520730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の部活ではうさぎ跳びをさせられた。
+- READING :: むかしのぶかつではうさぎとびをさせられた。
+- UK :: Колись у шкільних секціях змушували стрибати навпочіпки.
+- FOCUS :: うさぎ跳び
+
+* Sense s-2520730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c903889550d589c05068309559537aa82ccfa5b90e601bab1cfc3f20a5f58520
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520730-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hazensprong
+*** en-s-2520730-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hurksprong
+*** en-s-2520730-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gehurkte sprong
+** Ukrainian glosses
+
+* Sense s-2520730-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d6f619f0d88cfb0244b6ad51427553f4eed93eb613f5a0d53f05c1a70efeecd5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520730-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zweibeiniges Hüpfen wie ein Hase
+** Ukrainian glosses
+
+* Sense s-2520730-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b229520ee17fed35d5df21ca3b2fc1499c99c1fa8db71c95edbd88eec85b15e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2520730-004-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: juego del salto de conejo (saltar hacia adelante con los dos pies juntos)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2520730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2520730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: うさぎとび
+** Accent accent-rd-2520730-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2520730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: うさぎとび

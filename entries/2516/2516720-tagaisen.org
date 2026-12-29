@@ -1,0 +1,105 @@
+#+TITLE: 互先
+#+JMDICT_ID: 2516720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たがいせん
+#+ROMAJI: tagaisen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2516720-001
+:PROPERTIES:
+:TEXT: 互先
+:END:
+** Reading rd-2516720-001
+:PROPERTIES:
+:TEXT: たがいせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2516720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 42ae896fd1de35b843050ff4823e9ba183e8c3e6be8ca5dc61b3e9bf21aa634e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- even game (esp. in go)
+** Ukrainian glosses
+*** uk-s-2516720-001-001
+:PROPERTIES:
+:END:
+- text :: гра на рівних; гра без фори
+** Learner notes
+*** note-s-2516720-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін ґо: суперники рівної сили грають без каменів-фори, від партії до партії міняючись кольором; чорні віддають комі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2516720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二人は実力が同じくらいなので、互先で打った。
+- READING :: ふたりはじつりょくがおなじくらいなので、たがいせんでうった。
+- UK :: Сили в них були майже рівні, тож вони грали на рівних.
+- FOCUS :: 互先
+
+* Sense s-2516720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74a17b302ce41c7912e0f2587198b7518bbbc451412b0601b23daf4457109ce9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2516720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Spiel ohne Vorgabe
+*** en-s-2516720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wechsel des Anzugs (bei gleich starken Spielern)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2516720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2516720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: たがいせん
