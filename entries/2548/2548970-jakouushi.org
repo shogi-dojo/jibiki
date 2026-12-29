@@ -1,0 +1,132 @@
+#+TITLE: 麝香牛
+#+JMDICT_ID: 2548970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゃこううし
+#+ROMAJI: jakouushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2548970-001
+:PROPERTIES:
+:TEXT: 麝香牛
+:END:
+** Reading rd-2548970-001
+:PROPERTIES:
+:TEXT: じゃこううし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2548970-002
+:PROPERTIES:
+:TEXT: ジャコウウシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2548970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0aefbfd054f4d19f7bf819c922f6b90b41b0419a938da770d081db6ce3054c2e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- muskox (Ovibos moschatus)
+- musk ox
+** Ukrainian glosses
+*** uk-s-2548970-001-001
+:PROPERTIES:
+:END:
+- text :: вівцебик; мускусний бик (Ovibos moschatus)
+** Learner notes
+*** note-s-2548970-001-001
+:PROPERTIES:
+:END:
+- UK :: Попри назву, ближчий до кіз і баранів, ніж до биків; у разі небезпеки стадо стає колом, захищаючи телят.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2548970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ジャコウウシは寒い北極圏にすんでいる。
+- READING :: じゃこううしはさむいほっきょくけんにすんでいる。
+- UK :: Вівцебики живуть у холодній Арктиці.
+- FOCUS :: ジャコウウシ
+
+* Sense s-2548970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a646d1e748cdc9a9dd304ad23961c04dc874811d89ed8b32bfa99eb6b4c3f4fa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2548970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Moschusochse
+*** en-s-2548970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ovibos moschatus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2548970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2548970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: じゃこううし
+** Accent accent-rd-2548970-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2548970-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ジャコウウシ

@@ -1,0 +1,98 @@
+#+TITLE: スロベニア語
+#+JMDICT_ID: 2554160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スロベニアご
+#+ROMAJI: surobeniago
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2554160-001
+:PROPERTIES:
+:TEXT: スロベニア語
+:END:
+** Reading rd-2554160-001
+:PROPERTIES:
+:TEXT: スロベニアご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2554160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 263cd9ab4fa612e275b6b9f57071fe072032bc107636b1b4f11ddf0ed881869f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Slovenian (language)
+- Slovene
+** Ukrainian glosses
+*** uk-s-2554160-001-001
+:PROPERTIES:
+:END:
+- text :: словенська мова
+** Learner notes
+*** note-s-2554160-001-001
+:PROPERTIES:
+:END:
+- UK :: Південнослов'янська мова з рідкісною рисою — двоїною (双数), окремою граматичною формою для двох осіб чи предметів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2554160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: スロベニア語には双数という文法がある。
+- READING :: すろべにあごにはそうすうというぶんぽうがある。
+- UK :: У словенській мові є граматична категорія двоїни.
+- FOCUS :: スロベニア語
+
+* Sense s-2554160-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 897d0ea23d7e1438c876f2be33636544923fb294522ee734638ea308cdc90525
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2554160-002-001
+:PROPERTIES:
+:LANG: slv
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: slovenščina
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2554160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2554160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: スロベニアご

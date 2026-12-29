@@ -1,0 +1,116 @@
+#+TITLE: 手脚
+#+JMDICT_ID: 2551970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅきゃく
+#+ROMAJI: shukyaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2551970-001
+:PROPERTIES:
+:TEXT: 手脚
+:END:
+** Reading rd-2551970-001
+:PROPERTIES:
+:TEXT: しゅきゃく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2551970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 160d8dba23ba5e387bada3fb59835741abbf7f58f789cc3048dc7633cb26a3c5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 手足・1
+** English glosses
+- hands and feet
+** Ukrainian glosses
+*** uk-s-2551970-001-001
+:PROPERTIES:
+:END:
+- text :: руки й ноги; кінцівки
+** Learner notes
+*** note-s-2551970-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, рідкісне слово; у звичайному мовленні кажуть 手足 (てあし).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2551970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 検査で手脚の筋力を測定する。
+- READING :: けんさでしゅきゃくのきんりょくをそくていする。
+- UK :: Під час обстеження вимірюють м'язову силу рук і ніг.
+- FOCUS :: 手脚
+
+* Sense s-2551970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cc3451c904f437491bbf8cb6756414742513ef31af8e11c027527cf5449ca962
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2551970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hand und Fuß
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2551970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2551970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: しゅきゃく
+** Accent accent-rd-2551970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2551970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: しゅきゃく

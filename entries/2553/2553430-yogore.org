@@ -1,0 +1,108 @@
+#+TITLE: 汚
+#+JMDICT_ID: 2553430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: よごれ
+#+ROMAJI: yogore
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2553430-001
+:PROPERTIES:
+:TEXT: 汚
+:END:
+** Reading rd-2553430-001
+:PROPERTIES:
+:TEXT: よごれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2553430-002
+:PROPERTIES:
+:TEXT: ヨゴレ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2553430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: afcff9c63727cc458d8766a262d7c7bf90c2ed53bb77f9290d3c3cb9aefcd25b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 汚鮫・よごれざめ
+- オーシャニックホワイトティップシャーク
+** English glosses
+- oceanic whitetip shark (Carcharhinus longimanus)
+** Ukrainian glosses
+*** uk-s-2553430-001-001
+:PROPERTIES:
+:END:
+- text :: довгокрила акула; океанічна білопера акула (Carcharhinus longimanus)
+** Learner notes
+*** note-s-2553430-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою ヨゴレ («бруд»). Акула відкритого океану з довгими заокругленими грудними плавцями; вважається небезпечною для людей.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2553430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヨゴレは外洋にすむサメで、胸びれの先が白い。
+- READING :: よごれはがいようにすむさめで、むなびれのさきがしろい。
+- UK :: Довгокрила акула живе у відкритому океані, кінчики її грудних плавців білі.
+- FOCUS :: ヨゴレ
+
+* Pronunciation
+** Accent accent-rd-2553430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2553430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: よごれ
+** Accent accent-rd-2553430-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2553430-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ヨゴレ

@@ -1,0 +1,154 @@
+#+TITLE: 端黒
+#+JMDICT_ID: 2553850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ツマグロ
+#+ROMAJI: tsumaguro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2553850-001
+:PROPERTIES:
+:TEXT: 端黒
+:END:
+** Written form wf-2553850-002
+:PROPERTIES:
+:TEXT: 妻黒
+:END:
+** Reading rd-2553850-001
+:PROPERTIES:
+:TEXT: ツマグロ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2553850-002
+:PROPERTIES:
+:TEXT: つまぐろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2553850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e289c477263453a7714621e60caffd790852f4e56891e652d2afb8b5c23062f8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- blacktip reef shark (Carcharhinus melanopterus)
+** Ukrainian glosses
+*** uk-s-2553850-001-001
+:PROPERTIES:
+:END:
+- text :: чорнопера рифова акула (Carcharhinus melanopterus)
+** Learner notes
+*** note-s-2553850-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою. Одна з найчастіших акул біля коралових рифів, зокрема на Окінаві; дайверам добре знайома.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2553850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ツマグロは浅いサンゴ礁でよく見かけるサメだ。
+- READING :: つまぐろはあさいさんごしょうでよくみかけるさめだ。
+- UK :: Чорнопера рифова акула — акула, яку часто бачать на мілких коралових рифах.
+- FOCUS :: ツマグロ
+
+* Sense s-2553850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b435c27aed4f6d61953fdbdf86c9c29bca4f3f24c13dfdb8009d6f2f32993812
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+*** Sense information
+- original meaning
+** English glosses
+- black tip
+** Ukrainian glosses
+*** uk-s-2553850-002-001
+:PROPERTIES:
+:END:
+- text :: чорний кінчик; чорний край
+** Learner notes
+*** note-s-2553850-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле значення: чорне забарвлення на кінці чогось, наприклад крила чи плавця; збереглося в назвах тварин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2553850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: df0db4797cc8635ee210c6d87806452e91a7c811043b372fc805e88af36d522e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2553850-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: чёрный ободок, чёрная кайма
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2553850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2553850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ツマグロ
+** Accent accent-rd-2553850-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2553850-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: つまぐろ
