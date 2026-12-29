@@ -1,0 +1,111 @@
+#+TITLE: 権瑞
+#+JMDICT_ID: 2635990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごんずい
+#+ROMAJI: gonzui
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2635990-001
+:PROPERTIES:
+:TEXT: 権瑞
+:END:
+** Reading rd-2635990-001
+:PROPERTIES:
+:TEXT: ごんずい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2635990-002
+:PROPERTIES:
+:TEXT: ゴンズイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2635990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5dedb1182c8474f2aa84178867843a36e5186df7013f7b970e34fe785ac69415
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2635990-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text :: Plotosus
+** English glosses
+- striped eel catfish (Plotosus lineatus)
+** Ukrainian glosses
+*** uk-s-2635990-001-001
+:PROPERTIES:
+:END:
+- text :: смугастий вугроподібний сом (Plotosus lineatus)
+** Learner notes
+*** note-s-2635990-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2635990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 権瑞のとげには毒がある。
+- READING :: ごんずいのとげにはどくがある。
+- UK :: Колючки смугастого вугроподібного сома отруйні.
+- FOCUS :: 権瑞
+
+* Pronunciation
+** Accent accent-rd-2635990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2635990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ごんずい
+** Accent accent-rd-2635990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2635990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゴンズイ

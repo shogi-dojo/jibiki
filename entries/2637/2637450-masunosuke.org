@@ -1,0 +1,145 @@
+#+TITLE: 鱒の介
+#+JMDICT_ID: 2637450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ますのすけ
+#+ROMAJI: masunosuke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2637450-001
+:PROPERTIES:
+:TEXT: 鱒の介
+:END:
+** Written form wf-2637450-002
+:PROPERTIES:
+:TEXT: 鱒之介
+:END:
+** Reading rd-2637450-001
+:PROPERTIES:
+:TEXT: ますのすけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2637450-002
+:PROPERTIES:
+:TEXT: マスノスケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2637450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b56d2dc95a3b33ffc456969271a8ebce45e5d6cdb977c338c2cc970c8fc4edac
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- chinook salmon (Oncorhynchus tshawytscha)
+- king salmon
+- tyee salmon
+- Columbia River salmon
+- black salmon
+- chub salmon
+- hook bill salmon
+- winter salmon
+- spring salmon
+- quinnat salmon
+- blackmouth
+** Ukrainian glosses
+*** uk-s-2637450-001-001
+:PROPERTIES:
+:END:
+- text :: чавича; королівський лосось (Oncorhynchus tshawytscha)
+** Learner notes
+*** note-s-2637450-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2637450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マスノスケはサケの仲間で一番大きい。
+- READING :: ますのすけはさけのなかまでいちばんおおきい。
+- UK :: Чавича — найбільша серед тихоокеанських лососів.
+- FOCUS :: マスノスケ
+
+* Sense s-2637450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 09a15119451c9e4c77f8997ebf09944e3ce31133db60d2785804319219517cf9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2637450-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chinook-Lachs
+*** en-s-2637450-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Oncorhynchus tshawytscha
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2637450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2637450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ますのすけ
+** Accent accent-rd-2637450-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2637450-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: マスノスケ

@@ -1,0 +1,83 @@
+#+TITLE: 特性Ｘ線
+#+JMDICT_ID: 2633830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とくせいエックスせん
+#+ROMAJI: tokuseiekkususen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2633830-001
+:PROPERTIES:
+:TEXT: 特性Ｘ線
+:END:
+** Written form wf-2633830-002
+:PROPERTIES:
+:TEXT: 特性エックス線
+:END:
+** Reading rd-2633830-001
+:PROPERTIES:
+:TEXT: とくせいエックスせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2633830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d0415c177c619cbf8a6ff6fab2c6fce731d2d2146e1ace6b0737c1a0ae129840
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- characteristic X-ray
+** Ukrainian glosses
+*** uk-s-2633830-001-001
+:PROPERTIES:
+:END:
+- text :: характеристичне рентгенівське випромінювання
+** Learner notes
+*** note-s-2633830-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2633830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 特性Ｘ線で物質に含まれる元素がわかる。
+- READING :: とくせいえっくすせんでぶっしつにふくまれるげんそがわかる。
+- UK :: За характеристичним рентгенівським випромінюванням визначають склад елементів речовини.
+- FOCUS :: 特性Ｘ線
+
+* Pronunciation
+** Accent accent-rd-2633830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2633830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とくせいエックスせん

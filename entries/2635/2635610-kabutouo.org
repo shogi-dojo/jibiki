@@ -1,0 +1,161 @@
+#+TITLE: 兜魚
+#+JMDICT_ID: 2635610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かぶとうお
+#+ROMAJI: kabutouo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2635610-001
+:PROPERTIES:
+:TEXT: 兜魚
+:END:
+** Written form wf-2635610-002
+:PROPERTIES:
+:TEXT: 冑魚
+:END:
+** Reading rd-2635610-001
+:PROPERTIES:
+:TEXT: かぶとうお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2635610-002
+:PROPERTIES:
+:TEXT: カブトウオ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2635610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3fd78be5eb07a4759b190a739a387233b0a5eef9cee2b2f665f9999ff24d7e69
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- large-headed midnight fish (Poromitra crassiceps)
+** Ukrainian glosses
+*** uk-s-2635610-001-001
+:PROPERTIES:
+:END:
+- text :: глибоководна риба Poromitra crassiceps
+** Learner notes
+*** note-s-2635610-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2635610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カブトウオは深い海にすむ。
+- READING :: かぶとうおはふかいうみにすむ。
+- UK :: Ця риба живе на великих глибинах.
+- FOCUS :: カブトウオ
+
+* Sense s-2635610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5e9ea5452068f8dfa61e4cf90237172f05caf35894c2b83a1dcd9dd593b74a01
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 甲冑魚
+** English glosses
+- armored fish
+- armoured fish
+** Ukrainian glosses
+*** uk-s-2635610-002-001
+:PROPERTIES:
+:END:
+- text :: панцирна риба
+** Learner notes
+*** note-s-2635610-002-001
+:PROPERTIES:
+:END:
+- UK :: Палеонтологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2635610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 514f31a3d22f2360a2b3928c416d6b995f1d129dce185b49e47784e2f743fe57
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2635610-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Panzerfische
+*** en-s-2635610-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Plaodermi
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2635610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2635610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かぶとうお
+** Accent accent-rd-2635610-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2635610-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: カブトウオ

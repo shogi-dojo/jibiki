@@ -1,0 +1,105 @@
+#+TITLE: 金時鯛
+#+JMDICT_ID: 2635710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きんときだい
+#+ROMAJI: kintokidai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2635710-001
+:PROPERTIES:
+:TEXT: 金時鯛
+:END:
+** Reading rd-2635710-001
+:PROPERTIES:
+:TEXT: きんときだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2635710-002
+:PROPERTIES:
+:TEXT: キントキダイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2635710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 18fa3dba32c890aab0febd8cb9b61b313e075114b56af5669eb30373a9b1fe13
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- red bigeye (Priacanthus macracanthus)
+** Ukrainian glosses
+*** uk-s-2635710-001-001
+:PROPERTIES:
+:END:
+- text :: червоний великоокий окунь (Priacanthus macracanthus)
+** Learner notes
+*** note-s-2635710-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2635710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キントキダイは体が赤くて目が大きい。
+- READING :: きんときだいはからだがあかくてめがおおきい。
+- UK :: Великоокий окунь червоний і має великі очі.
+- FOCUS :: キントキダイ
+
+* Pronunciation
+** Accent accent-rd-2635710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2635710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きんときだい
+** Accent accent-rd-2635710-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2635710-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: キントキダイ

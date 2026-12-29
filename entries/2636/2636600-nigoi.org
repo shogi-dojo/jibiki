@@ -1,0 +1,149 @@
+#+TITLE: 似鯉
+#+JMDICT_ID: 2636600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にごい
+#+ROMAJI: nigoi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2636600-001
+:PROPERTIES:
+:TEXT: 似鯉
+:END:
+** Reading rd-2636600-001
+:PROPERTIES:
+:TEXT: にごい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2636600-002
+:PROPERTIES:
+:TEXT: ニゴイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2636600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2d9aae7cf0cee40ca87b8339bd79c612a6b991de6f762a2fb2bdb248c04ec489
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Hemibarbus barbus (species of cyprinid)
+** Ukrainian glosses
+*** uk-s-2636600-001-001
+:PROPERTIES:
+:END:
+- text :: коропова риба Hemibarbus barbus
+** Learner notes
+*** note-s-2636600-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2636600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ニゴイは鯉に似ているが体が細い。
+- READING :: にごいはこいににているがからだがほそい。
+- UK :: Ця риба схожа на коропа, але тонша.
+- FOCUS :: ニゴイ
+
+* Sense s-2636600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fe8e9e82932e3bed96db6ea06fe1a0ba1b8846bfda14b894a42087d90cf9bce4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2636600-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} Hemibarbus barbus
+** Ukrainian glosses
+
+* Sense s-2636600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 939d2f6654ee718ebe6a0da17d173c59d50024e93439924bced12ff54cfd6592
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2636600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Barbe
+*** en-s-2636600-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hemibarbus barbus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2636600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2636600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: にごい
+** Accent accent-rd-2636600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2636600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ニゴイ
