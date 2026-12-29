@@ -1,0 +1,153 @@
+#+TITLE: 出居
+#+JMDICT_ID: 2586810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いでい
+#+ROMAJI: idei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2586810-001
+:PROPERTIES:
+:TEXT: 出居
+:END:
+** Reading rd-2586810-001
+:PROPERTIES:
+:TEXT: いでい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2586810-002
+:PROPERTIES:
+:TEXT: でい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2586810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 87ae69356a35d9e22a9e2c8212fc2223d96daf84fc60314575b75b3c1a9bca7f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- sitting outdoors
+** Ukrainian glosses
+*** uk-s-2586810-001-001
+:PROPERTIES:
+:END:
+- text :: сидіння просто неба
+** Learner notes
+*** note-s-2586810-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2586810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b48ff638f97f95b8c425b696b3a0f999d56a0230c5eb6e81ab7e0aa7d3b3fa73
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 寝殿造り
+** English glosses
+- room that served both as a reception room and as a living room in a Heian-period mansion
+** Ukrainian glosses
+*** uk-s-2586810-002-001
+:PROPERTIES:
+:END:
+- text :: вітальня-житлова кімната в садибі доби Хейан
+** Learner notes
+*** note-s-2586810-002-001
+:PROPERTIES:
+:END:
+- UK :: Кімната, що слугувала і для гостей, і для родини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2586810-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 客は出居に通されて、主人を待った。
+- READING :: きゃくはいでいにとおされて、しゅじんをまった。
+- UK :: Гостя провели до вітальні, і він чекав на господаря.
+- FOCUS :: 出居
+
+* Sense s-2586810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0430cf063e1756f8d4c26e3ffe401b5b6a8b669898f39ac349622d32e6a921bf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- temporary sitting place installed in the garden at the imperial court, used on the occasion of archery or sumo ceremonies
+** Ukrainian glosses
+*** uk-s-2586810-003-001
+:PROPERTIES:
+:END:
+- text :: тимчасове місце в саду імператорського двору
+** Learner notes
+*** note-s-2586810-003-001
+:PROPERTIES:
+:END:
+- UK :: Встановлювали на церемонії стрільби з лука чи сумо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2586810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2586810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いでい
+** Accent accent-rd-2586810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2586810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: でい

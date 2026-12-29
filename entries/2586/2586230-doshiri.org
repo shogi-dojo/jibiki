@@ -1,0 +1,134 @@
+#+TITLE: どしり
+#+JMDICT_ID: 2586230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: どしり
+#+ROMAJI: doshiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2586230-001
+:PROPERTIES:
+:TEXT: どしり
+:NO_KANJI: false
+:END:
+** Reading rd-2586230-002
+:PROPERTIES:
+:TEXT: ドシリ
+:NO_KANJI: false
+:END:
+
+* Sense s-2586230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2d1e5a285393a2618e0e21f50c8f21f2bd6c95fc5629d7f89fca378066fd0a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- adv
+*** Miscellaneous and register
+- on-mim
+*** Cross-references
+- どしん
+** English glosses
+- sound of a heavy object falling
+** Ukrainian glosses
+*** uk-s-2586230-001-001
+:PROPERTIES:
+:END:
+- text :: гуп (звук падіння важкого)
+** Learner notes
+*** note-s-2586230-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2586230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 重い荷物がどしりと床に落ちた。
+- READING :: おもいにもつがどしりとゆかにおちた。
+- UK :: Важка валіза гупнула на підлогу.
+- FOCUS :: どしり
+
+* Pronunciation
+** Accent accent-rd-2586230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2586230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: どしり
+** Accent accent-rd-2586230-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2586230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: どしり
+** Accent accent-rd-2586230-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2586230-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ドシリ
+** Accent accent-rd-2586230-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2586230-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ドシリ

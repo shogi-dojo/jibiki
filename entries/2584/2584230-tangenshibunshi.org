@@ -1,0 +1,105 @@
+#+TITLE: 単原子分子
+#+JMDICT_ID: 2584230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんげんしぶんし
+#+ROMAJI: tangenshibunshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2584230-001
+:PROPERTIES:
+:TEXT: 単原子分子
+:END:
+** Reading rd-2584230-001
+:PROPERTIES:
+:TEXT: たんげんしぶんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2584230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5476e34da48aa82dfa58a3e9ca42e2aff96734fdb8f29ecbef7b38017d482379
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- monoatomic molecule
+** Ukrainian glosses
+*** uk-s-2584230-001-001
+:PROPERTIES:
+:END:
+- text :: одноатомна молекула
+** Learner notes
+*** note-s-2584230-001-001
+:PROPERTIES:
+:END:
+- UK :: Молекула з одного атома, як у благородних газів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2584230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ヘリウムは単原子分子だ。
+- READING :: へりうむはたんげんしぶんしだ。
+- UK :: Гелій складається з одноатомних молекул.
+- FOCUS :: 単原子分子
+
+* Sense s-2584230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 86eb4d4319d41f9a652df11431f95eb406891e2400fb31b082da227f2b3c7ab3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2584230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: monoatomares Molekül
+*** en-s-2584230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einatomiges Molekül (bei Edelgasen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2584230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2584230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たんげんしぶんし

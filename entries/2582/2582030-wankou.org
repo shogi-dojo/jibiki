@@ -1,0 +1,120 @@
+#+TITLE: ワン公
+#+JMDICT_ID: 2582030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ワンこう
+#+ROMAJI: wankou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2582030-001
+:PROPERTIES:
+:TEXT: ワン公
+:END:
+** Written form wf-2582030-002
+:PROPERTIES:
+:TEXT: わん公
+:END:
+** Reading rd-2582030-001
+:PROPERTIES:
+:TEXT: ワンこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- ワン公
+** Reading rd-2582030-002
+:PROPERTIES:
+:TEXT: わんこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- わん公
+
+* Sense s-2582030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 722e275aff85426db7fdd44a9d2ddcb0f135ce7778c315d416c5ef5feb942ee7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+*** Cross-references
+- ワン
+** English glosses
+- dog
+** Ukrainian glosses
+*** uk-s-2582030-001-001
+:PROPERTIES:
+:END:
+- text :: песик; пес
+** Learner notes
+*** note-s-2582030-001-001
+:PROPERTIES:
+:END:
+- UK :: Фамільярне, жартівливе слово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2582030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: うちのワン公はいつも散歩を待っている。
+- READING :: うちのわんこうはいつもさんぽをまっている。
+- UK :: Наш песик завжди чекає на прогулянку.
+- FOCUS :: ワン公
+
+* Sense s-2582030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 621f2c86068212b0c551cf49ccd761d6690d2251c5666cbf4d529ad1c72623bf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2582030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wauwau
+*** en-s-2582030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hündchen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2582030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2582030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: わんこう

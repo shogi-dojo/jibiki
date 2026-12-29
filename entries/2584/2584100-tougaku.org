@@ -1,0 +1,97 @@
+#+TITLE: 東学
+#+JMDICT_ID: 2584100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうがく
+#+ROMAJI: tougaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2584100-001
+:PROPERTIES:
+:TEXT: 東学
+:END:
+** Reading rd-2584100-001
+:PROPERTIES:
+:TEXT: とうがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2584100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ac0a45e0fe56ae77ea96d32b1967b957d27487cbc7fcda747d5a43bb12235a05
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Tonghak (19th century Korean religious movement)
+** Ukrainian glosses
+*** uk-s-2584100-001-001
+:PROPERTIES:
+:END:
+- text :: Тонхак (корейський релігійний рух XIX ст.)
+** Learner notes
+*** note-s-2584100-001-001
+:PROPERTIES:
+:END:
+- UK :: «Східне вчення», що протиставляло себе західному християнству.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2584100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 東学は朝鮮の農民の間に広まった。
+- READING :: とうがくはちょうせんののうみんのあいだにひろまった。
+- UK :: Учення Тонхак поширилося серед корейських селян.
+- FOCUS :: 東学
+
+* Sense s-2584100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4d7b39936c8137efd86687b4d43d155b7c390defe2d44352a42067f2c21f14f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2584100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Donghak (nationalistisch-religiöse Bewegung in Korea; geründet von Choe Che-U; Vorläufer der Chondogyo)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2584100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2584100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とうがく

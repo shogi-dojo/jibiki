@@ -1,0 +1,112 @@
+#+TITLE: 台替わり
+#+JMDICT_ID: 2581120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいがわり
+#+ROMAJI: daigawari
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2581120-001
+:PROPERTIES:
+:TEXT: 台替わり
+:END:
+** Written form wf-2581120-002
+:PROPERTIES:
+:TEXT: 台替り
+:END:
+** Reading rd-2581120-001
+:PROPERTIES:
+:TEXT: だいがわり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2581120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4acaedbaa51cc72bdbcf38850025ec0b262cb83434513ef7a555ba898e55f70d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Antonyms
+- 台割れ
+** English glosses
+- a rise above a certain level (of a stock price, etc.)
+** Ukrainian glosses
+*** uk-s-2581120-001-001
+:PROPERTIES:
+:END:
+- text :: перехід через рубіж (про ціну акцій)
+** Learner notes
+*** note-s-2581120-001-001
+:PROPERTIES:
+:END:
+- UK :: Біржовий термін: курс піднімається понад певний рівень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2581120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 株価が千円台に台替わりした。
+- READING :: かぶかがせんえんだいにだいがわりした。
+- UK :: Курс акцій перетнув рубіж у тисячу єн.
+- FOCUS :: 台替わりした
+
+* Sense s-2581120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 865f1267cef5ef380f81fb19f0d42bd150ec58fd4eb10e36b721222bd244304b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2581120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stufenweise ändern
+*** en-s-2581120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stufenweise Änderung (z.B. Preisänderung in einer Stufe von 10 ￥)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2581120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2581120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: だいがわり

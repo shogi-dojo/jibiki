@@ -1,0 +1,106 @@
+#+TITLE: 東日本
+#+JMDICT_ID: 2582300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひがしにほん
+#+ROMAJI: higashinihon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2582300-001
+:PROPERTIES:
+:TEXT: 東日本
+:END:
+** Reading rd-2582300-001
+:PROPERTIES:
+:TEXT: ひがしにほん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2582300-002
+:PROPERTIES:
+:TEXT: ひがしにっぽん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2582300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f6540ca59a3db81ee85ffbb783507a92269bb858ce73a3b66abb8a1f22884f4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 西日本
+** English glosses
+- eastern Japan (usu. east of the Chūbu region)
+** Ukrainian glosses
+*** uk-s-2582300-001-001
+:PROPERTIES:
+:END:
+- text :: Східна Японія
+** Learner notes
+*** note-s-2582300-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай частина країни на схід від регіону Тюбу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2582300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 東日本では電気の周波数が五十ヘルツだ。
+- READING :: ひがしにほんではでんきのしゅうはすうがごじゅっへるつだ。
+- UK :: У Східній Японії частота струму — п'ятдесят герц.
+- FOCUS :: 東日本
+
+* Sense s-2582300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 868bc042883bbab24d009b00f3cbee33c6171ebb2d82f82fc9606f7db9255233
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2582300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ostjapan (Ostteil Japans mit den Regionen Kantō, Tōhoku und Hokkaidō)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2582300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2582300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひがしにほん

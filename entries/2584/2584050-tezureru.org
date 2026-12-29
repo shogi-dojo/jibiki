@@ -1,0 +1,128 @@
+#+TITLE: 手擦れる
+#+JMDICT_ID: 2584050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てずれる
+#+ROMAJI: tezureru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2584050-001
+:PROPERTIES:
+:TEXT: 手擦れる
+:END:
+** Written form wf-2584050-002
+:PROPERTIES:
+:TEXT: 手摩れる
+:END:
+** Written form wf-2584050-003
+:PROPERTIES:
+:TEXT: 手ずれる
+:END:
+** Reading rd-2584050-001
+:PROPERTIES:
+:TEXT: てずれる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2584050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3431b54e0f72fe7725b406be76747702d25cb141821607bee5570d85964484ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+** English glosses
+- to have become worn
+** Ukrainian glosses
+*** uk-s-2584050-001-001
+:PROPERTIES:
+:END:
+- text :: затертися від рук; зноситися
+** Learner notes
+*** note-s-2584050-001-001
+:PROPERTIES:
+:END:
+- UK :: Про речі, які багато тримали в руках.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2584050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父の辞書はすっかり手擦れている。
+- READING :: そふのじしょはすっかりてずれている。
+- UK :: Дідусів словник геть затертий від рук.
+- FOCUS :: 手擦れて
+
+* Sense s-2584050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74cc20b73a54a3e2c0ddba2de2c4a59d114f735f7b2c824888964fc935de3c65
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+** English glosses
+- to be used to the ways of the world
+** Ukrainian glosses
+*** uk-s-2584050-002-001
+:PROPERTIES:
+:END:
+- text :: набратися життєвого досвіду
+** Learner notes
+*** note-s-2584050-002-001
+:PROPERTIES:
+:END:
+- UK :: Переносне значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2584050-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4ae00175b154c1777734f7ec7b75f4faf809948c08674d07b90ae8ac06360246
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2584050-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: durch Anfassen mit der Hand abreiben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2584050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2584050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: てずれる

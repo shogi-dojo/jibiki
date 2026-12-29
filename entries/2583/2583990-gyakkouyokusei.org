@@ -1,0 +1,81 @@
+#+TITLE: 逆向抑制
+#+JMDICT_ID: 2583990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぎゃっこうよくせい
+#+ROMAJI: gyakkouyokusei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2583990-001
+:PROPERTIES:
+:TEXT: 逆向抑制
+:END:
+** Reading rd-2583990-001
+:PROPERTIES:
+:TEXT: ぎゃっこうよくせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2583990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b913ab02a4bc24661a643b0a333558375b909356dbab2768f47085103753289
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 順向抑制
+** English glosses
+- retroactive inhibition
+** Ukrainian glosses
+*** uk-s-2583990-001-001
+:PROPERTIES:
+:END:
+- text :: ретроактивне гальмування
+** Learner notes
+*** note-s-2583990-001-001
+:PROPERTIES:
+:END:
+- UK :: Явище, коли нове вивчене витісняє старе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2583990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい暗証番号を覚えて古い番号を忘れたのは逆向抑制だ。
+- READING :: あたらしいあんしょうばんごうをおぼえてふるいばんごうをわすれたのはぎゃっこうよくせいだ。
+- UK :: Коли вивчив новий ПІН-код і забув старий, це ретроактивне гальмування.
+- FOCUS :: 逆向抑制
+
+* Pronunciation
+** Accent accent-rd-2583990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2583990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぎゃっこうよくせい

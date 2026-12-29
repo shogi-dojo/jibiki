@@ -1,0 +1,88 @@
+#+TITLE: 東の対
+#+JMDICT_ID: 2586350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひがしのたい
+#+ROMAJI: higashinotai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2586350-001
+:PROPERTIES:
+:TEXT: 東の対
+:END:
+** Reading rd-2586350-001
+:PROPERTIES:
+:TEXT: ひがしのたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2586350-002
+:PROPERTIES:
+:TEXT: ひんがしのたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2586350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e29df87d28ee28ba9a38b653cbf57f756a2bbc304a40f6e4a0a312cb10b1cd6b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 寝殿造
+** English glosses
+- eastern side house (in traditional palatial-style architecture)
+** Ukrainian glosses
+*** uk-s-2586350-001-001
+:PROPERTIES:
+:END:
+- text :: східний флігель
+** Learner notes
+*** note-s-2586350-001-001
+:PROPERTIES:
+:END:
+- UK :: Бічний будинок на схід від головного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2586350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 東の対では子どもたちが遊んでいた。
+- READING :: ひがしのたいではこどもたちがあそんでいた。
+- UK :: У східному флігелі гралися діти.
+- FOCUS :: 東の対
+
+* Pronunciation
+** Accent accent-rd-2586350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2586350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひがしのたい
