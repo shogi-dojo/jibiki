@@ -29,7 +29,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: e167e6fe0fe959bc695aa01ab65742d86300501a60c2f299f9f078ee08b53c5b
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -49,21 +48,12 @@
 - UK :: Дія від 沈める.
 - LEVEL :: advanced
 - REGISTER :: neutral
-** Examples
-*** ex-2600730-001-001
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 網に沈めをつけて海に入れた。
-- READING :: あみにしずめをつけてうみにいれた。
-- UK :: Ми почепили на сітку грузило й закинули в море.
-- FOCUS :: 沈め
 
 * Sense s-2600730-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 245ecb223484f72199dfa6f7f11ec36b4b9427aca0e7583c27ffce54cd050279
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -80,9 +70,19 @@
 *** note-s-2600730-002-001
 :PROPERTIES:
 :END:
-- UK :: Друге значення.
+- UK :: Грузило для сітки чи вудки.
 - LEVEL :: advanced
 - REGISTER :: neutral
+** Examples
+*** ex-2600730-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 網に沈めをつけて海に入れた。
+- READING :: あみにしずめをつけてうみにいれた。
+- UK :: Ми почепили на сітку грузило й закинули в море.
+- FOCUS :: 沈め
 
 * Sense s-2600730-003
 :PROPERTIES:
