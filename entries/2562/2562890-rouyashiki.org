@@ -1,0 +1,114 @@
+#+TITLE: 牢屋敷
+#+JMDICT_ID: 2562890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろうやしき
+#+ROMAJI: rouyashiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2562890-001
+:PROPERTIES:
+:TEXT: 牢屋敷
+:END:
+** Reading rd-2562890-001
+:PROPERTIES:
+:TEXT: ろうやしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2562890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bcf351befaf7dc8bdd0911b8f55fa8393e9854660bc6b95b7f835201632e9529
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- precinct of a jail
+- vicinity of a prison
+** Ukrainian glosses
+*** uk-s-2562890-001-001
+:PROPERTIES:
+:END:
+- text :: територія в'язниці; тюремний двір (доба Едо)
+** Learner notes
+*** note-s-2562890-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне слово про огороджену територію тюрми.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2562890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この辺りには江戸時代の牢屋敷があった。
+- READING :: このあたりにはえどじだいのろうやしきがあった。
+- UK :: Тут колись була в'язниця доби Едо.
+- FOCUS :: 牢屋敷
+
+* Sense s-2562890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a4869b7c616d32f474ab45f86f2a76492a0d76ec3a060eec2d85502ed356ccb3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2562890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kerker
+*** en-s-2562890-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zuchthaus
+*** en-s-2562890-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gefängnis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2562890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2562890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ろうやしき

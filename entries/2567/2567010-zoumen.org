@@ -1,0 +1,107 @@
+#+TITLE: 蔵面
+#+JMDICT_ID: 2567010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぞうめん
+#+ROMAJI: zoumen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2567010-001
+:PROPERTIES:
+:TEXT: 蔵面
+:END:
+** Written form wf-2567010-002
+:PROPERTIES:
+:TEXT: 造面
+:END:
+** Written form wf-2567010-003
+:PROPERTIES:
+:TEXT: 雑面
+:END:
+** Reading rd-2567010-001
+:PROPERTIES:
+:TEXT: ぞうめん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2567010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0fe4338048ab53da8eeecdf8d205ef5ea5eb0007f08188c9f0def7b7af4c3194
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 舞楽
+** English glosses
+- rectangular bugaku mask made of thick paper and white silk with facial features drawn on it
+** Ukrainian glosses
+*** uk-s-2567010-001-001
+:PROPERTIES:
+:END:
+- text :: паперова маска дзомен
+** Learner notes
+*** note-s-2567010-001-001
+:PROPERTIES:
+:END:
+- UK :: Прямокутна маска бугаку з цупкого паперу й шовку з намальованим обличчям.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2567010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 舞楽の舞人が蔵面をつけて舞った。
+- READING :: ぶがくのまいびとがぞうめんをつけてまった。
+- UK :: Танцівник бугаку танцював у паперовій масці.
+- FOCUS :: 蔵面
+
+* Sense s-2567010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 130e2968423b41715b525e5312c38798492ec90c7e425c8f8680fe14dd107316
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2567010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bugaku-Maske mit abstrahierten Gesichtszügen auf mit weißer Seide bespannter rechteckiger Pappe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2567010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2567010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぞうめん

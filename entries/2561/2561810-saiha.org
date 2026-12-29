@@ -1,0 +1,89 @@
+#+TITLE: 歳破
+#+JMDICT_ID: 2561810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいは
+#+ROMAJI: saiha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2561810-001
+:PROPERTIES:
+:TEXT: 歳破
+:END:
+** Reading rd-2561810-001
+:PROPERTIES:
+:TEXT: さいは
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2561810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9fe1b4c36dcae73630623d2ef19240d2324d3dfb39ce29558be66a4ea65af04
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 八将神
+** English glosses
+- Saiha
+*** en-s-2561810-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: one of the eight gods of the traditional calendar
+** Ukrainian glosses
+*** uk-s-2561810-001-001
+:PROPERTIES:
+:END:
+- text :: Сайха (одне з восьми божеств календаря)
+** Learner notes
+*** note-s-2561810-001-001
+:PROPERTIES:
+:END:
+- UK :: Божество онмьодо, напрямок якого вважали несприятливим для будівництва й переїздів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2561810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 歳破の方角への旅は避けたほうがいいとされる。
+- READING :: さいはのほうがくへのたびはさけたほうがいいとされる。
+- UK :: Подорожувати в бік Сайхи вважають небажаним.
+- FOCUS :: 歳破
+
+* Pronunciation
+** Accent accent-rd-2561810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2561810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さいは

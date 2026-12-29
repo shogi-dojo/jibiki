@@ -1,0 +1,88 @@
+#+TITLE: 辛卯
+#+JMDICT_ID: 2562600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かのとう
+#+ROMAJI: kanotou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2562600-001
+:PROPERTIES:
+:TEXT: 辛卯
+:END:
+** Reading rd-2562600-001
+:PROPERTIES:
+:TEXT: かのとう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2562600-002
+:PROPERTIES:
+:TEXT: しんぼう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2562600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9360229085c4df9b970eeaa0ea8cbe76d557d91ab5f6290b35718b98677a7cfa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 干支・1
+** English glosses
+- Metal Rabbit (28th term of the sexagenary cycle, e.g. 1951, 2011, 2071)
+** Ukrainian glosses
+*** uk-s-2562600-001-001
+:PROPERTIES:
+:END:
+- text :: металевий Кролик (28-й рік циклу)
+** Learner notes
+*** note-s-2562600-001-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, 2011-й.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2562600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 辛卯の年には大きな地震があった。
+- READING :: かのとうのとしにはおおきなじしんがあった。
+- UK :: У рік металевого Кролика стався великий землетрус.
+- FOCUS :: 辛卯
+
+* Pronunciation
+** Accent accent-rd-2562600-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2562600-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しんぼう

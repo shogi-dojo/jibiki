@@ -1,0 +1,114 @@
+#+TITLE: 戊子
+#+JMDICT_ID: 2562570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つちのえね
+#+ROMAJI: tsuchinoene
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2562570-001
+:PROPERTIES:
+:TEXT: 戊子
+:END:
+** Reading rd-2562570-001
+:PROPERTIES:
+:TEXT: つちのえね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2562570-002
+:PROPERTIES:
+:TEXT: ぼし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2562570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 99f371a464499c8a1c9ac1690dbce237e139bcfb309e714241bc3a98da279b6a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 干支・1
+** English glosses
+- Earth Rat (25th term of the sexagenary cycle, e.g. 1948, 2008, 2068)
+** Ukrainian glosses
+*** uk-s-2562570-001-001
+:PROPERTIES:
+:END:
+- text :: земляний Пацюк (25-й рік циклу)
+** Learner notes
+*** note-s-2562570-001-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, 2008-й.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2562570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戊子の年に私は小学校に入った。
+- READING :: つちのえねのとしにわたしはしょうがっこうにはいった。
+- UK :: У рік земляного Пацюка я пішов до школи.
+- FOCUS :: 戊子
+
+* Sense s-2562570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 56388a3a149b4a85a1deb674a2ebcb7aa142cf61953e5032d3ef5c7523483adf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2562570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tsuchi no e Ne
+*** en-s-2562570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Boshi (eines der sechzig Eto)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2562570-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2562570-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぼし

@@ -1,0 +1,88 @@
+#+TITLE: 壬子
+#+JMDICT_ID: 2562800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みずのえね
+#+ROMAJI: mizunoene
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2562800-001
+:PROPERTIES:
+:TEXT: 壬子
+:END:
+** Reading rd-2562800-001
+:PROPERTIES:
+:TEXT: みずのえね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2562800-002
+:PROPERTIES:
+:TEXT: じんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2562800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 78e00adb7e4e4871cab25e2f27d538ea2b306ef4581c6322449ca8e0a3c118cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 干支・1
+** English glosses
+- Water Rat (49th term of the sexagenary cycle, e.g. 1912, 1972, 2032)
+** Ukrainian glosses
+*** uk-s-2562800-001-001
+:PROPERTIES:
+:END:
+- text :: водяний Пацюк (49-й рік циклу)
+** Learner notes
+*** note-s-2562800-001-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, 1972-й і 2032-й.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2562800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 叔父は壬子の年の生まれだ。
+- READING :: おじはみずのえねのとしのうまれだ。
+- UK :: Мій дядько народився в рік водяного Пацюка.
+- FOCUS :: 壬子
+
+* Pronunciation
+** Accent accent-rd-2562800-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2562800-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: じんし

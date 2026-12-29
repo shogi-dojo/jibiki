@@ -1,0 +1,105 @@
+#+TITLE: 種菌
+#+JMDICT_ID: 2563990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たねきん
+#+ROMAJI: tanekin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2563990-001
+:PROPERTIES:
+:TEXT: 種菌
+:END:
+** Reading rd-2563990-001
+:PROPERTIES:
+:TEXT: たねきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2563990-002
+:PROPERTIES:
+:TEXT: しゅきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2563990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19ec3f418dd3bff52a585c4532ed1460bc10ff17965c7c1e98605c814789ddfa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mother (fungal colony used to start fermentation)
+- starter culture
+- seed fungus
+** Ukrainian glosses
+*** uk-s-2563990-001-001
+:PROPERTIES:
+:END:
+- text :: закваска; стартова культура
+** Learner notes
+*** note-s-2563990-001-001
+:PROPERTIES:
+:END:
+- UK :: Грибкова чи бактеріальна культура для бродіння — для саке, місо, натто тощо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2563990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 味噌を作るために、こうじの種菌を買った。
+- READING :: みそをつくるために、こうじのたねきんをかった。
+- UK :: Щоб приготувати місо, я купив закваску кодзі.
+- FOCUS :: 種菌
+
+* Pronunciation
+** Accent accent-rd-2563990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2563990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たねきん
+** Accent accent-rd-2563990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2563990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しゅきん

@@ -1,0 +1,99 @@
+#+TITLE: 親芋
+#+JMDICT_ID: 2565300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おやいも
+#+ROMAJI: oyaimo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2565300-001
+:PROPERTIES:
+:TEXT: 親芋
+:END:
+** Reading rd-2565300-001
+:PROPERTIES:
+:TEXT: おやいも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2565300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3349080aa2cc0196fbe3b72bc99cd3b21b51fde42be14c856df14aacb7fd6494
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mother tuber of a taro
+- taro corm
+- parent taro
+** Ukrainian glosses
+*** uk-s-2565300-001-001
+:PROPERTIES:
+:END:
+- text :: материнська бульба таро
+** Learner notes
+*** note-s-2565300-001-001
+:PROPERTIES:
+:END:
+- UK :: Головна бульба, від якої відростають дрібніші 子芋.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2565300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 里芋の親芋も煮るとおいしい。
+- READING :: さといものおやいももにるとおいしい。
+- UK :: Материнська бульба таро теж смачна у вареному вигляді.
+- FOCUS :: 親芋
+
+* Sense s-2565300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: db8174a14f8628b4e51fb816c033c67e9cb80228248793e18b5a2115fa73e222
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2565300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Taro-Mutterpflanze (die Ausläufer bildet)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2565300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2565300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おやいも

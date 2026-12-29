@@ -1,0 +1,98 @@
+#+TITLE: 八専
+#+JMDICT_ID: 2561890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はっせん
+#+ROMAJI: hassen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2561890-001
+:PROPERTIES:
+:TEXT: 八専
+:END:
+** Reading rd-2561890-001
+:PROPERTIES:
+:TEXT: はっせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2561890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cbf9e8e412d23209bfcb61fc7ed263ce35c051f722442c010cb749c740155c8d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 間日・まび・2
+** English glosses
+- 49th, 51st, 52nd, 54th, 56th, 57th, 58th or 60th day of the sexagenary cycle (said to be inauspicious with a high probability of rain)
+** Ukrainian glosses
+*** uk-s-2561890-001-001
+:PROPERTIES:
+:END:
+- text :: хассен (нещасливі дні 60-денного циклу)
+** Learner notes
+*** note-s-2561890-001-001
+:PROPERTIES:
+:END:
+- UK :: Вісім днів циклу, коли, за повір'ям, часто йде дощ і не варто проводити обряди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2561890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 八専の日は雨が多いと言われる。
+- READING :: はっせんのひはあめがおおいといわれる。
+- UK :: Кажуть, у дні хассен часто йде дощ.
+- FOCUS :: 八専
+
+* Pronunciation
+** Accent accent-rd-2561890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2561890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はっせん
+** Accent accent-rd-2561890-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2561890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はっせん

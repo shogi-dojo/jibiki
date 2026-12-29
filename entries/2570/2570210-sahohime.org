@@ -1,0 +1,174 @@
+#+TITLE: 佐保姫
+#+JMDICT_ID: 2570210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さほひめ
+#+ROMAJI: sahohime
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2570210-001
+:PROPERTIES:
+:TEXT: 佐保姫
+:END:
+** Reading rd-2570210-001
+:PROPERTIES:
+:TEXT: さほひめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2570210-002
+:PROPERTIES:
+:TEXT: さおひめ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2570210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a7e859e16063acd7beb6b532522166226fb818d7ad4f79ca8bbcebba1c475741
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Saohime
+- goddess of Spring
+** Ukrainian glosses
+*** uk-s-2570210-001-001
+:PROPERTIES:
+:END:
+- text :: Сахохіме (богиня весни)
+** Learner notes
+*** note-s-2570210-001-001
+:PROPERTIES:
+:END:
+- UK :: Божество весни з японської поезії; у парі з осінньою 竜田姫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2570210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 佐保姫が来て、野山に花が咲き始めた。
+- READING :: さほひめがきて、のやまにはながさきはじめた。
+- UK :: Прийшла богиня весни, і в полях і горах почали розквітати квіти.
+- FOCUS :: 佐保姫
+
+* Sense s-2570210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5bed12fb9ffa722cd49114f142c9cb976ccc60f8229425b067fecbbad9d23dd9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2570210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Frühlingsgöttin
+** Ukrainian glosses
+
+* Sense s-2570210-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 88373938756f17d361a5e7cc690f189fff27423fdc87972bb17ef438a72ce2dd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2570210-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (кн.) богиня весны
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2570210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2570210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さほひめ
+** Accent accent-rd-2570210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2570210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さほひめ
+** Accent accent-rd-2570210-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2570210-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さおひめ
+** Accent accent-rd-2570210-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2570210-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さおひめ

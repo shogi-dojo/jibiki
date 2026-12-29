@@ -1,0 +1,129 @@
+#+TITLE: 昼行性
+#+JMDICT_ID: 2564080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうこうせい
+#+ROMAJI: chuukousei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2564080-001
+:PROPERTIES:
+:TEXT: 昼行性
+:END:
+** Reading rd-2564080-001
+:PROPERTIES:
+:TEXT: ちゅうこうせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2564080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9085052fc4c9444ae1d70bb0197dab6ed1202bdc8d907d1c3a7b1c050adac9a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- diurnality
+- daytime activity
+** Ukrainian glosses
+*** uk-s-2564080-001-001
+:PROPERTIES:
+:END:
+- text :: денний спосіб життя
+** Learner notes
+*** note-s-2564080-001-001
+:PROPERTIES:
+:END:
+- UK :: Біологічний термін: активність тварини вдень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2564080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9216d906cb790d19deec6cb1650c87894aac82f0bbc0168365f8bf0398ae3767
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+** English glosses
+- diurnal
+** Ukrainian glosses
+*** uk-s-2564080-002-001
+:PROPERTIES:
+:END:
+- text :: денний (про тварин)
+** Learner notes
+*** note-s-2564080-002-001
+:PROPERTIES:
+:END:
+- UK :: Як означення: 昼行性の動物, протилежність 夜行性.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2564080-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: リスは昼行性の動物だ。
+- READING :: りすはちゅうこうせいのどうぶつだ。
+- UK :: Білка — денна тварина.
+- FOCUS :: 昼行性
+
+* Sense s-2564080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a34f18f77d232792e71add6c83008303806df79b2a5f863594ac994bf0485caa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2564080-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tagesaktivität
+*** en-s-2564080-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tagaktiv
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2564080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2564080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちゅうこうせい

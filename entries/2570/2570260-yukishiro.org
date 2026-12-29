@@ -1,0 +1,102 @@
+#+TITLE: 雪代
+#+JMDICT_ID: 2570260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆきしろ
+#+ROMAJI: yukishiro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2570260-001
+:PROPERTIES:
+:TEXT: 雪代
+:END:
+** Written form wf-2570260-002
+:PROPERTIES:
+:TEXT: 雪しろ
+:END:
+** Reading rd-2570260-001
+:PROPERTIES:
+:TEXT: ゆきしろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2570260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e38ab4a3424499b60bdab161b3defc7ad16aeccc96af7a03e31f6d6b328bacf9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- snow water
+- melt water
+** Ukrainian glosses
+*** uk-s-2570260-001-001
+:PROPERTIES:
+:END:
+- text :: тала вода; сніговий паводок
+** Learner notes
+*** note-s-2570260-001-001
+:PROPERTIES:
+:END:
+- UK :: Вода від розталого снігу, що стікає з гір навесні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2570260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春になると雪代で川の水が増える。
+- READING :: はるになるとゆきしろでかわのみずがふえる。
+- UK :: Навесні від талої води річка повнішає.
+- FOCUS :: 雪代
+
+* Sense s-2570260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 26309d66274497b7e1b65eba546b84136df7e8c95de08ae870336233f0b279fe
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2570260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneewasser
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2570260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2570260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゆきしろ

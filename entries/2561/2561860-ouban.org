@@ -1,0 +1,93 @@
+#+TITLE: 黄幡
+#+JMDICT_ID: 2561860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おうばん
+#+ROMAJI: ouban
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2561860-001
+:PROPERTIES:
+:TEXT: 黄幡
+:END:
+** Written form wf-2561860-002
+:PROPERTIES:
+:TEXT: 黄旛
+:END:
+** Reading rd-2561860-001
+:PROPERTIES:
+:TEXT: おうばん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2561860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 60387c77d6f98892d75b194190b70e355a3511a2f5d5d4ea03591b6f66ea345c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 八将神
+** English glosses
+- Ōban
+*** en-s-2561860-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: one of the eight gods of the traditional calendar
+** Ukrainian glosses
+*** uk-s-2561860-001-001
+:PROPERTIES:
+:END:
+- text :: Обан (одне з восьми божеств календаря)
+** Learner notes
+*** note-s-2561860-001-001
+:PROPERTIES:
+:END:
+- UK :: Божество онмьодо, пов'язане з війною; у його бік не радили будувати й переїжджати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2561860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 黄幡は戦いの神とも言われている。
+- READING :: おうばんはたたかいのかみともいわれている。
+- UK :: Обана вважають також божеством війни.
+- FOCUS :: 黄幡
+
+* Pronunciation
+** Accent accent-rd-2561860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2561860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おうばん

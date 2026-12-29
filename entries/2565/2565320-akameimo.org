@@ -1,0 +1,131 @@
+#+TITLE: 赤芽芋
+#+JMDICT_ID: 2565320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あかめいも
+#+ROMAJI: akameimo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2565320-001
+:PROPERTIES:
+:TEXT: 赤芽芋
+:END:
+** Reading rd-2565320-001
+:PROPERTIES:
+:TEXT: あかめいも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2565320-002
+:PROPERTIES:
+:TEXT: アカメイモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2565320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7e11cd393f2a833db61555b13bfca94368f4005186db498412addd1f8e3136bd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- type of taro originally from Sulawesi, has large tubers with red eyes
+** Ukrainian glosses
+*** uk-s-2565320-001-001
+:PROPERTIES:
+:END:
+- text :: таро акаме
+** Learner notes
+*** note-s-2565320-001-001
+:PROPERTIES:
+:END:
+- UK :: Сорт таро з острова Сулавесі з великими бульбами й червоними вічками; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2565320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アカメイモは煮物にするとほくほくする。
+- READING :: あかめいもはにものにするとほくほくする。
+- UK :: Таро акаме після тушкування стає розсипчастим.
+- FOCUS :: アカメイモ
+
+* Sense s-2565320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6b6c9a7ef36c02eda146468d084ec73cb4e58a4ac181513288ee6df3f7699860
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2565320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Taro-Kartoffel
+*** en-s-2565320-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Colocasia esculenta
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2565320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2565320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あかめいも
+** Accent accent-rd-2565320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2565320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: アカメイモ

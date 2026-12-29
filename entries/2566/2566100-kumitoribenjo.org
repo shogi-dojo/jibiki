@@ -1,0 +1,132 @@
+#+TITLE: 汲み取り便所
+#+JMDICT_ID: 2566100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くみとりべんじょ
+#+ROMAJI: kumitoribenjo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2566100-001
+:PROPERTIES:
+:TEXT: 汲み取り便所
+:END:
+** Written form wf-2566100-002
+:PROPERTIES:
+:TEXT: くみ取り便所
+:END:
+** Written form wf-2566100-003
+:PROPERTIES:
+:TEXT: くみとり便所
+:END:
+*** Information
+- sK
+** Written form wf-2566100-004
+:PROPERTIES:
+:TEXT: 汲取便所
+:END:
+*** Information
+- sK
+** Reading rd-2566100-001
+:PROPERTIES:
+:TEXT: くみとりべんじょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2566100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 219077d3ffafb8cda85224871fdb6a8115b07923e554222385c6551b6274b61c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 便壺
+** English glosses
+- outhouse (from which night-soil may be collected)
+- privy
+** Ukrainian glosses
+*** uk-s-2566100-001-001
+:PROPERTIES:
+:END:
+- text :: вигрібний туалет; вбиральня з вигрібною ямою
+** Learner notes
+*** note-s-2566100-001-001
+:PROPERTIES:
+:END:
+- UK :: Туалет без каналізації, з якого вивозять нечистоти.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2566100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父の家はまだ汲み取り便所だった。
+- READING :: そふのいえはまだくみとりべんじょだった。
+- UK :: У дідусевому домі ще був вигрібний туалет.
+- FOCUS :: 汲み取り便所
+
+* Sense s-2566100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e8ba47fd6df123d39952d03bea55f53481b78b86019451e27e3abf8d89eaee45
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2566100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Toilette ohne Wasserspülung
+*** en-s-2566100-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text ::  (ugs.)Plumpsklo
+*** en-s-2566100-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Plumpsklosett
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2566100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2566100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: くみとりべんじょ

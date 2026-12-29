@@ -1,0 +1,138 @@
+#+TITLE: 天一神
+#+JMDICT_ID: 2561870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんいちじん
+#+ROMAJI: tenichijin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2561870-001
+:PROPERTIES:
+:TEXT: 天一神
+:END:
+** Written form wf-2561870-002
+:PROPERTIES:
+:TEXT: 中神
+:END:
+** Reading rd-2561870-001
+:PROPERTIES:
+:TEXT: てんいちじん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 天一神
+** Reading rd-2561870-002
+:PROPERTIES:
+:TEXT: なかがみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2561870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7e92d90a08840e2212bdbfe086a200866b742fdcf223626034fe99f2fffbe25c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 陰陽道
+- 己酉
+- 癸巳
+** English glosses
+- Ten'ichijin
+- Nakagami
+*** en-s-2561870-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: god of fortune in Onmyōdō who descends to the northeast on the 46th day of the sexagenary cycle and completes a clockwise circuit, spending five days on each cardinal point and six days on each ordinal point, returning to heaven from the north on the 30th day of the next sexagenary cycle; travelling in the direction of Ten'ichijin is considered unlucky
+** Ukrainian glosses
+*** uk-s-2561870-001-001
+:PROPERTIES:
+:END:
+- text :: Тен'ічіджін; Накаґамі
+** Learner notes
+*** note-s-2561870-001-001
+:PROPERTIES:
+:END:
+- UK :: Божество онмьодо, що обходить сторони світу за 60-денним циклом; подорожувати в його бік вважали нещасливим.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2561870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平安時代の貴族は天一神のいる方角を避けて出かけた。
+- READING :: へいあんじだいのきぞくはてんいちじんのいるほうがくをさけてでかけた。
+- UK :: Аристократи доби Хейан виїжджали, оминаючи напрямок, де перебував Тен'ічіджін.
+- FOCUS :: 天一神
+
+* Sense s-2561870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0181ca659c9f0a30584f5d66ba2e0ef02b2c5ea918c367f1aaebec13df67142d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2561870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nakagami
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2561870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2561870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: てんいちじん
+** Accent accent-rd-2561870-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2561870-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: なかがみ

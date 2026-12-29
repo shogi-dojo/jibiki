@@ -1,0 +1,145 @@
+#+TITLE: コトン
+#+JMDICT_ID: 2563580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コトン
+#+ROMAJI: koton
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2563580-001
+:PROPERTIES:
+:TEXT: コトン
+:NO_KANJI: false
+:END:
+** Reading rd-2563580-002
+:PROPERTIES:
+:TEXT: ことん
+:NO_KANJI: false
+:END:
+
+* Sense s-2563580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e9fbd3146e1acbe2d9a74c17da8aad2b3adf96eda62323f6158e550235786130
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- adv
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- with a clink
+- with a tap
+- with a click
+- with a clunk
+** Ukrainian glosses
+*** uk-s-2563580-001-001
+:PROPERTIES:
+:END:
+- text :: дзень; стук; клац
+** Learner notes
+*** note-s-2563580-001-001
+:PROPERTIES:
+:END:
+- UK :: Звук легкого удару твердого предмета: コトンと置く.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2563580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コップをテーブルにコトンと置いた。
+- READING :: こっぷをてーぶるにことんとおいた。
+- UK :: Я з легким стуком поставив склянку на стіл.
+- FOCUS :: コトン
+
+* Sense s-2563580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c5cbaf61639605de40a19b20de3e05ba4543a1b2538cc7e399a9fb582a10f64d
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- adv
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- instantly (fall asleep)
+** Ukrainian glosses
+*** uk-s-2563580-002-001
+:PROPERTIES:
+:END:
+- text :: миттю (заснути)
+** Learner notes
+*** note-s-2563580-002-001
+:PROPERTIES:
+:END:
+- UK :: Про раптове занурення в сон: コトンと眠る.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2563580-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ba81029a6938cc234a6794199b8540cc0b521842b50dfadf748dc33ff7c36037
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2563580-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: plonk
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2563580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2563580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: コトン
+** Accent accent-rd-2563580-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2563580-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ことん

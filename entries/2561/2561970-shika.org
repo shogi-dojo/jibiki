@@ -1,0 +1,122 @@
+#+TITLE: 詩家
+#+JMDICT_ID: 2561970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しか
+#+ROMAJI: shika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2561970-001
+:PROPERTIES:
+:TEXT: 詩家
+:END:
+** Reading rd-2561970-001
+:PROPERTIES:
+:TEXT: しか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2561970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 991c9b4333e99f1401fe3fc9e3c479fae4f2455c5319467d2b290177d0198dfe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- poet
+** Ukrainian glosses
+*** uk-s-2561970-001-001
+:PROPERTIES:
+:END:
+- text :: поет
+** Learner notes
+*** note-s-2561970-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, особливо про майстрів класичної китайської поезії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2561970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父は漢詩を好む詩家だった。
+- READING :: そふはかんしをこのむしかだった。
+- UK :: Мій дідусь був поетом, що любив класичну китайську поезію.
+- FOCUS :: 詩家
+
+* Sense s-2561970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f4d0c283975e63289d62885ef1c10031adfb1a6c36493988fabdd9369b4ed07f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2561970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dichter
+*** en-s-2561970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedichtschreiber
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2561970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2561970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しか
+** Accent accent-rd-2561970-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2561970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しか
