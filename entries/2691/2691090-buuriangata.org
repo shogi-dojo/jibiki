@@ -1,0 +1,63 @@
+#+TITLE: ブーリアン型
+#+JMDICT_ID: 2691090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ブーリアンがた
+#+ROMAJI: buuriangata
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2691090-001
+:PROPERTIES:
+:TEXT: ブーリアン型
+:END:
+** Reading rd-2691090-001
+:PROPERTIES:
+:TEXT: ブーリアンがた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2691090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3da8ad683ad90568b8b14dc53bf07994c6058bd0f55b1395e49041e1ff0fea16
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- ブール型
+** English glosses
+- Boolean datatype
+** Ukrainian glosses
+*** uk-s-2691090-001-001
+:PROPERTIES:
+:END:
+- text :: булевий тип; логічний тип даних
+** Learner notes
+*** note-s-2691090-001-001
+:PROPERTIES:
+:END:
+- UK :: Тип даних лише з двома значеннями — «істина» й «хиба»; у мовах програмування зазвичай називається bool чи boolean.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2691090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この変数はブーリアン型なので、真か偽しか入らない。
+- READING :: このへんすうはぶーりあんがたなので、しんかぎしかはいらない。
+- UK :: Ця змінна булевого типу, тож може мати лише значення «істина» або «хиба».
+- FOCUS :: ブーリアン型
+
