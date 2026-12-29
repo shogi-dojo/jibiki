@@ -1,0 +1,159 @@
+#+TITLE: 子袋
+#+JMDICT_ID: 2609240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こぶくろ
+#+ROMAJI: kobukuro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2609240-001
+:PROPERTIES:
+:TEXT: 子袋
+:END:
+** Reading rd-2609240-001
+:PROPERTIES:
+:TEXT: こぶくろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2609240-002
+:PROPERTIES:
+:TEXT: コブクロ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2609240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f56ee3ecbc342eee6fbedd9792cc0473033b99ab8671ffbc6563e4b89e308914
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 子宮
+** English glosses
+- womb
+- uterus
+** Ukrainian glosses
+*** uk-s-2609240-001-001
+:PROPERTIES:
+:END:
+- text :: матка
+** Learner notes
+*** note-s-2609240-001-001
+:PROPERTIES:
+:END:
+- UK :: Анатомічне слово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2609240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 赤ちゃんは母親の子袋の中で育つ。
+- READING :: あかちゃんはははおやのこぶくろのなかでそだつ。
+- UK :: Дитина росте в материнській утробі.
+- FOCUS :: 子袋
+
+* Sense s-2609240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b8017be98b43b61352e8f6306c5e1ba6806621dadce95ee5b1406758308b023
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+*** Miscellaneous and register
+- uk
+** English glosses
+- pork or beef uterus, eaten grilled or raw
+** Ukrainian glosses
+*** uk-s-2609240-002-001
+:PROPERTIES:
+:END:
+- text :: свиняча чи яловича матка (страва)
+** Learner notes
+*** note-s-2609240-002-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарне значення; пишуть кана.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2609240-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d4235149323262fdca6d851ec170b5e6486f985173b41a62ef387827708a2615
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2609240-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gebärmutter
+*** en-s-2609240-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Uterus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2609240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2609240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: こぶくろ
+** Accent accent-rd-2609240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2609240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: コブクロ

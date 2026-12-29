@@ -1,0 +1,89 @@
+#+TITLE: しまり雪
+#+JMDICT_ID: 2606590
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しまりゆき
+#+ROMAJI: shimariyuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2606590-001
+:PROPERTIES:
+:TEXT: しまり雪
+:END:
+** Written form wf-2606590-002
+:PROPERTIES:
+:TEXT: 締まり雪
+:END:
+** Written form wf-2606590-003
+:PROPERTIES:
+:TEXT: 締り雪
+:END:
+*** Information
+- sK
+** Reading rd-2606590-001
+:PROPERTIES:
+:TEXT: しまりゆき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2606590-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bb5c98d483fef21d7fb5331b8e70aa3d8089714590ae7a8289971650315c1728
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tightly compacted snow (e.g. due to compression under its own weight)
+** Ukrainian glosses
+*** uk-s-2606590-001-001
+:PROPERTIES:
+:END:
+- text :: ущільнений сніг
+** Learner notes
+*** note-s-2606590-001-001
+:PROPERTIES:
+:END:
+- UK :: Сніг, злежаний під власною вагою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2606590-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: しまり雪の上は歩きやすい。
+- READING :: しまりゆきのうえはあるきやすい。
+- UK :: Ущільненим снігом легко йти.
+- FOCUS :: しまり雪
+
+* Pronunciation
+** Accent accent-rd-2606590-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2606590-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しまりゆき

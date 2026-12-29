@@ -1,0 +1,99 @@
+#+TITLE: トリゴニア
+#+JMDICT_ID: 2604260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: トリゴニア
+#+ROMAJI: torigonia
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2604260-001
+:PROPERTIES:
+:TEXT: トリゴニア
+:NO_KANJI: false
+:END:
+
+* Sense s-2604260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4cbff4981414d0183046f44a961ad7d475756e4fc063523ead1a5bb87eb66a1d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2604260-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- Trigonia (genus of triangular clams)
+** Ukrainian glosses
+*** uk-s-2604260-001-001
+:PROPERTIES:
+:END:
+- text :: тригонія (рід трикутних молюсків)
+** Learner notes
+*** note-s-2604260-001-001
+:PROPERTIES:
+:END:
+- UK :: Вимерлий рід, відомий за скам'янілостями.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2604260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館でトリゴニアの化石を見た。
+- READING :: はくぶつかんでとりごにあのかせきをみた。
+- UK :: У музеї я бачив скам'янілість тригонії.
+- FOCUS :: トリゴニア
+
+* Sense s-2604260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df053d1d1a462fbb6050f5ad884bb96787998a422b8aa681b1a942844c8ab68c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2604260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trigonia (fossile Gattung der Dreiecksmuscheln)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2604260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2604260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: トリゴニア

@@ -1,0 +1,97 @@
+#+TITLE: 微小地震
+#+JMDICT_ID: 2604560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: びしょうじしん
+#+ROMAJI: bishoujishin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2604560-001
+:PROPERTIES:
+:TEXT: 微小地震
+:END:
+** Reading rd-2604560-001
+:PROPERTIES:
+:TEXT: びしょうじしん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2604560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8197cea02ff1a28aa778098b58da4194b08725b708679d3498415c12f44211ae
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- microearthquake
+** Ukrainian glosses
+*** uk-s-2604560-001-001
+:PROPERTIES:
+:END:
+- text :: мікроземлетрус
+** Learner notes
+*** note-s-2604560-001-001
+:PROPERTIES:
+:END:
+- UK :: Дуже слабкий поштовх, який реєструють лише прилади.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2604560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この地域では毎日のように微小地震が起きている。
+- READING :: このちいきではまいにちのようにびしょうじしんがおきている。
+- UK :: У цьому районі майже щодня трапляються мікроземлетруси.
+- FOCUS :: 微小地震
+
+* Sense s-2604560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb94f272c5671ae88b2ae8c5a603d44edb7eba5c23004e922839e742e0ffd3b4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2604560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mikroerdbeben (nicht oder kaum spürbares Erdbeben mit einer Magnitude unter 3 der Richter-Skala)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2604560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2604560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: びしょうじしん

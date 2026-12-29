@@ -1,0 +1,97 @@
+#+TITLE: 中央構造線
+#+JMDICT_ID: 2605730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゅうおうこうぞうせん
+#+ROMAJI: chuuoukouzousen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2605730-001
+:PROPERTIES:
+:TEXT: 中央構造線
+:END:
+** Reading rd-2605730-001
+:PROPERTIES:
+:TEXT: ちゅうおうこうぞうせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2605730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 27b3f98c0c7fe750b550a844b688d9717d12494d9bb0ad8154e7a39f0e2a5665
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Median Tectonic Line
+** Ukrainian glosses
+*** uk-s-2605730-001-001
+:PROPERTIES:
+:END:
+- text :: Серединна тектонічна лінія
+** Learner notes
+*** note-s-2605730-001-001
+:PROPERTIES:
+:END:
+- UK :: Найдовший розлом Японії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2605730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 中央構造線は九州から関東まで続いている。
+- READING :: ちゅうおうこうぞうせんはきゅうしゅうからかんとうまでつづいている。
+- UK :: Серединна тектонічна лінія тягнеться від Кюсю до Канто.
+- FOCUS :: 中央構造線
+
+* Sense s-2605730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 43fe3dcaa1e485a72676cb8c3db265dd51be2b30ea9e2317f353ef011eda8706
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2605730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mittlere Tektoniklinie (in Japan)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2605730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2605730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちゅうおうこうぞうせん

@@ -1,0 +1,160 @@
+#+TITLE: 癌抑制遺伝子
+#+JMDICT_ID: 2608310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がんよくせいいでんし
+#+ROMAJI: ganyokuseiidenshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2608310-001
+:PROPERTIES:
+:TEXT: 癌抑制遺伝子
+:END:
+** Written form wf-2608310-002
+:PROPERTIES:
+:TEXT: がん抑制遺伝子
+:END:
+** Reading rd-2608310-001
+:PROPERTIES:
+:TEXT: がんよくせいいでんし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2608310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e03d251b7df566fe28578e7224560e347a04390a51184a73f02e2b1fe6b882a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tumour suppressor gene
+- tumor suppressor gene
+** Ukrainian glosses
+*** uk-s-2608310-001-001
+:PROPERTIES:
+:END:
+- text :: ген-супресор пухлин
+** Learner notes
+*** note-s-2608310-001-001
+:PROPERTIES:
+:END:
+- UK :: Ген, що стримує розвиток раку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2608310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 癌抑制遺伝子は細胞の異常な増え方を止める。
+- READING :: がんよくせいいでんしはさいぼうのいじょうなふえかたをとめる。
+- UK :: Гени-супресори пухлин зупиняють надмірне розмноження клітин.
+- FOCUS :: 癌抑制遺伝子
+
+* Sense s-2608310-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 91398700c9bf31d74edf0e3373e09c07cc308fea1a9b45cef427ecd86ba1ddf3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2608310-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tumorsuppressor
+*** en-s-2608310-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tumor-Unterdrückergen
+*** en-s-2608310-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antionkgen
+*** en-s-2608310-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Krebsunterdrückungsgen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2608310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2608310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: がんよくせいいでんし
+** Accent accent-rd-2608310-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2608310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: がんよくせいいでんし
+** Accent accent-rd-2608310-001-003
+:PROPERTIES:
+:TARGET_ID: rd-2608310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 10
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: がんよくせいいでんし

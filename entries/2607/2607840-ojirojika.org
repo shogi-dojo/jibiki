@@ -1,0 +1,140 @@
+#+TITLE: 尾白鹿
+#+JMDICT_ID: 2607840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おじろじか
+#+ROMAJI: ojirojika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2607840-001
+:PROPERTIES:
+:TEXT: 尾白鹿
+:END:
+** Reading rd-2607840-001
+:PROPERTIES:
+:TEXT: おじろじか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2607840-002
+:PROPERTIES:
+:TEXT: オジロジカ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2607840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2fff8fc9cf503705e68756218b876c7d713e527af296c7b4c78b602b15a51cdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- white-tailed deer (Odocoileus virginianus)
+- whitetail deer
+** Ukrainian glosses
+*** uk-s-2607840-001-001
+:PROPERTIES:
+:END:
+- text :: білохвостий олень (Odocoileus virginianus)
+** Learner notes
+*** note-s-2607840-001-001
+:PROPERTIES:
+:END:
+- UK :: Олень Північної Америки; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2607840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: オジロジカは危ないと尾を上げて白い毛を見せる。
+- READING :: おじろじかはあぶないとおをあげてしろいけをみせる。
+- UK :: Відчувши небезпеку, білохвостий олень піднімає хвіст і показує біле хутро.
+- FOCUS :: オジロジカ
+
+* Sense s-2607840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a33f01884ed09747e7322d861d08c25d4765480386eba4abf95b422464a0ac8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2607840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weißwedelhirsch
+*** en-s-2607840-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Virginia-Hirsch
+*** en-s-2607840-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Odocoileus virginianus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2607840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2607840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おじろじか
+** Accent accent-rd-2607840-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2607840-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: オジロジカ

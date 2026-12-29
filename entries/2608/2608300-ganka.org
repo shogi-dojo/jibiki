@@ -1,0 +1,124 @@
+#+TITLE: 癌化
+#+JMDICT_ID: 2608300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がんか
+#+ROMAJI: ganka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2608300-001
+:PROPERTIES:
+:TEXT: 癌化
+:END:
+** Written form wf-2608300-002
+:PROPERTIES:
+:TEXT: がん化
+:END:
+** Written form wf-2608300-003
+:PROPERTIES:
+:TEXT: ガン化
+:END:
+** Reading rd-2608300-001
+:PROPERTIES:
+:TEXT: がんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2608300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 712d0474fec7778b327231029fb9edd327e8d21603d2e0e73c9267af4639dc20
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- becoming cancerous
+- canceration
+** Ukrainian glosses
+*** uk-s-2608300-001-001
+:PROPERTIES:
+:END:
+- text :: малігнізація; переродження на рак
+** Learner notes
+*** note-s-2608300-001-001
+:PROPERTIES:
+:END:
+- UK :: Перетворення клітин на ракові.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2608300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ポリープが癌化する前に取り除いた。
+- READING :: ぽりーぷががんかするまえにとりのぞいた。
+- UK :: Поліп видалили, перш ніж він переродився на рак.
+- FOCUS :: 癌化
+
+* Sense s-2608300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c52c4b642f81a075c6e171b39e95577cc64824d32ede6ee942e67616681a1b59
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2608300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Krebsbildung
+*** en-s-2608300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: krebsartige Entartung
+*** en-s-2608300-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: krebsige Degeneration
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2608300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2608300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: がんか

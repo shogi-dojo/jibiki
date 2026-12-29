@@ -1,0 +1,138 @@
+#+TITLE: 玉貝
+#+JMDICT_ID: 2605050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たまがい
+#+ROMAJI: tamagai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2605050-001
+:PROPERTIES:
+:TEXT: 玉貝
+:END:
+** Written form wf-2605050-002
+:PROPERTIES:
+:TEXT: 珠貝
+:END:
+** Reading rd-2605050-001
+:PROPERTIES:
+:TEXT: たまがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2605050-002
+:PROPERTIES:
+:TEXT: タマガイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2605050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 917728333eafbd8afd29b41184e0b2cf50943e73ee94da4918300e6cd3d7a59a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- moon snail (Naticidae spp.)
+- moon shell
+** Ukrainian glosses
+*** uk-s-2605050-001-001
+:PROPERTIES:
+:END:
+- text :: місячний равлик (родина Naticidae)
+** Learner notes
+*** note-s-2605050-001-001
+:PROPERTIES:
+:END:
+- UK :: Пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2605050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: タマガイはほかの貝に穴をあけて食べる。
+- READING :: たまがいはほかのかいにあなをあけてたべる。
+- UK :: Місячний равлик просвердлює мушлі інших молюсків і поїдає їх.
+- FOCUS :: タマガイ
+
+* Sense s-2605050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c803381bedf595ebb37a4572afd640b76fee95e2ca05b5d638bb50f46a6bb2e9
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 阿古屋貝
+** English glosses
+- Marten's pearl oyster (Pinctada fucata martensii)
+- Akoya pearl oyster
+** Ukrainian glosses
+*** uk-s-2605050-002-001
+:PROPERTIES:
+:END:
+- text :: перлова устриця акоя
+** Learner notes
+*** note-s-2605050-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2605050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2605050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たまがい
+** Accent accent-rd-2605050-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2605050-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: タマガイ

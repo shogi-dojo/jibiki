@@ -1,0 +1,133 @@
+#+TITLE: 白蝶貝
+#+JMDICT_ID: 2604010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろちょうがい
+#+ROMAJI: shirochougai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2604010-001
+:PROPERTIES:
+:TEXT: 白蝶貝
+:END:
+** Reading rd-2604010-001
+:PROPERTIES:
+:TEXT: しろちょうがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2604010-002
+:PROPERTIES:
+:TEXT: シロチョウガイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2604010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 034908f4be3931126d769a1516df08b623c418a6e1a1fca5845239e9d5ff526b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- silver-lipped pearl oyster (Pinctada maxima)
+- golden-lipped pearl oyster
+- white-lipped pearl oyster
+** Ukrainian glosses
+*** uk-s-2604010-001-001
+:PROPERTIES:
+:END:
+- text :: перлова устриця Pinctada maxima
+** Learner notes
+*** note-s-2604010-001-001
+:PROPERTIES:
+:END:
+- UK :: Великий молюск, з якого добувають південноморські перли; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2604010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シロチョウガイから大きな真珠がとれる。
+- READING :: しろちょうがいからおおきなしんじゅがとれる。
+- UK :: З перлової устриці Pinctada maxima добувають великі перли.
+- FOCUS :: シロチョウガイ
+
+* Sense s-2604010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e4e2357282d7689bfe5c606ea2dbcf7e5173e823f71db438b1b7f9e3fd7ac04
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2604010-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Perlauster
+*** en-s-2604010-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pinctada maxima
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2604010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2604010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろちょうがい
+** Accent accent-rd-2604010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2604010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シロチョウガイ

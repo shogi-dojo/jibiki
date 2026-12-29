@@ -1,0 +1,119 @@
+#+TITLE: 甲斐性なし
+#+JMDICT_ID: 2606890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいしょうなし
+#+ROMAJI: kaishounashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2606890-001
+:PROPERTIES:
+:TEXT: 甲斐性なし
+:END:
+** Written form wf-2606890-002
+:PROPERTIES:
+:TEXT: 甲斐性無し
+:END:
+** Reading rd-2606890-001
+:PROPERTIES:
+:TEXT: かいしょうなし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2606890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5fa3a01be492d649dec27c1c2a41559004c8be3dea7b970482810cafccc32071
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- being good-for-nothing
+- useless person
+** Ukrainian glosses
+*** uk-s-2606890-001-001
+:PROPERTIES:
+:END:
+- text :: нікчема; ні на що не здатна людина
+** Learner notes
+*** note-s-2606890-001-001
+:PROPERTIES:
+:END:
+- UK :: Той, хто не може забезпечити родину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2606890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は祖父のことを甲斐性なしとよく言っていた。
+- READING :: そぼはそふのことをかいしょうなしとよくいっていた。
+- UK :: Бабуся частенько називала дідуся нікчемою.
+- FOCUS :: 甲斐性なし
+
+* Sense s-2606890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5894e5b8bf8bfe3f7450758d695a479e02e2d8b6e2694e23b45eedf503ac0c82
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2606890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nichtsnutz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2606890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2606890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かいしょうなし
+** Accent accent-rd-2606890-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2606890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かいしょうなし

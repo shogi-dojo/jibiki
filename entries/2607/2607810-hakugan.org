@@ -1,0 +1,132 @@
+#+TITLE: 白雁
+#+JMDICT_ID: 2607810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はくがん
+#+ROMAJI: hakugan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2607810-001
+:PROPERTIES:
+:TEXT: 白雁
+:END:
+** Reading rd-2607810-001
+:PROPERTIES:
+:TEXT: はくがん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2607810-002
+:PROPERTIES:
+:TEXT: ハクガン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2607810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce6ca95febd88c9ed9ea59f43ffffdf7c7bda3935f6530de6357e505eebca0f3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- snow goose (Chen caerulescens)
+- blue goose
+** Ukrainian glosses
+*** uk-s-2607810-001-001
+:PROPERTIES:
+:END:
+- text :: біла гуска (Chen caerulescens)
+** Learner notes
+*** note-s-2607810-001-001
+:PROPERTIES:
+:END:
+- UK :: Гуска з білим оперенням; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2607810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬の田んぼにハクガンの群れが来た。
+- READING :: ふゆのたんぼにはくがんのむれがきた。
+- UK :: Узимку на рисові поля прилетіла зграя білих гусок.
+- FOCUS :: ハクガン
+
+* Sense s-2607810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 52429b3828657deb70e6d97500776bc240fa980ee7c8f000abe49893866813af
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2607810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schneegans
+*** en-s-2607810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anser caerulescens
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2607810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2607810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はくがん
+** Accent accent-rd-2607810-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2607810-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ハクガン

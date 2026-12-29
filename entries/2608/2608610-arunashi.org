@@ -1,0 +1,103 @@
+#+TITLE: 有る無し
+#+JMDICT_ID: 2608610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あるなし
+#+ROMAJI: arunashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2608610-001
+:PROPERTIES:
+:TEXT: 有る無し
+:END:
+** Reading rd-2608610-001
+:PROPERTIES:
+:TEXT: あるなし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2608610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fcdfc475c1ed10b286df81369746d2818babfc0c7ae63d37fe04b2823653763f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Miscellaneous and register
+- uk
+*** Sense information
+- usu. ...のあるなし
+** English glosses
+- presence or absence
+- whether something is there or not
+- whether something happens or not
+** Ukrainian glosses
+*** uk-s-2608610-001-001
+:PROPERTIES:
+:END:
+- text :: наявність чи відсутність
+** Learner notes
+*** note-s-2608610-001-001
+:PROPERTIES:
+:END:
+- UK :: Є чи немає; пишуть кана.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2608610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 経験のあるなしは問いません。
+- READING :: けいけんのあるなしはといません。
+- UK :: Наявність досвіду не обов'язкова.
+- FOCUS :: あるなし
+
+* Sense s-2608610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ae224f9817340dd1fc5c205a35b4329f159aa71931c1fad42c0fcceadb8ab7a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2608610-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sachen, die es gibt und die es nicht gibt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2608610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2608610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あるなし

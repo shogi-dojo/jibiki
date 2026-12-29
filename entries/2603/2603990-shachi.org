@@ -1,0 +1,108 @@
+#+TITLE: 車知
+#+JMDICT_ID: 2603990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃち
+#+ROMAJI: shachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2603990-001
+:PROPERTIES:
+:TEXT: 車知
+:END:
+** Reading rd-2603990-001
+:PROPERTIES:
+:TEXT: しゃち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2603990-002
+:PROPERTIES:
+:TEXT: シャチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2603990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: af9e783ae463bc357bd1c96aa1e87d87a92f6c4f7dccdaa871a29b2ff12dc53a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- wooden dowel
+- draw pin
+- key
+- cotter
+** Ukrainian glosses
+*** uk-s-2603990-001-001
+:PROPERTIES:
+:END:
+- text :: дерев'яний шип; клин; шпонка
+** Learner notes
+*** note-s-2603990-001-001
+:PROPERTIES:
+:END:
+- UK :: Теслярське кріплення; пишуть кана.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2603990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大工は柱と梁をしゃちで固定した。
+- READING :: だいくははしらとはりをしゃちでこていした。
+- UK :: Тесля закріпив стовп і балку дерев'яним клином.
+- FOCUS :: しゃち
+
+* Pronunciation
+** Accent accent-rd-2603990-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2603990-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しゃち
+** Accent accent-rd-2603990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2603990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シャチ

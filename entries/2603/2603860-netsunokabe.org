@@ -1,0 +1,80 @@
+#+TITLE: 熱の壁
+#+JMDICT_ID: 2603860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねつのかべ
+#+ROMAJI: netsunokabe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2603860-001
+:PROPERTIES:
+:TEXT: 熱の壁
+:END:
+** Reading rd-2603860-001
+:PROPERTIES:
+:TEXT: ねつのかべ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2603860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7668855d99b01985537bc5f0d93c25007f8dac3914789905ccf208a582e912b4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+** English glosses
+- heat barrier
+** Ukrainian glosses
+*** uk-s-2603860-001-001
+:PROPERTIES:
+:END:
+- text :: тепловий бар'єр
+** Learner notes
+*** note-s-2603860-001-001
+:PROPERTIES:
+:END:
+- UK :: Межа швидкості, за якої тертя об повітря перегріває літак.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2603860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 超音速機は熱の壁を越えなければならない。
+- READING :: ちょうおんそくきはねつのかべをこえなければならない。
+- UK :: Надзвуковий літак має подолати тепловий бар'єр.
+- FOCUS :: 熱の壁
+
+* Pronunciation
+** Accent accent-rd-2603860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2603860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ねつのかべ
