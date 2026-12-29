@@ -1,0 +1,88 @@
+#+TITLE: 単体テスト
+#+JMDICT_ID: 2613650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんたいテスト
+#+ROMAJI: tantaitesuto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2613650-001
+:PROPERTIES:
+:TEXT: 単体テスト
+:END:
+** Reading rd-2613650-001
+:PROPERTIES:
+:TEXT: たんたいテスト
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2613650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6f491b2a684af7bd2ef035a952b3bcde0ea4ed3473c278fcf00ff13a33cb7217
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- unit test
+- testing an item in isolation
+** Ukrainian glosses
+*** uk-s-2613650-001-001
+:PROPERTIES:
+:END:
+- text :: модульне тестування; модульний тест
+** Learner notes
+*** note-s-2613650-001-001
+:PROPERTIES:
+:END:
+- UK :: Програмування. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2613650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい関数の単体テストを書いた。
+- READING :: あたらしいかんすうのたんたいてすとをかいた。
+- UK :: Я написав модульний тест для нової функції.
+- FOCUS :: 単体テスト
+
+* Sense s-2613650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7ce6461f3bcb467c55df15acf33cfdb193a372d335bea748e5c31b93862e7400
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2613650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Unittest
+*** en-s-2613650-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Komponententest
+** Ukrainian glosses
