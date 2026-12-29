@@ -1,0 +1,110 @@
+#+TITLE: 手綱さばき
+#+JMDICT_ID: 2602090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たづなさばき
+#+ROMAJI: tazunasabaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2602090-001
+:PROPERTIES:
+:TEXT: 手綱さばき
+:END:
+** Written form wf-2602090-002
+:PROPERTIES:
+:TEXT: 手綱捌き
+:END:
+** Reading rd-2602090-001
+:PROPERTIES:
+:TEXT: たづなさばき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2602090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d46a7d506ff70a3f9f9f0eaed6b52a728ac998dd00265beaa9c2c8d32ee96776
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (one's) handling of the reins
+- how well one controls things
+** Ukrainian glosses
+*** uk-s-2602090-001-001
+:PROPERTIES:
+:END:
+- text :: уміння тримати віжки; здатність керувати
+** Learner notes
+*** note-s-2602090-001-001
+:PROPERTIES:
+:END:
+- UK :: Як людина вправляється з кіньми чи справами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2602090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 社長の見事な手綱さばきで会社は立ち直った。
+- READING :: しゃちょうのみごとなたづなさばきでかいしゃはたちなおった。
+- UK :: Завдяки вмілому керівництву директора компанія стала на ноги.
+- FOCUS :: 手綱さばき
+
+* Sense s-2602090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a2a86aaeab80c16e1a16dee4d2f0bc9a11ec90c450d9265634c49296279210da
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2602090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Handhabung der Kontrolle
+*** en-s-2602090-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Management
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2602090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2602090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たづなさばき

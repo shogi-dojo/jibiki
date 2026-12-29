@@ -1,0 +1,132 @@
+#+TITLE: 鹿垣
+#+JMDICT_ID: 2597600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ししがき
+#+ROMAJI: shishigaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2597600-001
+:PROPERTIES:
+:TEXT: 鹿垣
+:END:
+** Written form wf-2597600-002
+:PROPERTIES:
+:TEXT: 猪垣
+:END:
+** Reading rd-2597600-001
+:PROPERTIES:
+:TEXT: ししがき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2597600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4255deb249f20cb2a4b0be299759787e024b085a19222b21cb2ede6756035461
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- branch-twined hedge around a field to keep out wild boars and deer
+** Ukrainian glosses
+*** uk-s-2597600-001-001
+:PROPERTIES:
+:END:
+- text :: тин від кабанів і оленів
+** Learner notes
+*** note-s-2597600-001-001
+:PROPERTIES:
+:END:
+- UK :: Огорожа з гілля навколо поля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2597600-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 畑の周りに鹿垣を作った。
+- READING :: はたけのまわりにししがきをつくった。
+- UK :: Навколо поля поставили тин від кабанів і оленів.
+- FOCUS :: 鹿垣
+
+* Sense s-2597600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cca01767c3c902da805a53fb78e3e5771345a2249d24ed3988f3cd67b450f63f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- abatis
+** Ukrainian glosses
+*** uk-s-2597600-002-001
+:PROPERTIES:
+:END:
+- text :: засіка (військова)
+** Learner notes
+*** note-s-2597600-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2597600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c189df4bed4e03626e78f3bc6e4765e6fae7bd207aae5f5fffa85aca113bbbd1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2597600-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verhau
+*** en-s-2597600-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zaun gegen Wildschweine, Hirsche oder Feinde
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2597600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2597600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ししがき

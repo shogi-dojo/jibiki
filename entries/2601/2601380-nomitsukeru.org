@@ -1,0 +1,102 @@
+#+TITLE: 飲み付ける
+#+JMDICT_ID: 2601380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: のみつける
+#+ROMAJI: nomitsukeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2601380-001
+:PROPERTIES:
+:TEXT: 飲み付ける
+:END:
+** Written form wf-2601380-002
+:PROPERTIES:
+:TEXT: 飲付ける
+:END:
+** Reading rd-2601380-001
+:PROPERTIES:
+:TEXT: のみつける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2601380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f5c1af4615b1f81970048b88a0dcbe138c67117d04e7d6cb7bf4337e647c00e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to drink regularly
+- to drink stubbornly
+** Ukrainian glosses
+*** uk-s-2601380-001-001
+:PROPERTIES:
+:END:
+- text :: звикнути пити; пити постійно
+** Learner notes
+*** note-s-2601380-001-001
+:PROPERTIES:
+:END:
+- UK :: Регулярно пити щось одне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2601380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 父はこのお茶を何年も飲み付けている。
+- READING :: ちちはこのおちゃをなんねんものみつけている。
+- UK :: Тато вже багато років п'є саме цей чай.
+- FOCUS :: 飲み付けて
+
+* Pronunciation
+** Accent accent-rd-2601380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2601380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: のみつける
+** Accent accent-rd-2601380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2601380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: のみつける

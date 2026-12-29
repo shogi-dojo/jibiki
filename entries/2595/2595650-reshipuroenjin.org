@@ -1,0 +1,125 @@
+#+TITLE: レシプロエンジン
+#+JMDICT_ID: 2595650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: レシプロエンジン
+#+ROMAJI: reshipuroenjin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2595650-001
+:PROPERTIES:
+:TEXT: レシプロエンジン
+:NO_KANJI: false
+:END:
+
+* Sense s-2595650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd0b857decab7ddec2820e7791a19f1aa17a57de029af4f0421c7241c491477d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reciprocating engine
+** Ukrainian glosses
+*** uk-s-2595650-001-001
+:PROPERTIES:
+:END:
+- text :: поршневий двигун
+** Learner notes
+*** note-s-2595650-001-001
+:PROPERTIES:
+:END:
+- UK :: Двигун із поршнями, що рухаються туди й назад.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2595650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この飛行機はレシプロエンジンで動いている。
+- READING :: このひこうきはれしぷろえんじんでうごいている。
+- UK :: Цей літак має поршневий двигун.
+- FOCUS :: レシプロエンジン
+
+* Sense s-2595650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b3b97e2186fb8baaf2c11444d2b96d36436c36eef573cf1960fdefa4f70794c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2595650-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zuigermachine
+** Ukrainian glosses
+
+* Sense s-2595650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0cd9217b79b206139628ee7dadf55f5619923ad04272d55ae6ea8030a50f5c0d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2595650-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kolbenmaschine
+*** en-s-2595650-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hubkolbenmotor
+*** en-s-2595650-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kolbenmotor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2595650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2595650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: レシプロエンジン

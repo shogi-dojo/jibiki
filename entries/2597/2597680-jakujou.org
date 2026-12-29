@@ -1,0 +1,145 @@
+#+TITLE: 寂静
+#+JMDICT_ID: 2597680
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゃくじょう
+#+ROMAJI: jakujou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2597680-001
+:PROPERTIES:
+:TEXT: 寂静
+:END:
+** Written form wf-2597680-002
+:PROPERTIES:
+:TEXT: 寂靜
+:END:
+*** Information
+- sK
+** Reading rd-2597680-001
+:PROPERTIES:
+:TEXT: じゃくじょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2597680-002
+:PROPERTIES:
+:TEXT: せきせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2597680-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a5a4c9631e7b30e28268b19eebcf743db003cd68bf3d462cc90c7604f0f5b53c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-na
+*** Miscellaneous and register
+- form
+** English glosses
+- quiet
+- stillness
+- tranquility
+** Ukrainian glosses
+*** uk-s-2597680-001-001
+:PROPERTIES:
+:END:
+- text :: тиша; спокій
+** Learner notes
+*** note-s-2597680-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2597680-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜の寺は寂静に包まれていた。
+- READING :: よるのてらはじゃくじょうにつつまれていた。
+- UK :: Нічний храм огорнула тиша.
+- FOCUS :: 寂静
+
+* Sense s-2597680-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fd345abc21d01c0bb3fd0c5c73fda9ba0921980dd667db98ecccff4916eb22bd
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- じゃくじょう
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- Buddh
+** English glosses
+- enlightenment
+- nirvana
+** Ukrainian glosses
+*** uk-s-2597680-002-001
+:PROPERTIES:
+:END:
+- text :: просвітлення; нірвана
+** Learner notes
+*** note-s-2597680-002-001
+:PROPERTIES:
+:END:
+- UK :: Буддійський термін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2597680-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2597680-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: じゃくじょう
+** Accent accent-rd-2597680-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2597680-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せきせい

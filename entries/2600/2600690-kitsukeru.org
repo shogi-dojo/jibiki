@@ -1,0 +1,109 @@
+#+TITLE: 着付ける
+#+JMDICT_ID: 2600690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きつける
+#+ROMAJI: kitsukeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2600690-001
+:PROPERTIES:
+:TEXT: 着付ける
+:END:
+** Written form wf-2600690-002
+:PROPERTIES:
+:TEXT: 着つける
+:END:
+** Reading rd-2600690-001
+:PROPERTIES:
+:TEXT: きつける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2600690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: deab5f61e97506f8bca737ffcd703a0ab46e15cc6cb0314bffb94e2ae6a146a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to put on
+- to wear
+** Ukrainian glosses
+*** uk-s-2600690-001-001
+:PROPERTIES:
+:END:
+- text :: вдягати; носити
+** Learner notes
+*** note-s-2600690-001-001
+:PROPERTIES:
+:END:
+- UK :: Одягати щось на себе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2600690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は着物を上手に着付けている。
+- READING :: そぼはきものをじょうずにきつけている。
+- UK :: Бабуся вправно вдягає кімоно.
+- FOCUS :: 着付けて
+
+* Sense s-2600690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c3e8a4d3e192cd14019f8fb8456677cacd987d616bcea5107d8d12ec7e289be
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to get used to wearing
+** Ukrainian glosses
+*** uk-s-2600690-002-001
+:PROPERTIES:
+:END:
+- text :: звикнути носити
+** Learner notes
+*** note-s-2600690-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2600690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2600690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きつける

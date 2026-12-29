@@ -1,0 +1,104 @@
+#+TITLE: 見付き
+#+JMDICT_ID: 2599940
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みつき
+#+ROMAJI: mitsuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2599940-001
+:PROPERTIES:
+:TEXT: 見付き
+:END:
+** Reading rd-2599940-001
+:PROPERTIES:
+:TEXT: みつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2599940-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a2def7b47e9a242200e05c94594929f1f0a9bb9d11f5d991fd008a40eb52f837
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- appearance
+** Ukrainian glosses
+*** uk-s-2599940-001-001
+:PROPERTIES:
+:END:
+- text :: вигляд; зовнішність
+** Learner notes
+*** note-s-2599940-001-001
+:PROPERTIES:
+:END:
+- UK :: Як щось виглядає.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2599940-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この家具は見付きが立派だ。
+- READING :: このかぐはみつきがりっぱだ。
+- UK :: Ці меблі мають солідний вигляд.
+- FOCUS :: 見付き
+
+* Sense s-2599940-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0765c2ce04abf90ddfcb010af045cf32db0f97309e88b95945b9b685504d57bf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 見付・みつけ・2
+** English glosses
+- front of a structural member
+** Ukrainian glosses
+*** uk-s-2599940-002-001
+:PROPERTIES:
+:END:
+- text :: лицьова грань елемента конструкції
+** Learner notes
+*** note-s-2599940-002-001
+:PROPERTIES:
+:END:
+- UK :: Архітектурний термін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2599940-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2599940-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: みつき

@@ -1,0 +1,107 @@
+#+TITLE: 飲みかける
+#+JMDICT_ID: 2597900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: のみかける
+#+ROMAJI: nomikakeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2597900-001
+:PROPERTIES:
+:TEXT: 飲みかける
+:END:
+** Written form wf-2597900-002
+:PROPERTIES:
+:TEXT: 飲み掛ける
+:END:
+** Written form wf-2597900-003
+:PROPERTIES:
+:TEXT: 飲掛ける
+:END:
+** Reading rd-2597900-001
+:PROPERTIES:
+:TEXT: のみかける
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2597900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cd926eb87cec04b436a251f6c597741bcabafe906626498eb7aeebe4f1d4acad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+- vt
+** English glosses
+- to start to drink
+- to try to drink
+- to partially drink
+** Ukrainian glosses
+*** uk-s-2597900-001-001
+:PROPERTIES:
+:END:
+- text :: почати пити; недопити
+** Learner notes
+*** note-s-2597900-001-001
+:PROPERTIES:
+:END:
+- UK :: Почати пити й не закінчити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2597900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コーヒーを飲みかけたところで電話が鳴った。
+- READING :: こーひーをのみかけたところででんわがなった。
+- UK :: Тільки-но я почав пити каву, задзвонив телефон.
+- FOCUS :: 飲みかけた
+
+* Pronunciation
+** Accent accent-rd-2597900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2597900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: のみかける
+** Accent accent-rd-2597900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2597900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: のみかける

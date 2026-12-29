@@ -1,0 +1,116 @@
+#+TITLE: 和傘
+#+JMDICT_ID: 2600930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: わがさ
+#+ROMAJI: wagasa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2600930-001
+:PROPERTIES:
+:TEXT: 和傘
+:END:
+** Reading rd-2600930-001
+:PROPERTIES:
+:TEXT: わがさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2600930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b1d3cf134c4303b5f3117d9b2b5e30308620a01f3bcf890018dcd3393e6dbbb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 洋傘
+** English glosses
+- Japanese umbrella
+** Ukrainian glosses
+*** uk-s-2600930-001-001
+:PROPERTIES:
+:END:
+- text :: японська парасоля
+** Learner notes
+*** note-s-2600930-001-001
+:PROPERTIES:
+:END:
+- UK :: Парасоля з бамбука й промасленого паперу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2600930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨の日に和傘をさして歩いた。
+- READING :: あめのひにわがさをさしてあるいた。
+- UK :: У дощ я гуляв під японською парасолею.
+- FOCUS :: 和傘
+
+* Sense s-2600930-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fde58c51f2345d851302c518c635ed6d4d1a7117af533a99c78dac7d0db55018
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2600930-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: japanischer Schirm (mit Papier oder Seide beklebtes Bambusgestell)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2600930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2600930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: わがさ
+** Accent accent-rd-2600930-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2600930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: わがさ

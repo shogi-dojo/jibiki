@@ -1,0 +1,116 @@
+#+TITLE: 哀傷歌
+#+JMDICT_ID: 2602820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいしょうか
+#+ROMAJI: aishouka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2602820-001
+:PROPERTIES:
+:TEXT: 哀傷歌
+:END:
+** Reading rd-2602820-001
+:PROPERTIES:
+:TEXT: あいしょうか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2602820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 366be53da6338f2995a81352f7c222c4b2f70623b0db35907dcfbbb9260346e5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lament
+- elegy
+- dirge
+- funeral song
+** Ukrainian glosses
+*** uk-s-2602820-001-001
+:PROPERTIES:
+:END:
+- text :: плач; елегія; поминальна пісня
+** Learner notes
+*** note-s-2602820-001-001
+:PROPERTIES:
+:END:
+- UK :: Вірш, що оплакує померлого.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2602820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 万葉集には多くの哀傷歌がある。
+- READING :: まんようしゅうにはおおくのあいしょうかがある。
+- UK :: У «Манйосю» багато елегій.
+- FOCUS :: 哀傷歌
+
+* Sense s-2602820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5c655dbef3e60ae745425e24cba272a18d39509baf01c51dfb199ebd8f4dea47
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2602820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Trauerlied
+*** en-s-2602820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klagelied
+*** en-s-2602820-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Elegie (eine Einteilung in Waka-Sammlungen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2602820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2602820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいしょうか
