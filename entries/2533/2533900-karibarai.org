@@ -1,0 +1,84 @@
+#+TITLE: 借り払い
+#+JMDICT_ID: 2533900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かりばらい
+#+ROMAJI: karibarai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2533900-001
+:PROPERTIES:
+:TEXT: 借り払い
+:END:
+** Written form wf-2533900-002
+:PROPERTIES:
+:TEXT: 借払い
+:END:
+** Reading rd-2533900-001
+:PROPERTIES:
+:TEXT: かりばらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2533900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 14b9a7d02990f406fe0dd348f12c93034f358809a4e0e7d06c8c74509bdf77d4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- loan repayment
+** Ukrainian glosses
+*** uk-s-2533900-001-001
+:PROPERTIES:
+:END:
+- text :: погашення позики; сплата боргу
+** Learner notes
+*** note-s-2533900-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне слово; у сучасній мові звичайніше 返済 або ローンの支払い.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2533900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎月の借り払いが家計を圧迫している。
+- READING :: まいつきのかりばらいがかけいをあっぱくしている。
+- UK :: Щомісячне погашення позики тисне на сімейний бюджет.
+- FOCUS :: 借り払い
+
+* Pronunciation
+** Accent accent-rd-2533900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2533900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かりばらい

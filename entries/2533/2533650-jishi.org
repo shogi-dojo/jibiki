@@ -1,0 +1,166 @@
+#+TITLE: 地子
+#+JMDICT_ID: 2533650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じし
+#+ROMAJI: jishi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2533650-001
+:PROPERTIES:
+:TEXT: 地子
+:END:
+** Reading rd-2533650-001
+:PROPERTIES:
+:TEXT: じし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2533650-002
+:PROPERTIES:
+:TEXT: ちし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2533650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 22166d385f30aedec1730cfa1df30edde8876fcd1525d8e8b06a7d5b81add832
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- type of land rent paid by farmers
+** Ukrainian glosses
+*** uk-s-2533650-001-001
+:PROPERTIES:
+:END:
+- text :: земельна рента; оренда за землю (історична)
+** Learner notes
+*** note-s-2533650-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін давньої та середньовічної Японії; пізніше так звали й міську плату за ділянку під будинком.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2533650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 農民は領主に地子を納めた。
+- READING :: のうみんはりょうしゅにじしをおさめた。
+- UK :: Селяни сплачували земельну ренту землевласникові.
+- FOCUS :: 地子
+
+* Sense s-2533650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7060b82d72f944d9eee3652e80eb54831dcfb99b0ee9c2453e34110ef6a669b1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2533650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pachtzins für staatliches Ackerland (im Ritsuryō-System; üblicherweise ⅕ der Ernte)
+** Ukrainian glosses
+
+* Sense s-2533650-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5742ea99c5e78921b7747c03e6d0b62945808670df3995a645b0b1c4519fe636
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2533650-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grundsteuer für ungenutzte Felder (im Shoōen-System)
+** Ukrainian glosses
+
+* Sense s-2533650-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f9ae514dc75a8f3b28fd21f58a0a38d9493b6ce5cbdfd3180a06ccdbdeeb2a05
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2533650-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pachtzins
+*** en-s-2533650-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feldsteuer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2533650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2533650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: じし
+** Accent accent-rd-2533650-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2533650-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ちし

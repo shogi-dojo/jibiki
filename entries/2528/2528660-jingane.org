@@ -1,0 +1,83 @@
+#+TITLE: 陣鐘
+#+JMDICT_ID: 2528660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じんがね
+#+ROMAJI: jingane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2528660-001
+:PROPERTIES:
+:TEXT: 陣鐘
+:END:
+** Written form wf-2528660-002
+:PROPERTIES:
+:TEXT: 陣鉦
+:END:
+** Reading rd-2528660-001
+:PROPERTIES:
+:TEXT: じんがね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2528660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c2122571a950d217eca8bc6a6ce87991d122d09bc6b750e3896ce08598ff490c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bell or gong used to signal soldiers
+** Ukrainian glosses
+*** uk-s-2528660-001-001
+:PROPERTIES:
+:END:
+- text :: бойовий дзвін; сигнальний гонг військового табору
+** Learner notes
+*** note-s-2528660-001-001
+:PROPERTIES:
+:END:
+- UK :: У середньовічній Японії ним разом із барабаном подавали воїнам сигнали наступу чи відступу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2528660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 陣鐘が鳴り響き、兵たちは一斉に動き出した。
+- READING :: じんがねがなりひびき、へいたちはいっせいにうごきだした。
+- UK :: Залунав бойовий дзвін, і воїни разом рушили з місця.
+- FOCUS :: 陣鐘
+
+* Pronunciation
+** Accent accent-rd-2528660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2528660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: じんがね

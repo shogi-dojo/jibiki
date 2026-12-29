@@ -1,0 +1,122 @@
+#+TITLE: 有理
+#+JMDICT_ID: 2531810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうり
+#+ROMAJI: yuuri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2531810-001
+:PROPERTIES:
+:TEXT: 有理
+:END:
+** Reading rd-2531810-001
+:PROPERTIES:
+:TEXT: ゆうり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2531810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 715da3320b1b10e766bf128a2b251d977acd7cfad9ec1e57d1936d02476ffc6a
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+** English glosses
+- rational
+** Ukrainian glosses
+*** uk-s-2531810-001-001
+:PROPERTIES:
+:END:
+- text :: раціональний (розумний, логічний)
+** Learner notes
+*** note-s-2531810-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, рідко поза математикою й філософією; у побуті про розсудливість кажуть 合理的.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2531810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 59e27710fd8487e3474d513ddf9f9cd4d4ad3e600259b4cf5c8dede2c718416d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+*** Fields
+- math
+** English glosses
+- rational (number or function)
+** Ukrainian glosses
+*** uk-s-2531810-002-001
+:PROPERTIES:
+:END:
+- text :: раціональний (про числа, функції)
+** Learner notes
+*** note-s-2531810-002-001
+:PROPERTIES:
+:END:
+- UK :: Математичне, переважно в складних словах: 有理数 — раціональне число, 有理関数 — раціональна функція; протилежне — 無理.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2531810-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その解は有理である。
+- READING :: そのかいはゆうりである。
+- UK :: Цей розв'язок раціональний.
+- FOCUS :: 有理
+
+* Sense s-2531810-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6f5620fbbbcf2189a2e572968d760717dd2fb346d2c35585912227009170e45f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2531810-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rationalität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2531810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2531810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ゆうり

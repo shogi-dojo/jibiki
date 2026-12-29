@@ -1,0 +1,107 @@
+#+TITLE: 身元保証人
+#+JMDICT_ID: 2530380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みもとほしょうにん
+#+ROMAJI: mimotohoshounin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2530380-001
+:PROPERTIES:
+:TEXT: 身元保証人
+:END:
+** Reading rd-2530380-001
+:PROPERTIES:
+:TEXT: みもとほしょうにん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2530380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b7cf11aeaf2d2cdbad38ec8d3573be8e60a515ecf502a00fcb327d2df02221b7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (personal) guarantor
+- (personal) surety
+- person providing a character reference
+** Ukrainian glosses
+*** uk-s-2530380-001-001
+:PROPERTIES:
+:END:
+- text :: поручитель; гарант (особистий)
+** Learner notes
+*** note-s-2530380-001-001
+:PROPERTIES:
+:END:
+- UK :: Потрібен при працевлаштуванні, оренді житла чи вступі; зазвичай це родич, що відповідає за людину й можливі збитки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2530380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 就職のとき、父が身元保証人になってくれた。
+- READING :: しゅうしょくのとき、ちちがみもとほしょうにんになってくれた。
+- UK :: Під час працевлаштування батько погодився стати моїм поручителем.
+- FOCUS :: 身元保証人
+
+* Sense s-2530380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6e301a906a7f616e8df72bfed197ef62693699d3f30ea5c4244c336694af31ba
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2530380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bürge
+*** en-s-2530380-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Referenz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2530380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2530380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: みもとほしょうにん

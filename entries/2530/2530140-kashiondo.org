@@ -1,0 +1,127 @@
+#+TITLE: 華氏温度
+#+JMDICT_ID: 2530140
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かしおんど
+#+ROMAJI: kashiondo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2530140-001
+:PROPERTIES:
+:TEXT: 華氏温度
+:END:
+** Written form wf-2530140-002
+:PROPERTIES:
+:TEXT: カ氏温度
+:END:
+** Reading rd-2530140-001
+:PROPERTIES:
+:TEXT: かしおんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 華氏温度
+** Reading rd-2530140-002
+:PROPERTIES:
+:TEXT: カしおんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- カ氏温度
+
+* Sense s-2530140-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8fcb09efaf2f2e8902edb2f3030f8a99528cf8232e745c84a996df7e47e3b23d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Fahrenheit temperature
+- degrees Fahrenheit
+** Ukrainian glosses
+*** uk-s-2530140-001-001
+:PROPERTIES:
+:END:
+- text :: температура за Фаренгейтом; градуси Фаренгейта
+** Learner notes
+*** note-s-2530140-001-001
+:PROPERTIES:
+:END:
+- UK :: У Японії вживають шкалу Цельсія (摂氏), тож 華氏 трапляється переважно в розмовах про США.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2530140-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アメリカの天気予報は華氏温度で表示される。
+- READING :: あめりかのてんきよほうはかしおんどでひょうじされる。
+- UK :: У прогнозах погоди в США температуру подають за Фаренгейтом.
+- FOCUS :: 華氏温度
+
+* Sense s-2530140-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2e37269b778d524321bcba909597df4bab75ca09969d83f153d52ee913eb6f9d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2530140-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: graden Fahrenheit
+** Ukrainian glosses
+
+* Sense s-2530140-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7f6dd66087bb3c43aca184c82dfee667ec000a3a70eb481dcc5188eb3f60df36
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2530140-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fahrenheit-Temperatur
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2530140-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2530140-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かしおんど

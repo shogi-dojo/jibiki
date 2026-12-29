@@ -1,0 +1,105 @@
+#+TITLE: 河谷
+#+JMDICT_ID: 2533720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かこく
+#+ROMAJI: kakoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2533720-001
+:PROPERTIES:
+:TEXT: 河谷
+:END:
+** Reading rd-2533720-001
+:PROPERTIES:
+:TEXT: かこく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2533720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 489ba692a7607be1b0db8486b3164e7f34e6cb62da56b5e63275d45c67e4012f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- river valley
+** Ukrainian glosses
+*** uk-s-2533720-001-001
+:PROPERTIES:
+:END:
+- text :: річкова долина
+** Learner notes
+*** note-s-2533720-001-001
+:PROPERTIES:
+:END:
+- UK :: Географічний термін; у повсякденній мові частіше 川の谷 або 渓谷 (про вузьку мальовничу долину).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2533720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 河谷に沿って小さな村が点在している。
+- READING :: かこくにそってちいさなむらがてんざいしている。
+- UK :: Уздовж річкової долини розкидані невеликі села.
+- FOCUS :: 河谷
+
+* Sense s-2533720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4a48c9a312bfbee5df77715316a98433a7a4f5333d78a729bcd8257514c254f3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2533720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flusstal
+*** en-s-2533720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flussniederung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2533720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2533720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かこく

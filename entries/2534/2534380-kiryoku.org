@@ -1,0 +1,114 @@
+#+TITLE: 棋力
+#+JMDICT_ID: 2534380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きりょく
+#+ROMAJI: kiryoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2534380-001
+:PROPERTIES:
+:TEXT: 棋力
+:END:
+** Reading rd-2534380-001
+:PROPERTIES:
+:TEXT: きりょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2534380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 98e45b9f8cf4b2ae7ad88545e62cfaf49f948efc9038b5fdf83e04a2f9d85576
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- skill in go or shogi
+** Ukrainian glosses
+*** uk-s-2534380-001-001
+:PROPERTIES:
+:END:
+- text :: рівень гри (у ґо чи шьоґі); сила гравця
+** Learner notes
+*** note-s-2534380-001-001
+:PROPERTIES:
+:END:
+- UK :: Типово: 棋力が上がる, 棋力を測る; зазвичай вимірюється в ступенях дан і кю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2534380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 毎日詰将棋を解いて棋力を上げている。
+- READING :: まいにちつめしょうぎをといてきりょくをあげている。
+- UK :: Щодня розв'язую задачі з шьоґі й підвищую свій рівень гри.
+- FOCUS :: 棋力
+
+* Sense s-2534380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6f2aa6dbf970b0fcaa5244d334711a85886845e8836a93dd5c40ac2b83b8a80b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2534380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fähigkeiten im Go-Spiel oder Shōgi
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2534380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2534380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: きりょく
+** Accent accent-rd-2534380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2534380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: きりょく

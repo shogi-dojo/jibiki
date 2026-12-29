@@ -1,0 +1,115 @@
+#+TITLE: 指笛
+#+JMDICT_ID: 2535150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆびぶえ
+#+ROMAJI: yubibue
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2535150-001
+:PROPERTIES:
+:TEXT: 指笛
+:END:
+** Reading rd-2535150-001
+:PROPERTIES:
+:TEXT: ゆびぶえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2535150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ee28d6ae6929747a44ed6f247b05f40e813e01e13e8fd8513d992067d231e0a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- whistling through one's fingers
+- whistle made by sticking one's fingers in one's mouth and blowing
+** Ukrainian glosses
+*** uk-s-2535150-001-001
+:PROPERTIES:
+:END:
+- text :: свист на пальцях; свист пальцями
+** Learner notes
+*** note-s-2535150-001-001
+:PROPERTIES:
+:END:
+- UK :: Як дієслово — 指笛を吹く або 指笛を鳴らす; так свистять на концертах і стадіонах або кличуть тварин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2535150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は指笛で犬を呼んだ。
+- READING :: かれはゆびぶえでいぬをよんだ。
+- UK :: Він свиснув на пальцях і покликав собаку.
+- FOCUS :: 指笛
+
+* Sense s-2535150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c766e91de6dc47511acea8d492480babb21eeb1170eae4415a48e9ea8e1d7a55
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2535150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pfeifen auf den Fingern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2535150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2535150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ゆびぶえ
+** Accent accent-rd-2535150-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2535150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ゆびぶえ

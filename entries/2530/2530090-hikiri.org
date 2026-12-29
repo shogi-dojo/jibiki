@@ -1,0 +1,111 @@
+#+TITLE: 火鑽
+#+JMDICT_ID: 2530090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひきり
+#+ROMAJI: hikiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2530090-001
+:PROPERTIES:
+:TEXT: 火鑽
+:END:
+** Written form wf-2530090-002
+:PROPERTIES:
+:TEXT: 火鑽り
+:END:
+** Written form wf-2530090-003
+:PROPERTIES:
+:TEXT: 火切り
+:END:
+** Written form wf-2530090-004
+:PROPERTIES:
+:TEXT: 燧
+:END:
+** Reading rd-2530090-001
+:PROPERTIES:
+:TEXT: ひきり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2530090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d169f15186a1821784df394eeceb59224aeafc22dbefefac6db556f60764aafe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hand drilling (to start a fire)
+- hand drill
+- rubbing sticks to make a fire
+** Ukrainian glosses
+*** uk-s-2530090-001-001
+:PROPERTIES:
+:END:
+- text :: добування вогню тертям; вогневе свердло
+** Learner notes
+*** note-s-2530090-001-001
+:PROPERTIES:
+:END:
+- UK :: Давній спосіб: паличку швидко обертають у заглибині дощечки; так досі запалюють священний вогонь у святилищах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2530090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもたちは体験教室で火鑽に挑戦した。
+- READING :: こどもたちはたいけんきょうしつでひきりにちょうせんした。
+- UK :: На майстер-класі діти спробували добути вогонь тертям.
+- FOCUS :: 火鑽
+
+* Sense s-2530090-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0f955170ccacd68af7aac4fc0f1b0199d1d72f2fe6b672c566df00903f5655aa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2530090-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuermachen durch heftiges Gegeneinanderreiben von Holzstücken
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2530090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2530090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ひきり

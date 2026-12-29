@@ -1,0 +1,105 @@
+#+TITLE: 力芝
+#+JMDICT_ID: 2528780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちからしば
+#+ROMAJI: chikarashiba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2528780-001
+:PROPERTIES:
+:TEXT: 力芝
+:END:
+** Reading rd-2528780-001
+:PROPERTIES:
+:TEXT: ちからしば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2528780-002
+:PROPERTIES:
+:TEXT: チカラシバ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2528780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6bb8b821413b38e90828344e6177e9bd7d34ae58561f0306233ff73df68ae67b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Chinese fountain grass (Pennisetum alopecuroides)
+** Ukrainian glosses
+*** uk-s-2528780-001-001
+:PROPERTIES:
+:END:
+- text :: пенісетум лисохвостий
+** Learner notes
+*** note-s-2528780-001-001
+:PROPERTIES:
+:END:
+- UK :: Багаторічний злак узбіч із пухнастими колосками; назва «сильна трава» — через міцне коріння, яке важко вирвати.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2528780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 道端にチカラシバが生えている。
+- READING :: みちばたにちからしばがはえている。
+- UK :: На узбіччі росте пенісетум лисохвостий.
+- FOCUS :: チカラシバ
+
+* Pronunciation
+** Accent accent-rd-2528780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2528780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ちからしば
+** Accent accent-rd-2528780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2528780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: チカラシバ
