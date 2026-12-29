@@ -1,0 +1,122 @@
+#+TITLE: 鉛直圏
+#+JMDICT_ID: 2522540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんちょくけん
+#+ROMAJI: enchokuken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2522540-001
+:PROPERTIES:
+:TEXT: 鉛直圏
+:END:
+** Reading rd-2522540-001
+:PROPERTIES:
+:TEXT: えんちょくけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2522540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: edaf5d255d7af433511e93b71b44d373c01aecc2987ce23d4b885091cf246bf1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vertical circle
+** Ukrainian glosses
+*** uk-s-2522540-001-001
+:PROPERTIES:
+:END:
+- text :: вертикал; коло висоти
+** Learner notes
+*** note-s-2522540-001-001
+:PROPERTIES:
+:END:
+- UK :: Синонім 垂直圏, вживаний у старіших підручниках астрономії та геодезії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2522540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 天体の高度は鉛直圏に沿って測る。
+- READING :: てんたいのこうどはえんちょくけんにそってはかる。
+- UK :: Висоту світила вимірюють уздовж вертикала.
+- FOCUS :: 鉛直圏
+
+* Sense s-2522540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ce46f464915664e8d6746466044446c17d56893382eb391e25a47d2f4d76034
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2522540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höhenkreis
+*** en-s-2522540-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vertikalkreis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2522540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2522540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: えんちょくけん
+** Accent accent-rd-2522540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2522540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: えんちょくけん

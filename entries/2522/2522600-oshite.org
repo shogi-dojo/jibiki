@@ -1,0 +1,199 @@
+#+TITLE: 押し手
+#+JMDICT_ID: 2522600
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おして
+#+ROMAJI: oshite
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2522600-001
+:PROPERTIES:
+:TEXT: 押し手
+:END:
+** Written form wf-2522600-002
+:PROPERTIES:
+:TEXT: 押手
+:END:
+** Reading rd-2522600-001
+:PROPERTIES:
+:TEXT: おして
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2522600-002
+:PROPERTIES:
+:TEXT: おしで
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2522600-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d4b88533460ee8ce069cd7830933bc5c1ec42aa1d2c4bae8d95188828dc7da2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- seal
+- stamp
+** Ukrainian glosses
+*** uk-s-2522600-001-001
+:PROPERTIES:
+:END:
+- text :: печатка; відбиток печатки
+** Learner notes
+*** note-s-2522600-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле вживання, нині трапляється лише в історичних текстах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2522600-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2b7a4ffda1981b5afd47c1fbfb81743574a9b1da332934fb3a4e512b7de96c82
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- depressing the string of a zither with one's left hand
+** Ukrainian glosses
+*** uk-s-2522600-002-001
+:PROPERTIES:
+:END:
+- text :: притискання струни лівою рукою (на кото)
+** Learner notes
+*** note-s-2522600-002-001
+:PROPERTIES:
+:END:
+- UK :: Прийом гри на кото: притискаючи струну за підставкою, підвищують звук.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2522600-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 01992205c620c2a7388d5529fb2db6298826f1ecbe53391e87c1633b598d2803
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 引き手・ひきで
+** English glosses
+- (in archery) left hand
+** Ukrainian glosses
+*** uk-s-2522600-003-001
+:PROPERTIES:
+:END:
+- text :: ліва рука (у стрільбі з лука)
+** Learner notes
+*** note-s-2522600-003-001
+:PROPERTIES:
+:END:
+- UK :: Термін кюдо: рука, що тримає й виштовхує лук уперед; права рука зветься 引き手 чи 勝手.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2522600-003-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弓道では、弓を持つ左手を押し手と呼ぶ。
+- READING :: きゅうどうでは、ゆみをもつひだりてをおしてとよぶ。
+- UK :: У кюдо ліву руку, що тримає лук, називають «ошіте».
+- FOCUS :: 押し手
+
+* Sense s-2522600-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 1f77b7eebc6f619a7477a3a10fcff7659aa28783f1d21ed8c528f45f87099c5a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- obstinacy
+- stubbornness
+** Ukrainian glosses
+*** uk-s-2522600-004-001
+:PROPERTIES:
+:END:
+- text :: упертість; затятість
+** Learner notes
+*** note-s-2522600-004-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне вживання про людину, яка вперто стоїть на своєму.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2522600-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 9db06b455dba873f6ecc8522f454378a204ad8d683f8d3ec79cab3bd9409c230
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2522600-005-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: huella de la mano
+*** en-s-2522600-005-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: marca de la mano
+*** en-s-2522600-005-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mano izquierda
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2522600-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2522600-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: おして

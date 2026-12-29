@@ -1,0 +1,178 @@
+#+TITLE: 袋熊
+#+JMDICT_ID: 2527830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくろぐま
+#+ROMAJI: fukuroguma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2527830-001
+:PROPERTIES:
+:TEXT: 袋熊
+:END:
+** Reading rd-2527830-001
+:PROPERTIES:
+:TEXT: ふくろぐま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2527830-002
+:PROPERTIES:
+:TEXT: フクログマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2527830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f0dad0c7d81204ca80b43cae3c03c0c435c12f1aab35fecc028fbeec99a3dcc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- コアラ
+** English glosses
+- koala (Phascolarctos cinereus)
+** Ukrainian glosses
+*** uk-s-2527830-001-001
+:PROPERTIES:
+:END:
+- text :: коала
+** Learner notes
+*** note-s-2527830-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться каною. Застаріла японська назва, нині витіснена словом コアラ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2527830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コアラは昔、日本でフクログマと呼ばれていた。
+- READING :: こあらはむかし、にほんでふくろぐまとよばれていた。
+- UK :: Колись у Японії коалу називали «фукуроґума».
+- FOCUS :: フクログマ
+
+* Sense s-2527830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03a37d2a8a3258db990444c56a3c23fe14b0e52e7c1882995e4d8652d82f0b9b
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- タスマニアデビル
+** English glosses
+- Tasmanian devil (Sarcophilus harrisii)
+** Ukrainian glosses
+*** uk-s-2527830-002-001
+:PROPERTIES:
+:END:
+- text :: тасманійський диявол
+** Learner notes
+*** note-s-2527830-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне й застаріле значення; сьогодні кажуть タスマニアデビル.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2527830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: c5da32080ff54c2e9729ea4531c47d452e0965d0f912a05beac0b18ee3df29b8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2527830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Koala
+** Ukrainian glosses
+
+* Sense s-2527830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 7f1142fe5cea9aa9c372fc62a6efa43903dcf68d98be45659f5eddaadd5daadc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2527830-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beutelteufel
+*** en-s-2527830-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tasmanischer Teufel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2527830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2527830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ふくろぐま
+** Accent accent-rd-2527830-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2527830-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: フクログマ

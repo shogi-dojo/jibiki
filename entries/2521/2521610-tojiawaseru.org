@@ -1,0 +1,171 @@
+#+TITLE: 綴じ合わせる
+#+JMDICT_ID: 2521610
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とじあわせる
+#+ROMAJI: tojiawaseru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2521610-001
+:PROPERTIES:
+:TEXT: 綴じ合わせる
+:END:
+** Written form wf-2521610-002
+:PROPERTIES:
+:TEXT: 綴じ合せる
+:END:
+** Reading rd-2521610-001
+:PROPERTIES:
+:TEXT: とじあわせる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2521610-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 623c393bfe3fe3813ab38fedd2a650888322d46e91d6317a7b179c08a53a60d0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v1
+** English glosses
+- to bind together (e.g. the pages of a book)
+- to sew up
+- to tape together
+- to stitch together
+** Ukrainian glosses
+*** uk-s-2521610-001-001
+:PROPERTIES:
+:END:
+- text :: зшивати; скріплювати; підшивати (докупи)
+** Learner notes
+*** note-s-2521610-001-001
+:PROPERTIES:
+:END:
+- UK :: Про аркуші, документи, сторінки: з'єднати кілька частин в одне ціле нитками, скобами чи клейкою стрічкою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2521610-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会議の資料をホチキスで綴じ合わせた。
+- READING :: かいぎのしりょうをほちきすでとじあわせた。
+- UK :: Матеріали до наради скріпили степлером.
+- FOCUS :: 綴じ合わせた
+
+* Sense s-2521610-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1750e03fae1caa86a0c342cc8294d272817b40a73ff55a2ed6d4b1b042ee7856
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2521610-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aaneenhechten
+*** en-s-2521610-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aan elkaar hechten
+*** en-s-2521610-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {boekdr.} binden
+*** en-s-2521610-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {boekdr.} bijeenbinden
+** Ukrainian glosses
+
+* Sense s-2521610-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 17453e459572f6192214006a69c9aa5f99b6feed2ce574807d268c11ab1370ab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2521610-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusammenbinden
+*** en-s-2521610-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zusammenheften
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2521610-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2521610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: とじあわせる
+** Accent accent-rd-2521610-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2521610-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: とじあわせる

@@ -1,0 +1,97 @@
+#+TITLE: 鉛樹
+#+JMDICT_ID: 2522520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんじゅ
+#+ROMAJI: enju
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2522520-001
+:PROPERTIES:
+:TEXT: 鉛樹
+:END:
+** Reading rd-2522520-001
+:PROPERTIES:
+:TEXT: えんじゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2522520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 91773b62a13aaf0fb0ce4bfd9930bd2e2151e3c0d0e4ce410ce3500cd8ebf866
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lead tree (lead or zinc in a solution of acetate of lead)
+** Ukrainian glosses
+*** uk-s-2522520-001-001
+:PROPERTIES:
+:END:
+- text :: сатурнове дерево (кристали свинцю)
+** Learner notes
+*** note-s-2522520-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімічний дослід: розгалужені кристали свинцю, що наростають на цинку в розчині ацетату свинцю; не плутати з 槐 (софора).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2522520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 理科の実験で鉛樹を作った。
+- READING :: りかのじっけんでえんじゅをつくった。
+- UK :: На уроці природничих наук виростили сатурнове дерево.
+- FOCUS :: 鉛樹
+
+* Sense s-2522520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3d0c55d9059bce62553bb8d877b49b3fbf74444a1bdf4b9063b5a793874b8f01
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2522520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bleibaum
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2522520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2522520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: えんじゅ

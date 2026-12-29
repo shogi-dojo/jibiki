@@ -1,0 +1,135 @@
+#+TITLE: 随に
+#+JMDICT_ID: 2526030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まにまに
+#+ROMAJI: manimani
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2526030-001
+:PROPERTIES:
+:TEXT: 随に
+:END:
+*** Information
+- rK
+** Written form wf-2526030-002
+:PROPERTIES:
+:TEXT: 随意に
+:END:
+*** Information
+- rK
+** Reading rd-2526030-001
+:PROPERTIES:
+:TEXT: まにまに
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2526030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45479aba49539c737a8c5c18c6b8c313e670eaa97bc44736a85672fdda2fed85
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- uk
+*** Sense information
+- as ...のまにまに
+** English glosses
+- at the mercy of (e.g. the waves)
+- with (e.g. the wind)
+** Ukrainian glosses
+*** uk-s-2526030-001-001
+:PROPERTIES:
+:END:
+- text :: на волі (хвиль, вітру); за течією
+** Learner notes
+*** note-s-2526030-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, поетичне слово; зазвичай пишеться каною після іменника з の: 波のまにまに, 風のまにまに.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2526030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 小舟が波のまにまに漂っていた。
+- READING :: こぶねがなみのまにまにただよっていた。
+- UK :: Човник гойдався на волі хвиль.
+- FOCUS :: まにまに
+
+* Sense s-2526030-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e5be29db035151f73135228d6c4305e2ebb59fcb9ce853516334eb20b7b84ab5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2526030-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: willenlos folgend
+*** en-s-2526030-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blindlings folgend
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2526030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2526030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: まにまに
+** Accent accent-rd-2526030-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2526030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: まにまに

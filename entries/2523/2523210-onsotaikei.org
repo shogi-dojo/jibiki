@@ -1,0 +1,80 @@
+#+TITLE: 音素体系
+#+JMDICT_ID: 2523210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おんそたいけい
+#+ROMAJI: onsotaikei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2523210-001
+:PROPERTIES:
+:TEXT: 音素体系
+:END:
+** Reading rd-2523210-001
+:PROPERTIES:
+:TEXT: おんそたいけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2523210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 266ef8060243e4754ab6abf793213b162d3a6995a1b6455203db3fe8cd90654b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- phonemic system
+- phoneme system
+** Ukrainian glosses
+*** uk-s-2523210-001-001
+:PROPERTIES:
+:END:
+- text :: фонологічна система; система фонем
+** Learner notes
+*** note-s-2523210-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістичний термін: сукупність фонем мови та відношень між ними.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2523210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本語の音素体系は比較的単純だと言われる。
+- READING :: にほんごのおんそたいけいはひかくてきたんじゅんだといわれる。
+- UK :: Кажуть, що система фонем японської мови порівняно проста.
+- FOCUS :: 音素体系
+
+* Pronunciation
+** Accent accent-rd-2523210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2523210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: おんそたいけい

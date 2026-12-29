@@ -1,0 +1,97 @@
+#+TITLE: 化学量論
+#+JMDICT_ID: 2527210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かがくりょうろん
+#+ROMAJI: kagakuryouron
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2527210-001
+:PROPERTIES:
+:TEXT: 化学量論
+:END:
+** Reading rd-2527210-001
+:PROPERTIES:
+:TEXT: かがくりょうろん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2527210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b60a057bc50c2b266d2282c30f81eb11a9bcf5658b2a07582e8a4913e449b49a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- stoichiometry
+** Ukrainian glosses
+*** uk-s-2527210-001-001
+:PROPERTIES:
+:END:
+- text :: стехіометрія
+** Learner notes
+*** note-s-2527210-001-001
+:PROPERTIES:
+:END:
+- UK :: Розділ хімії про кількісні співвідношення речовин у реакціях; від нього прикметник 化学量論的.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2527210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 化学量論に基づいて反応に必要な量を計算する。
+- READING :: かがくりょうろんにもとづいてはんのうにひつようなりょうをけいさんする。
+- UK :: Кількість речовин, потрібних для реакції, обчислюють на основі стехіометрії.
+- FOCUS :: 化学量論
+
+* Sense s-2527210-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: aa72d3a79d0d57039519dbd2f04ee3dbbe1d29f1e6abe019c9b53e7ecb74513c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2527210-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stöchiometrie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2527210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2527210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: かがくりょうろん

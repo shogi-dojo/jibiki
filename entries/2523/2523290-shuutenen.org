@@ -1,0 +1,97 @@
+#+TITLE: 周転円
+#+JMDICT_ID: 2523290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゅうてんえん
+#+ROMAJI: shuutenen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2523290-001
+:PROPERTIES:
+:TEXT: 周転円
+:END:
+** Reading rd-2523290-001
+:PROPERTIES:
+:TEXT: しゅうてんえん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2523290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 60decc19a9f4ab1035cee635c6dbe6ae702d0e8dfa05b0211bed51829a305938
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- epicycle
+** Ukrainian glosses
+*** uk-s-2523290-001-001
+:PROPERTIES:
+:END:
+- text :: епіцикл
+** Learner notes
+*** note-s-2523290-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін геоцентричної астрономії: мале коло, центр якого рухається великим колом; пор. 離心円.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2523290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 天動説では、周転円を使って惑星の動きを説明した。
+- READING :: てんどうせつでは、しゅうてんえんをつかってわくせいのうごきをせつめいした。
+- UK :: У геоцентричній системі рух планет пояснювали за допомогою епіциклів.
+- FOCUS :: 周転円
+
+* Sense s-2523290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 774c515b36d63b41ccea8c5b0e2cebcfbc98958d03078ab48c1af93c4ef48149
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2523290-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Epizykel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2523290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2523290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: しゅうてんえん

@@ -1,0 +1,125 @@
+#+TITLE: 併願
+#+JMDICT_ID: 2524890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいがん
+#+ROMAJI: heigan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2524890-001
+:PROPERTIES:
+:TEXT: 併願
+:END:
+** Reading rd-2524890-001
+:PROPERTIES:
+:TEXT: へいがん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2524890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b33248495f463d40571ad29af01d4f72b48567e0434257923a85838c80f3941b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vt
+** English glosses
+- applying to enter more than one school
+** Ukrainian glosses
+*** uk-s-2524890-001-001
+:PROPERTIES:
+:END:
+- text :: подання заяв до кількох навчальних закладів
+** Learner notes
+*** note-s-2524890-001-001
+:PROPERTIES:
+:END:
+- UK :: Протилежне — 専願, вступ лише до одного закладу, часто з пільгами; за 併願 абітурієнт може згодом відмовитися від місця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2524890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 娘は第一志望の他に、私立高校も併願した。
+- READING :: むすめはだいいちしぼうのほかに、しりつこうこうもへいがんした。
+- UK :: Донька, крім омріяної школи, подала документи ще й до приватної.
+- FOCUS :: 併願
+
+* Sense s-2524890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 17e4a006ec4e67ce1b330d67dd8ff514ac89c9c2e773ae256cad0946978d654b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2524890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sich an mehr als zwei Unis bewerben
+*** en-s-2524890-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mehrfachbewerbung (an verschiedenen Bildungsinstituten, Fakultäten)
+** Ukrainian glosses
+
+* Sense s-2524890-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: acdb5ec8d3f923028fa97ecf823e141e5bb6f28166813859d0d472afe7860606
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2524890-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beten für mehrere Dinge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2524890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2524890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: へいがん

@@ -1,0 +1,146 @@
+#+TITLE: 漬け汁
+#+JMDICT_ID: 2527360
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つけじる
+#+ROMAJI: tsukejiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2527360-001
+:PROPERTIES:
+:TEXT: 漬け汁
+:END:
+** Reading rd-2527360-001
+:PROPERTIES:
+:TEXT: つけじる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2527360-002
+:PROPERTIES:
+:TEXT: つけしる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2527360-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d0857a52ab7b2931d778e55e2d80c40438b4878e85d8e673f149061a922ae909
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- marinade
+** Ukrainian glosses
+*** uk-s-2527360-001-001
+:PROPERTIES:
+:END:
+- text :: маринад; розсіл
+** Learner notes
+*** note-s-2527360-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідина, у якій вимочують м'ясо, рибу чи овочі; звучить так само, як つけ汁 — соус для вмочування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2527360-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鶏肉を漬け汁に一晩漬けておく。
+- READING :: とりにくをつけじるにひとばんつけておく。
+- UK :: Курятину залишають у маринаді на ніч.
+- FOCUS :: 漬け汁
+
+* Sense s-2527360-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1afcb6a53e514e3edd576c30cb52e1c1b473a0a1d0b491896752681ffbb7b34a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2527360-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} inmaaknat
+*** en-s-2527360-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: pekelnat
+*** en-s-2527360-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {マリネ用～} marinade
+** Ukrainian glosses
+
+* Sense s-2527360-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1281b29de585c5aee8f7dd81f0b2c01facad9550507bf64abf2ca379ba69c1d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2527360-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Marinade
+*** en-s-2527360-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dip-Sauce
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2527360-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2527360-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: つけじる

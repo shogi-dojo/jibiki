@@ -1,0 +1,106 @@
+#+TITLE: 四分法
+#+JMDICT_ID: 2527020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しぶんほう
+#+ROMAJI: shibunhou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2527020-001
+:PROPERTIES:
+:TEXT: 四分法
+:END:
+** Reading rd-2527020-001
+:PROPERTIES:
+:TEXT: しぶんほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2527020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d0382c4682923abccf62083ddeec10a0a1243e6ac8c71934af1daea1d948f620
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- fractional sampling
+- method of quartering
+- quartation
+** Ukrainian glosses
+*** uk-s-2527020-001-001
+:PROPERTIES:
+:END:
+- text :: квартування (проби); метод квартування
+** Learner notes
+*** note-s-2527020-001-001
+:PROPERTIES:
+:END:
+- UK :: Пробу насипають конусом, ділять на чотири частини й залишають дві протилежні, повторюючи до потрібної кількості.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2527020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 試料は四分法で少量に分けてから分析する。
+- READING :: しりょうはしぶんほうでしょうりょうにわけてからぶんせきする。
+- UK :: Пробу перед аналізом зменшують методом квартування.
+- FOCUS :: 四分法
+
+* Sense s-2527020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8868a1d48c82218108853c7e4f8d77400ab61c6149e8320fd32761ac6a4aaac6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- method of lunar calendar formulation
+** Ukrainian glosses
+*** uk-s-2527020-002-001
+:PROPERTIES:
+:END:
+- text :: метод укладання місячного календаря
+** Learner notes
+*** note-s-2527020-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичний термін календарної справи; поза працями з історії календаря майже не трапляється.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2527020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2527020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: しぶんほう

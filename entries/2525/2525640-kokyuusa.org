@@ -1,0 +1,115 @@
+#+TITLE: 呼吸鎖
+#+JMDICT_ID: 2525640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こきゅうさ
+#+ROMAJI: kokyuusa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2525640-001
+:PROPERTIES:
+:TEXT: 呼吸鎖
+:END:
+** Reading rd-2525640-001
+:PROPERTIES:
+:TEXT: こきゅうさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2525640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 495dd204425836639d3f2599947ce837b9fe4d6fbbbb3b49c7b85fc8788b70c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- respiratory chain
+** Ukrainian glosses
+*** uk-s-2525640-001-001
+:PROPERTIES:
+:END:
+- text :: дихальний ланцюг
+** Learner notes
+*** note-s-2525640-001-001
+:PROPERTIES:
+:END:
+- UK :: Біохімічний термін: система переносників електронів, що забезпечує клітину енергією; синонім 電子伝達系.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2525640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 呼吸鎖はミトコンドリアの内膜にある。
+- READING :: こきゅうさはみとこんどりあのないまくにある。
+- UK :: Дихальний ланцюг розташований на внутрішній мембрані мітохондрій.
+- FOCUS :: 呼吸鎖
+
+* Sense s-2525640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e2c49fb5c8db4b99dfbc0ce8d5f9c4eb07a9f1c84a3985f77a0d407fcb9cacd1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2525640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Atmungskette
+** Ukrainian glosses
+
+* Sense s-2525640-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 448180ff494f64a6e353ef04f6052312f1ce68d8cbefb0176cecf224ccf9f1ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2525640-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cadena respiratoria
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2525640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2525640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: こきゅうさ

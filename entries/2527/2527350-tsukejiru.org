@@ -1,0 +1,128 @@
+#+TITLE: つけ汁
+#+JMDICT_ID: 2527350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つけじる
+#+ROMAJI: tsukejiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2527350-001
+:PROPERTIES:
+:TEXT: つけ汁
+:END:
+** Written form wf-2527350-002
+:PROPERTIES:
+:TEXT: 付け汁
+:END:
+** Written form wf-2527350-003
+:PROPERTIES:
+:TEXT: 付汁
+:END:
+** Reading rd-2527350-001
+:PROPERTIES:
+:TEXT: つけじる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2527350-002
+:PROPERTIES:
+:TEXT: つけしる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2527350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3c514ef20db27342bf8246bdb5640fbfdf3c31d0829b92f21362bb032ab6ca17
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- dipping sauce
+** Ukrainian glosses
+*** uk-s-2527350-001-001
+:PROPERTIES:
+:END:
+- text :: соус для вмочування
+** Learner notes
+*** note-s-2527350-001-001
+:PROPERTIES:
+:END:
+- UK :: Для собі, темпури, цукемен; не плутати з омонімом 漬け汁 — маринад.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2527350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: そばをつけ汁につけて食べる。
+- READING :: そばをつけじるにつけてたべる。
+- UK :: Собу вмочують у соус і їдять.
+- FOCUS :: つけ汁
+
+* Sense s-2527350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df5dbca66ab6b7de2be0e9efae95f10a89fa1390cab9ece4f01ea3d3587c71b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2527350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Soße
+*** en-s-2527350-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sauce
+*** en-s-2527350-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tunke (für Udon, Soba, Tenpura)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2527350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2527350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: つけじる

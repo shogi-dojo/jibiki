@@ -1,0 +1,81 @@
+#+TITLE: 洋装本
+#+JMDICT_ID: 2521620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ようそうぼん
+#+ROMAJI: yousoubon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2521620-001
+:PROPERTIES:
+:TEXT: 洋装本
+:END:
+** Reading rd-2521620-001
+:PROPERTIES:
+:TEXT: ようそうぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2521620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: adc9e28e4cc6b56edb5ff45dfe9f9de040da150a447226ce26217b84bd1c96e1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 和装本
+** English glosses
+- book bound in Western style
+** Ukrainian glosses
+*** uk-s-2521620-001-001
+:PROPERTIES:
+:END:
+- text :: книжка в європейській палітурці
+** Learner notes
+*** note-s-2521620-001-001
+:PROPERTIES:
+:END:
+- UK :: Протиставляється 和装本 (японській книжці, прошитій нитками); такі видання поширилися в Японії з доби Мейджі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2521620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 明治時代になると、洋装本が急速に広まった。
+- READING :: めいじじだいになると、ようそうぼんがきゅうそくにひろまった。
+- UK :: У добу Мейджі книжки в європейській палітурці швидко поширилися.
+- FOCUS :: 洋装本
+
+* Pronunciation
+** Accent accent-rd-2521620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2521620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ようそうぼん

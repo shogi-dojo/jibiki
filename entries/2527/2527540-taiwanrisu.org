@@ -1,0 +1,105 @@
+#+TITLE: 台湾栗鼠
+#+JMDICT_ID: 2527540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいわんりす
+#+ROMAJI: taiwanrisu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2527540-001
+:PROPERTIES:
+:TEXT: 台湾栗鼠
+:END:
+** Reading rd-2527540-001
+:PROPERTIES:
+:TEXT: たいわんりす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2527540-002
+:PROPERTIES:
+:TEXT: タイワンリス
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2527540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54325f11d0b2d7303dcbd186f67cba2442b26f71ad80d4c3668d7824ba7c7897
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Taiwanese squirrel (subspecies of Pallas's squirrel, Callosciurus erythraeus thaiwanensis)
+** Ukrainian glosses
+*** uk-s-2527540-001-001
+:PROPERTIES:
+:END:
+- text :: тайванська білка (підвид білки Палласа)
+** Learner notes
+*** note-s-2527540-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться каною. В Японії — інвазивний вид, що шкодить деревам і перегризає кабелі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2527540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: タイワンリスは外来種として各地で問題になっている。
+- READING :: たいわんりすはがいらいしゅとしてかくちでもんだいになっている。
+- UK :: Тайванська білка як завезений вид стала проблемою в багатьох місцевостях.
+- FOCUS :: タイワンリス
+
+* Pronunciation
+** Accent accent-rd-2527540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2527540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: たいわんりす
+** Accent accent-rd-2527540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2527540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: タイワンリス
