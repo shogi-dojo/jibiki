@@ -1,0 +1,107 @@
+#+TITLE: 甲矢
+#+JMDICT_ID: 2638250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はや
+#+ROMAJI: haya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2638250-001
+:PROPERTIES:
+:TEXT: 甲矢
+:END:
+** Written form wf-2638250-002
+:PROPERTIES:
+:TEXT: 兄矢
+:END:
+** Written form wf-2638250-003
+:PROPERTIES:
+:TEXT: 早矢
+:END:
+** Reading rd-2638250-001
+:PROPERTIES:
+:TEXT: はや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2638250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 124342f01b8cd30b66ca32932a8c4e13ab1cefc656b027fe48393ad97c87c973
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 乙矢
+** English glosses
+- arrow with feathers that curve to the left (the first of two arrows to be fired)
+** Ukrainian glosses
+*** uk-s-2638250-001-001
+:PROPERTIES:
+:END:
+- text :: хая (перша з двох стріл, оперення закручене вліво)
+** Learner notes
+*** note-s-2638250-001-001
+:PROPERTIES:
+:END:
+- UK :: Стрільба з лука.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2638250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 弓道ではまず甲矢を射る。
+- READING :: きゅうどうではまずはやをいる。
+- UK :: У кюдо спершу випускають стрілу хая.
+- FOCUS :: 甲矢
+
+* Sense s-2638250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9041df80d923957f4f0eb75cfe5011ce25b4dc50d0dc16cabd007b5bba8a77ae
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2638250-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: der Pfeil von den zweien, die man in der Hand hält, der als erster geschossen wird
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2638250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2638250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はや

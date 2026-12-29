@@ -1,0 +1,100 @@
+#+TITLE: 通貨収縮
+#+JMDICT_ID: 2639700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つうかしゅうしゅく
+#+ROMAJI: tsuukashuushuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2639700-001
+:PROPERTIES:
+:TEXT: 通貨収縮
+:END:
+** Reading rd-2639700-001
+:PROPERTIES:
+:TEXT: つうかしゅうしゅく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2639700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f54ff441833c04b01feabc83c3d53d53228787a76104c4988c67f75f62e9dc7f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 通貨膨張
+** English glosses
+- currency contraction
+- deflation of currency
+** Ukrainian glosses
+*** uk-s-2639700-001-001
+:PROPERTIES:
+:END:
+- text :: скорочення грошової маси; грошова дефляція
+** Learner notes
+*** note-s-2639700-001-001
+:PROPERTIES:
+:END:
+- UK :: Економіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2639700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 通貨収縮で物価が下がった。
+- READING :: つうかしゅうしゅくでぶっかがさがった。
+- UK :: Через скорочення грошової маси ціни впали.
+- FOCUS :: 通貨収縮
+
+* Sense s-2639700-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fb4fb58bd1d0ccdc861c213736fcd855578ceb457bbc044cbb3ecd346ec5d0a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2639700-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Deflation
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2639700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2639700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: つうかしゅうしゅく

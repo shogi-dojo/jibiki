@@ -1,0 +1,121 @@
+#+TITLE: 造精器
+#+JMDICT_ID: 2638850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぞうせいき
+#+ROMAJI: zouseiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2638850-001
+:PROPERTIES:
+:TEXT: 造精器
+:END:
+** Written form wf-2638850-002
+:PROPERTIES:
+:TEXT: 蔵精器
+:END:
+** Reading rd-2638850-001
+:PROPERTIES:
+:TEXT: ぞうせいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2638850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 16b8b8dc6ea526fbfb3f50a34e3692b3849e3af32569dcd7d4e36b7263d3a0d6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 造卵器
+** English glosses
+- antheridium
+** Ukrainian glosses
+*** uk-s-2638850-001-001
+:PROPERTIES:
+:END:
+- text :: антеридій
+** Learner notes
+*** note-s-2638850-001-001
+:PROPERTIES:
+:END:
+- UK :: Ботаніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2638850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コケは造精器で精子を作る。
+- READING :: こけはぞうせいきでせいしをつくる。
+- UK :: Мохи утворюють сперматозоїди в антеридіях.
+- FOCUS :: 造精器
+
+* Sense s-2638850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d1d70cab27a8f1977a03d9daaef64240ce183598ed7cb426febe00437e16c0b9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2638850-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {plantk.} antheridium
+** Ukrainian glosses
+
+* Sense s-2638850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 103ae9feb20ec26b355ba9337deb6df770fe028f292f0d4cba2199b0a52912f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2638850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antheridium (männl. Keimzellen enthaltendes Organ; insbes. bei Algen, Moosen, Pilzen und Farnen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2638850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2638850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぞうせいき

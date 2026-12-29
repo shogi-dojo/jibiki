@@ -1,0 +1,126 @@
+#+TITLE: 蒸し飯
+#+JMDICT_ID: 2639050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: むしめし
+#+ROMAJI: mushimeshi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2639050-001
+:PROPERTIES:
+:TEXT: 蒸し飯
+:END:
+** Written form wf-2639050-002
+:PROPERTIES:
+:TEXT: 蒸飯
+:END:
+** Reading rd-2639050-001
+:PROPERTIES:
+:TEXT: むしめし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2639050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9de5cdac51728357fa0a59b4da5f21e3014eafaa9176a9bbf8c9242dd869bd39
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- steamed rice (esp. cold rice reheated by steaming it)
+** Ukrainian glosses
+*** uk-s-2639050-001-001
+:PROPERTIES:
+:END:
+- text :: рис, розігрітий на парі
+** Learner notes
+*** note-s-2639050-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2639050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冷めたご飯を蒸し飯にした。
+- READING :: さめたごはんをむしめしにした。
+- UK :: Я розігрів холодний рис на парі.
+- FOCUS :: 蒸し飯
+
+* Sense s-2639050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9000129f2a564f97fafed1c35613dbf00f255217db7611c01091a5227883a968
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- こわめし
+** English glosses
+- mochi rice with red beans steamed in a steaming basket
+- rice with red beans (eaten on celebratory occasions)
+** Ukrainian glosses
+*** uk-s-2639050-002-001
+:PROPERTIES:
+:END:
+- text :: клейкий рис із червоними бобами, зварений на парі (святкова страва)
+** Learner notes
+*** note-s-2639050-002-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2639050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2639050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: むしめし
+** Accent accent-rd-2639050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2639050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: むしめし
