@@ -1,0 +1,122 @@
+#+TITLE: 冬菜
+#+JMDICT_ID: 2625290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふゆな
+#+ROMAJI: fuyuna
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2625290-001
+:PROPERTIES:
+:TEXT: 冬菜
+:END:
+** Reading rd-2625290-001
+:PROPERTIES:
+:TEXT: ふゆな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2625290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a70cfe833f0fa5d4d79f8e372b18b29e5457d286ef24cee9670fb2e77b5c2a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- winter vegetables
+- winter greens
+** Ukrainian glosses
+*** uk-s-2625290-001-001
+:PROPERTIES:
+:END:
+- text :: зимові овочі; зимова зелень
+** Learner notes
+*** note-s-2625290-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2625290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬菜を漬物にした。
+- READING :: ふゆなをつけものにした。
+- UK :: Я засолив зимову зелень.
+- FOCUS :: 冬菜
+
+* Sense s-2625290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5538091d643f5c8e3929f707a0e1f4ba5bca9b81b998d478b0d0d3f571255b58
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tang cai
+- tong choi
+- tong choy
+** Ukrainian glosses
+*** uk-s-2625290-002-001
+:PROPERTIES:
+:END:
+- text :: водяний шпинат (тун-чой)
+** Learner notes
+*** note-s-2625290-002-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2625290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2625290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ふゆな
+** Accent accent-rd-2625290-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2625290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ふゆな

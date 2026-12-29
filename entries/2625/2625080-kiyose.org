@@ -1,0 +1,107 @@
+#+TITLE: 季寄せ
+#+JMDICT_ID: 2625080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きよせ
+#+ROMAJI: kiyose
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2625080-001
+:PROPERTIES:
+:TEXT: 季寄せ
+:END:
+** Reading rd-2625080-001
+:PROPERTIES:
+:TEXT: きよせ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2625080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 19b0cf02301ad539c39145727315e743aaad6f337d3fa446d7aac7c3aa49b000
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 歳時記
+** English glosses
+- dictionary of seasonal words (for haiku and haikai)
+** Ukrainian glosses
+*** uk-s-2625080-001-001
+:PROPERTIES:
+:END:
+- text :: словник сезонних слів (для хайку й хайкай)
+** Learner notes
+*** note-s-2625080-001-001
+:PROPERTIES:
+:END:
+- UK :: Поезія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2625080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 俳句を作るときは季寄せを使う。
+- READING :: はいくをつくるときはきよせをつかう。
+- UK :: Коли складаю хайку, користуюся словником сезонних слів.
+- FOCUS :: 季寄せ
+
+* Sense s-2625080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 50817988fdd575cbc82f5a232dcc28706e84bd6631ac023624d4dfe1ef3410c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2625080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kiyose
+*** en-s-2625080-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Glossar für Jahreszeiten-Wörter in Haikai
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2625080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2625080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きよせ

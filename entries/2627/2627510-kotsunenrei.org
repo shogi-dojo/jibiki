@@ -1,0 +1,106 @@
+#+TITLE: 骨年齢
+#+JMDICT_ID: 2627510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こつねんれい
+#+ROMAJI: kotsunenrei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2627510-001
+:PROPERTIES:
+:TEXT: 骨年齢
+:END:
+** Reading rd-2627510-001
+:PROPERTIES:
+:TEXT: こつねんれい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2627510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3a2c7632ba5fed814805e1b9b00213618359d79cd5587a716aaab55bb6aaa4b8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bone age
+- skeletal age
+** Ukrainian glosses
+*** uk-s-2627510-001-001
+:PROPERTIES:
+:END:
+- text :: кістковий вік
+** Learner notes
+*** note-s-2627510-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2627510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: レントゲンで子どもの骨年齢を調べた。
+- READING :: れんとげんでこどものこつねんれいをしらべた。
+- UK :: На рентгені визначили кістковий вік дитини.
+- FOCUS :: 骨年齢
+
+* Sense s-2627510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ddfb76d30e4746fe42e86c692e221a0927faa8f126312b7ba6b9bd70d1a5b160
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2627510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Knochenalter
+*** en-s-2627510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Skelettalter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2627510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2627510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: こつねんれい

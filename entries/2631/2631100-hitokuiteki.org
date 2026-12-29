@@ -1,0 +1,99 @@
+#+TITLE: 非特異的
+#+JMDICT_ID: 2631100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとくいてき
+#+ROMAJI: hitokuiteki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2631100-001
+:PROPERTIES:
+:TEXT: 非特異的
+:END:
+** Reading rd-2631100-001
+:PROPERTIES:
+:TEXT: ひとくいてき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2631100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9c0fab8fae43b1daa8037d606809f71ae9eb2bf5f85be3f5a37a8125f5d09a8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+*** Antonyms
+- 特異的
+** English glosses
+- nonspecific
+** Ukrainian glosses
+*** uk-s-2631100-001-001
+:PROPERTIES:
+:END:
+- text :: неспецифічний
+** Learner notes
+*** note-s-2631100-001-001
+:PROPERTIES:
+:END:
+- UK :: Наука.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2631100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 熱は非特異的な症状だ。
+- READING :: ねつはひとくいてきなしょうじょうだ。
+- UK :: Гарячка — неспецифічний симптом.
+- FOCUS :: 非特異的な
+
+* Sense s-2631100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d8d2d6fd7b04d7d510347f29fb98b28ea10961716fda2613190841fde562ca9b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2631100-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: unspezifisch
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2631100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2631100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひとくいてき

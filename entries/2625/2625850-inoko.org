@@ -1,0 +1,169 @@
+#+TITLE: 亥の子
+#+JMDICT_ID: 2625850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いのこ
+#+ROMAJI: inoko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2625850-001
+:PROPERTIES:
+:TEXT: 亥の子
+:END:
+** Reading rd-2625850-001
+:PROPERTIES:
+:TEXT: いのこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2625850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6b32d09adfaaaad166cd18aed5533ec9de625794cacfff11af640a6c6837b200
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 亥の子の祝
+** English glosses
+- day of the Boar in the month of the Boar (the 10th month in the lunar calendar)
+** Ukrainian glosses
+*** uk-s-2625850-001-001
+:PROPERTIES:
+:END:
+- text :: день Кабана в місяці Кабана (10-й місячний місяць)
+** Learner notes
+*** note-s-2625850-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичай.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2625850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 亥の子には子どもたちが石で地面をついた。
+- READING :: いのこにはこどもたちがいしでじめんをついた。
+- UK :: У день Кабана діти били каменем об землю.
+- FOCUS :: 亥の子
+
+* Sense s-2625850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 03e3c242652c2da649e1c8caf67a0d06042d6994f12850757bf0e0d573064c7a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2625850-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: erster Tag des Wildschweins im zehnten Monat nach dem Mondkalender
+** Ukrainian glosses
+
+* Sense s-2625850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a125fe380ac5ac1de2c6bd56ca01163c4941990f310c7c28b8ffb92d2cb7b9bc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2625850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Erntedank-Fest (an diesem Tag)
+** Ukrainian glosses
+
+* Sense s-2625850-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 43d7ea9c34c396ca6a4085a24910abee71412af3c9ab5090f3a449c41b1994a4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2625850-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inoko-Mochi (die an diesem Tag gegessen werden)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2625850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2625850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いのこ
+** Accent accent-rd-2625850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2625850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いのこ
+** Accent accent-rd-2625850-001-003
+:PROPERTIES:
+:TARGET_ID: rd-2625850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いのこ

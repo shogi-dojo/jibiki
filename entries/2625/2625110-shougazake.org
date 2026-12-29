@@ -1,0 +1,97 @@
+#+TITLE: 生姜酒
+#+JMDICT_ID: 2625110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうがざけ
+#+ROMAJI: shougazake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2625110-001
+:PROPERTIES:
+:TEXT: 生姜酒
+:END:
+** Reading rd-2625110-001
+:PROPERTIES:
+:TEXT: しょうがざけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2625110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b3fe65534c2189e36e90a433a48c538809253715474a6097d90b051f13fce084
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- warm sake with grated ginger (effective against colds)
+** Ukrainian glosses
+*** uk-s-2625110-001-001
+:PROPERTIES:
+:END:
+- text :: тепле саке з тертим імбиром (допомагає від застуди)
+** Learner notes
+*** note-s-2625110-001-001
+:PROPERTIES:
+:END:
+- UK :: Напій.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2625110-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 風邪をひいたので生姜酒を飲んだ。
+- READING :: かぜをひいたのでしょうがざけをのんだ。
+- UK :: Я застудився, тож випив теплого саке з імбиром.
+- FOCUS :: 生姜酒
+
+* Sense s-2625110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 07ddf734a341edbf5706052098a97d22242730ea34d37dcf8f2fcf43f468d434
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2625110-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sake mit Ingewer und Zucker (als Erkältungsmedizin)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2625110-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2625110-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しょうがざけ

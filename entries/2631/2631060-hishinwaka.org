@@ -1,0 +1,116 @@
+#+TITLE: 非神話化
+#+JMDICT_ID: 2631060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひしんわか
+#+ROMAJI: hishinwaka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2631060-001
+:PROPERTIES:
+:TEXT: 非神話化
+:END:
+** Reading rd-2631060-001
+:PROPERTIES:
+:TEXT: ひしんわか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2631060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 13eee45432e80bc4fdda2750d3eb3c77130adeb926ced920a806c7aaaa2cf385
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- demythologization
+- demythicization
+** Ukrainian glosses
+*** uk-s-2631060-001-001
+:PROPERTIES:
+:END:
+- text :: деміфологізація
+** Learner notes
+*** note-s-2631060-001-001
+:PROPERTIES:
+:END:
+- UK :: Релігія. Також дієслово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2631060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ブルトマンは聖書の非神話化を主張した。
+- READING :: ぶるとまんはせいしょのひしんわかをしゅちょうした。
+- UK :: Бультман обстоював деміфологізацію Біблії.
+- FOCUS :: 非神話化
+
+* Sense s-2631060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bd1c1eae57f0984920cad1b888fb02a0e824946a88cce7e96c022330c7168e70
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2631060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entmythologisierung (nach dem Theologen Rudolf Bultmann)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2631060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2631060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひしんわか
+** Accent accent-rd-2631060-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2631060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひしんわか

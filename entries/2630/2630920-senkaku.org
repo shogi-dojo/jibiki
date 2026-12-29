@@ -1,0 +1,80 @@
+#+TITLE: 尖角
+#+JMDICT_ID: 2630920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんかく
+#+ROMAJI: senkaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2630920-001
+:PROPERTIES:
+:TEXT: 尖角
+:END:
+** Reading rd-2630920-001
+:PROPERTIES:
+:TEXT: せんかく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2630920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a57f3a31bdea08ebe34b5ae903f1baf1cbd9b472145e384958b19a22cbbcc899
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- apical angle
+- point angle
+** Ukrainian glosses
+*** uk-s-2630920-001-001
+:PROPERTIES:
+:END:
+- text :: кут при вершині; кут загострення
+** Learner notes
+*** note-s-2630920-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2630920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ドリルの尖角を測った。
+- READING :: どりるのせんかくをはかった。
+- UK :: Я виміряв кут при вершині свердла.
+- FOCUS :: 尖角
+
+* Pronunciation
+** Accent accent-rd-2630920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2630920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せんかく
