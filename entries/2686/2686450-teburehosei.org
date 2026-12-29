@@ -1,0 +1,120 @@
+#+TITLE: 手ブレ補正
+#+JMDICT_ID: 2686450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てブレほせい
+#+ROMAJI: teburehosei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2686450-001
+:PROPERTIES:
+:TEXT: 手ブレ補正
+:END:
+** Written form wf-2686450-002
+:PROPERTIES:
+:TEXT: 手ぶれ補正
+:END:
+** Written form wf-2686450-003
+:PROPERTIES:
+:TEXT: 手振れ補正
+:END:
+** Reading rd-2686450-001
+:PROPERTIES:
+:TEXT: てブレほせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 手ブレ補正
+** Reading rd-2686450-002
+:PROPERTIES:
+:TEXT: てぶれほせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 手ぶれ補正
+- 手振れ補正
+
+* Sense s-2686450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 45cba1ddbc0eb7025ec4a87cdb44ea6bb84f82678d6cfba6d499ca555dd84c7d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- camera shake compensation
+- image stabilization
+** Ukrainian glosses
+*** uk-s-2686450-001-001
+:PROPERTIES:
+:END:
+- text :: стабілізація зображення; компенсація тремтіння рук
+** Learner notes
+*** note-s-2686450-001-001
+:PROPERTIES:
+:END:
+- UK :: Буває оптична 光学式 і електронна 電子式; часто вбудована в об'єктив чи матрицю.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2686450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このカメラには強力な手ブレ補正が付いている。
+- READING :: このかめらにはきょうりょくなてぶれほせいがついている。
+- UK :: Ця камера має потужну стабілізацію зображення.
+- FOCUS :: 手ブレ補正
+
+* Sense s-2686450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0567149a1dee0e2f4fcd2e1da8a31836051e967976b9480e1651d5ed2473b76a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- input stabilization (touchscreen, pen, etc.)
+** Ukrainian glosses
+*** uk-s-2686450-002-001
+:PROPERTIES:
+:END:
+- text :: (комп.) стабілізація введення; згладжування ліній
+** Learner notes
+*** note-s-2686450-002-001
+:PROPERTIES:
+:END:
+- UK :: У програмах для малювання згладжує лінії, що тремтять під пером чи пальцем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2686450-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 2a7b62b15b8c4e0f6ee7edb4e3c1dbf3ac7343ad30a08a33a02bc3cbf3abce37
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2686450-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verwacklungskorrektur
+** Ukrainian glosses
