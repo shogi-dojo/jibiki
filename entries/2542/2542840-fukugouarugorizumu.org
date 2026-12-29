@@ -1,0 +1,86 @@
+#+TITLE: 復号アルゴリズム
+#+JMDICT_ID: 2542840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくごうアルゴリズム
+#+ROMAJI: fukugouarugorizumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2542840-001
+:PROPERTIES:
+:TEXT: 復号アルゴリズム
+:END:
+** Reading rd-2542840-001
+:PROPERTIES:
+:TEXT: ふくごうアルゴリズム
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2542840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 884dfc51c79a5bbef6e99bf6f0fc1c4b5cfebaf86a6cad08f80416caa4f90e54
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- decoding algorithm
+** Ukrainian glosses
+*** uk-s-2542840-001-001
+:PROPERTIES:
+:END:
+- text :: алгоритм декодування; алгоритм дешифрування
+** Learner notes
+*** note-s-2542840-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін криптографії й теорії кодування; 復号 — дія, зворотна до 符号化 (кодування) або 暗号化 (шифрування).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2542840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この暗号は復号アルゴリズムがなければ読めない。
+- READING :: このあんごうはふくごうあるごりずむがなければよめない。
+- UK :: Без алгоритму дешифрування цей шифр не прочитати.
+- FOCUS :: 復号アルゴリズム
+
+* Sense s-2542840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ccfd020618dc053cf968863b0c4aa66df563cbea2336d697f34fd40f6c3791b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2542840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Entschlüsselungsalgorithmus
+*** en-s-2542840-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dechiffrieralgorithmus
+** Ukrainian glosses
