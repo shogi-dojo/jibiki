@@ -1,0 +1,151 @@
+#+TITLE: 最安値
+#+JMDICT_ID: 2571850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さいやすね
+#+ROMAJI: saiyasune
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2571850-001
+:PROPERTIES:
+:TEXT: 最安値
+:END:
+** Reading rd-2571850-001
+:PROPERTIES:
+:TEXT: さいやすね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2571850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 67da345b3d5f74f7322d88dd03d469d999fdc3f8a5e00343d1a333dd98b454bf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- finc
+*** Antonyms
+- 最高値
+** English glosses
+- all-time low (price, in trading)
+- record low
+- new low
+** Ukrainian glosses
+*** uk-s-2571850-001-001
+:PROPERTIES:
+:END:
+- text :: історичний мінімум (ціни на біржі)
+** Learner notes
+*** note-s-2571850-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансовий термін: найнижчий рівень курсу за весь час.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2571850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0e57bec108b88e39aecb6862f97bdfe01292f13cfa26b5bb951eb0ca53a6b569
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lowest price (e.g. in shops)
+** Ukrainian glosses
+*** uk-s-2571850-002-001
+:PROPERTIES:
+:END:
+- text :: найнижча ціна (у крамницях)
+** Learner notes
+*** note-s-2571850-002-001
+:PROPERTIES:
+:END:
+- UK :: Побутове значення в рекламі й на сайтах порівняння цін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2571850-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このサイトで最安値のテレビを探した。
+- READING :: このさいとでさいやすねのてれびをさがした。
+- UK :: Я шукав телевізор за найнижчою ціною на цьому сайті.
+- FOCUS :: 最安値
+
+* Sense s-2571850-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e09f9945a70360493e8c60daa307f593163085195069b9edf51cc79be794f0a7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2571850-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tiefstwert
+*** en-s-2571850-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tiefstkurs
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2571850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2571850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さいやすね
+** Accent accent-rd-2571850-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2571850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さいやすね

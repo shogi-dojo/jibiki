@@ -1,0 +1,105 @@
+#+TITLE: いすかの嘴
+#+JMDICT_ID: 2575160
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いすかのはし
+#+ROMAJI: isukanohashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2575160-001
+:PROPERTIES:
+:TEXT: いすかの嘴
+:END:
+** Written form wf-2575160-002
+:PROPERTIES:
+:TEXT: 交喙の嘴
+:END:
+** Written form wf-2575160-003
+:PROPERTIES:
+:TEXT: 鶍の嘴
+:END:
+** Reading rd-2575160-001
+:PROPERTIES:
+:TEXT: いすかのはし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2575160-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 36a72163c09360f32210afca55fc5ab2b1501b5fd5b976c543d3b336474989e4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+- n
+- adj-no
+*** Miscellaneous and register
+- id
+*** Sense information
+- often as 〜の食い違い (with the same meaning)
+*** Cross-references
+- 交喙
+** English glosses
+- (something) not coming together (as one had hoped or expected)
+- unfortunate turn of events
+- unexpected turn
+*** en-s-2575160-001-004
+:PROPERTIES:
+:LANG: eng
+:TYPE: lit
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: (a) crossbill's beak (which has differently shaped upper and lower parts)
+** Ukrainian glosses
+*** uk-s-2575160-001-001
+:PROPERTIES:
+:END:
+- text :: не так, як хотілося; усе навперекіс
+** Learner notes
+*** note-s-2575160-001-001
+:PROPERTIES:
+:END:
+- UK :: Ідіома: як дзьоб шишкаря, чиї половинки не сходяться.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2575160-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 計画はいすかの嘴で、何一つうまくいかなかった。
+- READING :: けいかくはいすかのはしで、なにひとつうまくいかなかった。
+- UK :: План пішов навперекіс — нічого не вдалося.
+- FOCUS :: いすかの嘴
+
+* Pronunciation
+** Accent accent-rd-2575160-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2575160-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 6
+:PATTERN: odaka
+:MORA_PATTERN: LHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いすかのはし

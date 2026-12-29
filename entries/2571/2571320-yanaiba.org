@@ -1,0 +1,237 @@
+#+TITLE: 柳葉
+#+JMDICT_ID: 2571320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やないば
+#+ROMAJI: yanaiba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2571320-001
+:PROPERTIES:
+:TEXT: 柳葉
+:END:
+** Reading rd-2571320-001
+:PROPERTIES:
+:TEXT: やないば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2571320-002
+:PROPERTIES:
+:TEXT: やなぎば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2571320-003
+:PROPERTIES:
+:TEXT: りゅうよう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2571320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 15c99df43c4d50b578418f647ec94e064db113e0c6f9bc07604719ede6007f42
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- やないば
+- やなぎば
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- willow-leaf arrowhead
+** Ukrainian glosses
+*** uk-s-2571320-001-001
+:PROPERTIES:
+:END:
+- text :: наконечник стріли у формі листка верби
+** Learner notes
+*** note-s-2571320-001-001
+:PROPERTIES:
+:END:
+- UK :: Тип давнього японського наконечника.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2571320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館で柳葉の矢じりを見た。
+- READING :: はくぶつかんでやないばのやじりをみた。
+- UK :: У музеї я бачив наконечник стріли у формі вербового листка.
+- FOCUS :: 柳葉
+
+* Sense s-2571320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5dba750344ff8f3716c9d86e7e47342e55c998ca9c0600540d102978c075d2c5
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- やないば
+- やなぎば
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- part of a Japanese stirrup
+** Ukrainian glosses
+*** uk-s-2571320-002-001
+:PROPERTIES:
+:END:
+- text :: частина японського стремена
+** Learner notes
+*** note-s-2571320-002-001
+:PROPERTIES:
+:END:
+- UK :: Термін кінного спорядження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2571320-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5d2d03608d7cd59518e049c0503387acb628e3e6a43063de210fab8091933659
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- やなぎば
+- りゅうよう
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- original, literal meaning
+** English glosses
+- willow leaf
+** Ukrainian glosses
+*** uk-s-2571320-003-001
+:PROPERTIES:
+:END:
+- text :: листок верби
+** Learner notes
+*** note-s-2571320-003-001
+:PROPERTIES:
+:END:
+- UK :: Поетичне значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2571320-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 089fbd146825d0cd64b7cf79dbdf1a8890728384cbf08235a7878dd98baf2cf6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2571320-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: weidenblattförmige Pfeilspitze
+** Ukrainian glosses
+
+* Sense s-2571320-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: dc191cae47105632f81fa86e3d67caa98077ddbec918ed764fdd1ba38d7aeba6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2571320-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Teil des Steigbügels, in den man seinen Fuß stellt (ursprüngl. Bed.: Weidenblatt)
+*** en-s-2571320-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Yanagiba
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2571320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2571320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: やないば
+** Accent accent-rd-2571320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2571320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: やなぎば
+** Accent accent-rd-2571320-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2571320-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: りゅうよう

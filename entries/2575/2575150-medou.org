@@ -1,0 +1,145 @@
+#+TITLE: 馬道
+#+JMDICT_ID: 2575150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めどう
+#+ROMAJI: medou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2575150-001
+:PROPERTIES:
+:TEXT: 馬道
+:END:
+** Reading rd-2575150-001
+:PROPERTIES:
+:TEXT: めどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2575150-002
+:PROPERTIES:
+:TEXT: めんどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ok
+** Reading rd-2575150-003
+:PROPERTIES:
+:TEXT: めど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ok
+** Reading rd-2575150-004
+:PROPERTIES:
+:TEXT: うまみち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- ik
+
+* Sense s-2575150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7d9d68eba9141a9149e26a96a9921dddfa9c1048e32bc31d221f355d465b3685
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- めんどう is also written with the ateji 面道
+*** Cross-references
+- 寝殿造り
+** English glosses
+- long roofed passageway (originally having an earthen floor and used as a bridle path)
+** Ukrainian glosses
+*** uk-s-2575150-001-001
+:PROPERTIES:
+:END:
+- text :: критий перехід (з утоптаною долівкою)
+** Learner notes
+*** note-s-2575150-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне архітектурне слово: довгий критий коридор між будівлями, колись для коней.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2575150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: お寺の建物は馬道でつながっている。
+- READING :: おてらのたてものはめどうでつながっている。
+- UK :: Будівлі храму з'єднано критим переходом.
+- FOCUS :: 馬道
+
+* Sense s-2575150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7a260ef0124e3e45bd26ba64d83d5e1b351b0428d6bc6d8eb6edc394d7b0c5ef
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2575150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weg zwischen Palästen im alten Japan
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2575150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2575150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: めどう
+** Accent accent-rd-2575150-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2575150-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: めんどう

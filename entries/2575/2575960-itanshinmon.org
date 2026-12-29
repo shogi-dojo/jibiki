@@ -1,0 +1,99 @@
+#+TITLE: 異端審問
+#+JMDICT_ID: 2575960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いたんしんもん
+#+ROMAJI: itanshinmon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2575960-001
+:PROPERTIES:
+:TEXT: 異端審問
+:END:
+** Reading rd-2575960-001
+:PROPERTIES:
+:TEXT: いたんしんもん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2575960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 03f2865355a8c3099271599d5c0eb7f89f2f12c6f42a6fb8a95a04def11e917e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- the Inquisition
+** Ukrainian glosses
+*** uk-s-2575960-001-001
+:PROPERTIES:
+:END:
+- text :: інквізиція
+** Learner notes
+*** note-s-2575960-001-001
+:PROPERTIES:
+:END:
+- UK :: Церковний суд у середньовічній Європі, що переслідував єретиків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2575960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ガリレオは異端審問にかけられた。
+- READING :: がりれおはいたんしんもんにかけられた。
+- UK :: Галілея віддали під суд інквізиції.
+- FOCUS :: 異端審問
+
+* Sense s-2575960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8bdc6b0cbc47d8374c94a2ac14af92d45bc03ef7f4887a1b946d30df336ad8a2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2575960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Inquistion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2575960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2575960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いたんしんもん

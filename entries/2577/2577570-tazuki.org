@@ -1,0 +1,192 @@
+#+TITLE: 方便
+#+JMDICT_ID: 2577570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たずき
+#+ROMAJI: tazuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2577570-001
+:PROPERTIES:
+:TEXT: 方便
+:END:
+** Written form wf-2577570-002
+:PROPERTIES:
+:TEXT: 活計
+:END:
+** Reading rd-2577570-001
+:PROPERTIES:
+:TEXT: たずき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2577570-002
+:PROPERTIES:
+:TEXT: たづき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2577570-003
+:PROPERTIES:
+:TEXT: たつき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2577570-004
+:PROPERTIES:
+:TEXT: たどき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 方便
+*** Information
+- ok
+
+* Sense s-2577570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5e9ebb0cb7ac5401cb00e41cde19c8db6bf58d1f395f9fb5952d988091d4aef5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- living
+- livelihood
+** Ukrainian glosses
+*** uk-s-2577570-001-001
+:PROPERTIES:
+:END:
+- text :: засоби до існування; прожиток
+** Learner notes
+*** note-s-2577570-001-001
+:PROPERTIES:
+:END:
+- UK :: Дуже книжне читання; звичайне читання ієрогліфів — ほうべん.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2577570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦後、多くの人が生活の方便を失った。
+- READING :: せんご、おおくのひとがせいかつのたずきをうしなった。
+- UK :: Після війни багато людей утратили засоби до існування.
+- FOCUS :: 方便
+
+* Sense s-2577570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3b1d07777341876c71dd12ea1a1a95122da2210354aecef34deb31f5f408b6e7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2577570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mittel
+*** en-s-2577570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stütze
+*** en-s-2577570-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Halt
+** Ukrainian glosses
+
+* Sense s-2577570-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0b1838089f8a609297d1a14d1cde70fdfa1aa8d48c950a8a9d23876d64046192
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2577570-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lebensunterhalt
+*** en-s-2577570-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Broterwerb
+*** en-s-2577570-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Auskommen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2577570-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2577570-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たつき
+** Accent accent-rd-2577570-003-002
+:PROPERTIES:
+:TARGET_ID: rd-2577570-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たつき

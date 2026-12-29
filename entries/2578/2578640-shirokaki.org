@@ -1,0 +1,126 @@
+#+TITLE: 代かき
+#+JMDICT_ID: 2578640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろかき
+#+ROMAJI: shirokaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2578640-001
+:PROPERTIES:
+:TEXT: 代かき
+:END:
+** Written form wf-2578640-002
+:PROPERTIES:
+:TEXT: 代掻き
+:END:
+** Written form wf-2578640-003
+:PROPERTIES:
+:TEXT: 代搔き
+:END:
+*** Information
+- sK
+** Reading rd-2578640-001
+:PROPERTIES:
+:TEXT: しろかき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2578640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e4b76d58c0d22bf3dcb4733a5142405f11c387bc09d62cf6f6fc446d68591bbb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- vi
+** English glosses
+- preparing a rice field for planting by flooding it and tilling the soil
+** Ukrainian glosses
+*** uk-s-2578640-001-001
+:PROPERTIES:
+:END:
+- text :: підготовка затопленого рисового поля
+** Learner notes
+*** note-s-2578640-001-001
+:PROPERTIES:
+:END:
+- UK :: Розпушування ґрунту під водою перед висадкою рису.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2578640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 田植えの前に代かきをする。
+- READING :: たうえのまえにしろかきをする。
+- UK :: Перед висадкою рису поле розпушують під водою.
+- FOCUS :: 代かき
+
+* Sense s-2578640-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5b46e1b89d72c4002af244de3f5f04746143a575686d4b2f8b95d2b76ff5c9a3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2578640-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Pflügen und Wässern eines Feldes (als Vorbereitung für die Verpflanzung von Reissetzlingen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2578640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2578640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろかき
+** Accent accent-rd-2578640-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2578640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろかき

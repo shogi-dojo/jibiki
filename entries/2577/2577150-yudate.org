@@ -1,0 +1,135 @@
+#+TITLE: 湯立て
+#+JMDICT_ID: 2577150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆだて
+#+ROMAJI: yudate
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2577150-001
+:PROPERTIES:
+:TEXT: 湯立て
+:END:
+** Written form wf-2577150-002
+:PROPERTIES:
+:TEXT: 湯立ち
+:END:
+** Written form wf-2577150-003
+:PROPERTIES:
+:TEXT: 湯立
+:END:
+*** Information
+- io
+** Reading rd-2577150-001
+:PROPERTIES:
+:TEXT: ゆだて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 湯立て
+- 湯立
+** Reading rd-2577150-002
+:PROPERTIES:
+:TEXT: ゆだち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 湯立ち
+- 湯立
+
+* Sense s-2577150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29b0961c5932e06d19f40f3e0172b4ca3881f13488f7df10147624595da72e81
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 巫女・みこ・2
+** English glosses
+- Shinto ritual in which a shaman or priest soaks bamboo grass in boiling water and sprinkles the water on worshippers (originally a form of divination, later a purification ceremony, now primarily used to pray for good health)
+** Ukrainian glosses
+*** uk-s-2577150-001-001
+:PROPERTIES:
+:END:
+- text :: юдате (обряд з окропом)
+** Learner notes
+*** note-s-2577150-001-001
+:PROPERTIES:
+:END:
+- UK :: Синтоїстський обряд: жрець занурює бамбукове листя в окріп і кропить людей на здоров'я.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2577150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 神社の湯立ての神事を見に行った。
+- READING :: じんじゃのゆだてのしんじをみにいった。
+- UK :: Я ходив подивитися на обряд юдате в святилищі.
+- FOCUS :: 湯立て
+
+* Sense s-2577150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a8bf84ff4ca9f5595c7c71c70fd9b949d236babda7399c9d261ff5850e478ac8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2577150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Yudate (Ritual, bei dem der Priester in einem großen Kessel heißes Wasser kocht und dieses mit Bambus-Zweigen über die Betenden versprenkelt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2577150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2577150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゆだて
+** Accent accent-rd-2577150-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2577150-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゆだち

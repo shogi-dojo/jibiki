@@ -1,0 +1,134 @@
+#+TITLE: 木藍
+#+JMDICT_ID: 2575890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きあい
+#+ROMAJI: kiai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2575890-001
+:PROPERTIES:
+:TEXT: 木藍
+:END:
+** Reading rd-2575890-001
+:PROPERTIES:
+:TEXT: きあい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2575890-002
+:PROPERTIES:
+:TEXT: キアイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2575890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0f1ad38dac3a199304d0d97a9175f97d0ca20a589ce76259917a8d7a950091dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- インド藍
+** English glosses
+- anil indigo (Indigofera suffruticosa)
+** Ukrainian glosses
+*** uk-s-2575890-001-001
+:PROPERTIES:
+:END:
+- text :: індиго антильське
+** Learner notes
+*** note-s-2575890-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина, з якої добувають синій барвник; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2575890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: キアイの葉から青い染料がとれる。
+- READING :: きあいのはからあおいせんりょうがとれる。
+- UK :: З листя антильського індиго добувають синій барвник.
+- FOCUS :: キアイ
+
+* Sense s-2575890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 66f09c3a399e7d4e500db090d9a6102573519f6f3f1aff329b5d9ef1ec186cbf
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 琉球藍
+** English glosses
+- Assam indigo (Strobilanthes cusia)
+** Ukrainian glosses
+*** uk-s-2575890-002-001
+:PROPERTIES:
+:END:
+- text :: індиго ассамське (Strobilanthes cusia)
+** Learner notes
+*** note-s-2575890-002-001
+:PROPERTIES:
+:END:
+- UK :: Інша рослина-джерело барвника; на Окінаві з неї роблять фарбу 琉球藍.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2575890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2575890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きあい
+** Accent accent-rd-2575890-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2575890-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: キアイ

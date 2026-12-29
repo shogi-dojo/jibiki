@@ -1,0 +1,98 @@
+#+TITLE: 所内
+#+JMDICT_ID: 2572820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょない
+#+ROMAJI: shonai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2572820-001
+:PROPERTIES:
+:TEXT: 所内
+:END:
+** Reading rd-2572820-001
+:PROPERTIES:
+:TEXT: しょない
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2572820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0d61c36db9671141caedc4b01c23354466ecfe75aef30728d2dba3d98ec58224
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- inside an office, laboratory, power plant, etc.
+** Ukrainian glosses
+*** uk-s-2572820-001-001
+:PROPERTIES:
+:END:
+- text :: у приміщенні (офісу, лабораторії, станції)
+** Learner notes
+*** note-s-2572820-001-001
+:PROPERTIES:
+:END:
+- UK :: Про те, що відбувається всередині установи: 所内会議.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2572820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 所内では携帯電話の使用が禁止されている。
+- READING :: しょないではけいたいでんわのしようがきんしされている。
+- UK :: У приміщенні установи користуватися мобільним телефоном заборонено.
+- FOCUS :: 所内
+
+* Sense s-2572820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e854a8f3a17c1b5086f2565d4dafb3eedf5f33f50a80c630a522e5c2df8d97f1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2572820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: innerhalb eines Ortes
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2572820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2572820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しょない
