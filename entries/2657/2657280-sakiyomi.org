@@ -1,0 +1,275 @@
+#+TITLE: 先読み
+#+JMDICT_ID: 2657280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さきよみ
+#+ROMAJI: sakiyomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2657280-001
+:PROPERTIES:
+:TEXT: 先読み
+:END:
+** Reading rd-2657280-001
+:PROPERTIES:
+:TEXT: さきよみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2657280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dc7c4e2ba27afe20a43eab93b629e138fa194537129201b96c46aa62eff0e5ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- foreseeing
+- anticipating
+- predicting the future
+** Ukrainian glosses
+*** uk-s-2657280-001-001
+:PROPERTIES:
+:END:
+- text :: передбачення; прогнозування; уміння вгадати наперед
+** Learner notes
+*** note-s-2657280-001-001
+:PROPERTIES:
+:END:
+- UK :: Про ходи суперника, тренди, реакцію людей: 相手の手を先読みする, 時代を先読みする.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2657280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼は相手の動きを先読みするのがうまい。
+- READING :: かれはあいてのうごきをさきよみするのがうまい。
+- UK :: Він уміє передбачати ходи суперника.
+- FOCUS :: 先読みする
+
+* Sense s-2657280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6e191d052924399de97b314db37ef931e11025b7e2f49fba0b77869174b90145
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Fields
+- comp
+** English glosses
+- lookahead
+** Ukrainian glosses
+*** uk-s-2657280-002-001
+:PROPERTIES:
+:END:
+- text :: випереджальний перегляд (lookahead)
+** Learner notes
+*** note-s-2657280-002-001
+:PROPERTIES:
+:END:
+- UK :: Термін програмування й синтаксичного аналізу: перегляд наступних символів без їх обробки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2657280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9a231a0f47f57dd027b8039ecba6aa6bcd65324c61963340774513a0c258f8b2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+*** Fields
+- comp
+** English glosses
+- prefetching
+** Ukrainian glosses
+*** uk-s-2657280-003-001
+:PROPERTIES:
+:END:
+- text :: попередня вибірка (prefetching)
+** Learner notes
+*** note-s-2657280-003-001
+:PROPERTIES:
+:END:
+- UK :: Завантаження даних у кеш або пам'ять ще до того, як програма їх запитає.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2657280-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4e3c60f8288ccab7c1f47f6e87db7f369c6c4e1365c55d0006b8edb1bd57cb15
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- reading ahead
+** Ukrainian glosses
+*** uk-s-2657280-004-001
+:PROPERTIES:
+:END:
+- text :: читання наперед; забігання вперед у тексті
+** Learner notes
+*** note-s-2657280-004-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, коли читач заглядає в кінець книжки або учень готується до наступного уроку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2657280-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: bba3402a022385f284f6b8d9a0bc9943209293fd790f947a7ee42f36febfab09
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657280-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorausdenken
+*** en-s-2657280-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedankliches Vorgreifen
+*** en-s-2657280-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Antizipieren
+*** en-s-2657280-005-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorausschauen
+** Ukrainian glosses
+
+* Sense s-2657280-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 6227bfcad791c650ec6d27f4c6d59dd443864634d900452988b97bfdffdbf113
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657280-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Vorauslesen
+*** en-s-2657280-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorausschauendes Lesen
+** Ukrainian glosses
+
+* Sense s-2657280-007
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 7
+:SOURCE_FINGERPRINT: c9a02ec942053e66965503a657746417693028d4399e8931a3227afa18d05ee3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657280-007-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorausdenken
+*** en-s-2657280-007-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedanklich vorgreifen
+*** en-s-2657280-007-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: antizipieren
+*** en-s-2657280-007-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorausschauen
+** Ukrainian glosses
+
+* Sense s-2657280-008
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 8
+:SOURCE_FINGERPRINT: e1d6e406dbeff839aed960a032ce410cb8efcec580ff491237165ce209951e8a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657280-008-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorauslesen
+*** en-s-2657280-008-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vorausschauend lesen
+** Ukrainian glosses
