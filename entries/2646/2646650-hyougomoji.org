@@ -1,0 +1,99 @@
+#+TITLE: 表語文字
+#+JMDICT_ID: 2646650
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひょうごもじ
+#+ROMAJI: hyougomoji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2646650-001
+:PROPERTIES:
+:TEXT: 表語文字
+:END:
+** Reading rd-2646650-001
+:PROPERTIES:
+:TEXT: ひょうごもじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2646650-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 87576fb930a2fa62725a6e921d624009fa60bf1cbbd7419cc7f9adfc0d47c8f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- logogram
+- logograph
+** Ukrainian glosses
+*** uk-s-2646650-001-001
+:PROPERTIES:
+:END:
+- text :: логограма; логографічне письмо
+** Learner notes
+*** note-s-2646650-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2646650-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢字は表語文字だ。
+- READING :: かんじはひょうごもじだ。
+- UK :: Ієрогліфи канджі — логограми.
+- FOCUS :: 表語文字
+
+* Sense s-2646650-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 64231097452a9634c75047c9b6ab1169ceab7176430ec2eddd88c5f7dd091b10
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2646650-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Logogramm
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2646650-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2646650-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひょうごもじ

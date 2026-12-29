@@ -1,0 +1,87 @@
+#+TITLE: 茶籠
+#+JMDICT_ID: 2651890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちゃかご
+#+ROMAJI: chakago
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2651890-001
+:PROPERTIES:
+:TEXT: 茶籠
+:END:
+** Written form wf-2651890-002
+:PROPERTIES:
+:TEXT: 茶籃
+:END:
+** Written form wf-2651890-003
+:PROPERTIES:
+:TEXT: 茶篭
+:END:
+** Reading rd-2651890-001
+:PROPERTIES:
+:TEXT: ちゃかご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2651890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2558578b923e47d9f8eb7e5e125b835c52c74dc01c62e62ccf8ca5657be3e703
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- basket for tea ceremony instruments
+** Ukrainian glosses
+*** uk-s-2651890-001-001
+:PROPERTIES:
+:END:
+- text :: кошик для приладдя чайної церемонії
+** Learner notes
+*** note-s-2651890-001-001
+:PROPERTIES:
+:END:
+- UK :: Чайна церемонія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2651890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 茶籠を持って外でお茶をたてた。
+- READING :: ちゃかごをもってそとでおちゃをたてた。
+- UK :: Я взяв кошик із чайним приладдям і заварив чай надворі.
+- FOCUS :: 茶籠
+
+* Pronunciation
+** Accent accent-rd-2651890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2651890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちゃかご

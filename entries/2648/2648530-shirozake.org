@@ -1,0 +1,141 @@
+#+TITLE: 白鮭
+#+JMDICT_ID: 2648530
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろざけ
+#+ROMAJI: shirozake
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2648530-001
+:PROPERTIES:
+:TEXT: 白鮭
+:END:
+** Reading rd-2648530-001
+:PROPERTIES:
+:TEXT: しろざけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2648530-002
+:PROPERTIES:
+:TEXT: シロザケ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2648530-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8ce7613abf81102541ddb7c34eabde2b00e0765d52107f4fd4b3b404a636061c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 鮭・2
+** English glosses
+- chum salmon (Oncorhynchus keta)
+** Ukrainian glosses
+*** uk-s-2648530-001-001
+:PROPERTIES:
+:END:
+- text :: кета (Oncorhynchus keta)
+** Learner notes
+*** note-s-2648530-001-001
+:PROPERTIES:
+:END:
+- UK :: Риба. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2648530-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 北海道の川にシロザケが上ってくる。
+- READING :: ほっかいどうのかわにしろざけがのぼってくる。
+- UK :: У річки Хоккайдо заходить кета.
+- FOCUS :: シロザケ
+
+* Pronunciation
+** Accent accent-rd-2648530-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2648530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろざけ
+** Accent accent-rd-2648530-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2648530-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろざけ
+** Accent accent-rd-2648530-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2648530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シロザケ
+** Accent accent-rd-2648530-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2648530-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シロザケ

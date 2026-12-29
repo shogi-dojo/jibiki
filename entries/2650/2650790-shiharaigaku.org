@@ -1,0 +1,102 @@
+#+TITLE: 支払額
+#+JMDICT_ID: 2650790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しはらいがく
+#+ROMAJI: shiharaigaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2650790-001
+:PROPERTIES:
+:TEXT: 支払額
+:END:
+** Written form wf-2650790-002
+:PROPERTIES:
+:TEXT: 支払い額
+:END:
+** Reading rd-2650790-001
+:PROPERTIES:
+:TEXT: しはらいがく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2650790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 54ed3b2fd2cc3d6b0f70ab6c35a0e2d8a0fa642b1f059c9912c0a395542e5d18
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- amount of payment
+- amount paid
+** Ukrainian glosses
+*** uk-s-2650790-001-001
+:PROPERTIES:
+:END:
+- text :: сума платежу; сплачена сума
+** Learner notes
+*** note-s-2650790-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2650790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今月の電気代の支払額を確認した。
+- READING :: こんげつのでんきだいのしはらいがくをかくにんした。
+- UK :: Я перевірив суму платежу за електрику цього місяця.
+- FOCUS :: 支払額
+
+* Sense s-2650790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8fc42578c3513999302e36da3a425325696ee81c060259973216c24269148db6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2650790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zu bezahlender Betrag
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2650790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2650790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しはらいがく

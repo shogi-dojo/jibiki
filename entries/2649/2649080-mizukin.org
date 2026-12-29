@@ -1,0 +1,176 @@
+#+TITLE: 水金
+#+JMDICT_ID: 2649080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みずきん
+#+ROMAJI: mizukin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2649080-001
+:PROPERTIES:
+:TEXT: 水金
+:END:
+** Reading rd-2649080-001
+:PROPERTIES:
+:TEXT: みずきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2649080-002
+:PROPERTIES:
+:TEXT: すいきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2649080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e2d9d799606f4254c3ea8288a1c5cfe0af4586cacaa426e880d19f4812c44679
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- liquid gold (used for applying gold to ceramics, etc.)
+** Ukrainian glosses
+*** uk-s-2649080-001-001
+:PROPERTIES:
+:END:
+- text :: рідке золото (для золочення кераміки тощо)
+** Learner notes
+*** note-s-2649080-001-001
+:PROPERTIES:
+:END:
+- UK :: Ремесло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2649080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 職人が皿の縁に水金を塗った。
+- READING :: しょくにんがさらのふちにみずきんをぬった。
+- UK :: Майстер покрив край тарілки рідким золотом.
+- FOCUS :: 水金
+
+* Sense s-2649080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 279334181d154f7792a54768bf8a1636045ac67314a1d5fa5c8481732015bf77
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- すいきん
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 月水金・げっすいきん
+** English glosses
+- Wednesday and Friday
+** Ukrainian glosses
+*** uk-s-2649080-002-001
+:PROPERTIES:
+:END:
+- text :: середа й п'ятниця
+** Learner notes
+*** note-s-2649080-002-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2649080-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a6e14508477c11699130faa1d1e8dd96fbd837da80ec2251d6d2802369abde60
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bribe
+- sweetener
+- douceur
+** Ukrainian glosses
+*** uk-s-2649080-003-001
+:PROPERTIES:
+:END:
+- text :: хабар; підкуп
+** Learner notes
+*** note-s-2649080-003-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2649080-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 8867861f70b04830f40452bb8b31f149a5c591b7302b01fac70e627137a21639
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2649080-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: жидкое золото (краска)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2649080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2649080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: みずきん
+** Accent accent-rd-2649080-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2649080-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: すいきん

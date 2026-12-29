@@ -1,0 +1,119 @@
+#+TITLE: 擦れ
+#+JMDICT_ID: 2648040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すれ
+#+ROMAJI: sure
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2648040-001
+:PROPERTIES:
+:TEXT: 擦れ
+:END:
+** Written form wf-2648040-002
+:PROPERTIES:
+:TEXT: 摩れ
+:END:
+** Reading rd-2648040-001
+:PROPERTIES:
+:TEXT: すれ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2648040-002
+:PROPERTIES:
+:TEXT: スレ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2648040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6505691d4447c87e9267776cc872c494e9749eb7743dbb92cca1b13a95e89ea1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- n-suf
+*** Sense information
+- often pronounced ずれ as a suffix
+*** Cross-references
+- 世間擦れ・せけんずれ
+** English glosses
+- chafing
+- sore
+- scrape
+- scratch
+- mark
+- rub
+- rubbing together
+- blister
+** Ukrainian glosses
+*** uk-s-2648040-001-001
+:PROPERTIES:
+:END:
+- text :: потертість; натерта шкіра; подряпина; слід від тертя
+** Learner notes
+*** note-s-2648040-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2648040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 服の擦れで肌が赤くなった。
+- READING :: ふくのすれではだがあかくなった。
+- UK :: Від тертя одягу шкіра почервоніла.
+- FOCUS :: 擦れ
+
+* Pronunciation
+** Accent accent-rd-2648040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2648040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: すれ
+** Accent accent-rd-2648040-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2648040-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 2
+:PATTERN: odaka
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: スレ
