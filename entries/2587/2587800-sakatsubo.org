@@ -1,0 +1,126 @@
+#+TITLE: 酒壺
+#+JMDICT_ID: 2587800
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さかつぼ
+#+ROMAJI: sakatsubo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2587800-001
+:PROPERTIES:
+:TEXT: 酒壺
+:END:
+** Written form wf-2587800-002
+:PROPERTIES:
+:TEXT: 酒壷
+:END:
+** Reading rd-2587800-001
+:PROPERTIES:
+:TEXT: さかつぼ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2587800-002
+:PROPERTIES:
+:TEXT: しゅこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2587800-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce01249c43e0df80b51608d821d24127f1ec7c03d87077050950deb33054e599
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sake jar
+- jar containing alcohol
+** Ukrainian glosses
+*** uk-s-2587800-001-001
+:PROPERTIES:
+:END:
+- text :: глечик для саке
+** Learner notes
+*** note-s-2587800-001-001
+:PROPERTIES:
+:END:
+- UK :: Глиняна посудина для вина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2587800-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 台所の隅に古い酒壺が置いてある。
+- READING :: だいどころのすみにふるいさかつぼがおいてある。
+- UK :: У кутку кухні стоїть старий глечик для саке.
+- FOCUS :: 酒壺
+
+* Sense s-2587800-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 58d903c3dcc7f75c64374ffdc3e7f860ad5684e796a22faac99bf3fc4c351e19
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587800-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sakekrug
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2587800-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2587800-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さかつぼ
+** Accent accent-rd-2587800-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2587800-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しゅこ

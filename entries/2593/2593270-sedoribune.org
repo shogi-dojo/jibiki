@@ -1,0 +1,83 @@
+#+TITLE: 瀬取り船
+#+JMDICT_ID: 2593270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せどりぶね
+#+ROMAJI: sedoribune
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2593270-001
+:PROPERTIES:
+:TEXT: 瀬取り船
+:END:
+** Written form wf-2593270-002
+:PROPERTIES:
+:TEXT: 瀬取船
+:END:
+** Reading rd-2593270-001
+:PROPERTIES:
+:TEXT: せどりぶね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2593270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6e5cd052f20fc79eda319f55bd1bbefa6210750a7f484d19c14e31ad9ee8b45b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- small boat used for unloading goods from a large boat anchored nearby
+** Ukrainian glosses
+*** uk-s-2593270-001-001
+:PROPERTIES:
+:END:
+- text :: човен для розвантаження великого судна
+** Learner notes
+*** note-s-2593270-001-001
+:PROPERTIES:
+:END:
+- UK :: Перевозить товар із корабля, що стоїть на рейді.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2593270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 瀬取り船が沖の大きな船から荷物を受け取った。
+- READING :: せどりぶねがおきのおおきなふねからにもつをうけとった。
+- UK :: Човен прийняв вантаж із великого судна на рейді.
+- FOCUS :: 瀬取り船
+
+* Pronunciation
+** Accent accent-rd-2593270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2593270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せどりぶね

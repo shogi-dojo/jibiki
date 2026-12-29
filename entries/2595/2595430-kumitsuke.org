@@ -1,0 +1,186 @@
+#+TITLE: 組み付け
+#+JMDICT_ID: 2595430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くみつけ
+#+ROMAJI: kumitsuke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2595430-001
+:PROPERTIES:
+:TEXT: 組み付け
+:END:
+** Written form wf-2595430-002
+:PROPERTIES:
+:TEXT: 組付け
+:END:
+** Reading rd-2595430-001
+:PROPERTIES:
+:TEXT: くみつけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2595430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f0df24d988fc1df04cf0c52a1212469b1630be33d6f81c508b7cf47c7acd8d1
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- print
+** English glosses
+- imposition
+** Ukrainian glosses
+*** uk-s-2595430-001-001
+:PROPERTIES:
+:END:
+- text :: спуск смуг (у друкарстві)
+** Learner notes
+*** note-s-2595430-001-001
+:PROPERTIES:
+:END:
+- UK :: Розташування сторінок на друкарському аркуші.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2595430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7b1e12ba74d40fc5e0e44e60aa89292f589226e2b9d17ae74eaf3a397dbebd47
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- assembly (e.g. of components)
+** Ukrainian glosses
+*** uk-s-2595430-002-001
+:PROPERTIES:
+:END:
+- text :: складання (деталей)
+** Learner notes
+*** note-s-2595430-002-001
+:PROPERTIES:
+:END:
+- UK :: Монтаж частин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2595430-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部品の組み付けは機械が行っている。
+- READING :: ぶひんのくみつけはきかいがおこなっている。
+- UK :: Деталі складає машина.
+- FOCUS :: 組み付け
+
+* Sense s-2595430-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: e51f3b7a31e55afee39a4363dcd6391ed0cd744c8c3095f9362eed7c1a49ac22
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2595430-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ausschießen
+** Ukrainian glosses
+
+* Sense s-2595430-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fb93906b541dc17b60e27c4648930089823806ea1bebab292387c2ea289dcfdf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2595430-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Montage
+*** en-s-2595430-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufbau
+*** en-s-2595430-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zusammenbau
+** Ukrainian glosses
+
+* Sense s-2595430-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 15d9f02ec7a9dd90896b958285c214972edf75d96f8dcc5876316247c3206905
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2595430-005-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: összeszerelés
+*** en-s-2595430-005-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beépítés
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2595430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2595430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: くみつけ

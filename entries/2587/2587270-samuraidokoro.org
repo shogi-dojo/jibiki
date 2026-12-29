@@ -1,0 +1,143 @@
+#+TITLE: 侍所
+#+JMDICT_ID: 2587270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さむらいどころ
+#+ROMAJI: samuraidokoro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2587270-001
+:PROPERTIES:
+:TEXT: 侍所
+:END:
+** Reading rd-2587270-001
+:PROPERTIES:
+:TEXT: さむらいどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2587270-002
+:PROPERTIES:
+:TEXT: さぶらいどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2587270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b75eb88c5560a48f1224c633eef5a6c80a04ce50cb5986cd936526e1930e3ef6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Sense information
+- esp. さむらいどころ
+** English glosses
+- Board of Retainers (Kamakura and Muromachi-period government office)
+** Ukrainian glosses
+*** uk-s-2587270-001-001
+:PROPERTIES:
+:END:
+- text :: Самураї-докоро (Рада васалів)
+** Learner notes
+*** note-s-2587270-001-001
+:PROPERTIES:
+:END:
+- UK :: Урядове відомство доби Камакура й Муроматі, що відало воїнами.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2587270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鎌倉幕府は侍所を置いて御家人を管理した。
+- READING :: かまくらばくふはさむらいどころをおいてごけにんをかんりした。
+- UK :: Сьоґунат Камакура заснував Раду васалів, щоб керувати своїми воїнами.
+- FOCUS :: 侍所
+
+* Sense s-2587270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1aa37c8e2c6891366bc243bef8b73cd857ccada5049dc03255f79b7ff9bd15ae
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Sense information
+- esp. さぶらいどころ
+** English glosses
+- samurai guard house (Heian and Kamakura periods)
+** Ukrainian glosses
+*** uk-s-2587270-002-001
+:PROPERTIES:
+:END:
+- text :: караульня самураїв (доба Хейан і Камакура)
+** Learner notes
+*** note-s-2587270-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2587270-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 526c85be199c170f47578fc7b98c8afacf05479df6576abe580e97136eef2e2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587270-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Behörde für die Angelegenheiten der Vasallen
+*** en-s-2587270-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Behörde für militärische Angelegenheiten (im Kamakura-Bakufu)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2587270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2587270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さむらいどころ

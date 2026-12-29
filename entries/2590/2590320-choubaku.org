@@ -1,0 +1,121 @@
+#+TITLE: 帳幕
+#+JMDICT_ID: 2590320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうばく
+#+ROMAJI: choubaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2590320-001
+:PROPERTIES:
+:TEXT: 帳幕
+:END:
+** Reading rd-2590320-001
+:PROPERTIES:
+:TEXT: ちょうばく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2590320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 623a666e7de88b4bcef84c1792dec7dae75696d57466e2aff33c4506c6aa1b37
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- curtain
+- hanging
+- bunting
+** Ukrainian glosses
+*** uk-s-2590320-001-001
+:PROPERTIES:
+:END:
+- text :: завіса; драпірування; полотнище
+** Learner notes
+*** note-s-2590320-001-001
+:PROPERTIES:
+:END:
+- UK :: Тканина, яку вішають для огородження.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2590320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会場の入り口に紅白の帳幕が張られた。
+- READING :: かいじょうのいりぐちにこうはくのちょうばくがはられた。
+- UK :: Біля входу до зали повісили червоно-білу завісу.
+- FOCUS :: 帳幕
+
+* Sense s-2590320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 89943c695593abff3c9a7200713667cd6a6d260e2625fafaf1b5e1db87062706
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- place where a curtain is hung
+** Ukrainian glosses
+*** uk-s-2590320-002-001
+:PROPERTIES:
+:END:
+- text :: місце за завісою
+** Learner notes
+*** note-s-2590320-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2590320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2590320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちょうばく
+** Accent accent-rd-2590320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2590320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちょうばく

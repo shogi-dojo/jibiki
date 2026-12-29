@@ -1,0 +1,116 @@
+#+TITLE: 京童
+#+JMDICT_ID: 2592020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きょうわらべ
+#+ROMAJI: kyouwarabe
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2592020-001
+:PROPERTIES:
+:TEXT: 京童
+:END:
+** Reading rd-2592020-001
+:PROPERTIES:
+:TEXT: きょうわらべ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2592020-002
+:PROPERTIES:
+:TEXT: きょうわらんべ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2592020-003
+:PROPERTIES:
+:TEXT: きょうわらわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2592020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2ae785f061f16db53cbccbc3d8e95880e78c9925c1c4bb442f99d9f21088f0b6
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Kyoto's children
+** Ukrainian glosses
+*** uk-s-2592020-001-001
+:PROPERTIES:
+:END:
+- text :: кіотські діти
+** Learner notes
+*** note-s-2592020-001-001
+:PROPERTIES:
+:END:
+- UK :: Синонім до 京童部.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2592020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b3fa3b6aff140572bc4d7803668f6aff86165d4da9a8fd6e56198f874af2a93a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Kyoto's young people, who are noisy and gossiping on the least pretext
+** Ukrainian glosses
+*** uk-s-2592020-002-001
+:PROPERTIES:
+:END:
+- text :: кіотська молодь, охоча до пліток
+** Learner notes
+*** note-s-2592020-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2592020-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その噂はすぐに京童の間に広まった。
+- READING :: そのうわさはすぐにきょうわらべのあいだにひろまった。
+- UK :: Ці чутки миттю розлетілися серед кіотських пліткарів.
+- FOCUS :: 京童
+
+* Pronunciation
+** Accent accent-rd-2592020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2592020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きょうわらべ

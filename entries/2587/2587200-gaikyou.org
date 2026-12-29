@@ -1,0 +1,198 @@
+#+TITLE: 外教
+#+JMDICT_ID: 2587200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がいきょう
+#+ROMAJI: gaikyou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2587200-001
+:PROPERTIES:
+:TEXT: 外教
+:END:
+** Reading rd-2587200-001
+:PROPERTIES:
+:TEXT: がいきょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2587200-002
+:PROPERTIES:
+:TEXT: げきょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2587200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: edc2aeedba5c28fa2773c05eec7f39f2408ee71959af3805fe442492ba8e0ef7
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- がいきょう
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- foreign religion (esp. Christianity)
+** Ukrainian glosses
+*** uk-s-2587200-001-001
+:PROPERTIES:
+:END:
+- text :: іноземна релігія (особливо християнство)
+** Learner notes
+*** note-s-2587200-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне слово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2587200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 江戸時代には外教が禁止されていた。
+- READING :: えどじだいにはがいきょうがきんしされていた。
+- UK :: У добу Едо іноземну релігію було заборонено.
+- FOCUS :: 外教
+
+* Sense s-2587200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3be323da1dcbd191b6048858583da39f5d6f2c9e022c1eaa5685e77fa9e3d956
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- Buddh
+*** Sense information
+- esp. げきょう
+*** Antonyms
+- 内教
+** English glosses
+- religion other than Buddhism
+** Ukrainian glosses
+*** uk-s-2587200-002-001
+:PROPERTIES:
+:END:
+- text :: небуддійське вчення
+** Learner notes
+*** note-s-2587200-002-001
+:PROPERTIES:
+:END:
+- UK :: Буддійський термін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2587200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ce2770e9c25883d4833eab4e22f11d8b5cd9751d2e709c2082feda1ceccddc98
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aus dem Ausland eingeführte Religion
+** Ukrainian glosses
+
+* Sense s-2587200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 458730cf2534d0166ad71e56c9d74fe2db7b5e46bffd1e684f3d92a0ee1cf092
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587200-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Christentum
+*** en-s-2587200-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: andere Religionen als der Buddhismus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2587200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2587200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: がいきょう
+** Accent accent-rd-2587200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2587200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: げきょう
+** Accent accent-rd-2587200-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2587200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: げきょう

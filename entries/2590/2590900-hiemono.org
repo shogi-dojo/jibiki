@@ -1,0 +1,131 @@
+#+TITLE: 冷え物
+#+JMDICT_ID: 2590900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひえもの
+#+ROMAJI: hiemono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2590900-001
+:PROPERTIES:
+:TEXT: 冷え物
+:END:
+** Written form wf-2590900-002
+:PROPERTIES:
+:TEXT: 冷物
+:END:
+** Written form wf-2590900-003
+:PROPERTIES:
+:TEXT: 冷者
+:END:
+** Written form wf-2590900-004
+:PROPERTIES:
+:TEXT: 冷え者
+:END:
+** Reading rd-2590900-001
+:PROPERTIES:
+:TEXT: ひえもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2590900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8dff8608144863c0cd22fad1598bfc7eb58ac99a8fd63d52af33ff529a34ff8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- something cold (esp. a body)
+** Ukrainian glosses
+*** uk-s-2590900-001-001
+:PROPERTIES:
+:END:
+- text :: щось холодне (особливо тіло)
+** Learner notes
+*** note-s-2590900-001-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, про холодне мертве тіло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2590900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雪の中から冷え物のように冷たくなった手を出した。
+- READING :: ゆきのなかからひえもののようにつめたくなったてをだした。
+- UK :: Я витяг зі снігу руку, холодну як крига.
+- FOCUS :: 冷え物
+
+* Sense s-2590900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ed74d2c643c7b060318de401a76eac9c828472ef431b522e31bf6909f3cb97fb
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- something used to cool one's stomach
+** Ukrainian glosses
+*** uk-s-2590900-002-001
+:PROPERTIES:
+:END:
+- text :: те, чим охолоджують живіт
+** Learner notes
+*** note-s-2590900-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2590900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2590900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひえもの
+** Accent accent-rd-2590900-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2590900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひえもの

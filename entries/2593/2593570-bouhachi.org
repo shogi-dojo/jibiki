@@ -1,0 +1,135 @@
+#+TITLE: 亡八
+#+JMDICT_ID: 2593570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぼうはち
+#+ROMAJI: bouhachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2593570-001
+:PROPERTIES:
+:TEXT: 亡八
+:END:
+** Written form wf-2593570-002
+:PROPERTIES:
+:TEXT: 忘八
+:END:
+** Reading rd-2593570-001
+:PROPERTIES:
+:TEXT: ぼうはち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2593570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a3ac7852d7dec299651cd0ae38bed8457ba439a0bc99ef3d525386d0f08b63c9
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 八徳
+** English glosses
+- customer at a brothel
+- john
+*** en-s-2593570-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: someone who has forgotten the eight virtues
+** Ukrainian glosses
+*** uk-s-2593570-001-001
+:PROPERTIES:
+:END:
+- text :: відвідувач будинку розпусти; той, хто забув вісім чеснот
+** Learner notes
+*** note-s-2593570-001-001
+:PROPERTIES:
+:END:
+- UK :: Зневажливе слово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2593570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 398adb302cba541f34b96e8043f0c7851a43641115ad6e6ee5ea895511fa9fd7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- brothel
+- owner of a brothel
+** Ukrainian glosses
+*** uk-s-2593570-002-001
+:PROPERTIES:
+:END:
+- text :: будинок розпусти; господар будинку розпусти
+** Learner notes
+*** note-s-2593570-002-001
+:PROPERTIES:
+:END:
+- UK :: Історичне значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2593570-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 江戸の小説では、亡八は遊郭の主人を指すことがある。
+- READING :: えどのしょうせつでは、ぼうはちはゆうかくのしゅじんをさすことがある。
+- UK :: У романах доби Едо «бохачі» іноді означає господаря будинку розпусти.
+- FOCUS :: 亡八
+
+* Pronunciation
+** Accent accent-rd-2593570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2593570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぼうはち
+** Accent accent-rd-2593570-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2593570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぼうはち

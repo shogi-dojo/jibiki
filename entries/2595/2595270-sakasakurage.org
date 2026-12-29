@@ -1,0 +1,153 @@
+#+TITLE: 逆さクラゲ
+#+JMDICT_ID: 2595270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さかさクラゲ
+#+ROMAJI: sakasakurage
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2595270-001
+:PROPERTIES:
+:TEXT: 逆さクラゲ
+:END:
+** Written form wf-2595270-002
+:PROPERTIES:
+:TEXT: 逆さ海月
+:END:
+** Written form wf-2595270-003
+:PROPERTIES:
+:TEXT: 逆さくらげ
+:END:
+** Reading rd-2595270-001
+:PROPERTIES:
+:TEXT: さかさクラゲ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 逆さクラゲ
+** Reading rd-2595270-002
+:PROPERTIES:
+:TEXT: さかさくらげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 逆さ海月
+- 逆さくらげ
+** Reading rd-2595270-003
+:PROPERTIES:
+:TEXT: サカサクラゲ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2595270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 49c886a95fbc93e273ccf8bb4cac7b159be731fc68a4ae7dd4f7baf721634eb9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- upside-down jellyfish (Cassiopea ornata)
+- jellyfish of the genus Cassiopea
+** Ukrainian glosses
+*** uk-s-2595270-001-001
+:PROPERTIES:
+:END:
+- text :: медуза-касіопея
+** Learner notes
+*** note-s-2595270-001-001
+:PROPERTIES:
+:END:
+- UK :: Медуза, що лежить на дні догори ногами; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2595270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水族館でサカサクラゲが逆さまに沈んでいるのを見た。
+- READING :: すいぞくかんでさかさくらげがさかさまにしずんでいるのをみた。
+- UK :: В акваріумі я бачив, як медуза-касіопея лежить на дні догори ногами.
+- FOCUS :: サカサクラゲ
+
+* Sense s-2595270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1d50180d31d5725f61a0f44235e51a5da19c4aede68b33fd940f393713d17c0e
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+- dated
+*** Sense information
+- due to the resemblance between the hot spring symbol and an upside-down jellyfish
+*** Cross-references
+- 連れ込み宿
+** English glosses
+- traditional love hotel
+- traditional Japanese inn specially for couples
+** Ukrainian glosses
+*** uk-s-2595270-002-001
+:PROPERTIES:
+:END:
+- text :: традиційний «готель кохання»
+** Learner notes
+*** note-s-2595270-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле розмовне значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2595270-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2595270-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さかさくらげ
+** Accent accent-rd-2595270-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2595270-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: サカサクラゲ

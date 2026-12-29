@@ -1,0 +1,120 @@
+#+TITLE: 菌体
+#+JMDICT_ID: 2593840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きんたい
+#+ROMAJI: kintai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2593840-001
+:PROPERTIES:
+:TEXT: 菌体
+:END:
+** Reading rd-2593840-001
+:PROPERTIES:
+:TEXT: きんたい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2593840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 760d4d7bb3e707457535a47f5521cfe41342bf3415524b41fe67dbdf129bf7f9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bacterial cell
+** Ukrainian glosses
+*** uk-s-2593840-001-001
+:PROPERTIES:
+:END:
+- text :: бактеріальна клітина
+** Learner notes
+*** note-s-2593840-001-001
+:PROPERTIES:
+:END:
+- UK :: Тіло мікроорганізму.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2593840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 顕微鏡で菌体の形を観察した。
+- READING :: けんびきょうできんたいのかたちをかんさつした。
+- UK :: Ми розглядали форму бактеріальних клітин під мікроскопом.
+- FOCUS :: 菌体
+
+* Sense s-2593840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 400061b3cd542d555e49d3396bc2948149621e77a63fe27328b009d79f4ffb56
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fungus body
+** Ukrainian glosses
+*** uk-s-2593840-002-001
+:PROPERTIES:
+:END:
+- text :: тіло гриба
+** Learner notes
+*** note-s-2593840-002-001
+:PROPERTIES:
+:END:
+- UK :: Друге значення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2593840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a34971bf5f8655ae18f692070b39107daee1be226669d36a82544593cfe0b17a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2593840-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bakterienzelle
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2593840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2593840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きんたい

@@ -1,0 +1,123 @@
+#+TITLE: 受領
+#+JMDICT_ID: 2593860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ずりょう
+#+ROMAJI: zuryou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2593860-001
+:PROPERTIES:
+:TEXT: 受領
+:END:
+** Reading rd-2593860-001
+:PROPERTIES:
+:TEXT: ずりょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2593860-002
+:PROPERTIES:
+:TEXT: ずろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2593860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 995b8b9cf3d7c794f3b3c72ba94eb7fff858afa5c28fca5f3861cad9a3175c41
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- provincial governor (from the middle of the Heian period)
+** Ukrainian glosses
+*** uk-s-2593860-001-001
+:PROPERTIES:
+:END:
+- text :: дзурьо (провінційний губернатор доби Хейан)
+** Learner notes
+*** note-s-2593860-001-001
+:PROPERTIES:
+:END:
+- UK :: Урядовець, що фактично правив провінцією.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2593860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受領は地方で大きな力を持っていた。
+- READING :: ずりょうはちほうでおおきなちからをもっていた。
+- UK :: Провінційні губернатори дзурьо мали велику владу на місцях.
+- FOCUS :: 受領
+
+* Sense s-2593860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ad55ea4cf634679ec2eaabf7752820313ac6a358cd11899b0176fbcbde9afcd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2593860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Provinzgouverneur (zugrundeliegende Bed.: Person, die von ihrem Amtsvorgänger die Geschäfte übernimmt)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2593860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2593860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ずりょう
+** Accent accent-rd-2593860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2593860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ずろう

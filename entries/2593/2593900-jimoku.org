@@ -1,0 +1,86 @@
+#+TITLE: 除目
+#+JMDICT_ID: 2593900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じもく
+#+ROMAJI: jimoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2593900-001
+:PROPERTIES:
+:TEXT: 除目
+:END:
+** Reading rd-2593900-001
+:PROPERTIES:
+:TEXT: じもく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2593900-002
+:PROPERTIES:
+:TEXT: じょもく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2593900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce6f09aacdf493f486cec901b705eaa9b9e83f7b785f93a5817c0ad901e7ed6a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ceremony for appointing officials other than ministers (from the Heian period)
+** Ukrainian glosses
+*** uk-s-2593900-001-001
+:PROPERTIES:
+:END:
+- text :: джімоку (церемонія призначення урядовців)
+** Learner notes
+*** note-s-2593900-001-001
+:PROPERTIES:
+:END:
+- UK :: Призначення на посади нижче міністрів, з доби Хейан.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2593900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 除目で多くの役人が新しい役職に就いた。
+- READING :: じもくでおおくのやくにんがあたらしいやくしょくについた。
+- UK :: На церемонії джімоку багато урядовців отримали нові посади.
+- FOCUS :: 除目
+
+* Pronunciation
+** Accent accent-rd-2593900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2593900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: じもく

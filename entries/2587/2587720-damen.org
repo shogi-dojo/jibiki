@@ -1,0 +1,105 @@
+#+TITLE: 舵面
+#+JMDICT_ID: 2587720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だめん
+#+ROMAJI: damen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2587720-001
+:PROPERTIES:
+:TEXT: 舵面
+:END:
+** Reading rd-2587720-001
+:PROPERTIES:
+:TEXT: だめん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2587720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c1f923b4d325701dad7a3e3b28cd542c0844fe14d150e1dcba8440419def6c5e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- control surface
+** Ukrainian glosses
+*** uk-s-2587720-001-001
+:PROPERTIES:
+:END:
+- text :: рульова поверхня (літака)
+** Learner notes
+*** note-s-2587720-001-001
+:PROPERTIES:
+:END:
+- UK :: Елерон, кермо висоти чи кермо напрямку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2587720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パイロットは飛ぶ前に舵面を点検した。
+- READING :: ぱいろっとはとぶまえにだめんをてんけんした。
+- UK :: Перед польотом пілот перевірив рульові поверхні.
+- FOCUS :: 舵面
+
+* Sense s-2587720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 99a74d7d847a8be818886ba96b7b92fb6ee8421dcda3d98e020d6af31477f26f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2587720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Steuerfläche
+*** en-s-2587720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Leitfläche
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2587720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2587720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: だめん
