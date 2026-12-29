@@ -1,0 +1,91 @@
+#+TITLE: ヴィルトゥオーソ
+#+JMDICT_ID: 2622010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ヴィルトゥオーソ
+#+ROMAJI: virutuooso
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2622010-001
+:PROPERTIES:
+:TEXT: ヴィルトゥオーソ
+:NO_KANJI: false
+:END:
+** Reading rd-2622010-002
+:PROPERTIES:
+:TEXT: ビルトゥオーソ
+:NO_KANJI: false
+:END:
+** Reading rd-2622010-003
+:PROPERTIES:
+:TEXT: バーチュオーソ
+:NO_KANJI: false
+:END:
+
+* Sense s-2622010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e867f21f0fbdc66f54bcc014286665994b2bd332d8fd7e444e455e380099b24
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2622010-001-001
+:PROPERTIES:
+:LANG: ita
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- virtuoso
+** Ukrainian glosses
+*** uk-s-2622010-001-001
+:PROPERTIES:
+:END:
+- text :: віртуоз
+** Learner notes
+*** note-s-2622010-001-001
+:PROPERTIES:
+:END:
+- UK :: Музика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2622010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はバイオリンのヴィルトゥオーソだ。
+- READING :: かれはばいおりんのゔぃるとぅおーそだ。
+- UK :: Він віртуоз гри на скрипці.
+- FOCUS :: ヴィルトゥオーソ
+
+* Pronunciation
+** Accent accent-rd-2622010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2622010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ビルトゥオーソ

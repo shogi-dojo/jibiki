@@ -1,0 +1,149 @@
+#+TITLE: 番衆
+#+JMDICT_ID: 2622840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばんしゅう
+#+ROMAJI: banshuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2622840-001
+:PROPERTIES:
+:TEXT: 番衆
+:END:
+** Reading rd-2622840-001
+:PROPERTIES:
+:TEXT: ばんしゅう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2622840-002
+:PROPERTIES:
+:TEXT: ばんしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2622840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e08446cb3f7ab837a431497c6fb19e88ff7669365e927655b7a04e6d04391a3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- guard (of a daimyo, emperor, etc.)
+** Ukrainian glosses
+*** uk-s-2622840-001-001
+:PROPERTIES:
+:END:
+- text :: варта (даймьо, імператора тощо)
+** Learner notes
+*** note-s-2622840-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2622840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 番衆が城の門を守っていた。
+- READING :: ばんしゅうがしろのもんをまもっていた。
+- UK :: Ворота замку охороняла варта.
+- FOCUS :: 番衆
+
+* Sense s-2622840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6ddd55f11e182594e6ed58732cc7063903332be3faf0d0e22473f46174ef9b86
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2622840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wächter
+*** en-s-2622840-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Aufseher
+** Ukrainian glosses
+
+* Sense s-2622840-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1b43e8b644e778ad9135a51111607a7196d173b44a2bf3bb201119d5786585c0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2622840-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bediensteter für Bewachung und Kleinkram
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2622840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2622840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ばんしゅう
+** Accent accent-rd-2622840-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2622840-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ばんしゅ

@@ -1,0 +1,141 @@
+#+TITLE: 大服
+#+JMDICT_ID: 2624430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおぶく
+#+ROMAJI: oobuku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2624430-001
+:PROPERTIES:
+:TEXT: 大服
+:END:
+** Written form wf-2624430-002
+:PROPERTIES:
+:TEXT: 大福
+:END:
+** Reading rd-2624430-001
+:PROPERTIES:
+:TEXT: おおぶく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2624430-002
+:PROPERTIES:
+:TEXT: だいぶく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2624430-003
+:PROPERTIES:
+:TEXT: たいふく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2624430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 22e11657b685ad7ffd590645d5cf1fb0b1962d9242ef14920805b93ed53a9086
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- swallowing a great amount of tea or medicine
+** Ukrainian glosses
+*** uk-s-2624430-001-001
+:PROPERTIES:
+:END:
+- text :: великий ковток (чаю чи ліків)
+** Learner notes
+*** note-s-2624430-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2624430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 994f123f3f74505f14562fc8a9de7f5ce3e2f8de49e580c3b7853ac71a8b9bb5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 大服茶
+** English glosses
+- tea prepared for the New Year with the first water of the year
+** Ukrainian glosses
+*** uk-s-2624430-002-001
+:PROPERTIES:
+:END:
+- text :: новорічний чай із першої води року
+** Learner notes
+*** note-s-2624430-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2624430-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 元日の朝に大服を飲む習慣がある。
+- READING :: がんじつのあさにおおぶくをのむしゅうかんがある。
+- UK :: Є звичай пити вранці першого січня новорічний чай.
+- FOCUS :: 大服
+
+* Pronunciation
+** Accent accent-rd-2624430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2624430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おおぶく
+** Accent accent-rd-2624430-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2624430-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: だいぶく

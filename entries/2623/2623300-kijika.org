@@ -1,0 +1,98 @@
+#+TITLE: 期近
+#+JMDICT_ID: 2623300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きぢか
+#+ROMAJI: kijika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2623300-001
+:PROPERTIES:
+:TEXT: 期近
+:END:
+** Reading rd-2623300-001
+:PROPERTIES:
+:TEXT: きぢか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2623300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1413f58a92483ec881296308cbbcbb21c9da7076c28efce08839f9501c518168
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+** English glosses
+- near maturity (esp. futures contract)
+** Ukrainian glosses
+*** uk-s-2623300-001-001
+:PROPERTIES:
+:END:
+- text :: найближчий до погашення (особл. про ф'ючерсний контракт)
+** Learner notes
+*** note-s-2623300-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінанси.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2623300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 期近の先物が大きく値上がりした。
+- READING :: きぢかのさきものがおおきくねあがりした。
+- UK :: Ф'ючерси з найближчим строком значно подорожчали.
+- FOCUS :: 期近
+
+* Sense s-2623300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8851947e4b7c13375ef8037e63de82c22f6b4976dc39dc5faca1d40b7559a1d8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2623300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bevorstehen des Zahlungstermins
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2623300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2623300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: きぢか

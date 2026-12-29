@@ -1,0 +1,105 @@
+#+TITLE: 糯粟
+#+JMDICT_ID: 2624570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もちあわ
+#+ROMAJI: mochiawa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2624570-001
+:PROPERTIES:
+:TEXT: 糯粟
+:END:
+** Reading rd-2624570-001
+:PROPERTIES:
+:TEXT: もちあわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2624570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3dc28f79e342f1a119ccb972f44f1b0359958805a4ddd4982f2895eb889f1e34
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- glutinous millet (for making mochi and certain types of alcohol)
+** Ukrainian glosses
+*** uk-s-2624570-001-001
+:PROPERTIES:
+:END:
+- text :: клейке просо
+** Learner notes
+*** note-s-2624570-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2624570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 糯粟で餅を作った。
+- READING :: もちあわでもちをつくった。
+- UK :: Ми зробили моті з клейкого проса.
+- FOCUS :: 糯粟
+
+* Sense s-2624570-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c90afa1d62154f9602aa93f16ffe0081c5e8eb31f9cf9abcc0a4ccaecef8c5f5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2624570-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: klebrige Hirse
+*** en-s-2624570-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Klebhirse (zur Herstellung von awa・mochi粟餅)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2624570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2624570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: もちあわ

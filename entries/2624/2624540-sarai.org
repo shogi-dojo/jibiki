@@ -1,0 +1,109 @@
+#+TITLE: 竹杷
+#+JMDICT_ID: 2624540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: さらい
+#+ROMAJI: sarai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2624540-001
+:PROPERTIES:
+:TEXT: 竹杷
+:END:
+** Written form wf-2624540-002
+:PROPERTIES:
+:TEXT: 杷
+:END:
+** Reading rd-2624540-001
+:PROPERTIES:
+:TEXT: さらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2624540-002
+:PROPERTIES:
+:TEXT: さらえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2624540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b88d90e4e6cb3ba4f6007d1799689aaffea1048b133fcb85230294486257ed46
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 熊手
+** English glosses
+- farmer's rake
+** Ukrainian glosses
+*** uk-s-2624540-001-001
+:PROPERTIES:
+:END:
+- text :: бамбукові граблі
+** Learner notes
+*** note-s-2624540-001-001
+:PROPERTIES:
+:END:
+- UK :: Сільське господарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2624540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 竹杷で庭の落ち葉を集めた。
+- READING :: さらいでにわのおちばをあつめた。
+- UK :: Я згріб граблями опале листя в саду.
+- FOCUS :: 竹杷
+
+* Pronunciation
+** Accent accent-rd-2624540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2624540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さらい
+** Accent accent-rd-2624540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2624540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: さらえ

@@ -1,0 +1,132 @@
+#+TITLE: 楮紙
+#+JMDICT_ID: 2624220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうぞがみ
+#+ROMAJI: kouzogami
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2624220-001
+:PROPERTIES:
+:TEXT: 楮紙
+:END:
+** Reading rd-2624220-001
+:PROPERTIES:
+:TEXT: こうぞがみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2624220-002
+:PROPERTIES:
+:TEXT: ちょし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2624220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 28b984261866fd4e08da324ec33f5600c4d92974867c71663ae8e5ed163f3877
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 楮
+** English glosses
+- kozo (paper)
+- kōzogami
+*** en-s-2624220-001-003
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Japanese tissue made from the bark fibre of a paper mulberry tree
+** Ukrainian glosses
+*** uk-s-2624220-001-001
+:PROPERTIES:
+:END:
+- text :: кодзоґамі (японський папір з кори паперової шовковиці)
+** Learner notes
+*** note-s-2624220-001-001
+:PROPERTIES:
+:END:
+- UK :: Ремесло.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2624220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 障子には楮紙がよく使われる。
+- READING :: しょうじにはこうぞがみがよくつかわれる。
+- UK :: Для розсувних перегородок часто беруть папір кодзо.
+- FOCUS :: 楮紙
+
+* Sense s-2624220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: df6585297a55b2389e60ad341d5b52d19ceda2b5158df372c6f0602764f7ce40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2624220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aus dem Papiermaulbeerbaum hergestelltes Papier
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2624220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2624220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: こうぞがみ
+** Accent accent-rd-2624220-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2624220-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちょし

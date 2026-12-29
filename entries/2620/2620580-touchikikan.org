@@ -1,0 +1,140 @@
+#+TITLE: 統治機関
+#+JMDICT_ID: 2620580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうちきかん
+#+ROMAJI: touchikikan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2620580-001
+:PROPERTIES:
+:TEXT: 統治機関
+:END:
+** Reading rd-2620580-001
+:PROPERTIES:
+:TEXT: とうちきかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2620580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f50c6dd10f1fa2ba4697652e6860ff84cae63c9d91fe5822c022bd4606584a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- governing institution
+- governing institutions
+- organ of government
+** Ukrainian glosses
+*** uk-s-2620580-001-001
+:PROPERTIES:
+:END:
+- text :: орган влади; урядова установа
+** Learner notes
+*** note-s-2620580-001-001
+:PROPERTIES:
+:END:
+- UK :: Політика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2620580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国会は国の大切な統治機関だ。
+- READING :: こっかいはくにのたいせつなとうちきかんだ。
+- UK :: Парламент — важливий орган державної влади.
+- FOCUS :: 統治機関
+
+* Sense s-2620580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 75f828fb26c1b7072a48c52081f10cf45f1abe3f790f1c35f925446df90fcc39
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2620580-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bestuursorgaan
+*** en-s-2620580-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stuurorgaan
+*** en-s-2620580-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regeringsapparaat
+*** en-s-2620580-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: overheidsapparaat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2620580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2620580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とうちきかん
+** Accent accent-rd-2620580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2620580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とうちきかん

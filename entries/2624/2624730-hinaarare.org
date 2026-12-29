@@ -1,0 +1,103 @@
+#+TITLE: 雛あられ
+#+JMDICT_ID: 2624730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひなあられ
+#+ROMAJI: hinaarare
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2624730-001
+:PROPERTIES:
+:TEXT: 雛あられ
+:END:
+** Written form wf-2624730-002
+:PROPERTIES:
+:TEXT: 雛霰
+:END:
+** Reading rd-2624730-001
+:PROPERTIES:
+:TEXT: ひなあられ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2624730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 78de8acbffb8bfab26bd3d7d4ec1878b6df76bed625606306199ca5f9b100ea1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- sweetened rice-flour cakes for offering at the Dolls' Festival
+** Ukrainian glosses
+*** uk-s-2624730-001-001
+:PROPERTIES:
+:END:
+- text :: хінаараре (підсолоджені рисові кульки для Свята дівчаток)
+** Learner notes
+*** note-s-2624730-001-001
+:PROPERTIES:
+:END:
+- UK :: Звичай. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2624730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ひな祭りにひなあられを食べた。
+- READING :: ひなまつりにひなあられをたべた。
+- UK :: На Свято дівчаток ми їли хінаараре.
+- FOCUS :: ひなあられ
+
+* Sense s-2624730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 05054e2ef8eddc937d84030a74e34fbb96ee82465ff8504910d6a1fe7eca7552
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2624730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gerösteter Reiskuchen für das Puppenfest
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2624730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2624730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひなあられ
