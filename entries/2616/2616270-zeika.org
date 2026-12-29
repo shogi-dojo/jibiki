@@ -1,0 +1,105 @@
+#+TITLE: 脆化
+#+JMDICT_ID: 2616270
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぜいか
+#+ROMAJI: zeika
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2616270-001
+:PROPERTIES:
+:TEXT: 脆化
+:END:
+** Reading rd-2616270-001
+:PROPERTIES:
+:TEXT: ぜいか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2616270-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7d2019aa44627babcdd79889f25561d30370d63137bd7dd888eac0f4a77cb34b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- embrittlement
+** Ukrainian glosses
+*** uk-s-2616270-001-001
+:PROPERTIES:
+:END:
+- text :: окрихчування
+** Learner notes
+*** note-s-2616270-001-001
+:PROPERTIES:
+:END:
+- UK :: Матеріалознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2616270-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 金属は低温で脆化することがある。
+- READING :: きんぞくはていおんでぜいかすることがある。
+- UK :: За низьких температур метал може окрихчуватися.
+- FOCUS :: 脆化
+
+* Sense s-2616270-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 229737fb57de112d6f927e255c88bf8c10a2f4f3ee84dd7a8bb6f9a577317055
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2616270-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Versprödung
+*** en-s-2616270-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sprödwerden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2616270-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2616270-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぜいか

@@ -1,0 +1,111 @@
+#+TITLE: 水霜
+#+JMDICT_ID: 2615430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みずじも
+#+ROMAJI: mizujimo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2615430-001
+:PROPERTIES:
+:TEXT: 水霜
+:END:
+** Reading rd-2615430-001
+:PROPERTIES:
+:TEXT: みずじも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2615430-002
+:PROPERTIES:
+:TEXT: みずしも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2615430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b0d05e67b951c24261a9279134214d1dd655eff61aa51eec3db3a1d580b7ed33
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- frozen dew (in late autumn)
+** Ukrainian glosses
+*** uk-s-2615430-001-001
+:PROPERTIES:
+:END:
+- text :: замерзла роса (пізньої осені)
+** Learner notes
+*** note-s-2615430-001-001
+:PROPERTIES:
+:END:
+- UK :: Природа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2615430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 晩秋の朝、庭に水霜が降りた。
+- READING :: ばんしゅうのあさ、にわにみずじもがおりた。
+- UK :: Пізньоосіннього ранку в садку випала замерзла роса.
+- FOCUS :: 水霜
+
+* Sense s-2615430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 139dedee6a23259f77c80b69e9815dd5ed9d8b742cdd829c437d5c0be26ad10d
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 羊水
+** English glosses
+- waters (i.e. amniotic fluid discharged shortly before birth)
+** Ukrainian glosses
+*** uk-s-2615430-002-001
+:PROPERTIES:
+:END:
+- text :: навколоплідні води (що відходять перед пологами)
+** Learner notes
+*** note-s-2615430-002-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2615430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2615430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: みずじも

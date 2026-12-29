@@ -1,0 +1,104 @@
+#+TITLE: 通り物
+#+JMDICT_ID: 2612410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とおりもの
+#+ROMAJI: toorimono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2612410-001
+:PROPERTIES:
+:TEXT: 通り物
+:END:
+** Written form wf-2612410-002
+:PROPERTIES:
+:TEXT: 通物
+:END:
+*** Information
+- io
+** Reading rd-2612410-001
+:PROPERTIES:
+:TEXT: とおりもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2612410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8d02f4fae5fda0b1a0a77cb1a9047557f0c105cabe6c603f24441e0473a16bb0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 通り魔・2
+** English glosses
+- demon who brings misfortune to houses or people he passes by
+** Ukrainian glosses
+*** uk-s-2612410-001-001
+:PROPERTIES:
+:END:
+- text :: демон, що приносить нещастя домам і людям, повз яких проходить
+** Learner notes
+*** note-s-2612410-001-001
+:PROPERTIES:
+:END:
+- UK :: Народні вірування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2612410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の人は急な病を通り物のせいだと考えた。
+- READING :: むかしのひとはきゅうなやまいをとおりもののせいだとかんがえた。
+- UK :: Колись люди вважали раптову хворобу ділом демона-перехожого.
+- FOCUS :: 通り物
+
+* Pronunciation
+** Accent accent-rd-2612410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2612410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とおりもの
+** Accent accent-rd-2612410-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2612410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とおりもの

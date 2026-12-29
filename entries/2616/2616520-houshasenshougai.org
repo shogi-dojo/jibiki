@@ -1,0 +1,115 @@
+#+TITLE: 放射線障害
+#+JMDICT_ID: 2616520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほうしゃせんしょうがい
+#+ROMAJI: houshasenshougai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2616520-001
+:PROPERTIES:
+:TEXT: 放射線障害
+:END:
+** Reading rd-2616520-001
+:PROPERTIES:
+:TEXT: ほうしゃせんしょうがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2616520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5ad50aaab5c9ab41926958775b8aa8cbf70d17a2f9eb3b7ad90c5c6197beb746
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- radiation damage
+- radiation injury
+- radiation hazard
+** Ukrainian glosses
+*** uk-s-2616520-001-001
+:PROPERTIES:
+:END:
+- text :: радіаційне ураження; радіаційна небезпека
+** Learner notes
+*** note-s-2616520-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2616520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 作業員を放射線障害から守る必要がある。
+- READING :: さぎょういんをほうしゃせんしょうがいからまもるひつようがある。
+- UK :: Працівників треба захищати від радіаційного ураження.
+- FOCUS :: 放射線障害
+
+* Sense s-2616520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7f1c833f8a29387a840f38c748680db2733c83f7ec5516ef4363280e40efdc49
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2616520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strahlenschädigung
+*** en-s-2616520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strahlenschaden
+*** en-s-2616520-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Strahlenläsion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2616520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2616520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ほうしゃせんしょうがい

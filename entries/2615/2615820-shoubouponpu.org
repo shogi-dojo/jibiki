@@ -1,0 +1,105 @@
+#+TITLE: 消防ポンプ
+#+JMDICT_ID: 2615820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうぼうポンプ
+#+ROMAJI: shoubouponpu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2615820-001
+:PROPERTIES:
+:TEXT: 消防ポンプ
+:END:
+** Reading rd-2615820-001
+:PROPERTIES:
+:TEXT: しょうぼうポンプ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2615820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 62a1b5848a2cd66b317d11aba9f159595e9ff319619397975a93fd94ef5214f1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fire pump
+** Ukrainian glosses
+*** uk-s-2615820-001-001
+:PROPERTIES:
+:END:
+- text :: пожежний насос
+** Learner notes
+*** note-s-2615820-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2615820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 消防ポンプで川から水をくみ上げた。
+- READING :: しょうぼうぽんぷでかわからみずをくみあげた。
+- UK :: Пожежним насосом викачали воду з річки.
+- FOCUS :: 消防ポンプ
+
+* Sense s-2615820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5210b05a090853dfcb4ff0f381bf1cb9f86e0ecfde5071f3673a5e89101ca495
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2615820-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuerlöschpumpe
+*** en-s-2615820-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Löschwasserpumpe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2615820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2615820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しょうぼうポンプ

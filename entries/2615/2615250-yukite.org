@@ -1,0 +1,92 @@
+#+TITLE: 行手
+#+JMDICT_ID: 2615250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆきて
+#+ROMAJI: yukite
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2615250-001
+:PROPERTIES:
+:TEXT: 行手
+:END:
+** Written form wf-2615250-002
+:PROPERTIES:
+:TEXT: 行き手
+:END:
+** Reading rd-2615250-001
+:PROPERTIES:
+:TEXT: ゆきて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2615250-002
+:PROPERTIES:
+:TEXT: いきて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2615250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b6f752d29b3c0789c5dfd2fc96e94cc613b88996cd344bd1971b8223ef501592
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 来手
+** English glosses
+- someone who is going
+** Ukrainian glosses
+*** uk-s-2615250-001-001
+:PROPERTIES:
+:END:
+- text :: той, хто йде; охочий поїхати
+** Learner notes
+*** note-s-2615250-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2615250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: そんな遠い国へは行手がない。
+- READING :: そんなとおいくにへはゆきてがない。
+- UK :: Охочих їхати до такої далекої країни немає.
+- FOCUS :: 行手
+
+* Pronunciation
+** Accent accent-rd-2615250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2615250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゆきて

@@ -1,0 +1,105 @@
+#+TITLE: 高温ガス炉
+#+JMDICT_ID: 2617780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうおんガスろ
+#+ROMAJI: kouongasuro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2617780-001
+:PROPERTIES:
+:TEXT: 高温ガス炉
+:END:
+** Reading rd-2617780-001
+:PROPERTIES:
+:TEXT: こうおんガスろ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2617780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3712055ac110bd6db19a1a9c55612cee770fcf5903fba34c602339974ec2def8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- high-temperature gas-cooled reactor
+** Ukrainian glosses
+*** uk-s-2617780-001-001
+:PROPERTIES:
+:END:
+- text :: високотемпературний газоохолоджуваний реактор
+** Learner notes
+*** note-s-2617780-001-001
+:PROPERTIES:
+:END:
+- UK :: Енергетика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2617780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高温ガス炉はヘリウムで冷やす。
+- READING :: こうおんがすろはへりうむでひやす。
+- UK :: Високотемпературний газоохолоджуваний реактор охолоджують гелієм.
+- FOCUS :: 高温ガス炉
+
+* Sense s-2617780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 208b7d69cce2bbb2ff1c4a00b99cc93c0f491db3224fc5c46a3637fccdc316ed
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2617780-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hochtemperaturgasreaktor
+*** en-s-2617780-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gasgekühlter Hochtemperaturreaktor
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2617780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2617780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: こうおんガスろ

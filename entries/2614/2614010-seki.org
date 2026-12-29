@@ -1,0 +1,181 @@
+#+TITLE: 齣
+#+JMDICT_ID: 2614010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せき
+#+ROMAJI: seki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2614010-001
+:PROPERTIES:
+:TEXT: 齣
+:END:
+** Reading rd-2614010-001
+:PROPERTIES:
+:TEXT: せき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2614010-002
+:PROPERTIES:
+:TEXT: せつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2614010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e090ac583699f531b01a9234f8e89fbf648cf01636976041e49a41139d542e19
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- act (of a Chinese drama)
+- scene
+** Ukrainian glosses
+*** uk-s-2614010-001-001
+:PROPERTIES:
+:END:
+- text :: дія (китайської драми); сцена
+** Learner notes
+*** note-s-2614010-001-001
+:PROPERTIES:
+:END:
+- UK :: Театр.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2614010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 京劇のこの齣は特に有名だ。
+- READING :: きょうげきのこのせきはとくにゆうめいだ。
+- UK :: Ця дія пекінської опери особливо відома.
+- FOCUS :: 齣
+
+* Sense s-2614010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5575ea2d5a701d37cd86f98f22c2e1e9996f4b4c4c7911322a9f8ab467e1f417
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- paragraph (esp. of an Edo-period novel)
+- passage
+- section
+** Ukrainian glosses
+*** uk-s-2614010-002-001
+:PROPERTIES:
+:END:
+- text :: абзац; уривок (особл. роману доби Едо)
+** Learner notes
+*** note-s-2614010-002-001
+:PROPERTIES:
+:END:
+- UK :: Література.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2614010-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f27a6790d1b43efd7829c68544f0266e66656d57711e3c094050df67157e1bec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2614010-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Chinees drama} bedrijf
+*** en-s-2614010-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: akte
+** Ukrainian glosses
+
+* Sense s-2614010-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9e01ab18cc3e838edfd7e1edbdf9b7f910ac26d5b3e37b205b4612ac11d75494
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2614010-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {Edo-letterk.} deel
+*** en-s-2614010-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: passage
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2614010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2614010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せき
+** Accent accent-rd-2614010-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2614010-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せつ

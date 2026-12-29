@@ -1,0 +1,82 @@
+#+TITLE: 船艇
+#+JMDICT_ID: 2611330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんてい
+#+ROMAJI: sentei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2611330-001
+:PROPERTIES:
+:TEXT: 船艇
+:END:
+** Reading rd-2611330-001
+:PROPERTIES:
+:TEXT: せんてい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2611330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 77267feaa0cff38195d56cf00079d45e5f974f64bf086732c01fb506c9b47309
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ship
+- boat
+- vessel
+- craft
+** Ukrainian glosses
+*** uk-s-2611330-001-001
+:PROPERTIES:
+:END:
+- text :: судно; катер
+** Learner notes
+*** note-s-2611330-001-001
+:PROPERTIES:
+:END:
+- UK :: Мореплавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2611330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海上保安庁の船艇が港に入った。
+- READING :: かいじょうほあんちょうのせんていがみなとにはいった。
+- UK :: До порту увійшло судно берегової охорони.
+- FOCUS :: 船艇
+
+* Pronunciation
+** Accent accent-rd-2611330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2611330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せんてい

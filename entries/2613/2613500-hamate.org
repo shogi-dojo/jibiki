@@ -1,0 +1,124 @@
+#+TITLE: 浜手
+#+JMDICT_ID: 2613500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はまて
+#+ROMAJI: hamate
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2613500-001
+:PROPERTIES:
+:TEXT: 浜手
+:END:
+** Reading rd-2613500-001
+:PROPERTIES:
+:TEXT: はまて
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2613500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85334c9ca9d6ed4f276fec4be7a71d4f098c76ac6f31e631afd47407d3c874ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- place near the beach
+- place near the shore
+** Ukrainian glosses
+*** uk-s-2613500-001-001
+:PROPERTIES:
+:END:
+- text :: місцевість біля узбережжя; прибережний
+** Learner notes
+*** note-s-2613500-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2613500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 浜手に小さな旅館がある。
+- READING :: はまてにちいさなりょかんがある。
+- UK :: Біля узбережжя є невеличкий готель.
+- FOCUS :: 浜手
+
+* Sense s-2613500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d67e472dddc8195e4e0a19a58551bcb42a2370eae8104a8a36312c4f139a0186
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2613500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Küstengebiet
+*** en-s-2613500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gebiet am Meer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2613500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2613500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はまて
+** Accent accent-rd-2613500-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2613500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はまて
