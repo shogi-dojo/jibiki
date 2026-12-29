@@ -1,0 +1,98 @@
+#+TITLE: 車速
+#+JMDICT_ID: 2557260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃそく
+#+ROMAJI: shasoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2557260-001
+:PROPERTIES:
+:TEXT: 車速
+:END:
+** Reading rd-2557260-001
+:PROPERTIES:
+:TEXT: しゃそく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2557260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6c295d7a963a1ca50cd696b26b854c30d98ad1a180f210f264cadfb86e21d282
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vehicle speed
+- speed of car
+** Ukrainian glosses
+*** uk-s-2557260-001-001
+:PROPERTIES:
+:END:
+- text :: швидкість автомобіля; швидкість транспортного засобу
+** Learner notes
+*** note-s-2557260-001-001
+:PROPERTIES:
+:END:
+- UK :: Технічний термін автомобілістів і дорожніх служб: 車速センサー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2557260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この車は車速に合わせて音楽の音量が変わる。
+- READING :: このくるまはしゃそくにあわせておんがくのおんりょうがかわる。
+- UK :: У цій машині гучність музики змінюється залежно від швидкості.
+- FOCUS :: 車速
+
+* Sense s-2557260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 975852e7e9953b55e77371bcfceb81b99921287ba82e864e9758e9dac8add41d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2557260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fahrzeuggeschwindigkeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2557260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2557260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しゃそく

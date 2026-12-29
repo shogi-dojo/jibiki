@@ -1,0 +1,91 @@
+#+TITLE: 付け台
+#+JMDICT_ID: 2555730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つけだい
+#+ROMAJI: tsukedai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2555730-001
+:PROPERTIES:
+:TEXT: 付け台
+:END:
+** Written form wf-2555730-002
+:PROPERTIES:
+:TEXT: 付台
+:END:
+** Written form wf-2555730-003
+:PROPERTIES:
+:TEXT: 漬け台
+:END:
+** Written form wf-2555730-004
+:PROPERTIES:
+:TEXT: 漬台
+:END:
+** Reading rd-2555730-001
+:PROPERTIES:
+:TEXT: つけだい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2555730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: acc222388038032b3853fed532203ca9348ef496d028ce9d48074eec4acee87c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- counter in a sushi restaurant
+** Ukrainian glosses
+*** uk-s-2555730-001-001
+:PROPERTIES:
+:END:
+- text :: стійка в суші-ресторані
+** Learner notes
+*** note-s-2555730-001-001
+:PROPERTIES:
+:END:
+- UK :: Дошка чи прилавок, на який кухар кладе готові суші перед гостем.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2555730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 職人が付け台に握りを一つずつ置いていく。
+- READING :: しょくにんがつけだいににぎりをひとつずつおいていく。
+- UK :: Кухар викладає суші на стійку одне за одним.
+- FOCUS :: 付け台
+
+* Pronunciation
+** Accent accent-rd-2555730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2555730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: つけだい

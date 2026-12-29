@@ -1,0 +1,115 @@
+#+TITLE: 粘度計
+#+JMDICT_ID: 2557480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねんどけい
+#+ROMAJI: nendokei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2557480-001
+:PROPERTIES:
+:TEXT: 粘度計
+:END:
+** Reading rd-2557480-001
+:PROPERTIES:
+:TEXT: ねんどけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2557480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68bd7d01bb9f3a5f92b9053e6674fbf474542ee61c262009d0914f3ecd9f380e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- viscometer
+** Ukrainian glosses
+*** uk-s-2557480-001-001
+:PROPERTIES:
+:END:
+- text :: віскозиметр
+** Learner notes
+*** note-s-2557480-001-001
+:PROPERTIES:
+:END:
+- UK :: Прилад для вимірювання в'язкості рідин.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2557480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 実験で粘度計を使って油の粘りを調べた。
+- READING :: じっけんでねんどけいをつかってあぶらのねばりをしらべた。
+- UK :: На досліді ми віскозиметром виміряли в'язкість олії.
+- FOCUS :: 粘度計
+
+* Sense s-2557480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0da54cbf725a67de33ec879af0ce6957562d2b3580434b4e15076c55bbbaf8e1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2557480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Viskosimeter
+** Ukrainian glosses
+
+* Sense s-2557480-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7d7605fdd8963a679a1c0d3373a9f2dc78f389422c2ee651f7bd02fbc7e40e0c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2557480-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: viszkoziméter
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2557480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2557480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ねんどけい

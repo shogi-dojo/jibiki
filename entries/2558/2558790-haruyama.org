@@ -1,0 +1,105 @@
+#+TITLE: 春山
+#+JMDICT_ID: 2558790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はるやま
+#+ROMAJI: haruyama
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2558790-001
+:PROPERTIES:
+:TEXT: 春山
+:END:
+** Reading rd-2558790-001
+:PROPERTIES:
+:TEXT: はるやま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2558790-002
+:PROPERTIES:
+:TEXT: しゅんざん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2558790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0e2543bb2deb6b99da303353d656b04ea285b33f96e0d4945b624bd5e17a1629
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mountain in early spring
+- mountain that has the appearance of spring
+** Ukrainian glosses
+*** uk-s-2558790-001-001
+:PROPERTIES:
+:END:
+- text :: весняні гори; гори напровесні
+** Learner notes
+*** note-s-2558790-001-001
+:PROPERTIES:
+:END:
+- UK :: Сезонне слово хайку: гори, що оживають і світлішають навесні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2558790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 春山を歩くと、雪どけの水の音が聞こえる。
+- READING :: はるやまをあるくと、ゆきどけのみずのおとがきこえる。
+- UK :: Ідучи весняними горами, чуєш дзюркіт талої води.
+- FOCUS :: 春山
+
+* Sense s-2558790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 24c9e5c8b84786d1658650c941a3e8cc9ca7593765d83bd90545ee18a9d75eec
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2558790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Haruyama
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2558790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2558790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: はるやま

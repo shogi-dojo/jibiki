@@ -1,0 +1,106 @@
+#+TITLE: 句形
+#+JMDICT_ID: 2560450
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くけい
+#+ROMAJI: kukei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2560450-001
+:PROPERTIES:
+:TEXT: 句形
+:END:
+** Reading rd-2560450-001
+:PROPERTIES:
+:TEXT: くけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2560450-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f623b207e22816139339a8b3052474722fea6f73a5a58f17b96a2c6673bf4359
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 句法・1
+** English glosses
+- poetry form (esp. haiku)
+** Ukrainian glosses
+*** uk-s-2560450-001-001
+:PROPERTIES:
+:END:
+- text :: віршова форма (особл. хайку)
+** Learner notes
+*** note-s-2560450-001-001
+:PROPERTIES:
+:END:
+- UK :: Будова вірша, зокрема схема складів 5-7-5.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2560450-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この句形は初めて俳句を作る人にわかりやすい。
+- READING :: このくけいははじめてはいくをつくるひとにわかりやすい。
+- UK :: Ця віршова форма зрозуміла тим, хто вперше пише хайку.
+- FOCUS :: 句形
+
+* Sense s-2560450-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f08aefe871c8890f36be9b4a768b4095c51036df8becec03c02bb957bbcf2f50
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 句法・2
+** English glosses
+- grammatical structure in kanbun
+** Ukrainian glosses
+*** uk-s-2560450-002-001
+:PROPERTIES:
+:END:
+- text :: граматична конструкція в камбуні
+** Learner notes
+*** note-s-2560450-002-001
+:PROPERTIES:
+:END:
+- UK :: Термін вивчення класичної китайської мови: тип речення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2560450-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2560450-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: くけい

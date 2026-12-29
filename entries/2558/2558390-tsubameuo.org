@@ -1,0 +1,181 @@
+#+TITLE: 燕魚
+#+JMDICT_ID: 2558390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ツバメウオ
+#+ROMAJI: tsubameuo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2558390-001
+:PROPERTIES:
+:TEXT: 燕魚
+:END:
+*** Information
+- rK
+** Reading rd-2558390-001
+:PROPERTIES:
+:TEXT: ツバメウオ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2558390-002
+:PROPERTIES:
+:TEXT: つばめうお
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2558390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa41b0eb13313d20048e9347f06df6e6cdf8307a9ce169d68f15860e30a7493d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- longfin batfish (Platax teira)
+- teira batfish
+- round-faced batfish
+** Ukrainian glosses
+*** uk-s-2558390-001-001
+:PROPERTIES:
+:END:
+- text :: довгопера риба-кажан
+** Learner notes
+*** note-s-2558390-001-001
+:PROPERTIES:
+:END:
+- UK :: Поширена риба з високим тілом, що зграями плаває біля рифів і уламків кораблів; пишуть катаканою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2558390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 沈没船の近くでツバメウオの群れを見た。
+- READING :: ちんぼつせんのちかくでつばめうおのむれをみた。
+- UK :: Біля затонулого корабля я бачив зграю довгоперих риб-кажанів.
+- FOCUS :: ツバメウオ
+
+* Sense s-2558390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 20893f50825d08430f90ec3e03ac7252c11d6a25565fdc3b746a97b4f9fc2773
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+- rare
+*** Cross-references
+- トビウオ
+** English glosses
+- flying fish
+** Ukrainian glosses
+*** uk-s-2558390-002-001
+:PROPERTIES:
+:END:
+- text :: летюча риба (рідко)
+** Learner notes
+*** note-s-2558390-002-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне значення, звичайніше トビウオ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2558390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 24946aa32857e4beaa9f57c3a9768a82911e8c505fe72385344ebf9575981813
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2558390-003-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} rode vleermuisvis
+*** en-s-2558390-003-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Platax pinnatus
+** Ukrainian glosses
+
+* Sense s-2558390-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 224979133d8a3739f0694311160115ac8758367b5de575a0cf7136567d2a2318
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2558390-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {dierk.} vliegende vis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2558390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2558390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ツバメウオ
+** Accent accent-rd-2558390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2558390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: つばめうお

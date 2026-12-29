@@ -1,0 +1,87 @@
+#+TITLE: 受け壺
+#+JMDICT_ID: 2555570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: うけつぼ
+#+ROMAJI: uketsubo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2555570-001
+:PROPERTIES:
+:TEXT: 受け壺
+:END:
+** Written form wf-2555570-002
+:PROPERTIES:
+:TEXT: 受壺
+:END:
+** Reading rd-2555570-001
+:PROPERTIES:
+:TEXT: うけつぼ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2555570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5847b31f83a000c94a1b1d2831c2a0a2abec7a63cea30cf644e50f4133a0db73
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 掛け金・かけがね・1
+** English glosses
+- part of a lock that receives the latch
+- keeper
+- strike
+** Ukrainian glosses
+*** uk-s-2555570-001-001
+:PROPERTIES:
+:END:
+- text :: запірна планка; приймач засувки
+** Learner notes
+*** note-s-2555570-001-001
+:PROPERTIES:
+:END:
+- UK :: Металева деталь на одвірку, у яку заходить язичок замка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2555570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 受け壺がずれていて、ドアがうまく閉まらない。
+- READING :: うけつぼがずれていて、どあがうまくしまらない。
+- UK :: Запірна планка зсунулася, тому двері погано зачиняються.
+- FOCUS :: 受け壺
+
+* Pronunciation
+** Accent accent-rd-2555570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2555570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: うけつぼ

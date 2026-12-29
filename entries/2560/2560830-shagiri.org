@@ -1,0 +1,115 @@
+#+TITLE: しゃぎり
+#+JMDICT_ID: 2560830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しゃぎり
+#+ROMAJI: shagiri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2560830-001
+:PROPERTIES:
+:TEXT: しゃぎり
+:NO_KANJI: false
+:END:
+
+* Sense s-2560830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb29d6a4c7145a827f5d2123801e4c6c348ee4fdc83b954a83c2d57624b72939
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- short flute piece (in kyogen; usu. a lively solo)
+** Ukrainian glosses
+*** uk-s-2560830-001-001
+:PROPERTIES:
+:END:
+- text :: коротка флейтова п'єса в кьоґені
+** Learner notes
+*** note-s-2560830-001-001
+:PROPERTIES:
+:END:
+- UK :: Жвава сольна мелодія на флейті в театрі кьоґен.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2560830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fd393b624625c9d07776be3bfc93bc4082277d331e51ba33a64582f9225ad1df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- also written as 砂切
+** English glosses
+- flute and drum music played after each act but the last (in kabuki)
+** Ukrainian glosses
+*** uk-s-2560830-002-001
+:PROPERTIES:
+:END:
+- text :: музика флейти й барабана між діями кабукі
+** Learner notes
+*** note-s-2560830-002-001
+:PROPERTIES:
+:END:
+- UK :: Звучить після кожної дії, крім останньої.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2560830-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 幕が下りると、しゃぎりの音が響いた。
+- READING :: まくがおりると、しゃぎりのおとがひびいた。
+- UK :: Коли завіса опустилася, залунала музика флейти й барабана.
+- FOCUS :: しゃぎり
+
+* Pronunciation
+** Accent accent-rd-2560830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2560830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しゃぎり
+** Accent accent-rd-2560830-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2560830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しゃぎり

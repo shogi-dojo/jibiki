@@ -1,0 +1,98 @@
+#+TITLE: 粘性率
+#+JMDICT_ID: 2557490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねんせいりつ
+#+ROMAJI: nenseiritsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2557490-001
+:PROPERTIES:
+:TEXT: 粘性率
+:END:
+** Reading rd-2557490-001
+:PROPERTIES:
+:TEXT: ねんせいりつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2557490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bb8e7dadfa5c0b041a61376add7dd613ac0ab037a9391440360b40ff662bfbf3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- viscosity (coefficient)
+- dynamic viscosity (coefficient)
+** Ukrainian glosses
+*** uk-s-2557490-001-001
+:PROPERTIES:
+:END:
+- text :: коефіцієнт в'язкості; динамічна в'язкість
+** Learner notes
+*** note-s-2557490-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізична величина, що показує, наскільки рідина опирається течії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2557490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 温度が上がると水の粘性率は下がる。
+- READING :: おんどがあがるとみずのねんせいりつはさがる。
+- UK :: Коли температура зростає, в'язкість води знижується.
+- FOCUS :: 粘性率
+
+* Sense s-2557490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0f6044295575ec3554f39e205ef852a680834b05b1de7be6b503ba2ebbf7f5a1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2557490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Viskositätskoeffizient
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2557490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2557490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ねんせいりつ
