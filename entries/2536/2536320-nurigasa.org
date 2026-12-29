@@ -1,0 +1,102 @@
+#+TITLE: 塗笠
+#+JMDICT_ID: 2536320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぬりがさ
+#+ROMAJI: nurigasa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2536320-001
+:PROPERTIES:
+:TEXT: 塗笠
+:END:
+** Written form wf-2536320-002
+:PROPERTIES:
+:TEXT: 塗り笠
+:END:
+** Reading rd-2536320-001
+:PROPERTIES:
+:TEXT: ぬりがさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2536320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 71a521573b0d1f8acba6bb71b8e5ea7505bbf37924a152ce162f8ba20d035e6e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 笠・1
+** English glosses
+- traditional lacquered conical hat
+** Ukrainian glosses
+*** uk-s-2536320-001-001
+:PROPERTIES:
+:END:
+- text :: лакований капелюх
+** Learner notes
+*** note-s-2536320-001-001
+:PROPERTIES:
+:END:
+- UK :: Капелюх із тонких бамбукових чи дерев'яних смужок, покритий лаком; у період Едо його вдягали в дорогу і чоловіки, і жінки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2536320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 時代劇で侍が塗笠をかぶって旅をしていた。
+- READING :: じだいげきでさむらいがぬりがさをかぶってたびをしていた。
+- UK :: В історичному фільмі самурай мандрував у лакованому капелюсі.
+- FOCUS :: 塗笠
+
+* Pronunciation
+** Accent accent-rd-2536320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2536320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ぬりがさ
+** Accent accent-rd-2536320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2536320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ぬりがさ

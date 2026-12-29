@@ -1,0 +1,109 @@
+#+TITLE: いろは歌
+#+JMDICT_ID: 2537060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いろはうた
+#+ROMAJI: irohauta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2537060-001
+:PROPERTIES:
+:TEXT: いろは歌
+:END:
+** Written form wf-2537060-002
+:PROPERTIES:
+:TEXT: 伊呂波歌
+:END:
+** Reading rd-2537060-001
+:PROPERTIES:
+:TEXT: いろはうた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2537060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 29c83b8db2c48d7c03d171688e6e0de99798f9f548ae8b8c53eab8b349c7d995
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- iroha poem
+** Ukrainian glosses
+*** uk-s-2537060-001-001
+:PROPERTIES:
+:END:
+- text :: вірш «Іроха»; ірохаута
+** Learner notes
+*** note-s-2537060-001-001
+:PROPERTIES:
+:END:
+- UK :: Давній вірш, у якому кожна кана трапляється рівно раз; довго слугував порядком абетки, як-от い, ろ, は.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2537060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どものころ、いろは歌を暗記させられた。
+- READING :: こどものころ、いろはうたをあんきさせられた。
+- UK :: У дитинстві нас змушували вчити напам'ять вірш «Іроха».
+- FOCUS :: いろは歌
+
+* Sense s-2537060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c27a02a7439a88e81ed4b7c22de2c8717407c4520c581dbe87fb2dd4f45b044b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2537060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: I・ro・ha
+*** en-s-2537060-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gedicht im sieben-fünf Metrum, in dem alle 47 Kana-Zeichen jeweils nur einmal benutzt werden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2537060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2537060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: いろはうた

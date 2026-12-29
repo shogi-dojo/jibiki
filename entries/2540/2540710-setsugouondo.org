@@ -1,0 +1,80 @@
+#+TITLE: 接合温度
+#+JMDICT_ID: 2540710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せつごうおんど
+#+ROMAJI: setsugouondo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2540710-001
+:PROPERTIES:
+:TEXT: 接合温度
+:END:
+** Reading rd-2540710-001
+:PROPERTIES:
+:TEXT: せつごうおんど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2540710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4c249a24bf635ba5e91d012530b7b8138db46da62e54669720c905e8fe82087e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bonding temperature (for diffusion bonding)
+- welding temperature (for diffusion welding)
+- junction temperature (of a semiconductor)
+** Ukrainian glosses
+*** uk-s-2540710-001-001
+:PROPERTIES:
+:END:
+- text :: температура з'єднання; температура дифузійного зварювання; температура переходу (напівпровідника)
+** Learner notes
+*** note-s-2540710-001-001
+:PROPERTIES:
+:END:
+- UK :: Для світлодіодів і транзисторів це температура p-n-переходу, від якої залежать ресурс і яскравість.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2540710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 接合温度が上がると、発光ダイオードの寿命が短くなる。
+- READING :: せつごうおんどがあがると、はっこうだいおーどのじゅみょうがみじかくなる。
+- UK :: Коли температура переходу зростає, ресурс світлодіода скорочується.
+- FOCUS :: 接合温度
+
+* Sense s-2540710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 30f23fcc6fddc7a9fad9e83db2bbb254ffba81e410a6ec818f994bfc2c95a521
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2540710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sperrschichttemperatur
+** Ukrainian glosses

@@ -1,0 +1,98 @@
+#+TITLE: 熱損失
+#+JMDICT_ID: 2540330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねつそんしつ
+#+ROMAJI: netsusonshitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2540330-001
+:PROPERTIES:
+:TEXT: 熱損失
+:END:
+** Reading rd-2540330-001
+:PROPERTIES:
+:TEXT: ねつそんしつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2540330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 84d8ce16808dd1c9f2ba869a1cbef1ab860f78f5af9aca6cc69ee5af0f6f3eeb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- heat loss
+- thermal loss
+** Ukrainian glosses
+*** uk-s-2540330-001-001
+:PROPERTIES:
+:END:
+- text :: тепловтрати; втрати тепла
+** Learner notes
+*** note-s-2540330-001-001
+:PROPERTIES:
+:END:
+- UK :: Поширене в будівництві й техніці: 住宅の熱損失 — тепловтрати будинку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2540330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窓を二重にすると熱損失が減る。
+- READING :: まどをにじゅうにするとねつそんしつがへる。
+- UK :: Подвійні вікна зменшують тепловтрати.
+- FOCUS :: 熱損失
+
+* Sense s-2540330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d12a8c58e412669aaa08618d2cb63d7265201732c1eac161f96437e89591017b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2540330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wärmeverlust
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2540330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2540330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: ねつそんしつ

@@ -1,0 +1,211 @@
+#+TITLE: 十一
+#+JMDICT_ID: 2536470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: といち
+#+ROMAJI: toichi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2536470-001
+:PROPERTIES:
+:TEXT: 十一
+:END:
+** Reading rd-2536470-001
+:PROPERTIES:
+:TEXT: といち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2536470-002
+:PROPERTIES:
+:TEXT: とおいち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2536470-003
+:PROPERTIES:
+:TEXT: トイチ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2536470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f4cc95c1b1fc770386c88bababedf14bfd5e5d574f356b6937652ce3c0d48e2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- type of illegal loan charging 10% interest every 10 days
+** Ukrainian glosses
+*** uk-s-2536470-001-001
+:PROPERTIES:
+:END:
+- text :: позика «тоїчі» (10 % кожні 10 днів)
+** Learner notes
+*** note-s-2536470-001-001
+:PROPERTIES:
+:END:
+- UK :: Незаконна лихварська позика; назва від 十日で一割. Зазвичай пишеться トイチ, часто в сполученні トイチの闇金.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2536470-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トイチの闇金に手を出して、借金が膨らんだ。
+- READING :: といちのやみきんにてをだして、しゃっきんがふくらんだ。
+- UK :: Через позику в лихваря на умовах «тоїчі» борг різко зріс.
+- FOCUS :: トイチ
+
+* Sense s-2536470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b837f5bcb9e5ea71f5b0c5a7c7856868e4492b2ecea5211c7f03a83ccfae9e14
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- hanaf
+*** Cross-references
+- 手役
+** English glosses
+- dealt hand consisting of 1-point cards and one single 10-point card
+** Ukrainian glosses
+*** uk-s-2536470-002-001
+:PROPERTIES:
+:END:
+- text :: роздача «тоїчі» (у ханафуда: карти по 1 очку й одна на 10 очок)
+** Learner notes
+*** note-s-2536470-002-001
+:PROPERTIES:
+:END:
+- UK :: Термін гри ханафуда; така роздача в деяких правилах дає гравцеві особливі очки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2536470-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 7d0043ccf3b479946557dc512f03eb479a26fe6e5a799afadae01d763b483c95
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2536470-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geldverleih, bei dem alle 10 Tage 10% Zinsen fällig werden
+** Ukrainian glosses
+
+* Sense s-2536470-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 340abe86157ef7791ab0463759b74b67eb4f3df574bd13331cb7b77c03f37dfa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2536470-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kredit, bei dem alle 10 Tage 10% Zinsen fällig sind
+** Ukrainian glosses
+
+* Sense s-2536470-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 11da199e346368b06c2ed196e3f62e228c8d42761397ebe591aa06b8ddb0eab5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2536470-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kredithai
+** Ukrainian glosses
+
+* Sense s-2536470-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: 018aa701d06070dbcdb549a1354b4a331e68be651627d8bf2b77cccd79d32c20
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2536470-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Blatt mit einer Karte mit 10 Augen und sonst nur Luschen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2536470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2536470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: といち
+** Accent accent-rd-2536470-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2536470-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: トイチ

@@ -1,0 +1,103 @@
+#+TITLE: 負け投手
+#+JMDICT_ID: 2540790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: まけとうしゅ
+#+ROMAJI: maketoushu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2540790-001
+:PROPERTIES:
+:TEXT: 負け投手
+:END:
+** Written form wf-2540790-002
+:PROPERTIES:
+:TEXT: 負投手
+:END:
+** Reading rd-2540790-001
+:PROPERTIES:
+:TEXT: まけとうしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2540790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa18262e86850cc306ab59754ec2d5856fa97e65e8c3e8174d02c339468a7231
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Antonyms
+- 勝ち投手
+** English glosses
+- losing pitcher
+** Ukrainian glosses
+*** uk-s-2540790-001-001
+:PROPERTIES:
+:END:
+- text :: пітчер, якому зараховано поразку; пітчер, що програв
+** Learner notes
+*** note-s-2540790-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційна бейсбольна статистика: поразку записують на одного пітчера команди; протилежне — 勝ち投手.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2540790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日の試合の負け投手は先発の選手だった。
+- READING :: きょうのしあいのまけとうしゅはせんぱつのせんしゅだった。
+- UK :: Поразку в сьогоднішньому матчі записали на стартового пітчера.
+- FOCUS :: 負け投手
+
+* Sense s-2540790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 873e7a57a7bbfe9b83ff8ab6f9c75c52edc2668c55157a5b5d51e89fb230bfc6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2540790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Werfer eines Teams, das verloren hat, der am stärksten für die Niederlage verantwortlich ist
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2540790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2540790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: まけとうしゅ

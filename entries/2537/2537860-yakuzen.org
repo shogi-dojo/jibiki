@@ -1,0 +1,105 @@
+#+TITLE: 薬膳
+#+JMDICT_ID: 2537860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やくぜん
+#+ROMAJI: yakuzen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-28
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2537860-001
+:PROPERTIES:
+:TEXT: 薬膳
+:END:
+** Reading rd-2537860-001
+:PROPERTIES:
+:TEXT: やくぜん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2537860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1837a3f1b7aa5ed50a6b8418f66e1ee8ed37fdc14941bd9f122b4ee9d94dcfe4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- medicinal cooking (based on traditional Chinese medicine)
+** Ukrainian glosses
+*** uk-s-2537860-001-001
+:PROPERTIES:
+:END:
+- text :: лікувальна кухня; страви за принципами китайської медицини
+** Learner notes
+*** note-s-2537860-001-001
+:PROPERTIES:
+:END:
+- UK :: Їжа з лікарськими травами й продуктами; у Японії популярна як здорове харчування: 薬膳料理, 薬膳カレー.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2537860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬は体を温める薬膳スープがおすすめだ。
+- READING :: ふゆはからだをあたためるやくぜんすーぷがおすすめだ。
+- UK :: Узимку радимо суп лікувальної кухні, що зігріває тіло.
+- FOCUS :: 薬膳
+
+* Sense s-2537860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ac914fb0b5ce148ea3714c2c3c8c1cfe5785fb10b3e4bd9211e069379a6c172f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2537860-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medizinisches Mahl
+*** en-s-2537860-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Yakuzen (chines. Mahlzeit zur Erhaltung der Gesundheit mit einer Beimengung von Kräuter- und altchines. Medizin)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2537860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2537860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-28
+:END:
+- reading :: やくぜん
