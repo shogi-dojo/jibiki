@@ -1,0 +1,104 @@
+#+TITLE: スタンプラリー
+#+JMDICT_ID: 2709580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: スタンプラリー
+#+ROMAJI: sutanpurarii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2709580-001
+:PROPERTIES:
+:TEXT: スタンプラリー
+:NO_KANJI: false
+:END:
+** Reading rd-2709580-002
+:PROPERTIES:
+:TEXT: スタンプ・ラリー
+:NO_KANJI: false
+:END:
+
+* Sense s-2709580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a4f887960d40d10b6cb7604ae0ee9f079827f5dd6ee523ae49eb2f4943ff4d8c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2709580-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: stamp rally
+** English glosses
+- collecting series of stamps at railway stations, tourist spots, etc.
+** Ukrainian glosses
+*** uk-s-2709580-001-001
+:PROPERTIES:
+:END:
+- text :: збирання штампів (на станціях, у туристичних місцях тощо)
+** Learner notes
+*** note-s-2709580-001-001
+:PROPERTIES:
+:END:
+- UK :: Дозвілля.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2709580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏休みに駅のスタンプラリーをした。
+- READING :: なつやすみにえきのすたんぷらりーをした。
+- UK :: На літніх канікулах я збирав штампи на станціях.
+- FOCUS :: スタンプラリー
+
+* Sense s-2709580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 15e02c5421aec746935007eeb5c63f13d0876a96c0d9d96a406258cc2df4710d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2709580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wettbewerb, bei dem es darum geht, möglichst viele Stempelabdrücke von Stempeln an bestimmten Orten zu sammeln
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2709580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2709580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: スタンプラリー

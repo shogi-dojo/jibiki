@@ -1,0 +1,105 @@
+#+TITLE: 鳴嚢
+#+JMDICT_ID: 2707170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: めいのう
+#+ROMAJI: meinou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2707170-001
+:PROPERTIES:
+:TEXT: 鳴嚢
+:END:
+** Reading rd-2707170-001
+:PROPERTIES:
+:TEXT: めいのう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2707170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 08f4f8e94f339a8a0ca2009a71cddf0d12791069f92571995d0eadccdbd96567
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vocal sac (on frog)
+** Ukrainian glosses
+*** uk-s-2707170-001-001
+:PROPERTIES:
+:END:
+- text :: голосовий мішок (у жаби)
+** Learner notes
+*** note-s-2707170-001-001
+:PROPERTIES:
+:END:
+- UK :: Зоологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2707170-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: カエルは鳴嚢をふくらませて鳴く。
+- READING :: かえるはめいのうをふくらませてなく。
+- UK :: Жаба кумкає, роздуваючи голосовий мішок.
+- FOCUS :: 鳴嚢
+
+* Sense s-2707170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 02f14e7d7e54bb132a2fb9d0c86426c10323d742c1b25f21383d5e00240daba2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2707170-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schallblase (beim Frosch)
+*** en-s-2707170-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Saccus vocalis
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2707170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2707170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: めいのう

@@ -1,0 +1,126 @@
+#+TITLE: あの子
+#+JMDICT_ID: 2707760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あのこ
+#+ROMAJI: anoko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2707760-001
+:PROPERTIES:
+:TEXT: あの子
+:END:
+** Written form wf-2707760-002
+:PROPERTIES:
+:TEXT: 彼の子
+:END:
+** Written form wf-2707760-003
+:PROPERTIES:
+:TEXT: あの娘
+:END:
+** Written form wf-2707760-004
+:PROPERTIES:
+:TEXT: 彼の娘
+:END:
+** Reading rd-2707760-001
+:PROPERTIES:
+:TEXT: あのこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2707760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f8e2d0fc77602a07fa6a5135f796cefd2e11e03a80b044955ca0ed4b925ef4dc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Sense information
+- 娘 only used for women
+** English glosses
+- that child
+- that kid
+- that boy
+- that girl
+- that young lady
+** Ukrainian glosses
+*** uk-s-2707760-001-001
+:PROPERTIES:
+:END:
+- text :: та дитина; той хлопець; та дівчина
+** Learner notes
+*** note-s-2707760-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2707760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: あの子は僕の弟だ。
+- READING :: あのこはぼくのおとうとだ。
+- UK :: Той хлопчик — мій молодший брат.
+- FOCUS :: あの子
+
+* Sense s-2707760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 00f1c91a8030555af53d327fe1e87c07fe799db88174ead27183de0e51a33dc7
+:END:
+** JMdict metadata
+*** Parts of speech
+- pn
+*** Miscellaneous and register
+- arch
+*** Sense information
+- esp. used by brothel owners or senior prostitutes when addressing servant girls
+*** Cross-references
+- 禿・かむろ・2
+** English glosses
+- you
+** Ukrainian glosses
+*** uk-s-2707760-002-001
+:PROPERTIES:
+:END:
+- text :: ти
+** Learner notes
+*** note-s-2707760-002-001
+:PROPERTIES:
+:END:
+- UK :: Архаїчне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2707760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2707760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: あのこ

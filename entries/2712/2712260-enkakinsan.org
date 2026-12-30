@@ -1,0 +1,122 @@
+#+TITLE: 塩化金酸
+#+JMDICT_ID: 2712260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えんかきんさん
+#+ROMAJI: enkakinsan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2712260-001
+:PROPERTIES:
+:TEXT: 塩化金酸
+:END:
+** Reading rd-2712260-001
+:PROPERTIES:
+:TEXT: えんかきんさん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2712260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 218f723714f3fe804d54ec6ad9103f77c66772fb08a743d9cf40f6fa75f45bfe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chloroauric acid
+** Ukrainian glosses
+*** uk-s-2712260-001-001
+:PROPERTIES:
+:END:
+- text :: золотохлористоводнева кислота
+** Learner notes
+*** note-s-2712260-001-001
+:PROPERTIES:
+:END:
+- UK :: Хімія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2712260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 塩化金酸は黄色い結晶だ。
+- READING :: えんかきんさんはきいろいけっしょうだ。
+- UK :: Золотохлористоводнева кислота — це жовті кристали.
+- FOCUS :: 塩化金酸
+
+* Sense s-2712260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1747c64052240b6da871ce694d013446b12fcea39ea7da2367c30077a0209df8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2712260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chlorogoldsäure
+*** en-s-2712260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tetrachloridogoldsäure (HAuCl₄)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2712260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2712260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: えんかきんさん
+** Accent accent-rd-2712260-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2712260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: えんかきんさん

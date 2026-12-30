@@ -1,0 +1,114 @@
+#+TITLE: しわ胃
+#+JMDICT_ID: 2707920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しわい
+#+ROMAJI: shiwai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2707920-001
+:PROPERTIES:
+:TEXT: しわ胃
+:END:
+** Written form wf-2707920-002
+:PROPERTIES:
+:TEXT: 皺胃
+:END:
+** Reading rd-2707920-001
+:PROPERTIES:
+:TEXT: しわい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2707920-002
+:PROPERTIES:
+:TEXT: しゅうい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 皺胃
+** Reading rd-2707920-003
+:PROPERTIES:
+:TEXT: すうい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 皺胃
+
+* Sense s-2707920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 52ebed8f46bb708d76d6546b426914561c0914ab7dd95a3cb74e16de49d60d37
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- abomasum
+** Ukrainian glosses
+*** uk-s-2707920-001-001
+:PROPERTIES:
+:END:
+- text :: сичуг
+** Learner notes
+*** note-s-2707920-001-001
+:PROPERTIES:
+:END:
+- UK :: Анатомія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2707920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 焼肉屋でしわ胃を食べた。
+- READING :: やきにくやでしわいをたべた。
+- UK :: У закусочній якінікі я їв сичуг.
+- FOCUS :: しわ胃
+
+* Pronunciation
+** Accent accent-rd-2707920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2707920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: しわい
+** Accent accent-rd-2707920-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2707920-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: しゅうい

@@ -1,0 +1,103 @@
+#+TITLE: 切り絵
+#+JMDICT_ID: 2711890
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きりえ
+#+ROMAJI: kirie
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2711890-001
+:PROPERTIES:
+:TEXT: 切り絵
+:END:
+** Written form wf-2711890-002
+:PROPERTIES:
+:TEXT: 切絵
+:END:
+** Reading rd-2711890-001
+:PROPERTIES:
+:TEXT: きりえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2711890-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e80412ff1553411f8847b1aeb5841b0635e2229b0becc2230a2222e6d0ebc307
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cutout
+- cutout picture
+- papercut art
+** Ukrainian glosses
+*** uk-s-2711890-001-001
+:PROPERTIES:
+:END:
+- text :: витинанка; аплікація з паперу
+** Learner notes
+*** note-s-2711890-001-001
+:PROPERTIES:
+:END:
+- UK :: Мистецтво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2711890-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どもと一緒に切り絵を作った。
+- READING :: こどもといっしょにきりえをつくった。
+- UK :: Ми з дитиною зробили витинанку.
+- FOCUS :: 切り絵
+
+* Sense s-2711890-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: bbc8589fa2d8e2ff68ab69cffe0f30b85bfb490064ce5af10a359a9f44b91774
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2711890-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Scherenschnitt
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2711890-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2711890-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: きりえ

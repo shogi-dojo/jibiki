@@ -1,0 +1,132 @@
+#+TITLE: 擂り胡麻
+#+JMDICT_ID: 2712500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: すりごま
+#+ROMAJI: surigoma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2712500-001
+:PROPERTIES:
+:TEXT: 擂り胡麻
+:END:
+** Written form wf-2712500-002
+:PROPERTIES:
+:TEXT: 擂胡麻
+:END:
+** Written form wf-2712500-003
+:PROPERTIES:
+:TEXT: 磨胡麻
+:END:
+** Reading rd-2712500-001
+:PROPERTIES:
+:TEXT: すりごま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2712500-002
+:PROPERTIES:
+:TEXT: すりゴマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2712500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: aa37a6a506cdca13beeeef974eecd7d6b19c2e9aad2e070da8d5f4e9276afba9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- ground toasted sesame seeds
+- ground sesame
+** Ukrainian glosses
+*** uk-s-2712500-001-001
+:PROPERTIES:
+:END:
+- text :: мелений підсмажений кунжут
+** Learner notes
+*** note-s-2712500-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2712500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ほうれん草にすりごまをかけた。
+- READING :: ほうれんそうにすりごまをかけた。
+- UK :: Я посипав шпинат меленим кунжутом.
+- FOCUS :: すりごま
+
+* Sense s-2712500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0a6472b2614871b4ef309872c440b1d97352fe4af19a97a80cdd1957680ff6b2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2712500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gemahlener Sesam
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2712500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2712500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: すりごま
+** Accent accent-rd-2712500-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2712500-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: すりゴマ

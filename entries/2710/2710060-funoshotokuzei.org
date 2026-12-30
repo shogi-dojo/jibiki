@@ -1,0 +1,115 @@
+#+TITLE: 負の所得税
+#+JMDICT_ID: 2710060
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふのしょとくぜい
+#+ROMAJI: funoshotokuzei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2710060-001
+:PROPERTIES:
+:TEXT: 負の所得税
+:END:
+** Reading rd-2710060-001
+:PROPERTIES:
+:TEXT: ふのしょとくぜい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2710060-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3b1d55a8e4753c6f04dba53f4a7b6a953e4cac7a2e9df9907627594bb092236c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- negative income tax
+- NIT
+** Ukrainian glosses
+*** uk-s-2710060-001-001
+:PROPERTIES:
+:END:
+- text :: від'ємний податок на доходи
+** Learner notes
+*** note-s-2710060-001-001
+:PROPERTIES:
+:END:
+- UK :: Економіка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2710060-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 負の所得税は低所得者に給付金を払う制度だ。
+- READING :: ふのしょとくぜいはていしょとくしゃにきゅうふきんをはらうせいどだ。
+- UK :: Від'ємний податок на доходи — система виплат людям із низькими доходами.
+- FOCUS :: 負の所得税
+
+* Sense s-2710060-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5fad66921045ac5d671c2cf619334c8f834874a7f56bcbeac7b6a43af2dec0fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2710060-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: negative Einkommensteuer
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2710060-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2710060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ふのしょとくぜい
+** Accent accent-rd-2710060-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2710060-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ふのしょとくぜい

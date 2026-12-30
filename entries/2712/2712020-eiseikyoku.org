@@ -1,0 +1,99 @@
+#+TITLE: 衛生局
+#+JMDICT_ID: 2712020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: えいせいきょく
+#+ROMAJI: eiseikyoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2712020-001
+:PROPERTIES:
+:TEXT: 衛生局
+:END:
+** Reading rd-2712020-001
+:PROPERTIES:
+:TEXT: えいせいきょく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2712020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e8acfd69c02782509f103304881a33e5c589b365e59c06083c825e2e9c58164
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hygiene bureau
+- health bureau
+- board of health
+** Ukrainian glosses
+*** uk-s-2712020-001-001
+:PROPERTIES:
+:END:
+- text :: санітарне управління; управління охорони здоров'я
+** Learner notes
+*** note-s-2712020-001-001
+:PROPERTIES:
+:END:
+- UK :: Державне управління.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2712020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 衛生局が飲食店を検査した。
+- READING :: えいせいきょくがいんしょくてんをけんさした。
+- UK :: Санітарне управління перевірило заклади харчування.
+- FOCUS :: 衛生局
+
+* Sense s-2712020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c8740a4e894fb28b70f77e2745e8cb93feea881db56053e3e7bba1f0ddc49d20
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2712020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Amt für Hygiene
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2712020-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2712020-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: えいせいきょく

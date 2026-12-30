@@ -1,0 +1,130 @@
+#+TITLE: 蛇皮
+#+JMDICT_ID: 2706410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゃび
+#+ROMAJI: jabi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2706410-001
+:PROPERTIES:
+:TEXT: 蛇皮
+:END:
+** Reading rd-2706410-001
+:PROPERTIES:
+:TEXT: じゃび
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2706410-002
+:PROPERTIES:
+:TEXT: じゃひ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2706410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6614385900b0e8b4110e4db98547be0033d102f3ec878cf2f09ab736c04412eb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- snake skin
+** Ukrainian glosses
+*** uk-s-2706410-001-001
+:PROPERTIES:
+:END:
+- text :: зміїна шкіра
+** Learner notes
+*** note-s-2706410-001-001
+:PROPERTIES:
+:END:
+- UK :: Матеріали.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2706410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三線の胴には蛇皮が張ってある。
+- READING :: さんしんのどうにはじゃびがはってある。
+- UK :: Корпус сансіна обтягнутий зміїною шкірою.
+- FOCUS :: 蛇皮
+
+* Sense s-2706410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 286833aa1d0185320685582683e39b28cf126317338feeb7a45ec607cd3112e2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 蛇皮線
+** English glosses
+- sanshin
+** Ukrainian glosses
+*** uk-s-2706410-002-001
+:PROPERTIES:
+:END:
+- text :: сансін (окінавський струнний інструмент)
+** Learner notes
+*** note-s-2706410-002-001
+:PROPERTIES:
+:END:
+- UK :: Музика, скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2706410-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2706410-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: じゃび
+** Accent accent-rd-2706410-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2706410-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: じゃひ

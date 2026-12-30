@@ -1,0 +1,101 @@
+#+TITLE: 次発
+#+JMDICT_ID: 2713520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じはつ
+#+ROMAJI: jihatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2713520-001
+:PROPERTIES:
+:TEXT: 次発
+:END:
+** Reading rd-2713520-001
+:PROPERTIES:
+:TEXT: じはつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2713520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae11e834515d96886c93a932217a5d12cc7aa95fcbce35b77056bc771b775530
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- esp. used in Kansai
+** English glosses
+- second train to depart
+- following train
+- next train
+** Ukrainian glosses
+*** uk-s-2713520-001-001
+:PROPERTIES:
+:END:
+- text :: наступний поїзд
+** Learner notes
+*** note-s-2713520-001-001
+:PROPERTIES:
+:END:
+- UK :: Залізниця.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2713520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 満員だったので次発の電車に乗った。
+- READING :: まんいんだったのでじはつのでんしゃにのった。
+- UK :: Вагон був переповнений, тож я сів на наступний поїзд.
+- FOCUS :: 次発
+
+* Sense s-2713520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 897042ad5181aabdfa883cdb5834ab446f924bd9450d8f8410586892aa4ca4cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2713520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: übernächste Abfahrt (im Falle mehrerer angezeigter Abfahrtszeiten am Bahnhof)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2713520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2713520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: じはつ

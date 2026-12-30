@@ -1,0 +1,101 @@
+#+TITLE: 単剤
+#+JMDICT_ID: 2708440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんざい
+#+ROMAJI: tanzai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2708440-001
+:PROPERTIES:
+:TEXT: 単剤
+:END:
+** Reading rd-2708440-001
+:PROPERTIES:
+:TEXT: たんざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2708440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7071ede10b8fd4bf76337f043bf5eb44ae90f2daec8d9f03e67fb1579c20ac2f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+*** Cross-references
+- 単剤治療
+** English glosses
+- single-drug
+- single-agent
+- single-treatment
+** Ukrainian glosses
+*** uk-s-2708440-001-001
+:PROPERTIES:
+:END:
+- text :: однокомпонентний; монопрепаратний
+** Learner notes
+*** note-s-2708440-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2708440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: まずは単剤の治療を試した。
+- READING :: まずはたんざいのちりょうをためした。
+- UK :: Спершу спробували лікування одним препаратом.
+- FOCUS :: 単剤
+
+* Sense s-2708440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c06705fe8f97b0aea547ec442fa65e01630d51fea09032743c31bc59f053e440
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2708440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Monotherapie (Behandlung mit einem Medikament, das nur eine Wirksubstanz enthält)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2708440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2708440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: たんざい

@@ -1,0 +1,106 @@
+#+TITLE: 唐行き
+#+JMDICT_ID: 2711700
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: からゆき
+#+ROMAJI: karayuki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2711700-001
+:PROPERTIES:
+:TEXT: 唐行き
+:END:
+** Reading rd-2711700-001
+:PROPERTIES:
+:TEXT: からゆき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2711700-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f4fbf128a439f75fb3f61aafa487f445092231f32e396956e531585410be43ad
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- karayuki-san
+*** en-s-2711700-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: young Japanese women who were sent to work (mainly as prostitutes) in foreign countries, esp. in Southeast Asia (Meiji to early Showa)
+** Ukrainian glosses
+*** uk-s-2711700-001-001
+:PROPERTIES:
+:END:
+- text :: караюкі-сан (японки, яких відправляли за кордон, здебільшого в проституцію)
+** Learner notes
+*** note-s-2711700-001-001
+:PROPERTIES:
+:END:
+- UK :: Історія. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2711700-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母からからゆきの話を聞いた。
+- READING :: そぼからからゆきのはなしをきいた。
+- UK :: Від бабусі я чув розповіді про караюкі.
+- FOCUS :: からゆき
+
+* Pronunciation
+** Accent accent-rd-2711700-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2711700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: からゆき
+** Accent accent-rd-2711700-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2711700-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: からゆき

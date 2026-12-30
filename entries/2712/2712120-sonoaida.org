@@ -1,0 +1,251 @@
+#+TITLE: その間
+#+JMDICT_ID: 2712120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そのあいだ
+#+ROMAJI: sonoaida
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2712120-001
+:PROPERTIES:
+:TEXT: その間
+:END:
+** Written form wf-2712120-002
+:PROPERTIES:
+:TEXT: 其の間
+:END:
+*** Information
+- rK
+** Reading rd-2712120-001
+:PROPERTIES:
+:TEXT: そのあいだ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2712120-002
+:PROPERTIES:
+:TEXT: そのかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2712120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8b0ed294e998b435039d1dab38c1125da66f6cd092fe86c7b89f7af9b2d2a831
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adv
+** English glosses
+- in the meanwhile
+- during the time
+** Ukrainian glosses
+*** uk-s-2712120-001-001
+:PROPERTIES:
+:END:
+- text :: тим часом; за цей час
+** Learner notes
+*** note-s-2712120-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2712120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 母が買い物に行った。その間、僕は弟と遊んだ。
+- READING :: ははがかいものにいった。そのあいだ、ぼくはおとうととあそんだ。
+- UK :: Мама пішла по покупки. Тим часом я грався з братом.
+- FOCUS :: その間
+
+* Sense s-2712120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cb2f01add8aa7dd5e2357ebb168c16fb2451f79c412fa1419894a07225907284
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2712120-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ondertussen
+*** en-s-2712120-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: intussen
+*** en-s-2712120-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in die tussentijd
+*** en-s-2712120-002-004
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onderwijl
+*** en-s-2712120-002-005
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onderhand
+*** en-s-2712120-002-006
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alvast
+*** en-s-2712120-002-007
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: vast
+*** en-s-2712120-002-008
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zolang
+*** en-s-2712120-002-009
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: inmiddels
+*** en-s-2712120-002-010
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ertussendoor
+*** en-s-2712120-002-011
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: tussen
+*** en-s-2712120-002-012
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: onder de bedrijven door
+** Ukrainian glosses
+
+* Sense s-2712120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 0d20af73d329c38d24e330fb69a3beecaf50b120ea504e9a48916fd577b24295
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2712120-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: während dieser Zeit
+*** en-s-2712120-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in der Zwischenzeit
+*** en-s-2712120-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in der Zwischenzeit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2712120-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2712120-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: そのかん
+** Accent accent-rd-2712120-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2712120-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: そのかん
