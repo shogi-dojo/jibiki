@@ -1,0 +1,86 @@
+#+TITLE: 甲斐犬
+#+JMDICT_ID: 2753990
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かいけん
+#+ROMAJI: kaiken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2753990-001
+:PROPERTIES:
+:TEXT: 甲斐犬
+:END:
+** Reading rd-2753990-001
+:PROPERTIES:
+:TEXT: かいけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2753990-002
+:PROPERTIES:
+:TEXT: かいいぬ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2753990-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 608faff8887b0117d3902f8cd915ebe79d7a2e61bb1d8668ef86f49ae4ee9be6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Kai Ken (Japanese dog breed)
+** Ukrainian glosses
+*** uk-s-2753990-001-001
+:PROPERTIES:
+:END:
+- text :: каї-кен
+** Learner notes
+*** note-s-2753990-001-001
+:PROPERTIES:
+:END:
+- UK :: Японська порода собак.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2753990-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 甲斐犬は山梨県の犬だ。
+- READING :: かいけんはやまなしけんのいぬだ。
+- UK :: Каї-кен — собака з префектури Яманаші.
+- FOCUS :: 甲斐犬
+
+* Pronunciation
+** Accent accent-rd-2753990-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2753990-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かいいぬ

@@ -1,0 +1,134 @@
+#+TITLE: 訝しげ
+#+JMDICT_ID: 2758460
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いぶかしげ
+#+ROMAJI: ibukashige
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2758460-001
+:PROPERTIES:
+:TEXT: 訝しげ
+:END:
+** Written form wf-2758460-002
+:PROPERTIES:
+:TEXT: 訝げ
+:END:
+*** Information
+- io
+** Reading rd-2758460-001
+:PROPERTIES:
+:TEXT: いぶかしげ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2758460-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ac99d92b260bbb5dde371df1c25e631eed76ae772e1d946b8d4a2ee6206d9bf4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+*** Miscellaneous and register
+- uk
+** English glosses
+- quizzical
+- puzzled
+- inquisitive
+- suspicious
+- doubtful
+** Ukrainian glosses
+*** uk-s-2758460-001-001
+:PROPERTIES:
+:END:
+- text :: підозріливо; спантеличено
+** Learner notes
+*** note-s-2758460-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2758460-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はいぶかしげに私を見た。
+- READING :: かれはいぶかしげにわたしをみた。
+- UK :: Він спантеличено подивився на мене.
+- FOCUS :: いぶかしげに
+
+* Sense s-2758460-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: abc0fa2c5e07ef99a627075dc12d3cd395505919e66e18a107800877ad6af06d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2758460-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: verwundert
+*** en-s-2758460-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zweifelnd
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2758460-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2758460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: いぶかしげ
+** Accent accent-rd-2758460-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2758460-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: いぶかしげ

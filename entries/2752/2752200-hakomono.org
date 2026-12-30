@@ -1,0 +1,176 @@
+#+TITLE: 箱物
+#+JMDICT_ID: 2752200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はこもの
+#+ROMAJI: hakomono
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2752200-001
+:PROPERTIES:
+:TEXT: 箱物
+:END:
+** Written form wf-2752200-002
+:PROPERTIES:
+:TEXT: 箱もの
+:END:
+*** Information
+- sK
+** Written form wf-2752200-003
+:PROPERTIES:
+:TEXT: 箱モノ
+:END:
+*** Information
+- sK
+** Written form wf-2752200-004
+:PROPERTIES:
+:TEXT: ハコ物
+:END:
+*** Information
+- sK
+** Reading rd-2752200-001
+:PROPERTIES:
+:TEXT: はこもの
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2752200-002
+:PROPERTIES:
+:TEXT: ハコモノ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-2752200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ff583578fe32e99668d99de089a404a69251e0b4e28f9f4f6465584a0b33d4cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+*** Sense information
+- oft. written as ハコモノ
+** English glosses
+- public building
+- community building
+** Ukrainian glosses
+*** uk-s-2752200-001-001
+:PROPERTIES:
+:END:
+- text :: громадська будівля
+** Learner notes
+*** note-s-2752200-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, часто з відтінком марнотратства.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2752200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 町に新しい箱物が次々と建った。
+- READING :: まちにあたらしいはこものがつぎつぎとたった。
+- UK :: У місті одна за одною виросли нові громадські будівлі.
+- FOCUS :: 箱物
+
+* Sense s-2752200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 888fa1f31f6b2dde4618ffa204fc990589a33a02e44412935c91db7d36877219
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 脚物
+** English glosses
+- box-shaped item of furniture (e.g. chest of drawers, bookcase)
+** Ukrainian glosses
+*** uk-s-2752200-002-001
+:PROPERTIES:
+:END:
+- text :: корпусні меблі
+** Learner notes
+*** note-s-2752200-002-001
+:PROPERTIES:
+:END:
+- UK :: Комод, книжкова шафа.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2752200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6e3278d5a86883e8796d3504d9f2def74a25cb07dfa8757c0d0c8b127b82d246
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- boxed gift
+** Ukrainian glosses
+*** uk-s-2752200-003-001
+:PROPERTIES:
+:END:
+- text :: подарунок у коробці
+** Learner notes
+*** note-s-2752200-003-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2752200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2752200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: はこもの
+** Accent accent-rd-2752200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2752200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ハコモノ

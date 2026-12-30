@@ -1,0 +1,178 @@
+#+TITLE: がしゃがしゃ
+#+JMDICT_ID: 2754620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がしゃがしゃ
+#+ROMAJI: gashagasha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2754620-001
+:PROPERTIES:
+:TEXT: がしゃがしゃ
+:NO_KANJI: false
+:END:
+** Reading rd-2754620-002
+:PROPERTIES:
+:TEXT: ガシャガシャ
+:NO_KANJI: false
+:END:
+
+* Sense s-2754620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ccc043748562ed0805cd2782b7dd8024d6a8b62801066f6b07e20b822814ff21
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+- adv-to
+- vs
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- (pieces of metal, etc. hitting each other) noisily
+** Ukrainian glosses
+*** uk-s-2754620-001-001
+:PROPERTIES:
+:END:
+- text :: брязкіт; брязкати
+** Learner notes
+*** note-s-2754620-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2754620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: かばんの中で鍵ががしゃがしゃ鳴った。
+- READING :: かばんのなかでかぎががしゃがしゃなった。
+- UK :: У сумці брязкали ключі.
+- FOCUS :: がしゃがしゃ
+
+* Sense s-2754620-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dc2a0ad494a88e5d5251b1193c958de4c38aee07c5849110ea8063235e591b35
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-na
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- cluttered
+- disordered
+- messy
+** Ukrainian glosses
+*** uk-s-2754620-002-001
+:PROPERTIES:
+:END:
+- text :: безладний
+** Learner notes
+*** note-s-2754620-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2754620-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6181c28260f2b7439bda7cc32887c79460d6554612ac80cba80448817f6f490d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2754620-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gasha-gasha (Verkaufsautomat für Spielzeug in Plastikkapseln)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2754620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2754620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: がしゃがしゃ
+** Accent accent-rd-2754620-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2754620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: がしゃがしゃ
+** Accent accent-rd-2754620-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2754620-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ガシャガシャ
+** Accent accent-rd-2754620-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2754620-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ガシャガシャ
