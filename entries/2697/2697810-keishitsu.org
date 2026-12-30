@@ -1,0 +1,116 @@
+#+TITLE: 珪質
+#+JMDICT_ID: 2697810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けいしつ
+#+ROMAJI: keishitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2697810-001
+:PROPERTIES:
+:TEXT: 珪質
+:END:
+** Reading rd-2697810-001
+:PROPERTIES:
+:TEXT: けいしつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2697810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b49f4592d1ca3c94dc5f19e5b134dc2554fa4fffa8983260844e348461da4edd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+** English glosses
+- silicic
+- siliceous
+** Ukrainian glosses
+*** uk-s-2697810-001-001
+:PROPERTIES:
+:END:
+- text :: кременистий; кремнистий; багатий на кремнезем
+** Learner notes
+*** note-s-2697810-001-001
+:PROPERTIES:
+:END:
+- UK :: Про породи й мінерали з високим вмістом SiO2, як-от кремінь чи яшма; уживається перед の.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2697810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この岩石は珪質で非常に硬い。
+- READING :: このがんせきはけいしつでひじょうにかたい。
+- UK :: Ця порода кремениста й дуже тверда.
+- FOCUS :: 珪質
+
+* Sense s-2697810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d60a2313b261364ee28fa4ee9686037f9e1d40f840b60a15355253e57ced7732
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2697810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: silikatische Substanz
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2697810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2697810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: けいしつ
+** Accent accent-rd-2697810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2697810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: けいしつ

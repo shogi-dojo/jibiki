@@ -1,0 +1,110 @@
+#+TITLE: ひとり親
+#+JMDICT_ID: 2694500
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひとりおや
+#+ROMAJI: hitorioya
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2694500-001
+:PROPERTIES:
+:TEXT: ひとり親
+:END:
+** Written form wf-2694500-002
+:PROPERTIES:
+:TEXT: 一人親
+:END:
+** Reading rd-2694500-001
+:PROPERTIES:
+:TEXT: ひとりおや
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2694500-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5844523f8088a0a65a25b67fce49f9279f9a060b9d4b58622a06b515cbda0e2b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- single parent
+- one parent
+** Ukrainian glosses
+*** uk-s-2694500-001-001
+:PROPERTIES:
+:END:
+- text :: один із батьків, що сам виховує дитину; батько-одинак чи мати-одиначка
+** Learner notes
+*** note-s-2694500-001-001
+:PROPERTIES:
+:END:
+- UK :: Нейтральне слово без указівки на стать; пишуть також 一人親 і 独り親.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2694500-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ひとり親として子どもを育てるのは大変だ。
+- READING :: ひとりおやとしてこどもをそだてるのはたいへんだ。
+- UK :: Самотужки виховувати дитину одному з батьків дуже важко.
+- FOCUS :: ひとり親
+
+* Sense s-2694500-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3769dc72ee3d7d7806559806604fc0d1f056b5f48f0e23cdf8e3982685f3d38d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2694500-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Alleinerziehender
+*** en-s-2694500-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: alleinerziehende Eltern
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2694500-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2694500-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ひとりおや

@@ -1,0 +1,105 @@
+#+TITLE: 袋狐
+#+JMDICT_ID: 2696320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくろぎつね
+#+ROMAJI: fukurogitsune
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2696320-001
+:PROPERTIES:
+:TEXT: 袋狐
+:END:
+** Reading rd-2696320-001
+:PROPERTIES:
+:TEXT: ふくろぎつね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2696320-002
+:PROPERTIES:
+:TEXT: フクロギツネ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2696320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 943d27a4b28a61c2897ba2fb8071170f6ed8b49967a9959153e082c56e829270
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- common brushtail possum (Trichosurus vulpecula)
+** Ukrainian glosses
+*** uk-s-2696320-001-001
+:PROPERTIES:
+:END:
+- text :: лисячий кускус; щіткохвостий посум
+** Learner notes
+*** note-s-2696320-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться катаканою フクロギツネ; найпоширеніший посум Австралії, звично живе й у містах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2696320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: フクロギツネはオーストラリアの町でもよく見かける。
+- READING :: ふくろぎつねはおーすとらりあのまちでもよくみかける。
+- UK :: Лисячого кускуса часто можна побачити навіть в австралійських містах.
+- FOCUS :: フクロギツネ
+
+* Pronunciation
+** Accent accent-rd-2696320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2696320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ふくろぎつね
+** Accent accent-rd-2696320-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2696320-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: フクロギツネ

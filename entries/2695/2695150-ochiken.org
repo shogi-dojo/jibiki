@@ -1,0 +1,114 @@
+#+TITLE: 落研
+#+JMDICT_ID: 2695150
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おちけん
+#+ROMAJI: ochiken
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2695150-001
+:PROPERTIES:
+:TEXT: 落研
+:END:
+** Written form wf-2695150-002
+:PROPERTIES:
+:TEXT: 落ち研
+:END:
+** Reading rd-2695150-001
+:PROPERTIES:
+:TEXT: おちけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2695150-002
+:PROPERTIES:
+:TEXT: らっけん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 落研
+
+* Sense s-2695150-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dc054e0c364387495584feaaeb42f0817cd2dbc140b989a3d16990c56a17162c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 落語・らくご
+- 落語研究会・らくごけんきゅうかい
+** English glosses
+- rakugo research society
+- rakugo research club
+** Ukrainian glosses
+*** uk-s-2695150-001-001
+:PROPERTIES:
+:END:
+- text :: клуб ракуґо (гурток любителів ракуґо)
+** Learner notes
+*** note-s-2695150-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне скорочення від 落語研究会; так зазвичай називають студентські гуртки, що виховали багатьох відомих коміків.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2695150-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 落研の学生が文化祭で落語を披露した。
+- READING :: おちけんのがくせいがぶんかさいでらくごをひろうした。
+- UK :: Члени клубу ракуґо показали свої оповіді на студентському фестивалі.
+- FOCUS :: 落研
+
+* Sense s-2695150-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a6cb3e143d0c294f01c255fffc5329114f56a24abe2c03c9bfd45a22e8afdf4d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2695150-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rakugo-Zirkel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2695150-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2695150-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おちけん

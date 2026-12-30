@@ -1,0 +1,113 @@
+#+TITLE: 仙台萩
+#+JMDICT_ID: 2694030
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せんだいはぎ
+#+ROMAJI: sendaihagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2694030-001
+:PROPERTIES:
+:TEXT: 仙台萩
+:END:
+** Written form wf-2694030-002
+:PROPERTIES:
+:TEXT: 千代萩
+:END:
+** Written form wf-2694030-003
+:PROPERTIES:
+:TEXT: 先代萩
+:END:
+** Reading rd-2694030-001
+:PROPERTIES:
+:TEXT: せんだいはぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2694030-002
+:PROPERTIES:
+:TEXT: センダイハギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2694030-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ba25babfa26433af3690abf1ca2e6b3e70939d96a5aae72c71670c2c2f561e10
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Russian false yellow lupine (Thermopsis lupinoides)
+** Ukrainian glosses
+*** uk-s-2694030-001-001
+:PROPERTIES:
+:END:
+- text :: термопсис люпиноподібний (Thermopsis lupinoides)
+** Learner notes
+*** note-s-2694030-001-001
+:PROPERTIES:
+:END:
+- UK :: Багаторічна рослина родини бобових із жовтими китицями квітів, схожими на люпин; росте на піщаних морських узбережжях.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2694030-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 海岸の砂地にセンダイハギの黄色い花が咲いている。
+- READING :: かいがんのすなちにせんだいはぎのきいろいはながさいている。
+- UK :: На піщаному узбережжі цвітуть жовті квіти термопсису.
+- FOCUS :: センダイハギ
+
+* Pronunciation
+** Accent accent-rd-2694030-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2694030-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せんだいはぎ
+** Accent accent-rd-2694030-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2694030-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: センダイハギ

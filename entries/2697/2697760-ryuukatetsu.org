@@ -1,0 +1,98 @@
+#+TITLE: 硫化鉄
+#+JMDICT_ID: 2697760
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: りゅうかてつ
+#+ROMAJI: ryuukatetsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2697760-001
+:PROPERTIES:
+:TEXT: 硫化鉄
+:END:
+** Reading rd-2697760-001
+:PROPERTIES:
+:TEXT: りゅうかてつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2697760-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 260f359b40f45032116d74ea7884b72eb01aea1132dfdf826ca2ed38e5c7a9c0
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- iron sulfide
+- iron sulphide
+** Ukrainian glosses
+*** uk-s-2697760-001-001
+:PROPERTIES:
+:END:
+- text :: сульфід заліза
+** Learner notes
+*** note-s-2697760-001-001
+:PROPERTIES:
+:END:
+- UK :: Загальна назва сполук заліза із сіркою; у природі — піротин і пірит; відомий зі шкільного досліду з нагріванням.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2697760-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鉄と硫黄を加熱すると硫化鉄ができる。
+- READING :: てつといおうをかねつするとりゅうかてつができる。
+- UK :: Якщо нагріти залізо із сіркою, утвориться сульфід заліза.
+- FOCUS :: 硫化鉄
+
+* Sense s-2697760-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5524f3afde9e3e0a0caca246a1b21e6180263566822b431ed6173ae3cab0cbd7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2697760-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {chem.} ijzersulfide
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2697760-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2697760-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: りゅうかてつ
