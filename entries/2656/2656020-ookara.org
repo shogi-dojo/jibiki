@@ -1,0 +1,105 @@
+#+TITLE: 大辛
+#+JMDICT_ID: 2656020
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おおから
+#+ROMAJI: ookara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2656020-001
+:PROPERTIES:
+:TEXT: 大辛
+:END:
+** Reading rd-2656020-001
+:PROPERTIES:
+:TEXT: おおから
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2656020-002
+:PROPERTIES:
+:TEXT: おおがら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2656020-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dffaab9904051f1aa6667d1d4db6948ad4ef9de202e153cc69aeeac7faea5d6a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+- n
+** English glosses
+- very spicy
+** Ukrainian glosses
+*** uk-s-2656020-001-001
+:PROPERTIES:
+:END:
+- text :: дуже гострий; пекучий
+** Learner notes
+*** note-s-2656020-001-001
+:PROPERTIES:
+:END:
+- UK :: Позначка в меню й на упаковках карі для найвищих рівнів гостроти; сильніше за 辛口 і 中辛.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2656020-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大辛のカレーを頼んだら、汗が止まらなかった。
+- READING :: おおからのかれーをたのんだら、あせがとまらなかった。
+- UK :: Після дуже гострого карі піт лив градом.
+- FOCUS :: 大辛
+
+* Sense s-2656020-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9a8356489d991143792f10b441152d34ea5d70faf84d4ffea98a6a0d2a73ebd7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2656020-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: große Schärfe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2656020-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2656020-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おおがら

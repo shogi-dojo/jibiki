@@ -1,0 +1,120 @@
+#+TITLE: 電源車
+#+JMDICT_ID: 2654900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: でんげんしゃ
+#+ROMAJI: dengensha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2654900-001
+:PROPERTIES:
+:TEXT: 電源車
+:END:
+** Reading rd-2654900-001
+:PROPERTIES:
+:TEXT: でんげんしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2654900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 36d10890ed726709dd9704456f8778dce3371a7f41958c163b6d4f6196f3b5ee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vehicle-mounted electricity generator (e.g. for filming, emergencies, etc.)
+** Ukrainian glosses
+*** uk-s-2654900-001-001
+:PROPERTIES:
+:END:
+- text :: пересувна електростанція; автомобіль-генератор
+** Learner notes
+*** note-s-2654900-001-001
+:PROPERTIES:
+:END:
+- UK :: Вантажівка з генератором для зйомок, концертів, а також для лікарень і АЕС під час знеструмлення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2654900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 停電した病院に電源車が派遣された。
+- READING :: ていでんしたびょういんにでんげんしゃがはけんされた。
+- UK :: До знеструмленої лікарні направили пересувну електростанцію.
+- FOCUS :: 電源車
+
+* Sense s-2654900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c2a11f16ce9a23b0ddbe0ae6281abb51fc63793595f0ec02ec4338edfdeb23b0
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- power-generating railway car (e.g. for air-conditioning on a non-electric train)
+** Ukrainian glosses
+*** uk-s-2654900-002-001
+:PROPERTIES:
+:END:
+- text :: вагон-електростанція
+** Learner notes
+*** note-s-2654900-002-001
+:PROPERTIES:
+:END:
+- UK :: Залізничний вагон із генератором для живлення кондиціонерів і освітлення в потягах на тепловозній тязі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2654900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 6ca6614a5307775cc5f566f78a7ed820e00c76b1f79b0de0eef9f476420062b5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2654900-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Energieversorgungswagen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2654900-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2654900-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: でんげんしゃ

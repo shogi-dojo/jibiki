@@ -1,0 +1,129 @@
+#+TITLE: 捜査線
+#+JMDICT_ID: 2656390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そうさせん
+#+ROMAJI: sousasen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2656390-001
+:PROPERTIES:
+:TEXT: 捜査線
+:END:
+** Reading rd-2656390-001
+:PROPERTIES:
+:TEXT: そうさせん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2656390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 30ca832d02b87faa73c3be57e30dd9ca7287af195bcb81a116c9bc45e633ad0c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- criminal investigation
+** Ukrainian glosses
+*** uk-s-2656390-001-001
+:PROPERTIES:
+:END:
+- text :: коло розслідування; лінія слідства
+** Learner notes
+*** note-s-2656390-001-001
+:PROPERTIES:
+:END:
+- UK :: Переважно у виразі 捜査線上に浮かぶ «потрапити в поле зору слідства» про підозрюваного.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2656390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 事件の三日後、一人の男が捜査線上に浮かんだ。
+- READING :: じけんのみっかご、ひとりのおとこがそうさせんじょうにうかんだ。
+- UK :: Через три дні після злочину в поле зору слідства потрапив один чоловік.
+- FOCUS :: 捜査線
+
+* Sense s-2656390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e981da3cac5d76269fbf689b8c750a00a0e33aab993416aa5010061357d7e9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2656390-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ermittlungsstrang
+*** en-s-2656390-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ermittlungsrichtung
+*** en-s-2656390-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ermittlung
+*** en-s-2656390-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untersuchung
+*** en-s-2656390-002-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nachforschung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2656390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2656390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: そうさせん

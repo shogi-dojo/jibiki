@@ -1,0 +1,106 @@
+#+TITLE: 跳兎
+#+JMDICT_ID: 2655540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とびうさぎ
+#+ROMAJI: tobiusagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2655540-001
+:PROPERTIES:
+:TEXT: 跳兎
+:END:
+** Reading rd-2655540-001
+:PROPERTIES:
+:TEXT: とびうさぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2655540-002
+:PROPERTIES:
+:TEXT: トビウサギ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2655540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5f109c023ecc19097e6783e03dd71c4dba4a755268494bc819d512ebe0b1b54d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- springhare (Pedetes capensis)
+- springhaas
+** Ukrainian glosses
+*** uk-s-2655540-001-001
+:PROPERTIES:
+:END:
+- text :: довгоніг капський; південноафриканський довгоніг
+** Learner notes
+*** note-s-2655540-001-001
+:PROPERTIES:
+:END:
+- UK :: Нічний гризун посушливих районів Африки, живе в норах; попри японську назву, до зайців не належить.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2655540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: トビウサギはカンガルーのように後ろ足で跳ねて移動する。
+- READING :: とびうさぎはかんがるーのようにうしろあしではねていどうする。
+- UK :: Капський довгоніг пересувається стрибками на задніх лапах, як кенгуру.
+- FOCUS :: トビウサギ
+
+* Pronunciation
+** Accent accent-rd-2655540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2655540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とびうさぎ
+** Accent accent-rd-2655540-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2655540-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: トビウサギ

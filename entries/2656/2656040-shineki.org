@@ -1,0 +1,165 @@
+#+TITLE: 津液
+#+JMDICT_ID: 2656040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんえき
+#+ROMAJI: shineki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2656040-001
+:PROPERTIES:
+:TEXT: 津液
+:END:
+** Reading rd-2656040-001
+:PROPERTIES:
+:TEXT: しんえき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2656040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3ff4c73fbcc9bf96600688fa5434c71d693a3a4c17ea64b612378013cffd7b53
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- saliva
+- spit
+- spittle
+** Ukrainian glosses
+*** uk-s-2656040-001-001
+:PROPERTIES:
+:END:
+- text :: слина
+** Learner notes
+*** note-s-2656040-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле книжне значення; у сучасній мові кажуть 唾液 або つば.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2656040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 56adda480c0c5ba6ca73ef28ecb4d9a93692d8fafac6d7a4461edb3715a55151
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- fluid (in Chinese medicine, esp. a colourless bodily fluid, e.g. tears)
+** Ukrainian glosses
+*** uk-s-2656040-002-001
+:PROPERTIES:
+:END:
+- text :: рідини тіла (у китайській медицині)
+** Learner notes
+*** note-s-2656040-002-001
+:PROPERTIES:
+:END:
+- UK :: Одна з базових субстанцій поряд із кі та кров'ю: безбарвні рідини — слина, сльози, піт тощо; див. 気血水.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2656040-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漢方では、津液が不足すると肌や喉が乾きやすいとされる。
+- READING :: かんぽうでは、しんえきがふそくするとはだやのどがかわきやすいとされる。
+- UK :: У кампо вважають, що за нестачі рідин тіла шкіра й горло легко пересихають.
+- FOCUS :: 津液
+
+* Sense s-2656040-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 07cd02ee3b6fb22e65be7a371f6ce749dbe734a8d859127b43288ed9aa48235b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2656040-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sekret
+*** en-s-2656040-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flüssigkeit
+** Ukrainian glosses
+
+* Sense s-2656040-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 4a2ebcdb4a26189d45e448a2c935dc575431420fcd727762f75315f0793d0fa2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2656040-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Körpersaft (wie Blut, Speichel, Samenflüssigkeit oder Tränen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2656040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2656040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しんえき
+** Accent accent-rd-2656040-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2656040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しんえき

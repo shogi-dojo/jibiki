@@ -1,0 +1,102 @@
+#+TITLE: 短観
+#+JMDICT_ID: 2653710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たんかん
+#+ROMAJI: tankan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2653710-001
+:PROPERTIES:
+:TEXT: 短観
+:END:
+** Reading rd-2653710-001
+:PROPERTIES:
+:TEXT: たんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2653710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 58fab29473f7b823cf23b27f3eb4011a3e88cdc4a3f6f4fd021b644e540792d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 日銀短観
+** English glosses
+- Short-Term Economic Survey of Enterprises in Japan (Bank of Japan's quarterly economic survey)
+- Tankan survey
+** Ukrainian glosses
+*** uk-s-2653710-001-001
+:PROPERTIES:
+:END:
+- text :: танкан (опитування підприємств Банку Японії)
+** Learner notes
+*** note-s-2653710-001-001
+:PROPERTIES:
+:END:
+- UK :: Коротка форма від 日銀短観; у новинах зазвичай із місяцем: 3月短観, 12月短観.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2653710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 三月の短観では景況感が改善した。
+- READING :: さんがつのたんかんではけいきょうかんがかいぜんした。
+- UK :: За березневим танканом ділові настрої покращилися.
+- FOCUS :: 短観
+
+* Sense s-2653710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b42894368b5f5ed0e3e803ea31d2c9d386663de64af8808dbcff2c36f18acb13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2653710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tankan-Bericht (kurzfristige ökonomische Umfrage bei den wichtigsten Unternehmen in Japan durch die Bank von Japan)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2653710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2653710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たんかん

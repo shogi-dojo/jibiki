@@ -1,0 +1,115 @@
+#+TITLE: 診査
+#+JMDICT_ID: 2652430
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しんさ
+#+ROMAJI: shinsa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2652430-001
+:PROPERTIES:
+:TEXT: 診査
+:END:
+** Reading rd-2652430-001
+:PROPERTIES:
+:TEXT: しんさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2652430-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 34e6e6b440f2a439ebda60dee223c051a68c1e7e680e4b06d22d81226ec18c5b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- diagnostic examination
+- exploration
+** Ukrainian glosses
+*** uk-s-2652430-001-001
+:PROPERTIES:
+:END:
+- text :: медичний огляд; обстеження; діагностика
+** Learner notes
+*** note-s-2652430-001-001
+:PROPERTIES:
+:END:
+- UK :: Офіційне слово для профілактичних оглядів (歯科診査, 乳幼児診査); не плутати з омонімом 審査 — перевірка, експертиза.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2652430-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 学校で歯科診査があった。
+- READING :: がっこうでしかしんさがあった。
+- UK :: У школі був стоматологічний огляд.
+- FOCUS :: 診査
+
+* Sense s-2652430-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0432564474315785aee775eb9fb49e4b8b3a8ed7bbefe548ee0bcf0ddb0a3bab
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2652430-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Untersuchung
+*** en-s-2652430-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: medizinische Untersuchung
+*** en-s-2652430-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Exploration
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2652430-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2652430-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しんさ

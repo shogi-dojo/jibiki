@@ -1,0 +1,138 @@
+#+TITLE: もく
+#+JMDICT_ID: 2657220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もく
+#+ROMAJI: moku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2657220-001
+:PROPERTIES:
+:TEXT: もく
+:NO_KANJI: false
+:END:
+** Reading rd-2657220-002
+:PROPERTIES:
+:TEXT: モク
+:NO_KANJI: false
+:END:
+
+* Sense s-2657220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f0715a89a3e8e25bebc535a224c96b8857c1e322c43d34c125e75c75fa0361bb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+*** Sense information
+- from a reversal of くも
+*** Cross-references
+- 雲・くも
+** English glosses
+- cigarette
+- cig
+- smoke
+- fag
+** Ukrainian glosses
+*** uk-s-2657220-001-001
+:PROPERTIES:
+:END:
+- text :: цигарка; курево
+** Learner notes
+*** note-s-2657220-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне, застаріле; зазвичай пишуть катаканою モク. Походить, імовірно, від 煙 (дим).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2657220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ちょっとモクを一本くれないか。
+- READING :: ちょっともくをいっぽんくれないか。
+- UK :: Дай-но одну цигарку, га?
+- FOCUS :: モク
+
+* Sense s-2657220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 068b3e23b3a4ee9e62c8ddb33e7002fb43e8be354c245c5aac25b56e642524e9
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2657220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kippe
+*** en-s-2657220-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zigarettenstummel
+*** en-s-2657220-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fluppe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2657220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2657220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: もく
+** Accent accent-rd-2657220-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2657220-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: モク
