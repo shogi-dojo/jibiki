@@ -1,0 +1,109 @@
+#+TITLE: 豚鼻蝙蝠
+#+JMDICT_ID: 2767520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶたばなこうもり
+#+ROMAJI: butabanakoumori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2767520-001
+:PROPERTIES:
+:TEXT: 豚鼻蝙蝠
+:END:
+** Reading rd-2767520-001
+:PROPERTIES:
+:TEXT: ぶたばなこうもり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2767520-002
+:PROPERTIES:
+:TEXT: ブタバナコウモリ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2767520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 13ab2ee5c6f7f99dbdfbcb4dc676c1789ac27af292184e8a6804324081ef576a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- キティ豚鼻蝙蝠
+** English glosses
+- Kitti's hog-nosed bat (Craseonycteris thonglongyai)
+- bumblebee bat
+- Old World hog-nosed bat
+** Ukrainian glosses
+*** uk-s-2767520-001-001
+:PROPERTIES:
+:END:
+- text :: свинорилий кажан
+** Learner notes
+*** note-s-2767520-001-001
+:PROPERTIES:
+:END:
+- UK :: Craseonycteris thonglongyai.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2767520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ブタバナコウモリはタイの洞窟にすむ。
+- READING :: ぶたばなこうもりはたいのどうくつにすむ。
+- UK :: Свинорилий кажан живе в печерах Таїланду.
+- FOCUS :: ブタバナコウモリ
+
+* Pronunciation
+** Accent accent-rd-2767520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2767520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぶたばなこうもり
+** Accent accent-rd-2767520-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2767520-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ブタバナコウモリ

@@ -1,0 +1,159 @@
+#+TITLE: 切り金
+#+JMDICT_ID: 2769780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: きりかね
+#+ROMAJI: kirikane
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2769780-001
+:PROPERTIES:
+:TEXT: 切り金
+:END:
+** Written form wf-2769780-002
+:PROPERTIES:
+:TEXT: 截り金
+:END:
+** Written form wf-2769780-003
+:PROPERTIES:
+:TEXT: 切金
+:END:
+** Written form wf-2769780-004
+:PROPERTIES:
+:TEXT: 截金
+:END:
+*** Information
+- io
+** Reading rd-2769780-001
+:PROPERTIES:
+:TEXT: きりかね
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2769780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 794446986d71a4a0fbf06d9ba3625bb4a2a41c40d7c24c1ad3f9c7dc31baac3a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- metallic foil cut into strips or other shapes to form decorative motifs
+** Ukrainian glosses
+*** uk-s-2769780-001-001
+:PROPERTIES:
+:END:
+- text :: кіріканє
+** Learner notes
+*** note-s-2769780-001-001
+:PROPERTIES:
+:END:
+- UK :: Візерунок із нарізаної металевої фольги.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2769780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 仏像の衣に切り金の模様がある。
+- READING :: ぶつぞうのころもにきりかねのもようがある。
+- UK :: На вбранні статуї Будди візерунок із нарізаної золотої фольги.
+- FOCUS :: 切り金
+
+* Sense s-2769780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0fc86b514df610802b7b82a089ffbc19c09b99bb4d624e4d50acc5c171c67556
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cutting a thin sheet of metal into shapes and affixing it with lacquer forming natural features (e.g. clouds)
+** Ukrainian glosses
+*** uk-s-2769780-002-001
+:PROPERTIES:
+:END:
+- text :: аплікація з металевих пластинок
+** Learner notes
+*** note-s-2769780-002-001
+:PROPERTIES:
+:END:
+- UK :: На лаку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2769780-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 366d1fb7a46a50423d40576b0b2b03d17d565d994f478f1de8a2bfde989e549d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2769780-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Goldspan
+*** en-s-2769780-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Goldkorn
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2769780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2769780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: きりかね
+** Accent accent-rd-2769780-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2769780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: きりかね

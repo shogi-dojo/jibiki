@@ -1,0 +1,112 @@
+#+TITLE: 風戸
+#+JMDICT_ID: 2768540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かざと
+#+ROMAJI: kazato
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2768540-001
+:PROPERTIES:
+:TEXT: 風戸
+:END:
+** Reading rd-2768540-001
+:PROPERTIES:
+:TEXT: かざと
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2768540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 86777c6dd95e096e3c25885b5575524b8562a0730bd3aac7609a837a2cb61b00
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- air-damper (e.g. in chimney)
+** Ukrainian glosses
+*** uk-s-2768540-001-001
+:PROPERTIES:
+:END:
+- text :: засувка димоходу
+** Learner notes
+*** note-s-2768540-001-001
+:PROPERTIES:
+:END:
+- UK :: Піч, камін.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2768540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ストーブの風戸を開けて空気を入れた。
+- READING :: すとーぶのかざとをあけてくうきをいれた。
+- UK :: Я відкрив засувку печі, щоб пустити повітря.
+- FOCUS :: 風戸
+
+* Sense s-2768540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47dfef6b05411316653c54de9fe4dbab07a6b72f7548c6f40fc069a8badcd548
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- arch
+** English glosses
+- wind door
+*** en-s-2768540-002-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: door through which wind blows, e.g. to cool a room
+** Ukrainian glosses
+*** uk-s-2768540-002-001
+:PROPERTIES:
+:END:
+- text :: отвір для провітрювання
+** Learner notes
+*** note-s-2768540-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2768540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2768540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かざと

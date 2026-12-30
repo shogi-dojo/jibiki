@@ -1,0 +1,122 @@
+#+TITLE: 竹箸
+#+JMDICT_ID: 2770580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たけばし
+#+ROMAJI: takebashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2770580-001
+:PROPERTIES:
+:TEXT: 竹箸
+:END:
+** Reading rd-2770580-001
+:PROPERTIES:
+:TEXT: たけばし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2770580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 311b4e96819699632c31ce7f56ba8739ee4ba50eb6ee45d911632c757bcce412
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bamboo chopsticks
+** Ukrainian glosses
+*** uk-s-2770580-001-001
+:PROPERTIES:
+:END:
+- text :: бамбукові палички
+** Learner notes
+*** note-s-2770580-001-001
+:PROPERTIES:
+:END:
+- UK :: Посуд.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2770580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 竹箸は軽くて使いやすい。
+- READING :: たけばしはかるくてつかいやすい。
+- UK :: Бамбукові палички легкі й зручні.
+- FOCUS :: 竹箸
+
+* Sense s-2770580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 05f3d862b1c1387abcf492ddb12cfec2e32a2566d72ceb1230a205517c64a2c5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2770580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Essstäbchen aus Bambus
+*** en-s-2770580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bambusstäbchen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2770580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2770580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: たけばし
+** Accent accent-rd-2770580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2770580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: たけばし

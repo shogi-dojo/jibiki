@@ -1,0 +1,117 @@
+#+TITLE: パシュトー語
+#+JMDICT_ID: 2769550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: パシュトーご
+#+ROMAJI: pashutoogo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2769550-001
+:PROPERTIES:
+:TEXT: パシュトー語
+:END:
+** Written form wf-2769550-002
+:PROPERTIES:
+:TEXT: パシュトゥー語
+:END:
+** Reading rd-2769550-001
+:PROPERTIES:
+:TEXT: パシュトーご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- パシュトー語
+** Reading rd-2769550-002
+:PROPERTIES:
+:TEXT: パシュトゥーご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- パシュトゥー語
+
+* Sense s-2769550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b5e04c37cfb65524f1923a6eadacb838913876be2da30f928c2b2541c1308229
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Pashto (language)
+- Pashtu
+** Ukrainian glosses
+*** uk-s-2769550-001-001
+:PROPERTIES:
+:END:
+- text :: пушту
+** Learner notes
+*** note-s-2769550-001-001
+:PROPERTIES:
+:END:
+- UK :: Мова.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2769550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: パシュトー語はアフガニスタンの公用語の一つだ。
+- READING :: ぱしゅとーごはあふがにすたんのこうようごのひとつだ。
+- UK :: Пушту — одна з офіційних мов Афганістану.
+- FOCUS :: パシュトー語
+
+* Sense s-2769550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7a82b0b4704d85bb3f5619c7d7cd707a41903209a1d43ff4c70e7e69afe4704f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2769550-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Paschtu
+*** en-s-2769550-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Paschto (eine ostiranische Sprache)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2769550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2769550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: パシュトーご

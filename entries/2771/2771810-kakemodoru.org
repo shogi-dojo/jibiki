@@ -1,0 +1,154 @@
+#+TITLE: 駆け戻る
+#+JMDICT_ID: 2771810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かけもどる
+#+ROMAJI: kakemodoru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2771810-001
+:PROPERTIES:
+:TEXT: 駆け戻る
+:END:
+** Written form wf-2771810-002
+:PROPERTIES:
+:TEXT: 駈け戻る
+:END:
+** Written form wf-2771810-003
+:PROPERTIES:
+:TEXT: かけ戻る
+:END:
+*** Information
+- sK
+** Written form wf-2771810-004
+:PROPERTIES:
+:TEXT: 駆けもどる
+:END:
+*** Information
+- sK
+** Written form wf-2771810-005
+:PROPERTIES:
+:TEXT: 掛け戻る
+:END:
+*** Information
+- sK
+** Reading rd-2771810-001
+:PROPERTIES:
+:TEXT: かけもどる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2771810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9fc8eaa730fb6dcfab7a29698bef8ec62c89b3d4bcd13a800a23e1b046db52d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vi
+** English glosses
+- to rush back
+- to run back
+** Ukrainian glosses
+*** uk-s-2771810-001-001
+:PROPERTIES:
+:END:
+- text :: кинутися назад
+** Learner notes
+*** note-s-2771810-001-001
+:PROPERTIES:
+:END:
+- UK :: Неперехідне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2771810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 忘れ物に気づいて家に駆け戻った。
+- READING :: わすれものにきづいていえにかけもどった。
+- UK :: Згадавши, що забув річ, я кинувся назад додому.
+- FOCUS :: 駆け戻った
+
+* Sense s-2771810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0dd2b0209ac76fd9d0d4d646706ad7201f2eae85084ccd6668ecce81a5278796
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2771810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zurücklaufen
+*** en-s-2771810-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: heimlaufen
+*** en-s-2771810-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zurückeilen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2771810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2771810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かけもどる
+** Accent accent-rd-2771810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2771810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かけもどる

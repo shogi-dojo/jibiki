@@ -1,0 +1,97 @@
+#+TITLE: 編年
+#+JMDICT_ID: 2766630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へんねん
+#+ROMAJI: hennen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2766630-001
+:PROPERTIES:
+:TEXT: 編年
+:END:
+** Reading rd-2766630-001
+:PROPERTIES:
+:TEXT: へんねん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2766630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1a2e6e2f67e552363d2cb24d59e3c8c81dddcfa588d7343a6ec6f339ec32efe7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- chronology
+** Ukrainian glosses
+*** uk-s-2766630-001-001
+:PROPERTIES:
+:END:
+- text :: хронологія
+** Learner notes
+*** note-s-2766630-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2766630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この本は日本の歴史を編年で説明している。
+- READING :: このほんはにほんのれきしをへんねんでせつめいしている。
+- UK :: Ця книжка викладає історію Японії в хронологічному порядку.
+- FOCUS :: 編年
+
+* Sense s-2766630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2f129dfd1a53e109bee984796498f2c0d1040a955e56f24cc90806d41ff58e40
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2766630-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Redaktion in chronologischer Reihenfolge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2766630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2766630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: へんねん

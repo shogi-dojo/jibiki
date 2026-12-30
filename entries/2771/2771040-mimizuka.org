@@ -1,0 +1,114 @@
+#+TITLE: 耳塚
+#+JMDICT_ID: 2771040
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: みみづか
+#+ROMAJI: mimizuka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2771040-001
+:PROPERTIES:
+:TEXT: 耳塚
+:END:
+** Reading rd-2771040-001
+:PROPERTIES:
+:TEXT: みみづか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2771040-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 15991e568f470d413a6e13bbde6202264af63829cdb32a4a0e0a5ccc2e4214da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- burial mound for severed ears
+** Ukrainian glosses
+*** uk-s-2771040-001-001
+:PROPERTIES:
+:END:
+- text :: курган відрубаних вух
+** Learner notes
+*** note-s-2771040-001-001
+:PROPERTIES:
+:END:
+- UK :: Історичне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2771040-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 京都の耳塚は歴史を伝える場所だ。
+- READING :: きょうとのみみづかはれきしをつたえるばしょだ。
+- UK :: Курган вух у Кіото — місце, що зберігає пам'ять про історію.
+- FOCUS :: 耳塚
+
+* Sense s-2771040-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 85f342f144b5c4ab50ed6f2da456a6ad03ed1eb503d461e80fb9f4eda84b938e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2771040-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hügel, in dem die Ohren und Nasen der besiegten Gegner vergraben wurden (insbes. in Kyōto während der Koreafeldzüge von Toyotomi Hideyoshi)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2771040-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2771040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: みみづか
+** Accent accent-rd-2771040-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2771040-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: みみづか
