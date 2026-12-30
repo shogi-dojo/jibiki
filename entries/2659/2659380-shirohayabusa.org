@@ -1,0 +1,105 @@
+#+TITLE: 白隼
+#+JMDICT_ID: 2659380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろはやぶさ
+#+ROMAJI: shirohayabusa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2659380-001
+:PROPERTIES:
+:TEXT: 白隼
+:END:
+** Reading rd-2659380-001
+:PROPERTIES:
+:TEXT: しろはやぶさ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2659380-002
+:PROPERTIES:
+:TEXT: シロハヤブサ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2659380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 08d521f54edd829aa0547563f5dbb6acc05a1c3655ba9de2272fed0ea54a7824
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- gyrfalcon (Falco rusticolus)
+** Ukrainian glosses
+*** uk-s-2659380-001-001
+:PROPERTIES:
+:END:
+- text :: кречет
+** Learner notes
+*** note-s-2659380-001-001
+:PROPERTIES:
+:END:
+- UK :: Найбільший сокіл, мешкає в Арктиці; у минулому високо цінувався в соколиному полюванні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2659380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シロハヤブサは北極圏に住む大型のハヤブサだ。
+- READING :: しろはやぶさはほっきょくけんにすむおおがたのはやぶさだ。
+- UK :: Кречет — великий сокіл, який мешкає за полярним колом.
+- FOCUS :: シロハヤブサ
+
+* Pronunciation
+** Accent accent-rd-2659380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2659380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろはやぶさ
+** Accent accent-rd-2659380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2659380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シロハヤブサ

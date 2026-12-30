@@ -1,0 +1,98 @@
+#+TITLE: 至正
+#+JMDICT_ID: 2662720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しせい
+#+ROMAJI: shisei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2662720-001
+:PROPERTIES:
+:TEXT: 至正
+:END:
+** Reading rd-2662720-001
+:PROPERTIES:
+:TEXT: しせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2662720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 50917432717428102ec1219d795fe823bfcecf5a48c6fa80cb7df87b7a299c2e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-na
+** English glosses
+- perfect correctness
+** Ukrainian glosses
+*** uk-s-2662720-001-001
+:PROPERTIES:
+:END:
+- text :: цілковита правильність; бездоганна справедливість
+** Learner notes
+*** note-s-2662720-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне, рідкісне слово китайського походження; 至 — «найвищий ступінь», тож підкреслює абсолютність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2662720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼の判断は至正であり、誰も異を唱えなかった。
+- READING :: かれのはんだんはしせいであり、だれもいをとなえなかった。
+- UK :: Його рішення було бездоганно правильним, і ніхто не заперечив.
+- FOCUS :: 至正
+
+* Sense s-2662720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7e52e68615dbaf95ad87d252196420d6b39561882e24edd06cefcfd6ab438524
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2662720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: höchste Korrektheit
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2662720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2662720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しせい

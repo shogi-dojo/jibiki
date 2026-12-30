@@ -1,0 +1,127 @@
+#+TITLE: 石経
+#+JMDICT_ID: 2663350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せっけい
+#+ROMAJI: sekkei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2663350-001
+:PROPERTIES:
+:TEXT: 石経
+:END:
+** Reading rd-2663350-001
+:PROPERTIES:
+:TEXT: せっけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2663350-002
+:PROPERTIES:
+:TEXT: せっきょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2663350-003
+:PROPERTIES:
+:TEXT: せきけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2663350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 263875c87e0a9c35aa8031d7d4b6eba2c58ff093cf7fbc55a8be466e241a91a7
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- inscription of scripture on stone
+** Ukrainian glosses
+*** uk-s-2663350-001-001
+:PROPERTIES:
+:END:
+- text :: кам'яні сутри; текст канону, висічений на камені
+** Learner notes
+*** note-s-2663350-001-001
+:PROPERTIES:
+:END:
+- UK :: Сутри чи класичні тексти, викарбувані на каменях для збереження; відомі китайські приклади зберігаються в Сіані.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2663350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この寺には古い石経が数多く残されている。
+- READING :: このてらにはふるいせっけいがかずおおくのこされている。
+- UK :: У цьому храмі збереглося багато давніх кам'яних сутр.
+- FOCUS :: 石経
+
+* Pronunciation
+** Accent accent-rd-2663350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2663350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せっけい
+** Accent accent-rd-2663350-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2663350-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せっきょう
+** Accent accent-rd-2663350-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2663350-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せきけい

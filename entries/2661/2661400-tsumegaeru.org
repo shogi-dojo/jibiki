@@ -1,0 +1,105 @@
+#+TITLE: 爪蛙
+#+JMDICT_ID: 2661400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つめがえる
+#+ROMAJI: tsumegaeru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2661400-001
+:PROPERTIES:
+:TEXT: 爪蛙
+:END:
+** Reading rd-2661400-001
+:PROPERTIES:
+:TEXT: つめがえる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2661400-002
+:PROPERTIES:
+:TEXT: ツメガエル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2661400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 36921c4d815cda64853618b39db1a79570f43ab1ab50ccc5b03800788c4c89f4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- African clawed frog (Xenopus laevis)
+** Ukrainian glosses
+*** uk-s-2661400-001-001
+:PROPERTIES:
+:END:
+- text :: шпорцева жаба (Xenopus laevis)
+** Learner notes
+*** note-s-2661400-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишуть катаканою; так названа через рогові «кігті» на задніх лапах. Повна назва — アフリカツメガエル.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2661400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ツメガエルは実験動物としてよく使われる。
+- READING :: つめがえるはじっけんどうぶつとしてよくつかわれる。
+- UK :: Шпорцеву жабу часто використовують як лабораторну тварину.
+- FOCUS :: ツメガエル
+
+* Pronunciation
+** Accent accent-rd-2661400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2661400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: つめがえる
+** Accent accent-rd-2661400-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2661400-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ツメガエル

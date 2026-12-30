@@ -1,0 +1,207 @@
+#+TITLE: ラーゲリ
+#+JMDICT_ID: 2661370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ラーゲリ
+#+ROMAJI: raageri
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2661370-001
+:PROPERTIES:
+:TEXT: ラーゲリ
+:NO_KANJI: false
+:END:
+** Reading rd-2661370-002
+:PROPERTIES:
+:TEXT: ラーゲル
+:NO_KANJI: false
+:END:
+
+* Sense s-2661370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3a4c7e97b49db95c1f3ad9936b70dd9ec6086a9e3fd78f34e768cce8db9fb7c3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+*** Language sources
+**** Language source ls-s-2661370-001-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: full
+:WASEI: false
+:END:
+- text :: lager'
+** English glosses
+- gulag (Soviet internment camp)
+** Ukrainian glosses
+*** uk-s-2661370-001-001
+:PROPERTIES:
+:END:
+- text :: радянський табір; ГУЛАГ
+** Learner notes
+*** note-s-2661370-001-001
+:PROPERTIES:
+:END:
+- UK :: Від російського слова зі значенням «табір»; у японській найчастіше про сибірські табори для японських військовополонених після 1945 р.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2661370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖父はシベリアのラーゲリで三年を過ごした。
+- READING :: そふはしべりあのらーげりでさんねんをすごした。
+- UK :: Дідусь провів три роки в сибірському таборі.
+- FOCUS :: ラーゲリ
+
+* Sense s-2661370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1382d90866d3f990155ff3b7712329f04d909a758f15bbf24a950938846e9779
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2661370-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: kamp
+*** en-s-2661370-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {i.h.b.} krijgsgevangenkamp
+*** en-s-2661370-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: concentratiekamp
+** Ukrainian glosses
+
+* Sense s-2661370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9ef16a65bd5bf6ba86f825a5ff4ecfd67a0f7942f2f8508a3d5cd92d6530b258
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2661370-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gefangenenlager
+*** en-s-2661370-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kriegsgefangenenlager
+*** en-s-2661370-003-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Internierungslager
+*** en-s-2661370-003-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Konzentrationslager
+*** en-s-2661370-003-005
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: KZ
+** Ukrainian glosses
+
+* Sense s-2661370-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 45dd33ef067848cf48c3fa22f7af6aa675165f0e336531a84719ff95d0ee5128
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2661370-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: ((русск.) лагерь) лагерь для военнопленных
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2661370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2661370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ラーゲリ
+** Accent accent-rd-2661370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2661370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ラーゲル

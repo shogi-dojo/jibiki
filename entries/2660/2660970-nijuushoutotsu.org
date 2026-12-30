@@ -1,0 +1,83 @@
+#+TITLE: 二重衝突
+#+JMDICT_ID: 2660970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にじゅうしょうとつ
+#+ROMAJI: nijuushoutotsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2660970-001
+:PROPERTIES:
+:TEXT: 二重衝突
+:END:
+** Written form wf-2660970-002
+:PROPERTIES:
+:TEXT: ２重衝突
+:END:
+** Reading rd-2660970-001
+:PROPERTIES:
+:TEXT: にじゅうしょうとつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2660970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 924858898329aa0801d3f40dda730445d6a3ca45295a593a3081147af827d937
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- double collision
+** Ukrainian glosses
+*** uk-s-2660970-001-001
+:PROPERTIES:
+:END:
+- text :: подвійне зіткнення
+** Learner notes
+*** note-s-2660970-001-001
+:PROPERTIES:
+:END:
+- UK :: Про аварію, коли транспортний засіб після першого удару зіштовхується ще з одним; багато машин поспіль — 多重衝突.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2660970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 高速道路で二重衝突の事故が起きた。
+- READING :: こうそくどうろでにじゅうしょうとつのじこがおきた。
+- UK :: На автомагістралі сталася аварія з подвійним зіткненням.
+- FOCUS :: 二重衝突
+
+* Pronunciation
+** Accent accent-rd-2660970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2660970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: にじゅうしょうとつ

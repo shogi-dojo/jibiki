@@ -1,0 +1,97 @@
+#+TITLE: 手元流動性
+#+JMDICT_ID: 2660210
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てもとりゅうどうせい
+#+ROMAJI: temotoryuudousei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2660210-001
+:PROPERTIES:
+:TEXT: 手元流動性
+:END:
+** Reading rd-2660210-001
+:PROPERTIES:
+:TEXT: てもとりゅうどうせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2660210-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 122732790e304bc92178f8f3292891d2d0633776ff6e9fda6f1744e82f04cb75
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- liquidity on hand
+- ready liquidity cash plus marketable securities
+** Ukrainian glosses
+*** uk-s-2660210-001-001
+:PROPERTIES:
+:END:
+- text :: наявна ліквідність; ліквідні кошти в розпорядженні
+** Learner notes
+*** note-s-2660210-001-001
+:PROPERTIES:
+:END:
+- UK :: Фінансовий термін: готівка й ліквідні цінні папери компанії; часто як коефіцієнт до місячного обороту (手元流動性比率).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2660210-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: その会社は手元流動性が高い。
+- READING :: そのかいしゃはてもとりゅうどうせいがたかい。
+- UK :: Ця компанія має високу наявну ліквідність.
+- FOCUS :: 手元流動性
+
+* Pronunciation
+** Accent accent-rd-2660210-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2660210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: てもとりゅうどうせい
+** Accent accent-rd-2660210-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2660210-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: てもとりゅうどうせい
