@@ -1,0 +1,116 @@
+#+TITLE: 有力視
+#+JMDICT_ID: 2724230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆうりょくし
+#+ROMAJI: yuuryokushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2724230-001
+:PROPERTIES:
+:TEXT: 有力視
+:END:
+** Reading rd-2724230-001
+:PROPERTIES:
+:TEXT: ゆうりょくし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2724230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 542d34b140376c437bafaa8461c5c98024c0ec7b61ac64e687968e3ff4d1bd69
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+- adj-no
+** English glosses
+- regarding as very likely (to win, succeed, etc.)
+** Ukrainian glosses
+*** uk-s-2724230-001-001
+:PROPERTIES:
+:END:
+- text :: вважатися фаворитом
+** Learner notes
+*** note-s-2724230-001-001
+:PROPERTIES:
+:END:
+- UK :: Мати добрі шанси на перемогу чи успіх.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2724230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この選手は優勝が有力視されている。
+- READING :: このせんしゅはゆうしょうがゆうりょくしされている。
+- UK :: Цього спортсмена вважають фаворитом змагань.
+- FOCUS :: 有力視されて
+
+* Sense s-2724230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a828619321daef928c56f330fbc71bfd6318a317ab0c8edee083e68a1fe09deb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2724230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: wahrscheinlichste Aussicht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2724230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2724230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ゆうりょくし
+** Accent accent-rd-2724230-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2724230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ゆうりょくし

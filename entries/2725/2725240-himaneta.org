@@ -1,0 +1,110 @@
+#+TITLE: 暇ネタ
+#+JMDICT_ID: 2725240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひまねた
+#+ROMAJI: himaneta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2725240-001
+:PROPERTIES:
+:TEXT: 暇ネタ
+:END:
+** Written form wf-2725240-002
+:PROPERTIES:
+:TEXT: 暇ねた
+:END:
+** Reading rd-2725240-001
+:PROPERTIES:
+:TEXT: ひまねた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2725240-002
+:PROPERTIES:
+:TEXT: ヒマネタ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2725240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8a2e0f41b4f05f21d0faba36ea9a39ad3125017e0d3632af7b74d4614bd6c7b1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+** English glosses
+- unimportant piece of news
+- filler
+** Ukrainian glosses
+*** uk-s-2725240-001-001
+:PROPERTIES:
+:END:
+- text :: новина-заповнювач
+** Learner notes
+*** note-s-2725240-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне; дрібна новина, коли немає важливих.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2725240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今日のニュースは暇ネタばかりだ。
+- READING :: きょうのにゅーすはひまねたばかりだ。
+- UK :: Сьогодні в новинах самі дрібниці.
+- FOCUS :: 暇ネタ
+
+* Pronunciation
+** Accent accent-rd-2725240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2725240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ひまねた
+** Accent accent-rd-2725240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2725240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ヒマネタ

@@ -1,0 +1,105 @@
+#+TITLE: 路線価
+#+JMDICT_ID: 2728380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろせんか
+#+ROMAJI: rosenka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2728380-001
+:PROPERTIES:
+:TEXT: 路線価
+:END:
+** Reading rd-2728380-001
+:PROPERTIES:
+:TEXT: ろせんか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2728380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ae8fc92c61eae6f082f57294a630117c2c4565ca431a90b6c2fefac80f14a945
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- roadside land prices
+*** en-s-2728380-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: price of land adjoining a major road, used to calculate inheritance and gift taxes
+** Ukrainian glosses
+*** uk-s-2728380-001-001
+:PROPERTIES:
+:END:
+- text :: кадастрова ціна вздовж доріг
+** Learner notes
+*** note-s-2728380-001-001
+:PROPERTIES:
+:END:
+- UK :: Для розрахунку податку на спадщину й дарування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2728380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 今年の路線価が発表された。
+- READING :: ことしのろせんかがはっぴょうされた。
+- UK :: Оприлюднили цьогорічні кадастрові ціни землі вздовж доріг.
+- FOCUS :: 路線価
+
+* Sense s-2728380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 72126070d1c2331781b5d55ed0ee634d25479ca1c6c7366e3e4a87d38b203c5d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2728380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Landpreis entlang einer größeren Straße
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2728380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2728380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ろせんか

@@ -1,0 +1,213 @@
+#+TITLE: 立端
+#+JMDICT_ID: 2724170
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たっぱ
+#+ROMAJI: tappa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2724170-001
+:PROPERTIES:
+:TEXT: 立端
+:END:
+** Written form wf-2724170-002
+:PROPERTIES:
+:TEXT: 建端
+:END:
+** Written form wf-2724170-003
+:PROPERTIES:
+:TEXT: 立っ端
+:END:
+** Written form wf-2724170-004
+:PROPERTIES:
+:TEXT: 建っ端
+:END:
+** Reading rd-2724170-001
+:PROPERTIES:
+:TEXT: たっぱ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2724170-002
+:PROPERTIES:
+:TEXT: タッパ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2724170-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 946648c4ae5bbf93f9e776b05abcecc33ffd6e3583b7aed2f3a1959c1177e216
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- archit
+** English glosses
+- height (of a building, etc.)
+** Ukrainian glosses
+*** uk-s-2724170-001-001
+:PROPERTIES:
+:END:
+- text :: висота (будівлі)
+** Learner notes
+*** note-s-2724170-001-001
+:PROPERTIES:
+:END:
+- UK :: Будівництво.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2724170-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4ac719173aa52ccbd7ad6dadf6aed1c72c4c02ad09f458545f6cdaa0b255e5d8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+- col
+** English glosses
+- height (of a person or thing)
+** Ukrainian glosses
+*** uk-s-2724170-002-001
+:PROPERTIES:
+:END:
+- text :: зріст; висота
+** Learner notes
+*** note-s-2724170-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2724170-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 彼はタッパがあるからバスケットに向いている。
+- READING :: かれはたっぱがあるからばすけっとにむいている。
+- UK :: Він високий, тому годиться для баскетболу.
+- FOCUS :: タッパ
+
+* Sense s-2724170-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 030c8bb7798a791ba15f07bd34427e4c5d57176b2118068175dc73595ab0be62
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2724170-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höhe (z.B. eines Gebäudeteils)
+** Ukrainian glosses
+
+* Sense s-2724170-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fc6091ed8a5ec8885c9a77aef6f23a7d40e990c45ee7365f1144df0c518d692c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2724170-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Höhe (eines Baumes)
+** Ukrainian glosses
+
+* Sense s-2724170-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 87c64f2bc2b3073b167d352336412120669c5163d7b662ddd4181cb0d9c2b8ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2724170-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Größe
+*** en-s-2724170-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Körpergröße
+*** en-s-2724170-005-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Länge
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2724170-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2724170-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: たっぱ
+** Accent accent-rd-2724170-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2724170-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: タッパ

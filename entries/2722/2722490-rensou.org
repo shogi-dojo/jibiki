@@ -1,0 +1,107 @@
+#+TITLE: 斂葬
+#+JMDICT_ID: 2722490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: れんそう
+#+ROMAJI: rensou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2722490-001
+:PROPERTIES:
+:TEXT: 斂葬
+:END:
+** Reading rd-2722490-001
+:PROPERTIES:
+:TEXT: れんそう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2722490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8afaccb7c62279e258a7b4af4612ec4a8f29a6a487aba8755c21f6da116e03c4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- interment
+- burial
+** Ukrainian glosses
+*** uk-s-2722490-001-001
+:PROPERTIES:
+:END:
+- text :: поховання
+** Learner notes
+*** note-s-2722490-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2722490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 天皇の斂葬の儀が行われた。
+- READING :: てんのうのれんそうのぎがおこなわれた。
+- UK :: Відбувся обряд поховання імператора.
+- FOCUS :: 斂葬
+
+* Sense s-2722490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 84a5f813b7d93f43d442eccf7d58e9757eedeb50d294274f84b08dff318a40ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2722490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Beerdigung
+*** en-s-2722490-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bestattung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2722490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2722490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: れんそう
