@@ -1,0 +1,105 @@
+#+TITLE: クインケ浮腫
+#+JMDICT_ID: 2672730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: クインケふしゅ
+#+ROMAJI: kuinkefushu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2672730-001
+:PROPERTIES:
+:TEXT: クインケ浮腫
+:END:
+** Reading rd-2672730-001
+:PROPERTIES:
+:TEXT: クインケふしゅ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2672730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 68fa9dae5d15f7279cfe839900a158de48cce09a706e6c2729aa995ac861e8b4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Quincke's edema
+** Ukrainian glosses
+*** uk-s-2672730-001-001
+:PROPERTIES:
+:END:
+- text :: набряк Квінке
+** Learner notes
+*** note-s-2672730-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріла назва, за іменем німецького лікаря; у сучасній медицині — 血管性浮腫.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2672730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 薬の副作用でクインケ浮腫が起きた。
+- READING :: くすりのふくさようでくいんけふしゅがおきた。
+- UK :: Через побічну дію ліків стався набряк Квінке.
+- FOCUS :: クインケ浮腫
+
+* Sense s-2672730-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c204fc2aa4f6e3acd4a420aeea8d0982d01dc7d7c9cf09b2e0512ecaa53006d0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2672730-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Quincke-Ödem
+*** en-s-2672730-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Angioödem (akute, örtlich begrenzte, juckende Hautschwellung; z. B. bei allergischer Reaktion)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2672730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2672730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: クインケふしゅ

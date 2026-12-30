@@ -1,0 +1,153 @@
+#+TITLE: 担い
+#+JMDICT_ID: 2675860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にない
+#+ROMAJI: ninai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2675860-001
+:PROPERTIES:
+:TEXT: 担い
+:END:
+** Written form wf-2675860-002
+:PROPERTIES:
+:TEXT: 荷い
+:END:
+** Written form wf-2675860-003
+:PROPERTIES:
+:TEXT: 荷ない
+:END:
+** Reading rd-2675860-001
+:PROPERTIES:
+:TEXT: にない
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2675860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8166a009ab7c8f30d5b11ec93787b2907fca2287b733b6102d37729a8d0e1d1f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- carrying (on one's shoulder)
+- bearing
+- shouldering
+- taking responsibility for
+** Ukrainian glosses
+*** uk-s-2675860-001-001
+:PROPERTIES:
+:END:
+- text :: несіння на плечі; перенесення вантажу; узяття на себе (відповідальності)
+** Learner notes
+*** note-s-2675860-001-001
+:PROPERTIES:
+:END:
+- UK :: Окремо трапляється рідко; переважно в складних словах, як-от 担い手 «носій, виконавець».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2675860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 重い荷物の担いは若者の役目だった。
+- READING :: おもいにもつのにないはわかもののやくめだった。
+- UK :: Носити важкий вантаж на плечах було обов'язком молоді.
+- FOCUS :: 担い
+
+* Sense s-2675860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 47fe674382b07ef74efb10c32009558d270f71d2fd28c2b0ac2cdc9310c864fb
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 担い桶
+** English glosses
+- bucket carried on either end of a pole
+** Ukrainian glosses
+*** uk-s-2675860-002-001
+:PROPERTIES:
+:END:
+- text :: відра на коромислі
+** Learner notes
+*** note-s-2675860-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення від 担い桶 — пара відер, які носили на кінцях коромисла.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2675860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: d2435516611fce72c711b20f1dbb71abbec49c1e68d26b8436a319abf0bd1393
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2675860-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tragen
+** Ukrainian glosses
+
+* Sense s-2675860-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: f24b4af71d9039556a61cb2b600f9a586db96b312a4c1ccf27976ba084b7259c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2675860-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: an einer Tragestange getragener Kübel
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2675860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2675860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: にない

@@ -1,0 +1,61 @@
+#+TITLE: ポアソン方程式
+#+JMDICT_ID: 2678010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポアソンほうていしき
+#+ROMAJI: poasonhouteishiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2678010-001
+:PROPERTIES:
+:TEXT: ポアソン方程式
+:END:
+** Reading rd-2678010-001
+:PROPERTIES:
+:TEXT: ポアソンほうていしき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2678010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d7a55f319728c3a3fe514185a8767b9fed0e9a9057ac8927145aa449ebb222d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Poisson's equation
+** Ukrainian glosses
+*** uk-s-2678010-001-001
+:PROPERTIES:
+:END:
+- text :: рівняння Пуассона
+** Learner notes
+*** note-s-2678010-001-001
+:PROPERTIES:
+:END:
+- UK :: Диференціальне рівняння з частинними похідними, що описує потенціал електростатичного чи гравітаційного поля за розподілом зарядів або мас.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2678010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 電位はポアソン方程式を解いて求める。
+- READING :: でんいはぽあそんほうていしきをといてもとめる。
+- UK :: Потенціал знаходять, розв'язавши рівняння Пуассона.
+- FOCUS :: ポアソン方程式
+

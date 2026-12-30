@@ -1,0 +1,79 @@
+#+TITLE: 音数
+#+JMDICT_ID: 2678400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おんすう
+#+ROMAJI: onsuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2678400-001
+:PROPERTIES:
+:TEXT: 音数
+:END:
+** Reading rd-2678400-001
+:PROPERTIES:
+:TEXT: おんすう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2678400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3e45dd71378d1f005661b468df30cf67b687e9b4dfcb028dfd1b7e9ddca67d28
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- number of syllabic sounds in a language
+** Ukrainian glosses
+*** uk-s-2678400-001-001
+:PROPERTIES:
+:END:
+- text :: кількість складів (звукових одиниць) у мові
+** Learner notes
+*** note-s-2678400-001-001
+:PROPERTIES:
+:END:
+- UK :: Лінгвістичний термін: скільки різних складів чи мор розрізняє мова. У поетиці також — кількість мор у рядку.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2678400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本語は英語に比べて音数が少ない。
+- READING :: にほんごはえいごにくらべておんすうがすくない。
+- UK :: У японській мові значно менше різних складів, ніж в англійській.
+- FOCUS :: 音数
+
+* Pronunciation
+** Accent accent-rd-2678400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2678400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おんすう

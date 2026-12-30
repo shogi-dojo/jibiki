@@ -1,0 +1,115 @@
+#+TITLE: 自己誘導
+#+JMDICT_ID: 2677390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じこゆうどう
+#+ROMAJI: jikoyuudou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2677390-001
+:PROPERTIES:
+:TEXT: 自己誘導
+:END:
+** Reading rd-2677390-001
+:PROPERTIES:
+:TEXT: じこゆうどう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2677390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b1c3f185715e5ceae9cec423fe9ccb5d930fe38d31cf6ce20f9c5e8a77f1fa00
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- self-induction
+** Ukrainian glosses
+*** uk-s-2677390-001-001
+:PROPERTIES:
+:END:
+- text :: самоіндукція
+** Learner notes
+*** note-s-2677390-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізичний термін: виникнення ЕРС у провіднику через зміну власного струму. Пор. 相互誘導 — взаємоіндукція.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2677390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: コイルに電流を流すと自己誘導が起こる。
+- READING :: こいるにでんりゅうをながすとじこゆうどうがおこる。
+- UK :: Коли через котушку пропускають струм, виникає самоіндукція.
+- FOCUS :: 自己誘導
+
+* Sense s-2677390-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0f745641e6f68f7ec37568b08ee5ddaa3a689438f9c5bab30196471c6825d0f3
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2677390-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} zelfinductie
+** Ukrainian glosses
+
+* Sense s-2677390-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dc6e4c1f1231e8106ee25672a96fd7f810fd4ff1b0b7bb1ff77cab590e20c28f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2677390-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Selbstinduktion
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2677390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2677390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: じこゆうどう

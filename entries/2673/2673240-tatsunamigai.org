@@ -1,0 +1,131 @@
+#+TITLE: 立浪貝
+#+JMDICT_ID: 2673240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たつなみがい
+#+ROMAJI: tatsunamigai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2673240-001
+:PROPERTIES:
+:TEXT: 立浪貝
+:END:
+** Reading rd-2673240-001
+:PROPERTIES:
+:TEXT: たつなみがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2673240-002
+:PROPERTIES:
+:TEXT: タツナミガイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2673240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5a1a0eeafae20e7d45b076e00dd985ebc87694c68386056c4bffb2e9c307e7a2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- wedge sea hare (Dolabella auricularia)
+** Ukrainian glosses
+*** uk-s-2673240-001-001
+:PROPERTIES:
+:END:
+- text :: морський заєць (Dolabella auricularia)
+** Learner notes
+*** note-s-2673240-001-001
+:PROPERTIES:
+:END:
+- UK :: Назву пишуть каною: タツナミガイ. Це не мушля, а черевоногий молюск без зовнішньої мушлі; у разі небезпеки випускає фіолетову рідину.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2673240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 磯でタツナミガイを見つけた。
+- READING :: いそでたつなみがいをみつけた。
+- UK :: На скелястому березі знайшли морського зайця.
+- FOCUS :: タツナミガイ
+
+* Sense s-2673240-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: dbcbba0f45cc255ada80f4579170e935cb44d86d70db6fbcde29339796c47a99
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2673240-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Seehase (eine Meeresschnecke)
+*** en-s-2673240-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Dolabella auricularia
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2673240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2673240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たつなみがい
+** Accent accent-rd-2673240-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2673240-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: タツナミガイ

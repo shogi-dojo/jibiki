@@ -1,0 +1,105 @@
+#+TITLE: 潮吹貝
+#+JMDICT_ID: 2673510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しおふきがい
+#+ROMAJI: shiofukigai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2673510-001
+:PROPERTIES:
+:TEXT: 潮吹貝
+:END:
+** Reading rd-2673510-001
+:PROPERTIES:
+:TEXT: しおふきがい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2673510-002
+:PROPERTIES:
+:TEXT: シオフキガイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2673510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d0793156c5148865e0803bc488e8166765b8ffff40d45099bf6ab0d21ebe4d02
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Mactra veneriformis (species of trough shell)
+** Ukrainian glosses
+*** uk-s-2673510-001-001
+:PROPERTIES:
+:END:
+- text :: мактра (Mactra veneriformis)
+** Learner notes
+*** note-s-2673510-001-001
+:PROPERTIES:
+:END:
+- UK :: Назву пишуть каною: シオフキガイ «мушля, що пирскає», бо виприскує воду. Часто трапляється під час збору мушель на відпливі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2673510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 潮干狩りでシオフキガイがたくさん取れた。
+- READING :: しおひがりでしおふきがいがたくさんとれた。
+- UK :: Під час збору мушель на відпливі назбирали багато мактр.
+- FOCUS :: シオフキガイ
+
+* Pronunciation
+** Accent accent-rd-2673510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2673510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しおふきがい
+** Accent accent-rd-2673510-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2673510-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シオフキガイ

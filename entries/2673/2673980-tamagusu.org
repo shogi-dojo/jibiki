@@ -1,0 +1,131 @@
+#+TITLE: 玉樟
+#+JMDICT_ID: 2673980
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たまぐす
+#+ROMAJI: tamagusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2673980-001
+:PROPERTIES:
+:TEXT: 玉樟
+:END:
+** Reading rd-2673980-001
+:PROPERTIES:
+:TEXT: たまぐす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2673980-002
+:PROPERTIES:
+:TEXT: タマグス
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2673980-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7edff8594bf01f452787848ace32c0eeb9d6aebf8025b2db102cdabad122d9a1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 椨
+** English glosses
+- Machilus thunbergii (species of laurel)
+** Ukrainian glosses
+*** uk-s-2673980-001-001
+:PROPERTIES:
+:END:
+- text :: махілус Тунберга (Machilus thunbergii)
+** Learner notes
+*** note-s-2673980-001-001
+:PROPERTIES:
+:END:
+- UK :: Ще одна, рідша назва タブノキ; з порошку його кори виготовляють сполучну речовину для ароматичних паличок.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2673980-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 玉樟の樹皮は線香の材料になるそうだ。
+- READING :: たまぐすのじゅひはせんこうのざいりょうになるそうだ。
+- UK :: Кажуть, кора махілуса Тунберга йде на виготовлення ароматичних паличок.
+- FOCUS :: 玉樟
+
+* Sense s-2673980-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ce1d018bc163b3ac71d5f021a06c3bde4d813fe3b09821da8c1e7491ed2d39d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2673980-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tabu・no・ki
+*** en-s-2673980-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Machilus thunbergii
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2673980-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2673980-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たまぐす
+** Accent accent-rd-2673980-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2673980-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: タマグス

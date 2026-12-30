@@ -1,0 +1,145 @@
+#+TITLE: ちくっと
+#+JMDICT_ID: 2673920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちくっと
+#+ROMAJI: chikutto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2673920-001
+:PROPERTIES:
+:TEXT: ちくっと
+:NO_KANJI: false
+:END:
+** Reading rd-2673920-002
+:PROPERTIES:
+:TEXT: ちくと
+:NO_KANJI: false
+:END:
+
+* Sense s-2673920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7f153fd0742beffeb954948e0e0706b8229129d14d27196eb8e43779de02dc8e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- on-mim
+** English glosses
+- pricking
+- stinging
+- tingling
+** Ukrainian glosses
+*** uk-s-2673920-001-001
+:PROPERTIES:
+:END:
+- text :: кольне; уколе; щипне
+** Learner notes
+*** note-s-2673920-001-001
+:PROPERTIES:
+:END:
+- UK :: Про раптовий короткий легкий біль (注射がちくっとする); переносно — про шпильку в розмові: ちくっと言う.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2673920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 注射は最初ちくっとするだけで、すぐ終わりますよ。
+- READING :: ちゅうしゃはさいしょちくっとするだけで、すぐおわりますよ。
+- UK :: Під час уколу лише спершу трохи кольне, а потім усе швидко скінчиться.
+- FOCUS :: ちくっと
+
+* Sense s-2673920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 485309ef3fe47d66a9fc6e19fc6710c8f4463d24319965e9a63fbe7afa0395a9
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv
+*** Miscellaneous and register
+- dated
+*** Dialects
+- ksb
+** English glosses
+- a little
+- a bit
+- somewhat
+** Ukrainian glosses
+*** uk-s-2673920-002-001
+:PROPERTIES:
+:END:
+- text :: трішки; трохи; дещицю
+** Learner notes
+*** note-s-2673920-002-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле розмовне вживання, близьке до ちょっと; у сучасному мовленні трапляється рідко.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2673920-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2673920-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちくっと
+** Accent accent-rd-2673920-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2673920-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちくと
+** Accent accent-rd-2673920-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2673920-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちくと

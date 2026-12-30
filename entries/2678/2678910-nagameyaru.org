@@ -1,0 +1,136 @@
+#+TITLE: 眺めやる
+#+JMDICT_ID: 2678910
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ながめやる
+#+ROMAJI: nagameyaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2678910-001
+:PROPERTIES:
+:TEXT: 眺めやる
+:END:
+** Written form wf-2678910-002
+:PROPERTIES:
+:TEXT: 眺め遣る
+:END:
+** Reading rd-2678910-001
+:PROPERTIES:
+:TEXT: ながめやる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2678910-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9ac885f69710902993bf9c3d8af80c6a29b481f1b7d401e0e780a9a73d055a0b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5r
+- vt
+** English glosses
+- to gaze out at
+- to look out over
+** Ukrainian glosses
+*** uk-s-2678910-001-001
+:PROPERTIES:
+:END:
+- text :: дивитися вдалину; споглядати; оглядати поглядом
+** Learner notes
+*** note-s-2678910-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово: やる додає відтінок спрямованості погляду кудись далеко. Пор. простіше 眺める.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2678910-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 老人は窓から遠くの海を眺めやっていた。
+- READING :: ろうじんはまどからとおくのうみをながめやっていた。
+- UK :: Літня людина довго дивилася з вікна на далеке море.
+- FOCUS :: 眺めやっていた
+
+* Sense s-2678910-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f1f897b95236be3b11643e9df3edcbab6e7fe87775771677856bc49f9cec0f2a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2678910-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: überblicken
+*** en-s-2678910-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: überschauen
+*** en-s-2678910-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: übersehen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2678910-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2678910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ながめやる
+** Accent accent-rd-2678910-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2678910-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ながめやる

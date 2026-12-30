@@ -1,0 +1,80 @@
+#+TITLE: 喚呼
+#+JMDICT_ID: 2675090
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんこ
+#+ROMAJI: kanko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2675090-001
+:PROPERTIES:
+:TEXT: 喚呼
+:END:
+** Reading rd-2675090-001
+:PROPERTIES:
+:TEXT: かんこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2675090-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6903f782a32f710029607098e0f8acbadeac0e1e650bdc85195255c5e2b2ca29
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- verbal check (esp. on railroads)
+- verbal confirmation
+** Ukrainian glosses
+*** uk-s-2675090-001-001
+:PROPERTIES:
+:END:
+- text :: голосове підтвердження; виголошування контрольних команд
+** Learner notes
+*** note-s-2675090-001-001
+:PROPERTIES:
+:END:
+- UK :: Залізнична практика безпеки: чіткі вигуки на кшталт 出発進行, часто разом із жестом вказування (指差喚呼).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2675090-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 運転士は信号を確認するたびに喚呼する。
+- READING :: うんてんしはしんごうをかくにんするたびにかんこする。
+- UK :: Машиніст щоразу, перевіряючи сигнал, підтверджує його вголос.
+- FOCUS :: 喚呼
+
+* Pronunciation
+** Accent accent-rd-2675090-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2675090-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かんこ

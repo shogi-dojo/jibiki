@@ -1,0 +1,105 @@
+#+TITLE: 爪羽鶏
+#+JMDICT_ID: 2674860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: つめばけい
+#+ROMAJI: tsumebakei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2674860-001
+:PROPERTIES:
+:TEXT: 爪羽鶏
+:END:
+** Reading rd-2674860-001
+:PROPERTIES:
+:TEXT: つめばけい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2674860-002
+:PROPERTIES:
+:TEXT: ツメバケイ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2674860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 69220106a5e92cf86d60b18bfeaf8b0486e6cd057bcd15bc0b98a68ec6ca5005
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- hoatzin (Opisthocomus hoazin)
+** Ukrainian glosses
+*** uk-s-2674860-001-001
+:PROPERTIES:
+:END:
+- text :: гоацин (Opisthocomus hoazin)
+** Learner notes
+*** note-s-2674860-001-001
+:PROPERTIES:
+:END:
+- UK :: Назва буквально «курка з кігтями на крилах»: пташенята мають на крилах кігтики, якими чіпляються за гілки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2674860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ツメバケイは南米の川辺の森に住んでいる。
+- READING :: つめばけいはなんべいのかわべのもりにすんでいる。
+- UK :: Гоацин живе в прибережних лісах Південної Америки.
+- FOCUS :: ツメバケイ
+
+* Pronunciation
+** Accent accent-rd-2674860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2674860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: つめばけい
+** Accent accent-rd-2674860-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2674860-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ツメバケイ

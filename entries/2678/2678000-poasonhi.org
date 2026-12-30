@@ -1,0 +1,79 @@
+#+TITLE: ポアソン比
+#+JMDICT_ID: 2678000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポアソンひ
+#+ROMAJI: poasonhi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2678000-001
+:PROPERTIES:
+:TEXT: ポアソン比
+:END:
+** Reading rd-2678000-001
+:PROPERTIES:
+:TEXT: ポアソンひ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2678000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d249525a21e37ada8bb645201a119ba21cca2e4080006a34da03878a1dc222cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Poisson's ratio
+** Ukrainian glosses
+*** uk-s-2678000-001-001
+:PROPERTIES:
+:END:
+- text :: коефіцієнт Пуассона
+** Learner notes
+*** note-s-2678000-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін механіки матеріалів: відношення поперечної деформації до поздовжньої при розтягу; для більшості металів близько 0,3.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2678000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ゴムはポアソン比が大きい材料だ。
+- READING :: ごむはぽあそんひがおおきいざいりょうだ。
+- UK :: Гума — матеріал із великим коефіцієнтом Пуассона.
+- FOCUS :: ポアソン比
+
+* Pronunciation
+** Accent accent-rd-2678000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2678000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ポアソンひ

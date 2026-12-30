@@ -1,0 +1,154 @@
+#+TITLE: 謂
+#+JMDICT_ID: 2672300
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いい
+#+ROMAJI: ii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2672300-001
+:PROPERTIES:
+:TEXT: 謂
+:END:
+** Reading rd-2672300-001
+:PROPERTIES:
+:TEXT: いい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2672300-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: eae33e405c9a83df22f70ea4fb976c8dc611ac991fe0796711f75117bbc946a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Sense information
+- usu. as 〜のいい
+** English glosses
+- what was said
+- what it means
+- origin of a story (or tradition, etc.)
+** Ukrainian glosses
+*** uk-s-2672300-001-001
+:PROPERTIES:
+:END:
+- text :: сказане; значення; походження (переказу, звичаю тощо)
+** Learner notes
+*** note-s-2672300-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово, переважно у звороті 〜の謂だ / 〜という謂である «це означає...». Не плутати з いわれ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2672300-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「灯台下暗し」とは身近なことほど気づきにくいという謂だ。
+- READING :: 「とうだいもとくらし」とはみぢかなことほどきづきにくいといういいだ。
+- UK :: «Під свічником найтемніше» означає, що найближче помічаєш найважче.
+- FOCUS :: 謂
+
+* Sense s-2672300-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 51cad163aaf30762e69826ddc9145fa86c41dd41d63df6218fd8cc90335e5b6f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2672300-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Grund
+*** en-s-2672300-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ursache
+** Ukrainian glosses
+
+* Sense s-2672300-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ce91f60142a0fe61a961237c7a522b0e4dba903201fe616af3f6cdb5ff694737
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2672300-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geschichte
+*** en-s-2672300-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Herkunft
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2672300-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2672300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いい
+** Accent accent-rd-2672300-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2672300-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いい

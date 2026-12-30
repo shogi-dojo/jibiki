@@ -1,0 +1,97 @@
+#+TITLE: 少年兵
+#+JMDICT_ID: 2675080
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうねんへい
+#+ROMAJI: shounenhei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2675080-001
+:PROPERTIES:
+:TEXT: 少年兵
+:END:
+** Reading rd-2675080-001
+:PROPERTIES:
+:TEXT: しょうねんへい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2675080-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: abc24a5a455c417aadd2f24c4b91e2cd38a9a5662402c1f1a0687c480b7443d1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- child soldier
+** Ukrainian glosses
+*** uk-s-2675080-001-001
+:PROPERTIES:
+:END:
+- text :: дитина-солдат; неповнолітній солдат
+** Learner notes
+*** note-s-2675080-001-001
+:PROPERTIES:
+:END:
+- UK :: Про неповнолітніх у збройних формуваннях; вербування дітей до 15 років міжнародне право визнає воєнним злочином.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2675080-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 国連は少年兵の問題に取り組んでいる。
+- READING :: こくれんはしょうねんへいのもんだいにとりくんでいる。
+- UK :: ООН займається проблемою дітей-солдатів.
+- FOCUS :: 少年兵
+
+* Sense s-2675080-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 80f30c5d9f7558ef4aeb40c4bdae91a7cb755c2001c879af726154527ee68aea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2675080-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kindersoldat
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2675080-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2675080-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しょうねんへい
