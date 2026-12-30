@@ -1,0 +1,133 @@
+#+TITLE: 女護の島
+#+JMDICT_ID: 2729050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にょごのしま
+#+ROMAJI: nyogonoshima
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2729050-001
+:PROPERTIES:
+:TEXT: 女護の島
+:END:
+** Written form wf-2729050-002
+:PROPERTIES:
+:TEXT: 女護島
+:END:
+*** Information
+- io
+** Reading rd-2729050-001
+:PROPERTIES:
+:TEXT: にょごのしま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2729050-002
+:PROPERTIES:
+:TEXT: にょうごのしま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2729050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 85f54bec03534be53604fdd4ea1d933b1a7e54642d30caf8066df3c62379fb53
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mythical island inhabited only by women
+- isle of women
+** Ukrainian glosses
+*** uk-s-2729050-001-001
+:PROPERTIES:
+:END:
+- text :: острів жінок
+** Learner notes
+*** note-s-2729050-001-001
+:PROPERTIES:
+:END:
+- UK :: Міфічний острів, де живуть лише жінки.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2729050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔話に女護の島が出てくる。
+- READING :: むかしばなしににょごのしまがでてくる。
+- UK :: У казках з'являється острів, де живуть самі жінки.
+- FOCUS :: 女護の島
+
+* Sense s-2729050-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8415143a5c58164d0f5c5375bdebd5e7ff7fa7d6eb861cc3c6807b3a7641e019
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- women-only location
+** Ukrainian glosses
+*** uk-s-2729050-002-001
+:PROPERTIES:
+:END:
+- text :: місце лише для жінок
+** Learner notes
+*** note-s-2729050-002-001
+:PROPERTIES:
+:END:
+- UK :: Жартівливо.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2729050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2729050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: にょごのしま
+** Accent accent-rd-2729050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2729050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: にょごのしま

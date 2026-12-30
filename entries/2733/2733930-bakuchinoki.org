@@ -1,0 +1,105 @@
+#+TITLE: 博打の木
+#+JMDICT_ID: 2733930
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ばくちのき
+#+ROMAJI: bakuchinoki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2733930-001
+:PROPERTIES:
+:TEXT: 博打の木
+:END:
+** Reading rd-2733930-001
+:PROPERTIES:
+:TEXT: ばくちのき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2733930-002
+:PROPERTIES:
+:TEXT: バクチノキ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2733930-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80685cabec905ef9e4d8b2a709cd4cd003a0b1b2691b89e0f88daba40c12027f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Prunus zippeliana (East Asian species of prunus)
+** Ukrainian glosses
+*** uk-s-2733930-001-001
+:PROPERTIES:
+:END:
+- text :: бакучі-но-кі
+** Learner notes
+*** note-s-2733930-001-001
+:PROPERTIES:
+:END:
+- UK :: Слива Prunus zippeliana.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2733930-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: バクチノキの木の皮ははがれやすい。
+- READING :: ばくちのきのきのかわははがれやすい。
+- UK :: Кора Prunus zippeliana легко облазить.
+- FOCUS :: バクチノキ
+
+* Pronunciation
+** Accent accent-rd-2733930-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2733930-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ばくちのき
+** Accent accent-rd-2733930-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2733930-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 5
+:PATTERN: odaka
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: バクチノキ

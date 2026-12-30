@@ -1,0 +1,106 @@
+#+TITLE: 露文
+#+JMDICT_ID: 2732480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろぶん
+#+ROMAJI: robun
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2732480-001
+:PROPERTIES:
+:TEXT: 露文
+:END:
+** Reading rd-2732480-001
+:PROPERTIES:
+:TEXT: ろぶん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2732480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d6880d151f2a6830c77a6a6f6c7151f2f55b1f28c5708efde22659e3c300d8d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Russian text
+- text written in Russian
+** Ukrainian glosses
+*** uk-s-2732480-001-001
+:PROPERTIES:
+:END:
+- text :: текст російською
+** Learner notes
+*** note-s-2732480-001-001
+:PROPERTIES:
+:END:
+- UK :: Текст, написаний російською мовою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2732480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 露文の手紙を日本語に訳した。
+- READING :: ろぶんのてがみをにほんごにやくした。
+- UK :: Я переклав японською лист, написаний російською.
+- FOCUS :: 露文
+
+* Sense s-2732480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 936b8fd1b4dcda2ad336f79648b622bb8e279d586abf904e55cc1031997661fe
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+** English glosses
+- Russian literature
+- Russian literature faculty
+** Ukrainian glosses
+*** uk-s-2732480-002-001
+:PROPERTIES:
+:END:
+- text :: російська література
+** Learner notes
+*** note-s-2732480-002-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення; також факультет.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2732480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2732480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ろぶん

@@ -1,0 +1,359 @@
+#+TITLE: ポキン
+#+JMDICT_ID: 2735380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポキン
+#+ROMAJI: pokin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2735380-001
+:PROPERTIES:
+:TEXT: ポキン
+:NO_KANJI: false
+:END:
+** Reading rd-2735380-002
+:PROPERTIES:
+:TEXT: ポキリ
+:NO_KANJI: false
+:END:
+** Reading rd-2735380-003
+:PROPERTIES:
+:TEXT: ボッキリ
+:NO_KANJI: false
+:END:
+** Reading rd-2735380-004
+:PROPERTIES:
+:TEXT: ボキリ
+:NO_KANJI: false
+:END:
+** Reading rd-2735380-005
+:PROPERTIES:
+:TEXT: ボキン
+:NO_KANJI: false
+:END:
+*** Information
+- rk
+** Reading rd-2735380-006
+:PROPERTIES:
+:TEXT: ぼっきり
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-2735380-007
+:PROPERTIES:
+:TEXT: ぽきん
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-2735380-008
+:PROPERTIES:
+:TEXT: ぽきり
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-2735380-009
+:PROPERTIES:
+:TEXT: ぼきり
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+** Reading rd-2735380-010
+:PROPERTIES:
+:TEXT: ぼきん
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2735380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ea42e8590de3a3a8990f28a615e1860bc40744a661ccf5f6a9880e446212b8f6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adv-to
+- adv
+*** Miscellaneous and register
+- on-mim
+*** Cross-references
+- ポキッと
+** English glosses
+- snappingly
+- with a snap
+** Ukrainian glosses
+*** uk-s-2735380-001-001
+:PROPERTIES:
+:END:
+- text :: хрусь
+** Learner notes
+*** note-s-2735380-001-001
+:PROPERTIES:
+:END:
+- UK :: Звуконаслідування: щось ламається.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2735380-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鉛筆の芯がポキンと折れた。
+- READING :: えんぴつのしんがぽきんとおれた。
+- UK :: Грифель олівця хруснув і зламався.
+- FOCUS :: ポキンと
+
+* Sense s-2735380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 998d8db205af8f057ba371cff49df4a65b7401187b54ebe463b24094f4b5816d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2735380-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: mit einem Knack zerbrechend
+** Ukrainian glosses
+
+* Sense s-2735380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: ec63964d454e39e3fdbf65804be99fdfb0c9d4df842dfc60903c7c01acd3cf26
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2735380-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: leicht zerbrechlich
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2735380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ポキン
+** Accent accent-rd-2735380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ポキリ
+** Accent accent-rd-2735380-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2735380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ポキリ
+** Accent accent-rd-2735380-004-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ボキリ
+** Accent accent-rd-2735380-004-002
+:PROPERTIES:
+:TARGET_ID: rd-2735380-004
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ボキリ
+** Accent accent-rd-2735380-005-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-005
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ボキン
+** Accent accent-rd-2735380-007-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-007
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぽきん
+** Accent accent-rd-2735380-008-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-008
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぽきり
+** Accent accent-rd-2735380-008-002
+:PROPERTIES:
+:TARGET_ID: rd-2735380-008
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぽきり
+** Accent accent-rd-2735380-009-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-009
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぼきり
+** Accent accent-rd-2735380-009-002
+:PROPERTIES:
+:TARGET_ID: rd-2735380-009
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 3
+:PATTERN: odaka
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぼきり
+** Accent accent-rd-2735380-010-001
+:PROPERTIES:
+:TARGET_ID: rd-2735380-010
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぼきん

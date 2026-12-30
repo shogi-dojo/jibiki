@@ -1,0 +1,112 @@
+#+TITLE: 色出し
+#+JMDICT_ID: 2734470
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いろだし
+#+ROMAJI: irodashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2734470-001
+:PROPERTIES:
+:TEXT: 色出し
+:END:
+** Reading rd-2734470-001
+:PROPERTIES:
+:TEXT: いろだし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2734470-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 7dec501ec533b298b5770ce90e865fdc4d255c53cce1e4bda455bf94ff2aa6d7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- saddening (dye)
+*** en-s-2734470-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: agent used in dyeing to darken a colour
+** Ukrainian glosses
+*** uk-s-2734470-001-001
+:PROPERTIES:
+:END:
+- text :: закріплювач кольору
+** Learner notes
+*** note-s-2734470-001-001
+:PROPERTIES:
+:END:
+- UK :: У фарбуванні тканин, що робить колір темнішим.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2734470-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f13475df21e155c4b5a7dd218077be83dc3fda5a606a1889ca1e33480f8f5541
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- food
+** English glosses
+- blanching
+** Ukrainian glosses
+*** uk-s-2734470-002-001
+:PROPERTIES:
+:END:
+- text :: бланшування
+** Learner notes
+*** note-s-2734470-002-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія: щоб зберегти колір овочів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2734470-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ほうれん草をさっとゆでて色出しをする。
+- READING :: ほうれんそうをさっとゆでていろだしをする。
+- UK :: Шпинат швидко бланшують, щоб зберегти колір.
+- FOCUS :: 色出し
+
+* Pronunciation
+** Accent accent-rd-2734470-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2734470-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: いろだし

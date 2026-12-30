@@ -1,0 +1,129 @@
+#+TITLE: 各科
+#+JMDICT_ID: 2735340
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かくか
+#+ROMAJI: kakuka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2735340-001
+:PROPERTIES:
+:TEXT: 各科
+:END:
+** Reading rd-2735340-001
+:PROPERTIES:
+:TEXT: かくか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2735340-002
+:PROPERTIES:
+:TEXT: かっか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2735340-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8cfc9c0fb2a1c1a85ab80198697e4c16ca70029f41d53774805fb2990109b01c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- each (school) subject
+** Ukrainian glosses
+*** uk-s-2735340-001-001
+:PROPERTIES:
+:END:
+- text :: кожен предмет
+** Learner notes
+*** note-s-2735340-001-001
+:PROPERTIES:
+:END:
+- UK :: Шкільний.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2735340-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 各科の先生が集まった。
+- READING :: かくかのせんせいがあつまった。
+- UK :: Зібралися вчителі з кожного предмета.
+- FOCUS :: 各科
+
+* Sense s-2735340-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: a38c86aca25d498b4cee54a75846308fb4dff57f227b07c05978e75ab2ee579d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2735340-002-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 1) каждая область, каждая отрасль (науки, знания)
+*** en-s-2735340-002-002
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: 2) каждое отделение, каждый отдел (учреждения)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2735340-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2735340-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かくか
+** Accent accent-rd-2735340-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2735340-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かっか
