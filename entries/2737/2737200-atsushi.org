@@ -1,0 +1,213 @@
+#+TITLE: 厚司
+#+JMDICT_ID: 2737200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あつし
+#+ROMAJI: atsushi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2737200-001
+:PROPERTIES:
+:TEXT: 厚司
+:END:
+** Written form wf-2737200-002
+:PROPERTIES:
+:TEXT: 厚子
+:END:
+** Reading rd-2737200-001
+:PROPERTIES:
+:TEXT: あつし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2737200-002
+:PROPERTIES:
+:TEXT: アツシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2737200-003
+:PROPERTIES:
+:TEXT: アットゥシ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2737200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 40d0ebabb15cf38eb8d6e18496e6b763f30e620329353a4964a53890cc3f1b05
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Language sources
+**** Language source ls-s-2737200-001-001
+:PROPERTIES:
+:LANG: ain
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- elm bark clothes traditionally worn by the Ainu
+- elm bark textile
+** Ukrainian glosses
+*** uk-s-2737200-001-001
+:PROPERTIES:
+:END:
+- text :: аттуш
+** Learner notes
+*** note-s-2737200-001-001
+:PROPERTIES:
+:END:
+- UK :: Айнський одяг із кори в'яза.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2737200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アイヌの人々はアツシを着ていた。
+- READING :: あいぬのひとびとはあつしをきていた。
+- UK :: Айни носили одяг аттуш.
+- FOCUS :: アツシ
+
+* Sense s-2737200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7a6d239205bfda1038451389bb1758066e8146894a66a505251be52a25e16cd4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2737200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stoff aus Ulmenrinde
+** Ukrainian glosses
+
+* Sense s-2737200-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: a0c206839bfb6d1bc0792ab925ea13341bc38d7290d698d37645f3b3d31756d4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2737200-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stoff, der Ulmenrindenstoff ähnelt
+** Ukrainian glosses
+
+* Sense s-2737200-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 37ac2cb0e80ce0083a17d79dc0ae9c9a1abe125a5d970cbaef5ad4d603f6924d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2737200-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Atsushi
+*** en-s-2737200-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ainu-Kleider
+** Ukrainian glosses
+
+* Sense s-2737200-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: b39d98dab4e15b4db1cc3611fc6e3fc2b60d13e90f9616b99712b172986e7d33
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2737200-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ohyō
+*** en-s-2737200-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ulmus laciniata var. laciniata (Ulmenart, von deren Rinde die Ainu Kleidung herstellen)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2737200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2737200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: あつし
+** Accent accent-rd-2737200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2737200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: アツシ

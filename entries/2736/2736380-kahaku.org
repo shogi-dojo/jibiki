@@ -1,0 +1,198 @@
+#+TITLE: 河伯
+#+JMDICT_ID: 2736380
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かはく
+#+ROMAJI: kahaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2736380-001
+:PROPERTIES:
+:TEXT: 河伯
+:END:
+** Written form wf-2736380-002
+:PROPERTIES:
+:TEXT: 河郎
+:END:
+** Reading rd-2736380-001
+:PROPERTIES:
+:TEXT: かはく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2736380-002
+:PROPERTIES:
+:TEXT: かわろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 河郎
+
+* Sense s-2736380-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ef529dd76cca803d67e14c13a4a613d1b1331628c7e9e493611c113c2c9b926f
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 河童・1
+** English glosses
+- kappa (mythical water-dwelling creature)
+** Ukrainian glosses
+*** uk-s-2736380-001-001
+:PROPERTIES:
+:END:
+- text :: капа
+** Learner notes
+*** note-s-2736380-001-001
+:PROPERTIES:
+:END:
+- UK :: Міфічна водяна істота.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2736380-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 183c3380e144eaed31c19206870b74ba044d775978162151ffba4e975d349fa0
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- 河伯
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- river god
+** Ukrainian glosses
+*** uk-s-2736380-002-001
+:PROPERTIES:
+:END:
+- text :: річковий бог
+** Learner notes
+*** note-s-2736380-002-001
+:PROPERTIES:
+:END:
+- UK :: Китайська міфологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2736380-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 中国の神話に河伯という川の神がいる。
+- READING :: ちゅうごくのしんわにかはくというかわのかみがいる。
+- UK :: У китайській міфології є річковий бог Хебо.
+- FOCUS :: 河伯
+
+* Sense s-2736380-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 752f5285dcc4def444993fcc6f252b585efad0b07dd619cbc9718823781bc156
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2736380-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Flussgottheit
+*** en-s-2736380-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schutzgottheit der Flüsse
+** Ukrainian glosses
+
+* Sense s-2736380-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 73263ed34ce666dbd5c9371d312870d7e7cc38c0d3ad4ec2564b8c09491194c2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2736380-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kappa (japan. Flusskobold; in Flüssen und Sümpfen lebendes Fabelwesen mit tellerartiger Delle im Kopf, in der sich Wasser befinden muss, damit der Kappa nicht seine Kraft verliert)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2736380-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2736380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かはく
+** Accent accent-rd-2736380-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2736380-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かはく
+** Accent accent-rd-2736380-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2736380-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かわろう

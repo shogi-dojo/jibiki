@@ -1,0 +1,107 @@
+#+TITLE: 韓語
+#+JMDICT_ID: 2739850
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんご
+#+ROMAJI: kango
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2739850-001
+:PROPERTIES:
+:TEXT: 韓語
+:END:
+** Reading rd-2739850-001
+:PROPERTIES:
+:TEXT: かんご
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2739850-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5542e26baab3a38786b0bdb350df09bdffaad50d62e603b43c1baf0d9d1ec1e6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 韓国語
+** English glosses
+- Korean (language)
+** Ukrainian glosses
+*** uk-s-2739850-001-001
+:PROPERTIES:
+:END:
+- text :: корейська мова
+** Learner notes
+*** note-s-2739850-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2739850-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 韓語を勉強している友達がいる。
+- READING :: かんごをべんきょうしているともだちがいる。
+- UK :: У мене є друг, що вчить корейську.
+- FOCUS :: 韓語
+
+* Sense s-2739850-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 799889be0c334fcac8cad70cba61276c86a3784e2a6cb56666abadbd72658fbc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2739850-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Koreaans
+*** en-s-2739850-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Koreaanse taal
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2739850-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2739850-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かんご

@@ -1,0 +1,166 @@
+#+TITLE: 練り込む
+#+JMDICT_ID: 2738490
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねりこむ
+#+ROMAJI: nerikomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2738490-001
+:PROPERTIES:
+:TEXT: 練り込む
+:END:
+** Written form wf-2738490-002
+:PROPERTIES:
+:TEXT: 練込む
+:END:
+** Written form wf-2738490-003
+:PROPERTIES:
+:TEXT: 練りこむ
+:END:
+** Reading rd-2738490-001
+:PROPERTIES:
+:TEXT: ねりこむ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2738490-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9cae64b21211f79bc75c8064512e6b268e9e71c2812cec18a2498a1221ab79fa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5m
+- vt
+** English glosses
+- to knead into
+** Ukrainian glosses
+*** uk-s-2738490-001-001
+:PROPERTIES:
+:END:
+- text :: замісити в тісто; вмішати
+** Learner notes
+*** note-s-2738490-001-001
+:PROPERTIES:
+:END:
+- UK :: Додати до тіста й вимісити.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2738490-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 生地にチーズを練り込んで焼いた。
+- READING :: きじにちーずをねりこんでやいた。
+- UK :: Я вмішав сир у тісто й спік.
+- FOCUS :: 練り込んで
+
+* Sense s-2738490-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 722c2b4d2356fafd9a688f86d63549165078817411fdb96991aaab4cbb869d67
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2738490-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einmarschieren
+** Ukrainian glosses
+
+* Sense s-2738490-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5a8a1ca8a1a246bf49b595b9f62ea4625a5f1d2f59edffef0fc1223e43da9955
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2738490-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einkneten
+*** en-s-2738490-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einarbeiten
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2738490-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2738490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ねりこむ
+** Accent accent-rd-2738490-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2738490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ねりこむ
+** Accent accent-rd-2738490-001-003
+:PROPERTIES:
+:TARGET_ID: rd-2738490-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 4
+:PATTERN: odaka
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ねりこむ

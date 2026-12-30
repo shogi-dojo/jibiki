@@ -1,0 +1,138 @@
+#+TITLE: 竃馬
+#+JMDICT_ID: 2739200
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かまどうま
+#+ROMAJI: kamadouma
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2739200-001
+:PROPERTIES:
+:TEXT: 竃馬
+:END:
+** Written form wf-2739200-002
+:PROPERTIES:
+:TEXT: 竈馬
+:END:
+** Reading rd-2739200-001
+:PROPERTIES:
+:TEXT: かまどうま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2739200-002
+:PROPERTIES:
+:TEXT: カマドウマ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2739200-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 65c9652ca9a763af9c5aae9037e33fe7bf42fe6e1ee7e816f41dbee16e2f185c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- camel cricket (Diestrammena apicalis)
+- camelback cricket
+- cave cricket
+- spider cricket
+** Ukrainian glosses
+*** uk-s-2739200-001-001
+:PROPERTIES:
+:END:
+- text :: печерний цвіркун
+** Learner notes
+*** note-s-2739200-001-001
+:PROPERTIES:
+:END:
+- UK :: Diestrammena apicalis.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2739200-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 床下でカマドウマを見つけた。
+- READING :: ゆかしたでかまどうまをみつけた。
+- UK :: Під підлогою я знайшов печерного цвіркуна.
+- FOCUS :: カマドウマ
+
+* Sense s-2739200-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2f1523264cdcaff9990611d176ab9df5034b7177d0cf6f69ed9ae3d71024ee2d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2739200-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kamadouma
+*** en-s-2739200-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Diestrammena japonica
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2739200-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2739200-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かまどうま
+** Accent accent-rd-2739200-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2739200-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: カマドウマ
