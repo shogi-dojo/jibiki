@@ -1,0 +1,162 @@
+#+TITLE: 姦譎
+#+JMDICT_ID: 2702120
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんきつ
+#+ROMAJI: kankitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2702120-001
+:PROPERTIES:
+:TEXT: 姦譎
+:END:
+** Written form wf-2702120-002
+:PROPERTIES:
+:TEXT: 奸譎
+:END:
+** Reading rd-2702120-001
+:PROPERTIES:
+:TEXT: かんきつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2702120-002
+:PROPERTIES:
+:TEXT: かんけつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2702120-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 23b6861bd302ff16e3acb2bf3fdf470bed55829dc35ae20c69cb69ea95f47b29
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-na
+** English glosses
+- iniquity
+- wickedness
+- dishonesty
+** Ukrainian glosses
+*** uk-s-2702120-001-001
+:PROPERTIES:
+:END:
+- text :: підступність; лукавство; нечесність
+** Learner notes
+*** note-s-2702120-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2702120-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 物語の悪役は姦譎な家臣だ。
+- READING :: ものがたりのあくやくはかんきつなかしんだ。
+- UK :: Лиходій оповідання — підступний васал.
+- FOCUS :: 姦譎な
+
+* Sense s-2702120-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ea42af930b38b727be377a02ab64d5a139dc5039540d7b0b9c929f0d75b4cc8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2702120-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: boshafte Unehrlichkeit
+*** en-s-2702120-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: bösartige Verlogenheit
+** Ukrainian glosses
+
+* Sense s-2702120-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: abca8e0a31cabbe3eeb36d7eff1105e8a0a06678b26b8326965c28e012d1de1a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2702120-003-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: torticero
+*** en-s-2702120-003-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: falsario
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2702120-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2702120-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かんきつ
+** Accent accent-rd-2702120-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2702120-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かんけつ

@@ -1,0 +1,99 @@
+#+TITLE: 遺伝毒性
+#+JMDICT_ID: 2700870
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いでんどくせい
+#+ROMAJI: idendokusei
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2700870-001
+:PROPERTIES:
+:TEXT: 遺伝毒性
+:END:
+** Reading rd-2700870-001
+:PROPERTIES:
+:TEXT: いでんどくせい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2700870-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 09510e8829bc52a961aadeebdb46a94bf31f3709cf703b12c83d7060b86e8fb2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- genotoxicity
+- genetic toxicity
+** Ukrainian glosses
+*** uk-s-2700870-001-001
+:PROPERTIES:
+:END:
+- text :: генотоксичність
+** Learner notes
+*** note-s-2700870-001-001
+:PROPERTIES:
+:END:
+- UK :: Медицина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2700870-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新しい薬の遺伝毒性を調べた。
+- READING :: あたらしいくすりのいでんどくせいをしらべた。
+- UK :: Перевірили генотоксичність нового препарату.
+- FOCUS :: 遺伝毒性
+
+* Sense s-2700870-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: eb1256bc00df20ea8d6f96c3f94c27c2398509fe51878a490c5355db01c6674d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2700870-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gentoxizität
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2700870-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2700870-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: いでんどくせい

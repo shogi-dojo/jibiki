@@ -1,0 +1,115 @@
+#+TITLE: 熱膨張
+#+JMDICT_ID: 2701710
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねつぼうちょう
+#+ROMAJI: netsubouchou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2701710-001
+:PROPERTIES:
+:TEXT: 熱膨張
+:END:
+** Reading rd-2701710-001
+:PROPERTIES:
+:TEXT: ねつぼうちょう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2701710-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9cd4fbdc53269886a97f805664494c458c14965eb78f6bd34819250b181d0c13
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- thermal expansion
+** Ukrainian glosses
+*** uk-s-2701710-001-001
+:PROPERTIES:
+:END:
+- text :: теплове розширення
+** Learner notes
+*** note-s-2701710-001-001
+:PROPERTIES:
+:END:
+- UK :: Фізика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2701710-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 線路には熱膨張のためのすき間がある。
+- READING :: せんろにはねつぼうちょうのためのすきまがある。
+- UK :: На залізничних коліях залишають зазори на теплове розширення.
+- FOCUS :: 熱膨張
+
+* Sense s-2701710-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 60db768457a425c97192dc708d0f7dd2e23157c97ee92b436829afcce8ce1cd8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701710-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wärmeausdehnung
+** Ukrainian glosses
+
+* Sense s-2701710-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 3f52d2f01dd12791ff83809a1a267c52f4ed4d0e7e407670dcb321af7141b398
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701710-003-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: hőtágulás
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2701710-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2701710-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ねつぼうちょう

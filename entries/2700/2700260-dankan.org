@@ -1,0 +1,139 @@
+#+TITLE: 段間
+#+JMDICT_ID: 2700260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だんかん
+#+ROMAJI: dankan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2700260-001
+:PROPERTIES:
+:TEXT: 段間
+:END:
+** Reading rd-2700260-001
+:PROPERTIES:
+:TEXT: だんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2700260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4884c2c654d1d4557e1c7fa7f6504ad1bbb692175c876aefe6882503250cecdb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-f
+** English glosses
+- interstage
+- inter-section
+** Ukrainian glosses
+*** uk-s-2700260-001-001
+:PROPERTIES:
+:END:
+- text :: міжступеневий (у ракеті тощо)
+** Learner notes
+*** note-s-2700260-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2700260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ロケットの段間には分離装置がある。
+- READING :: ろけっとのだんかんにはぶんりそうちがある。
+- UK :: Між ступенями ракети є механізм розділення.
+- FOCUS :: 段間
+
+* Sense s-2700260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 21a2adf08779664330e7e8f10e67c10559469f66b109dce13338b85e17e046c7
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- column space
+** Ukrainian glosses
+*** uk-s-2700260-002-001
+:PROPERTIES:
+:END:
+- text :: міжколонковий простір (у тексті)
+** Learner notes
+*** note-s-2700260-002-001
+:PROPERTIES:
+:END:
+- UK :: Друкарство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2700260-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4e78e435c736b75c211a1056a6bf183990b7f3397dcc3c0bb6611ff0bd935c58
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2700260-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Abstand zwischen Stufen
+** Ukrainian glosses
+
+* Sense s-2700260-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 78fa2f6ae0e5a6a0403d085c9267647a53d0be7b2ae44d58822900a08e228de0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2700260-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zwischenraum zwischen Stufen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2700260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2700260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: だんかん

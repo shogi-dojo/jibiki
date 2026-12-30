@@ -1,0 +1,233 @@
+#+TITLE: 梵
+#+JMDICT_ID: 2704550
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぼん
+#+ROMAJI: bon
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2704550-001
+:PROPERTIES:
+:TEXT: 梵
+:END:
+** Reading rd-2704550-001
+:PROPERTIES:
+:TEXT: ぼん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2704550-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e50b2f1a962af05380c00e3fb4f76f8406eaf322cafcc9ac1fb2f4021e94cf14
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Brahman (ultimate reality of the universe in Hinduism)
+- Brahma
+** Ukrainian glosses
+*** uk-s-2704550-001-001
+:PROPERTIES:
+:END:
+- text :: Брахман (першооснова всесвіту в індуїзмі)
+** Learner notes
+*** note-s-2704550-001-001
+:PROPERTIES:
+:END:
+- UK :: Релігія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2704550-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: インド哲学では梵と我は一つだと考える。
+- READING :: いんどてつがくではぼんとがはひとつだとかんがえる。
+- UK :: В індійській філософії вважають, що Брахман і Атман — одне.
+- FOCUS :: 梵
+
+* Sense s-2704550-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5ddb841792e3b8cdd51f1c25bbf0456a60602f9e6a1d0b0c1b1a221510ea5ab8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Brahma (Hindu creator god)
+** Ukrainian glosses
+*** uk-s-2704550-002-001
+:PROPERTIES:
+:END:
+- text :: Брахма (індуїстський бог-творець)
+** Learner notes
+*** note-s-2704550-002-001
+:PROPERTIES:
+:END:
+- UK :: Релігія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2704550-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9c478eb35008f55ee38b496b81612abf3e646988ad8932418fbc8b12eed8afb3
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- abbr
+*** Cross-references
+- 梵語
+** English glosses
+- Sanskrit
+** Ukrainian glosses
+*** uk-s-2704550-003-001
+:PROPERTIES:
+:END:
+- text :: санскрит
+** Learner notes
+*** note-s-2704550-003-001
+:PROPERTIES:
+:END:
+- UK :: Скорочення.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2704550-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: b6d76559a8c68e34c3f7da636afbbef84effd45fb3454ed82aebe197b880c021
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2704550-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brahman
+*** en-s-2704550-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Weltseele
+*** en-s-2704550-004-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: göttliche Kraft
+** Ukrainian glosses
+
+* Sense s-2704550-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 914508a42c68af835deccb1a46d9e6fd8bd87a5175d84a1451deb2f778575cb1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2704550-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Brahma
+*** en-s-2704550-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: der Schöpfer
+** Ukrainian glosses
+
+* Sense s-2704550-006
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 6
+:SOURCE_FINGERPRINT: c40f0c4a62efb6ebf051cf805cdd248425d21abade52be1d0a7cf4fbb1630230
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2704550-006-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: indisch
+*** en-s-2704550-006-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: sankritisch (als Präfix)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2704550-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2704550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぼん
+** Accent accent-rd-2704550-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2704550-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぼん

@@ -1,0 +1,158 @@
+#+TITLE: お電話
+#+JMDICT_ID: 2701830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おでんわ
+#+ROMAJI: odenwa
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2701830-001
+:PROPERTIES:
+:TEXT: お電話
+:END:
+** Written form wf-2701830-002
+:PROPERTIES:
+:TEXT: 御電話
+:END:
+*** Information
+- sK
+** Reading rd-2701830-001
+:PROPERTIES:
+:TEXT: おでんわ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2701830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cbf86db38286ddc3ad44c100aa0db37be914d8dd64f327b4ea849b0212364522
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+*** Cross-references
+- 電話・1
+** English glosses
+- telephone call
+** Ukrainian glosses
+*** uk-s-2701830-001-001
+:PROPERTIES:
+:END:
+- text :: телефонний дзвінок
+** Learner notes
+*** note-s-2701830-001-001
+:PROPERTIES:
+:END:
+- UK :: Ввічливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2701830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先ほどお電話をいただいた田中です。
+- READING :: さきほどおでんわをいただいたたなかです。
+- UK :: Це Танака, ви мені щойно телефонували.
+- FOCUS :: お電話
+
+* Sense s-2701830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2b96ae263aec755a14efb2266d90c8a8d2cf5e3ba748db275f98a0dbc9af09e3
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+** English glosses
+- telephone (device)
+** Ukrainian glosses
+*** uk-s-2701830-002-001
+:PROPERTIES:
+:END:
+- text :: телефон (апарат)
+** Learner notes
+*** note-s-2701830-002-001
+:PROPERTIES:
+:END:
+- UK :: Ввічливе.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2701830-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1c3b1ddef350d3cd8a676a068ced1e0ea4d0dff7298a4f34996f83e9632fc945
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701830-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Telefon
+** Ukrainian glosses
+
+* Sense s-2701830-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fb8a009975ea224ee694e0af778a28b6a2bb97be5c7a1d0a1c0f762eecb6b6b7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701830-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anruf
+*** en-s-2701830-004-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Telefonanruf
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2701830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2701830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: おでんわ

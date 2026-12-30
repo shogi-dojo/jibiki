@@ -1,0 +1,126 @@
+#+TITLE: 醤油粕
+#+JMDICT_ID: 2703350
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょうゆかす
+#+ROMAJI: shouyukasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2703350-001
+:PROPERTIES:
+:TEXT: 醤油粕
+:END:
+** Written form wf-2703350-002
+:PROPERTIES:
+:TEXT: しょうゆ粕
+:END:
+*** Information
+- sK
+** Written form wf-2703350-003
+:PROPERTIES:
+:TEXT: 醤油かす
+:END:
+*** Information
+- sK
+** Reading rd-2703350-001
+:PROPERTIES:
+:TEXT: しょうゆかす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2703350-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 3180c3e7101a355af0ddafb56b01f299e4f26353fc02cdb737f170c7c00ce882
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- soy sauce lees
+- soy sauce cake
+** Ukrainian glosses
+*** uk-s-2703350-001-001
+:PROPERTIES:
+:END:
+- text :: макуха від соєвого соусу
+** Learner notes
+*** note-s-2703350-001-001
+:PROPERTIES:
+:END:
+- UK :: Харчі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2703350-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 醤油粕は家畜のえさになる。
+- READING :: しょうゆかすはかちくのえさになる。
+- UK :: Макуху від соєвого соусу згодовують худобі.
+- FOCUS :: 醤油粕
+
+* Sense s-2703350-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c4c2290c96d8d4df556bd85392ef638c485479099295df389d23a39da11fd70f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2703350-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sojatrub
+*** en-s-2703350-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sojaschlamm
+*** en-s-2703350-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Rückstand beim Auspressen unraffinierter Sojasoße
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2703350-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2703350-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: しょうゆかす

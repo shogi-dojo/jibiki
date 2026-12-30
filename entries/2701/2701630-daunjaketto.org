@@ -1,0 +1,123 @@
+#+TITLE: ダウンジャケット
+#+JMDICT_ID: 2701630
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ダウンジャケット
+#+ROMAJI: daunjaketto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2701630-001
+:PROPERTIES:
+:TEXT: ダウンジャケット
+:NO_KANJI: false
+:END:
+** Reading rd-2701630-002
+:PROPERTIES:
+:TEXT: ダウン・ジャケット
+:NO_KANJI: false
+:END:
+
+* Sense s-2701630-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1fddb0682a77cf24a937b259157103f55d123b0bfce110579771012ba9e86290
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2701630-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- down jacket
+- quilted down coat
+** Ukrainian glosses
+*** uk-s-2701630-001-001
+:PROPERTIES:
+:END:
+- text :: пуховик
+** Learner notes
+*** note-s-2701630-001-001
+:PROPERTIES:
+:END:
+- UK :: Одяг.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2701630-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬はダウンジャケットが欠かせない。
+- READING :: ふゆはだうんじゃけっとがかかせない。
+- UK :: Узимку без пуховика не обійтися.
+- FOCUS :: ダウンジャケット
+
+* Sense s-2701630-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 234a05a5e2ae7e0b8bc1dab8885c88ce7dea1c658ece72dab9d0e94368502ee1
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701630-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: donsjas
+** Ukrainian glosses
+
+* Sense s-2701630-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9026c161cde91013ab9ea13c7803df33ba8ece3359a57d54796763cd73eeaf44
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2701630-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Daunenjacke
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2701630-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2701630-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ダウンジャケット

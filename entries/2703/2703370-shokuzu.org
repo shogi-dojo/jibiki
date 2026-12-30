@@ -1,0 +1,146 @@
+#+TITLE: 食酢
+#+JMDICT_ID: 2703370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しょくず
+#+ROMAJI: shokuzu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2703370-001
+:PROPERTIES:
+:TEXT: 食酢
+:END:
+** Written form wf-2703370-002
+:PROPERTIES:
+:TEXT: 食醋
+:END:
+*** Information
+- sK
+** Reading rd-2703370-001
+:PROPERTIES:
+:TEXT: しょくず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2703370-002
+:PROPERTIES:
+:TEXT: しょくす
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2703370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e9a2362f33f184d13fd4abdf4039860bd7550b438bd3977dcfe395a5a50cbca
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vinegar
+- table vinegar
+** Ukrainian glosses
+*** uk-s-2703370-001-001
+:PROPERTIES:
+:END:
+- text :: харчовий оцет
+** Learner notes
+*** note-s-2703370-001-001
+:PROPERTIES:
+:END:
+- UK :: Харчі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2703370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 食酢を使ってピクルスを作った。
+- READING :: しょくずをつかってぴくるすをつくった。
+- UK :: Я зробив мариновані огірки на харчовому оцті.
+- FOCUS :: 食酢
+
+* Sense s-2703370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3268a7b2f174d6e97df9f3a1dedc1d3fbffc30038cfc46c4f09de0aeef2f42c8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2703370-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {cul.} tafelazijn
+** Ukrainian glosses
+
+* Sense s-2703370-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5a31257384a6ab89d493a2049eed9f4f97ec07e19ad4d0ba9ac8b32955d7cadc
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2703370-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Speiseessig
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2703370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2703370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: しょくず
+** Accent accent-rd-2703370-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2703370-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: しょくす
