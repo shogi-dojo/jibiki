@@ -1,0 +1,124 @@
+#+TITLE: 蝌蚪文字
+#+JMDICT_ID: 2714750
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かともんじ
+#+ROMAJI: katomonji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2714750-001
+:PROPERTIES:
+:TEXT: 蝌蚪文字
+:END:
+** Reading rd-2714750-001
+:PROPERTIES:
+:TEXT: かともんじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2714750-002
+:PROPERTIES:
+:TEXT: かともじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2714750-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: cfc92ffca679cd3801200c6f4fc3b8bec15bfec77b8322d0e9bb65ba04078539
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 篆字
+** English glosses
+- ancient seal-script character
+** Ukrainian glosses
+*** uk-s-2714750-001-001
+:PROPERTIES:
+:END:
+- text :: кедоу (давнє китайське письмо, схоже на пуголовків)
+** Learner notes
+*** note-s-2714750-001-001
+:PROPERTIES:
+:END:
+- UK :: Писемність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2714750-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 古い竹簡に蝌蚪文字が書かれていた。
+- READING :: ふるいちくかんにかともんじがかかれていた。
+- UK :: На давніх бамбукових планках було письмо кедоу.
+- FOCUS :: 蝌蚪文字
+
+* Sense s-2714750-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 620f327d49f539cee1e42536c92653e57913d47871778517e851c8ea3e9e519d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2714750-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Zeichen im Kato-Stil der Kalligraphie
+** Ukrainian glosses
+
+* Sense s-2714750-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 5e578eff0ec0187278ef90dd9b513cc52e58ebe5b745eb085becea04de1faf13
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2714750-003-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: древнейшие китайские иероглифы (в древних надписях)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2714750-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2714750-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: かともじ

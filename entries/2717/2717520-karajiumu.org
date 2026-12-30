@@ -1,0 +1,120 @@
+#+TITLE: カラジウム
+#+JMDICT_ID: 2717520
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: カラジウム
+#+ROMAJI: karajiumu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2717520-001
+:PROPERTIES:
+:TEXT: カラジウム
+:NO_KANJI: false
+:END:
+** Reading rd-2717520-002
+:PROPERTIES:
+:TEXT: カラディウム
+:NO_KANJI: false
+:END:
+
+* Sense s-2717520-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 21ee9b07a29c3d150257141a0ac4f965051acb26698bb57c096add67fba2d6ef
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2717520-001-001
+:PROPERTIES:
+:LANG: lat
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- caladium (esp. species Caladium bicolor)
+** Ukrainian glosses
+*** uk-s-2717520-001-001
+:PROPERTIES:
+:END:
+- text :: каладіум (особл. Caladium bicolor)
+** Learner notes
+*** note-s-2717520-001-001
+:PROPERTIES:
+:END:
+- UK :: Рослина.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2717520-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 窓辺にカラジウムの鉢を置いた。
+- READING :: まどべにからじうむのはちをおいた。
+- UK :: Я поставив на підвіконня вазон із каладіумом.
+- FOCUS :: カラジウム
+
+* Sense s-2717520-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: da57113b002d6b33ce29ac47bb132fe91e0d97e0fe71eadd5a9be85a92cce3a8
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2717520-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kaladie
+*** en-s-2717520-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Buntwurz
+*** en-s-2717520-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Caladium (eine Zierpflanze)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2717520-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2717520-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: カラジウム

@@ -1,0 +1,97 @@
+#+TITLE: 湖風
+#+JMDICT_ID: 2719950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こふう
+#+ROMAJI: kofuu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2719950-001
+:PROPERTIES:
+:TEXT: 湖風
+:END:
+** Reading rd-2719950-001
+:PROPERTIES:
+:TEXT: こふう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2719950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6b51385f7e060de205ec9ef892bde64277bd947da44fc91631d9422dd7e4dd8e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- lake wind
+- lake breeze
+** Ukrainian glosses
+*** uk-s-2719950-001-001
+:PROPERTIES:
+:END:
+- text :: озерний бриз
+** Learner notes
+*** note-s-2719950-001-001
+:PROPERTIES:
+:END:
+- UK :: Метеорологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2719950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昼は湖から湖風が吹いて涼しい。
+- READING :: ひるはみずうみからこふうがふいてすずしい。
+- UK :: Удень з озера дме бриз, і прохолодно.
+- FOCUS :: 湖風
+
+* Pronunciation
+** Accent accent-rd-2719950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2719950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: こふう
+** Accent accent-rd-2719950-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2719950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: こふう

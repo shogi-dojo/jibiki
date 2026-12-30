@@ -1,0 +1,117 @@
+#+TITLE: インサイドリポート
+#+JMDICT_ID: 2716960
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: インサイドリポート
+#+ROMAJI: insaidoripooto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2716960-001
+:PROPERTIES:
+:TEXT: インサイドリポート
+:NO_KANJI: false
+:END:
+** Reading rd-2716960-002
+:PROPERTIES:
+:TEXT: インサイドレポート
+:NO_KANJI: false
+:END:
+** Reading rd-2716960-003
+:PROPERTIES:
+:TEXT: インサイド・リポート
+:NO_KANJI: false
+:END:
+** Reading rd-2716960-004
+:PROPERTIES:
+:TEXT: インサイド・レポート
+:NO_KANJI: false
+:END:
+
+* Sense s-2716960-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4f88429e1fd81de105928a130e4a24bd00cf5d2b486bd196606b69a59a299b90
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- col
+*** Language sources
+**** Language source ls-s-2716960-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: inside report
+** English glosses
+- revealing reportage
+- exposé of insider information
+** Ukrainian glosses
+*** uk-s-2716960-001-001
+:PROPERTIES:
+:END:
+- text :: викривальний репортаж; інсайдерська розповідь
+** Learner notes
+*** note-s-2716960-001-001
+:PROPERTIES:
+:END:
+- UK :: Медіа, розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2716960-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雑誌に会社のインサイドリポートが載った。
+- READING :: ざっしにかいしゃのいんさいどりぽーとがのった。
+- UK :: У журналі вийшов викривальний репортаж про компанію.
+- FOCUS :: インサイドリポート
+
+* Sense s-2716960-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c200cfb12814df566641cc5ed6c6223cfe6643ddd0b7bb41c62dcf75e93cd942
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2716960-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Insiderbericht
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2716960-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2716960-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 9
+:DROP_AFTER: 7
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: インサイドリポート

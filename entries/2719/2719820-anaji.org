@@ -1,0 +1,147 @@
+#+TITLE: あなじ
+#+JMDICT_ID: 2719820
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あなじ
+#+ROMAJI: anaji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2719820-001
+:PROPERTIES:
+:TEXT: あなじ
+:NO_KANJI: false
+:END:
+** Reading rd-2719820-002
+:PROPERTIES:
+:TEXT: あなぜ
+:NO_KANJI: false
+:END:
+
+* Sense s-2719820-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 733dd1f5c7083eb0699b3a7c6fcad2492e58f1f5f6bf5a196f766481a82d9425
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Dialects
+- ksb
+** English glosses
+- northwesterly winter wind
+** Ukrainian glosses
+*** uk-s-2719820-001-001
+:PROPERTIES:
+:END:
+- text :: анаджі (північно-західний зимовий вітер)
+** Learner notes
+*** note-s-2719820-001-001
+:PROPERTIES:
+:END:
+- UK :: Метеорологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2719820-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 冬になるとあなじが吹いて海が荒れる。
+- READING :: ふゆになるとあなじがふいてうみがあれる。
+- UK :: Узимку дме анаджі, і море штормить.
+- FOCUS :: あなじ
+
+* Sense s-2719820-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 74960b65334472389b29892c3da6d8f28ead4adaa06ec0a70e7c20aabfaebc8c
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2719820-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cauro
+*** en-s-2719820-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: coro
+*** en-s-2719820-002-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: galerna
+*** en-s-2719820-002-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: regañón
+*** en-s-2719820-002-005
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: viento invernal que sopla del noroeste
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2719820-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2719820-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: あなじ
+** Accent accent-rd-2719820-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2719820-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: あなぜ

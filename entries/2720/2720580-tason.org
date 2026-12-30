@@ -1,0 +1,116 @@
+#+TITLE: 他損
+#+JMDICT_ID: 2720580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たそん
+#+ROMAJI: tason
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2720580-001
+:PROPERTIES:
+:TEXT: 他損
+:END:
+** Reading rd-2720580-001
+:PROPERTIES:
+:TEXT: たそん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2720580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 33cf076aeda1fff361573b3afece1771fe3151436d89ef790de6905da29efc03
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 自損
+** English glosses
+- injury caused by a second party
+- damage caused by another person
+** Ukrainian glosses
+*** uk-s-2720580-001-001
+:PROPERTIES:
+:END:
+- text :: шкода, заподіяна іншою стороною
+** Learner notes
+*** note-s-2720580-001-001
+:PROPERTIES:
+:END:
+- UK :: Страхування.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2720580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 保険は他損の場合にも使える。
+- READING :: ほけんはたそんのばあいにもつかえる。
+- UK :: Страховка діє й тоді, коли шкоди завдала інша сторона.
+- FOCUS :: 他損
+
+* Sense s-2720580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2273a0ab51e3291b09b104d3b709f796498f267a41d487538282b2a96b8d45d7
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2720580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: fremdverursachter Schaden
+*** en-s-2720580-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: von einer anderen Person verursachte Verletzung
+*** en-s-2720580-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fremdschaden
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2720580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2720580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: たそん

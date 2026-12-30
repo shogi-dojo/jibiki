@@ -1,0 +1,109 @@
+#+TITLE: 代用漢字
+#+JMDICT_ID: 2721480
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: だいようかんじ
+#+ROMAJI: daiyoukanji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2721480-001
+:PROPERTIES:
+:TEXT: 代用漢字
+:END:
+** Reading rd-2721480-001
+:PROPERTIES:
+:TEXT: だいようかんじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2721480-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9803f4372c56547d96d57e29e4fc8511abd0ef725e85260980ec7e82241f146
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- e.g. 両 for 輛
+*** Cross-references
+- 常用漢字
+** English glosses
+- substitute kanji
+*** en-s-2721480-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: jōyō kanji used in place of a non-jōyō kanji
+** Ukrainian glosses
+*** uk-s-2721480-001-001
+:PROPERTIES:
+:END:
+- text :: замінний ієрогліф (знак зі списку джьойо замість позаспискового)
+** Learner notes
+*** note-s-2721480-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2721480-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 新聞では難しい漢字の代わりに代用漢字を使う。
+- READING :: しんぶんではむずかしいかんじのかわりにだいようかんじをつかう。
+- UK :: У газетах замість складних ієрогліфів використовують замінні.
+- FOCUS :: 代用漢字
+
+* Sense s-2721480-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: c81670b788068f89a27bba8a9b5d82c3812a8a3d6c24805e73c2f57db99cf23e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2721480-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gleichlautendes bzw. bedeutungsähnliches Jōyō-Kanji, welches als Ersatz für ein eigentlich zu schreibendes Nicht-Jōyō-Kanji verwendet wird
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2721480-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2721480-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: だいようかんじ

@@ -1,0 +1,120 @@
+#+TITLE: 校区
+#+JMDICT_ID: 2719860
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうく
+#+ROMAJI: kouku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2719860-001
+:PROPERTIES:
+:TEXT: 校区
+:END:
+** Reading rd-2719860-001
+:PROPERTIES:
+:TEXT: こうく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2719860-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ee67adb3fdab9b5bd82985b38e1f3159a60a2cdb6b18ab8170b17b3649a06383
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Dialects
+- ksb
+*** Cross-references
+- 学区
+** English glosses
+- school district
+- school area
+** Ukrainian glosses
+*** uk-s-2719860-001-001
+:PROPERTIES:
+:END:
+- text :: шкільний округ
+** Learner notes
+*** note-s-2719860-001-001
+:PROPERTIES:
+:END:
+- UK :: Освіта.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2719860-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 僕の家はこの小学校の校区にある。
+- READING :: ぼくのいえはこのしょうがっこうのこうくにある。
+- UK :: Мій будинок у шкільному окрузі цієї початкової школи.
+- FOCUS :: 校区
+
+* Sense s-2719860-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1baa04e768cf5c7e5f506ec472495087c78cfb0d0f964339b91626c468a654d5
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2719860-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: schooldistrict
+** Ukrainian glosses
+
+* Sense s-2719860-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: bd45c607c33a7c2ef2a698defaa16b7ca65756cea3f9cf840d5c03d5bb2db933
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2719860-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schulbezirk (insbes. in Westjapan)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2719860-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2719860-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: こうく
