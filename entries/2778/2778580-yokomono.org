@@ -29,7 +29,6 @@
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 1
 :SOURCE_FINGERPRINT: 786656b75efb5811f7c82e6ea38b441d2a1ac17015f51620c1a65c4ade61c240
-:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -48,21 +47,12 @@
 - UK :: Книжне.
 - LEVEL :: advanced
 - REGISTER :: neutral
-** Examples
-*** ex-2778580-001-001
-:PROPERTIES:
-:LEVEL: neutral
-:REGISTER: neutral
-:END:
-- JA :: 床の間に横物の掛け軸を掛けた。
-- READING :: とこのまによこもののかけじくをかけた。
-- UK :: У ніші токонома повісили горизонтальний сувій.
-- FOCUS :: 横物
 
 * Sense s-2778580-002
 :PROPERTIES:
 :SOURCE_SENSE_INDEX: 2
 :SOURCE_FINGERPRINT: 309d59c9573289b8f6e8bf06b5593758e91d10abeb406f4edd6ae50133e116f8
+:LEARNER_PRIORITY: primary
 :END:
 ** JMdict metadata
 *** Parts of speech
@@ -81,6 +71,16 @@
 - UK :: Мистецтво.
 - LEVEL :: advanced
 - REGISTER :: neutral
+** Examples
+*** ex-2778580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 床の間に横物の掛け軸を掛けた。
+- READING :: とこのまによこもののかけじくをかけた。
+- UK :: У ніші токонома повісили горизонтальний сувій.
+- FOCUS :: 横物
 
 * Sense s-2778580-003
 :PROPERTIES:
