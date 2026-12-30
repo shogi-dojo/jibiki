@@ -1,0 +1,141 @@
+#+TITLE: 紅花隠元
+#+JMDICT_ID: 2761260
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: べにばないんげん
+#+ROMAJI: benibanaingen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2761260-001
+:PROPERTIES:
+:TEXT: 紅花隠元
+:END:
+** Reading rd-2761260-001
+:PROPERTIES:
+:TEXT: べにばないんげん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2761260-002
+:PROPERTIES:
+:TEXT: ベニバナインゲン
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2761260-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: be5aaff92364b96b486090334317b0fbb802d9580ce0e63655524162792be9cd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 花豆・はなまめ
+** English glosses
+- scarlet runner bean (Phaseolus coccineus)
+** Ukrainian glosses
+*** uk-s-2761260-001-001
+:PROPERTIES:
+:END:
+- text :: квасоля вогненно-червона
+** Learner notes
+*** note-s-2761260-001-001
+:PROPERTIES:
+:END:
+- UK :: Phaseolus coccineus.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2761260-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ベニバナインゲンの赤い花が咲いた。
+- READING :: べにばないんげんのあかいはながさいた。
+- UK :: Розквітли червоні квіти вогненної квасолі.
+- FOCUS :: ベニバナインゲン
+
+* Sense s-2761260-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5df7def2405530bc2afb2cb9d22804d6c3ee03f22d0c1d514c789cc5bfe91775
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2761260-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Feuerbohne
+*** en-s-2761260-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Scharlachbohne
+*** en-s-2761260-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Phaseolus coccineus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2761260-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2761260-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: べにばないんげん
+** Accent accent-rd-2761260-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2761260-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ベニバナインゲン

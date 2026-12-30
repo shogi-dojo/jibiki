@@ -1,0 +1,103 @@
+#+TITLE: 刮ぐ
+#+JMDICT_ID: 2765580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こそぐ
+#+ROMAJI: kosogu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2765580-001
+:PROPERTIES:
+:TEXT: 刮ぐ
+:END:
+** Reading rd-2765580-001
+:PROPERTIES:
+:TEXT: こそぐ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2765580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f9514458fb64a797f92df23c3da121816d3d171bab290cfd1c60ffb94bdf2fd2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5g
+- vt
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 刮げる
+** English glosses
+- to scrape off
+- to shave off
+** Ukrainian glosses
+*** uk-s-2765580-001-001
+:PROPERTIES:
+:END:
+- text :: зіскоблити
+** Learner notes
+*** note-s-2765580-001-001
+:PROPERTIES:
+:END:
+- UK :: Діалектне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2765580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 鍋の焦げをこそいだ。
+- READING :: なべのこげをこそいだ。
+- UK :: Я зіскоблив пригар із каструлі.
+- FOCUS :: こそいだ
+
+* Sense s-2765580-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0ecfdfff717fc76da627631da4657e053c131f84f77fc82602bece2997542c9f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2765580-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: abschaben
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2765580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2765580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: こそぐ

@@ -1,0 +1,109 @@
+#+TITLE: 山折り
+#+JMDICT_ID: 2760000
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やまおり
+#+ROMAJI: yamaori
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2760000-001
+:PROPERTIES:
+:TEXT: 山折り
+:END:
+** Written form wf-2760000-002
+:PROPERTIES:
+:TEXT: 山折
+:END:
+** Reading rd-2760000-001
+:PROPERTIES:
+:TEXT: やまおり
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2760000-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 456fdbec718f6bedbce81133ce59855c3abfbb4f55a02fc1af00385ed9a0b308
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- mountain fold (origami)
+** Ukrainian glosses
+*** uk-s-2760000-001-001
+:PROPERTIES:
+:END:
+- text :: згин «гора»
+** Learner notes
+*** note-s-2760000-001-001
+:PROPERTIES:
+:END:
+- UK :: Орігамі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2760000-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 紙を山折りにしてください。
+- READING :: かみをやまおりにしてください。
+- UK :: Зігніть папір «горою».
+- FOCUS :: 山折り
+
+* Sense s-2760000-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d4a9b21c4dc486091bd284ec97e3a007fdf85b6ccf7d8f7973f6336fd9b342b0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2760000-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Bergfalte
+*** en-s-2760000-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Faltung nach außen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2760000-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2760000-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: やまおり

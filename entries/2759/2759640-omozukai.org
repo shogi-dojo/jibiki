@@ -1,0 +1,93 @@
+#+TITLE: 主遣い
+#+JMDICT_ID: 2759640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おもづかい
+#+ROMAJI: omozukai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2759640-001
+:PROPERTIES:
+:TEXT: 主遣い
+:END:
+** Written form wf-2759640-002
+:PROPERTIES:
+:TEXT: 主使い
+:END:
+** Reading rd-2759640-001
+:PROPERTIES:
+:TEXT: おもづかい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2759640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9b850e258e3d8c5a3f18db90c75b1661a60eb5caaf4ca17dffc8391e398af358
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 三人遣い
+** English glosses
+- chief puppeteer (bunraku)
+*** en-s-2759640-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: manipulates the head and right arm
+** Ukrainian glosses
+*** uk-s-2759640-001-001
+:PROPERTIES:
+:END:
+- text :: головний ляльковод
+** Learner notes
+*** note-s-2759640-001-001
+:PROPERTIES:
+:END:
+- UK :: Бунраку: керує головою й правою рукою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2759640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 主遣いは人形の頭と右手を動かす。
+- READING :: おもづかいはにんぎょうのあたまとみぎてをうごかす。
+- UK :: Головний ляльковод рухає головою й правою рукою ляльки.
+- FOCUS :: 主遣い
+
+* Pronunciation
+** Accent accent-rd-2759640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2759640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: おもづかい

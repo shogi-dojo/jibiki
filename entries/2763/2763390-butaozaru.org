@@ -1,0 +1,105 @@
+#+TITLE: 豚尾猿
+#+JMDICT_ID: 2763390
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶたおざる
+#+ROMAJI: butaozaru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2763390-001
+:PROPERTIES:
+:TEXT: 豚尾猿
+:END:
+** Reading rd-2763390-001
+:PROPERTIES:
+:TEXT: ぶたおざる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2763390-002
+:PROPERTIES:
+:TEXT: ブタオザル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2763390-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b051b3c9dd38c53a8f930663b85b5bd085903af6366b6206badb5fb92ec21ada
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- pig-tailed macaque (Macaca nemestrina)
+** Ukrainian glosses
+*** uk-s-2763390-001-001
+:PROPERTIES:
+:END:
+- text :: свинохвоста макака
+** Learner notes
+*** note-s-2763390-001-001
+:PROPERTIES:
+:END:
+- UK :: Macaca nemestrina.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2763390-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ブタオザルは東南アジアの森にすむ。
+- READING :: ぶたおざるはとうなんあじあのもりにすむ。
+- UK :: Свинохвоста макака живе в лісах Південно-Східної Азії.
+- FOCUS :: ブタオザル
+
+* Pronunciation
+** Accent accent-rd-2763390-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2763390-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ぶたおざる
+** Accent accent-rd-2763390-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2763390-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ブタオザル

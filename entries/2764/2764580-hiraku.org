@@ -1,0 +1,96 @@
+#+TITLE: 平句
+#+JMDICT_ID: 2764580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ひらく
+#+ROMAJI: hiraku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2764580-001
+:PROPERTIES:
+:TEXT: 平句
+:END:
+** Reading rd-2764580-001
+:PROPERTIES:
+:TEXT: ひらく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2764580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 528255a741d90da896bcd0e8dd40b9b8160ba5ab6dd0f47b29ffa5059c878b09
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ordinary verse of a renga (i.e. not the first three verses or the last verse)
+** Ukrainian glosses
+*** uk-s-2764580-001-001
+:PROPERTIES:
+:END:
+- text :: звичайна строфа ренґи
+** Learner notes
+*** note-s-2764580-001-001
+:PROPERTIES:
+:END:
+- UK :: Не перші три й не остання.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2764580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 連歌の平句を作る練習をした。
+- READING :: れんがのひらくをつくるれんしゅうをした。
+- UK :: Я вправлявся у складанні звичайних строф ренґи.
+- FOCUS :: 平句
+
+* Pronunciation
+** Accent accent-rd-2764580-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2764580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ひらく
+** Accent accent-rd-2764580-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2764580-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: ひらく
