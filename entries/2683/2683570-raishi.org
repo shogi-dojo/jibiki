@@ -1,0 +1,83 @@
+#+TITLE: 櫑子
+#+JMDICT_ID: 2683570
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: らいし
+#+ROMAJI: raishi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2683570-001
+:PROPERTIES:
+:TEXT: 櫑子
+:END:
+** Written form wf-2683570-002
+:PROPERTIES:
+:TEXT: 罍子
+:END:
+** Reading rd-2683570-001
+:PROPERTIES:
+:TEXT: らいし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2683570-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c6ea1754a680df0c61a156cb487215d33617f734d20c2e9c14a1dd7eb54069c8
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- tall container resembling a serving table (used for serving sake, confectionery, etc.)
+** Ukrainian glosses
+*** uk-s-2683570-001-001
+:PROPERTIES:
+:END:
+- text :: райші (висока посудина-підставка для частувань)
+** Learner notes
+*** note-s-2683570-001-001
+:PROPERTIES:
+:END:
+- UK :: Старовинний предмет придворного побуту: на ній подавали саке, солодощі чи фрукти; трапляється в описах обрядів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2683570-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 櫑子に菓子を盛って客に出した。
+- READING :: らいしにかしをもってきゃくにだした。
+- UK :: Солодощі виклали на райші й подали гостям.
+- FOCUS :: 櫑子
+
+* Pronunciation
+** Accent accent-rd-2683570-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2683570-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: らいし

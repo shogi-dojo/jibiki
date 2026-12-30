@@ -1,0 +1,99 @@
+#+TITLE: 圏界面
+#+JMDICT_ID: 2679320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: けんかいめん
+#+ROMAJI: kenkaimen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2679320-001
+:PROPERTIES:
+:TEXT: 圏界面
+:END:
+** Reading rd-2679320-001
+:PROPERTIES:
+:TEXT: けんかいめん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2679320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: df767f163774bc87175888e3980c3df8b6534232afde47840a60e864106f4b1b
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 対流圏界面
+** English glosses
+- tropopause
+** Ukrainian glosses
+*** uk-s-2679320-001-001
+:PROPERTIES:
+:END:
+- text :: тропопауза
+** Learner notes
+*** note-s-2679320-001-001
+:PROPERTIES:
+:END:
+- UK :: Ширше — межа між шарами атмосфери, але здебільшого саме межа тропосфери; повна назва 対流圏界面.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2679320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ジェット気流は圏界面の近くを吹いている。
+- READING :: じぇっときりゅうはけんかいめんのちかくをふいている。
+- UK :: Струменева течія проходить поблизу тропопаузи.
+- FOCUS :: 圏界面
+
+* Sense s-2679320-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3ef658bb6af4b548881e3b7fdd97128a0d54c8702b4970dc3d28f5ba399f1f56
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2679320-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Tropopause (atmosphärische Schicht zwischen Troposphäre und Stratosphäre)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2679320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2679320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: けんかいめん

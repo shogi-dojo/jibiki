@@ -1,0 +1,116 @@
+#+TITLE: 腸石
+#+JMDICT_ID: 2679510
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ちょうせき
+#+ROMAJI: chouseki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2679510-001
+:PROPERTIES:
+:TEXT: 腸石
+:END:
+** Reading rd-2679510-001
+:PROPERTIES:
+:TEXT: ちょうせき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2679510-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 53606dcc44d72f0bef0be5d9fd3421457354e7ff7974dd2b3a2c5e757b9ef1b1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 糞石・1
+** English glosses
+- enterolith
+- intestinal calculus
+** Ukrainian glosses
+*** uk-s-2679510-001-001
+:PROPERTIES:
+:END:
+- text :: ентероліт; кишковий камінь
+** Learner notes
+*** note-s-2679510-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне утворення, частіше описане у тварин, напр. у коней; може спричинити кишкову непрохідність.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2679510-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 腸石が原因で腸閉塞が起きることがある。
+- READING :: ちょうせきがげんいんでちょうへいそくがおきることがある。
+- UK :: Ентероліт може спричинити кишкову непрохідність.
+- FOCUS :: 腸石
+
+* Sense s-2679510-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 642f918d1abd056858c0b3a5dc1df218bbdaed196f300394f537f25187e7d315
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2679510-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Darmstein
+*** en-s-2679510-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kotstein
+*** en-s-2679510-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Enterolith
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2679510-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2679510-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ちょうせき

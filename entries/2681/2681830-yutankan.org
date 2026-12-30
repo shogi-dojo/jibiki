@@ -1,0 +1,130 @@
+#+TITLE: 輸胆管
+#+JMDICT_ID: 2681830
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ゆたんかん
+#+ROMAJI: yutankan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2681830-001
+:PROPERTIES:
+:TEXT: 輸胆管
+:END:
+** Reading rd-2681830-001
+:PROPERTIES:
+:TEXT: ゆたんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2681830-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 02e405222d80d8a738ddfc03c9f1f49a1667b66a308559de8ec0a37b40fb73d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bile duct
+** Ukrainian glosses
+*** uk-s-2681830-001-001
+:PROPERTIES:
+:END:
+- text :: жовчна протока; жовчовивідна протока
+** Learner notes
+*** note-s-2681830-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідковживаний анатомічний термін; у сучасній медицині звичайно кажуть 胆管.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2681830-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 輸胆管が詰まると黄疸が出る。
+- READING :: ゆたんかんがつまるとおうだんがでる。
+- UK :: Коли жовчна протока закупорюється, з'являється жовтяниця.
+- FOCUS :: 輸胆管
+
+* Sense s-2681830-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3cadb24242bb6359921901ba4e2452dcf8dc91bc69201589670c5c8af3740e08
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2681830-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallengang
+*** en-s-2681830-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallenweg
+*** en-s-2681830-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ductus biliferus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2681830-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2681830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゆたんかん
+** Accent accent-rd-2681830-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2681830-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゆたんかん

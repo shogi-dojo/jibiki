@@ -1,0 +1,113 @@
+#+TITLE: 肝管
+#+JMDICT_ID: 2686230
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かんかん
+#+ROMAJI: kankan
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2686230-001
+:PROPERTIES:
+:TEXT: 肝管
+:END:
+** Reading rd-2686230-001
+:PROPERTIES:
+:TEXT: かんかん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2686230-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9760ae8ac53bf6d512ed16295c45b137d443fe65e04c4a5501e7e3396cc96af1
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hepatic duct
+** Ukrainian glosses
+*** uk-s-2686230-001-001
+:PROPERTIES:
+:END:
+- text :: печінкова протока
+** Learner notes
+*** note-s-2686230-001-001
+:PROPERTIES:
+:END:
+- UK :: Анатомічний термін; права й ліва протоки зливаються в загальну 総肝管.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2686230-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 左右の肝管は合流して総肝管となる。
+- READING :: さゆうのかんかんはごうりゅうしてそうかんかんとなる。
+- UK :: Права й ліва печінкові протоки зливаються в загальну печінкову протоку.
+- FOCUS :: 肝管
+
+* Sense s-2686230-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 87382c89b47b179fc686514a56c36cb9243a7c1925c36e2d6c280d1ef1273cdb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2686230-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Lebergang
+*** en-s-2686230-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Gallengang
+*** en-s-2686230-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ductus hepaticus
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2686230-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2686230-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かんかん

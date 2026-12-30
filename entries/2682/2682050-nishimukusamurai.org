@@ -1,0 +1,112 @@
+#+TITLE: 二四六九士
+#+JMDICT_ID: 2682050
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: にしむくさむらい
+#+ROMAJI: nishimukusamurai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2682050-001
+:PROPERTIES:
+:TEXT: 二四六九士
+:END:
+** Written form wf-2682050-002
+:PROPERTIES:
+:TEXT: 西向く侍
+:END:
+** Written form wf-2682050-003
+:PROPERTIES:
+:TEXT: 西向く士
+:END:
+** Written form wf-2682050-004
+:PROPERTIES:
+:TEXT: 西向くさむらい
+:END:
+*** Information
+- sK
+** Reading rd-2682050-001
+:PROPERTIES:
+:TEXT: にしむくさむらい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2682050-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b7b30f18abb39d908aceb3d7cdbf25eede017bdb884499eeae226098ab063036
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- exp
+*** Sense information
+- 士 represents November as it can be decomposed into 十一 (11)
+** English glosses
+- nishimuku samurai (mnemonic for remembering the months with fewer than 31 days)
+** Ukrainian glosses
+*** uk-s-2682050-001-001
+:PROPERTIES:
+:END:
+- text :: «ніші-муку самурай» (мнемоніка для місяців, коротших за 31 день)
+** Learner notes
+*** note-s-2682050-001-001
+:PROPERTIES:
+:END:
+- UK :: 2, 4, 6, 9 читаються «ні-ші-му-ку», а ієрогліф 士 (самурай) складено з 十 і 一, тобто 11.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2682050-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 二四六九士と覚えれば、小の月を忘れない。
+- READING :: にしむくさむらいとおぼえれば、しょうのつきをわすれない。
+- UK :: Якщо запам'ятати «ніші-муку самурай», не забудеш, які місяці короткі.
+- FOCUS :: 二四六九士
+
+* Pronunciation
+** Accent accent-rd-2682050-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2682050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: にしむくさむらい
+** Accent accent-rd-2682050-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2682050-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: にしむくさむらい

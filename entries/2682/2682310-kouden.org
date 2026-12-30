@@ -1,0 +1,79 @@
+#+TITLE: 耕田
+#+JMDICT_ID: 2682310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうでん
+#+ROMAJI: kouden
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2682310-001
+:PROPERTIES:
+:TEXT: 耕田
+:END:
+** Reading rd-2682310-001
+:PROPERTIES:
+:TEXT: こうでん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2682310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d381c786075df1ae415d983d2895ebde95e7621a266abed4b5b3982c8304f9f9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cultivated field (for rice, etc.)
+** Ukrainian glosses
+*** uk-s-2682310-001-001
+:PROPERTIES:
+:END:
+- text :: оброблене поле; оброблюване рисове поле
+** Learner notes
+*** note-s-2682310-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне слово; протилежне — 休耕田 (поле, яке не обробляють) чи 耕作放棄地.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2682310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 村の耕田は年々減っている。
+- READING :: むらのこうでんはねんねんへっている。
+- UK :: Оброблених полів у селі щороку меншає.
+- FOCUS :: 耕田
+
+* Pronunciation
+** Accent accent-rd-2682310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2682310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: こうでん

@@ -1,0 +1,124 @@
+#+TITLE: 黒豚
+#+JMDICT_ID: 2684660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くろぶた
+#+ROMAJI: kurobuta
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2684660-001
+:PROPERTIES:
+:TEXT: 黒豚
+:END:
+** Written form wf-2684660-002
+:PROPERTIES:
+:TEXT: 黒ブタ
+:END:
+*** Information
+- sK
+** Reading rd-2684660-001
+:PROPERTIES:
+:TEXT: くろぶた
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2684660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0ca89560c58115caee54369039da6533c75e753b898880b9ef7478f5f69ad4ea
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- バークシャー・1
+** English glosses
+- Berkshire pig
+- black pig
+** Ukrainian glosses
+*** uk-s-2684660-001-001
+:PROPERTIES:
+:END:
+- text :: чорна свиня; беркширська порода свиней
+** Learner notes
+*** note-s-2684660-001-001
+:PROPERTIES:
+:END:
+- UK :: За японським стандартом позначку 黒豚 можна ставити лише на м'ясо чистої беркширської породи; особливо славиться свинина з префектури Каґошіма.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2684660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 黒豚のとんかつは柔らかくておいしい。
+- READING :: くろぶたのとんかつはやわらかくておいしい。
+- UK :: Тонкацу з чорної свинини м'яке й смачне.
+- FOCUS :: 黒豚
+
+* Sense s-2684660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: f05f418698ab9f6283d98a81e20e475f4c6750f2db55c1284cb7a2f0e7995e5e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2684660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Berkshire-Schwein
+** Ukrainian glosses
+
+* Sense s-2684660-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 620addf15dca2b824678eb01f10192f2715aee3d0d6f33a17041ecbca7460709
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2684660-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fleisch eines Berkshire-Schweines
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2684660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2684660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: くろぶた

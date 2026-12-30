@@ -1,0 +1,88 @@
+#+TITLE: 葺き
+#+JMDICT_ID: 2682240
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ぶき
+#+ROMAJI: buki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2682240-001
+:PROPERTIES:
+:TEXT: 葺き
+:END:
+** Written form wf-2682240-002
+:PROPERTIES:
+:TEXT: 葺
+:END:
+** Reading rd-2682240-001
+:PROPERTIES:
+:TEXT: ぶき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2682240-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bbd1b67fca9d6e6be634a19e74ccf330e4f81a9cd5de2b3ad3a263bded867366
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- suf
+** English glosses
+- roofing
+- roofed with
+- thatching
+- thatched with
+- shingling
+- shingled with
+** Ukrainian glosses
+*** uk-s-2682240-001-001
+:PROPERTIES:
+:END:
+- text :: покритий (чим); з покрівлею з…
+** Learner notes
+*** note-s-2682240-001-001
+:PROPERTIES:
+:END:
+- UK :: Озвончена форма ふき після назви матеріалу: 瓦葺き «під черепицею», 茅葺き «під стріхою», トタン葺き «під бляхою».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2682240-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 村には茅葺きの家が残っている。
+- READING :: むらにはかやぶきのいえがのこっている。
+- UK :: У селі ще збереглися хати під солом'яною стріхою.
+- FOCUS :: 葺き
+
+* Pronunciation
+** Accent accent-rd-2682240-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2682240-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ぶき

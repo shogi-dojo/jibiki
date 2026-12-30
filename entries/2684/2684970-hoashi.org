@@ -1,0 +1,109 @@
+#+TITLE: 帆足
+#+JMDICT_ID: 2684970
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ほあし
+#+ROMAJI: hoashi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2684970-001
+:PROPERTIES:
+:TEXT: 帆足
+:END:
+** Written form wf-2684970-002
+:PROPERTIES:
+:TEXT: 帆脚
+:END:
+** Reading rd-2684970-001
+:PROPERTIES:
+:TEXT: ほあし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2684970-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 533ab60c23324afc8ca86b296cfdc9428612986229aba8e127e3d47142d5acfa
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- rope that ties the lower end of the sail to the hull (on a Japanese-style ship)
+** Ukrainian glosses
+*** uk-s-2684970-001-001
+:PROPERTIES:
+:END:
+- text :: шкот (на японському вітрильнику); мотузка нижнього краю вітрила
+** Learner notes
+*** note-s-2684970-001-001
+:PROPERTIES:
+:END:
+- UK :: Мотузка, що кріпить нижній край вітрила до корпусу судна; натягуючи чи послаблюючи її, змінюють положення вітрила.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2684970-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 帆足を引いて、帆の向きを変えた。
+- READING :: ほあしをひいて、ほのむきをかえた。
+- UK :: Натягнувши шкот, змінили положення вітрила.
+- FOCUS :: 帆足
+
+* Sense s-2684970-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 2ea16113f7654fdae51bed2ecf2623db544f8134f668b0b03a55ac6e28861689
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2684970-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Netz am unteren Ende des Segels eines japanischen Schiffes
+*** en-s-2684970-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Hoashi
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2684970-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2684970-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ほあし
