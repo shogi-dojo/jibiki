@@ -1,0 +1,106 @@
+#+TITLE: 渡独
+#+JMDICT_ID: 2747720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とどく
+#+ROMAJI: todoku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2747720-001
+:PROPERTIES:
+:TEXT: 渡独
+:END:
+** Reading rd-2747720-001
+:PROPERTIES:
+:TEXT: とどく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2747720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 805a9bea16fb0b86c63179b238856689554a9ce28b9c36e199c4dfe1ff9da2cf
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- vs
+** English glosses
+- going to Germany
+** Ukrainian glosses
+*** uk-s-2747720-001-001
+:PROPERTIES:
+:END:
+- text :: поїздка до Німеччини
+** Learner notes
+*** note-s-2747720-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2747720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 兄は医学を学ぶために渡独した。
+- READING :: あにはいがくをまなぶためにとどくした。
+- UK :: Брат поїхав до Німеччини вивчати медицину.
+- FOCUS :: 渡独した
+
+* Sense s-2747720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 87ec38b1aa5ff656c7a0acd4defee086f5ae64d4830f8668997413f70a09916d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2747720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Überfahrt nach Deutschland
+*** en-s-2747720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Übersiedelung nach Deutschland
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2747720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2747720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: とどく

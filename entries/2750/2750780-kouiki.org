@@ -1,0 +1,80 @@
+#+TITLE: 高域
+#+JMDICT_ID: 2750780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こういき
+#+ROMAJI: kouiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2750780-001
+:PROPERTIES:
+:TEXT: 高域
+:END:
+** Reading rd-2750780-001
+:PROPERTIES:
+:TEXT: こういき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2750780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 0b7aa920b5eeef58cf3e54182938a42f5bb551833cd9050d8d7488ff840907ee
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- adj-no
+** English glosses
+- high frequency
+- high-pass (e.g. filter)
+** Ukrainian glosses
+*** uk-s-2750780-001-001
+:PROPERTIES:
+:END:
+- text :: високочастотний
+** Learner notes
+*** note-s-2750780-001-001
+:PROPERTIES:
+:END:
+- UK :: Акустика.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2750780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: このスピーカーは高域の音がきれいだ。
+- READING :: このすぴーかーはこういきのおとがきれいだ。
+- UK :: У цієї колонки чисті високі частоти.
+- FOCUS :: 高域
+
+* Pronunciation
+** Accent accent-rd-2750780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2750780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: こういき
