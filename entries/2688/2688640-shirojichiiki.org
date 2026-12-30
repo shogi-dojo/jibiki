@@ -1,0 +1,80 @@
+#+TITLE: 白地地域
+#+JMDICT_ID: 2688640
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しろじちいき
+#+ROMAJI: shirojichiiki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2688640-001
+:PROPERTIES:
+:TEXT: 白地地域
+:END:
+** Reading rd-2688640-001
+:PROPERTIES:
+:TEXT: しろじちいき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2688640-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 9332327df2b86da347ed8eea1d07fb22889ede3811e139d6ad9c0bec1d13e2dd
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- area outside an urban planning zone
+- no land-use zoning area
+** Ukrainian glosses
+*** uk-s-2688640-001-001
+:PROPERTIES:
+:END:
+- text :: територія поза зонами містобудівного планування; незонована ділянка
+** Learner notes
+*** note-s-2688640-001-001
+:PROPERTIES:
+:END:
+- UK :: Термін землекористування: на картах такі ділянки лишають незафарбованими («білими»), тому обмежень на забудову там менше.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2688640-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この土地は白地地域なので、建物の制限が少ない。
+- READING :: このとちはしろじちいきなので、たてもののせいげんがすくない。
+- UK :: Ця ділянка не входить до жодної планувальної зони, тож обмежень на забудову мало.
+- FOCUS :: 白地地域
+
+* Pronunciation
+** Accent accent-rd-2688640-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2688640-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しろじちいき

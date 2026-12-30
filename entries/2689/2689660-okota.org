@@ -1,0 +1,104 @@
+#+TITLE: おこた
+#+JMDICT_ID: 2689660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: おこた
+#+ROMAJI: okota
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2689660-001
+:PROPERTIES:
+:TEXT: おこた
+:NO_KANJI: false
+:END:
+
+* Sense s-2689660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 6d53446911ea07a5d9b3375139c294d95d7899fd911eead981ae5779d4727d82
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- pol
+- fem
+*** Cross-references
+- 炬燵・こたつ
+** English glosses
+- kotatsu
+*** en-s-2689660-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: table over an electric heater (orig. a charcoal brazier in a floor well) with a hanging quilt that retains heat
+** Ukrainian glosses
+*** uk-s-2689660-001-001
+:PROPERTIES:
+:END:
+- text :: котацу (пестливо)
+** Learner notes
+*** note-s-2689660-001-001
+:PROPERTIES:
+:END:
+- UK :: Ласкаве, трохи жіноче чи дитяче слово для こたつ, низького столика з обігрівачем і ковдрою; звучить по-домашньому.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2689660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 寒い日はおこたに入ってみかんを食べるのが一番だ。
+- READING :: さむいひはおこたにはいってみかんをたべるのがいちばんだ。
+- UK :: У холодний день найкраще сидіти під котацу й їсти мандарини.
+- FOCUS :: おこた
+
+* Sense s-2689660-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6f4d99808d2b12fdb31afba425a472ee7929c54ee71c857467e5cf2d1d514220
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2689660-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Kotatsu (eine Art Fußwärmer unter einem Tisch mit einer Steppdecke darüber; frauenspr. höfl. Abk.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2689660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2689660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: おこた

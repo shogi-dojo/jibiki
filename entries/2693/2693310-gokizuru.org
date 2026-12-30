@@ -1,0 +1,147 @@
+#+TITLE: 合器蔓
+#+JMDICT_ID: 2693310
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ごきづる
+#+ROMAJI: gokizuru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2693310-001
+:PROPERTIES:
+:TEXT: 合器蔓
+:END:
+** Written form wf-2693310-002
+:PROPERTIES:
+:TEXT: 合子草
+:END:
+** Written form wf-2693310-003
+:PROPERTIES:
+:TEXT: 御器蔓
+:END:
+** Reading rd-2693310-001
+:PROPERTIES:
+:TEXT: ごきづる
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2693310-002
+:PROPERTIES:
+:TEXT: ゴキヅル
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2693310-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 616a49929950b54aa20c1a35200de53eb1b5f53cadf27e20c9f3d769bf9d131d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Actinostemma lobatum (plant of the family Cucurbitaceae)
+** Ukrainian glosses
+*** uk-s-2693310-001-001
+:PROPERTIES:
+:END:
+- text :: актиностема лопатева (рослина родини гарбузових)
+** Learner notes
+*** note-s-2693310-001-001
+:PROPERTIES:
+:END:
+- UK :: Однорічна витка ліана вологих берегів; плід розкривається, як кришка, — звідси назва від 合器 «посудина з кришкою».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2693310-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 川辺の草むらにゴキヅルが絡みついていた。
+- READING :: かわべのくさむらにごきづるがからみついていた。
+- UK :: Прибережну траву обплела актиностема.
+- FOCUS :: ゴキヅル
+
+* Pronunciation
+** Accent accent-rd-2693310-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2693310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ごきづる
+** Accent accent-rd-2693310-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2693310-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ごきづる
+** Accent accent-rd-2693310-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2693310-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゴキヅル
+** Accent accent-rd-2693310-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2693310-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ゴキヅル

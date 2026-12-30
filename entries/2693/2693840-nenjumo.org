@@ -1,0 +1,123 @@
+#+TITLE: 念珠藻
+#+JMDICT_ID: 2693840
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ねんじゅも
+#+ROMAJI: nenjumo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2693840-001
+:PROPERTIES:
+:TEXT: 念珠藻
+:END:
+** Reading rd-2693840-001
+:PROPERTIES:
+:TEXT: ねんじゅも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2693840-002
+:PROPERTIES:
+:TEXT: ネンジュモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2693840-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1571864a19da78675a93b063c069764755e33a3571a7e5f9877b12cae003c7de
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- nostoc
+** Ukrainian glosses
+*** uk-s-2693840-001-001
+:PROPERTIES:
+:END:
+- text :: носток (ціанобактерія)
+** Learner notes
+*** note-s-2693840-001-001
+:PROPERTIES:
+:END:
+- UK :: Утворює драглисті грудочки; відомий вид — イシクラゲ, що з'являється на землі після дощу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2693840-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 雨の後、地面にネンジュモが現れた。
+- READING :: あめのあと、じめんにねんじゅもがあらわれた。
+- UK :: Після дощу на землі з'явився носток.
+- FOCUS :: ネンジュモ
+
+* Sense s-2693840-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 272260d5928abec997e582198aefc0bc306058af145611302f37400f974dc281
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2693840-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Nostoc
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2693840-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2693840-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ねんじゅも
+** Accent accent-rd-2693840-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2693840-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ネンジュモ

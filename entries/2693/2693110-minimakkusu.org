@@ -1,0 +1,80 @@
+#+TITLE: ミニマックス
+#+JMDICT_ID: 2693110
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ミニマックス
+#+ROMAJI: minimakkusu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2693110-001
+:PROPERTIES:
+:TEXT: ミニマックス
+:NO_KANJI: false
+:END:
+
+* Sense s-2693110-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4eec6c4bc156cdf426335b82f7cc52d6f333261e7d4a1515cf53b20e43252b41
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- math
+** English glosses
+- minimax
+** Ukrainian glosses
+*** uk-s-2693110-001-001
+:PROPERTIES:
+:END:
+- text :: мінімакс (у математиці)
+** Learner notes
+*** note-s-2693110-001-001
+:PROPERTIES:
+:END:
+- UK :: Найменше з максимальних значень функції; протилежне поняття — マキシミン «максимін».
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2693110-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 57fcfbc7e8d8825b937fe50a52e233864fe025c7eb9dbeec5931dd29c166e4d3
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- minimax (in game theory)
+** Ukrainian glosses
+*** uk-s-2693110-002-001
+:PROPERTIES:
+:END:
+- text :: мінімакс; мінімаксна стратегія (у теорії ігор)
+** Learner notes
+*** note-s-2693110-002-001
+:PROPERTIES:
+:END:
+- UK :: Стратегія мінімізації найбільших можливих втрат; в іграх і програмуванні — ミニマックス法, алгоритм пошуку ходу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2693110-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 将棋のプログラムにはミニマックス法が使われている。
+- READING :: しょうぎのぷろぐらむにはみにまっくすほうがつかわれている。
+- UK :: У програмах для гри в сьоґі застосовують мінімаксний метод.
+- FOCUS :: ミニマックス
+

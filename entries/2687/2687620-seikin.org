@@ -1,0 +1,80 @@
+#+TITLE: 静菌
+#+JMDICT_ID: 2687620
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいきん
+#+ROMAJI: seikin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2687620-001
+:PROPERTIES:
+:TEXT: 静菌
+:END:
+** Reading rd-2687620-001
+:PROPERTIES:
+:TEXT: せいきん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2687620-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fa2261476bbab161f1d2ba7d4ef0902ffbbefd85fe8a24f341857dca213c4f70
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bacteriostasis
+- bacteriostatic
+** Ukrainian glosses
+*** uk-s-2687620-001-001
+:PROPERTIES:
+:END:
+- text :: бактеріостаз; бактеріостатичний
+** Learner notes
+*** note-s-2687620-001-001
+:PROPERTIES:
+:END:
+- UK :: На відміну від 殺菌, мікробів не вбиває, а лише стримує їхнє розмноження; часто трапляється на етикетках засобів.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2687620-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この保存料には静菌作用がある。
+- READING :: このほぞんりょうにはせいきんさようがある。
+- UK :: Цей консервант має бактеріостатичну дію.
+- FOCUS :: 静菌
+
+* Pronunciation
+** Accent accent-rd-2687620-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2687620-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せいきん

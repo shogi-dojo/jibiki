@@ -1,0 +1,171 @@
+#+TITLE: 相整う
+#+JMDICT_ID: 2691540
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいととのう
+#+ROMAJI: aitotonou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2691540-001
+:PROPERTIES:
+:TEXT: 相整う
+:END:
+** Written form wf-2691540-002
+:PROPERTIES:
+:TEXT: 相調う
+:END:
+** Reading rd-2691540-001
+:PROPERTIES:
+:TEXT: あいととのう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2691540-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01a41227bbc5eeda9639918f1a8bfc249f10aeda399ebdd234ba45b7b641b1da
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- v5u
+- vi
+*** Miscellaneous and register
+- form
+*** Cross-references
+- 整う・1
+** English glosses
+- to be prepared
+- to be arranged
+- to be done
+- to be in order
+- to be put in order
+** Ukrainian glosses
+*** uk-s-2691540-001-001
+:PROPERTIES:
+:END:
+- text :: бути підготовленим; бути влаштованим; бути в порядку
+** Learner notes
+*** note-s-2691540-001-001
+:PROPERTIES:
+:END:
+- UK :: Урочисто-офіційний варіант 整う; типовий для оголошень і запрошень: 準備相整いました — усе готово.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2691540-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 式の準備が相整いましたので、皆様ご着席ください。
+- READING :: しきのじゅんびがあいととのいましたので、みなさまごちゃくせきください。
+- UK :: Підготовку до церемонії завершено, тож просимо всіх зайняти місця.
+- FOCUS :: 相整いました
+
+* Sense s-2691540-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 8c8ddfab6a711ee17d0a6cfcbfb1385cba8af331c3533f8e044d1be673d7cddb
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691540-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: abgeschlossen sein (Vorbereitungendas Heiratsarrangement)
+** Ukrainian glosses
+
+* Sense s-2691540-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: f266d395dc19de5eef5347d7fe5617d42a18c67c2dbed0e870cb653ec4fadaa4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691540-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in Ordnung sein
+*** en-s-2691540-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geordnet sein
+** Ukrainian glosses
+
+* Sense s-2691540-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 6ea42e366b7ce9750062a0a5b297316d2a984672fb49dcde9627ba4d5cca7901
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691540-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: harmonisieren
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2691540-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2691540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいととのう
+** Accent accent-rd-2691540-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2691540-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいととのう

@@ -1,0 +1,139 @@
+#+TITLE: 塩場菜
+#+JMDICT_ID: 2693660
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しばな
+#+ROMAJI: shibana
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2693660-001
+:PROPERTIES:
+:TEXT: 塩場菜
+:END:
+** Reading rd-2693660-001
+:PROPERTIES:
+:TEXT: しばな
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2693660-002
+:PROPERTIES:
+:TEXT: シバナ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2693660-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: fb32916bf67833b5fd0a0302cad947fb39a9de9031b2892b87cd6b686faca13f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Triglochin maritima var. asiatica (variety of seaside arrowgrass)
+** Ukrainian glosses
+*** uk-s-2693660-001-001
+:PROPERTIES:
+:END:
+- text :: тризубець приморський (азійський різновид)
+** Learner notes
+*** note-s-2693660-001-001
+:PROPERTIES:
+:END:
+- UK :: Вузьколисті купинки на солончаках; рослина містить ціаногенні сполуки, тож сирою вона отруйна для худоби.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2693660-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: シバナは塩性湿地に生える草だ。
+- READING :: しばなはえんせいしっちにはえるくさだ。
+- UK :: Тризубець приморський — трава, що росте на солончаках.
+- FOCUS :: シバナ
+
+* Pronunciation
+** Accent accent-rd-2693660-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2693660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しばな
+** Accent accent-rd-2693660-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2693660-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: しばな
+** Accent accent-rd-2693660-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2693660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シバナ
+** Accent accent-rd-2693660-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2693660-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: シバナ

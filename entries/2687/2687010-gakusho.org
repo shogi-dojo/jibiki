@@ -1,0 +1,111 @@
+#+TITLE: 楽所
+#+JMDICT_ID: 2687010
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: がくしょ
+#+ROMAJI: gakusho
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2687010-001
+:PROPERTIES:
+:TEXT: 楽所
+:END:
+** Reading rd-2687010-001
+:PROPERTIES:
+:TEXT: がくしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2687010-002
+:PROPERTIES:
+:TEXT: がくそ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2687010-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c9bcf5c3bc5a2d611d86ed1ff05dbd5cc15d01b0b4ce27c711e53f3ded1a4b4a
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 雅楽・ががく
+** English glosses
+- gagaku training place (Heian era)
+** Ukrainian glosses
+*** uk-s-2687010-001-001
+:PROPERTIES:
+:END:
+- text :: придворна школа музики ґаґаку (доба Хейан)
+** Learner notes
+*** note-s-2687010-001-001
+:PROPERTIES:
+:END:
+- UK :: Історична установа при імператорському дворі, де навчали й виконували ґаґаку; пор. 雅楽寮 — офіційне відомство музики.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2687010-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 平安時代、宮中には楽所が置かれていた。
+- READING :: へいあんじだい、きゅうちゅうにはがくしょがおかれていた。
+- UK :: У добу Хейан при імператорському дворі діяла школа придворної музики.
+- FOCUS :: 楽所
+
+* Sense s-2687010-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 1a3c69f8a14bbbc5ab3cd90712d65417f2e5e63e0e2ada4036e595dd4d7157b8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- place for playing instruments
+** Ukrainian glosses
+*** uk-s-2687010-002-001
+:PROPERTIES:
+:END:
+- text :: місце для гри на музичних інструментах; місце музикантів
+** Learner notes
+*** note-s-2687010-002-001
+:PROPERTIES:
+:END:
+- UK :: Наприклад, відведене місце біля сцени, де сидять музиканти під час церемонії чи вистави.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2687010-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2687010-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: がくしょ

@@ -1,0 +1,133 @@
+#+TITLE: 数珠藻
+#+JMDICT_ID: 2693690
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅずも
+#+ROMAJI: juzumo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2693690-001
+:PROPERTIES:
+:TEXT: 数珠藻
+:END:
+** Reading rd-2693690-001
+:PROPERTIES:
+:TEXT: じゅずも
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2693690-002
+:PROPERTIES:
+:TEXT: ジュズモ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2693690-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 80aea148cfeb23891bba9e6275501fca82669f838e0c7f678fcccf7d51ef563d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Chaetomorpha algae
+- Chaeto
+** Ukrainian glosses
+*** uk-s-2693690-001-001
+:PROPERTIES:
+:END:
+- text :: хетоморфа (нитчаста зелена водорість)
+** Learner notes
+*** note-s-2693690-001-001
+:PROPERTIES:
+:END:
+- UK :: Клітини в нитках нагадують намистини; в акваріумістиці її тримають, щоб вона поглинала зайві поживні речовини.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2693690-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 水槽にジュズモを入れて水質を安定させる。
+- READING :: すいそうにじゅずもをいれてすいしつをあんていさせる。
+- UK :: В акваріум кладуть хетоморфу, щоб стабілізувати якість води.
+- FOCUS :: ジュズモ
+
+* Sense s-2693690-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4c031477884b1c070de8a498ef7800c64704aa13f45e7bb7f533827bfd7b46f2
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 念珠藻
+** English glosses
+- nostoc
+** Ukrainian glosses
+*** uk-s-2693690-002-001
+:PROPERTIES:
+:END:
+- text :: носток (ціанобактерія)
+** Learner notes
+*** note-s-2693690-002-001
+:PROPERTIES:
+:END:
+- UK :: У цьому значенні частіше вживають назву 念珠藻.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2693690-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2693690-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: じゅずも
+** Accent accent-rd-2693690-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2693690-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ジュズモ

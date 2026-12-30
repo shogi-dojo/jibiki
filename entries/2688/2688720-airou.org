@@ -1,0 +1,136 @@
+#+TITLE: 藍蝋
+#+JMDICT_ID: 2688720
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいろう
+#+ROMAJI: airou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2688720-001
+:PROPERTIES:
+:TEXT: 藍蝋
+:END:
+** Written form wf-2688720-002
+:PROPERTIES:
+:TEXT: 藍蠟
+:END:
+*** Information
+- sK
+** Reading rd-2688720-001
+:PROPERTIES:
+:TEXT: あいろう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2688720-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 56aa788678b336cd652fbb8b67538e064c95fa8aa30f47de9797712632dfc8f5
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- indigo wax
+*** en-s-2688720-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: cylindrical shape made from indigo dye froth, often by boiling the froth with caustic soda, used for coloring paintings, etc.
+** Ukrainian glosses
+*** uk-s-2688720-001-001
+:PROPERTIES:
+:END:
+- text :: індиговий віск; брусочок фарби з піни індиго
+** Learner notes
+*** note-s-2688720-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційна фарба для живопису й розпису: піну з чанів індиго виварюють і формують у циліндрики, які потім розтирають з водою.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2688720-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 日本画では藍蝋を水に溶かして青色を出す。
+- READING :: にほんがではあいろうをみずにとかしてあおいろをだす。
+- UK :: У японському живописі індиговий віск розчиняють у воді, щоб отримати синій колір.
+- FOCUS :: 藍蝋
+
+* Sense s-2688720-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e033be76bec76ace97d6e648ca306e46275d297416e91cbb73fbdd3f2a5442cf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2688720-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Airō
+*** en-s-2688720-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: in Stangenform verarbeitete Indigofarbe
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2688720-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2688720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいろう
+** Accent accent-rd-2688720-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2688720-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいろう

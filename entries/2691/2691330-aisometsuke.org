@@ -1,0 +1,139 @@
+#+TITLE: 藍染め付け
+#+JMDICT_ID: 2691330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あいそめつけ
+#+ROMAJI: aisometsuke
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2691330-001
+:PROPERTIES:
+:TEXT: 藍染め付け
+:END:
+** Written form wf-2691330-002
+:PROPERTIES:
+:TEXT: 藍染付け
+:END:
+** Reading rd-2691330-001
+:PROPERTIES:
+:TEXT: あいそめつけ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2691330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5e7bfff2dfea2841bc5c341dd1e4215b0f0f4b958e3515ad33ebcd6885076d05
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 染め付け・2
+** English glosses
+- indigo-colored ceramics
+- indigo-patterned cloth
+** Ukrainian glosses
+*** uk-s-2691330-001-001
+:PROPERTIES:
+:END:
+- text :: кераміка з індиговим розписом; тканина з візерунком індиго
+** Learner notes
+*** note-s-2691330-001-001
+:PROPERTIES:
+:END:
+- UK :: Рідкісне слово; про синьо-білу порцеляну з розписом під глазур'ю частіше кажуть просто 染付.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2691330-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母の家には古い藍染め付けの皿がたくさんある。
+- READING :: そぼのいえにはふるいあいそめつけのさらがたくさんある。
+- UK :: У бабусиному домі багато старих тарілок з індиговим розписом.
+- FOCUS :: 藍染め付け
+
+* Sense s-2691330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fe71da9b4abe9b4ac989b7c0cd16554befa0f91d7fd4c3cee00d7fc433e28a02
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691330-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: blau gefärbter Stoff
+** Ukrainian glosses
+
+* Sense s-2691330-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 4f28b016724117b9d9e1b299756b99716d626d69cfa9c262a281493a99e8ec64
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2691330-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Keramik mit kobaltblauer Unterglasurbemalung
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2691330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2691330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいそめつけ
+** Accent accent-rd-2691330-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2691330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 4
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: あいそめつけ

@@ -1,0 +1,60 @@
+#+TITLE: ハンドリングノイズ
+#+JMDICT_ID: 2693580
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ハンドリングノイズ
+#+ROMAJI: handoringunoizu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2693580-001
+:PROPERTIES:
+:TEXT: ハンドリングノイズ
+:NO_KANJI: false
+:END:
+** Reading rd-2693580-002
+:PROPERTIES:
+:TEXT: ハンドリング・ノイズ
+:NO_KANJI: false
+:END:
+
+* Sense s-2693580-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ea0cd6464552d9441ac820bd09857f0c1e46884d3a10d72e7573ce510d60eb5c
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- handling noise (microphone)
+** Ukrainian glosses
+*** uk-s-2693580-001-001
+:PROPERTIES:
+:END:
+- text :: шум від дотику до мікрофона
+** Learner notes
+*** note-s-2693580-001-001
+:PROPERTIES:
+:END:
+- UK :: Зменшують амортизаційним тримачем (ショックマウント) або стійкою; важливо для запису подкастів і відео.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2693580-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: マイクを手で持つとハンドリングノイズが入りやすい。
+- READING :: まいくをてでもつとはんどりんぐのいずがはいりやすい。
+- UK :: Якщо тримати мікрофон у руці, легко записати шум від дотику.
+- FOCUS :: ハンドリングノイズ
+

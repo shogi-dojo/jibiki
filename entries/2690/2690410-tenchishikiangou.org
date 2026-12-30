@@ -1,0 +1,78 @@
+#+TITLE: 転置式暗号
+#+JMDICT_ID: 2690410
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てんちしきあんごう
+#+ROMAJI: tenchishikiangou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2690410-001
+:PROPERTIES:
+:TEXT: 転置式暗号
+:END:
+** Reading rd-2690410-001
+:PROPERTIES:
+:TEXT: てんちしきあんごう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2690410-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 1f357cb87b168c329f14bb5142b5c8b5434a083c3b3b7e1e64c1e44a77ed88a6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- transposition cipher
+** Ukrainian glosses
+*** uk-s-2690410-001-001
+:PROPERTIES:
+:END:
+- text :: шифр перестановки; перестановочний шифр
+** Learner notes
+*** note-s-2690410-001-001
+:PROPERTIES:
+:END:
+- UK :: Самі літери не змінюються, а лише переставляються за ключем; на відміну від 換字式暗号.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2690410-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 転置式暗号では、文字の順番だけを入れ替える。
+- READING :: てんちしきあんごうでは、もじのじゅんばんだけをいれかえる。
+- UK :: У шифрі перестановки змінюють лише порядок літер.
+- FOCUS :: 転置式暗号
+
+* Sense s-2690410-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d02b0bc722882c7b992b4dfd2ddaa2eb6745a45b36505e29e09f30b21af5161e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2690410-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Transpositionschiffre
+** Ukrainian glosses
