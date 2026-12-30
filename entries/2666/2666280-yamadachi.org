@@ -1,0 +1,134 @@
+#+TITLE: 山立ち
+#+JMDICT_ID: 2666280
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: やまだち
+#+ROMAJI: yamadachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2666280-001
+:PROPERTIES:
+:TEXT: 山立ち
+:END:
+** Written form wf-2666280-002
+:PROPERTIES:
+:TEXT: 山立
+:END:
+*** Information
+- io
+** Reading rd-2666280-001
+:PROPERTIES:
+:TEXT: やまだち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2666280-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dddb55c6d1ca33d343913cdb1dd59a997dc257eb44a40f6e9a77b9f5b51b09a4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bandit
+- brigand
+** Ukrainian glosses
+*** uk-s-2666280-001-001
+:PROPERTIES:
+:END:
+- text :: розбійник; лісовий грабіжник
+** Learner notes
+*** note-s-2666280-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле, трапляється в середньовічних оповідях; синонім 山賊.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2666280-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔、この峠には山立ちが出て旅人を襲ったという。
+- READING :: むかし、このとうげにはやまだちがでてたびびとをおそったという。
+- UK :: Кажуть, колись на цьому перевалі розбійники нападали на подорожніх.
+- FOCUS :: 山立ち
+
+* Sense s-2666280-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 14644ff8932e23f04be38e7cefcbf3db6ba714ba8771e090d81707b6b3339fa8
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- hunter
+** Ukrainian glosses
+*** uk-s-2666280-002-001
+:PROPERTIES:
+:END:
+- text :: мисливець (у горах)
+** Learner notes
+*** note-s-2666280-002-001
+:PROPERTIES:
+:END:
+- UK :: Старовинне й діалектне слово для мисливців, що полювали в горах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2666280-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: dc1c58bbfafd4a59de0b64de3bb3f0b5da7a5490cea5d4672020689ffaa6ce07
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- またぎ
+** English glosses
+- ancient hunting communities in Tōhoku
+** Ukrainian glosses
+*** uk-s-2666280-003-001
+:PROPERTIES:
+:END:
+- text :: давні мисливські громади Тохоку
+** Learner notes
+*** note-s-2666280-003-001
+:PROPERTIES:
+:END:
+- UK :: Історичні громади гірських мисливців північно-східної Японії, пов'язані з традицією матаґі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2666280-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2666280-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: やまだち

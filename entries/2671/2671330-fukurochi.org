@@ -1,0 +1,129 @@
+#+TITLE: 袋地
+#+JMDICT_ID: 2671330
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ふくろち
+#+ROMAJI: fukurochi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2671330-001
+:PROPERTIES:
+:TEXT: 袋地
+:END:
+** Reading rd-2671330-001
+:PROPERTIES:
+:TEXT: ふくろち
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2671330-002
+:PROPERTIES:
+:TEXT: ふくろじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2671330-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: bd793659f7159e11183a6b3a5f772c58e827197196c8a09749035975a93e8f2a
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- sacking
+- bagging
+** Ukrainian glosses
+*** uk-s-2671330-001-001
+:PROPERTIES:
+:END:
+- text :: мішковина; тканина для мішків
+** Learner notes
+*** note-s-2671330-001-001
+:PROPERTIES:
+:END:
+- UK :: Грубе полотно з джуту чи конопель; також тканина для підкладки кишень.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2671330-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7d3bcb189351a158eca7880111d6d011eadde1e76a9d45a10b683adc23b45908
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 裏地・2
+** English glosses
+- land that is surrounded by others' private property and is not directly accessible via public roads
+** Ukrainian glosses
+*** uk-s-2671330-002-001
+:PROPERTIES:
+:END:
+- text :: ділянка без виходу до дороги; оточена чужими землями ділянка
+** Learner notes
+*** note-s-2671330-002-001
+:PROPERTIES:
+:END:
+- UK :: Юридичний і рієлторський термін: власник має право проходу через сусідню землю (囲繞地通行権).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2671330-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 袋地は道路に面していないので、売るのが難しい。
+- READING :: ふくろちはどうろにめんしていないので、うるのがむずかしい。
+- UK :: Ділянку, оточену чужими землями, важко продати, бо до неї немає під'їзду з дороги.
+- FOCUS :: 袋地
+
+* Pronunciation
+** Accent accent-rd-2671330-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2671330-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ふくろち
+** Accent accent-rd-2671330-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2671330-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ふくろじ

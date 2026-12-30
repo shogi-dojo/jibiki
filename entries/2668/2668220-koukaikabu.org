@@ -1,0 +1,98 @@
+#+TITLE: 公開株
+#+JMDICT_ID: 2668220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こうかいかぶ
+#+ROMAJI: koukaikabu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2668220-001
+:PROPERTIES:
+:TEXT: 公開株
+:END:
+** Reading rd-2668220-001
+:PROPERTIES:
+:TEXT: こうかいかぶ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2668220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: d7faf25be2bb72215921ee19feb73d0acd2d92df4fd5b330811e0d144dae4116
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- publicly traded stock
+- stock listed on the stock exchange
+** Ukrainian glosses
+*** uk-s-2668220-001-001
+:PROPERTIES:
+:END:
+- text :: біржові акції; акції публічної компанії
+** Learner notes
+*** note-s-2668220-001-001
+:PROPERTIES:
+:END:
+- UK :: Акції, що вільно продаються на біржі; 新規公開株 — акції первинного розміщення (IPO).
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2668220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 公開株を購入するには証券口座が必要だ。
+- READING :: こうかいかぶをこうにゅうするにはしょうけんこうざがひつようだ。
+- UK :: Щоб купити біржові акції, потрібен брокерський рахунок.
+- FOCUS :: 公開株
+
+* Sense s-2668220-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9d7b21148e485d016325e9156307dfaced04777c4ea6f0e75f68dd8d8f0d2cfa
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2668220-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: offene Aktie
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2668220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2668220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: こうかいかぶ

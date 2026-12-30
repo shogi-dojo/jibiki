@@ -1,0 +1,161 @@
+#+TITLE: 廉々
+#+JMDICT_ID: 2668100
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かどかど
+#+ROMAJI: kadokado
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2668100-001
+:PROPERTIES:
+:TEXT: 廉々
+:END:
+** Written form wf-2668100-002
+:PROPERTIES:
+:TEXT: 廉廉
+:END:
+** Reading rd-2668100-001
+:PROPERTIES:
+:TEXT: かどかど
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2668100-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2f6d4ab56d605d691baadda7c0da7ff9aea0e60312b9c5e1e8b37d613b15dbae
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- each point
+- each part
+** Ukrainian glosses
+*** uk-s-2668100-001-001
+:PROPERTIES:
+:END:
+- text :: кожен пункт; кожна частина
+** Learner notes
+*** note-s-2668100-001-001
+:PROPERTIES:
+:END:
+- UK :: Книжне й рідковживане; ієрогліф 廉 тут означає «пункт, підстава», як у 〜の廉で «з причини».
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2668100-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 報告書の廉々に誤りがある。
+- READING :: ほうこくしょのかどかどにあやまりがある。
+- UK :: У звіті помилки трапляються мало не в кожному пункті.
+- FOCUS :: 廉々
+
+* Sense s-2668100-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 3a726de1ccaff5fc067733911adbfc8e633c71d59aaca5eda4e6a9c14c7911cd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2668100-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: a veces
+*** en-s-2668100-002-002
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: de vez en cuando
+*** en-s-2668100-002-003
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: en distintos lugares
+*** en-s-2668100-002-004
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: en diversos sitios
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2668100-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2668100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かどかど
+** Accent accent-rd-2668100-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2668100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かどかど
+** Accent accent-rd-2668100-001-003
+:PROPERTIES:
+:TARGET_ID: rd-2668100-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かどかど

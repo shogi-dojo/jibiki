@@ -1,0 +1,105 @@
+#+TITLE: 貸しビル
+#+JMDICT_ID: 2669370
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: かしビル
+#+ROMAJI: kashibiru
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2669370-001
+:PROPERTIES:
+:TEXT: 貸しビル
+:END:
+** Reading rd-2669370-001
+:PROPERTIES:
+:TEXT: かしビル
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2669370-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 12363ea943f06a39a482061fe45f6756c214e6ca41d8d3fb56203382069b8734
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- (office) building for rent
+** Ukrainian glosses
+*** uk-s-2669370-001-001
+:PROPERTIES:
+:END:
+- text :: будівля під оренду; орендований офісний центр
+** Learner notes
+*** note-s-2669370-001-001
+:PROPERTIES:
+:END:
+- UK :: Будинок, приміщення в якому здають фірмам і крамницям; власника називають 貸しビル業者.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2669370-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 駅前に新しい貸しビルが建った。
+- READING :: えきまえにあたらしいかしびるがたった。
+- UK :: Біля станції звели нову будівлю з приміщеннями під оренду.
+- FOCUS :: 貸しビル
+
+* Sense s-2669370-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ef28f55b53eaba506bb0c1778a5f79b2cc29f3ebfdcefa1a51cf05d037e9ffb2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2669370-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: zu mietendes Gebäude
+*** en-s-2669370-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Mietgebäude
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2669370-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2669370-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: かしビル

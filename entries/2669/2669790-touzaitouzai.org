@@ -1,0 +1,106 @@
+#+TITLE: 東西東西
+#+JMDICT_ID: 2669790
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: とうざいとうざい
+#+ROMAJI: touzaitouzai
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2669790-001
+:PROPERTIES:
+:TEXT: 東西東西
+:END:
+** Reading rd-2669790-001
+:PROPERTIES:
+:TEXT: とうざいとうざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2669790-002
+:PROPERTIES:
+:TEXT: とざいとうざい
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2669790-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: c7cea24bfb58b9d7cbb0a3d430769ed63f08a85324b0e4c6e9c360c56dcbdff4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- int
+** English glosses
+- ladies and gentlemen!
+- your attention, please!
+- roll up, roll up!
+** Ukrainian glosses
+*** uk-s-2669790-001-001
+:PROPERTIES:
+:END:
+- text :: шановне панство!; увага, увага!
+** Learner notes
+*** note-s-2669790-001-001
+:PROPERTIES:
+:END:
+- UK :: Традиційний вигук, яким починають вступне слово в кабукі, сумо чи вуличних виставах; часто вимовляють とざい、とうざい.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2669790-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「東西東西」と口上が始まった。
+- READING :: 「とうざいとうざい」とこうじょうがはじまった。
+- UK :: Пролунало «Шановне панство!» — і почалося вступне слово.
+- FOCUS :: 東西東西
+
+* Sense s-2669790-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: d6bde63ffb5e9d077fc64ddbb2b9d26dd494da9c6a2e32f7d71dd0211e0c8309
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2669790-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sehr geehrte Damen und Herren! (Anrede des Publikums im Theater etc.)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2669790-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2669790-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLLLLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: とうざいとうざい

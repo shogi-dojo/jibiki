@@ -1,0 +1,189 @@
+#+TITLE: ＩＯＣ
+#+JMDICT_ID: 2667900
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: アイオーシー
+#+ROMAJI: aiooshii
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2667900-001
+:PROPERTIES:
+:TEXT: ＩＯＣ
+:END:
+** Reading rd-2667900-001
+:PROPERTIES:
+:TEXT: アイ・オー・シー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2667900-002
+:PROPERTIES:
+:TEXT: アイオーシー
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- sk
+
+* Sense s-2667900-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2b48182219271ce1324c6e401ddd0e6dfbc8c8c007b7c708158c7b4a5c55213d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- International Olympic Committee
+- IOC
+** Ukrainian glosses
+*** uk-s-2667900-001-001
+:PROPERTIES:
+:END:
+- text :: МОК; Міжнародний олімпійський комітет
+** Learner notes
+*** note-s-2667900-001-001
+:PROPERTIES:
+:END:
+- UK :: Найчастіше значення абревіатури; повна назва — 国際オリンピック委員会.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2667900-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ＩＯＣは次の開催都市を発表した。
+- READING :: あいおーしーはつぎのかいさいとしをはっぴょうした。
+- UK :: МОК оголосив наступне місто-господаря Ігор.
+- FOCUS :: ＩＯＣ
+
+* Sense s-2667900-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 10ef56c6fd0b73e7e3d4c092ceb15eb4c02c56fa29ff81bd8fe09c11e2bec5de
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Intergovernmental Oceanographic Commission
+- IOC
+** Ukrainian glosses
+*** uk-s-2667900-002-001
+:PROPERTIES:
+:END:
+- text :: Міжурядова океанографічна комісія (ЮНЕСКО)
+** Learner notes
+*** note-s-2667900-002-001
+:PROPERTIES:
+:END:
+- UK :: Фахове значення; повна назва — 政府間海洋学委員会.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2667900-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 1a58bedcc53738317bbba80bbd92153b7b102a2c4931b5e34cbf535151e85664
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- input-output controller
+- IOC
+** Ukrainian glosses
+*** uk-s-2667900-003-001
+:PROPERTIES:
+:END:
+- text :: контролер вводу-виводу
+** Learner notes
+*** note-s-2667900-003-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютерний термін: пристрій, що керує обміном даних з периферією.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2667900-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: fa564c4f5d8d191b4209d277f1d9d588d5faee6293ceec52f39ce7ba02c73ddf
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2667900-004-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Internationaal Olympisch Comité
+*** en-s-2667900-004-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {afk.} IOC
+** Ukrainian glosses
+
+* Sense s-2667900-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 5ba9452c13e3a83f1add339869ce8c28928d73172c4bc413c67dc9226302a673
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2667900-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: IOK
+*** en-s-2667900-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Internationales Olympisches Komitee (IOC)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2667900-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2667900-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: アイオーシー

@@ -1,0 +1,115 @@
+#+TITLE: 移牧
+#+JMDICT_ID: 2670440
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いぼく
+#+ROMAJI: iboku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2670440-001
+:PROPERTIES:
+:TEXT: 移牧
+:END:
+** Reading rd-2670440-001
+:PROPERTIES:
+:TEXT: いぼく
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2670440-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5b17d67e8e8d51f621bbd7d6b09652d4cb33e7247fbffdc044f012de9525b38e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+- adj-no
+** English glosses
+- transhumance
+- moving stock between pastures according to season
+** Ukrainian glosses
+*** uk-s-2670440-001-001
+:PROPERTIES:
+:END:
+- text :: відгінне скотарство; сезонне переганяння худоби
+** Learner notes
+*** note-s-2670440-001-001
+:PROPERTIES:
+:END:
+- UK :: Влітку худобу женуть на гірські пасовища, узимку — у долини; на відміну від кочівництва (遊牧), оселя постійна.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2670440-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: アルプスでは今も移牧が行われている。
+- READING :: あるぷすではいまもいぼくがおこなわれている。
+- UK :: В Альпах досі практикують відгінне скотарство.
+- FOCUS :: 移牧
+
+* Sense s-2670440-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b595121423299ddcc663c7bb73bc56377e8531bf534b24f3a2323891cc02ad4f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2670440-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Transhumanz
+*** en-s-2670440-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Wanderweidewirtschaft
+*** en-s-2670440-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: transhumant
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2670440-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2670440-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: いぼく

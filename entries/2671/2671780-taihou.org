@@ -1,0 +1,132 @@
+#+TITLE: 太保
+#+JMDICT_ID: 2671780
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たいほう
+#+ROMAJI: taihou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2671780-001
+:PROPERTIES:
+:TEXT: 太保
+:END:
+** Written form wf-2671780-002
+:PROPERTIES:
+:TEXT: 大保
+:END:
+** Reading rd-2671780-001
+:PROPERTIES:
+:TEXT: たいほう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2671780-002
+:PROPERTIES:
+:TEXT: たいほ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2671780-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b291b3500d1bcb31ed4be937ab02c34cea0118895e3072e4b761cbd2438bc6fe
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- Grand Protector (lowest of the top three civil positions of the Zhou dynasty)
+** Ukrainian glosses
+*** uk-s-2671780-001-001
+:PROPERTIES:
+:END:
+- text :: тайбао, великий захисник (найнижча з трьох вищих цивільних посад династії Чжоу)
+** Learner notes
+*** note-s-2671780-001-001
+:PROPERTIES:
+:END:
+- UK :: Третій із 三公 після 太師 і 太傅; зверніть увагу на читання たいほう, а не たいほ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2671780-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 太保は周の三公の一つに数えられる。
+- READING :: たいほうはしゅうのさんこうのひとつにかぞえられる。
+- UK :: Тайбао належить до трьох найвищих сановників Чжоу.
+- FOCUS :: 太保
+
+* Sense s-2671780-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 87d500bc2508accce92002ab58a1d02edeee07c50287e5e8b791a4fcd8ea1b53
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 右大臣
+** English glosses
+- Minister of the Right (official in Nara and Heian periods)
+** Ukrainian glosses
+*** uk-s-2671780-002-001
+:PROPERTIES:
+:END:
+- text :: міністр правої руки (доби Нара й Хейан)
+** Learner notes
+*** note-s-2671780-002-001
+:PROPERTIES:
+:END:
+- UK :: Китайська назва японської посади 右大臣, запроваджена на якийсь час у добу Нара.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2671780-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2671780-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たいほう
+** Accent accent-rd-2671780-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2671780-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: たいほ

@@ -1,0 +1,80 @@
+#+TITLE: ＰＯＳ端末
+#+JMDICT_ID: 2670400
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ポスたんまつ
+#+ROMAJI: posutanmatsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2670400-001
+:PROPERTIES:
+:TEXT: ＰＯＳ端末
+:END:
+** Reading rd-2670400-001
+:PROPERTIES:
+:TEXT: ポスたんまつ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2670400-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 01666b7470708cb9833830ace112b1ea21d756315b021368982b02325d56a515
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- point-of-sale terminal
+- POS terminal
+** Ukrainian glosses
+*** uk-s-2670400-001-001
+:PROPERTIES:
+:END:
+- text :: POS-термінал; касовий термінал
+** Learner notes
+*** note-s-2670400-001-001
+:PROPERTIES:
+:END:
+- UK :: Касовий апарат, що реєструє продажі й передає дані про товари; у побуті частіше просто レジ.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2670400-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: レジにＰＯＳ端末を導入した。
+- READING :: れじにぽすたんまつをどうにゅうした。
+- UK :: На касі встановили POS-термінал.
+- FOCUS :: ＰＯＳ端末
+
+* Pronunciation
+** Accent accent-rd-2670400-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2670400-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 6
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: ポスたんまつ

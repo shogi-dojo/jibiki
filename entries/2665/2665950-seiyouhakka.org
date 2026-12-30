@@ -1,0 +1,107 @@
+#+TITLE: 西洋薄荷
+#+JMDICT_ID: 2665950
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: せいようはっか
+#+ROMAJI: seiyouhakka
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-29
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2665950-001
+:PROPERTIES:
+:TEXT: 西洋薄荷
+:END:
+** Reading rd-2665950-001
+:PROPERTIES:
+:TEXT: せいようはっか
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2665950-002
+:PROPERTIES:
+:TEXT: セイヨウハッカ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2665950-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 31c022d7f20509e50f17b274e7eccb29d8e05dc6c747bcb1e417875c7bb70145
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- ペパーミント
+** English glosses
+- peppermint (Mentha x piperita)
+** Ukrainian glosses
+*** uk-s-2665950-001-001
+:PROPERTIES:
+:END:
+- text :: м'ята перцева (Mentha × piperita)
+** Learner notes
+*** note-s-2665950-001-001
+:PROPERTIES:
+:END:
+- UK :: Зазвичай пишеться катаканою セイヨウハッカ або просто ペパーミント; її олія багата на ментол.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2665950-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: セイヨウハッカのお茶を飲むと気分がすっきりする。
+- READING :: せいようはっかのおちゃをのむときぶんがすっきりする。
+- UK :: Чай із перцевої м'яти чудово освіжає.
+- FOCUS :: セイヨウハッカ
+
+* Pronunciation
+** Accent accent-rd-2665950-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2665950-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: せいようはっか
+** Accent accent-rd-2665950-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2665950-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-29
+:END:
+- reading :: セイヨウハッカ
