@@ -1,0 +1,61 @@
+#+TITLE: バイアス抵抗
+#+JMDICT_ID: 2833053
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: バイアスていこう
+#+ROMAJI: baiasuteikou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2833053-001
+:PROPERTIES:
+:TEXT: バイアス抵抗
+:END:
+** Reading rd-2833053-001
+:PROPERTIES:
+:TEXT: バイアスていこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2833053-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b9e8990edb7a7d6fa897806ce149c3decc3c3e71c6d973ce0e4a6717c45dd1c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- bias resistance
+** Ukrainian glosses
+*** uk-s-2833053-001-001
+:PROPERTIES:
+:END:
+- text :: резистор зміщення; опір кола зміщення
+** Learner notes
+*** note-s-2833053-001-001
+:PROPERTIES:
+:END:
+- UK :: Резистор, через який на транзистор чи лампу подається напруга зміщення; задає робочий струм.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2833053-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: バイアス抵抗の値を変えるとトランジスタの動作点が変わる。
+- READING :: ばいあすていこうのあたいをかえるととらんじすたのどうさてんがかわる。
+- UK :: Якщо змінити номінал резистора зміщення, зміниться робоча точка транзистора.
+- FOCUS :: バイアス抵抗
+
