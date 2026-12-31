@@ -1,0 +1,60 @@
+#+TITLE: コールドウォレット
+#+JMDICT_ID: 2834859
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: コールドウォレット
+#+ROMAJI: koorudoworetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2834859-001
+:PROPERTIES:
+:TEXT: コールドウォレット
+:NO_KANJI: false
+:END:
+** Reading rd-2834859-002
+:PROPERTIES:
+:TEXT: コールド・ウォレット
+:NO_KANJI: false
+:END:
+
+* Sense s-2834859-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ec1f1b95e17041a136d57e9700c3d6b295589280639e842414f528d27d16aed4
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cold wallet (cryptocurrency)
+** Ukrainian glosses
+*** uk-s-2834859-001-001
+:PROPERTIES:
+:END:
+- text :: холодний гаманець
+** Learner notes
+*** note-s-2834859-001-001
+:PROPERTIES:
+:END:
+- UK :: Криптогаманець, ключі якого зберігаються офлайн (на апаратному пристрої чи папері), тому він краще захищений від зламу.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2834859-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 大部分の資産はコールドウォレットで保管している。
+- READING :: だいぶぶんのしさんはこーるどうぉれっとでほかんしている。
+- UK :: Більшу частину активів тримаю в холодному гаманці.
+- FOCUS :: コールドウォレット
+
