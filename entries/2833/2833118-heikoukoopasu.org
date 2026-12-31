@@ -1,0 +1,67 @@
+#+TITLE: 並行コーパス
+#+JMDICT_ID: 2833118
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: へいこうコーパス
+#+ROMAJI: heikoukoopasu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2833118-001
+:PROPERTIES:
+:TEXT: 並行コーパス
+:END:
+** Written form wf-2833118-002
+:PROPERTIES:
+:TEXT: 平行コーパス
+:END:
+** Reading rd-2833118-001
+:PROPERTIES:
+:TEXT: へいこうコーパス
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2833118-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: b5d166f459ec269a0ca645a68525e0306eed03e1253142c9b7939405aa523c9e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 並行・へいこう・2
+** English glosses
+- parallel corpora
+** Ukrainian glosses
+*** uk-s-2833118-001-001
+:PROPERTIES:
+:END:
+- text :: паралельний корпус (текстів)
+** Learner notes
+*** note-s-2833118-001-001
+:PROPERTIES:
+:END:
+- UK :: Тексти мовою оригіналу з вирівняними перекладами, напр. японсько-англійський; основа для машинного перекладу й словників.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2833118-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 並行コーパスを使って翻訳モデルを訓練する。
+- READING :: へいこうこーぱすをつかってほんやくもでるをくんれんする。
+- UK :: Модель перекладу навчають на паралельному корпусі.
+- FOCUS :: 並行コーパス
+
