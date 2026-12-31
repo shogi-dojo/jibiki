@@ -1,0 +1,114 @@
+#+TITLE: デイホーム
+#+JMDICT_ID: 2792730
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デイホーム
+#+ROMAJI: deihoomu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2792730-001
+:PROPERTIES:
+:TEXT: デイホーム
+:NO_KANJI: false
+:END:
+** Reading rd-2792730-002
+:PROPERTIES:
+:TEXT: デーホーム
+:NO_KANJI: false
+:END:
+** Reading rd-2792730-003
+:PROPERTIES:
+:TEXT: デイ・ホーム
+:NO_KANJI: false
+:END:
+** Reading rd-2792730-004
+:PROPERTIES:
+:TEXT: デー・ホーム
+:NO_KANJI: false
+:END:
+
+* Sense s-2792730-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 922512f2bc5fbc3c27e982508c6144067290f9944d38620ba77acd5de00a2b0d
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2792730-001-001
+:PROPERTIES:
+:LANG: eng
+:TYPE: full
+:WASEI: true
+:END:
+- text :: day home
+** English glosses
+- day-care center (usu. for the elderly) (centre)
+- day center
+** Ukrainian glosses
+*** uk-s-2792730-001-001
+:PROPERTIES:
+:END:
+- text :: денний центр догляду (для літніх людей)
+** Learner notes
+*** note-s-2792730-001-001
+:PROPERTIES:
+:END:
+- UK :: Соціальна сфера.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2792730-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母は週に二回デイホームに通っている。
+- READING :: そぼはしゅうににかいでいほーむにかよっている。
+- UK :: Бабуся двічі на тиждень ходить до денного центру догляду.
+- FOCUS :: デイホーム
+
+* Pronunciation
+** Accent accent-rd-2792730-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2792730-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: デイホーム
+** Accent accent-rd-2792730-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2792730-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: デーホーム

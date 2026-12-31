@@ -1,0 +1,89 @@
+#+TITLE: チセ
+#+JMDICT_ID: 2790880
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: チセ
+#+ROMAJI: chise
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2790880-001
+:PROPERTIES:
+:TEXT: チセ
+:NO_KANJI: false
+:END:
+
+* Sense s-2790880-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 898db60abac40ae20f5ccace85fe0d0a2d74c2309a47fc892e5a522b26bebcf2
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Language sources
+**** Language source ls-s-2790880-001-001
+:PROPERTIES:
+:LANG: ain
+:TYPE: full
+:WASEI: false
+:END:
+- text ::
+** English glosses
+- chise
+*** en-s-2790880-001-002
+:PROPERTIES:
+:LANG: eng
+:TYPE: expl
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: traditional Ainu house
+** Ukrainian glosses
+*** uk-s-2790880-001-001
+:PROPERTIES:
+:END:
+- text :: чісе (традиційне житло айнів)
+** Learner notes
+*** note-s-2790880-001-001
+:PROPERTIES:
+:END:
+- UK :: Етнологія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2790880-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 博物館でアイヌのチセを見学した。
+- READING :: はくぶつかんであいぬのちせをけんがくした。
+- UK :: У музеї я оглянув айнське житло чісе.
+- FOCUS :: チセ
+
+* Pronunciation
+** Accent accent-rd-2790880-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2790880-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: チセ

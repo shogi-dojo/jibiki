@@ -1,0 +1,102 @@
+#+TITLE: 文字読み
+#+JMDICT_ID: 2790290
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: もじよみ
+#+ROMAJI: mojiyomi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2790290-001
+:PROPERTIES:
+:TEXT: 文字読み
+:END:
+** Reading rd-2790290-001
+:PROPERTIES:
+:TEXT: もじよみ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2790290-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 4d5213bdfdd0b4b11ccbaec963e629a97cb3fb501fe8f5a6599da881e8530a14
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reading classical Chinese aloud without trying to understand the meaning
+** Ukrainian glosses
+*** uk-s-2790290-001-001
+:PROPERTIES:
+:END:
+- text :: читання класичного китайського тексту вголос без розуміння змісту
+** Learner notes
+*** note-s-2790290-001-001
+:PROPERTIES:
+:END:
+- UK :: Освіта.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2790290-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 子どものころ、論語を文字読みで覚えた。
+- READING :: こどものころ、ろんごをもじよみでおぼえた。
+- UK :: У дитинстві я вивчив «Лунь юй» напам'ять, читаючи вголос без розуміння.
+- FOCUS :: 文字読み
+
+* Sense s-2790290-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 4dcfce8794d6bf3da12d649f2a00ec2a72df0661b1583fd3a7d526f70e7cd697
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- reading a kanji compound using the Japanese pronunciation of each of its characters
+** Ukrainian glosses
+*** uk-s-2790290-002-001
+:PROPERTIES:
+:END:
+- text :: читання ієрогліфічного слова японськими (кун) читаннями кожного знака
+** Learner notes
+*** note-s-2790290-002-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2790290-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2790290-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: もじよみ

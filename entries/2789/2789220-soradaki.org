@@ -1,0 +1,88 @@
+#+TITLE: 空薫
+#+JMDICT_ID: 2789220
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: そらだき
+#+ROMAJI: soradaki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2789220-001
+:PROPERTIES:
+:TEXT: 空薫
+:END:
+** Written form wf-2789220-002
+:PROPERTIES:
+:TEXT: 空薫き
+:END:
+** Written form wf-2789220-003
+:PROPERTIES:
+:TEXT: 空炷
+:END:
+** Reading rd-2789220-001
+:PROPERTIES:
+:TEXT: そらだき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2789220-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f2184bc0545e08a9c0b44cddcec7c7d67b6444daaf511237ce781c1c9723785f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- burning incense without making its source obvious
+- pleasant smell coming from an unknown location
+** Ukrainian glosses
+*** uk-s-2789220-001-001
+:PROPERTIES:
+:END:
+- text :: сорадакі (ненав'язливий аромат пахощів з непомітного джерела)
+** Learner notes
+*** note-s-2789220-001-001
+:PROPERTIES:
+:END:
+- UK :: Культура.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2789220-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 部屋に入ると空薫のいい香りがした。
+- READING :: へやにはいるとそらだきのいいかおりがした。
+- UK :: Коли я ввійшов до кімнати, відчув легкий аромат пахощів.
+- FOCUS :: 空薫
+
+* Pronunciation
+** Accent accent-rd-2789220-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2789220-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: そらだき
