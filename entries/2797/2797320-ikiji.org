@@ -1,0 +1,96 @@
+#+TITLE: 遺棄児
+#+JMDICT_ID: 2797320
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: いきじ
+#+ROMAJI: ikiji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2797320-001
+:PROPERTIES:
+:TEXT: 遺棄児
+:END:
+** Reading rd-2797320-001
+:PROPERTIES:
+:TEXT: いきじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2797320-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 5d32315a72490ccbedb3fbc771a5c490c86230f0a9af28add1c3af03e4b05d86
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- abandoned child
+** Ukrainian glosses
+*** uk-s-2797320-001-001
+:PROPERTIES:
+:END:
+- text :: покинута дитина
+** Learner notes
+*** note-s-2797320-001-001
+:PROPERTIES:
+:END:
+- UK :: Право.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2797320-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 戦後には多くの遺棄児がいた。
+- READING :: せんごにはおおくのいきじがいた。
+- UK :: Після війни було багато покинутих дітей.
+- FOCUS :: 遺棄児
+
+* Pronunciation
+** Accent accent-rd-2797320-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2797320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: いきじ
+** Accent accent-rd-2797320-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2797320-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: いきじ

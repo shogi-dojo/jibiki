@@ -1,0 +1,128 @@
+#+TITLE: はったい粉
+#+JMDICT_ID: 2801810
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: はったいこ
+#+ROMAJI: hattaiko
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2801810-001
+:PROPERTIES:
+:TEXT: はったい粉
+:END:
+** Written form wf-2801810-002
+:PROPERTIES:
+:TEXT: 糗粉
+:END:
+*** Information
+- rK
+** Written form wf-2801810-003
+:PROPERTIES:
+:TEXT: 麨粉
+:END:
+*** Information
+- rK
+** Reading rd-2801810-001
+:PROPERTIES:
+:TEXT: はったいこ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2801810-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 92b49773a5cb0ef465ac864588bc46981bff66fbacba9b7ebac0b4d45a1d6e35
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- はったい
+** English glosses
+- powdered roast grain (esp. barley; oft. mixed with sugar and water to make confectionery)
+** Ukrainian glosses
+*** uk-s-2801810-001-001
+:PROPERTIES:
+:END:
+- text :: борошно з підсмаженого зерна (здебільшого ячменю)
+** Learner notes
+*** note-s-2801810-001-001
+:PROPERTIES:
+:END:
+- UK :: Кулінарія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2801810-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 祖母がはったい粉でお菓子を作ってくれた。
+- READING :: そぼがはったいこでおかしをつくってくれた。
+- UK :: Бабуся приготувала мені ласощі з борошна зі смаженого ячменю.
+- FOCUS :: はったい粉
+
+* Sense s-2801810-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ead8c6a0a493b0f7941222d6756f999dcb39e50b81b0c641615cf9d304207ee0
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2801810-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: geröstetes Reismehl (westlich des Kinki-Gebietes verwendeter Ausdruck)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2801810-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2801810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: はったいこ
+** Accent accent-rd-2801810-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2801810-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 5
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: はったいこ

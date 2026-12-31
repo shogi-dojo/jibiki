@@ -1,0 +1,106 @@
+#+TITLE: 個社
+#+JMDICT_ID: 2796560
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: こしゃ
+#+ROMAJI: kosha
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2796560-001
+:PROPERTIES:
+:TEXT: 個社
+:END:
+** Reading rd-2796560-001
+:PROPERTIES:
+:TEXT: こしゃ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2796560-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: a3bfa79754a1674dd77cfaacc8639b0adc97fb99edf2fe476ad0230bb9abf83e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- individual company
+- each company
+** Ukrainian glosses
+*** uk-s-2796560-001-001
+:PROPERTIES:
+:END:
+- text :: окрема компанія; кожна компанія
+** Learner notes
+*** note-s-2796560-001-001
+:PROPERTIES:
+:END:
+- UK :: Бізнес.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2796560-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: この問題は個社では解決できない。
+- READING :: このもんだいはこしゃではかいけつできない。
+- UK :: Цю проблему не розв'язати силами окремої компанії.
+- FOCUS :: 個社
+
+* Sense s-2796560-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 7d60966cd07759bc9176f5656ce1d424181c59da7ee01760770930b9798cfe44
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2796560-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: einzelne Firma
+*** en-s-2796560-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: individuelles Unternehmen
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2796560-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2796560-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: こしゃ

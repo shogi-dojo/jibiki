@@ -1,0 +1,244 @@
+#+TITLE: 祖父祖母
+#+JMDICT_ID: 2797180
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じじばば
+#+ROMAJI: jijibaba
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2797180-001
+:PROPERTIES:
+:TEXT: 祖父祖母
+:END:
+** Written form wf-2797180-002
+:PROPERTIES:
+:TEXT: 爺婆
+:END:
+** Reading rd-2797180-001
+:PROPERTIES:
+:TEXT: じじばば
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2797180-002
+:PROPERTIES:
+:TEXT: ジジババ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2797180-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 64a55706c5a611b1d4816d5ad942112a297573f9dd17864510ee444a8a0d58ab
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+*** Cross-references
+- 爺・1
+- 婆・1
+** English glosses
+- old people
+** Ukrainian glosses
+*** uk-s-2797180-001-001
+:PROPERTIES:
+:END:
+- text :: старі люди
+** Learner notes
+*** note-s-2797180-001-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2797180-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 853899b3aceb1df9b4ba8109f57bed3a0f0b8e4bfbb5c719d1261a96932481c8
+:LEARNER_PRIORITY: primary
+:END:
+** Applies to forms
+*** Written forms
+- 祖父祖母
+*** Readings
+- *
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- grandparents
+** Ukrainian glosses
+*** uk-s-2797180-002-001
+:PROPERTIES:
+:END:
+- text :: бабуся й дідусь
+** Learner notes
+*** note-s-2797180-002-001
+:PROPERTIES:
+:END:
+- UK :: Розмовне.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2797180-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夏休みは田舎の祖父祖母の家で過ごした。
+- READING :: なつやすみはいなかのじじばばのいえですごした。
+- UK :: Літні канікули я провів у бабусі й дідуся в селі.
+- FOCUS :: 祖父祖母
+
+* Sense s-2797180-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 9b2614ac8b255b7c13ead98946f02ab01ee40b5258fef63ccb3305162f044779
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2797180-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Großvater und Großmutter
+*** en-s-2797180-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Großeltern
+** Ukrainian glosses
+
+* Sense s-2797180-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9dfe86d0cab963141bd920c74c6026718fe0e038795d9e8cea68ee0bcdba2b2e
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2797180-004-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: betagte Männer und Frauen
+** Ukrainian glosses
+
+* Sense s-2797180-005
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 5
+:SOURCE_FINGERPRINT: 646d736d8a9ce27357d8395dad62e13e88e7360800ab46f27c0569342556d190
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2797180-005-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Orchidee
+*** en-s-2797180-005-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Cymbidium goeringii
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2797180-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2797180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: じじばば
+** Accent accent-rd-2797180-001-002
+:PROPERTIES:
+:TARGET_ID: rd-2797180-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: じじばば
+** Accent accent-rd-2797180-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2797180-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: ジジババ
+** Accent accent-rd-2797180-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2797180-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-31
+:END:
+- reading :: ジジババ
