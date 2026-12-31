@@ -1,0 +1,145 @@
+#+TITLE: 苦参
+#+JMDICT_ID: 2788250
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: くらら
+#+ROMAJI: kurara
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2788250-001
+:PROPERTIES:
+:TEXT: 苦参
+:END:
+** Written form wf-2788250-002
+:PROPERTIES:
+:TEXT: 眩草
+:END:
+** Reading rd-2788250-001
+:PROPERTIES:
+:TEXT: くらら
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2788250-002
+:PROPERTIES:
+:TEXT: クララ
+:NO_KANJI: true
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2788250-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed7cad8c934e3aac73ea63e31f3a9214aa591b16a1d2c5b3772a8f7f4e4a24eb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+** English glosses
+- Sophora flavescens
+** Ukrainian glosses
+*** uk-s-2788250-001-001
+:PROPERTIES:
+:END:
+- text :: софора жовтувата
+** Learner notes
+*** note-s-2788250-001-001
+:PROPERTIES:
+:END:
+- UK :: Sophora flavescens.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2788250-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: クララの根は苦くて薬に使われる。
+- READING :: くららのねはにがくてくすりにつかわれる。
+- UK :: Корінь софори жовтуватої гіркий, його використовують як ліки.
+- FOCUS :: クララ
+
+* Sense s-2788250-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: ce325e981d5ec8d497ad5d3d05fa10a4df463d5a1a5eb98bc7bd77333d628953
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2788250-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Clara
+** Ukrainian glosses
+
+* Sense s-2788250-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 15ed7596a5b558633ec8a807eb633f0e7a75a17db89becb949ac0a73337aac27
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2788250-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Sophora flavescens
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2788250-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2788250-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: くらら
+** Accent accent-rd-2788250-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2788250-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: クララ

@@ -1,0 +1,130 @@
+#+TITLE: 按司
+#+JMDICT_ID: 2787920
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あじ
+#+ROMAJI: aji
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2787920-001
+:PROPERTIES:
+:TEXT: 按司
+:END:
+** Reading rd-2787920-001
+:PROPERTIES:
+:TEXT: あじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2787920-002
+:PROPERTIES:
+:TEXT: あんじ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2787920-003
+:PROPERTIES:
+:TEXT: あんず
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2787920-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2e2fb44d0999393eedba7c1357ced69d946a54aa770c499ef2df0947f807be53
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- hist
+** English glosses
+- chieftain (of the Ryukyu Kingdom)
+** Ukrainian glosses
+*** uk-s-2787920-001-001
+:PROPERTIES:
+:END:
+- text :: аджі
+** Learner notes
+*** note-s-2787920-001-001
+:PROPERTIES:
+:END:
+- UK :: Вождь у королівстві Рюкю, історія.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2787920-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 昔の沖縄では按司がグスクに住んでいた。
+- READING :: むかしのおきなわではあじがぐすくにすんでいた。
+- UK :: У давній Окінаві вожді-аджі жили у фортецях ґусуку.
+- FOCUS :: 按司
+
+* Sense s-2787920-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e5082fb2ae833a2f7facf2c3252c9b7ebcfc8bc7f9371b8dadf6253c8c520a5a
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2787920-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Anji (ein Rang im alten Ryūkyū)
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2787920-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2787920-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: あんじ
+** Accent accent-rd-2787920-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2787920-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: あんず

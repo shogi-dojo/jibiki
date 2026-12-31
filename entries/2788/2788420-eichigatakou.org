@@ -1,0 +1,126 @@
+#+TITLE: Ｈ形鋼
+#+JMDICT_ID: 2788420
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: エイチがたこう
+#+ROMAJI: eichigatakou
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-30
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2788420-001
+:PROPERTIES:
+:TEXT: Ｈ形鋼
+:END:
+** Reading rd-2788420-001
+:PROPERTIES:
+:TEXT: エイチがたこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2788420-002
+:PROPERTIES:
+:TEXT: エッチがたこう
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2788420-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: dd76febe0ef9c721960ab6b1d11f06659db242409ce866bfa09ae7de4d119926
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- H-section steel
+- H-section
+- H bar
+- H beam
+- rolled steel joint
+- RSJ
+** Ukrainian glosses
+*** uk-s-2788420-001-001
+:PROPERTIES:
+:END:
+- text :: двотавр
+** Learner notes
+*** note-s-2788420-001-001
+:PROPERTIES:
+:END:
+- UK :: Сталевий профіль.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2788420-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ビルの骨組みにＨ形鋼を使う。
+- READING :: びるのほねぐみにえいちがたこうをつかう。
+- UK :: У каркасі будівлі використовують двотаври.
+- FOCUS :: Ｈ形鋼
+
+* Sense s-2788420-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 122b9c9eb3026dd222e011a56c6f4d34fdbf00cd5863f2df436e8814694c566b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2788420-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Doppel-T-Stahlträger
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2788420-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2788420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHHHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: エッチがたこう
+** Accent accent-rd-2788420-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2788420-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 7
+:DROP_AFTER: 5
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2026-12-30
+:END:
+- reading :: エッチがたこう
