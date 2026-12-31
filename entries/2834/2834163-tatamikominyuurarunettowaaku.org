@@ -1,0 +1,62 @@
+#+TITLE: 畳み込みニューラルネットワーク
+#+JMDICT_ID: 2834163
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: たたみこみニューラルネットワーク
+#+ROMAJI: tatamikominyuurarunettowaaku
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2834163-001
+:PROPERTIES:
+:TEXT: 畳み込みニューラルネットワーク
+:END:
+** Reading rd-2834163-001
+:PROPERTIES:
+:TEXT: たたみこみニューラルネットワーク
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2834163-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f80acb1cd23dcb59174132cbf17fcecef136d89a96445ebce3cca2d2755971cc
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- convolutional neural network
+- CNN
+** Ukrainian glosses
+*** uk-s-2834163-001-001
+:PROPERTIES:
+:END:
+- text :: згорткова нейронна мережа
+** Learner notes
+*** note-s-2834163-001-001
+:PROPERTIES:
+:END:
+- UK :: Архітектура глибинного навчання, особливо для розпізнавання зображень; у текстах часто просто CNN.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2834163-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 画像認識には畳み込みニューラルネットワークがよく使われる。
+- READING :: がぞうにんしきにはたたみこみにゅーらるねっとわーくがよくつかわれる。
+- UK :: Для розпізнавання зображень часто використовують згорткові нейронні мережі.
+- FOCUS :: 畳み込みニューラルネットワーク
+
