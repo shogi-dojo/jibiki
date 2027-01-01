@@ -1,0 +1,207 @@
+#+TITLE: 点前
+#+JMDICT_ID: 2842704
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: てまえ
+#+ROMAJI: temae
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-01
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2842704-001
+:PROPERTIES:
+:TEXT: 点前
+:END:
+** Written form wf-2842704-002
+:PROPERTIES:
+:TEXT: 立て前
+:END:
+** Written form wf-2842704-003
+:PROPERTIES:
+:TEXT: 立前
+:END:
+** Written form wf-2842704-004
+:PROPERTIES:
+:TEXT: 点て前
+:END:
+*** Information
+- sK
+** Reading rd-2842704-001
+:PROPERTIES:
+:TEXT: てまえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- 点前
+** Reading rd-2842704-002
+:PROPERTIES:
+:TEXT: たてまえ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2842704-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ac80f8091d35ba27f11d1ab755c98eb83c2347e079e016901e9a24bde0644bd9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- お点前・1
+** English glosses
+- tea ceremony procedure
+- tea ceremony etiquette
+** Ukrainian glosses
+*** uk-s-2842704-001-001
+:PROPERTIES:
+:END:
+- text :: порядок приготування чаю
+** Learner notes
+*** note-s-2842704-001-001
+:PROPERTIES:
+:END:
+- UK :: Етикет чайної церемонії.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2842704-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 先生のお点前はとても美しかった。
+- READING :: せんせいのおてまえはとてもうつくしかった。
+- UK :: Учителька дуже гарно готувала чай за всіма правилами.
+- FOCUS :: 点前
+
+* Sense s-2842704-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 271a53b6487a4f3d573cef73ae289f54004247383108e1003220eae6d5530352
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2842704-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: etiquette
+*** en-s-2842704-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: gedragscode bij het zetten poederthee
+*** en-s-2842704-002-003
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: theeceremonieel
+** Ukrainian glosses
+
+* Sense s-2842704-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 51e11f090eb5d6d65315d310e58401b70287350073ab07c3f271d8b3e1672344
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2842704-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: stilisierte Etikette der Teezeremonie
+** Ukrainian glosses
+
+* Sense s-2842704-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 26eea3028d42aa43aaa6dd8960cbab1901eab175362320d89fe01fa2eca7b178
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2842704-004-001
+:PROPERTIES:
+:LANG: rus
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: церемония приготовления чая
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2842704-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2842704-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-01
+:END:
+- reading :: てまえ
+** Accent accent-rd-2842704-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2842704-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 2
+:PATTERN: nakadaka
+:MORA_PATTERN: LHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-01
+:END:
+- reading :: たてまえ
+** Accent accent-rd-2842704-002-002
+:PROPERTIES:
+:TARGET_ID: rd-2842704-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 3
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-01
+:END:
+- reading :: たてまえ
