@@ -1,0 +1,77 @@
+#+TITLE: ランサムウェア
+#+JMDICT_ID: 2832151
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ランサムウェア
+#+ROMAJI: ransamuwea
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2832151-001
+:PROPERTIES:
+:TEXT: ランサムウェア
+:NO_KANJI: false
+:END:
+** Reading rd-2832151-002
+:PROPERTIES:
+:TEXT: ランサムウエア
+:NO_KANJI: false
+:END:
+
+* Sense s-2832151-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ce629e0476c58ddf04e7a783fe7cda956f1630fd0f5593beeea45432e1d9d03e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- ransomware
+** Ukrainian glosses
+*** uk-s-2832151-001-001
+:PROPERTIES:
+:END:
+- text :: програма-вимагач; шифрувальник-вимагач
+** Learner notes
+*** note-s-2832151-001-001
+:PROPERTIES:
+:END:
+- UK :: Шифрує файли й вимагає викуп за їх відновлення; часто поширюється через вкладення в листах.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2832151-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 会社のパソコンがランサムウェアに感染した。
+- READING :: かいしゃのぱそこんがらんさむうぇあにかんせんした。
+- UK :: Комп'ютери компанії заразилися програмою-вимагачем.
+- FOCUS :: ランサムウェア
+
+* Sense s-2832151-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 5981a3e22bccad8a55dbacab0b159f9daf3930f7947a5f0eabee4c476d94fb3f
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2832151-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ransomware
+** Ukrainian glosses
