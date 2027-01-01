@@ -1,0 +1,88 @@
+#+TITLE: デスマーチ
+#+JMDICT_ID: 2836241
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: デスマーチ
+#+ROMAJI: desumaachi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2836241-001
+:PROPERTIES:
+:TEXT: デスマーチ
+:NO_KANJI: false
+:END:
+** Reading rd-2836241-002
+:PROPERTIES:
+:TEXT: デス・マーチ
+:NO_KANJI: false
+:END:
+
+* Sense s-2836241-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: f7b58dbb710720b9daec2e94131c97b4c2254476fd195202f58158e47144eabb
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 死の行進
+** English glosses
+- death march
+** Ukrainian glosses
+*** uk-s-2836241-001-001
+:PROPERTIES:
+:END:
+- text :: марш смерті
+** Learner notes
+*** note-s-2836241-001-001
+:PROPERTIES:
+:END:
+- UK :: Те саме, що 死の行進, але як запозичення рідше вживається в історичному значенні.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Sense s-2836241-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 0c2bd87a50367f4e511cb1c16e0eff855bf288c753f556ec8ad97b612f93b4c9
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Fields
+- comp
+** English glosses
+- death march (in software development)
+- crunch
+** Ukrainian glosses
+*** uk-s-2836241-002-001
+:PROPERTIES:
+:END:
+- text :: аврал; гонка перед дедлайном (у розробці ПЗ)
+** Learner notes
+*** note-s-2836241-002-001
+:PROPERTIES:
+:END:
+- UK :: Айтішний сленг: проєкт із нереальними строками, понаднормовою роботою й виснаженням команди.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2836241-002-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 納期直前で、プロジェクトはデスマーチ状態だ。
+- READING :: のうきちょくぜんで、ぷろじぇくとはですまーちじょうたいだ。
+- UK :: Перед здачею проєкт перетворився на суцільний аврал.
+- FOCUS :: デスマーチ
+
