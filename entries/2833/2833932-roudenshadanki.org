@@ -1,0 +1,120 @@
+#+TITLE: 漏電遮断器
+#+JMDICT_ID: 2833932
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ろうでんしゃだんき
+#+ROMAJI: roudenshadanki
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2833932-001
+:PROPERTIES:
+:TEXT: 漏電遮断器
+:END:
+** Written form wf-2833932-002
+:PROPERTIES:
+:TEXT: 漏電しゃ断器
+:END:
+** Reading rd-2833932-001
+:PROPERTIES:
+:TEXT: ろうでんしゃだんき
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2833932-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 42e2493536cc014b809e699d338fc41b6b1f7f935e738a4571ea216405e68e3f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- earth leakage circuit breaker
+- ground fault circuit interrupter
+- GFCI
+- residual current device
+- RCD
+** Ukrainian glosses
+*** uk-s-2833932-001-001
+:PROPERTIES:
+:END:
+- text :: пристрій захисного вимкнення; ПЗВ; диференційний автомат
+** Learner notes
+*** note-s-2833932-001-001
+:PROPERTIES:
+:END:
+- UK :: Стоїть в електрощитку й вимикає струм при витоку. Коли він спрацьовує, кажуть 漏電遮断器が落ちる.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2833932-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 漏電遮断器が落ちて、家中の電気が消えた。
+- READING :: ろうでんしゃだんきがおちて、いえじゅうのでんきがきえた。
+- UK :: Спрацював ПЗВ, і світло зникло в усьому домі.
+- FOCUS :: 漏電遮断器
+
+* Sense s-2833932-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 9266ce4ae0f391823736256167bf2bc1313badcdb4c3eccf5e42c5296fe918f6
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2833932-002-001
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: {elektr.} aardlekschakelaar
+*** en-s-2833932-002-002
+:PROPERTIES:
+:LANG: dut
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: aardfoutschakelaar
+** Ukrainian glosses
+
+* Sense s-2833932-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 721fdab2d97ea75f1c9092c6582d5dc1e4ec8869abd21de4f20f1b9b42a81651
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2833932-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fehlerstromschutzschalter
+*** en-s-2833932-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Fehlstromschutzschalter
+** Ukrainian glosses
