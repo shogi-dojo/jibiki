@@ -1,0 +1,85 @@
+#+TITLE: リージョンコード
+#+JMDICT_ID: 2833614
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: リージョンコード
+#+ROMAJI: riijonkoodo
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2026-12-31
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2833614-001
+:PROPERTIES:
+:TEXT: リージョンコード
+:NO_KANJI: false
+:END:
+** Reading rd-2833614-002
+:PROPERTIES:
+:TEXT: リージョン・コード
+:NO_KANJI: false
+:END:
+
+* Sense s-2833614-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 90e4c799ce29317d9337d481666ea4fef1254dc7223cb7662aaa11d743023fed
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- region code (e.g. of a DVD)
+** Ukrainian glosses
+*** uk-s-2833614-001-001
+:PROPERTIES:
+:END:
+- text :: регіональний код (DVD, ігор)
+** Learner notes
+*** note-s-2833614-001-001
+:PROPERTIES:
+:END:
+- UK :: Обмеження, через яке диск чи гра з іншого регіону не відтворюється на місцевому програвачі.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2833614-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: リージョンコードが違うので、このディスクは再生できない。
+- READING :: りーじょんこーどがちがうので、このでぃすくはさいせいできない。
+- UK :: Регіональний код інший, тож цей диск не відтворюється.
+- FOCUS :: リージョンコード
+
+* Sense s-2833614-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b62613ed5f306a3d3a7db2cde530e83289cc07cbbf2bf74444bab482e11b75e2
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2833614-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ländercode
+*** en-s-2833614-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Regionalcode (Zahlencode für regionale Zugriffsbeschränkungen von DVDs, Videospielen usw.)
+** Ukrainian glosses
