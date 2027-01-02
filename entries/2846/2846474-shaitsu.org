@@ -1,0 +1,90 @@
+#+TITLE: 骰子
+#+JMDICT_ID: 2846474
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: シャイツ
+#+ROMAJI: shaitsu
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-01
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2846474-001
+:PROPERTIES:
+:TEXT: 骰子
+:END:
+** Reading rd-2846474-001
+:PROPERTIES:
+:TEXT: シャイツ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2846474-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: ed8fc4eb80f5df8a3b3000cb615b6b6ff351a56e0760e366d46011f589173b6f
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- サイコロ
+*** Language sources
+**** Language source ls-s-2846474-001-001
+:PROPERTIES:
+:LANG: chi
+:TYPE: full
+:WASEI: false
+:END:
+- text :: shǎizi
+** English glosses
+- dice (esp. in mahjong)
+- die
+** Ukrainian glosses
+*** uk-s-2846474-001-001
+:PROPERTIES:
+:END:
+- text :: гральна кістка (зокрема в маджонгу)
+** Learner notes
+*** note-s-2846474-001-001
+:PROPERTIES:
+:END:
+- UK :: Ігри.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2846474-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 麻雀では最初に骰子を振る。
+- READING :: まーじゃんではさいしょにしゃいつをふる。
+- UK :: У маджонгу на початку кидають кістки.
+- FOCUS :: 骰子
+
+* Pronunciation
+** Accent accent-rd-2846474-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2846474-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-01
+:END:
+- reading :: シャイツ
