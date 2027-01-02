@@ -1,0 +1,86 @@
+#+TITLE: ウォータージェット
+#+JMDICT_ID: 2845364
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ウォータージェット
+#+ROMAJI: wootaajetto
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-01
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2845364-001
+:PROPERTIES:
+:TEXT: ウォータージェット
+:NO_KANJI: false
+:END:
+** Reading rd-2845364-002
+:PROPERTIES:
+:TEXT: ウォーター・ジェット
+:NO_KANJI: false
+:END:
+** Reading rd-2845364-003
+:PROPERTIES:
+:TEXT: ウオータージェット
+:NO_KANJI: false
+:END:
+*** Information
+- sk
+
+* Sense s-2845364-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: db6cd95ae77da9fd09ef6845eab0c6af03186b19457ce631b3bcfd4f9a679aa6
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- waterjet (cutting, propulsion, etc.)
+- water jet
+** Ukrainian glosses
+*** uk-s-2845364-001-001
+:PROPERTIES:
+:END:
+- text :: водяний струмінь; гідроструменевий (різак, рушій)
+** Learner notes
+*** note-s-2845364-001-001
+:PROPERTIES:
+:END:
+- UK :: Техніка.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2845364-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ウォータージェットで金属を切る。
+- READING :: うぉーたーじぇっとできんぞくをきる。
+- UK :: Метал ріжуть водяним струменем.
+- FOCUS :: ウォータージェット
+
+* Pronunciation
+** Accent accent-rd-2845364-003-001
+:PROPERTIES:
+:TARGET_ID: rd-2845364-003
+:SYSTEM: Tokyo
+:MORA_COUNT: 8
+:DROP_AFTER: 6
+:PATTERN: nakadaka
+:MORA_PATTERN: LHHHHHLL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-01
+:END:
+- reading :: ウオータージェット

@@ -1,0 +1,120 @@
+#+TITLE: 重言
+#+JMDICT_ID: 2845456
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: じゅうげん
+#+ROMAJI: juugen
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-01
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2845456-001
+:PROPERTIES:
+:TEXT: 重言
+:END:
+** Reading rd-2845456-001
+:PROPERTIES:
+:TEXT: じゅうげん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2845456-002
+:PROPERTIES:
+:TEXT: じゅうごん
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2845456-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 38a0e1075c1020371e4bc54465c1bf6d0f857d29c0d9a783bed0a7663c7a4947
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- e.g. 馬から落馬する
+** English glosses
+- pleonasm
+- redundancy
+- tautology
+** Ukrainian glosses
+*** uk-s-2845456-001-001
+:PROPERTIES:
+:END:
+- text :: плеоназм; тавтологія
+** Learner notes
+*** note-s-2845456-001-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2845456-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 「頭痛が痛い」は重言だ。
+- READING :: 「ずつうがいたい」はじゅうげんだ。
+- UK :: «Головний біль болить» — це плеоназм.
+- FOCUS :: 重言
+
+* Sense s-2845456-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: cca93f2ee529164d6b53047a9490103b2e52102b12f6480832d839d97b681383
+:END:
+** Applies to forms
+*** Written forms
+- *
+*** Readings
+- じゅうげん
+** JMdict metadata
+*** Parts of speech
+- n
+*** Sense information
+- e.g. 堂堂
+** English glosses
+- kanji compound in which the same character is repeated
+** Ukrainian glosses
+*** uk-s-2845456-002-001
+:PROPERTIES:
+:END:
+- text :: сполука з двох однакових ієрогліфів
+** Learner notes
+*** note-s-2845456-002-001
+:PROPERTIES:
+:END:
+- UK :: Мовознавство.
+- LEVEL :: advanced
+- REGISTER :: neutral
+
+* Pronunciation
+** Accent accent-rd-2845456-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2845456-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 4
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-01
+:END:
+- reading :: じゅうごん
