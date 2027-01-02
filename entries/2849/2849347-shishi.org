@@ -1,0 +1,104 @@
+#+TITLE: 肉
+#+JMDICT_ID: 2849347
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しし
+#+ROMAJI: shishi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-02
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2849347-001
+:PROPERTIES:
+:TEXT: 肉
+:END:
+** Written form wf-2849347-002
+:PROPERTIES:
+:TEXT: 宍
+:END:
+** Reading rd-2849347-001
+:PROPERTIES:
+:TEXT: しし
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2849347-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2a0b461a2e35de0bd235a98404b81ea1a215760ac496ccaeaeb7f7b0d4427399
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Cross-references
+- 肉・にく・2
+** English glosses
+- flesh (esp. of an animal)
+- meat
+** Ukrainian glosses
+*** uk-s-2849347-001-001
+:PROPERTIES:
+:END:
+- text :: м'ясо; плоть (особливо тварин)
+** Learner notes
+*** note-s-2849347-001-001
+:PROPERTIES:
+:END:
+- UK :: Застаріле.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2849347-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 猟師は獲った猪の肉を村人に分けた。
+- READING :: りょうしはとったいのししのししをむらびとにわけた。
+- UK :: Мисливець розділив м'ясо вполюваного кабана між односельцями.
+- FOCUS :: 肉
+
+* Sense s-2849347-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: e286ba3eed4e9ba0de481841fc0249f4d1bf3e54ec9fe2e80d696536e74c2cf4
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2849347-002-001
+:PROPERTIES:
+:LANG: spa
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: carne
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2849347-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2849347-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 2
+:DROP_AFTER: 1
+:PATTERN: atamadaka
+:MORA_PATTERN: HL
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-02
+:END:
+- reading :: しし

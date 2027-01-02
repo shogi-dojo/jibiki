@@ -1,0 +1,70 @@
+#+TITLE: ベンダーロックイン
+#+JMDICT_ID: 2849392
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: ベンダーロックイン
+#+ROMAJI: bendaarokkuin
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-02
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Reading rd-2849392-001
+:PROPERTIES:
+:TEXT: ベンダーロックイン
+:NO_KANJI: false
+:END:
+** Reading rd-2849392-002
+:PROPERTIES:
+:TEXT: ベンダロックイン
+:NO_KANJI: false
+:END:
+** Reading rd-2849392-003
+:PROPERTIES:
+:TEXT: ベンダー・ロックイン
+:NO_KANJI: false
+:END:
+** Reading rd-2849392-004
+:PROPERTIES:
+:TEXT: ベンダ・ロックイン
+:NO_KANJI: false
+:END:
+
+* Sense s-2849392-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: e411646841c7facd6bb7bafdc42906f3f066c78558a0e2a67d19fe22f47d6ecb
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- vendor lock-in
+** Ukrainian glosses
+*** uk-s-2849392-001-001
+:PROPERTIES:
+:END:
+- text :: прив'язка до постачальника
+** Learner notes
+*** note-s-2849392-001-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютери.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2849392-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: ベンダーロックインを避けるためにオープンな技術を選んだ。
+- READING :: べんだーろっくいんをさけるためにおーぷんなぎじゅつをえらんだ。
+- UK :: Щоб уникнути прив'язки до постачальника, ми обрали відкриті технології.
+- FOCUS :: ベンダーロックイン
+
