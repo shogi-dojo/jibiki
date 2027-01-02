@@ -1,0 +1,103 @@
+#+TITLE: 暗号鍵
+#+JMDICT_ID: 2844903
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あんごうかぎ
+#+ROMAJI: angoukagi
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-01
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2844903-001
+:PROPERTIES:
+:TEXT: 暗号鍵
+:END:
+** Reading rd-2844903-001
+:PROPERTIES:
+:TEXT: あんごうかぎ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2844903-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 869d5ae6c173270fb06c685aed0c7a418a25b5270e5a1166f159b3529342981e
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- cryptographic key
+- encryption key
+** Ukrainian glosses
+*** uk-s-2844903-001-001
+:PROPERTIES:
+:END:
+- text :: криптографічний ключ; ключ шифрування
+** Learner notes
+*** note-s-2844903-001-001
+:PROPERTIES:
+:END:
+- UK :: Комп'ютери.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2844903-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 暗号鍵をなくすとデータを開けない。
+- READING :: あんごうかぎをなくすとでーたをあけない。
+- UK :: Якщо загубити ключ шифрування, даних не відкрити.
+- FOCUS :: 暗号鍵
+
+* Sense s-2844903-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: 6cbe2b48d06ca7a183e7054216fe1bb63a8196bf6f1ba0e210ccd20098e834ea
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2844903-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Chiffrierschlüssel
+*** en-s-2844903-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verschlüsselungsschlüssel
+*** en-s-2844903-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Verschlüsselungskey
+*** en-s-2844903-002-004
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Encryption Key
+** Ukrainian glosses
