@@ -1,0 +1,139 @@
+#+TITLE: 宛所
+#+JMDICT_ID: 2848130
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: あてどころ
+#+ROMAJI: atedokoro
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-02
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2848130-001
+:PROPERTIES:
+:TEXT: 宛所
+:END:
+** Written form wf-2848130-002
+:PROPERTIES:
+:TEXT: あて所
+:END:
+** Written form wf-2848130-003
+:PROPERTIES:
+:TEXT: 宛て所
+:END:
+** Written form wf-2848130-004
+:PROPERTIES:
+:TEXT: 充所
+:END:
+** Written form wf-2848130-005
+:PROPERTIES:
+:TEXT: 当て所
+:END:
+** Reading rd-2848130-001
+:PROPERTIES:
+:TEXT: あてどころ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+** Reading rd-2848130-002
+:PROPERTIES:
+:TEXT: あてしょ
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+
+* Sense s-2848130-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 8280e42990e20528ae00c26c11c1b615d35881d5c1786c9c35783479d79332df
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+** English glosses
+- address (of a letter, parcel, etc.)
+- destination
+** Ukrainian glosses
+*** uk-s-2848130-001-001
+:PROPERTIES:
+:END:
+- text :: адреса (листа, посилки); місце призначення
+** Learner notes
+*** note-s-2848130-001-001
+:PROPERTIES:
+:END:
+- UK :: Пошта.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2848130-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 宛所が分からず、手紙が戻ってきた。
+- READING :: あてどころがわからず、てがみがもどってきた。
+- UK :: Адресу не знайшли, і лист повернувся.
+- FOCUS :: 宛所
+
+* Sense s-2848130-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: fbca518fcc5e955642558723ff98c287dbb45655bb6841f845a9a3758fa3d4fd
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2848130-002-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: beszéd
+** Ukrainian glosses
+
+* Sense s-2848130-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: 250d67e201b71f5c46fac06ddf8289fd70469b52a503b97ad1d4c2f6a5fd0a91
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2848130-003-001
+:PROPERTIES:
+:LANG: swe
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: adress
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2848130-002-001
+:PROPERTIES:
+:TARGET_ID: rd-2848130-002
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-02
+:END:
+- reading :: あてしょ
