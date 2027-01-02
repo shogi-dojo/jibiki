@@ -1,0 +1,200 @@
+#+TITLE: 静寂
+#+JMDICT_ID: 2849868
+#+SCHEMA_VERSION: 2
+#+PRIMARY_READING: しじま
+#+ROMAJI: shijima
+#+ENTRY_STATUS: draft
+#+QUALITY_PROFILE: core
+#+JMDICT_SOURCE_SHA256: a4e5e9fc6634597b23f774d87b645f0317fd446907d73f66d122bb81a42eca41
+#+CREATED_AT: 2027-01-02
+#+DEFAULT_AUTHOR_ID: claude
+#+DEFAULT_LICENSE: CC-BY-SA-4.0
+#+DEFAULT_SOURCE_TYPE: original
+#+DEFAULT_STATUS: draft
+
+* Forms
+** Written form wf-2849868-001
+:PROPERTIES:
+:TEXT: 静寂
+:END:
+*** Information
+- rK
+** Written form wf-2849868-002
+:PROPERTIES:
+:TEXT: 沈黙
+:END:
+*** Information
+- rK
+** Written form wf-2849868-003
+:PROPERTIES:
+:TEXT: 無言
+:END:
+*** Information
+- rK
+** Written form wf-2849868-004
+:PROPERTIES:
+:TEXT: 黙
+:END:
+*** Information
+- rK
+** Reading rd-2849868-001
+:PROPERTIES:
+:TEXT: しじま
+:NO_KANJI: false
+:END:
+*** Applies to written forms
+- *
+*** Information
+- gikun
+
+* Sense s-2849868-001
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 1
+:SOURCE_FINGERPRINT: 2edee03f16b059bd0d6addd487263503784e2670d32569d5d241a04bfc00b893
+:LEARNER_PRIORITY: primary
+:END:
+** JMdict metadata
+*** Parts of speech
+- n
+*** Miscellaneous and register
+- uk
+- poet
+** English glosses
+- silence
+- stillness
+- quietness
+** Ukrainian glosses
+*** uk-s-2849868-001-001
+:PROPERTIES:
+:END:
+- text :: тиша; безмовність
+** Learner notes
+*** note-s-2849868-001-001
+:PROPERTIES:
+:END:
+- UK :: Поетичне. Зазвичай пишуть каною.
+- LEVEL :: advanced
+- REGISTER :: neutral
+** Examples
+*** ex-2849868-001-001
+:PROPERTIES:
+:LEVEL: neutral
+:REGISTER: neutral
+:END:
+- JA :: 夜のしじまに虫の声だけが響いていた。
+- READING :: よるのしじまにむしのこえだけがひびいていた。
+- UK :: У нічній тиші лунало лише сюрчання комах.
+- FOCUS :: しじま
+
+* Sense s-2849868-002
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 2
+:SOURCE_FINGERPRINT: b664a66a9e603a290eb6ea072da9f7dfc42856af8ae70cf60829ca9edfc25d0b
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2849868-002-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stille
+*** en-s-2849868-002-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Geräuschlosigkeit
+*** en-s-2849868-002-003
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Ruhe
+** Ukrainian glosses
+
+* Sense s-2849868-003
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 3
+:SOURCE_FINGERPRINT: b9396a3b5fb60357ea3f3833b486c4b68c5e9e60374439185fa262a52216e008
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2849868-003-001
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Stummheit
+*** en-s-2849868-003-002
+:PROPERTIES:
+:LANG: ger
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: Schweigen
+** Ukrainian glosses
+
+* Sense s-2849868-004
+:PROPERTIES:
+:SOURCE_SENSE_INDEX: 4
+:SOURCE_FINGERPRINT: 9e7f1cb2537dd2799b98dccd95c2d6dca10c92e63b2cd636e033a6f769a23d7d
+:END:
+** JMdict metadata
+*** Parts of speech
+** English glosses
+*** en-s-2849868-004-001
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csend
+*** en-s-2849868-004-002
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: csendesség
+*** en-s-2849868-004-003
+:PROPERTIES:
+:LANG: hun
+:TYPE: plain
+:GENDER: none
+:PRIMARY: false
+:END:
+- text :: nyugalom
+** Ukrainian glosses
+
+* Pronunciation
+** Accent accent-rd-2849868-001-001
+:PROPERTIES:
+:TARGET_ID: rd-2849868-001
+:SYSTEM: Tokyo
+:MORA_COUNT: 3
+:DROP_AFTER: 0
+:PATTERN: heiban
+:MORA_PATTERN: LHH
+:CONTEXT: lexical
+:SOURCE_ID: kanjium
+:SOURCE_VERSION: 8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6
+:SOURCE_URL: https://github.com/mifunetoshiro/kanjium/blob/8a0cdaa16d64a281a2048de2eee2ec5e3a440fa6/data/source_files/raw/accents.txt
+:LICENSE: CC-BY-SA-4.0
+:STATUS: imported
+:VERIFIED_AT: 2027-01-02
+:END:
+- reading :: しじま
